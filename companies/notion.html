@@ -576,125 +576,805 @@ footer a:hover{color:var(--text)}
 <li>Form validation success state not explicitly captured</li>
 <li>Pastel-tint mapping (which feature uses which tint) is observation-based — the actual brand library may have more entries</li>
 </ul></div>
-    <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
-<p>Notion은 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간을 선보입니다. 홈페이지는 **&quot;야근 근무를 만나보세요.&quot;**로 열립니다. 딥 네이비 히어로 밴드({colors.brand-navy})를 중심으로 렌더링되고 브랜드 색상의 점착 메모지 점과 헤드라인 주위에 흩어져 있는 메시 와이어 일러스트레이션으로 장식되어 있습니다. 시그니처 **보라색 알약 기본 CTA** ({colors.primary}) &quot;Get Notion free&quot;는 시각적 중앙에 위치하며 윤곽이 잡힌 &quot;데모 요청&quot; 보조 메시지와 쌍을 이룹니다. 버튼 아래에는 실제 Notion 작업 공간 UI 모형 카드(&quot;Ramp HQ&quot; 칸반 보드)가 깊은 확산 그림자와 함께 영웅 밴드에서 나옵니다.</p>
-<p>히어로 아래에 있는 페이지는 기능 섹션의 독특한 순서를 순환합니다. 빨간색/파란색/녹색/보라색/청록색 상태 아이콘이 있는 조밀한 스티커 메모 &quot;연중무휴 24시간 작업 유지&quot; 패널; **굵은 노란색** ({colors.card-tint-yellow-bold}) &quot;주문형 도우미에게 물어보세요&quot; 배너 카드 옆에는 보조 UI 모형을 보여주는 오렌지/로즈/민트 파스텔 기능 타일이 있습니다. 브랜드 색상 모형(하늘색 튜토리얼 카드, 밝은 Notion 달력, 갈색/녹슨 추천 슬레이트)이 포함된 &quot;모든 작업을 함께 가져옵니다&quot; 3열 그리드. 가격 페이지에는 4개 계층(무료/플러스/비즈니스/엔터프라이즈)이 수평으로 표시되며, 한 계층(보라색 테두리)이 표시되고 아래에는 밀집된 기능 비교 표가 표시됩니다.</p>
-<p>이 시스템은 모든 UI 표면에 걸쳐 Notion-Sans 서체(인터 기반)를 사용합니다. 즉, 다채로운 일러스트레이션과 자연스럽게 어울리는 인본주의적 기하학적 문자입니다. 버튼은 알약이 아닌 `{rounded.md}`(8px) 직사각형입니다. 이는 알약을 보편적으로 사용하는 경쟁사와 Notion의 차분한 직사각형 형상을 구별합니다. 카드는 `{rounded.lg}`(12px)를 일관되게 사용합니다.</p>
-<p>**주요 특징:**</p>
-<ul>
-<li>점착 메모지가 흩어져 있고 메쉬 와이어 장식 일러스트가 있는 딥 네이비 히어로 밴드({colors.brand-navy})</li>
-<li>**시그니처 보라색 알약** ({colors.primary}) 기본 CTA — Notion의 인식 가능한 &quot;Get Notion free&quot; 버튼 색상</li>
-<li>깊은 그림자가 있는 영웅에 내장된 Real Notion 작업 공간 UI 모형 카드</li>
-<li>강조된 콘텐츠 섹션을 위한 굵은 노란색 기능 배너({colors.card-tint-yellow-bold})</li>
-<li>실제 제품 데이터베이스 속성을 반영하는 파스텔 기능 카드 팔레트(복숭아, 장미, 민트, 라벤더, 하늘, 노란색)</li>
-<li>모든 UI 표면에 걸친 Notion-Sans(인터 기반)</li>
-<li>8px 둥근 버튼(알약 아님), 12px 둥근 카드 — 차분한 편집 기하학</li>
-<li>밀집된 특성 테이블을 통한 4계층 가격 비교</li>
-<li>중앙 영웅 레이아웃(대부분의 B2B SaaS의 왼쪽 정렬 표준과 다름)</li>
-</ul>
-<h3 class="md-h3">색상</h3>
-<p>&gt; 소스 페이지: notion.com/(홈페이지), /enterprise, /product/ai, /product/agents, /startups, /pricing. 토큰 적용 범위는 6개 페이지 모두에서 동일했습니다.</p>
-<h4 class="md-h4">브랜드 및 기본</h4>
-<ul>
-<li>**Notion Purple** ({colors.primary}): 시그니처 기본 CTA 색상 — 틀림없는 &quot;Get Notion free&quot; 알약 버튼입니다. 주요 CTA에만 예약되어 있습니다.</li>
-<li>**보라색 누름** ({colors.primary-pressed}): 누름 상태 변형</li>
-<li>**Purple Deep** ({colors.primary-deep}): 강조를 위한 더 깊은 변형</li>
-<li>**브랜드 네이비** ({colors.brand-navy}): 히어로 밴드 배경 — 딥 네이비</li>
-<li>**Brand Navy Deep** ({colors.brand-navy-deep}): 프로모션 배너를 위한 더 깊은 네이비</li>
-<li>**Brand Navy Mid** ({colors.brand-navy-mid}): 미드스펙트럼 네이비</li>
-<li>**링크 파란색**({colors.link-blue}): 인라인 텍스트 링크 파란색(기본 CTA 아님)</li>
-<li>**링크 파란색 누름** ({colors.link-blue-pressed}): 누른 상태의 링크 파란색</li>
-</ul>
-<h4 class="md-h4">브랜드 색상 스펙트럼(실제 제품 데이터베이스 속성과 동일)</h4>
-<ul>
-<li>**브랜드 핑크** ({colors.brand-pink}): 핑크 액센트</li>
-<li>**브랜드 핑크 딥** ({colors.brand-pink-deep}): 좀 더 진한 핑크색</li>
-<li>**브랜드 오렌지** ({colors.brand-orange}): 오렌지 액센트</li>
-<li>**브랜드 오렌지 딥** ({colors.brand-orange-deep}): 더 진한 오렌지-러스트</li>
-<li>**브랜드 퍼플** ({colors.brand-purple}): 보라색 액센트 변형</li>
-<li>**브랜드 퍼플 300** ({colors.brand-purple-300}): 라이트 퍼플</li>
-<li>**Brand Purple 800** ({colors.brand-purple-800}): 태그 텍스트의 진한 보라색</li>
-<li>**Brand Teal** ({colors.brand-teal}): 청록색 액센트</li>
-<li>**브랜드 그린** ({colors.brand-green}): 밝은 녹색</li>
-<li>**브랜드 옐로우** ({colors.brand-yellow}): 소프트 옐로우</li>
-<li>**브랜드 브라운** ({colors.brand-brown}): &quot;흙 같은&quot; 색조를 위한 브랜드 브라운</li>
-</ul>
-<h4 class="md-h4">카드 색조(파스텔 기능 카드 배경)</h4>
-<ul>
-<li>**틴트 피치** ({colors.card-tint-peach}): 페일 피치</li>
-<li>**틴트 로즈** ({colors.card-tint-rose}): 페일 로즈 핑크</li>
-<li>**틴트 민트** ({colors.card-tint-mint}): 페일 민트 그린</li>
-<li>**틴트 라벤더** ({colors.card-tint-lavender}): 페일 라벤더</li>
-<li>**Tint Sky** ({colors.card-tint-sky}): 연한 하늘색</li>
-<li>**틴트 옐로우** ({colors.card-tint-yellow}): 연한 노란색</li>
-<li>**Tint Yellow Bold** ({colors.card-tint-yellow-bold}): 강조된 기능 배너를 위한 굵은 노란색(&quot;주문형 보조자에게 문의하세요&quot;)</li>
-<li>**틴트 크림** ({colors.card-tint-cream}): 크림 틴트</li>
-<li>**틴트 그레이** ({colors.card-tint-gray}): 뉴트럴 표면</li>
-</ul>
-<h4 class="md-h4">표면</h4>
-<ul>
-<li>**캔버스 흰색** ({colors.canvas}): 페이지 배경 및 기본 카드 표면</li>
-<li>**표면** ({colors.su</li>
-</ul></div>
+    <div data-lang-body-ko style="display:none">_<h3 class="md-h3">개요</h3>
+_<p>Notion은 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간을 선보입니다. 홈페이지는 **"야근 근무를 만나다"**로 열립니다. 딥 네이비 영웅 밴드({colors.brand-navy})를 중심으로 렌더링되고 브랜드 색상의 점착 메모지 점과 헤드라인 주위에 흩어져 있는 메시 와이어 일러스트레이션으로 장식되어 있습니다. 시그니처 **보라색 알약 기본 CTA** ({colors.primary}) "Get Notion free"는 시각적 중앙에 위치하며 윤곽이 잡힌 "데모 요청" 보조 메시지와 쌍을 이룹니다. 버튼 아래에는 실제 Notion 작업 공간 UI 모형 카드("Ramp HQ" 칸반 보드)가 깊은 확산 그림자로 영웅 밴드에서 나옵니다.</p>
+<p>주인공 아래의 페이지는 기능 섹션의 독특한 순서를 순환합니다. 빨간색/파란색/녹색/보라색/청록색 상태 아이콘이 있는 조밀한 스티커 메모 "연중무휴 24시간 작업 유지" 패널; **굵은 노란색** ({colors.card-tint-yellow-bold}) "주문형 도우미에게 물어보세요" 배너 카드 옆에는 보조 UI 모형을 보여주는 오렌지/로즈/민트 파스텔 기능 타일이 있습니다. 브랜드 색상 모형(하늘색 튜토리얼 카드, 밝은 Notion 달력, 갈색/녹슨 추천 슬레이트)이 포함된 "모든 작업을 함께 가져옵니다" 3열 그리드. 가격 페이지에는 4개 계층(무료/플러스/비즈니스/엔터프라이즈)이 수평으로 표시되며 한 계층(보라색 테두리)이 표시되고 아래에는 밀집된 기능 비교 테이블이 실행됩니다.</p>
+_<p>시스템은 모든 UI 표면에서 Notion-Sans 서체(인터 기반)를 사용합니다. 즉, 다채로운 일러스트레이션과 자연스럽게 어울리는 인본주의적 기하학적 문자입니다. 버튼은 알약이 아닌 `___TMPLVAR_4___`(8px) 직사각형입니다. 알약을 보편적으로 사용하는 경쟁업체와 Notion의 차분한 직사각형 형상을 구별합니다. 카드는 `___TMPLVAR_5___`(12px)을 일관되게 사용합니다.</p>
+_<p>**주요 특성:**</p>
+_<ul>
+_<li>점착 메모지가 흩어져 있고 메쉬 와이어 장식 일러스트가 있는 딥 네이비 영웅 밴드({colors.brand-navy})</li>
+_<li>**시그니처 보라색 알약** ({colors.primary}) 기본 CTA — Notion의 인식 가능한 "Get Notion free" 버튼 색상</li>
+_<li>깊은 그림자가 있는 영웅에 삽입된 실제 Notion 작업 공간 UI 모형 카드</li>
+_<li>강조된 콘텐츠 섹션을 위한 굵은 노란색 기능 배너({colors.card-tint-yellow-bold})</li>
+_<li>실시간 제품 데이터베이스 속성을 반영하는 파스텔 기능 카드 팔레트(복숭아, 장미, 민트, 라벤더, 하늘, 노란색)</li>
+_<li>모든 UI 표면에 걸쳐 Notion-Sans(인터 기반)</li>
+_<li>8픽셀 둥근 버튼(알약 아님), 12픽셀 둥근 카드 — 차분한 편집 기하학</li>
+_<li>밀집된 기능 테이블을 사용한 4계층 가격 비교</li>
+_<li>중앙 히어로 레이아웃(대부분의 B2B SaaS의 왼쪽 정렬 표준과 다름)</li>
+_</ul>
+_<h3 class="md-h3">색상</h3>
+<p>> 소스 페이지: notion.com/(홈페이지), /enterprise, /product/ai, /product/agents, /startups, /pricing. 토큰 적용 범위는 6개 페이지 모두에서 동일했습니다.</p>
+_<h4 class="md-h4">브랜드 및 주요</h4>
+_<ul>
+_<li>**Notion Purple** ({colors.primary}): 시그니처 기본 CTA 색상 — 틀림없는 "Notion 무료 받기" 알약 버튼. 주요 CTA에만 예약되어 있습니다.</li>
+_<li>**보라색 누름**({colors.primary-pressed}): 누름 상태 변형</li>
+_<li>**보라색 딥**({colors.primary-deep}): 강조를 위한 더 깊은 변형</li>
+_<li>**브랜드 네이비** ({colors.brand-navy}): 히어로 밴드 배경 — 딥 네이비</li>
+_<li>**브랜드 네이비 딥**({colors.brand-navy-deep}): 프로모션 배너용 딥 네이비</li>
+_<li>**브랜드 네이비 미드** ({colors.brand-navy-mid}): 미드 스펙트럼 네이비</li>
+_<li>**링크 파란색**({colors.link-blue}): 인라인 텍스트 링크 파란색(기본 CTA 아님)</li>
+_<li>**링크 파란색 누름**({colors.link-blue-pressed}): 누른 상태 링크 파란색</li>
+_</ul>
+_<h4 class="md-h4">브랜드 색상 스펙트럼(실제 제품 데이터베이스 속성과 동일)</h4>
+_<ul>
+_<li>**브랜드 핑크**({colors.brand-pink}): 핑크 액센트</li>
+_<li>**브랜드 핑크 딥** ({colors.brand-pink-deep}): 딥 핑크</li>
+_<li>**브랜드 오렌지**({colors.brand-orange}): 오렌지 액센트</li>
+_<li>**브랜드 오렌지 딥**({colors.brand-orange-deep}): 딥 오렌지-러스트</li>
+_<li>**브랜드 퍼플**({colors.brand-purple}): 퍼플 액센트 변형</li>
+_<li>**브랜드 퍼플 300** ({colors.brand-purple-300}): 라이트 퍼플</li>
+_<li>**브랜드 퍼플 800**({colors.brand-purple-800}): 태그 텍스트용 딥 퍼플</li>
+_<li>**브랜드 청록색** ({colors.brand-teal}): 청록색 악센트</li>
+_<li>**브랜드 그린**({colors.brand-green}): 밝은 녹색</li>
+_<li>**브랜드 노란색**({colors.brand-yellow}): 부드러운 노란색</li>
+<li>**브랜드 브라운**({colors.brand-brown}): "흙색" 색조를 위한 브랜드 브라운</li>
+_</ul>
+_<h4 class="md-h4">카드 색조(파스텔 기능 카드 배경)</h4>
+_<ul>
+_<li>**틴트 피치** ({colors.card-tint-peach}): 페일 피치</li>
+_<li>**틴트 로즈**({colors.card-tint-rose}): 페일 로즈 핑크</li>
+_<li>**틴트 민트** ({colors.card-tint-mint}): 페일 민트 그린</li>
+_<li>**틴트 라벤더** ({colors.card-tint-lavender}): 페일 라벤더</li>
+_<li>**틴트 스카이**({colors.card-tint-sky}): 옅은 하늘색</li>
+_<li>**틴트 옐로우**({colors.card-tint-yellow}): 연한 노란색</li>
+<li>**Tint Yellow Bold** ({colors.card-tint-yellow-bold}): 강조된 기능 배너를 위한 굵은 노란색("주문형 도우미에게 문의하세요")</li>
+_<li>**틴트 크림** ({colors.card-tint-cream}): 크림 틴트</li>
+_<li>**틴트 그레이**({colors.card-tint-gray}): 중립 표면</li>
+_</ul>
+_<h4 class="md-h4">표면</h4>
+_<ul>
+_<li>**캔버스 흰색**({colors.canvas}): 페이지 배경 및 기본 카드 표면</li>
+_<li>**표면**({colors.surface}): 미묘한 섹션 배경, 검색 알약 나머지, 주요 가격 책정 계층</li>
+_<li>**부드러운 표면**({colors.surface-soft}): 더 조용한 섹션 분할</li>
+_<li>**가는 선** ({colors.hairline}): 1px 테두리 및 기본 구분선</li>
+_<li>**헤어라인 소프트**({colors.hairline-soft}): 조용한 칸막이</li>
+_<li>**가는 선 강력** ({colors.hairline-strong}): 입력에 대한 1px 테두리가 더 강력함</li>
+_</ul>
+_<h4 class="md-h4">텍스트</h4>
+_<ul>
+_<li>**잉크 깊이**({colors.ink-deep}): 강조를 위한 순수 검정색</li>
+_<li>**잉크**({colors.ink}): 기본 헤드라인 및 본문 텍스트</li>
+_<li>**차콜** ({colors.charcoal}): 바디 강조(노션의 시그니처 따뜻한 차콜)</li>
+_<li>**슬레이트**({colors.slate}): 보조 텍스트</li>
+_<li>**스틸**({colors.steel}): 3차, 바닥글 링크</li>
+_<li>**스톤** ({colors.stone}): 음소거된 라벨</li>
+_<li>**음소거됨**({colors.muted}): 비활성화됨, 자리 표시자</li>
+_<li>**어두운 곳**({colors.on-dark}): 어두운 표면의 흰색 텍스트</li>
+<li>**어두운 음소거 시**({colors.on-dark-muted}): 불투명도가 감소된 흰색</li>
+_</ul>
+_<h4 class="md-h4">의미</h4>
+_<ul>
+_<li>**성공** ({colors.semantic-success}): 녹색 확인</li>
+_<li>**경고** ({colors.semantic-warning}): 중간 우선순위 경고(주황색)</li>
+_<li>**오류**({colors.semantic-error}): 유효성 검사 오류(빨간색)</li>
+_</ul>
+_<h3 class="md-h3">타이포그래피___HTMLTAG _409___
+_<h4 class="md-h4">글꼴군</h4>
+<p>**Notion Sans**(기본): Notion의 사용자 정의 Inter-based 변수 서체입니다. 폴백: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif. 모든 UI 표면에 사용되는 인본주의적 기하학적 문자입니다.</p>
+_<h4 class="md-h4">계층</h4>
+_<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
+_<p>|---|---|---|---|---|---|</p>
+_<p>| _`___TMPLVAR_55___` | 80px | 600 | 1.05 | -2px | 영웅("야근을 만나다") |</p>
+_<p>| _`___TMPLVAR_56___` | 56px | 600 | 1.10 | -1픽셀 | 섹션 오프너 |</p>
+_<p>| _`___TMPLVAR_57___` | 48px | 600 | 1.15 | -0.5px | 페이지 수준 헤드라인("무료로 사용해 보기") |</p>
+_<p>| _`___TMPLVAR_58___` | 36px | 600 | 1.20 | -0.5px | 하위 섹션 헤드라인("연중무휴 24시간 작업 진행") |</p>
+_<p>| _`___TMPLVAR_59___` | 28px | 600 | 1.25 | 0 | 카드 제목 |</p>
+_<p>| _`___TMPLVAR_60___` | 22px | 600 | 1.30 | 0 | 기능 타일 제목 |</p>
+_<p>| _`___TMPLVAR_61___` | 18px | 600 | 1.40 | 0 | FAQ 질문 |</p>
+_<p>| _`___TMPLVAR_62___` | 18px | 400 | 1.50 | 0 | 영웅 부제 |</p>
+_<p>| _`___TMPLVAR_63___` | 16px | 400 | 1.55 | 0 | 기본 본문 텍스트 |</p>
+_<p>| _`___TMPLVAR_64___` | 16px | 500 | 1.55 | 0 | 본문 강조 |</p>
+_<p>| _`___TMPLVAR_65___` | 14px | 400 | 1.50 | 0 | 보조 본문 |</p>
+_<p>| _`___TMPLVAR_66___` | 14px | 500 | 1.50 | 0 | 활성 사이드바, 버튼 라벨 |</p>
+_<p>| _`___TMPLVAR_67___` | 13px | 600 | 1.40 | 0 | 배지 라벨 |</p>
+_<p>| _`___TMPLVAR_68___` | 14px | 500 | 1.30 | 0 | 버튼 라벨 |</p>
+_<h4 class="md-h4">원칙</h4>
+_<ul>
+_<li>80px 디스플레이에서 빡빡한 영웅 선도(1.05)</li>
+_<li>디스플레이 크기의 음수 문자 간격(-2px ~ -0.5px)</li>
+_<li>문서 가독성을 위한 넉넉한 본문 행간(1.55)</li>
+<li>헤드라인 가중치 600 + 버튼 가중치 500; 400 본문</li>
+_</ul>
+_<h3 class="md-h3">레이아웃</h3>
+_<h4 class="md-h4">간격 시스템</h4>
+_<ul>
+_<li>**기본 단위**: 4px(8px 기본 증분)</li>
+_<li>**토큰**: `___TMPLVAR_69___`(4px) ~ `___TMPLVAR_70___`(120px)</li>
+_<li>**섹션 리듬**: 마케팅 페이지에서는 `___TMPLVAR_71___`(96px)을 사용합니다. 가격이 `___TMPLVAR_72___`(64px)</li>으로 인하됩니다.
+_</ul>
+_<h4 class="md-h4">그리드 및 컨테이너</h4>
+_<ul>
+_<li>_1280px 최대 너비(32px 거터 포함)</li>
+_<li>가격: 밀집된 비교표가 포함된 데스크탑의 4계층 카드 행</li>
+_<li>홈페이지: 버튼 아래에 작업 공간 모형이 있는 중앙 영웅; 다채로운 기능 카드 섹션을 번갈아 사용</li>
+_</ul>
+_<h4 class="md-h4">공백 철학</h4>
+_<p>마케팅 표면은 기능 카드 밴드 사이에 넉넉한 호흡 공간을 사용합니다. Hero의 작업공간 모형 카드는 깊은 그림자로 전체 너비를 처리합니다.</p>
+_<h3 class="md-h3">고도 및 깊이</h3>
+_<p>| 레벨 | 치료 | |</p> 사용
+_<p>|---|---|---|</p>
+_<p>| 0(플랫) | 그림자가 없습니다. _`___TMPLVAR_73___` 테두리 | 기본 카드, 테이블 행 |</p>
+_<p>| 1(미묘함) | _`rgba(15, 15, 15, 0.04) 0px 1px 2px 0px` | 마우스 오버 타일 |</p>
+_<p>| 2 (카드) | _`rgba(15, 15, 15, 0.08) 0px 4px 12px 0px` | 기능 카드 |</p>
+_<p>| 3 (모형) | _`rgba(15, 15, 15, 0.20) 0px 24px 48px -8px` | 히어로 작업공간 모형 카드 |</p>
+_<p>| 4(모달) | _`rgba(15, 15, 15, 0.16) 0px 16px 48px -8px` | 모달, 드롭다운 |</p>
+_<h4 class="md-h4">장식적 깊이</h4>
+_<ul>
+_<li>Hero 작업 공간 모형 카드는 깊은 확산 그림자(레벨 3)를 사용합니다. — 해군 밴드에 비해 상당한 높이</li>
+_<li>파스텔 기능 카드는 색조 배경을 통해 고유한 시각적 무게를 전달합니다</li>
+_<li>점착 메모 일러스트와 메쉬 와이어가 해군 영웅에게 분위기 있는 장식을 더해줍니다</li>
+_</ul>
+_<h3 class="md-h3">도형</h3>
+_<h4 class="md-h4">테두리 반경 배율</h4>
+_<p>| 토큰 | 가치 | |</p> 사용
+_<p>|---|---|---|</p>
+_<p>| _`___TMPLVAR_74___` | 4픽셀 | 태그 칩 |</p>
+_<p>| _`___TMPLVAR_75___` | 6픽셀 | 배지 입력 |</p>
+_<p>| _`___TMPLVAR_76___` | 8픽셀 | 버튼, 입력, 검색 알약 |</p>
+_<p>| _`___TMPLVAR_77___` | 12px | 카드, 가격 책정 계층, 에이전트 타일, 작업 공간 모형 |</p>
+_<p>| _`___TMPLVAR_78___` | 16px | 더 큰 기능 패널 |</p>
+_<p>| _`___TMPLVAR_79___` | 20픽셀 | 주요 제품 쇼케이스 |</p>
+_<p>| _`___TMPLVAR_80___` | 24px | 더 큰 기능 카드 |</p>
+_<p>| _`___TMPLVAR_81___` | 9999px | 상태 배지, 알약 탭(일반 버튼 아님) |</p>
+_<p>Notion의 기하학은 냉정한 편집입니다. — `___TMPLVAR_82___`(8px) 버튼은 모든 곳에 알약 버튼을 사용하는 브랜드와 구별됩니다.</p>
+_<h3 class="md-h3">구성요소</h3>
+_<p>> 마우스 오버 금지 정책에 따라 마우스 오버 상태는 문서화되지 않습니다.</p>
+_<h4 class="md-h4">버튼</h4>
+_<p>**`button-primary`** — 시그니처 보라색 직사각형 기본 CTA, 주요 액션.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_83___`, 텍스트 `___TMPLVAR_84___`, 타이포그래피 `___TMPLVAR_85___`, 패딩 `10px 18px`, 반올림 `___TMPLVAR_86___`.</li>
+_<li>누른 상태 `button-primary-pressed`는 `___TMPLVAR_87___`으로 깊어집니다.</li>
+_<li>비활성화 상태에서는 `___TMPLVAR_88___` 배경을 사용합니다.</li>
+_</ul>
+_<p>**`button-dark`** — 밝은 배경의 검은색 직사각형 CTA.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_89___`, 텍스트 `___TMPLVAR_90___`, 타이포그래피 `___TMPLVAR_91___`, 패딩 `10px 18px`, 반올림 `___TMPLVAR_92___`.</li>
+_</ul>
+_<p>**`button-secondary`** — 보조 작업을 위한 윤곽선이 있는 직사각형("데모 요청").</p>
+_<ul>
+_<li>배경 투명, 텍스트 `___TMPLVAR_93___`, 테두리 `1px solid ___TMPLVAR_94___`, 타이포그래피 `___TMPLVAR_95___`, 패딩 `10px 18px`, 둥근 `___TMPLVAR_96___`.</li>
+_</ul>
+_<p>**`button-on-dark`** — 다크 히어로 밴드의 흰색 버튼.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_97___`, 텍스트 `___TMPLVAR_98___`, 타이포그래피 `___TMPLVAR_99___`, 패딩 `10px 18px`, 반올림 `___TMPLVAR_100___`.</li>
+_</ul>
+_<p>**`button-secondary-on-dark`** — 어두운 부분에 윤곽선이 있는 버튼.</p>
+_<ul>
+_<li>배경 투명, 텍스트 `___TMPLVAR_101___`, 테두리 `1px solid ___TMPLVAR_102___`, 타이포그래피 `___TMPLVAR_103___`, 패딩 `10px 18px`, 둥근 `___TMPLVAR_104___`.</li>
+_</ul>
+_<p>**`button-ghost`** — 더 조용한 고스트 버튼.</p>
+_<ul>
+_<li>배경 투명, 텍스트 `___TMPLVAR_105___`, 타이포그래피 `___TMPLVAR_106___`, 패딩 `8px 12px`, 반올림 `___TMPLVAR_107___`.</li>
+_</ul>
+_<p>**`button-link`** — 인라인 파란색 텍스트 링크(기본 보라색 아님).</p>
+_<ul>
+_<li>배경 투명, 텍스트 `___TMPLVAR_108___`, 타이포그래피 `___TMPLVAR_109___`, 패딩 `0`.___HTMLTAG_58 8___
+_</ul>
+_<h4 class="md-h4">카드 및 용기</h4>
+_<p>**`card-base`** — 표준 콘텐츠 카드.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_110___`, 반올림 `___TMPLVAR_111___`, 패딩 `___TMPLVAR_112___`, 테두리 `1px solid ___TMPLVAR_113___`.</li>
+_</ul>
+_<p>**`card-feature`** — 패딩이 더 큰 기능 카드.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_114___`, 둥근 `___TMPLVAR_115___`, 패딩 `___TMPLVAR_116___`, 테두리 `1px solid ___TMPLVAR_117___`.</li>
+_</ul>
+_<p>**`card-feature-yellow-bold`** — 강조가 높은 콘텐츠를 위한 굵은 노란색 기능 배너("주문형 도우미에게 문의하세요").</p>
+_<ul>
+_<li>배경 `___TMPLVAR_118___`, 텍스트 `___TMPLVAR_119___`, 반올림 `___TMPLVAR_120___`, 패딩 `___TMPLVAR_121___`.</li>
+_</ul>
+_<p>**`card-feature-peach`** + **`card-feature-rose`** + **`card-feature-mint`** + **`card-feature-sky`** + **`card-feature-lavender`** + **`card-feature-yellow`** + **`card-feature-cream`** — 파스텔 색상의 기능 카드.</p>
+_<ul>
+_<li>각 변형은 해당 `card-tint-*` 색상을 배경, 텍스트 `___TMPLVAR_122___`, 반올림 `___TMPLVAR_123___`, 패딩 `___TMPLVAR_124___`으로 사용합니다.</li>
+_</ul>
+_<p>**`card-agent-tile`** — 상담원 보조 타일.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_125___`, 반올림 `___TMPLVAR_126___`, 패딩 `___TMPLVAR_127___`, 테두리 `1px solid ___TMPLVAR_128___`.</li>
+_</ul>
+_<p>**`card-template`** — 템플릿 썸네일 카드.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_129___`, 반올림 `___TMPLVAR_130___`, 패딩 `___TMPLVAR_131___`, 테두리 `1px solid ___TMPLVAR_132___`.</li>
+_</ul>
+_<p>**`card-startup-perk`** — 시작 프로그램 혜택 그리드 항목.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_133___`, 반올림 `___TMPLVAR_134___`, 패딩 `___TMPLVAR_135___`, 테두리 `1px solid ___TMPLVAR_136___`.</li>
+_</ul>
+_<p>**`pricing-card`** — 표준 가격 등급 카드.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_137___`, 둥근 `___TMPLVAR_138___`, 패딩 `___TMPLVAR_139___`, 테두리 `1px solid ___TMPLVAR_140___`.</li>
+_</ul>
+_<p>**`pricing-card-featured`** — 주요 가격 책정 계층(플러스 또는 비즈니스 — 보라색 테두리).</p>
+_<ul>
+_<li>배경 `___TMPLVAR_141___`, 반올림 `___TMPLVAR_142___`, 패딩 `___TMPLVAR_143___`, 테두리 `2px solid ___TMPLVAR_144___`.</li>
+_</ul>
+_<h4 class="md-h4">입력 및 양식</h4>
+_<p>**`text-input`** — 표준 텍스트 필드.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_145___`, 텍스트 `___TMPLVAR_146___`, 테두리 `1px solid ___TMPLVAR_147___`, 둥근 `___TMPLVAR_148___`, 패딩 `___TMPLVAR_149___ ___TMPLVAR_150___`, 높이 44px.</li>
+_</ul>
+_<p>**`text-input-focused`** — 활성화된 상태.</p>
+_<ul>
+_<li>경계는 `2px solid ___TMPLVAR_151___`(보라색)으로 전환됩니다.</li>
+_</ul>
+_<p>**`search-pill`** — 검색창.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_152___`, 텍스트 `___TMPLVAR_153___`, 타이포그래피 `___TMPLVAR_154___`, 반올림 `___TMPLVAR_155___`, 높이 44px, 테두리 `1px solid ___TMPLVAR_156___`.</li>
+_</ul>
+_<h4 class="md-h4">탭</h4>
+_<p>**`pill-tab`** + **`pill-tab-active`** — 최상위 수준 전환을 위한 알약 스타일 탭 탐색</p>
+_<ul>
+_<li>비활성: 텍스트 `___TMPLVAR_157___`, 테두리 `1px solid ___TMPLVAR_158___`, 패딩 `___TMPLVAR_159___ ___TMPLVAR_160___`, 반올림 `___TMPLVAR_161___`.</li>
+_<li>활성: 배경 `___TMPLVAR_162___`, 텍스트 `___TMPLVAR_163___`.</li>
+_</ul>
+_<p>**`segmented-tab`** + **`segmented-tab-active`** — 밑줄 스타일 탭 탐색.</p>
+_<ul>
+_<li>비활성: 텍스트 `___TMPLVAR_164___`, 테두리 없음. 활성: 텍스트 `___TMPLVAR_165___`, `___TMPLVAR_166___`.</li>의 2px 하단 테두리
+_</ul>
+_<h4 class="md-h4">배지 및 상태</h4>
+_<p>**`badge-purple`** — 보라색 상태 배지(기본 CTA와 일치).</p>
+_<ul>
+_<li>배경 `___TMPLVAR_167___`, 텍스트 `___TMPLVAR_168___`, 타이포그래피 `___TMPLVAR_169___`, 반올림 `___TMPLVAR_170___`, 패딩 `4px 10px`.</li>
+_</ul>
+_<p>**`badge-pink`** — 핑크색 액센트 배지.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_171___`, 텍스트 `___TMPLVAR_172___`, 타이포그래피 `___TMPLVAR_173___`, 반올림 `___TMPLVAR_174___`, 패딩 `4px 10px`.</li>
+_</ul>
+_<p>**`badge-orange`** — 주황색 액센트 배지.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_175___`, 텍스트 `___TMPLVAR_176___`, 타이포그래피 `___TMPLVAR_177___`, 반올림 `___TMPLVAR_178___`, 패딩 `4px 10px`.</li>
+_</ul>
+_<p>**`badge-tag-purple`** — 부드러운 보라색 기능 태그 칩.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_179___`, 텍스트 `___TMPLVAR_180___`, 타이포그래피 `___TMPLVAR_181___`, 반올림 `___TMPLVAR_182___`, 패딩 `2px 8px`.</li>
+_</ul>
+_<p>**`badge-tag-orange`** — 부드러운 주황색 기능 태그.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_183___`, 텍스트 `___TMPLVAR_184___`, 타이포그래피 `___TMPLVAR_185___`, 반올림 `___TMPLVAR_186___`, 패딩 `2px 8px`.</li>
+_</ul>
+_<p>**`badge-tag-green`** — 소프트 민트 기능 태그.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_187___`, 텍스트 `___TMPLVAR_188___`, 타이포그래피 `___TMPLVAR_189___`, 반올림 `___TMPLVAR_190___`, 패딩 `2px 8px`.</li>
+_</ul>
+_<p>**`badge-popular`** — "가장 인기 있는" 등급 표시기.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_191___`, 텍스트 `___TMPLVAR_192___`, 타이포그래피 `___TMPLVAR_193___`, 반올림 `___TMPLVAR_194___`, 패딩 `4px 10px`.</li>
+_</ul>
+<p>**`promo-banner`** — 상단 탐색 위의 밝은 표면 프로모션 스트립</p>
+_<ul>
+_<li>배경 `___TMPLVAR_195___`, 텍스트 `___TMPLVAR_196___`, 타이포그래피 `___TMPLVAR_197___`, 패딩 `___TMPLVAR_198___ ___TMPLVAR_199___`. ("개발자 여러분: 5월 13일에 새로운 개발자 플랫폼을 먼저 살펴보세요.")</li>
+_</ul>
+_<h4 class="md-h4">테이블</h4>
+_<p>**`comparison-table`** — 가격 기능 비교표.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_200___`, 텍스트 `___TMPLVAR_201___`, 타이포그래피 `___TMPLVAR_202___`, 반올림 `___TMPLVAR_203___`, 테두리 `1px solid ___TMPLVAR_204___`.</li>
+_</ul>
+_<p>**`comparison-row`** — 개별 기능 행.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_205___`, 텍스트 `___TMPLVAR_206___`, 패딩 `___TMPLVAR_207___ ___TMPLVAR_208___`, 하단 테두리 `1px solid ___TMPLVAR_209___`.</li>
+_</ul>
+_<h4 class="md-h4">문서 구성요소</h4>
+_<p>**`workspace-mockup-card`** — 히어로 밴드("Ramp HQ" 칸반 보드)에 내장된 Notion 작업 공간 UI 모형.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_210___`, 둥근 `___TMPLVAR_211___`, 테두리 `1px solid ___TMPLVAR_212___`, 깊은 그림자 `rgba(15, 15, 15, 0.20) 0px 24px 48px -8px`. 실제 Notion 제품 UI 모형을 전달합니다.</li>
+_</ul>
+_<p>**`testimonial-card`** — 고객 추천 카드.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_213___`, 둥근 `___TMPLVAR_214___`, 패딩 `___TMPLVAR_215___`, 테두리 `1px solid ___TMPLVAR_216___`.</li>
+_</ul>
+_<p>**`logo-wall-item`** — 고객 로고 워드마크 셀.</p>
+_<ul>
+_<li>배경 투명, 텍스트 `___TMPLVAR_217___`, 타이포그래피 `___TMPLVAR_218___`, 패딩 `___TMPLVAR_219___`.</li>
+_</ul>
+_<p>**`faq-accordion-item`** — FAQ 패널.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_220___`, 둥근 `___TMPLVAR_221___`, 패딩 `___TMPLVAR_222___`, 하단 테두리 `1px solid ___TMPLVAR_223___`.</li>
+_</ul>
+_<p>**`stat-row`** — 막대 차트 시각화가 포함된 통계 스트립("생산성 향상. 도구 수가 적습니다.").</p>
+_<ul>
+_<li>배경 `___TMPLVAR_224___`, 텍스트 `___TMPLVAR_225___`, 반올림 `___TMPLVAR_226___`, 패딩 `___TMPLVAR_227___`.</li>
+_</ul>
+_<p>**`cta-banner-light`** — 밝은 표면 CTA 배너.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_228___`, 텍스트 `___TMPLVAR_229___`, 반올림 `___TMPLVAR_230___`, 패딩 `___TMPLVAR_231___`.</li>
+_</ul>
+_<h4 class="md-h4">탐색</h4>
+_<p>**상단 탐색(마케팅)** — 고정된 흰색 막대.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_232___`, 높이 ~64px, 하단 테두리 `1px solid ___TMPLVAR_233___`.</li>
+_<li>왼쪽: Notion "N" 로고 + "제품/AI/솔루션/리소스/기업/가격/데모 요청" 링크.</li>
+_<li>오른쪽: "Notion 무료로 받기" 보라색 버튼 + "로그인" 링크.</li>
+_</ul>
+_<h4 class="md-h4">서명 구성요소</h4>
+_<p>**`hero-band-dark`** — 작업 공간 모형과 장식용 점/와이어가 내장된 딥 네이비 영웅 밴드.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_234___`, 텍스트 `___TMPLVAR_235___`, 패딩 `___TMPLVAR_236___`.</li>
+_<li>레이아웃: 중앙 정렬 헤드라인 `___TMPLVAR_237___`, 부제, 버튼 행(`button-primary` 보라색 + `button-secondary-on-dark`), 아래 `workspace-mockup-card`.</li>
+<li>대기적인 장식: 히어로 콘텐츠 주위에 흩어져 있는 다채로운 스티커 메모 점과 메쉬 와이어 일러스트레이션(문자 그대로의 패턴 채우기가 아님 - SVG/일러스트를 통해 페이지별로 처리됨).</li>
+_</ul>
+_<p>**`footer-region`** — 다중 열 간단한 바닥글.</p>
+_<ul>
+_<li>배경 `___TMPLVAR_238___`, 패딩 `___TMPLVAR_239___ ___TMPLVAR_240___`, 위쪽 테두리 `1px solid ___TMPLVAR_241___`.</li>
+_<li>6열 링크 그리드(제품/다운로드/리소스/개념/회사/법률).</li>
+_</ul>
+_<p>**`footer-link`** — 개별 바닥글 링크.</p>
+_<ul>
+_<li>배경 투명, 텍스트 `___TMPLVAR_242___`, 타이포그래피 `___TMPLVAR_243___`, 패딩 `___TMPLVAR_244___ 0`.</li>
+_</ul>
+_<h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
+_<h4 class="md-h4">Do</h4>
+_<ul>
+_<li>`___TMPLVAR_245___`(보라색)을 모든 표면에서 주요 CTA로 사용하세요. 이는 브랜드를 인식할 수 있는 신호입니다</li>
+_<li>딥 네이비 히어로 밴드({colors.brand-navy})를 보라색 버튼 + 장식 점착 메모장과 페어링하세요</li>
+_<li>파스텔 피처카드 틴트(복숭아, 장미, 민트, 라벤더, 하늘, 노랑)를 아낌없이 사용하세요</li>
+_<li>강조된 '어시스턴트에게 물어보기' 스타일 배너 카드에는 `___TMPLVAR_247___` 사용</li>
+_<li>버튼에 `___TMPLVAR_248___`(8px)을 일관되게 적용 — Notion은 알약이 아닌 직사각형을 사용합니다</li>
+_<li>모든 카드 계열에 `___TMPLVAR_249___`(12px) 적용</li>
+_<li>모든 UI 표면에서 Notion-Sans를 유지합니다</li>
+_<li>히어로밴드의 작업공간 모형 카드를 사용하여 실제 제품 UI를 보여주세요</li>
+_</ul>
+_<h4 class="md-h4">하지 마세요</h4>
+_<ul>
+_<li>본문 텍스트나 큰 배경 표면에 보라색을 사용하지 마세요</li>
+_<li>알약 모양의 버튼을 사용하지 마세요. Notion의 기하학은 직사각형입니다</li>
+_<li>링크 파란색({colors.link-blue})과 기본 보라색({colors.primary})을 혼합하지 마세요. 서로 다른 역할이 있습니다</li>
+_<li>평평한 문서 카드에는 두꺼운 그림자를 적용하지 마세요</li>
+_<li>Notion-Sans를 일반 Inter</li>으로 교체하지 마세요.
+_</ul>
+_<h3 class="md-h3">반응적 행동</h3>
+_<h4 class="md-h4">중단점</h4>
+_<p>| 이름 | 폭 | 주요 변경 사항 |</p>
+_<p>|---|---|---|</p>
+_<p>| 모바일(소형) | _< 480px | Single column. Hero 36px. Pricing 1-up. |</p>
+_<p>| 모바일(대형) | 480 – 767px | 기능 카드 2개. 영웅 48px. |</p>
+_<p>| 태블릿 | 768 – 1023px | 2열 특성 그리드. 영웅 56px. |</p>
+_<p>| 데스크탑 | 1024 – 1279px | 4계층 가격 카드 행. 영웅 72px. |</p>
+_<p>| 와이드 데스크탑 | ≥ 1280px | 전체 80px 영웅 프리젠테이션. |</p>
+_<h4 class="md-h4">터치 대상</h4>
+_<ul>
+_<li>버튼은 40~44픽셀 유효 높이로 렌더링됩니다</li>
+_<li>양식 입력은 44픽셀 높이로 렌더링됩니다</li>
+_<li>알약 탭은 모바일에서 ~32px → 44px</li>
+_</ul>
+_<h4 class="md-h4">축소 전략</h4>
+_<ul>
+_<li>**프로모션 배너**는 전체 너비로 유지됩니다. < 480px</li>에서 잘립니다.
+<li>**1024px 미만의 상단 탐색**은 햄버거로 접힙니다.</li>
+_<li>**히어로 밴드**: 작업 공간 모형 카드가 모바일의 텍스트/버튼 아래로 이동합니다</li>
+_<li>**가격 책정 등급**: 4열 → 2열 태블릿 → 1열 모바일</li>
+_<li>**기능 카드**: 3업 데스크톱 → 2업 태블릿 → 1업 모바일</li>
+<li>**히어로 타이포그래피**: 80px → 56px → 48px → 36px</li>
+<li>**바닥글**: 6열 데스크톱 → 3열 태블릿 → 아코디언 모바일</li>
+_</ul>
+_<h4 class="md-h4">이미지 동작</h4>
+_<ul>
+_<li>작업 공간 모형 카드는 가로 세로 비율을 유지합니다</li>
+_<li>기능 카드 내부의 파스텔 그림은 비례적으로 확장됩니다</li>
+_<li>고객 로고 벽: 일관된 60~80픽셀 높이의 워드마크</li>
+_</ul>
+_<h3 class="md-h3">반복 가이드</h3>
+_<p>1. 한 번에 하나의 구성요소에만 집중하세요</p>
+_<p>2. 구성요소 이름 및 토큰을 직접 참조</p>
+_<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md` 실행</p>
+_<p>4. 새 변형을 별도의 `components:` 항목</p>으로 추가합니다.
+_<p>5. 본문</p>의 기본값은 `___TMPLVAR_252___`입니다.
+_<p>6. _`___TMPLVAR_253___`(보라색)을 기본 CTA로 유지합니다. 인라인 링크의 `___TMPLVAR_254___`과 구별됩니다</p>
+_<p>7. 버튼(직사각형)에는 `___TMPLVAR_255___`, 카드에는 `___TMPLVAR_256___`, 알약 탭/배지에만 `___TMPLVAR_257___`을 사용하세요.</p>
+_<h3 class="md-h3">알려진 격차</h3>
+_<ul>
+_<li>히어로 밴드 너머에는 표시되지 않는 특정 다크 모드 토큰 값</li>
+_<li>애니메이션/전환 타이밍이 추출되지 않았습니다. 150~200ms 용이성을 권장합니다</li>
+_<li>양식 유효성 검사 성공 상태가 명시적으로 캡처되지 않음</li>
+_<li>파스텔-색조 매핑(기능이 어떤 색조를 사용하는지)은 관찰 기반입니다. 실제 브랜드 라이브러리에는 더 많은 항목이 있을 수 있습니다</li>
+_</ul></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
-<p>Notion は、自信に満ちたイラストを豊富に使ったブランド ボイスを通じて、オールインワン ワークスペースとしての地位を確立しています。ホームページは、濃いネイビーのヒーロー バンド ({colors.brand-navy}) の中央に表示された **「夜勤に会う。」** で始まり、見出しの周りに散りばめられたブランド カラーの付箋のドットとメッシュ ワイヤーのイラストで装飾されています。特徴的な **紫色の錠剤のプライマリ CTA** ({colors.primary})「Notion を無料で入手」がビジュアルの中心に位置し、輪郭が描かれた「デモをリクエスト」のセカンダリ CTA と組み合わされています。ボタンの下には、実際の Notion ワークスペース UI モックアップ カード (「Ramp HQ」カンバン ボード) が、深い拡散ドロップ シャドウでヒーロー バンドから抜け出ています。</p>
-<p>ヒーローの下では、ページは特徴的な一連の機能セクションを循環します。つまり、赤/青/緑/紫/青緑のステータス アイコンが付いている高密度の付箋紙「24 時間 365 日仕事を進め続ける」パネル。 **太字の黄色** ({colors.card-tint- yellow-bold}) 「オンデマンド アシスタントに質問する」バナー カードの両側に、アシスタント UI のモックアップを示すオレンジ/ローズ/ミントのパステル タイルが配置されています。そして、ブランドカラーのモックアップを備えた「すべての作品をまとめて」3 列グリッド (スカイブルーのチュートリアル カード、明るい Notion カレンダー、茶色/錆びた証言のスレート)。価格ページには 4 つの階層 (Free / Plus / Business / Enterprise) が水平に表示され、1 つの階層 (紫色の枠線) とその下に詳細な機能比較表が表示されます。</p>
-<p>このシステムは、すべての UI サーフェスで Notion-Sans 書体 (Inter ベース) を使用します。これは、カラフルなイラストと自然に組み合わされる人文主義的な幾何学的な文字です。ボタンは錠剤ではなく `{rounded.md}` (8px) の長方形です。Notion の地味な長方形のジオメトリは、錠剤を普遍的に使用する競合他社とは区別されます。カードは一貫して `{rounded.lg}` (12px) を使用します。</p>
+<p>Notion は、自信に満ちたイラストを豊富に使ったブランド ボイスを通じて、オールインワン ワークスペースとしての地位を確立しています。ホームページは、濃いネイビーのヒーロー バンド ({colors.brand-navy}) を中心に表示された **「夜勤に会う。」** で始まり、見出しの周りに散りばめられたブランド カラーの付箋のドットとメッシュ ワイヤーのイラストで装飾されています。シグネチャ **紫色の錠剤のプライマリ CTA** ({colors.primary})「Notion を無料で入手」がビジュアルの中心に位置し、輪郭が描かれた「デモをリクエスト」のセカンダリ CTA と組み合わされています。ボタンの下には、実際の Notion ワークスペース UI モックアップ カード (「Ramp HQ」カンバン ボード) が、深い拡散ドロップ シャドウでヒーロー バンドから抜け出ています。</p>
+<p>ヒーローの下で、ページは特徴的な一連の機能セクションを循環します。つまり、赤/青/緑/紫/青緑のステータス アイコンが付いた高密度の付箋紙「24 時間 365 日仕事を進め続ける」パネル。 **太字の黄色** ({colors.card-tint-yellow-bold}) 「オンデマンド アシスタントに質問する」バナー カードの両側に、アシスタント UI のモックアップを示すオレンジ/ローズ/ミントのパステル タイルが配置されています。そして、ブランドカラーのモックアップを備えた「すべての作品をまとめて」3 列グリッド (スカイブルーのチュートリアル カード、明るい Notion カレンダー、茶色/錆びた証言のスレート)。価格設定ページには、4 つの階層 (Free / Plus / Business / Enterprise) が水平に表示され、1 つの階層 (紫色の枠線) とその下に詳細な機能比較表が表示されます。</p>
+<p>_このシステムは、すべての UI サーフェスで Notion-Sans 書体 (Inter ベース) を使用します。これは、カラフルなイラストと自然に組み合わされる人文主義的な幾何学的な文字です。ボタンは__CODEBCK_942___ (8px) の長方形であり、錠剤ではありません。Notion の地味な長方形のジオメトリは、錠剤を普遍的に使用する競合他社とは区別されます。カードは__CODEBCK_943___ (12px) を一貫して使用します。</p>
 <p>**主な特徴:**</p>
 <ul>
-<li>付箋ドットを散りばめたディープネイビーのヒーローバンド ({colors.brand-navy}) + メッシュワイヤーの装飾イラスト</li>
-<li>**署名の紫色の錠剤** ({colors.primary}) プライマリ CTA — Notion の認識可能な「Notion を無料で入手」ボタンの色</li>
-<li>深いドロップ シャドウを備えたヒーローに埋め込まれた Real Notion ワークスペース UI モックアップ カード</li>
-<li>強調度の高いコンテンツ セクションの太字の黄色の機能バナー ({colors.card-tint- yellow-bold})</li>
+<li>付箋ドットを散りばめたディープネイビーのヒーローバンド({colors.brand-navy})+メッシュワイヤーの装飾イラスト</li>
+<li>**署名紫色の錠剤** ({colors.primary}) プライマリ CTA — Notion の認識可能な「Notion を無料で入手」ボタンの色</li>
+<li>Real Notion ワークスペース UI モックアップ カードが深いドロップ シャドウでヒーローに埋め込まれています</li>
+<li>強調度の高いコンテンツ セクション用の太字の黄色の機能バナー ({colors.card-tint-yellow-bold})</li>
 <li>ライブ製品データベースのプロパティをエコーするパステル フィーチャー カード パレット (ピーチ、ローズ、ミント、ラベンダー、スカイ、イエロー)</li>
 <li>すべての UI サーフェスにわたる Notion-Sans (インターベース)</li>
 <li>8 ピクセルの丸いボタン (錠剤ではありません)、12 ピクセルの丸いカード — 地味な編集ジオメトリ</li>
-<li>高密度機能テーブルによる 4 層の価格比較</li>
+<li>高密度機能テーブルを使用した 4 層の価格比較</li>
 <li>中央揃えのヒーロー レイアウト (ほとんどの B2B SaaS の左揃え標準とは異なります)</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>&gt; ソース ページ: notion.com/ (ホームページ)、/enterprise、/product/ai、/product/agents、/startups、/pricing。トークンの適用範囲は 6 ページすべてで同一でした。</p>
-<h4 class="md-h4">ブランドとメイン</h4>
+<p>> ソース ページ: notion.com/ (ホームページ)、/enterprise、/product/ai、/product/agents、/startups、/pricing。トークンの適用範囲は 6 ページすべてで同一でした。</p>
+<h4 class="md-h4">ブランドと主要</h4>
 <ul>
-<li>**Notion パープル** ({colors.primary}): 特徴的なプライマリ CTA カラー — 紛れもない「Notion を無料で入手」ピル ボタン。支配的な CTA 専用に予約されています。</li>
+<li>**Notion パープル** ({colors.primary}): CTA の特徴的なプライマリ カラー — 紛れもない「Notion を無料で入手」のピル ボタン。 主要な CTA のみに予約されています。</li>
 <li>**紫色の押下** ({colors.primary-pressed}): 押された状態のバリアント</li>
-<li>**パープル ディープ** ({colors.primary-deep}): 強調のためのより深いバリアント</li>
+<li>**パープルディープ** ({colors.primary-deep}): 強調のためのより深いバリアント</li>
 <li>**ブランド ネイビー** ({colors.brand-navy}): ヒーロー バンドの背景 — 深いネイビー</li>
 <li>**ブランド ネイビー ディープ** ({colors.brand-navy-deep}): プロモーション バナー用の濃いネイビー</li>
 <li>**ブランド ネイビー ミッド** ({colors.brand-navy-mid}): ミッドスペクトル ネイビー</li>
-<li>**リンク ブルー** ({colors.link-blue}): インライン テキスト リンク ブルー (プライマリ CTA ではありません)</li>
+<li>**リンク青** ({colors.link-blue}): インライン テキスト リンク青 (プライマリ CTA ではありません)</li>
 <li>**押された状態のリンク青** ({colors.link-blue-pressed}): 押された状態のリンク青</li>
 </ul>
 <h4 class="md-h4">ブランド カラー スペクトル (ライブ製品データベース プロパティをエコー)</h4>
 <ul>
 <li>**ブランド ピンク** ({colors.brand-pink}): ピンクのアクセント</li>
-<li>**ブランド ピンク ディープ** ({colors.brand-pink-deep}): より深いピンク</li>
+<li>**ブランド ピンク ディープ** ({colors.brand-pink-deep}): 濃いピンク</li>
 <li>**ブランド オレンジ** ({colors.brand-orange}): オレンジのアクセント</li>
 <li>**ブランド オレンジ ディープ** ({colors.brand-orange-deep}): より深いオレンジ ラスト</li>
-<li>**ブランド パープル** ({colors.brand-purple}): パープルのアクセントのバリエーション</li>
+<li>**ブランドパープル** ({colors.brand-purple}): パープルのアクセントバリエーション</li>
 <li>**ブランド パープル 300** ({colors.brand-purple-300}): ライトパープル</li>
 <li>**ブランド パープル 800** ({colors.brand-purple-800}): タグ テキストの濃い紫</li>
 <li>**ブランド ティール** ({colors.brand-teal}): ティール アクセント</li>
-<li>**ブランド グリーン** ({colors.brand-green}): 明るい緑色</li>
-<li>**ブランド イエロー** ({colors.brand- yellow}): ソフト イエロー</li>
+<li>**ブランド グリーン** ({colors.brand-green}): 明るいグリーン</li>
+<li>**ブランドイエロー** ({colors.brand-yellow}): ソフトイエロー</li>
 <li>**ブランド ブラウン** ({colors.brand-brown}): 「素朴な」色合いのブランド ブラウン</li>
 </ul>
-<h4 class="md-h4">カードの色合い (パステルのフィーチャーカードの背景)</h4>
+<h4 class="md-h4">カードの色合い (パステルのフィーチャーカード背景)</h4>
 <ul>
-<li>**ティントピーチ** ({colors.card-tint-peach}): 淡いピーチ</li>
+<li>**ティント ピーチ** ({colors.card-tint-peach}): ペール ピーチ</li>
 <li>**ティント ローズ** ({colors.card-tint-rose}): 淡いローズピンク</li>
-<li>**ティントミント** ({colors.card-tint-mint}): 淡いミントグリーン</li>
-<li>**ティント ラベンダー** ({colors.card-tint-lavender}): 淡いラベンダー</li>
+<li>**ティントミント** ({colors.card-tint-mint}): ペールミントグリーン</li>
+<li>**ティント ラベンダー** ({colors.card-tint-lavender}): ペール ラベンダー</li>
 <li>**ティント スカイ** ({colors.card-tint-sky}): 淡いスカイブルー</li>
-<li>**ティントイエロー** ({colors.card-tint- yellow}): 淡い黄色</li>
-<li>**ティントイエロー太字** ({colors.card-tint- yellow-bold}): 強調度の高い機能バナー用の太字黄色 (「オンデマンド アシスタントに質問する」)</li>
-<li>**ティント クリーム** ({colors.card-tint-cream}): クリームの色合い</li>
+<li>**ティントイエロー** ({colors.card-tint-yellow}): 淡い黄色</li>
+<li>**濃淡黄色太字** ({colors.card-tint-yellow-bold}): 強調機能バナー用の太字黄色 (「オンデマンド アシスタントに質問する」)</li>
+<li>**ティント クリーム** ({colors.card-tint-cream}): クリーム ティント</li>
 <li>**ティント グレー** ({colors.card-tint-gray}): ニュートラルな表面</li>
 </ul>
 <h4 class="md-h4">表面</h4>
 <ul>
-<li>**キャンバス ホワイト** ({colors.canvas}): ページの背景とカードの主表面</li>
-<li>**表面** ({colors.su</li>
+<li>**キャンバス ホワイト** ({colors.canvas}): ページの背景と主要なカード表面</li>
+<li>**表面** ({colors.surface}): 微妙なセクションの背景、検索ピルの残り、注目の価格帯</li>
+<li>**Surface Soft** ({colors.surface-soft}): より静かなセクション分割</li>
+<li>**ヘアライン** ({colors.hairline}): 1 ピクセルの境界線と主分割線</li>
+<li>**ヘアライン ソフト** ({colors.hairline-soft}): 静かな仕切り</li>
+<li>**強いヘアライン** ({colors.hairline-strong}): 入力の 1 ピクセルの境界線を強化</li>
+</ul>
+<h4 class="md-h4">テキスト</h4>
+<ul>
+<li>**インクディープ** ({colors.ink-deep}): 強調のための純粋な黒</li>
+<li>**インク** ({colors.ink}): 主要な見出しと本文</li>
+<li>**炭** ({colors.charcoal}): ボディ強調 (Notion の特徴である温かい炭)</li>
+<li>**スレート** ({colors.slate}): 二次テキスト</li>
+<li>**スチール** ({colors.steel}): 三次、フッター リンク</li>
+<li>**ストーン** ({colors.stone}): ミュートされたラベル</li>
+<li>**ミュート** ({colors.muted}): 無効、プレースホルダー</li>
+<li>**ダーク上** ({colors.on-dark}): 暗い表面に白いテキスト</li>
+<li>**ダークミュート時** ({colors.on-dark-muted}): 不透明度を下げた白</li>
+</ul>
+<h4 class="md-h4">セマンティック</h4>
+<ul>
+<li>**成功** ({colors.semantic-success}): 緑色の確認</li>
+<li>**警告** ({colors.semantic-warning}): 中優先度のアラート (オレンジ)</li>
+<li>**エラー** ({colors.semantic-error}): 検証エラー (赤)</li>
+</ul>
+<h3 class="md-h3">タイポグラフィ___HTMLTAG _409___
+<h4 class="md-h4">フォント ファミリー</h4>
+<p>**Notion Sans** (プライマリ): Notion のカスタム Inter ベース変数書体。 フォールバック: Inter、-apple-system、system-ui、「Segoe UI」、Helvetica、sans-serif。すべての UI サーフェスで使用される人文主義的な幾何学模様のキャラクター。</p>
+<h4 class="md-h4">階層</h4>
+<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
+<p>|---|---|---|---|---|---|</p>
+<p>| `___TMPLVAR_55___` | 80ピクセル | 600 | 1.05 | -2ピクセル |ヒーロー (「夜勤に会う」) |</p>
+<p>| `___TMPLVAR_56___` | 56ピクセル | 600 | 1.10 | -1ピクセル |セクション オープナー |</p>
+<p>| `___TMPLVAR_57___` | 48ピクセル | 600 | 1.15 | -0.5ピクセル |ページレベルの見出し (「無料で試す」) |</p>
+<p>| `___TMPLVAR_58___` | 36ピクセル | 600 | 1.20 | -0.5ピクセル |サブセクションの見出し (「24 時間年中無休で仕事を進め続ける」) |</p>
+<p>| `___TMPLVAR_59___` | 28ピクセル | 600 | 1.25 | 0 |カードのタイトル |</p>
+<p>| `___TMPLVAR_60___` | 22ピクセル | 600 | 1.30 | 0 |特集タイルのタイトル |</p>
+<p>| `___TMPLVAR_61___` | 18ピクセル | 600 | 1.40 | 0 |よくある質問 |</p>
+<p>| `___TMPLVAR_62___` | 18ピクセル | 400 | 1.50 | 0 |ヒーローのサブタイトル |</p>
+<p>| `___TMPLVAR_63___` | 16ピクセル | 400 | 1.55 | 0 |主要な本文テキスト |</p>
+<p>| `___TMPLVAR_64___` | 16ピクセル | 500 | 1.55 | 0 |体の強調 |</p>
+<p>| `___TMPLVAR_65___` | 14ピクセル | 400 | 1.50 | 0 |二次本文 |</p>
+<p>| `___TMPLVAR_66___` | 14ピクセル | 500 | 1.50 | 0 |アクティブなサイドバー、ボタンのラベル |</p>
+<p>| `___TMPLVAR_67___` | 13ピクセル | 600 | 1.40 | 0 |バッジのラベル |</p>
+<p>| `___TMPLVAR_68___` | 14ピクセル | 500 | 1.30 | 0 |ボタンのラベル |</p>
+<h4 class="md-h4">原則</h4>
+<ul>
+<li>80 ピクセル表示でのタイトなヒーロー リード (1.05)</li>
+<li>表示サイズでの負の文字間隔 (-2px ～ -0.5px)</li>
+<li>ドキュメントを読みやすくするための豊富な本文先頭 (1.55)</li>
+<li>見出しのウェイトは 600 + ボタンのウェイトは 500。 400 本文</li>
+</ul>
+<h3 class="md-h3">レイアウト</h3>
+<h4 class="md-h4">間隔システム</h4>
+<ul>
+<li>**基本単位**: 4px (主増分 8px)</li>
+<li>**トークン**: `___TMPLVAR_69___` (4px) ～ `___TMPLVAR_70___` (120px)</li>
+<li>**セクションのリズム**: マーケティング ページでは `___TMPLVAR_71___` (96 ピクセル) を使用します。価格が__CODEBCK_961___ (64px)</li>に引き下げられました
+</ul>
+<h4 class="md-h4">グリッドとコンテナ</h4>
+<ul>
+<li>最大幅 1280 ピクセル、余白 32 ピクセル</li>
+<li>価格: デスクトップの 4 層カード列と緻密な比較表</li>
+<li>_ホームページ: ヒーローが中央に配置され、ボタンの下にワークスペースのモックアップが表示されます。交互のカラフルな機能カード セクション</li>
+</ul>
+<h4 class="md-h4">ホワイトスペースの哲学</h4>
+<p>_マーケティング サーフェイスでは、フィーチャー カード バンド間に十分なスペースを確保しています。 ヒーローのワークスペース モックアップ カードは、深いドロップ シャドウで全幅処理されます。</p>
+<h3 class="md-h3">標高と深さ</h3>
+<p>|レベル |治療 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>| 0 (フラット) |影はありません。 `___TMPLVAR_73___` 境界線 |デフォルトのカード、テーブルの行 |</p>
+<p>| 1 (微妙) | `rgba(15, 15, 15, 0.04) 0px 1px 2px 0px` |カーソルを合わせて高くしたタイル |</p>
+<p>| 2 (カード) | `rgba(15, 15, 15, 0.08) 0px 4px 12px 0px` |フィーチャー カード |</p>
+<p>| 3 (モックアップ) | `rgba(15, 15, 15, 0.20) 0px 24px 48px -8px` |ヒーロー ワークスペース モックアップ カード |</p>
+<p>| 4 (モーダル) | `rgba(15, 15, 15, 0.16) 0px 16px 48px -8px` |モーダル、ドロップダウン |</p>
+<h4 class="md-h4">装飾の深さ_</h4>
+<ul>
+<li>ヒーロー ワークスペース モックアップ カードは深い拡散ドロップ シャドウ (レベル 3) を使用しています - ネイビー バンドに対して大幅な標高</li>
+<li>パステルのフィーチャ カードは、色合いの背景によって独自の視覚的な重みを持ちます</li>
+<li>付箋のドットイラストとメッシュワイヤーがネイビーヒーローに雰囲気を与える</li>
+</ul>
+<h3 class="md-h3">図形</h3>
+<h4 class="md-h4">境界線の半径スケール</h4>
+<p>|トークン |値 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>| `___TMPLVAR_74___` | 4ピクセル |タグチップ |</p>
+<p>| `___TMPLVAR_75___` | 6ピクセル |タイプバッジ |</p>
+<p>| `___TMPLVAR_76___` | 8ピクセル |ボタン、入力、検索ピル |</p>
+<p>| `___TMPLVAR_77___` | 12ピクセル |カード、価格帯、エージェント タイル、ワークスペース モックアップ |</p>
+<p>| `___TMPLVAR_78___` | 16ピクセル |大きな機能パネル |</p>
+<p>| `___TMPLVAR_79___` | 20ピクセル |注目の製品ショーケース |</p>
+<p>| `___TMPLVAR_80___` | 24ピクセル |大きな機能カード |</p>
+<p>| `___TMPLVAR_81___` | 9999ピクセル |ステータス バッジ、ピルタブ (通常のボタンではありません) |</p>
+<p>Notion のジオメトリは地味な編集です — `___TMPLVAR_82___` (8 ピクセル) ボタンは、どこにでもあるピルボタンのブランドとは区別されます。</p>
+<h3 class="md-h3">コンポーネント</h3>
+<p>> ホバー禁止ポリシーにより、ホバー状態は文書化されません。</p>
+<h4 class="md-h4">ボタン</h4>
+<p>**`button-primary`** — 署名の紫色の長方形のプライマリ CTA、主要なアクション。</p>
+<ul>
+<li>背景__CODEBCK_977___、テキスト__CODEBCK_978___、タイポグラフィ__CODEBCK_979___、パディング__CODEBCK_980___、丸め__CODEBCK_981___.</li>
+<li>押された状態__CODEBCK_982___は__CODEBCK_983___まで深くなります。</li>
+<li>無効状態では `___TMPLVAR_88___` 背景が使用されます。</li>
+</ul>
+<p>**`button-dark`** — 明るい背景に黒い長方形の CTA。</p>
+<ul>
+<li>背景__CODEBCK_986___、テキスト__CODEBCK_987___、タイポグラフィ__CODEBCK_988___、パディング__CODEBCK_989___、丸め__CODEBCK_990___.</li>
+</ul>
+<p>**`button-secondary`** — 二次アクション (「デモをリクエスト」) 用の輪郭を描かれた長方形。</p>
+<ul>
+<li>背景透明、テキスト__CODEBCK_992___、境界線__CODEBCK_993___、タイポグラフィ__CODEBCK_994___、パディング__CODEBCK_995___、角丸__CODEBCK_996___.</li>
+</ul>
+<p>**`button-on-dark`** — ダーク ヒーロー バンドの白いボタン。</p>
+<ul>
+<li>背景__CODEBCK_998___、テキスト__CODEBCK_999___、タイポグラフィ__CODEBCK_1000___、パディング__CODEBCK_1001___、丸め__CODEBCK_1002___.</li>
+</ul>
+<p>**`button-secondary-on-dark`** — 暗い色の輪郭付きのボタン。</p>
+<ul>
+<li>背景透明、テキスト__CODEBCK_1004___、境界線__CODEBCK_1005___、タイポグラフィ__CODEBCK_1006___、パディング__CODEBCK_1007___、丸め__CODEBCK_1008___.</li>
+</ul>
+<p>**`button-ghost`** — 静かなゴースト ボタン。</p>
+<ul>
+<li>背景透明、テキスト__CODEBCK_1010___、タイポグラフィ__CODEBCK_1011___、パディング__CODEBCK_1012___、丸め__CODEBCK_1013___.</li>
+</ul>
+<p>**`button-link`** — インラインの青色のテキスト リンク (プライマリの紫色ではありません)。</p>
+<ul>
+<li>背景透明、テキスト__CODEBCK_1015___、タイポグラフィ__CODEBCK_1016___、パディング__CODEBCK_1017___.___HTMLTAG_58 8___
+</ul>
+<h4 class="md-h4">カードとコンテナ</h4>
+<p>**`card-base`** — 標準コンテンツ カード。</p>
+<ul>
+<li>背景__CODEBCK_1019___、角丸__CODEBCK_1020___、パディング__CODEBCK_1021___、境界線__CODEBCK_1022___.</li>
+</ul>
+<p>**`card-feature`** — パディングが大きいフィーチャー カード。</p>
+<ul>
+<li>背景__CODEBCK_1024___、角丸__CODEBCK_1025___、パディング__CODEBCK_1026___、境界線__CODEBCK_1027___.</li>
+</ul>
+<p>_**`card-feature-yellow-bold`** — 強調度の高いコンテンツ用の太字の黄色の機能バナー (「オンデマンド アシスタントに質問する」)。</p>
+<ul>
+<li>背景__CODEBCK_1029___、テキスト__CODEBCK_1030___、丸め__CODEBCK_1031___、パディング__CODEBCK_1032___.</li>
+</ul>
+<p>**`card-feature-peach`** + **`card-feature-rose`** + **`card-feature-mint`** + **`card-feature-sky`** + **`card-feature-lavender`** + **`card-feature-yellow`** + **_`card-feature-cream`** — パステルカラーのフィーチャー カード。</p>
+<ul>
+<li>各バリアントは、背景として対応する__CODEBCK_1040___色、テキスト__CODEBCK_1041___、丸められた__CODEBCK_1042___、パディング__CODEBCK_1043___.</li>を使用します。
+</ul>
+<p>**`card-agent-tile`** — エージェント アシスタント タイル。</p>
+<ul>
+<li>背景__CODEBCK_1045___、角丸__CODEBCK_1046___、パディング__CODEBCK_1047___、境界線__CODEBCK_1048___.</li>
+</ul>
+<p>**`card-template`** — テンプレート サムネイル カード。</p>
+<ul>
+<li>背景__CODEBCK_1050___、角丸__CODEBCK_1051___、パディング__CODEBCK_1052___、境界線__CODEBCK_1053___.</li>
+</ul>
+<p>_**`card-startup-perk`** — スタートアップ プログラム特典グリッド項目。</p>
+<ul>
+<li>背景__CODEBCK_1055___、角丸__CODEBCK_1056___、パディング__CODEBCK_1057___、境界線__CODEBCK_1058___.</li>
+</ul>
+<p>**`pricing-card`** — 標準価格帯カード。</p>
+<ul>
+<li>背景__CODEBCK_1060___、角丸__CODEBCK_1061___、パディング__CODEBCK_1062___、境界線__CODEBCK_1063___.</li>
+</ul>
+<p>**`pricing-card-featured`** — 注目の価格帯 (Plus または Business — 紫枠)。</p>
+<ul>
+<li>背景__CODEBCK_1065___、角丸__CODEBCK_1066___、パディング__CODEBCK_1067___、境界線__CODEBCK_1068___.</li>
+</ul>
+<h4 class="md-h4">入力とフォーム</h4>
+<p>**`text-input`** — 標準のテキスト フィールド。</p>
+<ul>
+<li>背景__CODEBCK_1070___、テキスト__CODEBCK_1071___、境界線__CODEBCK_1072___、角丸__CODEBCK_1073___、パディング__CODEBCK_1074___、高さ44ピクセル</li>
+</ul>
+<p>**`text-input-focused`** — アクティブ化された状態。</p>
+<ul>
+<li>境界線が__CODEBCK_1076___ (紫)に切り替わります。</li>
+</ul>
+<p>**`search-pill`** — 検索バー。</p>
+<ul>
+<li>背景__CODEBCK_1078___、テキスト__CODEBCK_1079___、タイポグラフィ__CODEBCK_1080___、角丸__CODEBCK_1081___、高さ44ピクセル、境界線__CODEBCK_1082___.</li>
+</ul>
+<h4 class="md-h4">タブ</h4>
+<p>_**`pill-tab`** + **`pill-tab-active`** — トップレベル切り替え用のピル スタイルのタブ ナビゲーション。</p>
+<ul>
+<li>非アクティブ: テキスト__CODEBCK_1085___、境界線__CODEBCK_1086___、パディング__CODEBCK_1087___、丸め__CODEBCK_1088___.</li>
+<li>アクティブ: 背景__CODEBCK_1089___、テキスト__CODEBCK_1090___.</li>
+</ul>
+<p>**`segmented-tab`** + **`segmented-tab-active`** — 下線スタイルのタブ ナビゲーション。</p>
+<ul>
+<li>非アクティブ: テキスト__CODEBCK_1093___、境界線なし。 アクティブ: テキスト `___TMPLVAR_165___`、__CODEBCK_1095___ の 2 ピクセルの下枠。</li>
+</ul>
+<h4 class="md-h4">バッジとステータス</h4>
+<p>**`badge-purple`** — 紫色のステータス バッジ (プライマリ CTA と一致)。</p>
+<ul>
+<li>背景__CODEBCK_1097___、テキスト__CODEBCK_1098___、タイポグラフィ__CODEBCK_1099___、角丸__CODEBCK_1100___、パディング__CODEBCK_1101___.</li>
+</ul>
+<p>**`badge-pink`** — ピンクのアクセント バッジ。</p>
+<ul>
+<li>背景__CODEBCK_1103___、テキスト__CODEBCK_1104___、タイポグラフィ__CODEBCK_1105___、角丸__CODEBCK_1106___、パディング__CODEBCK_1107___.</li>
+</ul>
+<p>**`badge-orange`** — オレンジ色のアクセント バッジ。</p>
+<ul>
+<li>背景__CODEBCK_1109___、テキスト__CODEBCK_1110___、タイポグラフィ__CODEBCK_1111___、角丸__CODEBCK_1112___、パディング__CODEBCK_1113___.</li>
+</ul>
+<p>**`badge-tag-purple`** — ソフトパープルの機能タグ チップ。</p>
+<ul>
+<li>背景__CODEBCK_1115___、テキスト__CODEBCK_1116___、タイポグラフィ__CODEBCK_1117___、角丸__CODEBCK_1118___、パディング__CODEBCK_1119___.</li>
+</ul>
+<p>**`badge-tag-orange`** — ソフトオレンジ色の機能タグ。</p>
+<ul>
+<li>背景__CODEBCK_1121___、テキスト__CODEBCK_1122___、タイポグラフィ__CODEBCK_1123___、角丸__CODEBCK_1124___、パディング__CODEBCK_1125___.</li>
+</ul>
+<p>**`badge-tag-green`** — ソフトミント機能タグ。</p>
+<ul>
+<li>背景__CODEBCK_1127___、テキスト__CODEBCK_1128___、タイポグラフィ__CODEBCK_1129___、角丸__CODEBCK_1130___、パディング__CODEBCK_1131___.</li>
+</ul>
+<p>**`badge-popular`** — 「最も人気のある」層のインジケーター。</p>
+<ul>
+<li>背景__CODEBCK_1133___、テキスト__CODEBCK_1134___、タイポグラフィ__CODEBCK_1135___、角丸__CODEBCK_1136___、パディング__CODEBCK_1137___.</li>
+</ul>
+<p>**`promo-banner`** — 上部ナビゲーションの上の明るい表面のプロモーション ストリップ</p>
+<ul>
+<li>背景__CODEBCK_1139___、テキスト__CODEBCK_1140___、タイポグラフィ__CODEBCK_1141___、パディング__CODEBCK_1142___。 (「開発者: 5 月 13 日に新しい開発者プラットフォームを初めてご覧ください。」)</li>
+</ul>
+<h4 class="md-h4">テーブル</h4>
+<p>**`comparison-table`** — 価格機能の比較表。</p>
+<ul>
+<li>背景__CODEBCK_1144___、テキスト__CODEBCK_1145___、タイポグラフィ__CODEBCK_1146___、角丸__CODEBCK_1147___、境界線__CODEBCK_1148___.</li>
+</ul>
+<p>**`comparison-row`** — 個別の機能行。</p>
+<ul>
+<li>背景__CODEBCK_1150___、テキスト__CODEBCK_1151___、パディング__CODEBCK_1152___、下枠__CODEBCK_1153___.</li>
+</ul>
+<h4 class="md-h4">ドキュメント コンポーネント</h4>
+<p>**`workspace-mockup-card`** — ヒーロー バンド (「Ramp HQ」カンバン ボード) 上の Embedded Notion ワークスペース UI モックアップ。</p>
+<ul>
+<li>背景__CODEBCK_1155___、丸い__CODEBCK_1156___、境界線__CODEBCK_1157___、濃い影__CODEBCK_1158___。実際の Notion 製品 UI モックを搭載しています。</li>
+</ul>
+<p>_**`testimonial-card`** — お客様の声カード。</p>
+<ul>
+<li>背景__CODEBCK_1160___、角丸__CODEBCK_1161___、パディング__CODEBCK_1162___、境界線__CODEBCK_1163___.</li>
+</ul>
+<p>**`logo-wall-item`** — 顧客ロゴのワードマーク セル。</p>
+<ul>
+<li>背景透明、テキスト__CODEBCK_1165___、タイポグラフィ__CODEBCK_1166___、パディング__CODEBCK_1167___.</li>
+</ul>
+<p>**`faq-accordion-item`** — FAQ パネル。</p>
+<ul>
+<li>背景__CODEBCK_1169___、角丸__CODEBCK_1170___、パディング__CODEBCK_1171___、下枠__CODEBCK_1172___.</li>
+</ul>
+<p>**`stat-row`** — 棒グラフの視覚化を備えた統計ストリップ (「生産性の向上。 ツールが少なくなります。").</p>
+<ul>
+<li>背景__CODEBCK_1174___、テキスト__CODEBCK_1175___、丸め__CODEBCK_1176___、パディング__CODEBCK_1177___.</li>
+</ul>
+<p>**`cta-banner-light`** — ライト サーフェス CTA バナー。</p>
+<ul>
+<li>背景__CODEBCK_1179___、テキスト__CODEBCK_1180___、丸め__CODEBCK_1181___、パディング__CODEBCK_1182___.</li>
+</ul>
+<h4 class="md-h4">ナビゲーション</h4>
+<p>**トップ ナビゲーション (マーケティング)** — スティッキーな白いバー。</p>
+<ul>
+<li>背景__CODEBCK_1183___、高さ~64ピクセル、下枠__CODEBCK_1184___.</li>
+<li>左: Notion「N」ロゴ + 「製品 / AI / ソリューション / リソース / エンタープライズ / 価格設定 / デモのリクエスト」リンク。</li>
+<li>右: 「Notion を無料で入手」紫色のボタン + 「ログイン」リンク。</li>
+</ul>
+<h4 class="md-h4">署名コンポーネント</h4>
+<p>_**`hero-band-dark`** — 埋め込まれたワークスペースのモックアップと装飾的なドット/ワイヤーを備えたディープネイビーのヒーローバンド。</p>
+<ul>
+<li>背景__CODEBCK_1186___、テキスト__CODEBCK_1187___、パディング__CODEBCK_1188___.</li>
+<li>レイアウト: 中央に見出し__CODEBCK_1189___、サブタイトル、ボタン行(`button-primary`紫色+__CODEBCK_1191___)、下に__CODEBCK_1192___。</li>
+<li>雰囲気の装飾: ヒーロー コンテンツの周囲に散らばったカラフルな付箋のドットとメッシュ ワイヤーのイラスト (文字通りのパターン塗りつぶしではなく、SVG/イラストを介してページごとに処理されます)。</li>
+</ul>
+<p>**`footer-region`** — 複数列のライト フッター。</p>
+<ul>
+<li>背景__CODEBCK_1194___、パディング__CODEBCK_1195___、上枠__CODEBCK_1196___.</li>
+<li>6 列のリンク グリッド (製品 / ダウンロード / リソース / 概念 / 会社 / 法務)。</li>
+</ul>
+<p>_**`footer-link`** — 個別のフッター リンク。</p>
+<ul>
+<li>背景透明、テキスト__CODEBCK_1198___、タイポグラフィ__CODEBCK_1199___、パディング__CODEBCK_1200___.</li>
+</ul>
+<h3 class="md-h3">推奨事項と禁止事項</h3>
+<h4 class="md-h4">_実行</h4>
+<ul>
+<li>__CODEBCK_1201___ (紫) をすべての面で主要な CTA として使用します。これはブランドの認識可能なシグナルです</li>
+<li>ディープ ネイビーのヒーロー バンド ({colors.brand-navy}) と紫色のボタン + 装飾的な付箋ドットを組み合わせます</li>
+<li>パステル フィーチャー カードの色合い (ピーチ、ローズ、ミント、ラベンダー、スカイ、イエロー) を惜しみなく使用</li>
+<li>「アシスタントに質問する」スタイルのバナー カードを強調する場合は__CODEBCK_1202___を使用してください</li>
+<li>__CODEBCK_1203___ (8px) をボタンに一貫して適用します — Notion は錠剤ではなく長方形を使用します</li>
+<li>__CODEBCK_1204___ (12px) をすべてのカード ファミリに適用</li>
+<li>すべての UI サーフェスで Notion-San を維持</li>
+<li>ヒーロー バンドでワークスペース モックアップ カードを使用して、実際の製品 UI を表示</li>
+</ul>
+<h4 class="md-h4">しないでください</h4>
+<ul>
+<li>本文テキストや大きな背景面には紫を使用しないでください</li>
+<li>錠剤の形のボタンは使用しないでください。 Notion のジオメトリは長方形で地味です</li>
+<li>リンクブルー ({colors.link-blue}) とプライマリパープル ({colors.primary}) を混合しないでください。これらには異なる役割があります</li>
+<li>平らなドキュメント カードには濃い影を適用しないでください</li>
+<li>Notion-Sans を汎用 Inter</li> に置き換えないでください
+</ul>
+<h3 class="md-h3">応答動作</h3>
+<h4 class="md-h4">ブレークポイント</h4>
+<p>|名前 |幅 |主な変更点 |</p>
+<p>|---|---|---|</p>
+<p>|モバイル（小） | < 480px | Single column. Hero 36px. Pricing 1-up. |</p>
+<p>|モバイル（大） | 480 – 767ピクセル |フィーチャーカードは2アップ。ヒーロー48ピクセル。 |</p>
+<p>|タブレット | 768 – 1023ピクセル | 2 列のフィーチャ グリッド。ヒーロー56ピクセル。 |</p>
+<p>|デスクトップ | 1024 – 1279ピクセル | 4 層の価格カードの行。ヒーロー72ピクセル。 |</p>
+<p>|ワイドデスクトップ | ≥ 1280 ピクセル |フル 80 ピクセルのヒーロー プレゼンテーション。 |</p>
+<h4 class="md-h4">タッチターゲット</h4>
+<ul>
+<li>ボタンは 40 ～ 44 ピクセルの有効高さでレンダリングされます</li>
+<li>フォーム入力は高さ 44 ピクセルでレンダリング</li>
+<li>モバイルではピルタブ ~32 ピクセル → 44 ピクセル</li>
+</ul>
+<h4 class="md-h4">戦略の崩壊</h4>
+<ul>
+<li>**プロモーション バナー** は全幅のままです。 < 480px</li> で切り捨てられます
+<li>**1024 ピクセル未満のトップ ナビゲーション** はハンバーガーに折りたたまれます</li>
+<li>**ヒーロー バンド**: モバイルのテキスト/ボタンの下にワークスペースのモックアップ カードが移動</li>
+<li>**価格階層**: 4 列 → 2 列タブレット → 1 列モバイル</li>
+<li>**機能カード**: 3-up デスクトップ → 2-up タブレット → 1-up モバイル</li>
+<li>**ヒーローのタイポグラフィ**: 80px → 56px → 48px → 36px</li>
+<li>**フッター**: 6 列デスクトップ → 3 列タブレット → アコーディオン モバイル</li>
+</ul>
+<h4 class="md-h4">画像の動作</h4>
+<ul>
+<li>ワークスペースのモックアップ カードはアスペクト比を維持</li>
+<li>フィーチャー カード内のパステル イラストは比例して拡大縮小されます</li>
+<li>顧客ロゴ ウォール: 一貫した 60 ～ 80 ピクセルの高さのワードマーク</li>
+</ul>
+<h3 class="md-h3">反復ガイド</h3>
+<p>1.一度に 1 つのコンポーネントに注目</p>
+<p>2.コンポーネント名とトークンを直接参照</p>
+<p>3. </p> を編集した後、__CODEBCK_1205___ を実行します
+<p>4.新しいバリアントを個別の `components:` エントリ</p> として追加します
+<p>5.本文</p>のデフォルトは__CODEBCK_1207___
+<p>6. `___TMPLVAR_253___` (紫) をプライマリ CTA として維持します。インライン リンク</p> の `___TMPLVAR_254___` とは区別します。
+<p>7.ボタン (長方形) には `___TMPLVAR_255___`、カードには `___TMPLVAR_256___`、ピルタブ/バッジのみには `___TMPLVAR_257___` を使用してください</p>
+<h3 class="md-h3">既知のギャップ</h3>
+<ul>
+<li>特定のダークモード トークンの値はヒーロー バンド以外には表面化していない</li>
+<li>アニメーション/遷移のタイミングは抽出されません。 150 ～ 200 ミリ秒を推奨</li>
+<li>フォーム検証の成功状態が明示的に取得されていません</li>
+<li>パステル ティント マッピング (どの機能がどの色合いを使用するか) は観察に基づいています — 実際のブランド ライブラリにはさらに多くのエントリがある可能性があります</li>
 </ul></div>
   </div>
 </section>
