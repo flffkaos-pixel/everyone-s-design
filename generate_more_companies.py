@@ -1,7 +1,7 @@
 import os
 
 COMPANIES_DIR = os.path.join(os.path.dirname(__file__), "companies")
-COUNT = "74"
+COUNT = "76"
 
 def esc(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&#x27;").replace("'", "&#x27;")
@@ -111,6 +111,78 @@ COMPANIES = [
       ["footer-bar", "#21242e", "#9fbee7", 0], ["code-bank-chip", "#ecab37", "#21242e", 2]
     ],
     "radius": [0, 2, 4, 6, 10, 9999]
+  },
+  {
+    "id": "discord", "name": "Discord",
+    "url": "https://discord.com",
+    "desc": "Discord's marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps ABC Ginto Nord, and keeps geometry soft with 40px media corners. Blurple (#5865f2) owns every action, electric green (#35ed7e) is reserved for the single highest-intent CTA, and vibrant magenta (#ec48bd) fills the gradient feature panels and step cards.",
+    "canvas": "#0a0d3a", "ink": "#ffffff", "primary": "#5865f2",
+    "colors": [
+      ["Blurple", "#5865f2"], ["On-primary", "#ffffff"], ["Electric Green", "#35ed7e"],
+      ["Vibrant Magenta", "#ec48bd"], ["Link Cyan", "#00b0f4"], ["Indigo Canvas", "#0a0d3a"],
+      ["Raised Indigo", "#1e2353"], ["Onyx", "#23272a"], ["Surface Black", "#000000"],
+      ["Ink", "#ffffff"], ["Ink Dark", "#000000"], ["Muted Ink", "#333333"], ["Hairline", "#23272a"]
+    ],
+    "typography": [
+      ["display-xl", "ABC Ginto Nord,Arial", "82px", "800", "1.0", "0"],
+      ["display-lg", "ABC Ginto Nord,Arial", "62px", "800", "1.05", "0"],
+      ["display-md", "ABC Ginto Nord,Arial", "56px", "700", "1.05", "0"],
+      ["heading-lg", "ABC Ginto Nord,Arial", "48px", "700", "1.1", "0"],
+      ["heading-sm", "ABC Ginto Nord,Arial", "22px", "700", "1.2", "0"],
+      ["body-lg", "ABC Ginto,Arial", "20px", "500", "1.4", "0"],
+      ["link-lg", "ABC Ginto,Arial", "18px", "500", "1.4", "0"],
+      ["body", "ggsans,Segoe UI,Arial", "16px", "400", "1.5", "0"],
+      ["link", "ABC Ginto,Arial", "16px", "500", "1.4", "0"],
+      ["link-sm", "ABC Ginto,Arial", "14px", "500", "1.4", "0"]
+    ],
+    "components": [
+      ["nav-bar", "#0a0d3a", "#ffffff", 0], ["button-primary", "#5865f2", "#ffffff", 12],
+      ["button-green", "#35ed7e", "#000000", 12], ["button-white", "#ffffff", "#000000", 16],
+      ["button-ghost", "#1e2353", "#ffffff", 16], ["button-ghost-sm", "#1e2353", "#ffffff", 6],
+      ["feature-card-gradient", "#ec48bd", "#ffffff", 40], ["feature-card-dark", "#1e2353", "#ffffff", 40],
+      ["showcase-band-black", "#000000", "#ffffff", 40], ["stat-card", "#5865f2", "#ffffff", 40],
+      ["step-card", "#ec48bd", "#ffffff", 16], ["cta-band", "#5865f2", "#ffffff", 40],
+      ["marquee-band", "#5865f2", "#ffffff", 0], ["pricing-table", "#1e2353", "#ffffff", 16],
+      ["badge", "#ec48bd", "#ffffff", 16], ["footer", "#0a0d3a", "#ffffff", 0]
+    ],
+    "radius": [6, 12, 14, 16, 40, 120, 9999]
+  },
+  {
+    "id": "mobbin", "name": "Mobbin",
+    "url": "https://mobbin.com",
+    "desc": "Mobbin's own interface is engineered to disappear behind the content it curates: near-black ink (#141414) on a pure white canvas, structure carried by a ladder of barely-there neutral tints instead of shadows, stadium-pill controls on every interactive element, 24px card geometry and iOS-style squircle icon tiles. The Saans typeface runs at unusual variable weights (652 display, 456 text, 300 light) and a single electric blue (#0066ff) is reserved for commercial signals.",
+    "canvas": "#ffffff", "ink": "#141414", "primary": "#141414",
+    "colors": [
+      ["Ink Black", "#141414"], ["Soft Ink", "#262626"], ["Text Muted", "#707070"],
+      ["Text Faint", "#adadad"], ["Canvas", "#ffffff"], ["Soft Canvas", "#f3f3f3"],
+      ["Field", "#f0f0f0"], ["Hairline Soft", "#f0f0f0"], ["Hairline", "#e0e0e0"],
+      ["Electric Blue", "#0066ff"], ["On-primary", "#ffffff"]
+    ],
+    "typography": [
+      ["display", "Saans,Inter", "80px", "652", "1.0", "0"],
+      ["heading-1", "Saans,Inter", "56px", "652", "1.0", "0"],
+      ["heading-2", "Saans,Inter", "44px", "652", "1.13", "0"],
+      ["heading-3", "Saans,Inter", "32px", "652", "1.13", "0"],
+      ["heading-4", "Saans,Inter", "24px", "652", "1.25", "0"],
+      ["title", "Saans,Inter", "20px", "600", "1.3", "0"],
+      ["body-lg", "Saans,Inter", "20px", "300", "1.38", "0"],
+      ["body", "Saans,Inter", "16px", "456", "1.38", "0"],
+      ["body-sm", "Saans,Inter", "14px", "456", "1.43", "0"],
+      ["link", "Saans,Inter", "16px", "600", "1.38", "0"],
+      ["label", "Saans,Inter", "12px", "600", "1.33", "0"],
+      ["caption", "Saans,Inter", "12px", "456", "1.33", "0"]
+    ],
+    "components": [
+      ["nav-pill", "#f3f3f3", "#141414", 9999], ["button-primary", "#141414", "#ffffff", 9999],
+      ["button-outline", "#ffffff", "#141414", 9999], ["button-pill-soft", "#f3f3f3", "#141414", 9999],
+      ["text-input", "#f0f0f0", "#141414", 16], ["badge-popular", "#0066ff", "#ffffff", 9999],
+      ["badge-overlay", "rgba(115, 115, 115, 0.56)", "#ffffff", 9999],
+      ["pricing-card", "#ffffff", "#141414", 24], ["pricing-card-featured", "#f3f3f3", "#141414", 24],
+      ["segmented-control", "#f3f3f3", "#707070", 9999], ["testimonial-card", "#ffffff", "#141414", 16],
+      ["faq-row", "#f3f3f3", "#141414", 16], ["app-icon-squircle", "#f3f3f3", "#141414", 50],
+      ["footer", "#141414", "#ffffff", 24]
+    ],
+    "radius": [0, 16, 24, 9999]
   }
 ]
 
@@ -153,6 +225,95 @@ DESIGN_BODIES["nintendo-2001"] = """<h3 class="md-h3">Overview</h3>
 </ul>
 <h3 class="md-h3">Do's and Don'ts</h3>
 <p>Build every region as a beveled plate with a brighter top edge and Chrome-Indigo shadow line. Reserve warm colors for wayfinding only. Keep structural labels uppercase Arial Bold with 0.5px tracking. Don't soften every corner or add soft blurred drop-shadows — depth here is hard bevels.</p>"""
+
+DESIGN_BODIES["discord"] = """<h3 class="md-h3">Overview</h3>
+<p>Discord's marketing design is loud on purpose. The pages live on a deep-indigo canvas (<code>#0a0d3a</code>) that is rarely still: it is washed by an animated mesh of Blurple, violet and vibrant magenta, then punctuated by full-bleed gradient bands and oversized rounded media. Where most product sites whisper in restrained neutrals, Discord shouts in heavy all-caps ABC Ginto Nord, stacks playful 3D character art, and lets a single electric green CTA pop against the cool indigo. The whole system reads like an arcade cabinet: energetic, saturated, unmistakably gaming-native.</p>
+<h3 class="md-h3">Key Characteristics</h3>
+<ul>
+<li>Deep-indigo canvas (<code>#0a0d3a</code>) lit by an animated Blurple-to-magenta gradient mesh — never a flat or neutral background</li>
+<li>Blurple (<code>#5865f2</code>) owns CTAs, marquee bands, stat cards and the brand mark; electric green (<code>#35ed7e</code>) is reserved for the single highest-intent action</li>
+<li>Vibrant magenta (<code>#ec48bd</code>) fills the gradient feature panels, step cards and badges — the playful counterweight to the cool indigo</li>
+<li>Heavy all-caps display type in ABC Ginto Nord 800 (82px hero) shouting over body copy that drops to 16px / 400</li>
+<li>Soft, toy-like geometry: 12-16px on controls, 40px on media and feature panels, up to 120px on signature shapes</li>
+<li>Page rhythm: dark-indigo hero, gradient and dark feature cards, black showcase band, Blurple marquee/CTA band, giant wordmark footer</li>
+</ul>
+<h3 class="md-h3">Do's and Don'ts</h3>
+<p>Lead with the indigo canvas and let the animated gradient carry atmosphere. Reserve green for the one highest-intent CTA and use Blurple for everything else action-related. Round generously — 40px+ on media and feature panels. Don't flatten the canvas to neutral grey or pure black, don't set headlines in a timid mid-weight, don't lean on drop shadows for depth, and don't introduce a fourth loud accent: Blurple, green and magenta are the full chord.</p>"""
+
+DESIGN_BODIES["mobbin"] = """<h3 class="md-h3">Overview</h3>
+<p>Mobbin is a reference library of real product interfaces, and its own interface is engineered to get out of the way. The system is strictly monochrome: near-black ink (<code>#141414</code>) on a pure white canvas (<code>#ffffff</code>), with structure carried by a ladder of barely-perceptible neutral tints rather than by shadows or colour. The thousands of app screenshots, icon tiles and brand logos the site exists to show are the only saturated elements on any page — the chrome frames them the way a gallery wall frames paintings.</p>
+<h3 class="md-h3">Key Characteristics</h3>
+<ul>
+<li>Gallery-white monochrome palette — ink on canvas, zero brand chroma outside the single electric blue (<code>#0066ff</code>) accent</li>
+<li>Stadium-pill interaction language: floating nav bar, every button, the segmented toggle and all badges sit at full pill radius</li>
+<li>Shadow-free elevation — hierarchy built from a neutral tint ladder (<code>#f3f3f3</code>, <code>#f0f0f0</code>, <code>#e0e0e0</code>) and 1px hairlines</li>
+<li>Saans at signature variable weights: 652 headings with tight 1.0-1.13 line-height, 456 body, 300 light subtitles, zero letter-spacing</li>
+<li>iOS-style squircle icon tiles (30% radius) recur across library counters and brand marquees</li>
+<li>Content supplies the colour: app screenshots, brand icons and grayscale curator portraits carry all visual richness</li>
+<li>A full-bleed near-black footer with 24px top corners closes every page in polarity inversion</li>
+</ul>
+<h3 class="md-h3">Do's and Don'ts</h3>
+<p>Keep the canvas white and let imported content supply all saturation. Use full pills for every interactive element — a rectangular button does not exist in this system. Build emphasis with the tint ladder instead of shadows, and reserve the blue accent for commercial signals only: one or two blue elements per page at most. Don't add drop shadows, don't apply letter-spacing or all-caps styling, and don't let full-colour portraits into the curator grids — they stay strictly black-and-white.</p>"""
+
+DESIGN_BODIES_KO = {}
+DESIGN_BODIES_KO["discord"] = """<h3 class="md-h3">개요</h3>
+<p>디스코드의 마케팅 디자인은 의도적으로 요란합니다. 페이지는 딥 인디고 캔버스(<code>#0a0d3a</code>) 위에 놓이며, 그 위에는 블러플(Blurple), 바이올렛, 비비드 마젠타로 구성된 애니메이션 메시 그라디언트가 흐릅니다. 대부분의 제품 사이트가 절제된 뉴트럴로 속삭일 때 디스코드는 무거운 대문자 ABC Ginto Nord로 소리치고, 장난스러운 3D 캐릭터 아트를 겹쳐 놓으며, 하나의 일렉트릭 그린 CTA가 서늘한 인디고 위에서 튀어나오게 합니다. 전체 시스템은 오락실 캐비닛처럼 읽힙니다. 에너지 넘치고, 채도 높고, 게임 네이티브 그 자체입니다.</p>
+<h3 class="md-h3">핵심 특징</h3>
+<ul>
+<li>애니메이션 블러플-투-마젠타 그라디언트 메시로 조명되는 딥 인디고 캔버스(<code>#0a0d3a</code>) — 평평하거나 뉴트럴한 배경은 절대 사용하지 않음</li>
+<li>블러플(<code>#5865f2</code>)이 CTA, 마퀴 밴드, 스탯 카드, 브랜드 마크를 담당하고 일렉트릭 그린(<code>#35ed7e</code>)은 최고 의도의 단 하나의 액션에만 사용</li>
+<li>비비드 마젠타(<code>#ec48bd</code>)가 그라디언트 피처 패널, 스텝 카드, 배지를 채우며 서늘한 인디고의 장난스러운 균형을 잡음</li>
+<li>ABC Ginto Nord 800(히어로 82px)의 무거운 대문자 디스플레이 타입이 16px / 400 본문 위에서 소리침</li>
+<li>부드럽고 장난감 같은 기하: 컨트롤 12-16px, 미디어와 피처 패널 40px, 시그니처 도형은 최대 120px</li>
+<li>페이지 리듬: 다크 인디고 히어로, 그라디언트와 다크 피처 카드, 블랙 쇼케이스 밴드, 블러플 마퀴/CTA 밴드, 거대 워드마크 푸터</li>
+</ul>
+<h3 class="md-h3">Do's and Don'ts</h3>
+<p>인디고 캔버스로 시작하고 애니메이션 그라디언트가 분위기를 담당하게 하세요. 그린은 최고 의도의 CTA 하나에만, 블러플은 그 외 모든 액션에 사용합니다. 미디어와 피처 패널은 40px 이상으로 넉넉하게 둥글리세요. 캔버스를 뉴트럴 그레이나 순수 블랙으로 평평하게 만들지 말고, 헤드라인을 소심한 중간 굵기로 두지 말며, 깊이를 위해 드롭 섀도에 의존하지 마세요. 네 번째로 큰 액센트 색을 도입하지 않는 것이 중요합니다 — 블러플, 그린, 마젠타가 완전한 코드입니다.</p>"""
+
+DESIGN_BODIES_KO["mobbin"] = """<h3 class="md-h3">개요</h3>
+<p>몹빈은 실제 제품 인터페이스의 레퍼런스 라이브러리이며, 자체 인터페이스는 그 앞을 가리지 않도록 설계되었습니다. 시스템은 철저히 모노크롬입니다. 근접 블랙 잉크(<code>#141414</code>)가 순백 캔버스(<code>#ffffff</code>) 위에 놓이고, 구조는 그림자나 색이 아니라 거의 느껴지지 않는 뉴트럴 틴트 사다리로 표현됩니다. 사이트가 보여주기 위해 존재하는 수천 개의 앱 스크린샷, 아이콘 타일, 브랜드 로고만이 유일하게 채도를 가진 요소입니다 — 크롬은 갤러리 벽이 그림을 프레임하듯 그들을 프레임합니다.</p>
+<h3 class="md-h3">핵심 특징</h3>
+<ul>
+<li>갤러리 화이트 모노크롬 팔레트 — 잉크 온 캔버스, 단 하나의 일렉트릭 블루(<code>#0066ff</code>) 액센트 외에는 브랜드 색상이 없음</li>
+<li>스타디움 필 인터랙션 언어: 플로팅 내비 바, 모든 버튼, 세그먼트 토글, 모든 배지가 풀 필 반경</li>
+<li>섀도우 프리 엘리베이션 — 뉴트럴 틴트 사다리(<code>#f3f3f3</code>, <code>#f0f0f0</code>, <code>#e0e0e0</code>)와 1px 헤어라인으로 위계 구성</li>
+<li>사인처 가변 굵기의 Saans: 1.0-1.13의 타이트한 행간의 652 헤드라인, 456 본문, 300 라이트 서브타이틀, 자간은 제로</li>
+<li>iOS 스타일 스퀘어클 아이콘 타일(30% 반경)이 라이브러리 카운터와 브랜드 마퀴에 반복 등장</li>
+<li>콘텐츠가 색을 공급: 앱 스크린샷, 브랜드 아이콘, 그레이스케일 큐레이터 초상이 모든 시각적 풍부함을 담당</li>
+<li>24px 상단 모서리를 가진 풀블리드 니어 블랙 푸터가 극성 반전으로 페이지를 마무리</li>
+</ul>
+<h3 class="md-h3">Do's and Don'ts</h3>
+<p>캔버스는 화이트로 유지하고 가져온 콘텐츠가 모든 채도를 공급하게 하세요. 모든 인터랙티브 요소에 풀 필을 사용합니다 — 이 시스템에는 직사각형 버튼이 존재하지 않습니다. 강조는 섀도우가 아닌 틴트 사다리로 만들고, 블루 액센트는 상업적 신호에만, 페이지당 최대 하나 둘만 사용하세요. 드롭 섀도우를 추가하지 말고, 자간이나 대문자 스타일을 적용하지 마세요. 컐러 인물 사진은 큐레이터 그리드에 넣지 않고 흑백으로 유지합니다.</p>"""
+
+DESIGN_BODIES_JA = {}
+DESIGN_BODIES_JA["discord"] = """<h3 class="md-h3">概要</h3>
+<p>Discord のマーケティングデザインは意図的に騒がしい。ページはディープ・インディゴのキャンバス(<code>#0a0d3a</code>)の上にあり、ブループル、バイオレット、鮮やかなマゼンタによるアニメーションのメッシュグラデーションが流れる。ほとんどのプロダクトサイトが抑制されたニュートラルで囁く中、Discord は重い全大文字の ABC Ginto Nord で叫び、遊び心のある 3D キャラクターアートを重ね、一つのエレクトリックグリーンの CTA を涼しいインディゴの上に際立たせる。全体はアーケード筐体のようだ — 充電し、彩度が高く、確かにゲーミング・ネイティブ。</p>
+<h3 class="md-h3">主要な特徴</h3>
+<ul>
+<li>ブループルからマゼンタへ動くアニメーショングラデーションメッシュに照らされたディープ・インディゴのキャンバス(<code>#0a0d3a</code>) — 平坦な背景やニュートラル背景は使わない</li>
+<li>ブループル(<code>#5865f2</code>)が CTA・マーキーバンド・統計カード・ブランドマークを担い、エレクトリックグリーン(<code>#35ed7e</code>)は最も意図の強い唯一のアクション専用</li>
+<li>ビビッドマゼンタ(<code>#ec48bd</code>)がグラデーションのフィーチャーパネル、ステップカード、バッジを満たす</li>
+<li>ABC Ginto Nord 800(ヒーロー 82px)の重い大文字ディスプレイ書体が 16px / 400 の本文の上で叫ぶ</li>
+<li>柔らかく玩具的なジオメトリ: コントロールは 12-16px、メディアとフィーチャーパネルは 40px、象徴的な形は最大 120px</li>
+<li>ページのリズム: ダークインディゴのヒーロー、グラデーションとダークのフィーチャーカード、ブラックのショーケースバンド、ブループルのマーキー / CTA バンド、巨大ワードマークのフッター</li>
+</ul>
+<h3 class="md-h3">Do's and Don'ts</h3>
+<p>インディゴのキャンバスから始め、動くグラデーションに空気感を担わせる。グリーンは最も意図の強い CTA 一つに、ブループルはそれ以外のアクション全般に使う。メディアとフィーチャーパネルは 40px 以上と大胆に丸める。キャンバスをニュートラルグレーまたは純黒で平坦にせず、見出しを控えめな中間の太さにせず、奥行きのためにドロップシャドウに頼らず、4 番目に大きなアクセントカラーを持ち込まないこと — ブループル、グリーン、マゼンタで完結する。</p>"""
+
+DESIGN_BODIES_JA["mobbin"] = """<h3 class="md-h3">概要</h3>
+<p>Mobbin は実際のプロダクト・インターフェースのリファレンスライブラリであり、その自社インターフェースは前を塞がないように設計されている。システムは厳格なモノクローム: ニアブラックのインク(<code>#141414</code>)が純白のキャンバス(<code>#ffffff</code>)の上にあり、構造は影や色ではなく、ほとんど感じられないニュートラルなティントの階段で示される。サイトが見せるために存在する数千のアプリスクリーンショット、アイコンタイル、ブランドロゴだけが、いかなるページでも唯一の彩度を持つ要素だ — クロムはギャラリーの壁が絵画を額装するようにそれらを額装する。</p>
+<h3 class="md-h3">主要な特徴</h3>
+<ul>
+<li>ギャラリー・ホワイトのモノクロームパレット — インク・オン・キャンバス、単一のエレクトリックブルー(<code>#0066ff</code>)アクセント以外にブランドカラーは存在しない</li>
+<li>スタジアムピルのインタラクション言語: フローティングナビ、すべてのボタン、セグメントトグル、すべてのバッジがフルピル半径</li>
+<li>シャドウフリーの階層 — ニュートラルなティントの階段(<code>#f3f3f3</code>, <code>#f0f0f0</code>, <code>#e0e0e0</code>)と 1px のヘアラインで構成</li>
+<li>セイチャーな可変ウェイトの Saans: 行間 1.0-1.13 の 652 見出し、456 本文、300 のライトサブタイトル、字間はゼロ</li>
+<li>iOS スタイルのスクォークルアイコンタイル(30% 半径)がライブラリカウンターやブランドマーキーに反復登場</li>
+<li>コンテンツが色を供給: アプリのスクリーンショット、ブランドアイコン、グレースケールのキュレーター肖像が視覚的な豊かさを担う</li>
+<li>24px の上部角を持つフルブリードのニアブラックフッターが極性反転でページを締める</li>
+</ul>
+<h3 class="md-h3">Do's and Don'ts</h3>
+<p>キャンバスはホワイトに保ち、取り込まれたコンテンツにすべての彩度を供給させる。すべてのインタラクティブ要素にフルピルを使う — このシステムに直角のボタンは存在しない。強調は影ではなくティントの階段で作り、ブルーアクセントは商用シグナル専用、ページあたり最大一つまたは二つだけに。ドロップシャドウを足さず、字間や全大文字の書体を適用せず、フルカラーの人物写真をキュレーターグリッドに入れない — それは常にモノクロで保たれる。</p>"""
 
 def make_palette_html(colors):
     parts = []
@@ -216,6 +377,55 @@ def make_preview(c):
   </div>
   <div style="background:{fg};padding:14px 20px;text-align:center;font-size:10px;color:#ffffff">&copy; HP &mdash; dark-navy slab</div>
 </div>"""
+    elif pid == "discord":
+        return f"""<div class="preview-platform" style="background:{bg};color:{fg};position:relative;overflow:hidden">
+  <div style="position:absolute;inset:0;background:radial-gradient(circle at 18% -10%, {pr} 0%, transparent 55%),radial-gradient(circle at 88% 30%, #ec48bd 0%, transparent 52%);opacity:0.6"></div>
+  <div style="position:relative">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #23272a">
+      <strong style="font-size:15px;letter-spacing:0.4px">Discord</strong>
+      <div style="display:flex;gap:12px;align-items:center;font-size:11px">
+        <span>Download</span>
+        <span style="background:{pr};border-radius:12px;padding:5px 14px;color:#ffffff;font-weight:600">Open Discord</span>
+      </div>
+    </div>
+    <div style="padding:24px 20px 16px;text-align:center">
+      <div style="font-size:26px;font-weight:800;line-height:1.05;text-transform:uppercase;font-family:'Arial Black',Arial,sans-serif">YOUR PLACE<br>TO TALK</div>
+      <div style="font-size:12px;color:#cfd2ff;margin:8px 0 14px">Voice, video and text conversations for communities.</div>
+      <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+        <span style="background:#35ed7e;color:#000000;border-radius:12px;padding:8px 16px;font-size:12px;font-weight:700">Download for Linux</span>
+        <span style="background:{pr};color:#ffffff;border-radius:12px;padding:8px 16px;font-size:12px;font-weight:600">Open in Browser</span>
+      </div>
+    </div>
+    <div style="margin:2px 16px 16px;background:linear-gradient(115deg,#ec48bd,{pr});border-radius:40px;padding:16px;text-align:center;font-size:12px;font-weight:800;letter-spacing:1px">PLAY &middot; CHAT &middot; HANG OUT</div>
+  </div>
+</div>"""
+    elif pid == "mobbin":
+        return f"""<div class="preview-platform" style="background:{bg};color:{fg}">
+  <div style="padding:14px 16px 0;display:flex;justify-content:center">
+    <div style="background:#f3f3f3;border-radius:9999px;padding:8px 14px;display:flex;align-items:center;justify-content:space-between;width:100%">
+      <strong style="font-size:14px">Mobbin</strong>
+      <div style="display:flex;gap:12px;align-items:center;font-size:11px;color:#707070">
+        <span>Pricing</span><span>Awards</span><span>Log in</span>
+        <span style="background:{pr};color:#ffffff;border-radius:9999px;padding:6px 14px;font-weight:600">Join for free</span>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;padding:24px 20px 10px">
+    <div style="font-size:26px;font-weight:650;line-height:1.05">Discover real-world<br>design inspiration.</div>
+    <div style="font-size:12px;font-weight:300;color:#707070;margin-top:8px">Real product interfaces, ready to reference.</div>
+  </div>
+  <div style="display:flex;gap:8px;justify-content:center;padding:4px 16px 14px;flex-wrap:wrap">
+    <span style="background:#f3f3f3;border:1px solid #e0e0e0;border-radius:9999px;padding:6px 16px;font-size:11px">iOS</span>
+    <span style="background:{pr};color:#ffffff;border-radius:9999px;padding:6px 16px;font-size:11px">Web</span>
+    <span style="background:#0066ff;color:#ffffff;border-radius:9999px;padding:6px 16px;font-size:11px">Popular</span>
+  </div>
+  <div style="margin:0 16px 14px;border:1px solid #f0f0f0;border-radius:24px;padding:14px;display:flex;gap:10px;align-items:center">
+    <div style="width:34px;height:34px;border-radius:30%;background:#f3f3f3;border:1px solid #e0e0e0;flex-shrink:0"></div>
+    <div style="flex:1"><div style="font-size:12px;font-weight:600">Screen library</div><div style="font-size:11px;color:#707070">1,150 apps &middot; 592,400 screens</div></div>
+    <span style="background:#f3f3f3;border-radius:9999px;padding:5px 14px;font-size:11px">Explore</span>
+  </div>
+  <div style="background:{pr};color:#adadad;border-radius:24px 24px 0 0;padding:14px 20px;font-size:10px;text-align:center">&copy; Mobbin &mdash; inverse footer</div>
+</div>"""
     elif pid == "dell-1996":
         return f"""<div class="preview-platform" style="background:{pr};color:#ffffff;border:6px solid #000000">
   <div style="background:#000000;color:#ffffff;padding:10px 16px;display:flex;justify-content:space-between;align-items:center">
@@ -272,6 +482,8 @@ def generate_file(c):
     rad = make_radius_html(c["radius"], c["primary"])
     prev = make_preview(c)
     body_en = DESIGN_BODIES.get(pid, "<p>Design system details</p>")
+    body_ko = DESIGN_BODIES_KO.get(pid, "")
+    body_ja = DESIGN_BODIES_JA.get(pid, "")
     total_colors = len(c["colors"]); total_typo = len(c["typography"]); total_comp = len(c["components"])
 
     html = f"""<!DOCTYPE html>
@@ -440,8 +652,8 @@ footer a:hover{{color:var(--text)}}
   <h2 data-lang="design_philosophy">Design Philosophy</h2>
   <div class="body-section" data-lang-body>
     <div data-lang-body-en>{body_en}</div>
-    <div data-lang-body-ko style="display:none"></div>
-    <div data-lang-body-ja style="display:none"></div>
+    <div data-lang-body-ko style="display:none">{body_ko}</div>
+    <div data-lang-body-ja style="display:none">{body_ja}</div>
   </div>
 </section>
 
