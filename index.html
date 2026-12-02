@@ -167,6 +167,40 @@ document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
 
+<section id="static-ed-extra" style="max-width:960px;margin:0 auto;padding:52px 20px 96px;font-family:'Inter','Noto Sans KR',system-ui,sans-serif;color:#eceff4;line-height:1.75;background:#0c0d10">
+  <h2 style="font-size:1.4rem;margin:0 0 12px">Everyone's Design은 어떻게 분석하나요?</h2>
+  <p style="color:#a9b0be;margin:0 0 14px">모든 브랜드 페이지는 공개된 웹사이트 화면을 직접 관찰하고 <b>색상, 타이포그래피, 컴포넌트, 디자인 철학</b> 네 가지 축으로 정리합니다.
+  색상은 실제 화면에서 추출한 HEX 값을 그대로 기록하고, 서체는 적용된 폰트 패밀리와 자간·행간 같은 수치를 함께 적습니다.</p>
+  <ol style="color:#a9b0be;margin:0 0 24px;padding-left:20px">
+    <li>해당 브랜드의 대표 화면을 캡처합니다.</li>
+    <li>배경·표면·강조색을 구분해 팔레트를 추출합니다.</li>
+    <li>제목·본문·버튼 서체와 크기·굵기·자간을 기록합니다.</li>
+    <li>버튼·카드·내비게이션 같은 핵심 컴포넌트의 구조를 정리합니다.</li>
+    <li>관찰한 패턴을 바탕으로 디자인 철학을 문장으로 요약합니다.</li>
+  </ol>
+
+  <h2 style="font-size:1.4rem;margin:34px 0 12px">이렇게 활용할 수 있습니다</h2>
+  <ul style="color:#a9b0be;margin:0 0 24px;padding-left:20px">
+    <li>우리 제품의 컬러 시스템을 잡을 때 기준 팔레트로 참고합니다.</li>
+    <li>타이포그래피 스케일(제목/본문/버튼)을 설계할 때 비율 예시로 활용합니다.</li>
+    <li>컴포넌트 라이브러리를 만들 때 버튼·카드·내비 구조의 사례를 비교합니다.</li>
+    <li>프레젠테이션과 문서에서 브랜드 사례를 근거로 인용합니다.</li>
+  </ul>
+
+  <h2 style="font-size:1.4rem;margin:34px 0 12px">자주 묻는 질문</h2>
+  <div style="background:#14161c;border:1px solid #232733;border-radius:12px;padding:16px;margin:0 0 12px"><b>Q. 분석 대상은 어떻게 선정하나요?</b><p style="color:#a9b0be;margin:8px 0 0">디자인 시스템이 명확히 드러나는 브랜드를 우선합니다. AI·개발자 도구, 핀테크, 커머스, 자동차, 미디어 등 카테고리별로 균형 있게 다룹니다.</p></div>
+  <div style="background:#14161c;border:1px solid #232733;border-radius:12px;padding:16px;margin:0 0 12px"><b>Q. 스크린샷 이미지를 사용해도 되나요?</b><p style="color:#a9b0be;margin:8px 0 0">색상 값과 서체 정보, 구조 설명은 학습과 참고 목적으로 자유롭게 활용할 수 있습니다. 원본 이미지를 그대로 재배포할 때는 각 브랜드의 이용 조건을 확인해 주세요.</p></div>
+  <div style="background:#14161c;border:1px solid #232733;border-radius:12px;padding:16px;margin:0 0 12px"><b>Q. 요청한 브랜드가 없어요.</b><p style="color:#a9b0be;margin:8px 0 0">문의 페이지로 요청해 주세요. 검토 후 분석 대열에 추가합니다.</p></div>
+  <div style="background:#14161c;border:1px solid #232733;border-radius:12px;padding:16px;margin:0 0 12px"><b>Q. 광고가 있나요?</b><p style="color:#a9b0be;margin:8px 0 0">Google AdSense 광고로 서버 비용을 충당하며, 본문 흐름을 방해하지 않는 위치에만 게재됩니다.</p></div>
+
+  <nav style="display:flex;gap:16px;flex-wrap:wrap;margin:34px 0 0;padding-top:16px;border-top:1px solid #232733;font-size:.9rem">
+    <a href="/about.html" style="color:#8fa6ff">소개</a>
+    <a href="/contact.html" style="color:#8fa6ff">문의</a>
+    <a href="/privacy.html" style="color:#8fa6ff">개인정보처리방침</a>
+    <a href="/research/brand-design-system-trends" style="color:#8fa6ff">브랜드 디자인 시스템 트렌드 리포트</a>
+    <a href="/research/logo-design-signature-analysis" style="color:#8fa6ff">로고 시그니처 분석</a>
+  </nav>
+</section>
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");
