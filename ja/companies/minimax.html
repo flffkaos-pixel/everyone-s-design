@@ -1,0 +1,787 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minimax デザインシステム - カラーパレット、フォント、コンポーネント | Everyone's Design</title>
+<meta name="description" content="Minimax のウェブサイトデザインシステムを分析しました。HEX カラー 28 個、タイポグラフィスタイル 15 個、コンポーネント 44 個、角丸半径の値を確認して CSS 変数としてそのまま取り込めます。">
+<meta name="keywords" content="Minimax, design system, UI design, design tokens, color palette, typography, brand design">
+<meta name="author" content="Everyone's Design">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a10b2e74042cf8d007b">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://www.google-analytics.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://ep1.adtrafficquality.google">
+<link rel="preconnect" href="https://ep2.adtrafficquality.google">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HR5F82LKBW');
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://everyonesdesign.pages.dev/ja/companies/minimax">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/companies/minimax">
+<link rel="alternate" hreflang="ko" href="https://everyonesdesign.pages.dev/ko/companies/minimax">
+<link rel="alternate" hreflang="ja" href="https://everyonesdesign.pages.dev/ja/companies/minimax">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/companies/minimax">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Minimax Design System &mdash; Everyone's Design">
+<meta property="og:description" content="MiniMax presents itself as a premium AI infrastructure brand through a striking duality — bold black-pill CTAs and stark white canvas for marketing, paired with vibrant gradient product cards (orange-">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/companies/minimax">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta name="twitter:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:site_name" content="Everyone's Design">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Minimax Design System &mdash; Everyone's Design">
+<meta name="twitter:description" content="MiniMax presents itself as a premium AI infrastructure brand through a striking duality — bold black-pill CTAs and stark white canvas for marketing, paired with vibrant gradient product cards (orange-">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Minimax Design System",
+ "keywords": "Minimax design system, Minimax colors, Minimax typography, Minimax brand",
+ "datePublished": "2026-05-19",
+ "dateModified": "2026-10-02",
+ "articleSection": "AI & LLM Platforms",
+ "author": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/"
+ },
+ "description": "MiniMax presents itself as a premium AI infrastructure brand through a striking duality — bold black-pill CTAs and stark white canvas for marketing, paired",
+ "url": "https://everyonesdesign.pages.dev/companies/minimax",
+ "image": "https://everyonesdesign.pages.dev/og-image.png",
+ "inLanguage": "en",
+ "about": {
+  "@type": "Thing",
+  "name": "Minimax Design System"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://everyonesdesign.pages.dev/icon.png"
+  },
+  "sameAs": [
+   "https://github.com/flffkaos-pixel"
+  ]
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://everyonesdesign.pages.dev/companies/minimax"
+ }
+}</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{"@type":"ListItem","position":1,"name":"Everyone's Design","item":"https://everyonesdesign.pages.dev/"},
+{"@type":"ListItem","position":2,"name":"Minimax","item":"https://everyonesdesign.pages.dev/companies/minimax"}
+]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "speakable": {"@type": "SpeakableSpecification", "xpath": ["/html/body//header//h1", "/html/body//header//p[@class='desc-text']", "/html/body//section[1]//h2"]}, "name": "Minimax Design System", "inLanguage": ["en", "ko", "ja"]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#86868b;--lang-bar-bg:rgba(10,10,10,0.95);--lang-bar-border:#222;--btn-border:#333;--btn-color:#9d9d9d;--btn-active-bg:#ffffff;--btn-active-color:#000000;--footer-border:#222;--h2-border:#222;--body-section-bg:#141414}
+body.light{--bg:#ffffff;--text:#1d1d1f;--card:#f5f5f7;--card-border:#e5e5e5;--muted:#999;--soft:#6e6e73;--lang-bar-bg:rgba(255,255,255,0.95);--lang-bar-border:#e5e5e5;--btn-border:#d2d2d7;--btn-color:#86868b;--btn-active-bg:#0071e3;--btn-active-color:#ffffff;--footer-border:#e5e5e5;--h2-border:#e5e5e5;--body-section-bg:#f5f5f7}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s}
+.lang-bar{position:sticky;top:0;z-index:100;background:var(--lang-bar-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--lang-bar-border);padding:0 24px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.lang-bar .lang-left a{color:var(--soft);text-decoration:none;font-size:13px;transition:color .15s}
+.lang-bar .lang-left a:hover{color:var(--text)}
+.lang-bar .lang-right{display:flex;align-items:center;gap:8px}
+.lang-selector{display:flex;gap:4px}
+.lang-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.lang-btn.active{background:var(--btn-active-bg);color:var(--btn-active-color);border-color:var(--btn-active-bg)}
+.lang-btn:hover:not(.active){color:var(--text);border-color:var(--soft)}
+.theme-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.theme-btn:hover{color:var(--text);border-color:var(--soft)}
+.breadcrumb{max-width:1200px;margin:0 auto;padding:16px 24px 0;font-size:12px;color:var(--muted)}
+.breadcrumb a{color:var(--soft);text-decoration:none}
+.breadcrumb a:hover{color:var(--text)}
+.hero{max-width:1200px;margin:0 auto;padding:32px 24px 20px}
+.hero h1{font-size:28px;font-weight:700;letter-spacing:-0.5px}
+.hero .desc-text{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.6;max-width:800px}
+.section{max-width:1200px;margin:0 auto;padding:0 24px 32px}
+.section h2{font-size:16px;font-weight:600;margin-bottom:12px;padding-bottom:5px;border-bottom:1px solid var(--h2-border)}
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}
+.swatch-card{border-radius:8px;padding:14px;min-height:64px;display:flex;align-items:flex-end;cursor:default}
+.swatch-card:hover{transform:scale(1.03);transition:transform .15s}
+.swatch-label{display:flex;flex-direction:column;gap:1px;font-size:12px}
+.swatch-label strong{font-size:12px;font-weight:600}
+.types-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.type-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.type-sample{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:8px;color:var(--text)}
+.type-meta{font-size:12px;color:var(--muted)}
+.type-meta strong{display:block;font-size:12px;color:var(--soft)}
+.comps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.comp-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.comp-preview{text-align:center;margin-bottom:8px;font-size:12px;font-weight:500}
+.comp-meta{font-size:12px;color:var(--muted)}
+.comp-meta strong{display:block;font-size:12px;color:var(--soft)}
+.radius-grid{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.radius-item{display:flex;flex-direction:column;align-items:center;gap:4px}
+.radius-sample{flex-shrink:0;border:2px solid var(--card-border)}
+.radius-label{font-size:12px;color:var(--muted)}
+.body-section{background:var(--body-section-bg);border-radius:12px;padding:24px;max-height:400px;overflow-y:auto;border:1px solid var(--card-border)}
+.body-section::-webkit-scrollbar{width:6px}
+.body-section::-webkit-scrollbar-thumb{background:var(--card-border);border-radius:3px}
+.body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
+.body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
+.body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section ul{margin:4px 0;padding-left:16px}
+.body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
+.body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
+.body-section strong{color:var(--text)}
+.empty-state{color:var(--muted);font-size:13px;padding:6px 0}
+.preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+footer a:hover{color:var(--text)}
+
+.body-section a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
+</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<style>
+.seo-faq,.seo-related{--sf-bg:rgba(127,127,127,.07);--sf-bd:rgba(127,127,127,.28)}
+.seo-qa{margin:0 0 12px;padding:14px 16px;background:var(--sf-bg);border:1px solid var(--sf-bd);border-radius:12px}
+.seo-qa h3{font-size:15px;margin:0 0 6px;font-weight:600}
+.seo-qa p{margin:0;font-size:14.5px;line-height:1.65;opacity:.85}
+.seo-related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+.seo-related-card{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--sf-bd);border-radius:12px;background:var(--sf-bg);color:inherit;text-decoration:none;font-size:14px;font-weight:600;transition:border-color .15s,transform .15s}
+.seo-related-card:hover{border-color:#5865f2;transform:translateY(-2px)}
+.seo-related-dots{display:flex;gap:3px;flex:0 0 auto}
+.seo-related-dots i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(127,127,127,.35)}
+</style>
+<style>.lang-btn{text-decoration:none;display:inline-block;line-height:1.5}</style>
+</head>
+<body>
+
+<nav class="lang-bar" aria-label="Language selector">
+  <div class="lang-left"><a href="/ja/" data-lang="back">← すべてのデザインに戻る</a></div>
+  <div class="lang-right">
+    <div class="lang-selector">
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/minimax" hreflang="ko">한국어</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/minimax" hreflang="en">English</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/minimax" hreflang="ja">日本語</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/ja/">Everyone's Design</a> <span>/</span> <span>Minimax</span>
+</nav>
+<main>
+<header class="hero">
+  <h1>Minimax</h1>
+  <div class="desc-wrap">
+    <p class="desc-text" data-lang-content data-en="MiniMax presents itself as a premium AI infrastructure brand through a striking duality — bold black-pill CTAs and stark white canvas for marketing, paired with vibrant gradient product cards (orange-red, magenta-pink, purple, blue) that turn each model release into a distinctive visual identity. The system uses DM Sans across all surfaces, employs an oversized 80px hero display, anchors major act" data-ko="MiniMax는 각 모델 출시를 독특한 시각적 아이덴티티로 바꾸는 생생한 그라데이션 제품 카드(주황색-빨간색, 자홍색-분홍색, 보라색, 파란색)와 결합된 마케팅용 대담한 검은 알약 CTA와 순백색 캔버스라는 놀라운 이중성을 통해 프리미엄 AI 인프라 브랜드로 자리매김하고 있습니다. 시스템은 모든 표면에서 DM Sans를 사용하고, 대형 80px 히어로 디스플레이를 사용하고, 검은색에 가까운 알약에 주요 작업을 고정하고, 사이드바 탐색, 산문 본문 및 목차가 포함된 3열 문서 그리드를 통해 콘텐츠 밀도를 계층화합니다. 적용 범위는 마케팅 홈페이지, 모델 쇼케이스 페이지, 개발자 문서 및 플랫폼 가격 책정 표면에 걸쳐 있습니다." data-ja="MiniMax は、印象的な二面性によってプレミアム AI インフラストラクチャ ブランドとしての地位を確立しています。大胆な黒の CTA とマーケティング用の真っ白なキャンバスに、各モデルのリリースを独特のビジュアル アイデンティティに変える鮮やかなグラデーションの製品カード (オレンジ - 赤、マゼンタ - ピンク、紫、青) と組み合わせています。このシステムは、すべての表面にわたって DM Sans を使用し、特大の 80 ピクセルのヒーロー ディスプレイを採用し、主要なアクションを濃い黒に近い錠剤でアンカーし、サイドバー ナビゲーション、散文本文、目次を備えた 3 列のドキュメント グリッドを介してコンテンツの密度を階層化します。対象範囲は、マーケティング ホームページ、モデル ショーケース ページ、開発者ドキュメント、プラットフォームの価格設定面に及びます。">MiniMax は、印象的な二面性によってプレミアム AI インフラストラクチャ ブランドとしての地位を確立しています。大胆な黒の CTA とマーケティング用の真っ白なキャンバスに、各モデルのリリースを独特のビジュアル アイデンティティに変える鮮やかなグラデーションの製品カード (オレンジ - 赤、マゼンタ - ピンク、紫、青) と組み合わせています。このシステムは、すべての表面にわたって DM Sans を使用し、特大の 80 ピクセルのヒーロー ディスプレイを採用し、主要なアクションを濃い黒に近い錠剤でアンカーし、サイドバー ナビゲーション、散文本文、目次を備えた 3 列のドキュメント グリッドを介してコンテンツの密度を階層化します。対象範囲は、マーケティング ホームページ、モデル ショーケース ページ、開発者ドキュメント、プラットフォームの価格設定面に及びます。</p>
+  </div>
+</header>
+
+<section class="section">
+  <h2 data-lang="homepage_example">ホームページ事例</h2>
+  <a href="https://minimax.io" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:14px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s" onmouseover="this.style.transform='scale(1.01)';this.style.boxShadow='0 4px 24px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='none'"><div class="preview-wrap">
+    
+<div class="preview-saas" style="background:#ffffff;color:#0a0a0a">
+  <div class="pu-header" style="display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #e5e7eb">
+    <strong style="font-size:15px;color:#0a0a0a">Minimax</strong>
+    <div style="display:flex;gap:14px;font-size:12px;color:#3f3f3f">
+      <span data-lang="features">機能</span>
+      <span>About</span>
+      <span style="background:#0a0a0a;color:#ffffff;padding:4px 12px;border-radius:9999px;font-size:12px;font-weight:600" data-lang="sign_up">無料登録</span>
+    </div>
+  </div>
+  <div style="padding:32px 20px;text-align:center">
+    <h3 style="font-size:24px;font-weight:700;color:#0a0a0a;margin-bottom:6px" data-lang="hero_title">Welcome to Minimax</h3>
+    <p style="font-size:12px;color:#3f3f3f;max-width:280px;margin:0 auto 18px" data-lang="hero_desc">A modern, elegant design system built for the digital age.</p>
+    <div style="display:flex;gap:8px;justify-content:center">
+      <span style="display:inline-block;background:#0a0a0a;color:#ffffff;padding:8px 20px;border-radius:9999px;font-size:12px;font-weight:600" data-lang="get_started">始める</span>
+      <span style="display:inline-block;border:1.5px solid #e5e7eb;color:#0a0a0a;padding:8px 20px;border-radius:9999px;font-size:12px" data-lang="learn_more">詳しくみる</span>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #e5e7eb">
+    <div style="padding:16px 10px;text-align:center;"><div style="font-size:12px;font-weight:600;color:#0a0a0a;margin-bottom:2px" data-lang="f1_title">Pixel Perfect</div><div style="font-size:12px;color:#3f3f3f;line-height:1.4" data-lang="f1_desc">Every element is carefully crafted for consistency across all platforms.</div></div><div style="padding:16px 10px;text-align:center;border-left:1px solid #e5e7eb"><div style="font-size:12px;font-weight:600;color:#0a0a0a;margin-bottom:2px" data-lang="f2_title">Design Tokens</div><div style="font-size:12px;color:#3f3f3f;line-height:1.4" data-lang="f2_desc">A comprehensive token system that makes scaling effortless.</div></div><div style="padding:16px 10px;text-align:center;border-left:1px solid #e5e7eb"><div style="font-size:12px;font-weight:600;color:#0a0a0a;margin-bottom:2px" data-lang="f3_title">Built for Teams</div><div style="font-size:12px;color:#3f3f3f;line-height:1.4" data-lang="f3_desc">Collaborate seamlessly using a shared design language.</div></div>
+  </div>
+  <div style="border-top:1px solid #e5e7eb;padding:10px 20px;text-align:center;font-size:12px;color:#3f3f3f">&copy; 2026 Minimax</div>
+</div>
+  </div>
+</a></section>
+
+<section class="section">
+  <h2 data-lang="color_palette">カラーパレット</h2>
+  <div class="palette-grid"><div class="swatch-card" style="background:#0a0a0a"><div class="swatch-label" style="color:#ffffff"><strong>primary</strong><span>#0a0a0a</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>on-primary</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#181e25"><div class="swatch-label" style="color:#ffffff"><strong>primary-soft</strong><span>#181e25</span></div></div><div class="swatch-card" style="background:#ff5530"><div class="swatch-label" style="color:#000000"><strong>brand-coral</strong><span>#ff5530</span></div></div><div class="swatch-card" style="background:#ea5ec1"><div class="swatch-label" style="color:#000000"><strong>brand-magenta</strong><span>#ea5ec1</span></div></div><div class="swatch-card" style="background:#1456f0"><div class="swatch-label" style="color:#ffffff"><strong>brand-blue</strong><span>#1456f0</span></div></div><div class="swatch-card" style="background:#3b82f6"><div class="swatch-label" style="color:#000000"><strong>brand-blue-mid</strong><span>#3b82f6</span></div></div><div class="swatch-card" style="background:#1d4ed8"><div class="swatch-label" style="color:#ffffff"><strong>brand-blue-deep</strong><span>#1d4ed8</span></div></div><div class="swatch-card" style="background:#17437d"><div class="swatch-label" style="color:#ffffff"><strong>brand-blue-700</strong><span>#17437d</span></div></div><div class="swatch-card" style="background:#3daeff"><div class="swatch-label" style="color:#000000"><strong>brand-cyan</strong><span>#3daeff</span></div></div><div class="swatch-card" style="background:#bfdbfe"><div class="swatch-label" style="color:#000000"><strong>brand-blue-200</strong><span>#bfdbfe</span></div></div><div class="swatch-card" style="background:#a855f7"><div class="swatch-label" style="color:#000000"><strong>brand-purple</strong><span>#a855f7</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>canvas</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#f7f8fa"><div class="swatch-label" style="color:#000000"><strong>surface</strong><span>#f7f8fa</span></div></div><div class="swatch-card" style="background:#f2f3f5"><div class="swatch-label" style="color:#000000"><strong>surface-soft</strong><span>#f2f3f5</span></div></div><div class="swatch-card" style="background:#e5e7eb"><div class="swatch-label" style="color:#000000"><strong>hairline</strong><span>#e5e7eb</span></div></div><div class="swatch-card" style="background:#eaecf0"><div class="swatch-label" style="color:#000000"><strong>hairline-soft</strong><span>#eaecf0</span></div></div><div class="swatch-card" style="background:#0a0a0a"><div class="swatch-label" style="color:#ffffff"><strong>ink</strong><span>#0a0a0a</span></div></div><div class="swatch-card" style="background:#000000"><div class="swatch-label" style="color:#ffffff"><strong>ink-strong</strong><span>#000000</span></div></div><div class="swatch-card" style="background:#222222"><div class="swatch-label" style="color:#ffffff"><strong>charcoal</strong><span>#222222</span></div></div><div class="swatch-card" style="background:#45515e"><div class="swatch-label" style="color:#ffffff"><strong>slate</strong><span>#45515e</span></div></div><div class="swatch-card" style="background:#5f5f5f"><div class="swatch-label" style="color:#ffffff"><strong>steel</strong><span>#5f5f5f</span></div></div><div class="swatch-card" style="background:#8e8e93"><div class="swatch-label" style="color:#000000"><strong>stone</strong><span>#8e8e93</span></div></div><div class="swatch-card" style="background:#a8aab2"><div class="swatch-label" style="color:#000000"><strong>muted</strong><span>#a8aab2</span></div></div><div class="swatch-card" style="background:#e8ffea"><div class="swatch-label" style="color:#000000"><strong>success-bg</strong><span>#e8ffea</span></div></div><div class="swatch-card" style="background:#1ba673"><div class="swatch-label" style="color:#000000"><strong>success-text</strong><span>#1ba673</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>on-dark</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#0a0a0a"><div class="swatch-label" style="color:#ffffff"><strong>footer-bg</strong><span>#0a0a0a</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="typography">タイポグラフィ</h2>
+  <div class="types-grid"><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:80px;font-weight:600;line-height:1.1;letter-spacing:-2px">Minimax</div><div class="type-meta"><strong>hero-display</strong><span>80px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:56px;font-weight:600;line-height:1.1;letter-spacing:-1.5px">Minimax</div><div class="type-meta"><strong>display-lg</strong><span>56px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:40px;font-weight:600;line-height:1.2;letter-spacing:-1px">Minimax</div><div class="type-meta"><strong>heading-lg</strong><span>40px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:32px;font-weight:600;line-height:1.25;letter-spacing:-0.5px">Minimax</div><div class="type-meta"><strong>heading-md</strong><span>32px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:24px;font-weight:600;line-height:1.3;letter-spacing:0">Minimax</div><div class="type-meta"><strong>heading-sm</strong><span>24px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:20px;font-weight:600;line-height:1.4;letter-spacing:0">Minimax</div><div class="type-meta"><strong>card-title</strong><span>20px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:18px;font-weight:500;line-height:1.5;letter-spacing:0">Minimax</div><div class="type-meta"><strong>subtitle</strong><span>18px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0">Minimax</div><div class="type-meta"><strong>body-md</strong><span>16px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:16px;font-weight:700;line-height:1.5;letter-spacing:0">Minimax</div><div class="type-meta"><strong>body-md-bold</strong><span>16px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:14px;font-weight:400;line-height:1.5;letter-spacing:0">Minimax</div><div class="type-meta"><strong>body-sm</strong><span>14px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:14px;font-weight:500;line-height:1.5;letter-spacing:0">Minimax</div><div class="type-meta"><strong>body-sm-medium</strong><span>14px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:13px;font-weight:400;line-height:1.7;letter-spacing:0">Minimax</div><div class="type-meta"><strong>caption</strong><span>13px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:13px;font-weight:600;line-height:1.5;letter-spacing:0">Minimax</div><div class="type-meta"><strong>caption-bold</strong><span>13px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:12px;font-weight:400;line-height:1.5;letter-spacing:0">Minimax</div><div class="type-meta"><strong>micro</strong><span>12px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:DM Sans;font-size:14px;font-weight:600;line-height:1.4;letter-spacing:0">Minimax</div><div class="type-meta"><strong>button-md</strong><span>14px &middot; weight 600</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="components">コンポーネント</h2>
+  <div class="comps-grid"><div class="comp-card"><div class="comp-preview" style="background:#0a0a0a;color:#ffffff;border-radius:9999px;padding:11px 24px">button-primary</div><div class="comp-meta"><strong>button-primary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#222222;color:#ffffff;border-radius:8px;padding:12px 20px">button-primary-pressed</div><div class="comp-meta"><strong>button-primary-pressed</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#e5e7eb;color:#000000;border-radius:8px;padding:12px 20px">button-primary-disabled</div><div class="comp-meta"><strong>button-primary-disabled</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:9999px;padding:11px 24px">button-secondary</div><div class="comp-meta"><strong>button-secondary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:11px 24px">button-tertiary</div><div class="comp-meta"><strong>button-tertiary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:8px;padding:8px 0">button-link</div><div class="comp-meta"><strong>button-link</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:12px 20px">button-icon-circular</div><div class="comp-meta"><strong>button-icon-circular</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ff5530;color:#000000;border-radius:32px;padding:{spacing.xxl}">product-card-coral</div><div class="comp-meta"><strong>product-card-coral</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ea5ec1;color:#000000;border-radius:32px;padding:{spacing.xxl}">product-card-magenta</div><div class="comp-meta"><strong>product-card-magenta</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#1456f0;color:#ffffff;border-radius:32px;padding:{spacing.xxl}">product-card-blue</div><div class="comp-meta"><strong>product-card-blue</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#a855f7;color:#000000;border-radius:32px;padding:{spacing.xxl}">product-card-purple</div><div class="comp-meta"><strong>product-card-purple</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#0a0a0a;color:#ffffff;border-radius:32px;padding:{spacing.xxl}">product-card-photo</div><div class="comp-meta"><strong>product-card-photo</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:16px;padding:{spacing.xl}">card-base</div><div class="comp-meta"><strong>card-base</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f7f8fa;color:#000000;border-radius:16px;padding:{spacing.xxl}">card-feature</div><div class="comp-meta"><strong>card-feature</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:12px;padding:{spacing.lg}">card-recommendation</div><div class="comp-meta"><strong>card-recommendation</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ff5530;color:#000000;border-radius:32px;padding:{spacing.section}">promo-cta-card</div><div class="comp-meta"><strong>promo-cta-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.sm} {spacing.md}">text-input</div><div class="comp-meta"><strong>text-input</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:12px 20px">text-input-focused</div><div class="comp-meta"><strong>text-input-focused</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:12px 20px">text-input-error</div><div class="comp-meta"><strong>text-input-error</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f7f8fa;color:#000000;border-radius:8px;padding:{spacing.xs} {spacing.md}">search-pill</div><div class="comp-meta"><strong>search-pill</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:0;padding:{spacing.md} {spacing.lg}">segmented-tab</div><div class="comp-meta"><strong>segmented-tab</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:8px;padding:12px 20px">segmented-tab-active</div><div class="comp-meta"><strong>segmented-tab-active</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:{spacing.xs} {spacing.md}">pill-tab</div><div class="comp-meta"><strong>pill-tab</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#0a0a0a;color:#ffffff;border-radius:9999px;padding:12px 20px">pill-tab-active</div><div class="comp-meta"><strong>pill-tab-active</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#e8ffea;color:#000000;border-radius:9999px;padding:4px 10px">badge-success</div><div class="comp-meta"><strong>badge-success</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ff5530;color:#000000;border-radius:9999px;padding:4px 10px">badge-new</div><div class="comp-meta"><strong>badge-new</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#bfdbfe;color:#000000;border-radius:9999px;padding:4px 10px">badge-beta</div><div class="comp-meta"><strong>badge-beta</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#bfdbfe;color:#000000;border-radius:6px;padding:2px 6px">badge-code</div><div class="comp-meta"><strong>badge-code</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#0a0a0a;color:#ffffff;border-radius:8px;padding:{spacing.sm} {spacing.lg}">promo-banner</div><div class="comp-meta"><strong>promo-banner</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:12px 20px">data-table</div><div class="comp-meta"><strong>data-table</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f7f8fa;color:#000000;border-radius:8px;padding:{spacing.sm} {spacing.md}">data-table-header</div><div class="comp-meta"><strong>data-table-header</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.md}">data-table-row</div><div class="comp-meta"><strong>data-table-row</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:6px;padding:{spacing.xs} {spacing.md}">sidebar-nav-item</div><div class="comp-meta"><strong>sidebar-nav-item</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f7f8fa;color:#000000;border-radius:8px;padding:12px 20px">sidebar-nav-item-active</div><div class="comp-meta"><strong>sidebar-nav-item-active</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:8px;padding:{spacing.xs} 0">doc-toc-item</div><div class="comp-meta"><strong>doc-toc-item</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:24px;padding:{spacing.xl}">ai-product-tile</div><div class="comp-meta"><strong>ai-product-tile</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#0a0a0a;color:#ffffff;border-radius:8px;padding:{spacing.section} {spacing.xxl}">footer-region</div><div class="comp-meta"><strong>footer-region</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:8px;padding:{spacing.xxs} 0">footer-link</div><div class="comp-meta"><strong>footer-link</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:12px;padding:{spacing.hero}">hero-band-marketing</div><div class="comp-meta"><strong>hero-band-marketing</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:32px;padding:{spacing.xxl}">product-matrix-grid</div><div class="comp-meta"><strong>product-matrix-grid</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:24px;padding:{spacing.xl}">ai-product-matrix</div><div class="comp-meta"><strong>ai-product-matrix</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.xxl}">docs-prose-block</div><div class="comp-meta"><strong>docs-prose-block</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:12px 20px">models-comparison-table</div><div class="comp-meta"><strong>models-comparison-table</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.xl}">testimonial-stat-row</div><div class="comp-meta"><strong>testimonial-stat-row</strong></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="border_radius">ボーダー半径</h2>
+  <div class="radius-grid"><div class="radius-item"><div class="radius-sample" style="border-radius:4px;width:48px;height:48px;background:#0a0a0a"></div><span class="radius-label">xs (4px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:6px;width:48px;height:48px;background:#0a0a0a"></div><span class="radius-label">sm (6px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:8px;width:48px;height:48px;background:#0a0a0a"></div><span class="radius-label">md (8px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:12px;width:48px;height:48px;background:#0a0a0a"></div><span class="radius-label">lg (12px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:16px;width:48px;height:48px;background:#0a0a0a"></div><span class="radius-label">xl (16px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:20px;width:48px;height:48px;background:#0a0a0a"></div><span class="radius-label">xxl (20px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:24px;width:48px;height:48px;background:#0a0a0a"></div><span class="radius-label">xxxl (24px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:32px;width:48px;height:48px;background:#0a0a0a"></div><span class="radius-label">hero (32px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:9999px;width:48px;height:48px;background:#0a0a0a"></div><span class="radius-label">full (9999px)</span></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_philosophy">デザイン哲学</h2>
+  <div class="body-section" data-lang-body>
+    
+    
+    <div data-lang-body-ja><h3 class="md-h3">概要</h3>
+<p>MiniMax は、洗練された二重のアイデンティティを持つ中国の AI インフラストラクチャ ブランドとしての地位を確立しています。マーケティング面とプラットフォームのページは、真っ白なキャンバスに濃い黒のタイポグラフィーを強調して配置されています。ブランドの声は自信に満ち、技術的で、ほとんど編集的です。ただし、各モデルのリリースには、独自の鮮やかなグラデーション ID カードが付いています。M2.7 は火山のようなコーラルレッド、Music 2.6 はマゼンタピンク、Hailuo はディープブルー、Speech 2.8 は飽和したオレンジパープルです。これらの鮮やかなタイルを組み合わせると、ホームページにレイアウトされたアルバムのカバーのように見えます。それぞれが独自の製品の個性を宣言しています。</p>
+<p>DM Sans は、特大の 80 ピクセルのヒーロー ディスプレイから 12 ピクセルのマイクロ ラベルまで、あらゆるサーフェスを固定します。幾何学的でやや人間味のある顔の特徴は、密度の高いドキュメントの表面 (14 ピクセルのボディ タイプで長文の散文の行高が 1.5 行になる) と、インパクトのあるマーケティング ディスプレイ (-2 ピクセルの文字間隔で 80 ピクセルの見出しが狭まる) の両方に適しています。ボタンは一般的に錠剤の形 (`rounded-full`) で、黒の錠剤のプライマリ (主要な CTA) と輪郭の錠剤のセカンダリというシャープな 2 層システムを備えています。カードは、鮮やかなグラデーションの製品ショーケース (32 ピクセルのコーナー ソフト化) と静かな白いドキュメント カード (16 ピクセルのコーナー ソフト化) の 2 つの異なるファミリーに分かれています。</p>
+<p>_**主な特徴:**</p>
+<ul>
+<li>鮮明なモノクロ パレット — 黒 ({colors.primary}) と白 ({colors.canvas}) — 飽和したブランド カラーのグラデーション カードによってこじ開けられます</li>
+<li>独特の製品カラーエンコーディング: 各モデルラインには、独自の鮮やかなブランドカラーがあります (コーラル M2.7、マゼンタ Music 2.6、ブルー Hailuo、オレンジ Speech 2.8)</li>
+<li>システム全体で DM Sans を使用します。フォールバックとしてのインテル</li>
+<li>錠剤型のボタン ({rounded.full}) と錠剤型のタブがいたるところにあります。長方形フォームはデータ テーブルと密なドキュメント内のみ</li>
+<li>ヒーローのタイポグラフィでは、インパクトを与えるために 1.10 のタイトな行高と -2 ピクセルの文字間隔を使用しています</li>
+<li>ドキュメント画面では 3 列レイアウトを使用します: 左側のサイドバー ナビゲーション、中央の本文、右側の目次</li>
+<li>時間制限付きのブランド モーメントを表示する、ナビゲーション上の黒いプロモーション バナー ({colors.primary})</li>
+</ul>
+<h3 class="md-h3">色</h3>
+<p>> ソース ページ: minimax.io/ (ホームページ)、/models/text/m27 (製品ショーケース)、platform.minimax.io/docs/guides/models-intro (ドキュメント)、/subscribe/token-plan (価格設定)。トークンの適用範囲は 4 ページすべてで同一でした。</p>
+<h4 class="md-h4">ブランドとアクセント</h4>
+<ul>
+<li>**ブランドコーラル** ({colors.brand-coral}): 特徴的なインパクトのあるアクセント。 M2.7 製品カード、「トークン プラン」ヒーロー バンド、プロモーション CTA ストリップ、および「NEW」バッジで使用されます。 ブランドの最も注目を集めるエネルギーを伝えます。</li>
+<li>**ブランド マゼンタ** ({colors.brand-magenta}): 二次製品カード ID (音楽 2.6)。音楽/オーディオ製品のエンコードに使用されます。</li>
+<li>**Brand Blue** ({colors.brand-blue}): Hailuo ビデオ製品アイデンティティ。システム全体にメインのブルーのアクセント。</li>
+<li>**Brand Blue Deep** ({colors.brand-blue-deep}): フォーム コントロールのアクティブ化、リンクの強調。</li>
+<li>**ブランド ブルー 700** ({colors.brand-blue-700}): ドキュメント タグと参照テキストの色。</li>
+<li>**ブランド シアン** ({colors.brand-cyan}): 製品のグラデーションと装飾ウォッシュ用の大気青。</li>
+<li>**ブランド ブルー 200** ({colors.brand-blue-200}): コード バッジ、情報タグの背景。</li>
+<li>**ブランド パープル** ({colors.brand-purple}): Speech 2.8 およびマイナーなパープル製品アイデンティティ。マゼンタ カードのグラデーション メイト。</li>
+</ul>
+<h4 class="md-h4">表面</h4>
+<ul>
+<li>**キャンバス ホワイト** ({colors.canvas}): 主要なページの背景とカードの表面。</li>
+<li>**表面** ({colors.surface}): 微妙なセクションの背景、検索ピルレスト、サイドバーナビゲーションのアクティブ状態。</li>
+<li>**Surface Soft** ({colors.surface-soft}): より静かなセクション分割。</li>
+<li>**ヘアライン** ({colors.hairline}): 1 ピクセルの入力境界線と主分割線。</li>
+<li>**ヘアライン ソフト** ({colors.hairline-soft}): より静かな表行分割線と 2 番目のセクション区切り。</li>
+</ul>
+<h4 class="md-h4">テキスト</h4>
+<ul>
+<li>**インク** ({colors.ink}): 主要な見出しと CTA テキスト — ブランドのほぼ黒のアンカー。</li>
+<li>**インクが強い** ({colors.ink-strong}): コントラストを最大限に高めるためにプロモーション バナーやヒーロー ディスプレイに使用される純粋な黒。</li>
+<li>**チャコール** ({colors.charcoal}): 明るい表面上の本文テキスト。</li>
+<li>**スレート** ({colors.slate}): 二次テキスト、メタデータ。</li>
+<li>**スチール** ({colors.steel}): 三次テキスト、表ヘッダー、サイドバーの非アクティブな項目。</li>
+<li>**ストーン** ({colors.stone}): ミュートされたキャプションとタブの非アクティブなラベル。</li>
+<li>**ミュート** ({colors.muted}): フッター リンク テキストと強調解除されたラベル。</li>
+</ul>
+<h4 class="md-h4">セマンティック</h4>
+<ul>
+<li>**成功の背景** ({colors.success-bg}): 成功バッジと確認用の淡い緑色のウォッシュ。</li>
+<li>**成功テキスト** ({colors.success-text}): 成功バッジ ラベル用の深緑色のインク。</li>
+<li>エラー トーンは、入力境界エラー状態で使用される `` 赤から派生します (トップレベル システム トークンとして抽出されません)。</li>
+</ul>
+<h3 class="md-h3">タイポグラフィ</h3>
+<h4 class="md-h4">フォント ファミリー</h4>
+<p>**DM Sans** (プライマリ): 幾何学的変数サンセリフ。あらゆる表面、あらゆる役割にわたって使用されます。フォールバック: Inter、Helvetica Neue、Helvetica、Arial。</p>
+<p>DM Sans は、その二重の流暢さによって選ばれました。80 ピクセルのヒーロー ディスプレイ (-2 ピクセルの文字間隔が雑誌グレードの狭さを生み出す) から 12 ピクセルのマイクロ ラベル (わずかに人間味のあるカウンターが読みやすさを維持する) まで、きれいにスケールアップされます。 ブランドの展開では文字盤にイタリック体はありません。代わりに重量 (500/600/700) が強調されています。</p>
+<h4 class="md-h4">階層_</h4>
+<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
+<p>|---|---|---|---|---|---|</p>
+<p>| `` | 80ピクセル | 600 | 1.10 | -2ピクセル |ホームページのヒーロー (「MiniMax Music 2.6」) |</p>
+<p>| `` | 56ピクセル | 600 | 1.10 | -1.5ピクセル |セクション オープナー、主要ページのヒーロー |</p>
+<p>| `` | 40ピクセル | 600 | 1.20 | -1ピクセル |サブページの見出し (「トークン プラン」、「モデルの概要」) |</p>
+<p>| `` | 32ピクセル | 600 | 1.25 | -0.5ピクセル |サブセクションのヘッダー (「フルスタック モデル マトリックス」) |</p>
+<p>| `` | 24ピクセル | 600 | 1.30 | 0 |カード タイトル、機能ヘッダー |</p>
+<p>| `` | 20ピクセル | 600 | 1.40 | 0 |製品カードのタイトル、機能タイルのヘッダー |</p>
+<p>| `` | 18ピクセル | 500 | 1.50 | 0 |セクションのサブタイトル、リード本文 |</p>
+<p>| `` | 16ピクセル | 400 | 1.50 | 0 |主要な本文テキスト |</p>
+<p>| `` | 16ピクセル | 700 | 1.50 | 0 |体の強調 |</p>
+<p>| `` | 14ピクセル | 400 | 1.50 | 0 |二次本文、表のセル、ナビゲーション |</p>
+<p>| `` | 14ピクセル | 500 | 1.50 | 0 |アクティブなサイドバー ナビゲーション、ボタン ラベル |</p>
+<p>| `` | 13ピクセル | 400 | 1.70 | 0 |ドキュメントのキャプション、細字 |</p>
+<p>| `` | 13ピクセル | 600 | 1.50 | 0 |バッジ ラベル、テーブル ヘッダー テキスト |</p>
+<p>| `` | 12ピクセル | 400 | 1.50 | 0 |フッターのマイクロコピー、チップのラベル |</p>
+<p>| `` | 14ピクセル | 600 | 1.40 | 0 |ピル ボタンのラベル |</p>
+<h4 class="md-h4">原則_</h4>
+<ul>
+<li>**タイトなヒーロー リーディング** (1.10) と表示サイズでの積極的な負の文字間隔により、MiniMax に特有の雑誌品質のタイポグラフィック表示が作成されます。</li>
+<li>**豊富な本文先頭** (1.50) は、長い形式のドキュメントを快適に保ちます。キャプションは科学論文レベルの明瞭さのために 1.70 にプッシュされました。</li>
+<li>_**重みの規律:** 400 (本文)、500 (中程度の強調)、600 (見出し/ボタン)、700 (強いインライン強調)。より重いウェイトは使用されません。</li>
+<li>**単一書体** 戦略 — DM Sans と別の Sans Serif を決して混合しないでください。 コード サンプル (表示されている場合) はシステム等幅フォールバックを使用していますが、2 番目の書体はブランド キャンバスに入りません。</li>
+</ul>
+<h3 class="md-h3">レイアウト</h3>
+<h4 class="md-h4">間隔システム</h4>
+<ul>
+<li>**基本単位**: 4 ピクセル (主増分 8 ピクセル)。</li>
+<li>**トークン**: `` (4px) · `` (8px) · `` (12px) · `` (16px) · `` (20px) · `` (24px) · `` (32px) · `` (40px) · `` (48px) · `` (64px) · `` (80px) · `` (96px).</li>
+<li>**セクションのリズム**: マーケティング ページは、スクロールせずに見える部分の上の `` (96 ピクセル)、次に下の `` (80 ピクセル) で区切られます。ドキュメントは `` (64px) に制限されます。テーブルの行は__CODEBCK_963___ (16px).</li> に圧縮されます。
+<li>**カード内部パディング**: 鮮やかな製品カードは `` (32 ピクセル) を使用します。ドキュメント カードは `–` (20 ～ 24 ピクセル) を使用します。プロモーション ストリップは `` (64 ピクセル).</li> まで展開されます。
+</ul>
+<h4 class="md-h4">グリッドとコンテナ</h4>
+<ul>
+<li>マーケティング ページでは、最大幅 1280 ピクセルと 32 ピクセルの余白が使用されます。</li>
+<li>ホームページの商品マトリックスは、幅が約 280 ～ 320 ピクセルの 32 ピクセルの丸みを帯びたグラデーション カードの 4 列行としてレンダリングされます。</li>
+<li>以下の AI 製品マトリックスでは、16 ピクセルの角丸の白いカードを含む 4 列のグリッドが使用されています。</li>
+<li>ドキュメントの表面は 3 列レイアウトを使用します: 左側のサイドバー ナビゲーション (~220 ピクセル)、中央の散文本文 (最大幅 ~720 ピクセル)、右側の目次 (~180 ピクセル)。サイドバーはデスクトップ上に残ります。 1024px 未満の引き出しに折りたたまれます。</li>
+<li>トークン プラン/価格ページでは、3 列の層カード グリッドの上に 2 列のタブが使用されます。</li>
+</ul>
+<h4 class="md-h4">ホワイトスペースの哲学</h4>
+<p>マーケティング ページには、製品の写真とカラー カードに十分なスペースが与えられます。_`` (96 ピクセル) のスクロールせずに見える範囲が、80 ピクセルのヒーロー ディスプレイに視覚的な酸素を生み出します。ドキュメント内の空白は劇的に減少します。セクションのギャップは `` (32 ピクセル) に減少し、表の行は `` (16 ピクセル) に詰め込まれ、サイドバーのナビゲーションは `` (8 ピクセル) の垂直リズムを使用します。</p>
+<h3 class="md-h3">標高と深さ</h3>
+<p>システムはほぼフラットに動作します。 エレベーションは、スティッキー パネル、ドロップダウン、およびまれに使用されるフローティング CTA 用に予約されています。</p>
+<p>|レベル |治療 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>| 0 (フラット) |影はありません。 `` 境界線 |デフォルトのカード、テーブル行、フォーム入力 |</p>
+<p>| 1 (微妙) | `rgba(0, 0, 0, 0.04) 0px 1px 2px 0px` |カードの推奨、ホバー表示タイル |</p>
+<p>| 2 (カード) | `rgba(0, 0, 0, 0.08) 0px 4px 6px 0px` |標準機能カード、ドロップダウン |</p>
+<p>| 3 (大気) | `rgba(0, 0, 0, 0.08) 0px 0px 22px 0px` |注目の商品カードの拡散光 |</p>
+<p>| 4 (モーダル) | `rgba(36, 36, 36, 0.08) 0px 12px 16px -4px` |モーダル、確認ダイアログ、スティッキー パネル |</p>
+<h4 class="md-h4">装飾の深さ</h4>
+<ul>
+<li>_鮮やかなグラデーションのプロダクト カードは、内部の放射状グラデーションとシルエット画像によって独自の雰囲気の深さを伝えます。影は必要ありません。色が機能します。</li>
+<li>ブランドの色合いの影 (`rgba(44, 30, 116, 0.16) 0px 0px 15px`) が紫をテーマにしたカードの下に表示され、微妙な雰囲気を高めます。</li>
+<li>点線/粒状のテクスチャが写真コンテンツの装飾として製品カード内に表示されることがあります。これらはシステム トークンとして形式化されていません。</li>
+</ul>
+<h3 class="md-h3">図形</h3>
+<h4 class="md-h4">境界線の半径スケール</h4>
+<p>|トークン |値 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>| `` | 4ピクセル |コードチップ、マイクロコントロール |</p>
+<p>| `` | 6ピクセル |コンパクトなコントロール、表のセル |</p>
+<p>| `` | 8ピクセル |入力、二次ボタン、検索ピル |</p>
+<p>| `` | 12ピクセル |ドキュメント カード、推奨タイル |</p>
+<p>| `` | 16ピクセル |標準機能カード、AI 製品タイル |</p>
+<p>| `` | 20ピクセル |大きな機能パネル |</p>
+<p>| `` | 24ピクセル | AI 製品タイル機能のバリエーション |</p>
+<p>| `` | 32ピクセル |鮮やかなグラデーションの商品カード、プロモーション CTA ストリップ |</p>
+<p>| `` | 9999ピクセル |すべてのボタン、すべての薬タブ、バッジ |</p>
+<h4 class="md-h4">写真の幾何学</h4>
+<ul>
+<li>鮮やかな製品カードは 32 ピクセルのコーナー ソフトニングを使用します。これは、静かな白いカードで使用される 16 ピクセルとは異なります。 2 倍の半径は、「これが注目の製品の瞬間です」という視覚的な特徴です。</li>
+<li>カード内の商品画像は、丸い内部フレームなしで写真コンテンツ (シルエット、スタジオの暗いポートレート照明) として扱われます。</li>
+<li>アバターの円 (紹介文ではまれに) は `` — 完全な円です。</li>
+</ul>
+<h3 class="md-h3">コンポーネント</h3>
+<p>> ホバー禁止ポリシーに従って、ホバー状態は文書化されません。 デフォルトおよび押下/アクティブ状態のみ。</p>
+<h4 class="md-h4">ボタン</h4>
+<p>**`button-primary`** — 黒丸薬のプライマリ CTA、すべてのサーフェイスにわたる主要なアクション。</p>
+<ul>
+<li>背景__CODEBCK_988___、テキスト__CODEBCK_989___、タイポグラフィ__CODEBCK_990___、パディング__CODEBCK_991___、丸め__CODEBCK_992___.</li>
+<li>押された状態__CODEBCK_993___は__CODEBCK_994___に上昇します。</li>
+<li>無効状態__CODEBCK_995___は__CODEBCK_996___背景と__CODEBCK_997___テキストを使用します。</li>
+</ul>
+<p>**`button-secondary`** — デュアル CTA ヒーロー パターンのプライマリ アクションとペアになったピルのセカンダリ アクションの概要を示します。</p>
+<ul>
+<li>背景透明、テキスト__CODEBCK_999___、境界線__CODEBCK_1000___、タイポグラフィ__CODEBCK_1001___、パディング__CODEBCK_1002___、丸め__CODEBCK_1003___.</li>
+</ul>
+<p>_**`button-tertiary`** — 白色の塗りつぶしの静かな錠剤。第 3 のナビゲーションおよび情報 CTA に使用されます。</p>
+<ul>
+<li>背景__CODEBCK_1005___、テキスト__CODEBCK_1006___、境界線__CODEBCK_1007___、タイポグラフィ__CODEBCK_1008___、パディング__CODEBCK_1009___、丸め__CODEBCK_1010___.</li>
+</ul>
+<p>**`button-link`** — 微妙なボタンとしてスタイル設定されたインライン テキスト リンク。</p>
+<ul>
+<li>背景透明、テキスト__CODEBCK_1012___、タイポグラフィ__CODEBCK_1013___、パディング__CODEBCK_1014___。 アクティブ化すると下線が表示されます。</li>
+</ul>
+<p>**`button-icon-circular`** — 36×36 ピクセルの円形ユーティリティ ボタン (カルーセル矢印、共有、コピー)。</p>
+<ul>
+<li>背景__CODEBCK_1016___、テキスト__CODEBCK_1017___、境界線__CODEBCK_1018___、角丸__CODEBCK_1019___.</li>
+</ul>
+<h4 class="md-h4">鮮やかな商品カード</h4>
+<p>**`product-card-coral`** — M2.7 / トークン プラン署名カード。</p>
+<ul>
+<li>背景__CODEBCK_1021___、テキスト__CODEBCK_1022___、丸め__CODEBCK_1023___ (32ピクセル)、パディング__CODEBCK_1024___.</li>
+<li>M2.7 ワードマークを大規模な `` に白いキャッチフレーズでホストします。</li>
+</ul>
+<p>**`product-card-magenta`** — Music 2.6 製品ショーケース。</p>
+<ul>
+<li>背景__CODEBCK_1027___、テキスト__CODEBCK_1028___、丸め__CODEBCK_1029___、パディング__CODEBCK_1030___.</li>
+</ul>
+<p>**`product-card-blue`** — Hailuo ビデオ製品ショーケース。</p>
+<ul>
+<li>背景__CODEBCK_1032___、テキスト__CODEBCK_1033___、丸め__CODEBCK_1034___、パディング__CODEBCK_1035___.</li>
+</ul>
+<p>**`product-card-purple`** — Speech 2.8 / バリアント製品ショーケース。</p>
+<ul>
+<li>背景__CODEBCK_1037___、テキスト__CODEBCK_1038___、丸め__CODEBCK_1039___、パディング__CODEBCK_1040___.</li>
+</ul>
+<p>**`product-card-photo`** — ダークポートレートの製品カード (ホームページ S2 プレースメント、ビデオ感情製品)。</p>
+<ul>
+<li>背景__CODEBCK_1042___ (黒に製品写真が重ねられています)、テキスト__CODEBCK_1043___、角丸__CODEBCK_1044___、パディング__CODEBCK_1045___.</li>
+</ul>
+<h4 class="md-h4">カードとコンテナ</h4>
+<p>**`card-base`** — 標準ドキュメント/機能カード。</p>
+<ul>
+<li>背景__CODEBCK_1047___、角丸__CODEBCK_1048___、パディング__CODEBCK_1049___、境界線__CODEBCK_1050___.</li>
+</ul>
+<p>**`card-feature`** — ライトグレーの静かな機能パネル。</p>
+<ul>
+<li>背景__CODEBCK_1052___、丸め__CODEBCK_1053___、パディング__CODEBCK_1054___.</li>
+</ul>
+<p>**`card-recommendation`** — ドキュメント フッターの「推奨読書」タイル。</p>
+<ul>
+<li>背景__CODEBCK_1056___、角丸__CODEBCK_1057___、パディング__CODEBCK_1058___、境界線__CODEBCK_1059___.</li>
+</ul>
+<p>_**`promo-cta-card`** — CTA ピルが埋め込まれた明るいオレンジ色の「10% 返金...」プロモーション ストリップ。</p>
+<ul>
+<li>背景__CODEBCK_1061___、テキスト__CODEBCK_1062___、丸め__CODEBCK_1063___、パディング__CODEBCK_1064___。埋め込みボタンは、「今すぐ参加」アクションに `button-tertiary` (サンゴ上の白い錠剤) を使用します。</li>
+</ul>
+<p>**`ai-product-tile`** — AI 製品マトリックス グリッドの白いカード (エージェント、Hailuo ビデオ、MiniMax オーディオ)。</p>
+<ul>
+<li>背景__CODEBCK_1067___、角丸__CODEBCK_1068___、パディング__CODEBCK_1069___、境界線__CODEBCK_1070___。 アイコン/イラストのトップ、タイトル ``、説明 ``.</li> が表示されます。
+</ul>
+<h4 class="md-h4">入力とフォーム</h4>
+<p>**`text-input`** — 標準のテキスト フィールド。</p>
+<ul>
+<li>背景__CODEBCK_1074___、テキスト__CODEBCK_1075___、境界線__CODEBCK_1076___、角丸__CODEBCK_1077___、パディング__CODEBCK_1078___、高さ40ピクセル</li>
+</ul>
+<p>**`text-input-focused`** — アクティブ化された状態。</p>
+<ul>
+<li>境界線が__CODEBCK_1080___に切り替わります。</li>
+</ul>
+<p>**`text-input-error`** — 検証エラー状態。</p>
+<ul>
+<li>境界線が__CODEBCK_1082___に切り替わります。以下の一致する赤色のエラー ラベル ``.</li>
+</ul>
+<p>**`search-pill`** — ドキュメントの上部バーの検索フィールド。</p>
+<ul>
+<li>背景__CODEBCK_1085___、テキスト__CODEBCK_1086___、タイポグラフィ__CODEBCK_1087___、角丸__CODEBCK_1088___、高さ36ピクセル、境界線__CODEBCK_1089___.</li>
+</ul>
+<h4 class="md-h4">タブ</h4>
+<p>**`segmented-tab`** + **`segmented-tab-active`** — 下線スタイルのタブ ナビゲーション (M2.7 ページのベンチマーク / 自己評価 / マルチエージェント コラボレーション)。</p>
+<ul>
+<li>非アクティブ: テキスト__CODEBCK_1092___、透明な背景、パディング__CODEBCK_1093___。アクティブ: テキストが `` に移動し、__CODEBCK_1095___ の下の境界線が 2 ピクセルになります。</li>
+</ul>
+<p>_**`pill-tab`** + **`pill-tab-active`** — 価格ページのタブ ナビゲーション (トークン プラン / オーディオ サブスクリプション / ビデオ パッケージ)。</p>
+<ul>
+<li>非アクティブ: 背景__CODEBCK_1098___、テキスト__CODEBCK_1099___、境界線__CODEBCK_1100___、パディング__CODEBCK_1101___、丸め__CODEBCK_1102___.</li>
+<li>アクティブ: 背景__CODEBCK_1103___、テキスト__CODEBCK_1104___、枠線なし(またはそれに対応する黒枠)。</li>
+</ul>
+<h4 class="md-h4">バッジとステータス</h4>
+<p>**`badge-success`** — 淡い緑色の確認バッジ (「利用可能」、「アクティブ」)。</p>
+<ul>
+<li>背景__CODEBCK_1106___、テキスト__CODEBCK_1107___、タイポグラフィ__CODEBCK_1108___、角丸__CODEBCK_1109___、パディング__CODEBCK_1110___.</li>
+</ul>
+<p>**`badge-new`** — 新規リリース用の Coral の「新規」/「ライブ」錠剤。</p>
+<ul>
+<li>背景__CODEBCK_1112___、テキスト__CODEBCK_1113___、タイポグラフィ__CODEBCK_1114___、角丸__CODEBCK_1115___、パディング__CODEBCK_1116___.</li>
+</ul>
+<p>**`badge-beta`** — 淡い青色の「ベータ」/情報薬。</p>
+<ul>
+<li>背景__CODEBCK_1118___、テキスト__CODEBCK_1119___、タイポグラフィ__CODEBCK_1120___、角丸__CODEBCK_1121___、パディング__CODEBCK_1122___.</li>
+</ul>
+<p>**`badge-code`** — インライン コード スタイル チップ (「コード」、「API」)。</p>
+<ul>
+<li>背景__CODEBCK_1124___、テキスト__CODEBCK_1125___、タイポグラフィ__CODEBCK_1126___、角丸__CODEBCK_1127___、パディング__CODEBCK_1128___.</li>
+</ul>
+<p>**`promo-banner`** — 上部ナビゲーションの上にある粘着性のある黒いプロモーション ストリップ (「招待して獲得 — 両方に報酬を獲得!」)。</p>
+<ul>
+<li>背景__CODEBCK_1130___、テキスト__CODEBCK_1131___、タイポグラフィ__CODEBCK_1132___、パディング__CODEBCK_1133___。 オプションのインライン リンクを使用して 1 行のコピーを送信します。</li>
+</ul>
+<h4 class="md-h4">データ テーブル</h4>
+<p>**`data-table`** — ドキュメント モデルの比較表。</p>
+<ul>
+<li>背景__CODEBCK_1135___、テキスト__CODEBCK_1136___、タイポグラフィ__CODEBCK_1137___、角丸__CODEBCK_1138___、境界線__CODEBCK_1139___.</li>
+</ul>
+<p>**`data-table-header`** — データ テーブルの一番上のヘッダー行。</p>
+<ul>
+<li>背景__CODEBCK_1141___、テキスト__CODEBCK_1142___、タイポグラフィ__CODEBCK_1143___、パディング__CODEBCK_1144___.</li>
+</ul>
+<p>**`data-table-row`** — 本文行。</p>
+<ul>
+<li>背景__CODEBCK_1146___、テキスト__CODEBCK_1147___、タイポグラフィ__CODEBCK_1148___、パディング__CODEBCK_1149___、下枠__CODEBCK_1150___.</li>
+</ul>
+<h4 class="md-h4">ナビゲーション</h4>
+<p>**トップ ナビゲーション (マーケティング)** — ロゴ、リンク リスト、右側の CTA を含む白いバー。</p>
+<ul>
+<li>背景__CODEBCK_1151___、高さ~64ピクセル、下枠__CODEBCK_1152___.</li>
+<li>左: MiniMax ワードマーク + 水平リンク リスト (モデル、製品、API、会社)。</li>
+<li>右: 黒丸の「お問い合わせ」+白抜き丸の「ログイン」。</li>
+</ul>
+<p>**トップ ナビゲーション (ドキュメント/プラットフォーム)** — 中央の検索ピルと右側のアカウント/アップグレード CTA を備えた圧縮ナビゲーション。</p>
+<ul>
+<li>背景__CODEBCK_1153___、高さ約56ピクセル、中央に検索ピル、右側に「ドキュメント/アカウント/購読」リンクと黒いピル「サインアップ」があります。</li>
+</ul>
+<p>**`sidebar-nav-item`** + **`sidebar-nav-item-active`** — ドキュメントの左側のレール リンク エントリ。</p>
+<ul>
+<li>非アクティブ: 背景透明、テキスト__CODEBCK_1156___、タイポグラフィ__CODEBCK_1157___、角丸__CODEBCK_1158___、パディング__CODEBCK_1159___.</li>
+<li>アクティブ: 背景__CODEBCK_1160___、テキスト__CODEBCK_1161___、タイポグラフィ__CODEBCK_1162___.</li>
+</ul>
+<p>**`doc-toc-item`** — 右レールの目次リンク。</p>
+<ul>
+<li>背景透明、テキスト__CODEBCK_1164___、タイポグラフィ__CODEBCK_1165___、パディング__CODEBCK_1166___。 アクティブなアイテムの色は ``.</li> に変化します
+</ul>
+<h4 class="md-h4">署名コンポーネント</h4>
+<p>**`hero-band-marketing`** — 巨大な 80 ピクセルのディスプレイ + デュアル CTA ペアを備えた中央のヒーロー。</p>
+<ul>
+<li>レイアウト: 見出しは__CODEBCK_1169___ ({colors.ink})の中央に、サブタイトルは__CODEBCK_1170___ ({colors.steel})、ボタンの行は中央に配置されます(`button-primary` + `button-secondary`)。</li>
+</ul>
+<p>_**`product-matrix-grid`** — 鮮やかなグラデーションの製品カードの 4 列水平スクロール (ホームページ「フルスタック モデル マトリックス」)。</p>
+<ul>
+<li>各タイルは、__CODEBCK_1174___ バリアント (コーラル、マゼンタ、ブルー、パープル、写真) の 1 つを使用します。</li>
+<li>__CODEBCK_1175___ (M2.7 ワードマーク) または `` (音楽 2.6) のカード タイトル。</li>
+<li>ワードマークの下: `` 80% の白い不透明度の薄いキャッチフレーズ。</li>
+<li>右上のオプションのバッジ: `badge-new`.</li>
+<li>カードの高さは均一です (~360 ～ 400px)。モバイルでは行が水平方向にスクロールします。</li>
+</ul>
+<p>_**`ai-product-matrix`** — 鮮やかなマトリックス (エージェント / Hailuo ビデオ / オーディオ / ビデオ) の下にある白い製品タイルの 4 列グリッド。</p>
+<ul>
+<li>各タイルは__CODEBCK_1180___ クロムです。</li>
+<li>上部: 高さ 100 ピクセルのイラスト ゾーン (多くの場合、線画アイコンまたは 3D マーク)。</li>
+<li>以下: タイトルは__CODEBCK_1181___、説明は__CODEBCK_1182___ ``.</li>
+</ul>
+<p>**`docs-prose-block`** — ドキュメントのメイン コンテンツ領域。</p>
+<ul>
+<li>最大幅 ~720 ピクセル、中央揃え。 `` `` 行の高さ 1.6.</li> の本文
+<li>__CODEBCK_1188___ 背景と__CODEBCK_1189___ コーナーを備えた_`` 等幅フォールバックのインライン コード。</li>
+</ul>
+<p>**`models-comparison-table`** — モデルのサイズと機能を比較したドキュメント表。</p>
+<ul>
+<li>__CODEBCK_1191___ クロムを使用します。各行には、モデル名 (__CODEBCK_1192___ body-sm-medium にリンクされています)、説明列 (``)、および機能の箇条書きリスト列が含まれています。</li>
+</ul>
+<p>_**`testimonial-stat-row`** — 統計ストリップ (「214,000+ エンタープライズ クライアントと開発者」、「0+ サービス対象国」)。</p>
+<ul>
+<li>4 つの統計セルの水平行。各セルには `` `` に大きな数字があり、その下のラベルが `` ``.</li>
+</ul>
+<p>**`footer-region`** — 高密度の黒キャンバスの複数列フッター。</p>
+<ul>
+<li>背景__CODEBCK_1200___、パディング__CODEBCK_1201___.</li>
+<li>上の行: MiniMax ワードマーク (「インテリジェンスをみんなに」というキャッチフレーズ) とソーシャル アイコン (X、Twitter、GitHub など)。</li>
+<li>本文: 4 列のリンク グリッド (リサーチ / 製品 / API / 会社 / ニュース)。</li>
+<li>__CODEBCK_1202___ のセクション ヘッダー ``.</li>
+</ul>
+<p>**`footer-link`** — フッター列内の個別のリンク エントリ。</p>
+<ul>
+<li>背景透明、テキスト__CODEBCK_1205___、タイポグラフィ__CODEBCK_1206___、パディング__CODEBCK_1207___。 アクティブ/訪問済みの状態は色を変更しません。アクティブ化すると不透明度のみが変化します。</li>
+</ul>
+<h3 class="md-h3">推奨事項と禁止事項</h3>
+<h4 class="md-h4">実行</h4>
+<ul>
+<li>__CODEBCK_1208___ (黒) を主要な CTA として使用します。これは、ブランドで最も認識されやすいインタラクティブな要素です。</li>
+<li>製品のブランド カラー (``、__CODEBCK_1210___、__CODEBCK_1211___、__CODEBCK_1212___) は、製品のアイデンティティを示す瞬間にのみ予約してください。一般的なボタンやテキストには決して使用しないでください。</li>
+<li>同じビューポート内で `` (32 ピクセル) のグラデーション カードと `` (16 ピクセル) の白いカードをペアにします。半径のコントラストが視覚的な特徴です。</li>
+<li>__CODEBCK_1215___ をすべてのボタン、すべての錠剤タブ、すべてのバッジに適用します。</li>
+<li>ヒーロー表示には `` (80px) を -2px の文字間隔で使用します。先頭や文字間隔を決して妥協しないでください。</li>
+<li>各モデル/製品ラインを個別の色のアイデンティティとして扱います。 M2.7はサンゴ、音楽はマゼンタ、海洛は青です。これらはブランドの割り当てであり、自由な選択ではありません。</li>
+</ul>
+<h4 class="md-h4">しないでください</h4>
+<ul>
+<li>本文テキストや大きな表面にはブランド コーラルまたはブランド マゼンタを使用しないでください。使いすぎると意味が失われます。</li>
+<li>ボタンの角をソフトにしないでください (_`` 未満のもの)。この錠剤はブランドの特徴です。</li>
+<li>2 番目の表示書体を導入しないでください。 DM Sans はあらゆる役割を担当します。</li>
+<li>ヒーロー リードを 1.10 未満にしないでください。ブランドには、80 ピクセルのディスプレイに余裕が必要です。</li>
+<li>白いカードには濃い影を適用しないでください。 flat-with-borders はドキュメントのデフォルトです。</li>
+<li>標準ボタンにグラデーションの背景を付けないでください。グラデーションは、製品カードのアイデンティティの瞬間のために予約されています。</li>
+</ul>
+<h3 class="md-h3">応答動作</h3>
+<h4 class="md-h4">ブレークポイント</h4>
+<p>|名前 |幅 |主な変更点 |</p>
+<p>|---|---|---|</p>
+<p>|モバイル（小） | < 480px | Single column. Hero drops to 40px. Pill nav collapses to hamburger. Product matrix horizontal-scroll. Footer 1-column accordion. |</p>
+<p>|モバイル（大） | 480 – 767ピクセル |小さいものと同じですが、AI 製品マトリックスは 2 アップでレンダリングされます。 |</p>
+<p>|タブレット | 768 – 1023ピクセル | 2 列の AI 製品マトリックス。ピルタブナビが戻ります。ドキュメントのサイドバーは引き出しに折りたたまれます。 |</p>
+<p>|デスクトップ | 1024 – 1279ピクセル |完全な 4 列の製品マトリックス。 3 列のドキュメント グリッド (サイドバー / 本文 / 目次)。 |</p>
+<p>|ワイドデスクトップ | ≥ 1280 ピクセル |より広いヒーローガター、より大きな製品写真、220ピクセルの固定サイドバー。 |</p>
+<h4 class="md-h4">タッチターゲット</h4>
+<ul>
+<li>ピル ボタンは 38 ～ 40 ピクセルの有効高さでレンダリングされます。モバイルではパディング オーバーライドにより 44 ピクセルに増加します。</li>
+<li>円形アイコン ボタン: デスクトップでは 36×36 ピクセル → モバイルでは 44×44 ピクセル。</li>
+<li>フォーム入力は 40 ピクセルの高さでレンダリングされます。モバイルでは 44 ピクセルに増加します。</li>
+<li>サイドバーのナビゲーション項目は高さ約 32 ピクセルで表示されますが、モバイル ドロワーでは最大 44 ピクセルになります。</li>
+</ul>
+<h4 class="md-h4">戦略の崩壊</h4>
+<ul>
+<li>**プロモーション バナー** は全幅のままです。 < 480px with truncation.</li> で単一行に折りたたまれます
+<li>**1024 ピクセル未満のトップ ナビゲーション** はハンバーガーに折りたたまれます。水平リンクがドロワーに移動します。</li>
+<li>**ドキュメント グリッド**: 3 列デスクトップ → < 1024px → single-column with collapsible sidebar at < 768px.</li> のサイドバードロワー
+<li>**製品マトリックス**: 4 列デスクトップ → < 1024px (carousel-style with snap points).</li> で水平スクロール
+<li>**AI 製品マトリックス**: 4 列 → タブレットで 2 列 → モバイルで 1 列。</li>
+<li>**ヒーロー タイポグラフィ**: `` (80 ピクセル) → < 1024px → 40px at < 768px → 32px at < 480px.</li> で 56 ピクセル
+<li>**統計ストリップ**: 4 列 → < 768px → 1-column at < 480px.</li> で 2×2
+</ul>
+<h4 class="md-h4">画像の動作</h4>
+<ul>
+<li>_商品カードの画像では、内部グラデーション オーバーレイを備えた写真コンテンツが使用されています。 </li> スクロールしないと見えない部分の下に遅延読み込みされます。
+<li>AI 製品タイルのイラストは SVG ベースです。すべてのブレークポイントで鮮明なままになります。</li>
+<li>お客様の声のアバター画像は、__CODEBCK_1219___ マスキングを使用して 1:1 のアスペクト比を使用しています。</li>
+</ul>
+<h3 class="md-h3">反復ガイド</h3>
+<p>1.一度に 1 つのコンポーネントに焦点を当てます。システムには高い内部一貫性があります。</p>
+<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_1221___、__CODEBCK_1222___) - 言い換えはしないでください。</p>
+<p>3.編集後に__CODEBCK_1223___を実行して、破損した参照とコントラストの問題を検出します。</p>
+<p>4.新しいバリアントを個別の `components:` エントリ (`-pressed`、__CODEBCK_1226___、__CODEBCK_1227___) として追加します。</p>
+<p>5.デフォルトは本文の場合は__CODEBCK_1228___、強調の場合は__CODEBCK_1229___です。見出しが下がります `hero-display → display-lg → heading-lg → heading-md → heading-sm`.</p>
+<p>6.ブランドカラー (コーラル、マゼンタ、ブルー、パープル) を製品カードのアイデンティティに限定してください。ブランドカラーが標準ボタンまたは一般的な表面に表示されている場合は、その表面を獲得したかどうかを尋ねてください。</p>
+<p>7。錠剤型ボタン (``) は常に;四角いボタンは、この言語では「サードパーティ ウィジェット」であることを示します。</p>
+<h3 class="md-h3">既知のギャップ</h3>
+<ul>
+<li>特定のダークモード トークン値 (キャンバス、サーフェス、インク、ヘアライン) は、これらのページには表示されません。このブランドはまだ公開されたダークモード パレットを出荷していません。</li>
+<li>_アニメーション/遷移のタイミングは抽出されません。ホバー/フォーカス状態遷移には 150 ～ 200 ミリ秒の容易さを推奨します。</li>
+<li>フォーム検証の成功状態は、デフォルトを超えると明示的に取得されません。次の標準的な緑色の枠線と成功バッジのパターンを実装します。</li>
+<li>_ドキュメント内のコード構文強調表示パレットは形式化されていません。ドキュメントのサンプルは、システムのデフォルトの等幅と最小限の色付けで表示されます。</li>
+</ul></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_insights">デザインインサイト</h2>
+  <div class="body-section">
+    <div><h3 class="md-h3">Visual Identity & Brand Recognition</h3>
+    <p>What makes Minimax's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
+    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
+    <p>What makes Minimax's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
+    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
+    <p>What makes Minimax's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
+    <h3 class="md-h3">Related Design Systems</h3>
+    <p>Explore similar design languages from the same category:</p>
+    <ul><li><a href="/ja/companies/lovable">Lovable Design System</a></li>
+    <li><a href="/ja/companies/x.ai">X Design System</a></li>
+    <li><a href="/ja/companies/elevenlabs">Elevenlabs Design System</a></li>
+    <li><a href="/ja/companies/voltagent">Voltagent Design System</a></li></ul>
+  </div>
+</section>
+<section class="section seo-faq" id="faq">
+<h2 data-lang-content data-en="Frequently Asked Questions" data-ko="자주 묻는 질문" data-ja="よくある質問">よくある質問</h2>
+<div class="seo-qa"><h3>Q. What are Minimax&#x27;s brand colors?</h3><p data-lang-content data-en="The Minimax palette uses 28 colors, led by primary (#0a0a0a), on-primary (#ffffff), primary-soft (#181e25), brand-coral (#ff5530), brand-magenta (#ea5ec1). The primary brand color is primary (#0a0a0a)." data-ko="Minimax 팔레트는 28개 컬러로 구성되며, 대표적으로 primary (#0a0a0a), on-primary (#ffffff), primary-soft (#181e25), brand-coral (#ff5530), brand-magenta (#ea5ec1)를 사용합니다. 주요 브랜드 컬러는 primary (#0a0a0a)입니다." data-ja="Minimaxのパレットは28色で構成され、代表色は primary (#0a0a0a), on-primary (#ffffff), primary-soft (#181e25), brand-coral (#ff5530), brand-magenta (#ea5ec1) です。メインブランドカラーは primary（#0a0a0a）です。">Minimaxのパレットは28色で構成され、代表色は primary (#0a0a0a), on-primary (#ffffff), primary-soft (#181e25), brand-coral (#ff5530), brand-magenta (#ea5ec1) です。メインブランドカラーは primary（#0a0a0a）です。</p></div>
+<div class="seo-qa"><h3>Q. What fonts does the Minimax design system use?</h3><p data-lang-content data-en="Display type is set in DM Sans at 80px / weight 600, while body and UI text uses DM Sans at 12px / weight 400." data-ko="디스플레이 타입은 DM Sans 80px / 굵기 600, 본문과 UI 텍스트는 DM Sans 12px / 굵기 400를 사용합니다." data-ja="ディスプレイは DM Sans 80px / ウェイト 600、本文と UI は DM Sans 12px / ウェイト 400 を使います。">ディスプレイは DM Sans 80px / ウェイト 600、本文と UI は DM Sans 12px / ウェイト 400 を使います。</p></div>
+<div class="seo-qa"><h3>Q. What kind of website is Minimax?</h3><p data-lang-content data-en="Minimax is a AI &amp; LLM Platforms brand. Its design system documents 28 colors, 15 type styles and a 9-step border-radius scale." data-ko="Minimax는 AI·LLM 플랫폼 브랜드입니다. 이 페이지에는 28개 컬러, 15개 타이포 스타일, 9개 보더 반경 스케일이 정리되어 있습니다." data-ja="MinimaxはAI・LLMプラットフォームブランドです。このページには 28 色、15 種のタイポグラフィ、9 段階のボーダー半径がまとめられています。">MinimaxはAI・LLMプラットフォームブランドです。このページには 28 色、15 種のタイポグラフィ、9 段階のボーダー半径がまとめられています。</p></div>
+<div class="seo-qa"><h3>Q. What border radius values does Minimax use?</h3><p data-lang-content data-en="The radius scale runs from xs (4px) to xxl (20px): xs (4px), sm (6px), md (8px), lg (12px), xl (16px), xxl (20px)." data-ko="반경 스케일은 xs (4px)에서 xxl (20px)까지 xs (4px), sm (6px), md (8px), lg (12px), xl (16px), xxl (20px) 순서로 구성됩니다." data-ja="半径スケールは xs (4px) から xxl (20px) まで xs (4px), sm (6px), md (8px), lg (12px), xl (16px), xxl (20px) の順で使われます。">半径スケールは xs (4px) から xxl (20px) まで xs (4px), sm (6px), md (8px), lg (12px), xl (16px), xxl (20px) の順で使われます。</p></div>
+<div class="seo-qa"><h3>Q. Where can I see the Minimax design system?</h3><p data-lang-content data-en="This page shows Minimax&#x27;s color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese." data-ko="이 페이지에서 Minimax의 컬러 팔레트, 타이포그래피, 컴포넌트, 보더 반경, 디자인 철학을 영어·한국어·일본어로 확인할 수 있습니다." data-ja="このページで Minimax のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。">このページで Minimax のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。</p></div>
+</section>
+<section class="section seo-related" id="related"><h2 data-lang-content data-en="Related Design Systems" data-ko="관련 디자인 시스템" data-ja="関連デザインシステム">関連デザインシステム</h2><div class="seo-related-grid"><a class="seo-related-card" href="/ja/companies/claude" title="Claude Design System"><span class="seo-related-dots"><i style="background:#cc785c"></i><i style="background:#a9583e"></i><i style="background:#e6dfd8"></i></span><span>Claude</span></a><a class="seo-related-card" href="/ja/companies/cohere" title="Cohere Design System"><span class="seo-related-dots"><i style="background:#17171c"></i><i style="background:#000000"></i><i style="background:#212121"></i></span><span>Cohere</span></a><a class="seo-related-card" href="/ja/companies/elevenlabs" title="ElevenLabs Design System"><span class="seo-related-dots"><i style="background:#292524"></i><i style="background:#0c0a09"></i><i style="background:#0c0a09"></i></span><span>ElevenLabs</span></a><a class="seo-related-card" href="/ja/companies/lovable" title="Lovable Design System"><span class="seo-related-dots"><i style="background:#f7f4ed"></i><i style="background:#1c1c1c"></i><i style="background:#fcfbf8"></i></span><span>Lovable</span></a><a class="seo-related-card" href="/ja/companies/mistral.ai" title="Mistral AI Design System"><span class="seo-related-dots"><i style="background:#fa520f"></i><i style="background:#cc3a05"></i><i style="background:#ffffff"></i></span><span>Mistral AI</span></a><a class="seo-related-card" href="/ja/companies/ollama" title="Ollama Design System"><span class="seo-related-dots"><i style="background:#000000"></i><i style="background:#ffffff"></i><i style="background:#000000"></i></span><span>Ollama</span></a></div></section>
+</main>
+<footer>
+  <span data-lang="footer">awesome-design-md ベース — 76のデザインシステム</span> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/research/">Research</a> &middot; <a href="https://github.com/flffkaos-pixel/everyone-s-design">GitHub</a>
+</footer>
+
+<script>
+
+const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
+const D10N = {"en": {"hero_title": "Welcome to Minimax", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Minimax에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Minimaxへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
+function setLang(lang){
+  try { localStorage.setItem("lang", lang); } catch(e) {}
+
+  document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-lang]").forEach(el => {
+    const key = el.dataset.lang;
+    if (L10N[key] && L10N[key][lang]) el.textContent = L10N[key][lang].replace(/\{count\}/g, "76");
+  });
+  document.querySelectorAll("[data-lang-content]").forEach(el => {
+    const val = el.getAttribute("data-" + lang);
+    if (val) el.textContent = val;
+  });
+  document.querySelectorAll("[data-lang-hero-title]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_title || el.dataset.langHeroTitle;
+  });
+  document.querySelectorAll("[data-lang-hero-desc]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_desc || el.dataset.langHeroDesc;
+  });
+  document.querySelectorAll("[data-lang-body]").forEach(container => {
+    ["en","ko","ja"].forEach(l => {
+      container.querySelectorAll("[data-lang-body-" + l + "]").forEach(el => {
+        el.style.display = l === lang ? "block" : "none";
+      });
+    });
+  });
+}
+document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+  btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
+});
+const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
+setLang(__savedLang);
+const savedTheme = localStorage.getItem("theme") || "dark";
+if (savedTheme === "light") document.body.classList.add("light");
+const themeBtn = document.getElementById("themeToggle");
+if (themeBtn) {
+  themeBtn.textContent = savedTheme === "light" ? "☀️" : "🌙";
+  themeBtn.addEventListener("click", () => {
+    const isLight = document.body.classList.toggle("light");
+    localStorage.setItem("theme", isLight ? "light" : "dark");
+    themeBtn.textContent = isLight ? "☀️" : "🌙";
+  });
+}
+</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What are Minimax's brand colors?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Minimax palette uses 28 colors, led by primary (#0a0a0a), on-primary (#ffffff), primary-soft (#181e25), brand-coral (#ff5530), brand-magenta (#ea5ec1). The primary brand color is primary (#0a0a0a)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What fonts does the Minimax design system use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Display type is set in DM Sans at 80px / weight 600, while body and UI text uses DM Sans at 12px / weight 400."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What kind of website is Minimax?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Minimax is a AI & LLM Platforms brand. Its design system documents 28 colors, 15 type styles and a 9-step border-radius scale."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What border radius values does Minimax use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The radius scale runs from xs (4px) to xxl (20px): xs (4px), sm (6px), md (8px), lg (12px), xl (16px), xxl (20px)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I see the Minimax design system?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This page shows Minimax's color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese."
+   }
+  }
+ ]
+}</script>
+
+<section class="tk-cta" style="max-width:900px;margin:40px auto 72px;padding:0 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <div style="border:1px solid #232733;border-radius:14px;padding:24px 26px;background:#111318">
+    <h2 style="font-size:19px;font-weight:700;margin:0 0 8px;letter-spacing:-.3px">Minimax デザイントークン</h2>
+    <p style="font-size:14px;color:#a9b0be;line-height:1.7;margin:0 0 16px">Minimax のカラーパレットとタイポグラフィスケールを、機械が読めるトークンとして書き出しました。CSS カスタムプロパティとしてそのまま組み込むか、トークンパイプラインへ JSON を渡してください。</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <a href="/tokens/minimax.css" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;background:#0071e3;color:#fff;text-decoration:none">CSS をダウンロード</a>
+      <a href="/tokens/minimax.json" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">JSON をダウンロード</a>
+      <a href="/ja/tokens/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">76 ブランドすべて</a>
+      <a href="/ja/pro/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">Pro パック: Figma, Tailwind, React</a>
+    </div>
+    <p style="font-size:12px;color:#6f7683;margin:16px 0 0">このトークンで構築する: <a href="https://www.figma.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Figma</a> &middot; <a href="https://tailwindcss.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Tailwind CSS</a> &middot; <a href="https://fontshare.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Fontshare</a></p>
+  </div>
+</section>
+</body>
+</html>

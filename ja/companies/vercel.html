@@ -1,0 +1,762 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vercel デザインシステム - カラーパレット、フォント、コンポーネント | Everyone's Design</title>
+<meta name="description" content="Vercel のウェブサイトデザインシステムを分析しました。HEX カラー 36 個、タイポグラフィスタイル 14 個、コンポーネント 40 個、角丸半径の値を確認して CSS 変数としてそのまま取り込めます。">
+<meta name="keywords" content="Vercel, design system, UI design, design tokens, color palette, typography, brand design">
+<meta name="author" content="Everyone's Design">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a10b2e74042cf8d007b">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://www.google-analytics.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://ep1.adtrafficquality.google">
+<link rel="preconnect" href="https://ep2.adtrafficquality.google">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HR5F82LKBW');
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://everyonesdesign.pages.dev/ja/companies/vercel">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/companies/vercel">
+<link rel="alternate" hreflang="ko" href="https://everyonesdesign.pages.dev/ko/companies/vercel">
+<link rel="alternate" hreflang="ja" href="https://everyonesdesign.pages.dev/ja/companies/vercel">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/companies/vercel">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Vercel Design System &mdash; Everyone's Design">
+<meta property="og:description" content="An inspired interpretation of Vercel&#x27;s design language — a developer-platform brand whose surface is a stark black-and-ink duet on near-white canvas, broken at hero scale by a multi-color mesh gradien">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/companies/vercel">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta name="twitter:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:site_name" content="Everyone's Design">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vercel Design System &mdash; Everyone's Design">
+<meta name="twitter:description" content="An inspired interpretation of Vercel&#x27;s design language — a developer-platform brand whose surface is a stark black-and-ink duet on near-white canvas, broken at hero scale by a multi-color mesh gradien">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Vercel Design System",
+ "keywords": "Vercel design system, Vercel colors, Vercel typography, Vercel brand",
+ "datePublished": "2026-05-19",
+ "dateModified": "2026-10-02",
+ "articleSection": "Developer Tools & IDEs",
+ "author": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/"
+ },
+ "description": "An inspired interpretation of Vercel&#x27;s design language — a developer-platform brand whose surface is a stark black-and-ink duet on near-white canvas",
+ "url": "https://everyonesdesign.pages.dev/companies/vercel",
+ "image": "https://everyonesdesign.pages.dev/og-image.png",
+ "inLanguage": "en",
+ "about": {
+  "@type": "Thing",
+  "name": "Vercel Design System"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://everyonesdesign.pages.dev/icon.png"
+  },
+  "sameAs": [
+   "https://github.com/flffkaos-pixel"
+  ]
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://everyonesdesign.pages.dev/companies/vercel"
+ }
+}</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{"@type":"ListItem","position":1,"name":"Everyone's Design","item":"https://everyonesdesign.pages.dev/"},
+{"@type":"ListItem","position":2,"name":"Vercel","item":"https://everyonesdesign.pages.dev/companies/vercel"}
+]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "speakable": {"@type": "SpeakableSpecification", "xpath": ["/html/body//header//h1", "/html/body//header//p[@class='desc-text']", "/html/body//section[1]//h2"]}, "name": "Vercel Design System", "inLanguage": ["en", "ko", "ja"]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#86868b;--lang-bar-bg:rgba(10,10,10,0.95);--lang-bar-border:#222;--btn-border:#333;--btn-color:#9d9d9d;--btn-active-bg:#ffffff;--btn-active-color:#000000;--footer-border:#222;--h2-border:#222;--body-section-bg:#141414}
+body.light{--bg:#ffffff;--text:#1d1d1f;--card:#f5f5f7;--card-border:#e5e5e5;--muted:#999;--soft:#6e6e73;--lang-bar-bg:rgba(255,255,255,0.95);--lang-bar-border:#e5e5e5;--btn-border:#d2d2d7;--btn-color:#86868b;--btn-active-bg:#0071e3;--btn-active-color:#ffffff;--footer-border:#e5e5e5;--h2-border:#e5e5e5;--body-section-bg:#f5f5f7}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s}
+.lang-bar{position:sticky;top:0;z-index:100;background:var(--lang-bar-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--lang-bar-border);padding:0 24px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.lang-bar .lang-left a{color:var(--soft);text-decoration:none;font-size:13px;transition:color .15s}
+.lang-bar .lang-left a:hover{color:var(--text)}
+.lang-bar .lang-right{display:flex;align-items:center;gap:8px}
+.lang-selector{display:flex;gap:4px}
+.lang-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.lang-btn.active{background:var(--btn-active-bg);color:var(--btn-active-color);border-color:var(--btn-active-bg)}
+.lang-btn:hover:not(.active){color:var(--text);border-color:var(--soft)}
+.theme-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.theme-btn:hover{color:var(--text);border-color:var(--soft)}
+.breadcrumb{max-width:1200px;margin:0 auto;padding:16px 24px 0;font-size:12px;color:var(--muted)}
+.breadcrumb a{color:var(--soft);text-decoration:none}
+.breadcrumb a:hover{color:var(--text)}
+.hero{max-width:1200px;margin:0 auto;padding:32px 24px 20px}
+.hero h1{font-size:28px;font-weight:700;letter-spacing:-0.5px}
+.hero .desc-text{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.6;max-width:800px}
+.section{max-width:1200px;margin:0 auto;padding:0 24px 32px}
+.section h2{font-size:16px;font-weight:600;margin-bottom:12px;padding-bottom:5px;border-bottom:1px solid var(--h2-border)}
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}
+.swatch-card{border-radius:8px;padding:14px;min-height:64px;display:flex;align-items:flex-end;cursor:default}
+.swatch-card:hover{transform:scale(1.03);transition:transform .15s}
+.swatch-label{display:flex;flex-direction:column;gap:1px;font-size:12px}
+.swatch-label strong{font-size:12px;font-weight:600}
+.types-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.type-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.type-sample{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:8px;color:var(--text)}
+.type-meta{font-size:12px;color:var(--muted)}
+.type-meta strong{display:block;font-size:12px;color:var(--soft)}
+.comps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.comp-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.comp-preview{text-align:center;margin-bottom:8px;font-size:12px;font-weight:500}
+.comp-meta{font-size:12px;color:var(--muted)}
+.comp-meta strong{display:block;font-size:12px;color:var(--soft)}
+.radius-grid{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.radius-item{display:flex;flex-direction:column;align-items:center;gap:4px}
+.radius-sample{flex-shrink:0;border:2px solid var(--card-border)}
+.radius-label{font-size:12px;color:var(--muted)}
+.body-section{background:var(--body-section-bg);border-radius:12px;padding:24px;max-height:400px;overflow-y:auto;border:1px solid var(--card-border)}
+.body-section::-webkit-scrollbar{width:6px}
+.body-section::-webkit-scrollbar-thumb{background:var(--card-border);border-radius:3px}
+.body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
+.body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
+.body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section ul{margin:4px 0;padding-left:16px}
+.body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
+.body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
+.body-section strong{color:var(--text)}
+.empty-state{color:var(--muted);font-size:13px;padding:6px 0}
+.preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+footer a:hover{color:var(--text)}
+
+.body-section a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
+</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<style>
+.seo-faq,.seo-related{--sf-bg:rgba(127,127,127,.07);--sf-bd:rgba(127,127,127,.28)}
+.seo-qa{margin:0 0 12px;padding:14px 16px;background:var(--sf-bg);border:1px solid var(--sf-bd);border-radius:12px}
+.seo-qa h3{font-size:15px;margin:0 0 6px;font-weight:600}
+.seo-qa p{margin:0;font-size:14.5px;line-height:1.65;opacity:.85}
+.seo-related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+.seo-related-card{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--sf-bd);border-radius:12px;background:var(--sf-bg);color:inherit;text-decoration:none;font-size:14px;font-weight:600;transition:border-color .15s,transform .15s}
+.seo-related-card:hover{border-color:#5865f2;transform:translateY(-2px)}
+.seo-related-dots{display:flex;gap:3px;flex:0 0 auto}
+.seo-related-dots i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(127,127,127,.35)}
+</style>
+<style>.lang-btn{text-decoration:none;display:inline-block;line-height:1.5}</style>
+</head>
+<body>
+
+<nav class="lang-bar" aria-label="Language selector">
+  <div class="lang-left"><a href="/ja/" data-lang="back">← すべてのデザインに戻る</a></div>
+  <div class="lang-right">
+    <div class="lang-selector">
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/vercel" hreflang="ko">한국어</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/vercel" hreflang="en">English</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/vercel" hreflang="ja">日本語</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/ja/">Everyone's Design</a> <span>/</span> <span>Vercel</span>
+</nav>
+<main>
+<header class="hero">
+  <h1>Vercel</h1>
+  <div class="desc-wrap">
+    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Vercel&#x27;s design language — a developer-platform brand whose surface is a stark black-and-ink duet on near-white canvas, broken at hero scale by a multi-color mesh gradient (cyan / blue / magenta / amber) that acts as the entire decorative system, paired with a custom geometric sans for headlines and a monospaced caption face for technical labels." data-ko="Vercel의 디자인 언어에 대한 영감을 받은 해석 — 표면이 흰색에 가까운 캔버스에 뚜렷한 흑백 잉크 이중창으로 이루어진 개발자 플랫폼 브랜드로, 헤드라인을 위한 맞춤형 기하학적 산세와 기술 라벨을 위한 고정폭 캡션과 짝을 이루는 전체 장식 시스템 역할을 하는 멀티 컬러 메쉬 그라데이션(청록색/파란색/자홍색/호박색)으로 영웅적인 규모로 깨졌습니다." data-ja="Vercel のデザイン言語のインスピレーションに満ちた解釈 — 開発者向けプラットフォーム ブランドの表面は、白に近いキャンバス上の真っ黒な黒とインクのデュエットであり、装飾システム全体として機能するマルチカラー メッシュ グラデーション (シアン / ブルー / マゼンタ / アンバー) によってヒーロー スケールで分割されており、見出しにはカスタムの幾何学模様が含まれておらず、技術ラベルには等幅のキャプション フェイスが組み合わされています。">Vercel のデザイン言語のインスピレーションに満ちた解釈 — 開発者向けプラットフォーム ブランドの表面は、白に近いキャンバス上の真っ黒な黒とインクのデュエットであり、装飾システム全体として機能するマルチカラー メッシュ グラデーション (シアン / ブルー / マゼンタ / アンバー) によってヒーロー スケールで分割されており、見出しにはカスタムの幾何学模様が含まれておらず、技術ラベルには等幅のキャプション フェイスが組み合わされています。</p>
+  </div>
+</header>
+
+<section class="section">
+  <h2 data-lang="homepage_example">ホームページ事例</h2>
+  <a href="https://vercel.com" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:14px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s" onmouseover="this.style.transform='scale(1.01)';this.style.boxShadow='0 4px 24px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='none'"><div class="preview-wrap">
+    
+<div class="preview-dashboard" style="background:#ffffff;color:#171717">
+  <div class="pu-header" style="display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #ebebeb">
+    <strong style="font-size:15px;color:#171717">Vercel</strong>
+    <div style="display:flex;gap:12px;font-size:12px;color:#4d4d4d">
+      <span data-lang="features">機能</span>
+      <span>Docs</span>
+      <span data-lang="sign_up">無料登録</span>
+    </div>
+  </div>
+  <div style="padding:16px 20px">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px">
+      <div style="background:#ffffff;border-radius:8px;padding:12px;border:1px solid #ebebeb;text-align:center"><div style="font-size:12px;color:#4d4d4d;margin-bottom:2px">Revenue</div><div style="font-size:18px;font-weight:700;color:#171717">$7596</div></div><div style="background:#ffffff;border-radius:8px;padding:12px;border:1px solid #ebebeb;text-align:center"><div style="font-size:12px;color:#4d4d4d;margin-bottom:2px">Active Users</div><div style="font-size:18px;font-weight:700;color:#171717">$1076</div></div><div style="background:#ffffff;border-radius:8px;padding:12px;border:1px solid #ebebeb;text-align:center"><div style="font-size:12px;color:#4d4d4d;margin-bottom:2px">Uptime</div><div style="font-size:18px;font-weight:700;color:#171717">$5686</div></div>
+    </div>
+    <div style="background:#ffffff;border-radius:8px;padding:14px;border:1px solid #ebebeb;margin-bottom:8px">
+      <div style="font-size:12px;font-weight:600;color:#171717;margin-bottom:8px" data-lang="products">Products</div>
+      <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #ebebeb;font-size:12px;color:#4d4d4d"><span>Product A</span><span style="color:#171717">$4219</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #ebebeb;font-size:12px;color:#4d4d4d"><span>Product B</span><span style="color:#171717">$1265</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #ebebeb;font-size:12px;color:#4d4d4d"><span>Product C</span><span style="color:#171717">$5963</span></div>
+    </div>
+  </div>
+  <div style="border-top:1px solid #ebebeb;padding:12px 20px;text-align:center;font-size:12px;color:#4d4d4d">&copy; 2026 Vercel</div>
+</div>
+  </div>
+</a></section>
+
+<section class="section">
+  <h2 data-lang="color_palette">カラーパレット</h2>
+  <div class="palette-grid"><div class="swatch-card" style="background:#171717"><div class="swatch-label" style="color:#ffffff"><strong>primary</strong><span>#171717</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>on-primary</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#171717"><div class="swatch-label" style="color:#ffffff"><strong>ink</strong><span>#171717</span></div></div><div class="swatch-card" style="background:#4d4d4d"><div class="swatch-label" style="color:#ffffff"><strong>body</strong><span>#4d4d4d</span></div></div><div class="swatch-card" style="background:#888888"><div class="swatch-label" style="color:#000000"><strong>mute</strong><span>#888888</span></div></div><div class="swatch-card" style="background:#ebebeb"><div class="swatch-label" style="color:#000000"><strong>hairline</strong><span>#ebebeb</span></div></div><div class="swatch-card" style="background:#a1a1a1"><div class="swatch-label" style="color:#000000"><strong>hairline-strong</strong><span>#a1a1a1</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>canvas</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#fafafa"><div class="swatch-label" style="color:#000000"><strong>canvas-soft</strong><span>#fafafa</span></div></div><div class="swatch-card" style="background:#f5f5f5"><div class="swatch-label" style="color:#000000"><strong>canvas-soft-2</strong><span>#f5f5f5</span></div></div><div class="swatch-card" style="background:#0070f3"><div class="swatch-label" style="color:#000000"><strong>link</strong><span>#0070f3</span></div></div><div class="swatch-card" style="background:#0761d1"><div class="swatch-label" style="color:#ffffff"><strong>link-deep</strong><span>#0761d1</span></div></div><div class="swatch-card" style="background:#d3e5ff"><div class="swatch-label" style="color:#000000"><strong>link-bg-soft</strong><span>#d3e5ff</span></div></div><div class="swatch-card" style="background:#0070f3"><div class="swatch-label" style="color:#000000"><strong>success</strong><span>#0070f3</span></div></div><div class="swatch-card" style="background:#ee0000"><div class="swatch-label" style="color:#000000"><strong>error</strong><span>#ee0000</span></div></div><div class="swatch-card" style="background:#f7d4d6"><div class="swatch-label" style="color:#000000"><strong>error-soft</strong><span>#f7d4d6</span></div></div><div class="swatch-card" style="background:#c50000"><div class="swatch-label" style="color:#ffffff"><strong>error-deep</strong><span>#c50000</span></div></div><div class="swatch-card" style="background:#f5a623"><div class="swatch-label" style="color:#000000"><strong>warning</strong><span>#f5a623</span></div></div><div class="swatch-card" style="background:#ffefcf"><div class="swatch-label" style="color:#000000"><strong>warning-soft</strong><span>#ffefcf</span></div></div><div class="swatch-card" style="background:#ab570a"><div class="swatch-label" style="color:#ffffff"><strong>warning-deep</strong><span>#ab570a</span></div></div><div class="swatch-card" style="background:#7928ca"><div class="swatch-label" style="color:#ffffff"><strong>violet</strong><span>#7928ca</span></div></div><div class="swatch-card" style="background:#d8ccf1"><div class="swatch-label" style="color:#000000"><strong>violet-soft</strong><span>#d8ccf1</span></div></div><div class="swatch-card" style="background:#4c2889"><div class="swatch-label" style="color:#ffffff"><strong>violet-deep</strong><span>#4c2889</span></div></div><div class="swatch-card" style="background:#50e3c2"><div class="swatch-label" style="color:#000000"><strong>cyan</strong><span>#50e3c2</span></div></div><div class="swatch-card" style="background:#aaffec"><div class="swatch-label" style="color:#000000"><strong>cyan-soft</strong><span>#aaffec</span></div></div><div class="swatch-card" style="background:#29bc9b"><div class="swatch-label" style="color:#000000"><strong>cyan-deep</strong><span>#29bc9b</span></div></div><div class="swatch-card" style="background:#ff0080"><div class="swatch-label" style="color:#000000"><strong>highlight-pink</strong><span>#ff0080</span></div></div><div class="swatch-card" style="background:#eb367f"><div class="swatch-label" style="color:#000000"><strong>highlight-magenta</strong><span>#eb367f</span></div></div><div class="swatch-card" style="background:#007cf0"><div class="swatch-label" style="color:#000000"><strong>gradient-develop-start</strong><span>#007cf0</span></div></div><div class="swatch-card" style="background:#00dfd8"><div class="swatch-label" style="color:#000000"><strong>gradient-develop-end</strong><span>#00dfd8</span></div></div><div class="swatch-card" style="background:#7928ca"><div class="swatch-label" style="color:#ffffff"><strong>gradient-preview-start</strong><span>#7928ca</span></div></div><div class="swatch-card" style="background:#ff0080"><div class="swatch-label" style="color:#000000"><strong>gradient-preview-end</strong><span>#ff0080</span></div></div><div class="swatch-card" style="background:#ff4d4d"><div class="swatch-label" style="color:#000000"><strong>gradient-ship-start</strong><span>#ff4d4d</span></div></div><div class="swatch-card" style="background:#f9cb28"><div class="swatch-label" style="color:#000000"><strong>gradient-ship-end</strong><span>#f9cb28</span></div></div><div class="swatch-card" style="background:#171717"><div class="swatch-label" style="color:#ffffff"><strong>selection-bg</strong><span>#171717</span></div></div><div class="swatch-card" style="background:#f2f2f2"><div class="swatch-label" style="color:#000000"><strong>selection-fg</strong><span>#f2f2f2</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="typography">タイポグラフィ</h2>
+  <div class="types-grid"><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:48px;font-weight:600;line-height:48px;letter-spacing:-2.4px">Vercel</div><div class="type-meta"><strong>display-xl</strong><span>48px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:32px;font-weight:600;line-height:40px;letter-spacing:-1.28px">Vercel</div><div class="type-meta"><strong>display-lg</strong><span>32px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:24px;font-weight:600;line-height:32px;letter-spacing:-0.96px">Vercel</div><div class="type-meta"><strong>display-md</strong><span>24px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:20px;font-weight:600;line-height:28px;letter-spacing:-0.6px">Vercel</div><div class="type-meta"><strong>display-sm</strong><span>20px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:18px;font-weight:400;line-height:28px;letter-spacing:0px">Vercel</div><div class="type-meta"><strong>body-lg</strong><span>18px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:16px;font-weight:400;line-height:24px;letter-spacing:0">Vercel</div><div class="type-meta"><strong>body-md</strong><span>16px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:16px;font-weight:500;line-height:24px;letter-spacing:0">Vercel</div><div class="type-meta"><strong>body-md-strong</strong><span>16px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:14px;font-weight:400;line-height:20px;letter-spacing:-0.28px">Vercel</div><div class="type-meta"><strong>body-sm</strong><span>14px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:14px;font-weight:500;line-height:20px;letter-spacing:-0.28px">Vercel</div><div class="type-meta"><strong>body-sm-strong</strong><span>14px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:12px;font-weight:400;line-height:16px;letter-spacing:0">Vercel</div><div class="type-meta"><strong>caption</strong><span>12px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;font-size:12px;font-weight:400;line-height:16px;letter-spacing:0">Vercel</div><div class="type-meta"><strong>caption-mono</strong><span>12px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;font-size:13px;font-weight:400;line-height:20px;letter-spacing:0">Vercel</div><div class="type-meta"><strong>code</strong><span>13px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:14px;font-weight:500;line-height:20px;letter-spacing:0">Vercel</div><div class="type-meta"><strong>button-md</strong><span>14px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Geist, Inter, system-ui, -apple-system, sans-serif;font-size:16px;font-weight:500;line-height:24px;letter-spacing:0">Vercel</div><div class="type-meta"><strong>button-lg</strong><span>16px &middot; weight 500</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="components">コンポーネント</h2>
+  <div class="comps-grid"><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.sm} {spacing.lg}">nav-bar</div><div class="comp-meta"><strong>nav-bar</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#eee;color:#000000;border-radius:9999px;padding:{spacing.xs} {spacing.sm}">nav-link</div><div class="comp-meta"><strong>nav-link</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#171717;color:#ffffff;border-radius:6px;padding:0px {spacing.xs}">nav-cta-signup</div><div class="comp-meta"><strong>nav-cta-signup</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:0px {spacing.xs}">nav-cta-login</div><div class="comp-meta"><strong>nav-cta-login</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:0px {spacing.xs}">nav-cta-ask-ai</div><div class="comp-meta"><strong>nav-cta-ask-ai</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#171717;color:#ffffff;border-radius:100px;padding:0px {spacing.sm}">button-primary</div><div class="comp-meta"><strong>button-primary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:100px;padding:0px {spacing.sm}">button-secondary</div><div class="comp-meta"><strong>button-secondary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#171717;color:#ffffff;border-radius:100px;padding:0px {spacing.xs}">button-primary-sm</div><div class="comp-meta"><strong>button-primary-sm</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:100px;padding:0px {spacing.xs}">button-secondary-sm</div><div class="comp-meta"><strong>button-secondary-sm</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:64px;padding:0px {spacing.md}">tab-ghost</div><div class="comp-meta"><strong>tab-ghost</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:12px 20px">icon-button-circular</div><div class="comp-meta"><strong>icon-button-circular</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.lg}">card-marketing</div><div class="comp-meta"><strong>card-marketing</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:12px;padding:{spacing.xl}">card-marketing-large</div><div class="comp-meta"><strong>card-marketing-large</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#fafafa;color:#000000;border-radius:8px;padding:{spacing.lg}">card-soft</div><div class="comp-meta"><strong>card-soft</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.md}">template-card</div><div class="comp-meta"><strong>template-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#171717;color:#ffffff;border-radius:8px;padding:{spacing.lg}">code-editor-mockup</div><div class="comp-meta"><strong>code-editor-mockup</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:0px {spacing.sm}">form-input</div><div class="comp-meta"><strong>form-input</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:0px {spacing.sm}">form-input-sm</div><div class="comp-meta"><strong>form-input-sm</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:0px {spacing.sm}">form-input-lg</div><div class="comp-meta"><strong>form-input-lg</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#fafafa;color:#000000;border-radius:9999px;padding:0px {spacing.xs}">badge-secondary</div><div class="comp-meta"><strong>badge-secondary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:12px;padding:{spacing.xl}">pricing-card</div><div class="comp-meta"><strong>pricing-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#171717;color:#ffffff;border-radius:12px;padding:{spacing.xl}">pricing-card-featured</div><div class="comp-meta"><strong>pricing-card-featured</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.lg} {spacing.xl}">logo-strip</div><div class="comp-meta"><strong>logo-strip</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.4xl} {spacing.lg}">hero-band</div><div class="comp-meta"><strong>hero-band</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.5xl} {spacing.lg}">feature-mesh-band</div><div class="comp-meta"><strong>feature-mesh-band</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#fafafa;color:#000000;border-radius:8px;padding:{spacing.5xl} {spacing.lg}">showcase-band-light</div><div class="comp-meta"><strong>showcase-band-light</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#171717;color:#ffffff;border-radius:8px;padding:{spacing.5xl} {spacing.lg}">showcase-band-dark</div><div class="comp-meta"><strong>showcase-band-dark</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.4xl} {spacing.lg}">footer</div><div class="comp-meta"><strong>footer</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#eee;color:#000000;border-radius:8px;padding:12px 20px">link-inline</div><div class="comp-meta"><strong>link-inline</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#fafafa;color:#000000;border-radius:9999px;padding:{spacing.xs} {spacing.sm}">banner-marketing</div><div class="comp-meta"><strong>banner-marketing</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#fafafa;color:#000000;border-radius:12px;padding:{spacing.xl}">ex-pricing-tier</div><div class="comp-meta"><strong>ex-pricing-tier</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#171717;color:#ffffff;border-radius:12px;padding:{spacing.xl}">ex-pricing-tier-featured</div><div class="comp-meta"><strong>ex-pricing-tier-featured</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#fafafa;color:#000000;border-radius:8px;padding:{spacing.lg}">ex-product-selector</div><div class="comp-meta"><strong>ex-product-selector</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.lg}">ex-cart-drawer</div><div class="comp-meta"><strong>ex-cart-drawer</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:{spacing.xs} {spacing.sm}">ex-app-shell-row</div><div class="comp-meta"><strong>ex-app-shell-row</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#eee;color:#000000;border-radius:8px;padding:12px 20px">ex-data-table-cell</div><div class="comp-meta"><strong>ex-data-table-cell</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#fafafa;color:#000000;border-radius:12px;padding:{spacing.xl}">ex-auth-form-card</div><div class="comp-meta"><strong>ex-auth-form-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:12px;padding:{spacing.xl}">ex-modal-card</div><div class="comp-meta"><strong>ex-modal-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#fafafa;color:#000000;border-radius:12px;padding:{spacing.3xl}">ex-empty-state-card</div><div class="comp-meta"><strong>ex-empty-state-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:{spacing.sm} {spacing.md}">ex-toast</div><div class="comp-meta"><strong>ex-toast</strong></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="border_radius">ボーダー半径</h2>
+  <div class="radius-grid"><div class="radius-item"><div class="radius-sample" style="border-radius:0px;width:48px;height:48px;background:#171717"></div><span class="radius-label">none (0px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:4px;width:48px;height:48px;background:#171717"></div><span class="radius-label">xs (4px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:6px;width:48px;height:48px;background:#171717"></div><span class="radius-label">sm (6px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:8px;width:48px;height:48px;background:#171717"></div><span class="radius-label">md (8px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:12px;width:48px;height:48px;background:#171717"></div><span class="radius-label">lg (12px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:16px;width:48px;height:48px;background:#171717"></div><span class="radius-label">xl (16px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:64px;width:48px;height:48px;background:#171717"></div><span class="radius-label">pill-sm (64px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:100px;width:48px;height:48px;background:#171717"></div><span class="radius-label">pill (100px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:9999px;width:48px;height:48px;background:#171717"></div><span class="radius-label">full (9999px)</span></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_philosophy">デザイン哲学</h2>
+  <div class="body-section" data-lang-body>
+    
+    
+    <div data-lang-body-ja><h3 class="md-h3">概要</h3>
+<p>_Vercel は開発者プラットフォームのブランドです。このページは展開ダッシュボードのマーケティング画面であり、構文をすでに知っているエンジニア向けに書かれています。この姿勢は、Web 上で最もクリーンな殺風景なシステムの 1 つで実現されています。白に近い `` ボディの背景、黒に近いインク `` のテキスト、すべての仕切り、境界線、および無効な状態に独自の意図的なステップを与える 200 段階のグレー スケールです。ブランドがマーケティング規模でカラーを導入する唯一の場所は、大気の背景に浮かぶマルチストップ メッシュ グラデーション (`` → `` → `` → シアン / マゼンタ / アンバー) であり、見本にまで縮小されることはありません。そのグラデーションが装飾システム全体です。</p>
+<p>Type は 2 番目の決定的な音声です。ブランド独自のカスタム ジオメトリック サンズ (Geist) は、ディスプレイ、ボディ、ボタン、すべての物語を担っており、重量はディスプレイが 600、ボタンが 500、ボディが 400 です。一致する等幅面 (Geist Mono) には、端末モックアップ、コード ブロック、場合によってはファイル名のキャプションなどの技術ラベルが付けられます。見出しは大文字と小文字を区別し、積極的に負の文字間隔をとります (`-2.4px` 48 ピクセルのヒーロー)。このブランドでは決して積極的に文字間隔を空けず、モノクロ ラベルの外側では大文字にすることはありません。</p>
+<p>サーフェスでは 4 段階のラダーを使用します: `` (カード用の純白)、__CODEBCK_903___ 98% (ページ本文)、__CODEBCK_904___ 95% (時折挿入領域)、__CODEBCK_905___ (極性反転バンドとして使用される黒に近い濃いインク)セクションはダークモード処理が必要です)。シャドウは非常に微妙です。すべてのエレベート カードには、__CODEBCK_906___ + `0px 2px 2px ` + 差し込み枠で構築されたスタック シャドウが含まれています。カードが重いドロップシャドウの上に浮かぶことはありません。ヘアラインと柔らかな輝きによって保持されたページ上に配置されます。</p>
+<p>**主な特徴:**</p>
+<ul>
+<li>単一の黒インクのプライマリ CTA `` にはすべてのコンバージョン ターゲットが含まれ、二次アクションの白地に白の `button-secondary` と組み合わせられます。このブランドは、マーケティング CTA には 100 ピクセルの錠剤の形状を使用し、アプリ内ナビゲーション ボタンには 6 ピクセルの狭い正方形を使用しています。</li>
+<li>_マルチストップ メッシュ グラデーション (シアン、ブルー、マゼンタ、アンバー) が唯一の装飾的なクロムであり、ヒーロー スケールやフィーチャー バンドの大気背景の内側で使用されます。ブランドです。</li>
+<li>すべてのセクションの眉と小さなラベルは等幅面__CODEBCK_910___または__CODEBCK_911___を使用します。他のすべては幾何学的なものではありません。</li>
+<li>微妙なスタック シャドウの標高 — 4 ～ 12 % の黒の不透明度で重ねられた 3 つのオフセット — 単一の重いドロップ シャドウはありません。</li>
+<li>完全な 100 ～ 1000 のグレー + ブルー + 赤 + アンバー + グリーン + ティール + パープル + ピンクのカラー スケールがシステム トークン セットとして存在しますが、マーケティング サーフェスでは `100`、__CODEBCK_913___、および `700` レベルのトーンのみが使用されます。残りは製品内サーフェスのデザイン システム トークンに残ります。</li>
+<li>「アクティブ CPU」の価格設定リズム: `pricing-card` は、白カードの兄弟に対して `pricing-card-featured` (プロ ティア) の極性が `` に反転され、価格ページに 3 アップをレイアウトします。</li>
+</ul>
+<h3 class="md-h3">色</h3>
+<h4 class="md-h4">ブランドとアクセント_</h4>
+<ul>
+<li>**インク** (`` — ``): 単一の CTA プライマリ カラー。すべてのサインアップ錠剤、すべてのフッター CTA、ダークバンド極性反転を搭載した、黒に近い純粋なインク。ページ全体の明るい表面上のテキストの色として使用されます。 (__CODEBCK_920___ から解決されました。)</li>
+<li>**シアン** (`` — ``): ブランドのグラデーションと Geist システムのスポットライト トークン内で使用される特徴的なミント シアン。 ヒーローのグラデーション停止の内側に表示されます。</li>
+<li>**ハイライト ピンク** (`` — ``): ブランドのハイライト マゼンタ。プレビューとグラデーションのペアの高彩度のストップとして使用されます。</li>
+<li>**紫** (`` — ``): プレビュー グラデーションの開始点および開発者コンソール内のハイライトとして使用される濃い紫。</li>
+<li>**リンク ブルー** (`` — ``): ブランドの主要なリンク色と従来の__CODEBCK_929___ セマンティック。</li>
+</ul>
+<h4 class="md-h4">サーフェス</h4>
+<ul>
+<li>**キャンバス** (`` — ``): 真っ白なカード/ダイアログ/モーダル サーフェス。</li>
+<li>**キャンバス ソフト** (`` — ``): デフォルトのページ背景 — 98% 白。ほぼすべてのセクションがこの調子です。</li>
+<li>**Canvas Soft 2** (`` — ``): 「コード エディターの内部背景」、テンプレート カードのホバー状態、ドロップダウン メニュー用のわずかに深い差し込みサーフェス。</li>
+<li>**ヘアライン** (`` — ``): 1 ピクセルの区切り線 — テーブル行、カード境界線、入力境界線。</li>
+<li>**強いヘアライン** (`` — ``): 500 レベルのグレー。明るいバンドのわずかに強い分割線として、また強調されないテキストの色として使用されます。</li>
+</ul>
+<h4 class="md-h4">テキスト</h4>
+<ul>
+<li>**インク** (`` — ``): ライト サーフェス上のすべての見出しと本文の段落。</li>
+<li>**本文** (`` — ``): 二次テキスト — 小見出し、本文キャプション、ナビゲーションリンクの非アクティブなテキスト、フッター列の本文。</li>
+<li>**ミュート** (`` — ``): 優先度の最も低いテキスト — プレースホルダー テキスト、細字、控えめなラベル。</li>
+<li>**プライマリ上** (`` — ``): `` 表面上のすべてのテキスト。</li>
+</ul>
+<h4 class="md-h4">セマンティック</h4>
+<ul>
+<li>**成功/リンク** (`` — ``): ブランドの従来の成功インジケーターは、主要なリンクの色としても機能します。 インライン本文リンクにカーソルを合わせると下線が表示されます。</li>
+<li>**リンクディープ** (`` — ``): インラインリンクの押された/訪問されたトーン。</li>
+<li>**Link Bg Soft** (`` — ``): 「最新情報」錠剤バナーおよび情報バッジ用のソフト パステル ブルーの塗りつぶし。</li>
+<li>**エラー** (`` — ``): 破壊的なアクションとフォーム エラーの検証は赤です。</li>
+<li>**エラー ソフト** (`` — ``): 破壊状態の背景用のソフト パステル 赤。</li>
+<li>**深いエラー** (`` — ``): 押された/深い破壊的な状態。</li>
+<li>**警告** (`` — ``): 注意/保留ステータスインジケーター。</li>
+<li>**ソフト警告** (`` — ``) / **警告ディープ** (`` — ``): 背景 + 押されたバリアント。</li>
+</ul>
+<h4 class="md-h4">ブランド グラデーション</h4>
+<p>ブランドの特徴的な装飾は、3 ペアのグラデーション スタックです:</p>
+<ul>
+<li>**Develop** (`` `` → `` ``) — 「展開」/「開発」のリズムをマークするために使用される青と青緑のペア。</li>
+<li>**プレビュー** (`` `` → `` ``) — 「プレビュー」サーフェスに使用される紫とピンクのペア。</li>
+<li>**船** (`` `` → `` ``) — 「船」の表面に使用されるサンゴと琥珀のペア。</li>
+</ul>
+<p>ヒーローの雰囲気の背景として使用すると、3 つのペアが単一のマルチカラー メッシュ グラデーションに折りたたまれます。グラデーションを 1 つの統一されたオブジェクトとして扱います。単一の色にトリミングしたり、ストップの順序を変更したり、縮小したりしないでください。ヒーロー スケールでのみ使用されます。</p>
+<h3 class="md-h3">タイポグラフィ</h3>
+<h4 class="md-h4">フォント ファミリー</h4>
+<p>2 つのカスタム面がシステム全体をサポートします:</p>
+<p>1. **すべてのディスプレイ、本文、ボタン、リンク、ラベルのカスタム幾何学的なサンズ** (__CODEBCK_979___ として抽出)。ウェイト 400 / 500 / 600 はワーキング セットです。 700以上の重量では顔は表示されません。ディスプレイ サイズは積極的に負の値で追跡されます (48 ピクセルのヒーローで`-2.4 px`、32 ピクセルのセクションで`-1.28 px`)。ボディはニュートラルまたはわずかにネガティブなトラッキングを維持します。</p>
+<p>2. **ターミナル モックアップ、コード ブロック、小さなモノキャプション ラベルなど、「技術的」であることを示すためのカスタム等幅面** (__CODEBCK_982___ として抽出)。 12 ～ 13 ピクセルの場合のみウェイト 400。追跡は中立です。</p>
+<p>(`Space Grotesk`) を含まない圧縮表示は、時折の編集の瞬間に 3 番目の顔として読み込まれますが、キャプチャされたサーフェスのどこにも主要な顔としてレンダリングされません。</p>
+<h4 class="md-h4">階層</h4>
+<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
+<p>|---|---|---|---|---|---|</p>
+<p>| `` | 48ピクセル | 600 | 48ピクセル | -2.4ピクセル |ヒーローの見出し (「AI クラウドで構築してデプロイする」)。 |</p>
+<p>| `` | 32ピクセル | 600 | 40ピクセル | -1.28ピクセル |セクションの見出し (「フロントエンドが完成しました。」、「すべてのワークロードに対応するコンピューティング モデル。」)。 |</p>
+<p>| `` | 24ピクセル | 600 | 32ピクセル | -0.96ピクセル |カード クラスタの見出し、価格帯の名前。 |</p>
+<p>| `` | 20ピクセル | 600 | 28ピクセル | -0.6ピクセル |インライン表示のマイクロ見出し。 |</p>
+<p>| `` | 18ピクセル | 400 | 28ピクセル | 0 |セクションの見出しの下に段落を置きます。 |</p>
+<p>| `` | 16ピクセル | 400 | 24ピクセル | 0 |デフォルトの本文段落。 |</p>
+<p>| `` | 16ピクセル | 500 | 24ピクセル | 0 |太字のインライン本文。 |</p>
+<p>| `` | 14ピクセル | 400 | 20ピクセル | -0.28ピクセル |セカンダリ本文、ナビゲーションリンクテキスト、ボタンMDラベル。 |</p>
+<p>| `` | 14ピクセル | 500 | 20ピクセル | -0.28ピクセル |ナビゲーション CTA ラベル、テーブル行の強調。 |</p>
+<p>| `` | 12ピクセル | 400 | 16ピクセル | 0 |フッターの二次行、バッジのラベル。 |</p>
+<p>| `` | 12ピクセル | 400 | 16ピクセル | 0 |眉毛をセクション化し、技術的な内容が必要なキャプションにラベルを付けます。 |</p>
+<p>| `` | 13ピクセル | 400 | 20ピクセル | 0 |インライン コード、端末モックアップ、コマンド スニペット。 |</p>
+<p>| `` | 14ピクセル | 500 | 20ピクセル | 0 |小さい/ナビスケールのボタンラベル。 |</p>
+<p>| `` | 16ピクセル | 500 | 24ピクセル | 0 |マーケティング規模のピル ボタン ラベル。 |</p>
+<h4 class="md-h4">原則</h4>
+<ul>
+<li>**ネガティブ トラッキングは音声の一部です。** ディスプレイ サイズでは、__CODEBCK_998___ ～ `-0.6` ピクセルの積極的なトラッキングが使用されます。デフォルトのトラッキングに戻すと、ブランドが失われます。</li>
+<li>**文例の見出し、ピリオドで終了。** 「AI クラウド上で構築してデプロイする」などの見出し。意図的にピリオドで終わります。その句読点はブランドの声の一部です。</li>
+<li>**技術レイヤーのみのモノラル。** 眉毛、コード ブロック、端子のモックアップのセクション。本文の段落がモノラルに設定されることはありません。</li>
+<li>**ウェイト 600 はディスプレイの天井です。** 幾何学模様が 700 / 800 に表示されることはありません。このため、ブランドはより穏やかなシステムとして読み取られます。</li>
+</ul>
+<h4 class="md-h4">フォントの代替に関する注意</h4>
+<p>2 つの主要な面は独自のものです (ブランド用にカスタムカットされたもの)。オープンソースの代替品:</p>
+<ul>
+<li>**幾何学要素なし** — *Inter* (400 / 500 / 600) が最もスタイル的に一致します。 `font-feature-settings: "ss01", "ss02"` は幾何学的代替を有効にします。 *Satoshi* はまずまずの 2 番目の選択肢です。</li>
+<li>**Monospace** — 12 ～ 13 ピクセルの *JetBrains Mono* (400) は技術的な声と一致します。 *IBM Plex Mono* は次善の選択肢です。</li>
+</ul>
+<h3 class="md-h3">レイアウト</h3>
+<h4 class="md-h4">間隔システム_</h4>
+<ul>
+<li>**基本単位**: 4 ピクセル。ブランドの `--geist-space` トークンは正確に 4 ピクセルで、キャプチャされたすべての値は 4 の倍数です。</li>
+<li>**トークン**: `` 4 px · `` 8 px · `` 12 px · `` 16 px · `` 24 px · `` 32 ピクセル · `` 40 ピクセル · `` 48 ピクセル · `` 64 ピクセル · `` 96 ピクセル · `` 128 ピクセル · `` 192 px.</li>
+<li>**セクション パディング**: マーケティング バンドは `` から `` の上部/下部を使用します。ヒーロー バンドは `` まで伸び、メッシュ グラデーションに呼吸の余地を与えます。</li>
+<li>**カード内部のパディング**: マーケティング カードは `` から `` に配置されます。テンプレート グリッド カードは、より密なグリッドに配置されるため、__CODEBCK_1019___ でより密に配置されます。</li>
+<li>**インライン ギャップ**: ボタン行、ナビゲーション行、チップ行は、兄弟間で `` から `` を使用します。 ブランドの `--geist-gap` はちょうど 24 ピクセルです。</li>
+</ul>
+<h4 class="md-h4">グリッドとコンテナ</h4>
+<ul>
+<li>**最大幅**: ~1400 ピクセル (`--ds-page-width`);従来の `--geist-page-width` は 1200 ピクセルで、依然として一部のマーケティング画面に表示されます。デスクトップでは `` 24 ピクセル、モバイルでは `` 16 ピクセルの水平方向の余白を持つコンテンツ センター。</li>
+<li>**列パターン**:</li>
+<li>3 つの機能の行: デスクトップで 3 つ、モバイルで 1 つ (「Web アプリ / コンポーザブル コマース / マルチテナント プラットフォーム」などの行)。</li>
+<li>タブ錠剤の行: `tab-ghost` 錠剤の 5 つ上の中央の行。</li>
+<li>テンプレート グリッド クラスター: デスクトップでは 5 アップ、モバイルでは 1 アップにスケーリングします。</li>
+<li>価格階層グリッド: デスクトップでは 3 アップ、中間階層の極性は反転されています。</li>
+<li>ロゴ ストリップ: 幅最大 5 つのロゴ、1 行。</li>
+</ul>
+<h4 class="md-h4">ホワイトスペースの哲学</h4>
+<p>メッシュ グラデーションは、重要な装飾のほとんどを行います。空白はバンドを区切ります。セクションの間隔は十分にあり、バンド間の `` から `` により、グラデーションが呼吸できるようになります。カード内では、見出し/段落のスタックは狭く (`` 8 ピクセルのギャップ)、CTA クラスターの前ではさらに広いギャップがあります。ページは設計どおりに表示されます。大きな隙間と狭い内部があり、その逆はありません。</p>
+<h4 class="md-h4">レスポンシブ戦略</h4>
+__HTMLTAG_484__#### ブレークポイント</p>
+<p>|名前 |幅 |主な変更点 |</p>
+<p>|---|---|---|</p>
+<p>|モバイル | < 600px | Hero stacks; nav collapses to hamburger; 3-up feature grids drop to 1-up; tab pill row enables horizontal scroll. |</p>
+<p>|タブレット | 600–959ピクセル | 3 アップのグリッドは 2 アップに下がります。ナビは水平のままです。 |</p>
+<p>|デスクトップ | 960–1199ピクセル |完全な 3 アップ グリッド。価格は3アップ。 |</p>
+<p>|ワイド | 1200–1399ピクセル |コンテナはコンテンツ幅 1400 ピクセルでキャップされます。 |</p>
+<p>|超広角 | ≥ 1400 ピクセル |コンテンツは 1400 ピクセルの中央に留まります。バンドはカラーで端から端まで伸びますが、コンテンツは最大幅を保持します。 |</p>
+<p>#### タッチターゲット</p>
+<p>__CODEBCK_1031___ 錠剤は、ナビゲーションでは高さ約 32 ピクセル、マーケティング コンテキストでは高さ約 48 ピクセルでレンダリングされます。マーケティング CTA は、すべてのブレークポイントで WCAG AAA を快適に満たします。ナビゲーション ボタンは、モバイル上の `` パディングを通じてタッチ領域を拡大し、44 × 44 ピクセルのフロアに合わせます。</p>
+__HTMLTAG_504__#### 戦略の崩壊</p>
+<ul>
+<li>**ナビゲーション**: 完全なリンク行 + デスクトップでの AI への質問 / ログイン / サインアップの錠剤。モバイルではロゴとハンバーガーに折りたたまれ、メニューがフルオーバーレイとして開きます。</li>
+<li>**ヒーロー**: メッシュ グラデーションは中央に留まります。すべてのブレークポイントで見出しと本文を垂直方向にスタックします (ブランドは分割ヒーロー パターンを使用しません)。</li>
+<li>**3 フィーチャー行**: 上記のブレークポイントでの 3-up → 2-up → 1-up;カードはすべてのビューポートにわたって__CODEBCK_1033___ 8 ピクセルの形状を維持します。</li>
+<li>**価格カードのグリッド**: デスクトップでは 3 段、モバイルでは垂直にスタックされ、__CODEBCK_1034___ は常に中央に配置されます。</li>
+<li>**テンプレート グリッド**: 5 アップ → 3 アップ → 2 アップ → 1 アップ。 各 `template-card` は、画像上で 16:9 のアスペクトを維持します。</li>
+</ul>
+<p>_#### 画像の動作</p>
+<ul>
+<li>**メッシュ グラデーション**: インライン SVG またはキャンバスにペイントされたグラデーションとしてレンダリングされます。ヒーローコンテナに合わせて流動的にスケールします。決してクロップしたりタイル化したりしません。</li>
+<li>**顧客ロゴ**: ロゴ ストリップ内でモノクロ SVG としてレンダリングされます。一貫した 24 ピクセルの高さ。</li>
+<li>**コード エディターのモックアップ**: 内部にモノラル テキストがレンダリングされた暗い `` の四角形。レイアウト レベルで画像として扱われます。</li>
+<li>**テンプレート サムネイル**: `` カード クロム内の 16:9 横長。遅延ロード;プレースホルダー状態での一貫したグレースケール パレット。</li>
+</ul>
+<h3 class="md-h3">標高と深さ</h3>
+<p>|レベル |治療 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>|レベル 0 — フラット |影も境界線もありません。 |フルブリードのヒーローバンドと極性が反転したダークセクション。 |</p>
+<p>|レベル 1 — 差し込みヘアライン | `0 0 0 1px ` 1 ピクセルの境界線を挿入します。 |デフォルトのカード クロム — ブランドの普遍的な「このカードが表示されます」という合図。 |</p>
+<p>|レベル 2 — 微妙なドロップ | `0px 1px 1px , 0px 2px 2px ` プラスインセットヘアライン。 |わずかに高さを高めたカード (テンプレート グリッド、マーケティング カード)。 |</p>
+<p>|レベル 3 — ソフト スタック | `0px 2px 2px , 0px 8px 8px -8px ` プラスインセットヘアライン。 | 「中」標高 — フィーチャ グリッド カード。 |</p>
+<p>|レベル 4 — フロート スタック | `0px 2px 2px , 0px 8px 16px -4px ` プラスインセットヘアライン。 | 「大」立面図 - 価格表、吹き出しパネル。 |</p>
+<p>|レベル 5 — モーダル | `0px 1px 1px , 0px 8px 16px -4px , 0px 24px 32px -8px ` プラスインセットヘアライン。 |モーダル/ダイアログ サーフェスとドロップダウン メニュー。 |</p>
+<p>このブランドは、積み重ねられた影 (自然光を偽装するために重ねられた複数の小さなオフセット) を使用しており、8 ピクセルのぼかしの一般的なドロップを 1 つも使用しません。差し込みヘアライン リングが常に追加されるため、カードの端が鮮明なままになります。</p>
+<h4 class="md-h4">装飾の深さ</h4>
+<ul>
+<li>**大気の深度としてのメッシュ グラデーション**: ヒーローのマルチストップ グラデーションは、ブランドの唯一の「大気」効果であり、3D イラストではなく平坦な 2D 背景として適用されます。</li>
+<li>**セクション深度として極性を反転したダーク バンド**: サーフェスを `` から `` (濃いインク) に切り替えることは、ブランドのバンド間の主な深さの手がかりです。</li>
+<li>**インセット シャドウ + ドロップ シャドウ コンボ**: カードのインセット 1 ピクセル リングとマルチストップ ドロップの組み合わせにより、素材の重さを感じることなく「カードがページ上にある」効果が得られます。</li>
+</ul>
+<h3 class="md-h3">図形</h3>
+<h4 class="md-h4">境界線の半径スケール</h4>
+<p>|トークン |値 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>| `` | 0ピクセル |フルブリードのヒーロー/フッターバンド。 |</p>
+<p>| `` | 4ピクセル |最も厳密なインライン ピル — `nav-cta-signup` 半径 6 ピクセルのボタン (__CODEBCK_1048___ にマッピング)。 |</p>
+<p>| `` | 6ピクセル |ブランドの `--geist-radius` トークン — アプリ内ボタン、フォーム入力、ドロップダウン メニューの基本 UI 半径。 |</p>
+<p>| `` | 8ピクセル |ブランドの `--geist-marketing-radius` トークン — フィーチャー カード、テンプレート カード。 |</p>
+<p>| `` | 12ピクセル |わずかに大きいカードクロム (価格カードのバリエーション)。 |</p>
+<p>| `` | 16ピクセル |最大のカード クロム — カードにヒーロー画像キャップが含まれる場合。 |</p>
+<p>| `` | 64ピクセル | 「AI Apps / Web Apps / Ecommerce / Marketing / Platforms」行内のタブゴーストピル。 |</p>
+<p>| `` | 100ピクセル |マーケティング CTA の丸薬 — `button-primary`、__CODEBCK_1058___、「展開の開始」の丸薬。 |</p>
+<p>| `` | 9999ピクセル |アイコンボタンの円形コンテナ、ナビゲーションリンクのゴースト錠剤。 |</p>
+<h4 class="md-h4">写真の幾何学</h4>
+<ul>
+<li>**メッシュ グラデーション**: フルブリード 2D 大気背景、フレームに切り取られることはありません。ページの壁紙として扱われます。</li>
+<li>**顧客ロゴ**: モノクロ SVG、フレックス行で一貫した 24 ピクセルの高さ。</li>
+<li>**コード エディターのモックアップ**: 16:10 暗い長方形、__CODEBCK_1060___ コーナー。</li>
+<li>**テンプレートのサムネイル**: `` クロム内の 16:9 の横長。</li>
+<li>**ショーケース画像**: `` から `` のクロム内に 2:1 または 16:9 を重ね影付きで表示します。</li>
+</ul>
+<h3 class="md-h3">コンポーネント</h3>
+<h4 class="md-h4">ボタン</h4>
+<p>_**`button-primary`** — 正規の半径 100 ピクセルの黒い錠剤、マーケティング スケール。</p>
+<ul>
+<li>背景__CODEBCK_1065___、テキスト__CODEBCK_1066___、__CODEBCK_1067___に設定されたラベル、パディング__CODEBCK_1068___ 12ピクセル、形状__CODEBCK_1069___ 100ピクセル。 マーケティング フレックス レイアウトと組み合わせると、最大 48 ピクセルの高さでレンダリングされます。</li>
+</ul>
+<p>**`button-secondary`** — マーケティング バンド内の黒のプライマリーと組み合わせた白い錠剤。</p>
+<ul>
+<li>背景__CODEBCK_1071___、テキスト__CODEBCK_1072___、__CODEBCK_1073___と同じタイポグラフィ+パディング、形状__CODEBCK_1074___.</li>
+</ul>
+<p>**`button-primary-sm`** — ナビゲーションおよび価格カードの CTA 内で使用される小規模な主要なピル。</p>
+<ul>
+<li>背景__CODEBCK_1076___、テキスト__CODEBCK_1077___、ラベルは__CODEBCK_1078___ (14ピクセル/500)で設定、形状__CODEBCK_1079___.</li>
+</ul>
+<p>**`button-secondary-sm`** — `button-primary-sm`.</p> と組み合わせた小型の白い錠剤
+<ul>
+<li>背景__CODEBCK_1082___、テキスト__CODEBCK_1083___、__CODEBCK_1084___と同じタイポグラフィと形状。</li>
+</ul>
+<p>_**`tab-ghost`** — 中央行のタブ ピル (「AI アプリ / ウェブ アプリ / e コマース / マーケティング / プラットフォーム」)。</p>
+<ul>
+<li>背景__CODEBCK_1086___、テキスト__CODEBCK_1087___、__CODEBCK_1088___に設定されたラベル、パディング__CODEBCK_1089___、形状__CODEBCK_1090___ 64ピクセル</li>
+</ul>
+<p>**`icon-button-circular`** — 円形のアイコン コンテナ (多くの場合「?」または矢印が内側にあります)。</p>
+<ul>
+<li>背景__CODEBCK_1092___、暗いアイコン、1ピクセルの実線ヘアライン枠、形状__CODEBCK_1093___.</li>
+</ul>
+<p>**ナビゲーション CTA:**</p>
+<p>**`nav-cta-signup`** — ナビゲーション行にある小さな黒い「サインアップ」ボタン。</p>
+<ul>
+<li>背景 ``、テキスト ``、ラベル ``、パディング `0px `、高さ 28 ピクセル、形状 `` 6 ピクセル (ブランドの`--geist-radius`).</li>
+</ul>
+<p>**`nav-cta-login`** — ナビゲーションの白い「ログイン」ボタン</p>
+<ul>
+<li>背景__CODEBCK_1102___、テキスト__CODEBCK_1103___、__CODEBCK_1104___と同じタイポグラフィ/高さ/形状。</li>
+</ul>
+<p>_**`nav-cta-ask-ai`** — 薄い枠線が付いた小さな「AI に聞く」ボタン。</p>
+<ul>
+<li>背景__CODEBCK_1106___、テキスト__CODEBCK_1107___、1ピクセルの実線__CODEBCK_1108___境界線(__CODEBCK_1109___として抽出)、同じタイポグラフィ/高さ/形状。</li>
+</ul>
+<h4 class="md-h4">カードとコンテナ</h4>
+<p>**`card-marketing`** — 正規のマーケティング機能カード (3 枚構成のセクション カード)。</p>
+<ul>
+<li>背景__CODEBCK_1111___、テキスト__CODEBCK_1112___、パディング__CODEBCK_1113___ 24ピクセル、形状__CODEBCK_1114___ 8ピクセル（__CODEBCK_1115___）。レベル 3 のソフトスタック シャドウをサポートします。</li>
+</ul>
+<p>_**`card-marketing-large`** — 「コンピューティング モデル」/「AI ゲートウェイ」コールアウトに使用される大きなマーケティング カード。</p>
+<ul>
+<li>背景__CODEBCK_1117___、テキスト__CODEBCK_1118___、パディング__CODEBCK_1119___、形状__CODEBCK_1120___ 12ピクセル。 レベル 4 のフロート スタック シャドウを保持します。</li>
+</ul>
+<p>_**`card-soft`** — クラスター グループ内で使用されるソフトな色合いのカード (キャンバス ソフトよりも明るい)。</p>
+<ul>
+<li>背景__CODEBCK_1122___、テキスト__CODEBCK_1123___、パディング__CODEBCK_1124___、形状__CODEBCK_1125___.</li>
+</ul>
+<p>**`template-card`** — 「最初のアプリのデプロイ」グリッドのデプロイ テンプレート カード。</p>
+<ul>
+<li>背景__CODEBCK_1127___、テキスト__CODEBCK_1128___、パディング__CODEBCK_1129___ 16ピクセル、形状__CODEBCK_1130___ 8ピクセル。 16:9 のサムネイルが上部に表示されます。</li>
+</ul>
+<p>_**`code-editor-mockup`** — マーケティング バンド内のダーク コード プレビュー サーフェス。</p>
+<ul>
+<li>背景__CODEBCK_1132___、テキスト__CODEBCK_1133___、本文__CODEBCK_1134___ (13ピクセル/ガイストモノ)、パディング__CODEBCK_1135___ 24ピクセル、形状__CODEBCK_1136___ 8ピクセル</li>
+</ul>
+<p>**`pricing-card`** — デフォルトの価格帯カード。</p>
+<ul>
+<li>背景__CODEBCK_1138___、テキスト__CODEBCK_1139___、パディング__CODEBCK_1140___ 32ピクセル、形状__CODEBCK_1141___ 12ピクセル。内部: `` に階層名、__CODEBCK_1143___ に価格、__CODEBCK_1144___ 行に機能リスト、下部に CTA。</li>
+</ul>
+<p>_**`pricing-card-featured`** — 極性を反転した「Pro」層カード。</p>
+<ul>
+<li>背景__CODEBCK_1146___、テキスト__CODEBCK_1147___、__CODEBCK_1148___と同じ形状とパディング。 CTA は `button-secondary-sm` (黒いカードに白い錠剤) に反転されます。</li>
+</ul>
+<h4 class="md-h4">入力とフォーム</h4>
+<p>**`form-input`** — 正規のテキスト入力。</p>
+<ul>
+<li>背景__CODEBCK_1151___、テキスト__CODEBCK_1152___、1ピクセルのソリッド__CODEBCK_1153___の境界線、本文__CODEBCK_1154___（14ピクセル）、パディング__CODEBCK_1155___、高さ40ピクセル（ブランドの`--geist-form-height`)、形状__CODEBCK_1157___ 6 ピクセル</li>
+</ul>
+<p>**`form-input-sm`** — タイトなフォーム向けの高さの低いバリアント (高さ 32 ピクセル)。</p>
+<ul>
+<li>_`form-input` と同じですが、高さは 32 ピクセルです (`--geist-form-small-height`)。</li>
+</ul>
+<p>_**`form-input-lg`** — ヒーロー CTA 用の高さの大きいバリアント (高さ 48 ピクセル)。</p>
+<ul>
+<li>_`form-input` と同じですが、高さは 48 ピクセルです (_`--geist-form-large-height`)。 `` 16 ピクセルの本文。</li>
+</ul>
+<h4 class="md-h4">ナビゲーション</h4>
+<p>**`nav-bar`** — スティッキートップナビゲーション</p>
+<ul>
+<li>背景__CODEBCK_1166___、テキスト__CODEBCK_1167___、高さ64ピクセル（ブランドの__CODEBCK_1168___）、パディング__CODEBCK_1169___。レイアウト: 左にロゴ、中央にリンク行、右に「Ask AI / ログイン / サインアップ」クラスター。</li>
+</ul>
+<p>**`nav-link`** — `nav-bar`.</p> 内の中央にあるリンク行
+<ul>
+<li>テキスト__CODEBCK_1172___、__CODEBCK_1173___で設定、パディング__CODEBCK_1174___、形状__CODEBCK_1175___ (ゴーストピル - ホバー時またはアクティブ時にのみ表示されますが、半径は文書化されます)。</li>
+</ul>
+<p>**`footer`** — 下部の 4 列ナビゲーション</p>
+<ul>
+<li>背景__CODEBCK_1177___、テキスト__CODEBCK_1178___、パディング__CODEBCK_1179___。 `` の眉列ラベル (大文字のモノラル効果)。 ``.</li> の行をリンクします
+</ul>
+<h4 class="md-h4">署名コンポーネント</h4>
+<p>_**`hero-band`** — メッシュ グラデーションの背景を持つ白いヒーロー。</p>
+<ul>
+<li>背景__CODEBCK_1183___ (一部の表面では__CODEBCK_1184___)、テキスト__CODEBCK_1185___、パディング__CODEBCK_1186___。内部: 見出しの上に小さなモノラルのバッジ、__CODEBCK_1187___ の見出し (文例、ピリオドで終わる)、__CODEBCK_1188___ の本文リード、__CODEBCK_1189___ + `button-secondary` の CTA 行。メッシュ グラデーションは後ろにあり、バンドのほぼ上半分を占めるようにスケールされます。</li>
+</ul>
+<p>**`feature-mesh-band`** — フィーチャ コピーが上部にあるメッシュ グラデーションの大気背景をホストする 2 番目のセクション。</p>
+<ul>
+<li>背景__CODEBCK_1192___、テキスト__CODEBCK_1193___、パディング__CODEBCK_1194___。 `` のセクション見出し; ``.</li> の支持体
+</ul>
+<p>**`showcase-band-light`** — ソフト キャンバス セクション (「最初のアプリを数秒でデプロイする」)。</p>
+<ul>
+<li>背景__CODEBCK_1198___、テキスト__CODEBCK_1199___、パディング__CODEBCK_1200___.</li>
+</ul>
+<p>_**`showcase-band-dark`** — 極性反転されたダーク バンド (「すべてのワークロードのコンピューティング モデル」)。</p>
+<ul>
+<li>背景__CODEBCK_1202___、テキスト__CODEBCK_1203___、パディング__CODEBCK_1204___。 `` のセクション見出し (黒地に白)。多くの場合、バンドとフラッシュする__CODEBCK_1206___が含まれます。</li>
+</ul>
+<p>**`logo-strip`** — ページの上部近くにある顧客ロゴの折り返し行。</p>
+<ul>
+<li>背景__CODEBCK_1208___、テキスト__CODEBCK_1209___、パディング__CODEBCK_1210___。ロゴは、一貫した高さでモノクロ SVG としてレンダリングされます。</li>
+</ul>
+<p>**`badge-secondary`** — 小さなインライン メタデータ ピル (「新規」、「ベータ」、「ライブ」)。</p>
+<ul>
+<li>背景__CODEBCK_1212___、テキスト__CODEBCK_1213___、本文__CODEBCK_1214___、パディング__CODEBCK_1215___、形状__CODEBCK_1216___.</li>
+</ul>
+<p>**`banner-marketing`** — ページの上部にある「X の紹介」というアナウンスメント ピル。</p>
+<ul>
+<li>背景__CODEBCK_1218___、テキスト__CODEBCK_1219___、本文__CODEBCK_1220___、パディング__CODEBCK_1221___、形状__CODEBCK_1222___.</li>
+</ul>
+<p>**`link-inline`** — 本文のインライン リンク。</p>
+<ul>
+<li>テキスト__CODEBCK_1224___ (``)、本文は__CODEBCK_1226___、下線付き。</li>
+</ul>
+<h4 class="md-h4">_例 (説明)</h4>
+<p>> 自動派生キットミラー デモンストレーション サーフェス (`scripts/derive-examples-block.mjs`)。各 `ex-*` エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (`/preview-design`、__CODEBCK_1230___) は同じ 10 個のサーフェスを一貫して再スキンします。 `TO_FILL` マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<p>_**`ex-pricing-tier`** — デフォルトの価格帯カード。 ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
+<ul>
+<li>プロパティ: `backgroundColor`、__CODEBCK_1234___、__CODEBCK_1235___、__CODEBCK_1236___、__CODEBCK_1237___</li>
+</ul>
+<p>_**`ex-pricing-tier-featured`** — 注目/ハイライト層 — 極性反転サーフェス (ライト モードでは暗い塗りつぶし + 明るいテキスト、ダーク モードでは明るい塗りつぶし + 暗いテキスト)。</p>
+<ul>
+<li>プロパティ: `backgroundColor`、__CODEBCK_1240___、__CODEBCK_1241___、__CODEBCK_1242__HTMLTAG_808___
+</ul>
+<p>**`ex-product-selector`** — 含まれるもの概要カード — SaaS / B2B 業種向けに再利用されています (文字通りの製品ギャラリーではありません)。</p>
+<ul>
+<li>プロパティ: `backgroundColor`、__CODEBCK_1245___、__CODEBCK_1246___</li>
+</ul>
+<p>_**`ex-cart-drawer`** — サブスクリプションの概要 — SaaS / B2B 用に再利用されました (文字通りのカートではなく、アドオンごとの品目)。</p>
+<ul>
+<li>プロパティ: `backgroundColor`、__CODEBCK_1249___、__CODEBCK_1250___、__CODEBCK_1251___</li>
+</ul>
+<p>**`ex-app-shell-row`** — App Shell サンプル内のサイドバーのナビゲーション行。アクティブな状態では、ブランドのプライマリを指標として使用します。</p>
+<ul>
+<li>プロパティ: `backgroundColor`、__CODEBCK_1254___、__CODEBCK_1255___、__CODEBCK_1256__HTMLTAG_826___
+</ul>
+<p>_**`ex-data-table-cell`** — デフォルトのデータテーブル th + td chrome。ヘッダーにはモノキャップの眉毛タイポグラフィが使用されています。 body は body-sm を使用します。</p>
+<ul>
+<li>プロパティ: `headerBackground`、__CODEBCK_1259___、__CODEBCK_1260___、__CODEBCK_1261___、__CODEBCK_1262__HTMLTAG_832___
+</ul>
+<p>_**`ex-auth-form-card`** — サインイン/サインアップ カード。テキスト入力プリミティブを内部に備えた機能カード クロムを再利用します。</p>
+<ul>
+<li>プロパティ: `backgroundColor`、__CODEBCK_1265___、__CODEBCK_1266___</li>
+</ul>
+<p>**`ex-modal-card`** — モーダル ダイアログ サーフェス — 影が高くなったフィーチャー カードと同じクロム。</p>
+<ul>
+<li>プロパティ: `backgroundColor`、__CODEBCK_1269___、__CODEBCK_1270___</li>
+</ul>
+<p>**`ex-empty-state-card`** — 空の状態のイラスト フレーム。</p>
+<ul>
+<li>プロパティ: `backgroundColor`、__CODEBCK_1273___、__CODEBCK_1274___、__CODEBCK_1275__HTMLTAG_850___
+</ul>
+<p>**`ex-toast`** — トースト通知面 — フィーチャー カードの形状 + 中程度の影。</p>
+<ul>
+<li>プロパティ: `backgroundColor`、__CODEBCK_1278___、__CODEBCK_1279___、__CODEBCK_1280___</li>
+</ul>
+<h3 class="md-h3">推奨事項と禁止事項</h3>
+<h4 class="md-h4">実行</h4>
+<ul>
+<li>ページ全体のプライマリ CTA 用に__CODEBCK_1281___ (``) を予約します。黒インクが変換対象です。</li>
+<li>すべてのマーケティング スケールの CTA には `` 100 ピクセルを使用し、ナビゲーション スケールのボタンには `` 6 ピクセルを使用します。 2 つの錠剤スケールは意図的に共存しています。</li>
+<li>すべての見出しを__CODEBCK_1285___ ウェイト 600、文単位、ピリオドで終了することがよくあります。積極的なネガティブな追跡も声の一部です。</li>
+<li>ブランド メッシュ グラデーションは、ヒーロー スケールでのみ雰囲気の装飾として使用します。決してアイコンに縮小したり、単色に減らしたりしないでください。</li>
+<li>_単一の重いドロップではなく、レイヤーを重ねたシャドウ (ヘアラインが差し込まれた複数の小さなオフセット)。 素材よりもブランドの格上げが落ち着いています。</li>
+<li>__CODEBCK_1286___ → `` → `` 極性反転バンドでページ サーフェスを循環します。暗い帯は深度の手がかりです。</li>
+<li>_`` / `` ですべてのコード ブロックと技術的な眉毛を設定します。 Mono はプラットフォームの声です。</li>
+</ul>
+<h4 class="md-h4">しないでください</h4>
+<ul>
+<li>6 番目のアクセント カラーを導入しないでください。このブランドは、インク + グレー + 4 ペアのグラデーション パレットで運営されています。新しいアクセントにより声が平坦になります。</li>
+<li>_見出しをすべて大文字で表示しないでください。文例 + ネガティブ トラッキングについては交渉の余地がありません。</li>
+<li>カードに重いドロップシャドウを 1 つも落とさないでください。ブランドのエレベーションは、積み重ねられた小さなオフセット + ヘアライン リングによって構築されます。</li>
+<li>ブランドのグラデーションをアイコンのスケールや単色の縮小形式でレンダリングしないでください。グラデーションはヒーロー スケールでのみ有効です。</li>
+<li>ウェイト 700 を持たない幾何学模様を宣伝しないでください。ブランドのディスプレイの上限は 600 です。</li>
+<li>同じ画面上で、マーケティング用の 100 ピクセルの錠剤 CTA 図形と 6 ピクセルのナビゲーション半径を組み合わせないでください。スケールを選択してそこに留まります。</li>
+<li>モノフェイスに本文段落を設定しないでください。モノラルはコードと技術ラベルのみを対象としています。</li>
+</ul></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_insights">デザインインサイト</h2>
+  <div class="body-section">
+    <div><h3 class="md-h3">Practical Takeaways for Designers</h3>
+    <p>Studying Vercel's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Vercel applies its tokens at <a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a>.</p>
+    <h3 class="md-h3">Practical Takeaways for Designers</h3>
+    <p>Studying Vercel's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Vercel applies its tokens at <a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a>.</p>
+    <h3 class="md-h3">Practical Takeaways for Designers</h3>
+    <p>Studying Vercel's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Vercel applies its tokens at <a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a>.</p>
+    <h3 class="md-h3">Related Design Systems</h3>
+    <p>Explore similar design languages from the same category:</p>
+    <ul><li><a href="/ja/companies/cursor">Cursor Design System</a></li>
+    <li><a href="/ja/companies/sanity">Sanity Design System</a></li>
+    <li><a href="/ja/companies/mintlify">Mintlify Design System</a></li>
+    <li><a href="/ja/companies/linear.app">Linear Design System</a></li></ul>
+  </div>
+</section>
+<section class="section seo-faq" id="faq">
+<h2 data-lang-content data-en="Frequently Asked Questions" data-ko="자주 묻는 질문" data-ja="よくある質問">よくある質問</h2>
+<div class="seo-qa"><h3>Q. What are Vercel&#x27;s brand colors?</h3><p data-lang-content data-en="The Vercel palette uses 36 colors, led by primary (#171717), on-primary (#ffffff), ink (#171717), body (#4d4d4d), mute (#888888). The primary brand color is primary (#171717)." data-ko="Vercel 팔레트는 36개 컬러로 구성되며, 대표적으로 primary (#171717), on-primary (#ffffff), ink (#171717), body (#4d4d4d), mute (#888888)를 사용합니다. 주요 브랜드 컬러는 primary (#171717)입니다." data-ja="Vercelのパレットは36色で構成され、代表色は primary (#171717), on-primary (#ffffff), ink (#171717), body (#4d4d4d), mute (#888888) です。メインブランドカラーは primary（#171717）です。">Vercelのパレットは36色で構成され、代表色は primary (#171717), on-primary (#ffffff), ink (#171717), body (#4d4d4d), mute (#888888) です。メインブランドカラーは primary（#171717）です。</p></div>
+<div class="seo-qa"><h3>Q. What fonts does the Vercel design system use?</h3><p data-lang-content data-en="Display type is set in Geist at 48px / weight 600, while body and UI text uses Geist at 12px / weight 400." data-ko="디스플레이 타입은 Geist 48px / 굵기 600, 본문과 UI 텍스트는 Geist 12px / 굵기 400를 사용합니다." data-ja="ディスプレイは Geist 48px / ウェイト 600、本文と UI は Geist 12px / ウェイト 400 を使います。">ディスプレイは Geist 48px / ウェイト 600、本文と UI は Geist 12px / ウェイト 400 を使います。</p></div>
+<div class="seo-qa"><h3>Q. What kind of website is Vercel?</h3><p data-lang-content data-en="Vercel is a Developer Tools &amp; IDEs brand. Its design system documents 36 colors, 14 type styles and a 9-step border-radius scale." data-ko="Vercel는 개발자 도구·IDE 브랜드입니다. 이 페이지에는 36개 컬러, 14개 타이포 스타일, 9개 보더 반경 스케일이 정리되어 있습니다." data-ja="Vercelは開発者ツール・IDEブランドです。このページには 36 色、14 種のタイポグラフィ、9 段階のボーダー半径がまとめられています。">Vercelは開発者ツール・IDEブランドです。このページには 36 色、14 種のタイポグラフィ、9 段階のボーダー半径がまとめられています。</p></div>
+<div class="seo-qa"><h3>Q. What border radius values does Vercel use?</h3><p data-lang-content data-en="The radius scale runs from none (0px) to xl (16px): none (0px), xs (4px), sm (6px), md (8px), lg (12px), xl (16px)." data-ko="반경 스케일은 none (0px)에서 xl (16px)까지 none (0px), xs (4px), sm (6px), md (8px), lg (12px), xl (16px) 순서로 구성됩니다." data-ja="半径スケールは none (0px) から xl (16px) まで none (0px), xs (4px), sm (6px), md (8px), lg (12px), xl (16px) の順で使われます。">半径スケールは none (0px) から xl (16px) まで none (0px), xs (4px), sm (6px), md (8px), lg (12px), xl (16px) の順で使われます。</p></div>
+<div class="seo-qa"><h3>Q. Where can I see the Vercel design system?</h3><p data-lang-content data-en="This page shows Vercel&#x27;s color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese." data-ko="이 페이지에서 Vercel의 컬러 팔레트, 타이포그래피, 컴포넌트, 보더 반경, 디자인 철학을 영어·한국어·일본어로 확인할 수 있습니다." data-ja="このページで Vercel のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。">このページで Vercel のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。</p></div>
+</section>
+<section class="section seo-related" id="related"><h2 data-lang-content data-en="Related Design Systems" data-ko="관련 디자인 시스템" data-ja="関連デザインシステム">関連デザインシステム</h2><div class="seo-related-grid"><a class="seo-related-card" href="/ja/companies/cursor" title="Cursor Design System"><span class="seo-related-dots"><i style="background:#f54e00"></i><i style="background:#d04200"></i><i style="background:#26251e"></i></span><span>Cursor</span></a><a class="seo-related-card" href="/ja/companies/expo" title="Expo Design System"><span class="seo-related-dots"><i style="background:#000000"></i><i style="background:#1a1a1a"></i><i style="background:#0d74ce"></i></span><span>Expo</span></a><a class="seo-related-card" href="/ja/companies/raycast" title="Raycast Design System"><span class="seo-related-dots"><i style="background:#ffffff"></i><i style="background:#e8e8e8"></i><i style="background:#000000"></i></span><span>Raycast</span></a><a class="seo-related-card" href="/ja/companies/sanity" title="Sanity Design System"><span class="seo-related-dots"><i style="background:#0b0b0b"></i><i style="background:#000000"></i><i style="background:#f36458"></i></span><span>Sanity</span></a><a class="seo-related-card" href="/ja/companies/superhuman" title="Superhuman Design System"><span class="seo-related-dots"><i style="background:#1b1938"></i><i style="background:#0e0c1f"></i><i style="background:#ffffff"></i></span><span>Superhuman</span></a><a class="seo-related-card" href="/ja/companies/warp" title="Warp Design System"><span class="seo-related-dots"><i style="background:#f7f5f0"></i><i style="background:#2b2622"></i><i style="background:#f7f5f0"></i></span><span>Warp</span></a></div></section>
+</main>
+<footer>
+  <span data-lang="footer">awesome-design-md ベース — 76のデザインシステム</span> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/research/">Research</a> &middot; <a href="https://github.com/flffkaos-pixel/everyone-s-design">GitHub</a>
+</footer>
+
+<script>
+
+const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
+const D10N = {"en": {"hero_title": "Welcome to Vercel", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Vercel에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Vercelへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
+function setLang(lang){
+  try { localStorage.setItem("lang", lang); } catch(e) {}
+
+  document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-lang]").forEach(el => {
+    const key = el.dataset.lang;
+    if (L10N[key] && L10N[key][lang]) el.textContent = L10N[key][lang].replace(/\{count\}/g, "76");
+  });
+  document.querySelectorAll("[data-lang-content]").forEach(el => {
+    const val = el.getAttribute("data-" + lang);
+    if (val) el.textContent = val;
+  });
+  document.querySelectorAll("[data-lang-hero-title]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_title || el.dataset.langHeroTitle;
+  });
+  document.querySelectorAll("[data-lang-hero-desc]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_desc || el.dataset.langHeroDesc;
+  });
+  document.querySelectorAll("[data-lang-body]").forEach(container => {
+    ["en","ko","ja"].forEach(l => {
+      container.querySelectorAll("[data-lang-body-" + l + "]").forEach(el => {
+        el.style.display = l === lang ? "block" : "none";
+      });
+    });
+  });
+}
+document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+  btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
+});
+const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
+setLang(__savedLang);
+const savedTheme = localStorage.getItem("theme") || "dark";
+if (savedTheme === "light") document.body.classList.add("light");
+const themeBtn = document.getElementById("themeToggle");
+if (themeBtn) {
+  themeBtn.textContent = savedTheme === "light" ? "☀️" : "🌙";
+  themeBtn.addEventListener("click", () => {
+    const isLight = document.body.classList.toggle("light");
+    localStorage.setItem("theme", isLight ? "light" : "dark");
+    themeBtn.textContent = isLight ? "☀️" : "🌙";
+  });
+}
+</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What are Vercel's brand colors?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Vercel palette uses 36 colors, led by primary (#171717), on-primary (#ffffff), ink (#171717), body (#4d4d4d), mute (#888888). The primary brand color is primary (#171717)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What fonts does the Vercel design system use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Display type is set in Geist at 48px / weight 600, while body and UI text uses Geist at 12px / weight 400."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What kind of website is Vercel?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Vercel is a Developer Tools & IDEs brand. Its design system documents 36 colors, 14 type styles and a 9-step border-radius scale."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What border radius values does Vercel use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The radius scale runs from none (0px) to xl (16px): none (0px), xs (4px), sm (6px), md (8px), lg (12px), xl (16px)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I see the Vercel design system?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This page shows Vercel's color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese."
+   }
+  }
+ ]
+}</script>
+
+<section class="tk-cta" style="max-width:900px;margin:40px auto 72px;padding:0 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <div style="border:1px solid #232733;border-radius:14px;padding:24px 26px;background:#111318">
+    <h2 style="font-size:19px;font-weight:700;margin:0 0 8px;letter-spacing:-.3px">Vercel デザイントークン</h2>
+    <p style="font-size:14px;color:#a9b0be;line-height:1.7;margin:0 0 16px">Vercel のカラーパレットとタイポグラフィスケールを、機械が読めるトークンとして書き出しました。CSS カスタムプロパティとしてそのまま組み込むか、トークンパイプラインへ JSON を渡してください。</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <a href="/tokens/vercel.css" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;background:#0071e3;color:#fff;text-decoration:none">CSS をダウンロード</a>
+      <a href="/tokens/vercel.json" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">JSON をダウンロード</a>
+      <a href="/ja/tokens/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">76 ブランドすべて</a>
+      <a href="/ja/pro/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">Pro パック: Figma, Tailwind, React</a>
+    </div>
+    <p style="font-size:12px;color:#6f7683;margin:16px 0 0">このトークンで構築する: <a href="https://www.figma.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Figma</a> &middot; <a href="https://tailwindcss.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Tailwind CSS</a> &middot; <a href="https://fontshare.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Fontshare</a></p>
+  </div>
+</section>
+</body>
+</html>

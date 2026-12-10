@@ -1,0 +1,771 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revolut 디자인 시스템 - 컬러 팔레트, 폰트, 컴포넌트 | Everyone's Design</title>
+<meta name="description" content="Revolut 웹사이트의 디자인 시스템을 분석한 결과입니다. HEX 컬러 32개, 타이포그래피 스타일 16개, 컴포넌트 21개, 모서리 반경 값을 확인하고 CSS 변수로 바로 가져올 수 있습니다.">
+<meta name="keywords" content="Revolut, design system, UI design, design tokens, color palette, typography, brand design">
+<meta name="author" content="Everyone's Design">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a10b2e74042cf8d007b">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://www.google-analytics.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://ep1.adtrafficquality.google">
+<link rel="preconnect" href="https://ep2.adtrafficquality.google">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HR5F82LKBW');
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://everyonesdesign.pages.dev/ko/companies/revolut">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/companies/revolut">
+<link rel="alternate" hreflang="ko" href="https://everyonesdesign.pages.dev/ko/companies/revolut">
+<link rel="alternate" hreflang="ja" href="https://everyonesdesign.pages.dev/ja/companies/revolut">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/companies/revolut">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Revolut Design System &mdash; Everyone's Design">
+<meta property="og:description" content="Revolut&#x27;s marketing surfaces pair a stark black canvas with the brand&#x27;s
+cobalt-violet (`#494fdf`) and a wide accent palette of deep, fully-saturated
+product colours — teal, light-blue, deep pink, ligh">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/companies/revolut">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta name="twitter:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:site_name" content="Everyone's Design">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Revolut Design System &mdash; Everyone's Design">
+<meta name="twitter:description" content="Revolut&#x27;s marketing surfaces pair a stark black canvas with the brand&#x27;s
+cobalt-violet (`#494fdf`) and a wide accent palette of deep, fully-saturated
+product colours — teal, light-blue, deep pink, ligh">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Revolut Design System",
+ "keywords": "Revolut design system, Revolut colors, Revolut typography, Revolut brand",
+ "datePublished": "2026-05-19",
+ "dateModified": "2026-10-02",
+ "articleSection": "Fintech & Crypto",
+ "author": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/"
+ },
+ "description": "Revolut&#x27;s marketing surfaces pair a stark black canvas with the brand&#x27;s\r\ncobalt-violet (`#494fdf`) and a wide accent palette of deep",
+ "url": "https://everyonesdesign.pages.dev/companies/revolut",
+ "image": "https://everyonesdesign.pages.dev/og-image.png",
+ "inLanguage": "en",
+ "about": {
+  "@type": "Thing",
+  "name": "Revolut Design System"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://everyonesdesign.pages.dev/icon.png"
+  },
+  "sameAs": [
+   "https://github.com/flffkaos-pixel"
+  ]
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://everyonesdesign.pages.dev/companies/revolut"
+ }
+}</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{"@type":"ListItem","position":1,"name":"Everyone's Design","item":"https://everyonesdesign.pages.dev/"},
+{"@type":"ListItem","position":2,"name":"Revolut","item":"https://everyonesdesign.pages.dev/companies/revolut"}
+]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "speakable": {"@type": "SpeakableSpecification", "xpath": ["/html/body//header//h1", "/html/body//header//p[@class='desc-text']", "/html/body//section[1]//h2"]}, "name": "Revolut Design System", "inLanguage": ["en", "ko", "ja"]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#86868b;--lang-bar-bg:rgba(10,10,10,0.95);--lang-bar-border:#222;--btn-border:#333;--btn-color:#9d9d9d;--btn-active-bg:#ffffff;--btn-active-color:#000000;--footer-border:#222;--h2-border:#222;--body-section-bg:#141414}
+body.light{--bg:#ffffff;--text:#1d1d1f;--card:#f5f5f7;--card-border:#e5e5e5;--muted:#999;--soft:#6e6e73;--lang-bar-bg:rgba(255,255,255,0.95);--lang-bar-border:#e5e5e5;--btn-border:#d2d2d7;--btn-color:#86868b;--btn-active-bg:#0071e3;--btn-active-color:#ffffff;--footer-border:#e5e5e5;--h2-border:#e5e5e5;--body-section-bg:#f5f5f7}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s}
+.lang-bar{position:sticky;top:0;z-index:100;background:var(--lang-bar-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--lang-bar-border);padding:0 24px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.lang-bar .lang-left a{color:var(--soft);text-decoration:none;font-size:13px;transition:color .15s}
+.lang-bar .lang-left a:hover{color:var(--text)}
+.lang-bar .lang-right{display:flex;align-items:center;gap:8px}
+.lang-selector{display:flex;gap:4px}
+.lang-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.lang-btn.active{background:var(--btn-active-bg);color:var(--btn-active-color);border-color:var(--btn-active-bg)}
+.lang-btn:hover:not(.active){color:var(--text);border-color:var(--soft)}
+.theme-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.theme-btn:hover{color:var(--text);border-color:var(--soft)}
+.breadcrumb{max-width:1200px;margin:0 auto;padding:16px 24px 0;font-size:12px;color:var(--muted)}
+.breadcrumb a{color:var(--soft);text-decoration:none}
+.breadcrumb a:hover{color:var(--text)}
+.hero{max-width:1200px;margin:0 auto;padding:32px 24px 20px}
+.hero h1{font-size:28px;font-weight:700;letter-spacing:-0.5px}
+.hero .desc-text{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.6;max-width:800px}
+.section{max-width:1200px;margin:0 auto;padding:0 24px 32px}
+.section h2{font-size:16px;font-weight:600;margin-bottom:12px;padding-bottom:5px;border-bottom:1px solid var(--h2-border)}
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}
+.swatch-card{border-radius:8px;padding:14px;min-height:64px;display:flex;align-items:flex-end;cursor:default}
+.swatch-card:hover{transform:scale(1.03);transition:transform .15s}
+.swatch-label{display:flex;flex-direction:column;gap:1px;font-size:12px}
+.swatch-label strong{font-size:12px;font-weight:600}
+.types-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.type-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.type-sample{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:8px;color:var(--text)}
+.type-meta{font-size:12px;color:var(--muted)}
+.type-meta strong{display:block;font-size:12px;color:var(--soft)}
+.comps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.comp-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.comp-preview{text-align:center;margin-bottom:8px;font-size:12px;font-weight:500}
+.comp-meta{font-size:12px;color:var(--muted)}
+.comp-meta strong{display:block;font-size:12px;color:var(--soft)}
+.radius-grid{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.radius-item{display:flex;flex-direction:column;align-items:center;gap:4px}
+.radius-sample{flex-shrink:0;border:2px solid var(--card-border)}
+.radius-label{font-size:12px;color:var(--muted)}
+.body-section{background:var(--body-section-bg);border-radius:12px;padding:24px;max-height:400px;overflow-y:auto;border:1px solid var(--card-border)}
+.body-section::-webkit-scrollbar{width:6px}
+.body-section::-webkit-scrollbar-thumb{background:var(--card-border);border-radius:3px}
+.body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
+.body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
+.body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section ul{margin:4px 0;padding-left:16px}
+.body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
+.body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
+.body-section strong{color:var(--text)}
+.empty-state{color:var(--muted);font-size:13px;padding:6px 0}
+.preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+footer a:hover{color:var(--text)}
+
+.body-section a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
+</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<style>
+.seo-faq,.seo-related{--sf-bg:rgba(127,127,127,.07);--sf-bd:rgba(127,127,127,.28)}
+.seo-qa{margin:0 0 12px;padding:14px 16px;background:var(--sf-bg);border:1px solid var(--sf-bd);border-radius:12px}
+.seo-qa h3{font-size:15px;margin:0 0 6px;font-weight:600}
+.seo-qa p{margin:0;font-size:14.5px;line-height:1.65;opacity:.85}
+.seo-related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+.seo-related-card{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--sf-bd);border-radius:12px;background:var(--sf-bg);color:inherit;text-decoration:none;font-size:14px;font-weight:600;transition:border-color .15s,transform .15s}
+.seo-related-card:hover{border-color:#5865f2;transform:translateY(-2px)}
+.seo-related-dots{display:flex;gap:3px;flex:0 0 auto}
+.seo-related-dots i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(127,127,127,.35)}
+</style>
+<style>.lang-btn{text-decoration:none;display:inline-block;line-height:1.5}</style>
+</head>
+<body>
+
+<nav class="lang-bar" aria-label="Language selector">
+  <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
+  <div class="lang-right">
+    <div class="lang-selector">
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/revolut" hreflang="ko">한국어</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/revolut" hreflang="en">English</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/revolut" hreflang="ja">日本語</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/ko/">Everyone's Design</a> <span>/</span> <span>Revolut</span>
+</nav>
+<main>
+<header class="hero">
+  <h1>Revolut</h1>
+  <div class="desc-wrap">
+    <p class="desc-text" data-lang-content data-en="Revolut&#x27;s marketing surfaces pair a stark black canvas with the brand&#x27;s
+cobalt-violet (`#494fdf`) and a wide accent palette of deep, fully-saturated
+product colours — teal, light-blue, deep pink, light-green, warning orange.
+The system reads as fintech-meets-product-brochure: oversized 80px–136px
+Aeonik Pro display headlines, generous whitespace, photography-led hero
+bands, and full-width product " data-ko="Revolut의 마케팅 표면은 브랜드의 뚜렷한 검정색 캔버스와 짝을 이룹니다.
+코발트-보라색(`#494fdf`)과 깊고 포화된 색상의 넓은 액센트 팔레트
+제품 색상 - 청록색, 연한 파란색, 진한 분홍색, 연한 녹색, 경고 주황색.
+시스템은 fintech-meets-product-brochure: overised 80px–136px로 표시됩니다.
+Aeonik Pro 디스플레이 헤드라인, 넉넉한 공백, 사진 중심의 영웅
+밴드 및 전폭 제품 모형(카드, 전화기, 단말기)은 다음과 같이 표시됩니다.
+검은색에 가까운 부분 안에 있는 영웅 개체. 대부분의 표면은 검은색이거나
+황백색; 알약 모양의 버튼과 둥근 12/20픽셀 콘텐츠 카드는
+소비자 금융 앱은 장난스러운 영역을 넘지 않고도 느껴집니다." data-ja="Revolut のマーケティング面は、真っ黒なキャンバスとブランドのロゴを組み合わせています。
+コバルトバイオレット (`#494fdf`) と深く完全に飽和した幅広いアクセントパレット
+製品の色 - ティール、ライトブルー、ディープピンク、ライトグリーン、警告オレンジ。
+このシステムは、fintech-meets-product-brochure として表示されます: 特大 80px ～ 136px
+Aonik Pro ディスプレイの見出し、たっぷりとした余白、写真主導のヒーロー
+バンド、および全幅の製品モックアップ (カード、電話、端末) が次のように表示されます。
+ほぼ黒のセクション内のヒーロー オブジェクト。ほとんどの表面は黒色か、
+オフホワイト。錠剤の形をしたボタンと丸い 12/20 ピクセルのコンテンツ カードには、
+遊び心の領域に入ることなく、消費者向け金融アプリのような雰囲">Revolut의 마케팅 표면은 브랜드의 뚜렷한 검정색 캔버스와 짝을 이룹니다.
+코발트-보라색(`#494fdf`)과 깊고 포화된 색상의 넓은 액센트 팔레트
+제품 색상 - 청록색, 연한 파란색, 진한 분홍색, 연한 녹색, 경고 주황색.
+시스템은 fintech-meets-product-brochure: overised 80px–136px로 표시됩니다.
+Aeonik Pro 디스플레이 헤드라인, 넉넉한 공백, 사진 중심의 영웅
+밴드 및 전폭 제품 모형(카드, 전화기, 단말기)은 다음과 같이 표시됩니다.
+검은색에 가까운 부분 안에 있는 영웅 개체. 대부분의 표면은 검은색이거나
+황백색; 알약 모양의 버튼과 둥근 12/20픽셀 콘텐츠 카드는
+소비자 금융 앱은 장난스러운 영역을 넘지 않고도 느껴집니다.</p>
+  </div>
+</header>
+
+<section class="section">
+  <h2 data-lang="homepage_example">홈페이지 예시</h2>
+  <a href="https://revolut.com" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:14px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s" onmouseover="this.style.transform='scale(1.01)';this.style.boxShadow='0 4px 24px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='none'"><div class="preview-wrap">
+    
+<div class="preview-dashboard" style="background:#ffffff;color:#191c1f">
+  <div class="pu-header" style="display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #e0e0e0">
+    <strong style="font-size:15px;color:#191c1f">Revolut</strong>
+    <div style="display:flex;gap:12px;font-size:12px;color:#1f2226">
+      <span data-lang="features">기능</span>
+      <span>Docs</span>
+      <span data-lang="sign_up">무료 가입</span>
+    </div>
+  </div>
+  <div style="padding:16px 20px">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px">
+      <div style="background:#ffffff;border-radius:12px;padding:12px;border:1px solid #e0e0e0;text-align:center"><div style="font-size:12px;color:#1f2226;margin-bottom:2px">Revenue</div><div style="font-size:18px;font-weight:700;color:#191c1f">$8419</div></div><div style="background:#ffffff;border-radius:12px;padding:12px;border:1px solid #e0e0e0;text-align:center"><div style="font-size:12px;color:#1f2226;margin-bottom:2px">Active Users</div><div style="font-size:18px;font-weight:700;color:#191c1f">$4663</div></div><div style="background:#ffffff;border-radius:12px;padding:12px;border:1px solid #e0e0e0;text-align:center"><div style="font-size:12px;color:#1f2226;margin-bottom:2px">Uptime</div><div style="font-size:18px;font-weight:700;color:#191c1f">$8838</div></div>
+    </div>
+    <div style="background:#ffffff;border-radius:12px;padding:14px;border:1px solid #e0e0e0;margin-bottom:8px">
+      <div style="font-size:12px;font-weight:600;color:#191c1f;margin-bottom:8px" data-lang="products">Products</div>
+      <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #e0e0e0;font-size:12px;color:#1f2226"><span>Product A</span><span style="color:#494fdf">$5694</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #e0e0e0;font-size:12px;color:#1f2226"><span>Product B</span><span style="color:#494fdf">$2553</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #e0e0e0;font-size:12px;color:#1f2226"><span>Product C</span><span style="color:#494fdf">$7984</span></div>
+    </div>
+  </div>
+  <div style="border-top:1px solid #e0e0e0;padding:12px 20px;text-align:center;font-size:12px;color:#1f2226">&copy; 2026 Revolut</div>
+</div>
+  </div>
+</a></section>
+
+<section class="section">
+  <h2 data-lang="color_palette">컬러 팔레트</h2>
+  <div class="palette-grid"><div class="swatch-card" style="background:#494fdf"><div class="swatch-label" style="color:#ffffff"><strong>primary</strong><span>#494fdf</span></div></div><div class="swatch-card" style="background:#4f55f1"><div class="swatch-label" style="color:#ffffff"><strong>primary-bright</strong><span>#4f55f1</span></div></div><div class="swatch-card" style="background:#3a40c4"><div class="swatch-label" style="color:#ffffff"><strong>primary-deep</strong><span>#3a40c4</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>on-primary</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#191c1f"><div class="swatch-label" style="color:#ffffff"><strong>ink</strong><span>#191c1f</span></div></div><div class="swatch-card" style="background:#1f2226"><div class="swatch-label" style="color:#ffffff"><strong>body</strong><span>#1f2226</span></div></div><div class="swatch-card" style="background:#3a3d40"><div class="swatch-label" style="color:#ffffff"><strong>charcoal</strong><span>#3a3d40</span></div></div><div class="swatch-card" style="background:#505a63"><div class="swatch-label" style="color:#ffffff"><strong>mute</strong><span>#505a63</span></div></div><div class="swatch-card" style="background:#5c5e60"><div class="swatch-label" style="color:#ffffff"><strong>ash</strong><span>#5c5e60</span></div></div><div class="swatch-card" style="background:#8d969e"><div class="swatch-label" style="color:#000000"><strong>stone</strong><span>#8d969e</span></div></div><div class="swatch-card" style="background:#c9c9cd"><div class="swatch-label" style="color:#000000"><strong>faint</strong><span>#c9c9cd</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>on-dark</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>canvas-light</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#000000"><div class="swatch-label" style="color:#ffffff"><strong>canvas-dark</strong><span>#000000</span></div></div><div class="swatch-card" style="background:#f4f4f4"><div class="swatch-label" style="color:#000000"><strong>surface-soft</strong><span>#f4f4f4</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>surface-card</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#0a0a0a"><div class="swatch-label" style="color:#ffffff"><strong>surface-deep</strong><span>#0a0a0a</span></div></div><div class="swatch-card" style="background:#16181a"><div class="swatch-label" style="color:#ffffff"><strong>surface-elevated</strong><span>#16181a</span></div></div><div class="swatch-card" style="background:#e2e2e7"><div class="swatch-label" style="color:#000000"><strong>hairline-light</strong><span>#e2e2e7</span></div></div><div class="swatch-card" style="background:#191c1f"><div class="swatch-label" style="color:#ffffff"><strong>hairline-strong</strong><span>#191c1f</span></div></div><div class="swatch-card" style="background:#00a87e"><div class="swatch-label" style="color:#000000"><strong>accent-teal</strong><span>#00a87e</span></div></div><div class="swatch-card" style="background:#376cd5"><div class="swatch-label" style="color:#ffffff"><strong>accent-blue-link</strong><span>#376cd5</span></div></div><div class="swatch-card" style="background:#007bc2"><div class="swatch-label" style="color:#000000"><strong>accent-light-blue</strong><span>#007bc2</span></div></div><div class="swatch-card" style="background:#428619"><div class="swatch-label" style="color:#000000"><strong>accent-light-green</strong><span>#428619</span></div></div><div class="swatch-card" style="background:#006400"><div class="swatch-label" style="color:#ffffff"><strong>accent-green-text</strong><span>#006400</span></div></div><div class="swatch-card" style="background:#b09000"><div class="swatch-label" style="color:#000000"><strong>accent-yellow</strong><span>#b09000</span></div></div><div class="swatch-card" style="background:#ec7e00"><div class="swatch-label" style="color:#000000"><strong>accent-warning</strong><span>#ec7e00</span></div></div><div class="swatch-card" style="background:#e61e49"><div class="swatch-label" style="color:#000000"><strong>accent-pink</strong><span>#e61e49</span></div></div><div class="swatch-card" style="background:#e23b4a"><div class="swatch-label" style="color:#000000"><strong>accent-danger</strong><span>#e23b4a</span></div></div><div class="swatch-card" style="background:#8b0000"><div class="swatch-label" style="color:#ffffff"><strong>accent-deep-red</strong><span>#8b0000</span></div></div><div class="swatch-card" style="background:#936d62"><div class="swatch-label" style="color:#000000"><strong>accent-brown</strong><span>#936d62</span></div></div><div class="swatch-card" style="background:#376cd5"><div class="swatch-label" style="color:#ffffff"><strong>link</strong><span>#376cd5</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="typography">타이포그래피</h2>
+  <div class="types-grid"><div class="type-card"><div class="type-sample" style="font-family:Aeonik Pro;font-size:136px;font-weight:500;line-height:1.0;letter-spacing:-2.72px">Revolut</div><div class="type-meta"><strong>display-xxl</strong><span>136px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Aeonik Pro;font-size:80px;font-weight:500;line-height:1.0;letter-spacing:-0.8px">Revolut</div><div class="type-meta"><strong>display-xl</strong><span>80px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Aeonik Pro;font-size:48px;font-weight:500;line-height:1.21;letter-spacing:-0.48px">Revolut</div><div class="type-meta"><strong>display-lg</strong><span>48px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Aeonik Pro;font-size:40px;font-weight:500;line-height:1.2;letter-spacing:-0.4px">Revolut</div><div class="type-meta"><strong>display-md</strong><span>40px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Aeonik Pro;font-size:32px;font-weight:500;line-height:1.19;letter-spacing:-0.32px">Revolut</div><div class="type-meta"><strong>heading-lg</strong><span>32px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Aeonik Pro;font-size:24px;font-weight:500;line-height:1.33;letter-spacing:0">Revolut</div><div class="type-meta"><strong>heading-md</strong><span>24px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Aeonik Pro;font-size:20px;font-weight:500;line-height:1.4;letter-spacing:0">Revolut</div><div class="type-meta"><strong>heading-sm</strong><span>20px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Inter;font-size:18px;font-weight:400;line-height:1.56;letter-spacing:-0.09px">Revolut</div><div class="type-meta"><strong>body-lg</strong><span>18px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Inter;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0.24px">Revolut</div><div class="type-meta"><strong>body-md</strong><span>16px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Inter;font-size:16px;font-weight:600;line-height:1.5;letter-spacing:0.16px">Revolut</div><div class="type-meta"><strong>body-md-bold</strong><span>16px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Inter;font-size:14px;font-weight:400;line-height:1.43;letter-spacing:0">Revolut</div><div class="type-meta"><strong>body-sm</strong><span>14px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Aeonik Pro;font-size:20px;font-weight:500;line-height:1.4;letter-spacing:0">Revolut</div><div class="type-meta"><strong>button-lg</strong><span>20px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Inter;font-size:16px;font-weight:600;line-height:1.5;letter-spacing:0.24px">Revolut</div><div class="type-meta"><strong>button-md</strong><span>16px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Inter;font-size:14px;font-weight:600;line-height:1.43;letter-spacing:0">Revolut</div><div class="type-meta"><strong>button-sm</strong><span>14px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Inter;font-size:13px;font-weight:400;line-height:1.4;letter-spacing:0">Revolut</div><div class="type-meta"><strong>caption</strong><span>13px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Inter;font-size:16px;font-weight:700;line-height:1.5;letter-spacing:0.24px">Revolut</div><div class="type-meta"><strong>link-emph</strong><span>16px &middot; weight 700</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="components">컴포넌트</h2>
+  <div class="comps-grid"><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:14px 28px">button-primary</div><div class="comp-meta"><strong>button-primary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#c9c9cd;color:#000000;border-radius:9999px;padding:12px 20px">button-primary-pressed</div><div class="comp-meta"><strong>button-primary-pressed</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:9999px;padding:14px 28px">button-dark</div><div class="comp-meta"><strong>button-dark</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f4f4f4;color:#000000;border-radius:9999px;padding:14px 28px">button-soft</div><div class="comp-meta"><strong>button-soft</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:13px 27px">button-outline-light</div><div class="comp-meta"><strong>button-outline-light</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:9999px;padding:13px 27px">button-outline-dark</div><div class="comp-meta"><strong>button-outline-dark</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f4f4f4;color:#000000;border-radius:9999px;padding:8px 16px">button-pill-sm</div><div class="comp-meta"><strong>button-pill-sm</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:12px;padding:14px 16px">text-input</div><div class="comp-meta"><strong>text-input</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:0px;padding:88px 24px">hero-band-dark</div><div class="comp-meta"><strong>hero-band-dark</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:0px;padding:0">hero-band-photo</div><div class="comp-meta"><strong>hero-band-photo</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:20px;padding:32px">feature-card-light</div><div class="comp-meta"><strong>feature-card-light</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#16181a;color:#ffffff;border-radius:20px;padding:32px">feature-card-dark</div><div class="comp-meta"><strong>feature-card-dark</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#16181a;color:#ffffff;border-radius:20px;padding:32px">plan-card</div><div class="comp-meta"><strong>plan-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#494fdf;color:#ffffff;border-radius:20px;padding:32px">plan-card-featured</div><div class="comp-meta"><strong>plan-card-featured</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:28px;padding:48px">product-mockup</div><div class="comp-meta"><strong>product-mockup</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f4f4f4;color:#000000;border-radius:12px;padding:12px 20px">download-tile</div><div class="comp-meta"><strong>download-tile</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f4f4f4;color:#000000;border-radius:9999px;padding:4px 12px">badge-tag</div><div class="comp-meta"><strong>badge-tag</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#494fdf;color:#ffffff;border-radius:9999px;padding:4px 12px">badge-feature</div><div class="comp-meta"><strong>badge-feature</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:0px;padding:12px 20px">nav-bar</div><div class="comp-meta"><strong>nav-bar</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#16181a;color:#ffffff;border-radius:9999px;padding:8px 16px">sub-nav-pill</div><div class="comp-meta"><strong>sub-nav-pill</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:0px;padding:80px 24px">footer</div><div class="comp-meta"><strong>footer</strong></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="border_radius">모두리 반경</h2>
+  <div class="radius-grid"><div class="radius-item"><div class="radius-sample" style="border-radius:0px;width:48px;height:48px;background:#494fdf"></div><span class="radius-label">none (0px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:8px;width:48px;height:48px;background:#494fdf"></div><span class="radius-label">sm (8px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:12px;width:48px;height:48px;background:#494fdf"></div><span class="radius-label">md (12px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:20px;width:48px;height:48px;background:#494fdf"></div><span class="radius-label">lg (20px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:28px;width:48px;height:48px;background:#494fdf"></div><span class="radius-label">xl (28px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:9999px;width:48px;height:48px;background:#494fdf"></div><span class="radius-label">full (9999px)</span></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_philosophy">디자인 철학</h2>
+  <div class="body-section" data-lang-body>
+    
+    <div data-lang-body-ko><h3 class="md-h3">개요</h3>
+<p>Revolut의 마케팅 캔버스는 고대비 2가지 모드 시스템에서 작동합니다: a</p>
+<p>**검은색에 가까운 스토리텔링 캔버스** (`` — ``)</p>
+<p>히어로 밴드, 제품 모형 및 기획 섹션을 번갈아 주최하는</p>
+<p>**화이트 카탈로그 밴드** 포함(`` — ``) that</p>
+<p>호스트 비교표, FAQ 행 및 다운로드 타일. 두 가지 모드 스위치</p>
+<p>소프트 전환이 아닌 풀 블리드 밴드에서; 섹션이 서로 반대됩니다</p>
+<p>브랜드가 잘 알려진 잡지에 널리 퍼진 리듬을 만드는 기타 요소입니다.</p>
+<p>디스플레이 타이포그래피는 **Aeonik Pro, 무게 500**이며, 크기는 </p>에서 사용됩니다.
+<p>20픽셀~136픽셀. 주력 영웅("Banking & Beyond", "7천만 명이 넘는 사람들과 함께하세요</p>
+<p>Revolut 사용")은 `lineHeight: 1.0` 및 꽉 음수</p>를 사용하여 80~136픽셀에 위치합니다.
+<p>문자 간격. 체형은 체중 400의 **Inter**입니다 — 오픈 소스,</p>
+<p>진짜, </p>의 UI 라벨에 대한 포지티브 추적(`0.24px`)과 결합됨
+<p>기계적 정밀도가 약간 더 높습니다.</p>
+<p>브랜드 액센트는 `` (``) — 포화 코발트</p>입니다.
+<p>보라색 — 하지만 마케팅 표면에서는 거의 나타나지 않습니다. 실제 기본</p>
+<p>영웅의 CTA는 **검은색 바탕에 흰색 알약**입니다("구독 선택"),</p>
+<p>코발트 보라색은 추천 계획 카드용으로 예약되어 있으며, </p>의 보조 CTA입니다.
+<p>흰색 섹션 및 브랜드 문양 자체. deep</p>의 넓은 보조 팔레트
+<p>청록색, 연한 파란색, 진한 분홍색, 연한 녹색, 경고 주황색 및 노란색이 나타남</p>
+<p>내부 제품 모형 및 삽화는 버튼 표면으로 사용되지 않습니다.</p>
+<p>**주요 특성:**</p>
+<ul>
+<li>2 모드 캔버스 시스템 — 스토리텔링을 위한 ``(진한 검정색), 탐색을 위한 ``(흰색) — 풀 블리드 밴드로 전환됨</li>
+<li>디스플레이 타이포그래피는 20~136px 크기의 **Aeonik Pro 500**이며 디스플레이 크기에는 촘촘한 `lineHeight: 1.0` 및 큰 음수 문자 간격이 있습니다.</li>
+<li>실제 기본 CTA는 ``입니다. **검은색 텍스트가 있는 흰색 알약**은 어두운 캔버스에 가장 밝은 픽셀로 표시됩니다. 코발트-보라색 ``은 주요 계획 카드 및 보조 CTA용으로 예약되어 있습니다.</li>
+<li>8가지 강렬한 강조 색상은 청록색, 연한 파란색, 짙은 분홍색, 밝은 녹색, 경고 주황색, 노란색, 갈색, 위험 빨간색 등 버튼 표면이 아닌 제품 모형 및 일러스트레이션 내부에만 적용됩니다.</li>
+<li>모든 버튼은 알약 모양입니다(``). 콘텐츠 카드는 ``(20px)을 사용합니다. 입력 및 소형 칩은 ``(12px)을 사용합니다.</li>
+<li>사진은 제품 중심입니다(휴대폰 모형, 카드 모형, 단말기 모형). 캡션 오버레이 없이 어두운 부분에 풀 블리드가 표시됩니다.</li>
+</ul>
+<h3 class="md-h3">색상</h3>
+<h4 class="md-h4">브랜드 및 액센트</h4>
+<ul>
+<li>**코발트 바이올렛** (`` — ``): 브랜드 액센트. 추천 계획 카드(``), 브랜드 워드마크 아이콘 및 흰색 캔버스 영역의 보조 CTA용으로 예약되어 있습니다.</li>
+<li>**코발트 브라이트**(`` — ``): 인라인 링크 색상 및 강조 사진 헤더에 사용되는 한 단계 높은 밝은 변형입니다.</li>
+<li>**코발트 딥** (`` — ``): 코발트 요소의 활성/압착 상태.</li>
+<li>**On-Primary** (`` — ``): `` 표면 상단의 라벨 색상.</li>
+</ul>
+<h4 class="md-h4">표면</h4>
+<ul>
+<li>**캔버스 라이트** (`` — ``): FAQ, 다운로드 타일, 비교 테이블을 위한 화이트 카탈로그 모드.</li>
+<li>**캔버스 다크**(`` — ``): 스토리텔링 캔버스 — 진정한 검정색, 결코 검정색에 가깝지 않습니다.</li>
+<li>**부드러운 표면**(`` — ``): 다운로드 타일, 소프트 버튼 및 흰색 밴드 내부에 삽입된 카드 그룹에 사용되는 은은한 황백색입니다.</li>
+<li>**표면 카드** (`` — ``): 순백색 카드 표면, 흰색 캔버스 영역의 기능 카드에 사용됩니다.</li>
+<li>**깊은 표면**(`` — ``): 검정색 캔버스 영역 내부에 삽입된 카드를 위한 한 단계 향상된 어두운 표면입니다.</li>
+<li>**높은 표면**(`` — ``): 계획 섹션 카드 배경 — 약간 빛나고 검은 캔버스에서 계획 카드를 들어 올립니다.</li>
+<li>**가는 선 조명**(`` — ``): 흰색 밴드 내부에 1px 구분선이 있습니다.</li>
+<li>**헤어라인 다크**(`` — `rgba(255,255,255,0.12)`): 어두운 영역의 해당 저대비 구분선.</li>
+<li>**헤어라인 스트롱**(`` — ``): 구조적 최대 강도 분할기 및 라이트 카드의 윤곽선.</li>
+</ul>
+<h4 class="md-h4">텍스트</h4>
+<ul>
+<li>**잉크** (`` — ``): 기본 텍스트 색상. 순수한 검정색보다 눈에 띄게 따뜻하며 신체 가독성을 위해 흰색 캔버스와 짝을 이룹니다.</li>
+<li>**본문**(`` — ``): ``이 약간 너무 날카롭게 느껴지는 긴 형식의 본문입니다.</li>
+<li>**차콜**(`` — ``): 캡션, 보조 탐색</li>
+<li>**음소거**(`` — ``): 지원 텍스트.</li>
+<li>**Ash** (`` — ``): 3차 텍스트, 바닥글 사본.</li>
+<li>**스톤** (`` — ``): 메타데이터, 미묘한 캡션.</li>
+<li>**희미함** (`` — ``): 전경 비활성화, 가는선 교체.</li>
+<li>**On-Dark** (`` — ``): ``.</li>의 기본 텍스트
+<li>**온-다크 음소거**(`` — `rgba(255,255,255,0.72)`): 어두운 영역의 보조 텍스트.</li>
+</ul>
+<h4 class="md-h4">의미</h4>
+<ul>
+<li>**액센트 청록색**(`` — ``): 제품 모형 일러스트레이션에 사용됩니다.</li>
+<li>**액센트 라이트 블루**(`` — ``): 어두운 사진 헤더의 인라인 링크 색상.</li>
+<li>**액센트 블루 링크**(`` — ``): 흰색 표면의 기본 인라인 링크 색상입니다.</li>
+<li>**액센트 연두색**(`` — ``): 성공/긍정적인 제품 콜아웃.</li>
+<li>**악센트 녹색 텍스트** (`` — ``): 인라인 성공 텍스트.</li>
+<li>**액센트 노란색**(`` — ``): 제품 모형의 주의/보류 상태.</li>
+<li>**악센트 경고** (`` — ``): 경고 그림에 사용되는 채도가 높은 주황색입니다.</li>
+<li>**액센트 핑크** (`` — ``): 딥 핑크 — 제품 사진 및 카테고리 아이콘 내부에 사용됩니다.</li>
+<li>**악센트 위험**(`` — ``): 파괴적/오류 상태.</li>
+<li>**액센트 딥 레드**(`` — ``): 인라인 오류 텍스트.</li>
+<li>**액센트 브라운**(`` — ``): 금속 등급 카드 크롬에 사용되는 단일 온중성 색상입니다.</li>
+<li>**링크** (`` — ``): 기본 인라인 링크 색상. ``.</li>과 동일
+</ul>
+<h3 class="md-h3">타이포그래피</h3>
+<h4 class="md-h4">글꼴군</h4>
+<p>Revolut은 2개 제품군 스택을 제공합니다.</p>
+<ul>
+<li>**Aeonik Pro** — 무게 500의 모든 디스플레이 크기(20px+)에 사용되는 독점 휴머니스트 산세리프체입니다. 브랜드의 편집상의 신뢰를 담고 있습니다. 큰 크기에서는 음수 문자 간격으로 극적으로 조여집니다.</li>
+<li>**Inter** — 본문, 버튼 라벨, 캡션 및 메타데이터를 위한 오픈 소스 도구입니다. UI 라벨에 포지티브 추적(`0.16–0.24px`)이 포함되어 항상 가중치 400 또는 600입니다.</li>
+</ul>
+<p>Aeonik Pro에 라이선스를 부여할 수 없는 경우 **Inter Display**, **General Sans** 또는 **Söhne**는 모두 따뜻한 기하학적 특성을 공유하는 신뢰할 수 있는 대체 제품입니다. 원래의 조밀함과 일치하도록 디스플레이 크기에 문자 간격 -1%를 적용합니다.</p>
+<h4 class="md-h4">계층</h4>
+<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
+<p>|---|---|---|---|---|---|</p>
+<p>| _`` | 136px | 500 | 1.0 | -2.72px | 주력 영웅("Banking & Beyond"). 페이지당 하나씩. |</p>
+<p>| _`` | 80px | 500 | 1.0 | -0.8px | 섹션 오프너("Revolut을 사용하여 7천만 명 이상 가입"). |</p>
+<p>| _`` | 48px | 500 | 1.21 | -0.48px | 하위 섹션 제목. |</p>
+<p>| _`` | 40px | 500 | 1.2 | -0.4px | 기능 카드 제목. |</p>
+<p>| _`` | 32px | 500 | 1.19 | -0.32px | 카드 제목을 계획합니다. |</p>
+<p>| _`` | 24px | 500 | 1.33 | 0 | 섹션 부제목. |</p>
+<p>| _`` | 20픽셀 | 500 | 1.4 | 0 | 헤더, 눈에 띄는 라벨을 나열하세요. |</p>
+<p>| _`` | 18px | 400 | 1.56 | -0.09px | 마케팅 산문. |</p>
+<p>| _`` | 16px | 400 | 1.5 | 0.24px | 기본 본체. |</p>
+<p>| _`` | 16px | 600 | 1.5 | 0.16px | 강조된 신체. |</p>
+<p>| _`` | 14px | 400 | 1.43 | 0 | 캡션, 메타데이터. |</p>
+<p>| _`` | 20픽셀 | 500 | 1.4 | 0 | 히어로 CTA(Aeonik Pro). |</p>
+<p>| _`` | 16px | 600 | 1.5 | 0.24px | 기본 버튼 라벨. |</p>
+<p>| _`` | 14px | 600 | 1.43 | 0 | 알약 칩, 하위 탐색 |</p>
+<p>| _`` | 13px | 400 | 1.4 | 0 | 바닥글 공개, 규제 텍스트. |</p>
+<p>| _`` | 16px | 700 | 1.5 | 0.24px | 어두운 모드의 강조된 인라인 링크. |</p>
+<h4 class="md-h4">원칙</h4>
+<ul>
+<li>디스플레이 크기는 항상 `lineHeight: 1.0`(또는 48px 미만 1.19~1.21)의 가중치 500으로 실행됩니다. 음수 문자 간격은 크기에 따라 확장됩니다. 유형이 클수록 더 조여집니다.</li>
+<li>Body Inter는 포지티브 추적(`0.24px`)을 통해 무게 400을 유지합니다. 작은 간격으로 살짝 밀면 UI 라벨이 약간 기계적인 느낌을 주면서 핀테크 정밀도에 맞습니다.</li>
+<li>Hero CTA는 Aeonik Pro `` 변형을 사용합니다. 영웅 아래의 모든 항목은 Inter ``.</li>을 사용합니다.
+<li>어두운 사진 영역 내부의 인라인 링크는 최대 가중치 700(``)이므로 코발트 액센트를 사용하지 않고도 캔버스와 대비를 유지합니다.</li>
+</ul>
+<h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
+<p>Aeonik Pro를 사용할 수 없는 경우 디스플레이 `lineHeight`을 명시적으로 1.0으로 고정하고 디스플레이 크기에 -1% 문자 간격을 적용합니다. Inter Display, General Sans 또는 Söhne는 원본에 가장 가깝게 읽습니다. Inter는 오픈 소스이므로 직접 사용해야 합니다.</p>
+<h3 class="md-h3">레이아웃</h3>
+<h4 class="md-h4">간격 시스템</h4>
+<ul>
+<li>**기본 단위**: 4px, 작업 배율은 4/8/16의 배수입니다.</li>
+<li>**토큰**: `` 4px · `` 6px · `` 8px · `` 14px · `` 16px · `` 24px · `` 32px · `` 48px · `` 80px · `` 88px · `` 120px.</li>
+<li>섹션 패딩: ``(88px) 밴드 사이 수직; ``(120px)은 히어로 밴드와 클로징 기획 섹션에 있습니다.</li>
+<li>카드 내부 패딩: ``, ``, ``.</li>의 ``(32px)
+</ul>
+<h4 class="md-h4">그리드 및 컨테이너</h4>
+<ul>
+<li>**최대 콘텐츠 너비** 본문 섹션의 경우 1200px; 히어로 밴드는 전력을 다해 활동합니다.</li>
+<li>**계획 그리드**: 홈 페이지의 4업 계획 카드, 태블릿에서는 2업, 소형 모바일에서는 1업 쌓임.</li>
+<li>**기능 그리드**: 데스크톱에서 3업, 태블릿에서 2업, 모바일에서 1업.</li>
+<li>**제품 모형 밴드**: 휴대전화 또는 카드 모형의 전체 너비 히어로 사진 1장, 주변 크롬 없음 — 자산 자체가 섹션입니다.</li>
+</ul>
+<h4 class="md-h4">공백 철학</h4>
+<ul>
+<li>공백은 넉넉하고 편집에 적합합니다. 섹션은 88~120픽셀로 표시되므로 디스플레이 헤드라인은 비좁은 느낌 없이 80~136픽셀로 등록할 공간이 있습니다.</li>
+<li>카드 내부 패딩은 32px로 유지되므로 기능 문구와 계획 계층이 일관된 리듬을 갖습니다.</li>
+<li>가는 선 `` 구분선은 흰색 표면의 그림자를 대체합니다. ``은 어두운 영역에서 해당 역할을 수행합니다.</li>
+</ul>
+<h3 class="md-h3">고도 및 깊이</h3>
+<p>| 레벨 | 치료 | |</p> 사용
+<p>|---|---|---|</p>
+<p>| 0 — 평면 | 그림자 없음, 테두리 없음 | 기본 캔버스 밴드(밝거나 어두운), 풀 블리드 히어로. |</p>
+<p>| 1 - 표면 카드 | `` 밴드의 _``(흰색) | 밝은 밴드 안에 기능 카드가 있습니다. |</p>
+<p>| 2 - 표면이 어두움 | _``(``) `` | 계획 섹션 내의 계획 카드. |</p>
+<p>| 3 — 주요 표면 | _``의 _`` | 추천 플랜 카드(코발트 바이올렛 반전)입니다. |</p>
+<p>| 4 — 제품 모형 | 풀 블리드 사진 자산 | 히어로폰/카드/단말기 목업밴드입니다. |</p>
+<p>시스템에는 **기존의 그림자 언어**가 없습니다. 표면은 색상 차단(밝은 밴드 → 어두운 밴드 스위치) 및 표면 휘도 이동(`` → ``)을 통해 깊이를 등록합니다. 사진 모형은 자산 자체에서 고유한 깊이를 전달합니다.</p>
+<h4 class="md-h4">장식적 깊이</h4>
+<ul>
+<li>**제품 모형 히어로 밴드** — 홈 페이지에는 ``에 대한 풀 블리드 휴대폰 모형이 있으며, 장치 자체의 빛이 유일한 대기 깊이를 제공합니다. 추가 그라데이션이나 그림자가 없습니다.</li>
+<li>**추천 계획 카드** — 코발트-보라색 ``은 어두운 계획 그리드 내부에 채도가 높은 단일 색상 블록으로 위치하여 권장 계층을 시각적으로 표시합니다.</li>
+<li>**카드 금속 등급** — 브랜드는 `` 및 금속 카드 모형의 깊은 그라데이션을 사용하여 검정색 바탕에 금색 금속 효과를 사용하지 않고 프리미엄을 나타냅니다.</li>
+</ul>
+<h3 class="md-h3">도형</h3>
+<h4 class="md-h4">테두리 반경 배율</h4>
+<p>| 토큰 | 가치 | |</p> 사용
+<p>|---|---|---|</p>
+<p>| _`` | 0픽셀 | 히어로 밴드, 풀 블리드 섹션, 바닥글. |</p>
+<p>| _`` | 8픽셀 | 인라인 태그, 작은 칩. |</p>
+<p>| _`` | 12px | 양식 입력, 타일 다운로드. |</p>
+<p>| _`` | 20픽셀 | 기능 카드, 계획 카드. |</p>
+<p>| _`` | 28px | 제품 모형 용기. |</p>
+<p>| _`` | 9999px | 버튼, 알약, 배지, 탭. |</p>
+<h4 class="md-h4">사진 기하학</h4>
+<ul>
+<li>전화 모형: 기기 크롬의 `` 모서리가 있는 9:19.5(세로).</li>
+<li>카드 모형: 1.586:1(신용카드 비율), `` 모서리.</li>
+<li>터미널/POS 모형: `` 모서리와 기기 주변에 상당한 패딩이 있는 4:3.</li>
+<li>라이프스타일 사진(희귀): `` 모서리가 있는 16:9.</li>
+</ul>
+<h3 class="md-h3">구성요소</h3>
+<h4 class="md-h4">버튼</h4>
+<p>**`button-primary`** — 어두운 바탕에 흰색 CTA</p>
+<ul>
+<li>배경 ``, 라벨 ``, 유형 ``, 패딩 `14px 28px`, `rounded: `, 높이 48px.</li>
+<li>모든 다크 히어로 밴드에 사용되는 브랜드의 기본 CTA("구독 선택", "시작하기").</li>
+<li>누른 상태는 `button-primary-pressed`(배경 ``)에 있습니다.</li>
+</ul>
+<p>**`button-dark`** — 밝은 부분의 어두운 CTA</p>
+<ul>
+<li>배경 ``, 라벨 ``, 유형 ``, `rounded: `.</li>
+<li>``에 해당하는 역방향 캔버스 — 흰색 카탈로그 밴드 내부에 사용됩니다.</li>
+</ul>
+<p>**`button-soft`** — 부드러운 표면 CTA</p>
+<ul>
+<li>배경 ``, 라벨 ``, 유형 ``, `rounded: `.</li>
+<li>흰색 캔버스 영역의 3차 작업("자세히 알아보기", "FAQ 보기").</li>
+</ul>
+<p>**`button-outline-light`** — 조명에 대한 CTA 설명</p>
+<ul>
+<li>배경 ``, 라벨 ``, 1px 단색 ``, 유형 ``, `rounded: `.</li>
+<li>``.</li>과 페어링된 경우 보조 작업
+</ul>
+<p>**`button-outline-dark`** — 어두운 부분에 CTA 설명</p>
+<ul>
+<li>배경 ``, 라벨 ``, 1px 단색 ``, 유형 ``, `rounded: `, 패딩 `13px 27px`, 높이 48px.</li>
+<li>__CODEBCK_1066___의 어두운 캔버스 대응; ``.</li>과 함께 사용하면 다크 히어로 밴드 내에서 3차 작업으로 사용됩니다.
+</ul>
+<p>**`button-pill-sm`** — 작은 알약 칩</p>
+<ul>
+<li>배경 ``, 라벨 ``, 유형 ``, `rounded: `, 패딩 `8px 16px`, 높이 36px.</li>
+<li>하위 탐색 칩, 필터 알약.</li>
+</ul>
+<h4 class="md-h4">카드 및 용기</h4>
+<p>**`hero-band-dark`** — 풀블리드 다크 히어로</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 제목에 `` 입력, 패딩 ``(88px) 세로, `rounded: `.</li>
+<li>홈페이지 히어로밴드에서만 사용됩니다.</li>
+</ul>
+<p>**`hero-band-photo`** — 사진 주도 영웅</p>
+<ul>
+<li>배경 ``, 풀 블리드 제품 사진, 텍스트 ``, 유형 ``, `rounded: `.</li>
+<li>제품 페이지에 사용됩니다. 전화 또는 카드 모형을 전체 밴드 캔버스로 사용합니다.</li>
+</ul>
+<p>**`feature-card-light`** — 흰색 기능 카드</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 1px 단색 ``, 유형 ``, `rounded: `, 패딩 `` (32px).</li>
+<li>기능 비교를 위해 화이트 카탈로그 밴드에 사용됩니다.</li>
+</ul>
+<p>**`feature-card-dark`** — 어두운 부분의 기능 카드</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 유형 ``, `rounded: `, 패딩 ``.</li>
+<li>어두운 스토리텔링 섹션에 사용됩니다.</li>
+</ul>
+<p>**`plan-card`** — 구독 요금제 카드</p>
+__HTMLT AG_672___
+<li>배경 ``, 텍스트 ``, 유형 ``, `rounded: `, 패딩 ``(32px).</li>
+<li>플랜 이름 ``("표준", "플러스", "프리미엄", "메탈", "울트라").</li>
+</ul>
+<p>**`plan-card-featured`** — 추천 계획 카드</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 유형 ``, `rounded: `, 패딩 ``.</li>
+<li>``의 코발트-보라색 반전 — 권장 계층에서 사용됩니다.</li>
+</ul>
+<p>**`product-mockup`** — 풀 블리드 제품 자산</p>
+<ul>
+<li>배경 ``, 자산 자체가 장치 크롬의 `rounded: ` 밴드를 채웁니다.</li>
+<li>전화, 카드 및 단말기 모형 - 캡션 오버레이가 없고 주변에 크롬이 없습니다.</li>
+</ul>
+<p>**`download-tile`** — 앱 스토어 다운로드 타일</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 유형 ``, `rounded: `, 패딩 `12px 20px`, 높이 56px.</li>
+<li>App Store + Google Play 다운로드 버튼이 나란히 있습니다.</li>
+</ul>
+<h4 class="md-h4">입력 및 양식</h4>
+<p>_**`text-input`** — 기본 입력</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 유형 ``, 1px 단색 ``, `rounded: `, 패딩 `14px 16px`, 높이 56px.</li>
+<li>핀테크 접근성을 위한 넉넉한 높이 - WCAG AAA 터치 타겟을 편안하게 초과합니다.</li>
+</ul>
+<h4 class="md-h4">탐색</h4>
+<p>**`nav-bar`** — 상단 탐색(데스크톱)</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 유형 ``, 높이 64px.</li>
+<li>왼쪽: 워드마크 로고. 센터: 최상위 탐색("개인", "비즈니스", "회사"). 오른쪽: 언어 전환기 + "로그인" + ``.</li>
+</ul>
+<p>**`nav-bar`** (모바일)</p>
+<ul>
+<li>같은 높이 64px, 중앙 탐색 메뉴를 햄버거 아이콘으로 축소합니다. 로고는 왼쪽에 유지되고 로그인 CTA는 오른쪽에 유지됩니다.</li>
+</ul>
+<p>**`sub-nav-pill`** — 하위 탐색 칩</p>
+<ul>
+<li>어두운 섹션(예: "개인", "비즈니스", "프리미엄") 내부 가로줄에 알약 칩 설정, `` 스타일.</li>
+</ul>
+<h4 class="md-h4">서명 구성요소</h4>
+<p>**`badge-tag`** — 중립 태그</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 유형 ``, `rounded: `, 패딩 `4px 12px`.</li>
+<li>기능 카드 내부의 인라인 태그.</li>
+</ul>
+<p>**`badge-feature`** — 기능 강조 배지</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 유형 ``, `rounded: `, 패딩 `4px 12px`.</li>
+<li>계획 카드에 '신규', '가장 인기 있는' 배지가 고정되어 있습니다.</li>
+</ul>
+<p>**`footer`** — 전역 바닥글</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 유형 ``, `rounded: `, 패딩 `80px 24px`.</li>
+<li>``로 구분된 저작권 + 규제 공개 블록 위의 다중 열 빠른 링크 그리드.</li>
+</ul>
+<h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
+<h4 class="md-h4">하라</h4>
+<ul>
+<li>``(스토리텔링)과 ``(카탈로그) 사이에서 전체 대역을 전환합니다. 투모드 리듬이 핵심입니다.</li>
+<li>모든 다크 히어로 밴드의 기본 CTA로 ``(어두운 바탕에 흰색 알약)을 사용하세요. 브랜드의 가장 시끄러운 행동입니다.</li>
+<li>특집 계획 카드 및 브랜드 워드마크를 위해 ``을 예약하세요. 코발트는 색상 테마가 아니라 의도적인 스탬프처럼 느껴져야 합니다.</li>
+<li>**Aeonik Pro 500**에서 `lineHeight: 1.0` 및 큰 음수 문자 간격을 사용하여 80-136px로 영웅 헤드라인을 설정합니다.</li>
+<li>본문, 버튼 라벨, 캡션에 **Inter**를 사용하세요. 신체 유형을 Aeonik Pro로 대체하지 마세요.</li>
+<li>모든 버튼과 알약에 ``을 적용합니다. ``(20px) 카드 기능 및 계획용 ``(12px)을 입력합니다.</li>
+<li>어두운 섹션 내부에 제품 모형을 전체 화면으로 표시합니다. 자산은 섹션입니다.</li>
+<li>상품 일러스트레이션과 아이콘 내부에서만 넓은 강조 팔레트(``, ``, `` 등)를 사용하세요.</li>
+</ul>
+<h4 class="md-h4">하지 마세요</h4>
+<ul>
+<li>버튼 표면으로 강조 색상(``, `` 등)을 사용하지 마십시오. 그들은 일러스트레이션 안에만 살고 있습니다.</li>
+<li>검은색에 가까운 캔버스를 사용하지 마세요. 브랜드는 ``이 아니라 ``입니다.</li>
+<li>본문 내용 내부에 흰색 텍스트와 코발트 보라색을 결합하지 마십시오. — ``은 큰 산문이 아닌 주요 계획 카드 표면용입니다.</li>
+<li>카드에 그림자를 추가하지 마세요. 고도는 캔버스 + 표면 휘도 변화입니다.</li>
+<li>보조 브랜드 색상을 소개하지 마세요. 코발트 바이올렛은 유일한 브랜드 스탬프입니다.</li>
+<li>Aeonik Pro `lineHeight` 디스플레이 크기를 1.0 이상으로 낮추지 마십시오. 촘촘하게 쌓는 것이 구조적입니다.</li>
+<li>본체 Inter를 가중치 500으로 높이지 마세요. 400(기본값) 또는 600(강조)을 사용하세요. 절대로 중간에 사용하지 마세요.</li>
+<li>``을 `` 이외의 다른 어두운 표면과 페어링하지 마세요. 표면 사다리에는 어두운 계단이 두 개뿐입니다.</li>
+</ul>
+<h3 class="md-h3">반응적 행동</h3>
+<h4 class="md-h4">중단점</h4>
+<p>| 이름 | 폭 | 주요 변경 사항 |</p>
+<p>|---|---|---|</p>
+<p>| 데스크탑 XL | ≥ 1440px | 4업 계획 그리드, 전체 제품 모형 밴드, 최대 콘텐츠 1200. |</p>
+<p>| 데스크탑 | 1280~1439px | 컨테이너가 수축됩니다. xl 측면 패딩. |</p>
+<p>| 태블릿 대형 | 1024~1279px | 계획 그리드 4-up; 기능 그리드 3업. |</p>
+<p>| 태블릿 | 768~1023px | 그리드 2업 계획; 피쳐 그리드 2-up. |</p>
+<p>| 모바일 대형 | 426~767px | 계획 그리드 1-up; 기능 그리드 1-up; nav는 햄버거로 축소됩니다. Hero `display-xxl`는 64px로 고정됩니다. |</p>
+<p>| 모바일 | ≤ 425px | 모든 그리드는 1-up; 영웅은 48px로 고정됩니다. 섹션 패딩 ``이 64px로 축소됩니다. |</p>
+<h4 class="md-h4">터치 대상</h4>
+<ul>
+<li>모든 버튼의 높이는 최소 48px로 제공되며 WCAG AAA(44px)를 충분히 초과합니다. 기본값 ``은 48px입니다.</li>
+<li>``의 높이는 56px입니다. 핀테크 수준의 접근성입니다.</li>
+<li>``(36px)은 패딩 조정을 통해 모바일에서 44px로 조정되었습니다.</li>
+</ul>
+<h4 class="md-h4">축소 전략</h4>
+<ul>
+<li>최상위 탐색 메뉴가 < 1024px; the wordmark and `` stay anchored.</li>에서 햄버거로 축소됩니다.
+<li>Hero `` 클램프: 중단점 사다리 전체에서 136px → 80px → 64px → 48px.</li>
+<li>__HTMLTAG_840___에서 4-up에서 2-up까지의 그리드 단계 계획
+<li>제품 모형 밴드는 모든 중단점에서 풀 블리드를 유지합니다. 애셋이 레터박스가 아닌 안쪽으로 잘립니다.</li>
+<li>하위 탐색 알약은 < 768px.</li>에서 줄 바꿈 행에서 가로 스크롤 레일로 변환됩니다.
+</ul>
+<h4 class="md-h4">이미지 동작</h4>
+<ul>
+<li>전화 및 카드 모형은 1.5배 및 2배 DPR로 제공됩니다. 768px 미만에서는 시스템이 더 작은 영웅 자르기로 전환됩니다.</li>
+<li>제품 사진은 모든 중단점에서 자체적인 분위기 조명을 유지하며 반응형 변형 자산은 없습니다.</li>
+</ul>
+<h3 class="md-h3">반복 가이드</h3>
+<p>1. 한 번에 하나의 구성 요소에만 집중하세요. 대부분의 표면은 버튼의 경우 ``, 카드의 경우 ``과 `` / `` 쌍을 공유합니다.</p>
+<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(``, ``, ``). 다른 말로 표현하지 마세요.</p>
+<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md`을 실행합니다. 고아 토큰 경고는 사용되지 않은 항목을 포착합니다.</p>
+<p>4. 새로운 변형을 별도의 항목(`-pressed`, `-featured`, `-disabled`)으로 추가하세요. 산문체로 묻어두지 마세요.</p>
+<p>5. 기본 본문 유형은 ``(포지티브 추적이 포함된 Inter 400)입니다. 강조할 때만 ``에 도달하세요.</p>
+<p>6. _``을 부족하게 유지하세요. 뷰포트당 둘 이상의 코발트-보라색 요소가 나타나는 경우 대신 ``(``)로 드롭해야 하는지 물어보세요.</p>
+<h3 class="md-h3">알려진 격차</h3>
+<ul>
+<li>누름/활성 시각적 상태는 `button-primary-pressed`에 대해서만 문서화되어 있습니다. 다른 구성 요소는 대화형 피드백을 위해 포커스 링(브라우저 기본값)을 사용합니다.</li>
+<li>로그인된 앱 표면(거래, 전송, 계정 설정)은 범위를 벗어납니다. 공개 마케팅 캔버스만 문서화되어 있습니다.</li>
+<li>넓은 강조 팔레트(`` ~ ``)는 추출된 토큰 세트에서 캡처되지만 제품 일러스트레이션 내부의 정확한 사용법은 시장 및 제품 라인에 따라 다릅니다. 시스템 버튼이 아닌 그림별로 문서화합니다.</li>
+<li>모바일 앱 스크린샷 아트 디렉션(휴대폰 베젤, 상태 표시줄)은 제품 사진 영역이며 디자인 토큰으로 표준화되지 않습니다.</li>
+</ul></div>
+    
+  </div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_insights">디자인 인사이트</h2>
+  <div class="body-section">
+    <div><h3 class="md-h3">Color Strategy Analysis</h3>
+    <p>With <strong>242</strong> documented color tokens, Revolut balances brand consistency with functional hierarchy. The primary palette (#494fdf) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Revolut avoids through careful saturation management and deliberate negative space.</p>
+    <h3 class="md-h3">Color Strategy Analysis</h3>
+    <p>With <strong>242</strong> documented color tokens, Revolut balances brand consistency with functional hierarchy. The primary palette (#494fdf) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Revolut avoids through careful saturation management and deliberate negative space.</p>
+    <h3 class="md-h3">Color Strategy Analysis</h3>
+    <p>With <strong>242</strong> documented color tokens, Revolut balances brand consistency with functional hierarchy. The primary palette (#494fdf) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Revolut avoids through careful saturation management and deliberate negative space.</p>
+    <h3 class="md-h3">Related Design Systems</h3>
+    <p>Explore similar design languages from the same category:</p>
+    <ul><li><a href="/ko/companies/coinbase">Coinbase Design System</a></li>
+    <li><a href="/ko/companies/kraken">Kraken Design System</a></li>
+    <li><a href="/ko/companies/stripe">Stripe Design System</a></li>
+    <li><a href="/ko/companies/wise">Wise Design System</a></li></ul>
+  </div>
+</section>
+<section class="section seo-faq" id="faq">
+<h2 data-lang-content data-en="Frequently Asked Questions" data-ko="자주 묻는 질문" data-ja="よくある質問">자주 묻는 질문</h2>
+<div class="seo-qa"><h3>Q. What are Revolut&#x27;s brand colors?</h3><p data-lang-content data-en="The Revolut palette uses 32 colors, led by primary (#494fdf), primary-bright (#4f55f1), primary-deep (#3a40c4), on-primary (#ffffff), ink (#191c1f). The primary brand color is primary (#494fdf)." data-ko="Revolut 팔레트는 32개 컬러로 구성되며, 대표적으로 primary (#494fdf), primary-bright (#4f55f1), primary-deep (#3a40c4), on-primary (#ffffff), ink (#191c1f)를 사용합니다. 주요 브랜드 컬러는 primary (#494fdf)입니다." data-ja="Revolutのパレットは32色で構成され、代表色は primary (#494fdf), primary-bright (#4f55f1), primary-deep (#3a40c4), on-primary (#ffffff), ink (#191c1f) です。メインブランドカラーは primary（#494fdf）です。">Revolut 팔레트는 32개 컬러로 구성되며, 대표적으로 primary (#494fdf), primary-bright (#4f55f1), primary-deep (#3a40c4), on-primary (#ffffff), ink (#191c1f)를 사용합니다. 주요 브랜드 컬러는 primary (#494fdf)입니다.</p></div>
+<div class="seo-qa"><h3>Q. What fonts does the Revolut design system use?</h3><p data-lang-content data-en="Display type is set in Aeonik Pro at 136px / weight 500, while body and UI text uses Inter at 13px / weight 400." data-ko="디스플레이 타입은 Aeonik Pro 136px / 굵기 500, 본문과 UI 텍스트는 Inter 13px / 굵기 400를 사용합니다." data-ja="ディスプレイは Aeonik Pro 136px / ウェイト 500、本文と UI は Inter 13px / ウェイト 400 を使います。">디스플레이 타입은 Aeonik Pro 136px / 굵기 500, 본문과 UI 텍스트는 Inter 13px / 굵기 400를 사용합니다.</p></div>
+<div class="seo-qa"><h3>Q. What kind of website is Revolut?</h3><p data-lang-content data-en="Revolut is a Fintech &amp; Crypto brand. Its design system documents 32 colors, 16 type styles and a 6-step border-radius scale." data-ko="Revolut는 핀테크·크립토 브랜드입니다. 이 페이지에는 32개 컬러, 16개 타이포 스타일, 6개 보더 반경 스케일이 정리되어 있습니다." data-ja="Revolutはフィンテック・クリプトブランドです。このページには 32 色、16 種のタイポグラフィ、6 段階のボーダー半径がまとめられています。">Revolut는 핀테크·크립토 브랜드입니다. 이 페이지에는 32개 컬러, 16개 타이포 스타일, 6개 보더 반경 스케일이 정리되어 있습니다.</p></div>
+<div class="seo-qa"><h3>Q. What border radius values does Revolut use?</h3><p data-lang-content data-en="The radius scale runs from none (0px) to full (9999px): none (0px), sm (8px), md (12px), lg (20px), xl (28px), full (9999px)." data-ko="반경 스케일은 none (0px)에서 full (9999px)까지 none (0px), sm (8px), md (12px), lg (20px), xl (28px), full (9999px) 순서로 구성됩니다." data-ja="半径スケールは none (0px) から full (9999px) まで none (0px), sm (8px), md (12px), lg (20px), xl (28px), full (9999px) の順で使われます。">반경 스케일은 none (0px)에서 full (9999px)까지 none (0px), sm (8px), md (12px), lg (20px), xl (28px), full (9999px) 순서로 구성됩니다.</p></div>
+<div class="seo-qa"><h3>Q. Where can I see the Revolut design system?</h3><p data-lang-content data-en="This page shows Revolut&#x27;s color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese." data-ko="이 페이지에서 Revolut의 컬러 팔레트, 타이포그래피, 컴포넌트, 보더 반경, 디자인 철학을 영어·한국어·일본어로 확인할 수 있습니다." data-ja="このページで Revolut のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。">이 페이지에서 Revolut의 컬러 팔레트, 타이포그래피, 컴포넌트, 보더 반경, 디자인 철학을 영어·한국어·일본어로 확인할 수 있습니다.</p></div>
+</section>
+<section class="section seo-related" id="related"><h2 data-lang-content data-en="Related Design Systems" data-ko="관련 디자인 시스템" data-ja="関連デザインシステム">관련 디자인 시스템</h2><div class="seo-related-grid"><a class="seo-related-card" href="/ko/companies/binance" title="Binance Design System"><span class="seo-related-dots"><i style="background:#fcd535"></i><i style="background:#f0b90b"></i><i style="background:#3a3a1f"></i></span><span>Binance</span></a><a class="seo-related-card" href="/ko/companies/coinbase" title="Coinbase Design System"><span class="seo-related-dots"><i style="background:#0052ff"></i><i style="background:#003ecc"></i><i style="background:#a8b8cc"></i></span><span>Coinbase</span></a><a class="seo-related-card" href="/ko/companies/kraken" title="Kraken Design System"><span class="seo-related-dots"><i style="background:#7132f5"></i><i style="background:#5741d8"></i><i style="background:#5b1ecf"></i></span><span>Kraken</span></a><a class="seo-related-card" href="/ko/companies/mastercard" title="Mastercard Design System"><span class="seo-related-dots"><i style="background:#EB001B"></i><i style="background:#F79E1B"></i><i style="background:#141413"></i></span><span>Mastercard</span></a><a class="seo-related-card" href="/ko/companies/stripe" title="Stripe Design System"><span class="seo-related-dots"><i style="background:#533afd"></i><i style="background:#4434d4"></i><i style="background:#2e2b8c"></i></span><span>Stripe</span></a><a class="seo-related-card" href="/ko/companies/wise" title="Wise Design System"><span class="seo-related-dots"><i style="background:#9fe870"></i><i style="background:#0e0f0c"></i><i style="background:#cdffad"></i></span><span>Wise</span></a></div></section>
+</main>
+<footer>
+  <span data-lang="footer">awesome-design-md 기반 — 76개 디자인 시스템</span> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/research/">Research</a> &middot; <a href="https://github.com/flffkaos-pixel/everyone-s-design">GitHub</a>
+</footer>
+
+<script>
+
+const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
+const D10N = {"en": {"hero_title": "Welcome to Revolut", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Revolut에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Revolutへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
+function setLang(lang){
+  try { localStorage.setItem("lang", lang); } catch(e) {}
+
+  document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-lang]").forEach(el => {
+    const key = el.dataset.lang;
+    if (L10N[key] && L10N[key][lang]) el.textContent = L10N[key][lang].replace(/\{count\}/g, "76");
+  });
+  document.querySelectorAll("[data-lang-content]").forEach(el => {
+    const val = el.getAttribute("data-" + lang);
+    if (val) el.textContent = val;
+  });
+  document.querySelectorAll("[data-lang-hero-title]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_title || el.dataset.langHeroTitle;
+  });
+  document.querySelectorAll("[data-lang-hero-desc]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_desc || el.dataset.langHeroDesc;
+  });
+  document.querySelectorAll("[data-lang-body]").forEach(container => {
+    ["en","ko","ja"].forEach(l => {
+      container.querySelectorAll("[data-lang-body-" + l + "]").forEach(el => {
+        el.style.display = l === lang ? "block" : "none";
+      });
+    });
+  });
+}
+document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+  btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
+});
+const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
+setLang(__savedLang);
+const savedTheme = localStorage.getItem("theme") || "dark";
+if (savedTheme === "light") document.body.classList.add("light");
+const themeBtn = document.getElementById("themeToggle");
+if (themeBtn) {
+  themeBtn.textContent = savedTheme === "light" ? "☀️" : "🌙";
+  themeBtn.addEventListener("click", () => {
+    const isLight = document.body.classList.toggle("light");
+    localStorage.setItem("theme", isLight ? "light" : "dark");
+    themeBtn.textContent = isLight ? "☀️" : "🌙";
+  });
+}
+</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What are Revolut's brand colors?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Revolut palette uses 32 colors, led by primary (#494fdf), primary-bright (#4f55f1), primary-deep (#3a40c4), on-primary (#ffffff), ink (#191c1f). The primary brand color is primary (#494fdf)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What fonts does the Revolut design system use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Display type is set in Aeonik Pro at 136px / weight 500, while body and UI text uses Inter at 13px / weight 400."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What kind of website is Revolut?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Revolut is a Fintech & Crypto brand. Its design system documents 32 colors, 16 type styles and a 6-step border-radius scale."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What border radius values does Revolut use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The radius scale runs from none (0px) to full (9999px): none (0px), sm (8px), md (12px), lg (20px), xl (28px), full (9999px)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I see the Revolut design system?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This page shows Revolut's color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese."
+   }
+  }
+ ]
+}</script>
+
+<section class="tk-cta" style="max-width:900px;margin:40px auto 72px;padding:0 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <div style="border:1px solid #232733;border-radius:14px;padding:24px 26px;background:#111318">
+    <h2 style="font-size:19px;font-weight:700;margin:0 0 8px;letter-spacing:-.3px">Revolut 디자인 토큰</h2>
+    <p style="font-size:14px;color:#a9b0be;line-height:1.7;margin:0 0 16px">Revolut의 컬러 팔레트와 타이포 스케일을 기계가 읽을 수 있는 토큰으로 내보냈습니다. 어떤 프로젝트에나 CSS 변수로 바로 넣거나, 토큰 파이프라인에 연결할 때 JSON을 사용하세요.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <a href="/tokens/revolut.css" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;background:#0071e3;color:#fff;text-decoration:none">CSS 내려받기</a>
+      <a href="/tokens/revolut.json" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">JSON 내려받기</a>
+      <a href="/ko/tokens/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">브랜드 76종 모두</a>
+      <a href="/ko/pro/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">Pro 팩: Figma, Tailwind, React</a>
+    </div>
+    <p style="font-size:12px;color:#6f7683;margin:16px 0 0">이 토큰으로 바로 만들기: <a href="https://www.figma.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Figma</a> &middot; <a href="https://tailwindcss.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Tailwind CSS</a> &middot; <a href="https://fontshare.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Fontshare</a></p>
+  </div>
+</section>
+</body>
+</html>

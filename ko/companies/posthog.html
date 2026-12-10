@@ -1,0 +1,725 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PostHog 디자인 시스템 - 컬러 팔레트, 폰트, 컴포넌트 | Everyone's Design</title>
+<meta name="description" content="PostHog 웹사이트의 디자인 시스템을 분석한 결과입니다. HEX 컬러 28개, 타이포그래피 스타일 20개, 컴포넌트 30개, 모서리 반경 값을 확인하고 CSS 변수로 바로 가져올 수 있습니다.">
+<meta name="keywords" content="PostHog, design system, UI design, design tokens, color palette, typography, brand design">
+<meta name="author" content="Everyone's Design">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a10b2e74042cf8d007b">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://www.google-analytics.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://ep1.adtrafficquality.google">
+<link rel="preconnect" href="https://ep2.adtrafficquality.google">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HR5F82LKBW');
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://everyonesdesign.pages.dev/ko/companies/posthog">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/companies/posthog">
+<link rel="alternate" hreflang="ko" href="https://everyonesdesign.pages.dev/ko/companies/posthog">
+<link rel="alternate" hreflang="ja" href="https://everyonesdesign.pages.dev/ja/companies/posthog">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/companies/posthog">
+<meta property="og:type" content="article">
+<meta property="og:title" content="PostHog Design System &mdash; Everyone's Design">
+<meta property="og:description" content="A playful developer-tools system rendered on a warm cream canvas with hand-drawn hedgehog mascots dotted across every page like marginalia in a sketchbook. The chrome reads like a friendly engineering">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/companies/posthog">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta name="twitter:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:site_name" content="Everyone's Design">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PostHog Design System &mdash; Everyone's Design">
+<meta name="twitter:description" content="A playful developer-tools system rendered on a warm cream canvas with hand-drawn hedgehog mascots dotted across every page like marginalia in a sketchbook. The chrome reads like a friendly engineering">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "PostHog Design System",
+ "keywords": "PostHog design system, PostHog colors, PostHog typography, PostHog brand",
+ "datePublished": "2026-05-19",
+ "dateModified": "2026-10-02",
+ "articleSection": "Backend, Database & DevOps",
+ "author": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/"
+ },
+ "description": "A playful developer-tools system rendered on a warm cream canvas with hand-drawn hedgehog mascots dotted across every page like marginalia in a sketchbook.",
+ "url": "https://everyonesdesign.pages.dev/companies/posthog",
+ "image": "https://everyonesdesign.pages.dev/og-image.png",
+ "inLanguage": "en",
+ "about": {
+  "@type": "Thing",
+  "name": "PostHog Design System"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://everyonesdesign.pages.dev/icon.png"
+  },
+  "sameAs": [
+   "https://github.com/flffkaos-pixel"
+  ]
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://everyonesdesign.pages.dev/companies/posthog"
+ }
+}</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{"@type":"ListItem","position":1,"name":"Everyone's Design","item":"https://everyonesdesign.pages.dev/"},
+{"@type":"ListItem","position":2,"name":"PostHog","item":"https://everyonesdesign.pages.dev/companies/posthog"}
+]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "speakable": {"@type": "SpeakableSpecification", "xpath": ["/html/body//header//h1", "/html/body//header//p[@class='desc-text']", "/html/body//section[1]//h2"]}, "name": "PostHog Design System", "inLanguage": ["en", "ko", "ja"]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#86868b;--lang-bar-bg:rgba(10,10,10,0.95);--lang-bar-border:#222;--btn-border:#333;--btn-color:#9d9d9d;--btn-active-bg:#ffffff;--btn-active-color:#000000;--footer-border:#222;--h2-border:#222;--body-section-bg:#141414}
+body.light{--bg:#ffffff;--text:#1d1d1f;--card:#f5f5f7;--card-border:#e5e5e5;--muted:#999;--soft:#6e6e73;--lang-bar-bg:rgba(255,255,255,0.95);--lang-bar-border:#e5e5e5;--btn-border:#d2d2d7;--btn-color:#86868b;--btn-active-bg:#0071e3;--btn-active-color:#ffffff;--footer-border:#e5e5e5;--h2-border:#e5e5e5;--body-section-bg:#f5f5f7}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s}
+.lang-bar{position:sticky;top:0;z-index:100;background:var(--lang-bar-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--lang-bar-border);padding:0 24px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.lang-bar .lang-left a{color:var(--soft);text-decoration:none;font-size:13px;transition:color .15s}
+.lang-bar .lang-left a:hover{color:var(--text)}
+.lang-bar .lang-right{display:flex;align-items:center;gap:8px}
+.lang-selector{display:flex;gap:4px}
+.lang-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.lang-btn.active{background:var(--btn-active-bg);color:var(--btn-active-color);border-color:var(--btn-active-bg)}
+.lang-btn:hover:not(.active){color:var(--text);border-color:var(--soft)}
+.theme-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.theme-btn:hover{color:var(--text);border-color:var(--soft)}
+.breadcrumb{max-width:1200px;margin:0 auto;padding:16px 24px 0;font-size:12px;color:var(--muted)}
+.breadcrumb a{color:var(--soft);text-decoration:none}
+.breadcrumb a:hover{color:var(--text)}
+.hero{max-width:1200px;margin:0 auto;padding:32px 24px 20px}
+.hero h1{font-size:28px;font-weight:700;letter-spacing:-0.5px}
+.hero .desc-text{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.6;max-width:800px}
+.section{max-width:1200px;margin:0 auto;padding:0 24px 32px}
+.section h2{font-size:16px;font-weight:600;margin-bottom:12px;padding-bottom:5px;border-bottom:1px solid var(--h2-border)}
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}
+.swatch-card{border-radius:8px;padding:14px;min-height:64px;display:flex;align-items:flex-end;cursor:default}
+.swatch-card:hover{transform:scale(1.03);transition:transform .15s}
+.swatch-label{display:flex;flex-direction:column;gap:1px;font-size:12px}
+.swatch-label strong{font-size:12px;font-weight:600}
+.types-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.type-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.type-sample{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:8px;color:var(--text)}
+.type-meta{font-size:12px;color:var(--muted)}
+.type-meta strong{display:block;font-size:12px;color:var(--soft)}
+.comps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.comp-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.comp-preview{text-align:center;margin-bottom:8px;font-size:12px;font-weight:500}
+.comp-meta{font-size:12px;color:var(--muted)}
+.comp-meta strong{display:block;font-size:12px;color:var(--soft)}
+.radius-grid{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.radius-item{display:flex;flex-direction:column;align-items:center;gap:4px}
+.radius-sample{flex-shrink:0;border:2px solid var(--card-border)}
+.radius-label{font-size:12px;color:var(--muted)}
+.body-section{background:var(--body-section-bg);border-radius:12px;padding:24px;max-height:400px;overflow-y:auto;border:1px solid var(--card-border)}
+.body-section::-webkit-scrollbar{width:6px}
+.body-section::-webkit-scrollbar-thumb{background:var(--card-border);border-radius:3px}
+.body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
+.body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
+.body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section ul{margin:4px 0;padding-left:16px}
+.body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
+.body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
+.body-section strong{color:var(--text)}
+.empty-state{color:var(--muted);font-size:13px;padding:6px 0}
+.preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+footer a:hover{color:var(--text)}
+
+.body-section a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
+</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<style>
+.seo-faq,.seo-related{--sf-bg:rgba(127,127,127,.07);--sf-bd:rgba(127,127,127,.28)}
+.seo-qa{margin:0 0 12px;padding:14px 16px;background:var(--sf-bg);border:1px solid var(--sf-bd);border-radius:12px}
+.seo-qa h3{font-size:15px;margin:0 0 6px;font-weight:600}
+.seo-qa p{margin:0;font-size:14.5px;line-height:1.65;opacity:.85}
+.seo-related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+.seo-related-card{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--sf-bd);border-radius:12px;background:var(--sf-bg);color:inherit;text-decoration:none;font-size:14px;font-weight:600;transition:border-color .15s,transform .15s}
+.seo-related-card:hover{border-color:#5865f2;transform:translateY(-2px)}
+.seo-related-dots{display:flex;gap:3px;flex:0 0 auto}
+.seo-related-dots i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(127,127,127,.35)}
+</style>
+<style>.lang-btn{text-decoration:none;display:inline-block;line-height:1.5}</style>
+</head>
+<body>
+
+<nav class="lang-bar" aria-label="Language selector">
+  <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
+  <div class="lang-right">
+    <div class="lang-selector">
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/posthog" hreflang="ko">한국어</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/posthog" hreflang="en">English</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/posthog" hreflang="ja">日本語</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/ko/">Everyone's Design</a> <span>/</span> <span>PostHog</span>
+</nav>
+<main>
+<header class="hero">
+  <h1>PostHog</h1>
+  <div class="desc-wrap">
+    <p class="desc-text" data-lang-content data-en="A playful developer-tools system rendered on a warm cream canvas with hand-drawn hedgehog mascots dotted across every page like marginalia in a sketchbook. The chrome reads like a friendly engineering blog: olive-gray ink (#4d4f46) for body, deep olive-charcoal (#23251d) for headlines, IBM Plex Sans Variable typography in tight 1.43-line-height paragraphs, and a single saturated yellow-orange CTA " data-ko="손으로 그린 ​​고슴도치 마스코트가 스케치북의 여백처럼 모든 페이지에 점으로 표시되어 있는 따뜻한 크림색 캔버스에 렌더링된 재미있는 개발자 도구 시스템입니다. 크롬은 친숙한 엔지니어링 블로그처럼 읽힙니다. 본문은 올리브 회색 잉크(#4d4f46), 헤드라인은 진한 올리브 차콜(#23251d), 1.43줄 높이의 빡빡한 단락의 IBM Plex Sans 가변 타이포그래피, 모든 기본 작업을 전달하는 단일 포화 노란색-주황색 CTA 알약(#f7a501)입니다. 시스템은 크림색 교과서 일러스트레이션 감성을 선호하여 해당 장르의 전형적인 어둡고 어두운 기술 미학을 적극적으로 거부합니다. 테두리가 있는 카드는 반경 4~6픽셀의 크림 캔버스에 쌓이고, 문서 사이드바는 둥근 윤곽선 아이콘 미니 일러스트레이션을 사용하며, " data-ja="温かみのあるクリーム色のキャンバスに描かれた遊び心のある開発者ツール システム。手描きのハリネズミのマスコットがスケッチブックの余白のように各ページに点在しています。このクロムはフレンドリーなエンジニアリング ブログのように読めます。本文にはオリーブ グレーのインク (#4d4f46)、見出しには濃いオリーブ チャコール (#23251d)、行高 1.43 のタイトな段落には IBM Plex Sans Variable タイポグラフィがあり、すべての主要なアクションを運ぶ 1 つの飽和した黄オレンジ色の CTA 錠剤 (#f7a501) があります。このシステムは、このジャンルの典型的な地味なダークテクノロジーの美学を積極的に拒否し、クリーミーな教科書のイラストの感覚を支持しています。クリーム色のキャンバス上に枠線付きのカードが 4 ～ 6 ピクセルの半径で積み重ねられ、ドキュメントのサ">손으로 그린 ​​고슴도치 마스코트가 스케치북의 여백처럼 모든 페이지에 점으로 표시되어 있는 따뜻한 크림색 캔버스에 렌더링된 재미있는 개발자 도구 시스템입니다. 크롬은 친숙한 엔지니어링 블로그처럼 읽힙니다. 본문은 올리브 회색 잉크(#4d4f46), 헤드라인은 진한 올리브 차콜(#23251d), 1.43줄 높이의 빡빡한 단락의 IBM Plex Sans 가변 타이포그래피, 모든 기본 작업을 전달하는 단일 포화 노란색-주황색 CTA 알약(#f7a501)입니다. 시스템은 크림색 교과서 일러스트레이션 감성을 선호하여 해당 장르의 전형적인 어둡고 어두운 기술 미학을 적극적으로 거부합니다. 테두리가 있는 카드는 반경 4~6픽셀의 크림 캔버스에 쌓이고, 문서 사이드바는 둥근 윤곽선 아이콘 미니 일러스트레이션을 사용하며, </p>
+  </div>
+</header>
+
+<section class="section">
+  <h2 data-lang="homepage_example">홈페이지 예시</h2>
+  <a href="https://posthog.com" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:14px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s" onmouseover="this.style.transform='scale(1.01)';this.style.boxShadow='0 4px 24px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='none'"><div class="preview-wrap">
+    
+<div class="preview-dashboard" style="background:#eeefe9;color:#23251d">
+  <div class="pu-header" style="display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #bfc1b7">
+    <strong style="font-size:15px;color:#23251d">PostHog</strong>
+    <div style="display:flex;gap:12px;font-size:12px;color:#4d4f46">
+      <span data-lang="features">기능</span>
+      <span>Docs</span>
+      <span data-lang="sign_up">무료 가입</span>
+    </div>
+  </div>
+  <div style="padding:16px 20px">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px">
+      <div style="background:#ffffff;border-radius:6px;padding:12px;border:1px solid #bfc1b7;text-align:center"><div style="font-size:12px;color:#4d4f46;margin-bottom:2px">Revenue</div><div style="font-size:18px;font-weight:700;color:#23251d">$4520</div></div><div style="background:#ffffff;border-radius:6px;padding:12px;border:1px solid #bfc1b7;text-align:center"><div style="font-size:12px;color:#4d4f46;margin-bottom:2px">Active Users</div><div style="font-size:18px;font-weight:700;color:#23251d">$3078</div></div><div style="background:#ffffff;border-radius:6px;padding:12px;border:1px solid #bfc1b7;text-align:center"><div style="font-size:12px;color:#4d4f46;margin-bottom:2px">Uptime</div><div style="font-size:18px;font-weight:700;color:#23251d">$4154</div></div>
+    </div>
+    <div style="background:#ffffff;border-radius:6px;padding:14px;border:1px solid #bfc1b7;margin-bottom:8px">
+      <div style="font-size:12px;font-weight:600;color:#23251d;margin-bottom:8px" data-lang="products">Products</div>
+      <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #bfc1b7;font-size:12px;color:#4d4f46"><span>Product A</span><span style="color:#1a1a1a">$2889</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #bfc1b7;font-size:12px;color:#4d4f46"><span>Product B</span><span style="color:#1a1a1a">$1362</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #bfc1b7;font-size:12px;color:#4d4f46"><span>Product C</span><span style="color:#1a1a1a">$9555</span></div>
+    </div>
+  </div>
+  <div style="border-top:1px solid #bfc1b7;padding:12px 20px;text-align:center;font-size:12px;color:#4d4f46">&copy; 2026 PostHog</div>
+</div>
+  </div>
+</a></section>
+
+<section class="section">
+  <h2 data-lang="color_palette">컬러 팔레트</h2>
+  <div class="palette-grid"><div class="swatch-card" style="background:#f7a501"><div class="swatch-label" style="color:#000000"><strong>primary</strong><span>#f7a501</span></div></div><div class="swatch-card" style="background:#dd9001"><div class="swatch-label" style="color:#000000"><strong>primary-pressed</strong><span>#dd9001</span></div></div><div class="swatch-card" style="background:#b17816"><div class="swatch-label" style="color:#000000"><strong>primary-active</strong><span>#b17816</span></div></div><div class="swatch-card" style="background:#23251d"><div class="swatch-label" style="color:#ffffff"><strong>on-primary</strong><span>#23251d</span></div></div><div class="swatch-card" style="background:#23251d"><div class="swatch-label" style="color:#ffffff"><strong>ink</strong><span>#23251d</span></div></div><div class="swatch-card" style="background:#4d4f46"><div class="swatch-label" style="color:#ffffff"><strong>body</strong><span>#4d4f46</span></div></div><div class="swatch-card" style="background:#33342d"><div class="swatch-label" style="color:#ffffff"><strong>charcoal</strong><span>#33342d</span></div></div><div class="swatch-card" style="background:#6c6e63"><div class="swatch-label" style="color:#ffffff"><strong>mute</strong><span>#6c6e63</span></div></div><div class="swatch-card" style="background:#9b9c92"><div class="swatch-label" style="color:#000000"><strong>ash</strong><span>#9b9c92</span></div></div><div class="swatch-card" style="background:#b6b7af"><div class="swatch-label" style="color:#000000"><strong>stone</strong><span>#b6b7af</span></div></div><div class="swatch-card" style="background:#bfc1b7"><div class="swatch-label" style="color:#000000"><strong>hairline</strong><span>#bfc1b7</span></div></div><div class="swatch-card" style="background:#dcdfd2"><div class="swatch-label" style="color:#000000"><strong>hairline-soft</strong><span>#dcdfd2</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>on-dark</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#eeefe9"><div class="swatch-label" style="color:#000000"><strong>canvas</strong><span>#eeefe9</span></div></div><div class="swatch-card" style="background:#e5e7e0"><div class="swatch-label" style="color:#000000"><strong>surface-soft</strong><span>#e5e7e0</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>surface-card</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#fcfcfa"><div class="swatch-label" style="color:#000000"><strong>surface-doc</strong><span>#fcfcfa</span></div></div><div class="swatch-card" style="background:#23251d"><div class="swatch-label" style="color:#ffffff"><strong>surface-dark</strong><span>#23251d</span></div></div><div class="swatch-card" style="background:#1d4ed8"><div class="swatch-label" style="color:#ffffff"><strong>link-blue</strong><span>#1d4ed8</span></div></div><div class="swatch-card" style="background:#1078a3"><div class="swatch-label" style="color:#ffffff"><strong>link-teal</strong><span>#1078a3</span></div></div><div class="swatch-card" style="background:#2c84e0"><div class="swatch-label" style="color:#000000"><strong>accent-blue</strong><span>#2c84e0</span></div></div><div class="swatch-card" style="background:#dceaf6"><div class="swatch-label" style="color:#000000"><strong>accent-blue-soft</strong><span>#dceaf6</span></div></div><div class="swatch-card" style="background:#cd4239"><div class="swatch-label" style="color:#ffffff"><strong>accent-red</strong><span>#cd4239</span></div></div><div class="swatch-card" style="background:#f7d6d3"><div class="swatch-label" style="color:#000000"><strong>accent-red-soft</strong><span>#f7d6d3</span></div></div><div class="swatch-card" style="background:#2c8c66"><div class="swatch-label" style="color:#000000"><strong>accent-green</strong><span>#2c8c66</span></div></div><div class="swatch-card" style="background:#d9eddf"><div class="swatch-label" style="color:#000000"><strong>accent-green-soft</strong><span>#d9eddf</span></div></div><div class="swatch-card" style="background:#7c44a6"><div class="swatch-label" style="color:#ffffff"><strong>accent-purple</strong><span>#7c44a6</span></div></div><div class="swatch-card" style="background:#e7d8ee"><div class="swatch-label" style="color:#000000"><strong>accent-purple-soft</strong><span>#e7d8ee</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="typography">타이포그래피</h2>
+  <div class="types-grid"><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:36px;font-weight:700;line-height:1.5;letter-spacing:0">PostHog</div><div class="type-meta"><strong>display-xl</strong><span>36px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:24px;font-weight:800;line-height:1.33;letter-spacing:-0.6px">PostHog</div><div class="type-meta"><strong>display-lg</strong><span>24px &middot; weight 800</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:21px;font-weight:700;line-height:1.4;letter-spacing:-0.5px">PostHog</div><div class="type-meta"><strong>heading-lg</strong><span>21px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:20px;font-weight:700;line-height:1.4;letter-spacing:0">PostHog</div><div class="type-meta"><strong>heading-md</strong><span>20px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:18px;font-weight:700;line-height:1.5;letter-spacing:0">PostHog</div><div class="type-meta"><strong>heading-sm</strong><span>18px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:18px;font-weight:600;line-height:1.56;letter-spacing:0">PostHog</div><div class="type-meta"><strong>heading-sm-mixed</strong><span>18px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0">PostHog</div><div class="type-meta"><strong>body-md</strong><span>16px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:16px;font-weight:600;line-height:1.5;letter-spacing:0">PostHog</div><div class="type-meta"><strong>body-strong</strong><span>16px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:15px;font-weight:400;line-height:1.71;letter-spacing:0">PostHog</div><div class="type-meta"><strong>body-sm</strong><span>15px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:15px;font-weight:600;line-height:1.71;letter-spacing:0">PostHog</div><div class="type-meta"><strong>body-sm-strong</strong><span>15px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:14px;font-weight:500;line-height:1.43;letter-spacing:0">PostHog</div><div class="type-meta"><strong>body-xs</strong><span>14px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:14px;font-weight:700;line-height:1.71;letter-spacing:0">PostHog</div><div class="type-meta"><strong>caption-md</strong><span>14px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:13px;font-weight:500;line-height:1.5;letter-spacing:0">PostHog</div><div class="type-meta"><strong>caption-sm</strong><span>13px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:12px;font-weight:600;line-height:1.33;letter-spacing:0">PostHog</div><div class="type-meta"><strong>caption-xs</strong><span>12px &middot; weight 600</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:12px;font-weight:700;line-height:1.33;letter-spacing:0">PostHog</div><div class="type-meta"><strong>utility-xs</strong><span>12px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0">PostHog</div><div class="type-meta"><strong>link-md</strong><span>16px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:14px;font-weight:700;line-height:1.5;letter-spacing:0">PostHog</div><div class="type-meta"><strong>button-md</strong><span>14px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:IBM Plex Sans Variable;font-size:13px;font-weight:500;line-height:1;letter-spacing:0">PostHog</div><div class="type-meta"><strong>button-sm</strong><span>13px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:ui-monospace;font-size:14px;font-weight:400;line-height:1.43;letter-spacing:0">PostHog</div><div class="type-meta"><strong>code-sm</strong><span>14px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Source Code Pro;font-size:14px;font-weight:500;line-height:1.43;letter-spacing:0">PostHog</div><div class="type-meta"><strong>code-xs</strong><span>14px &middot; weight 500</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="components">컴포넌트</h2>
+  <div class="comps-grid"><div class="comp-card"><div class="comp-preview" style="background:#f7a501;color:#000000;border-radius:6px;padding:8px 16px">button-primary</div><div class="comp-meta"><strong>button-primary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#dd9001;color:#000000;border-radius:6px;padding:12px 20px">button-primary-pressed</div><div class="comp-meta"><strong>button-primary-pressed</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#e5e7e0;color:#000000;border-radius:6px;padding:8px 16px">button-secondary</div><div class="comp-meta"><strong>button-secondary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:6px;padding:8px 12px">button-tertiary</div><div class="comp-meta"><strong>button-tertiary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#e5e7e0;color:#000000;border-radius:6px;padding:12px 20px">button-disabled</div><div class="comp-meta"><strong>button-disabled</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:8px 12px">text-input</div><div class="comp-meta"><strong>text-input</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:12px 20px">text-input-focused</div><div class="comp-meta"><strong>text-input-focused</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:8px 12px">search-input</div><div class="comp-meta"><strong>search-input</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:24px">product-card</div><div class="comp-meta"><strong>product-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#fcfcfa;color:#000000;border-radius:6px;padding:24px">doc-card</div><div class="comp-meta"><strong>doc-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:20px">feature-tile</div><div class="comp-meta"><strong>feature-tile</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:32px">pricing-tier-card</div><div class="comp-meta"><strong>pricing-tier-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:24px">hedgehog-mascot-card</div><div class="comp-meta"><strong>hedgehog-mascot-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:6px;padding:8px 12px">product-tab</div><div class="comp-meta"><strong>product-tab</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:6px;padding:12px 20px">product-tab-active</div><div class="comp-meta"><strong>product-tab-active</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:9999px;padding:6px 14px">pill-tab</div><div class="comp-meta"><strong>pill-tab</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#23251d;color:#ffffff;border-radius:9999px;padding:12px 20px">pill-tab-active</div><div class="comp-meta"><strong>pill-tab-active</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:0px;padding:12px 20px">badge-uppercase</div><div class="comp-meta"><strong>badge-uppercase</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#dceaf6;color:#000000;border-radius:9999px;padding:2px 8px">badge-promo</div><div class="comp-meta"><strong>badge-promo</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#dceaf6;color:#000000;border-radius:6px;padding:16px 20px">banner-tip-blue</div><div class="comp-meta"><strong>banner-tip-blue</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#d9eddf;color:#000000;border-radius:6px;padding:16px 20px">banner-tip-green</div><div class="comp-meta"><strong>banner-tip-green</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f7d6d3;color:#000000;border-radius:6px;padding:16px 20px">banner-tip-red</div><div class="comp-meta"><strong>banner-tip-red</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#e7d8ee;color:#000000;border-radius:6px;padding:16px 20px">banner-tip-purple</div><div class="comp-meta"><strong>banner-tip-purple</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#23251d;color:#ffffff;border-radius:6px;padding:16px 20px">code-block</div><div class="comp-meta"><strong>code-block</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#e5e7e0;color:#000000;border-radius:2px;padding:2px 6px">inline-code</div><div class="comp-meta"><strong>inline-code</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#eeefe9;color:#000000;border-radius:0px;padding:12px 20px">primary-nav</div><div class="comp-meta"><strong>primary-nav</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#e5e7e0;color:#000000;border-radius:0px;padding:12px 20px">sub-nav-strip</div><div class="comp-meta"><strong>sub-nav-strip</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#eeefe9;color:#000000;border-radius:0px;padding:12px 20px">doc-sidebar</div><div class="comp-meta"><strong>doc-sidebar</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#eeefe9;color:#000000;border-radius:0px;padding:32px 24px">footer-section</div><div class="comp-meta"><strong>footer-section</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#eee;color:#000000;border-radius:8px;padding:12px 20px">link-inline</div><div class="comp-meta"><strong>link-inline</strong></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="border_radius">모두리 반경</h2>
+  <div class="radius-grid"><div class="radius-item"><div class="radius-sample" style="border-radius:0px;width:48px;height:48px;background:#f7a501"></div><span class="radius-label">none (0px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:2px;width:48px;height:48px;background:#f7a501"></div><span class="radius-label">xs (2px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:4px;width:48px;height:48px;background:#f7a501"></div><span class="radius-label">sm (4px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:6px;width:48px;height:48px;background:#f7a501"></div><span class="radius-label">md (6px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:8px;width:48px;height:48px;background:#f7a501"></div><span class="radius-label">lg (8px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:9999px;width:48px;height:48px;background:#f7a501"></div><span class="radius-label">full (9999px)</span></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_philosophy">디자인 철학</h2>
+  <div class="body-section" data-lang-body>
+    
+    <div data-lang-body-ko><h3 class="md-h3">개요</h3>
+<p>PostHog의 마케팅 시스템은 브랜드 중심에 있는 시각적 모순, 즉 친숙한 엔지니어링 스케치북인 것처럼 렌더링된 진지한 오픈 소스 제품 분석 플랫폼을 기반으로 구축되었습니다. 크롬은 흰색이 아닌 따뜻한 크림색 캔버스(`` — ``) 위에 실행되며 모든 페이지에는 교과서의 여백처럼 레이아웃 전체에 실험실 가운, 라운지 의자, 터미널 및 돋보기 안경을 착용한 손으로 그린 ​​고슴도치 마스코트가 점선으로 표시되어 있습니다. 유형은 본문의 경우 올리브 회색(`` — ``), 헤드라인의 경우 진한 올리브색(`` — ``)의 IBM Plex Sans 변수에 위치하며 가중치는 400, 600, 700 및 800 사이에서 단단하게 조정되어 색상 없는 계층 구조를 만듭니다. 단일 포화 노란색-주황색 알약(`` — ``)은 브랜드의 유일한 시끄러운 반음계 순간입니다. 그 밖의 모든 것은 크림색, 올리브색, 흰색 카드 및 가끔 파스텔 색상의 콜아웃 밴드입니다.</p>
+<p>시스템에는 고유한 **2가지 모드 본문 레이아웃**이 있습니다. 마케팅 페이지(홈, 워크플로, 가격 책정)는 교대 파스텔 설명선 밴드와 크림색 흰색 카드의 기능 타일에 의존하는 반면, 문서 페이지에는 둥근 개요 아이콘 섹션 목록이 있는 끈끈한 240픽셀 왼쪽 사이드바가 추가됩니다. 코드 샘플은 흰색 문서 카드 내부의 ``(바디 잉크를 전달하는 동일한 올리브 숯, 거꾸로 사용)의 전폭 어두운 블록으로, 시스템의 가장 독특한 시각적 순간을 만들어냅니다. 여백에 고슴도치 마스코트가 낙서되어 있는 크림색 캔버스의 흰색 카드 내부에 떠 있는 암흑 위의 코드 섬입니다.</p>
+<p>섹션은 ``(80px) 리듬으로 스택되며 크림 캔버스가 섹션 사이에서 가장자리까지 이어집니다. 크림을 방해하는 유일한 색상 밴드는 문서 기사 내부의 파스텔 `` / `-green` / `-red` / `-purple` 콜아웃 패널입니다. "💡 팁", "✅ 성공", "⚠️ 경고", "📘 정보" 인라인 주석이 포함된 부드러운 색조 상자입니다. 장식적인 그라디언트도 없고, 분위기 있는 메쉬 배경도 없고, 완전한 다크 히어로 챕터도 없습니다. 크림색 캔버스는 위에서 아래로 중단 없이 이어져 있으며 고슴도치는 전체 시각적 아이덴티티입니다.</p>
+<p>**주요 특성:**</p>
+<ul>
+<li>따뜻한 크림색 캔버스(`` — #eeefe9) 섹션 간 표면 교체 없이 끝부터 끝까지 — 페이지는 하나의 연속 시트입니다.</li>
+<li>진한 올리브색 텍스트(``)가 포함된 단일 노란색-주황색 CTA 알약(`` — #f7a501) — 브랜드의 유일한 포화 색상</li>
+<li>IBM Plex Sans 가중치가 400/500/600/700/800인 모든 텍스트 역할에 대한 변수 — 시스템에 다른 서체 없음</li>
+<li>손으로 그린 고슴도치 마스코트가 전체 장식 시스템으로 레이아웃 전체에 흩어져 있습니다. 그라데이션도 없고, 메시도 없고, 대기 배경도 없습니다</li>
+<li>4–8px 반경 카드 어휘: 대부분의 구성 요소의 경우 ``(6px), 일부 컨테이너의 경우 ``(8px), 알약 칩의 경우 완전히 반올림</li>
+<li>파스텔 콜아웃 배너(``, ``, ``, ``)는 도움말/경고/정보를 위한 부드러운 색상의 측면 레일로 문서 기사 본문을 나눕니다</li>
+<li>문서 페이지는 둥근 윤곽선 아이콘 섹션 탐색 기능과 상단에 "PostHog AI에 문의" CTA가 있는 고정 240px ``을 추가합니다</li>
+</ul>
+<h3 class="md-h3">색상</h3>
+<p>> **소스 페이지:** `/`(홈), `/pricing`(가격 세부 정보), `/docs/product-analytics`(문서 문서), `/workflows`(제품 기능 페이지). 크롬 팔레트는 4개 페이지 모두에서 동일합니다. 문서 관련 강조(콜아웃 배너 파스텔, 코드 블록 어두운 표면)만 문서 환경 내에만 나타납니다.</p>
+<h4 class="md-h4">브랜드 및 액센트</h4>
+<ul>
+<li>**PostHog Yellow** (`` — ``): 범용 기본 CTA. 모든 탐색 오른쪽 상단에 고정된 "시작하기 - 무료" 알약, 주요 CTA, 가격 등급 구독 버튼, 바닥글 가입 알약. 시스템의 유일한 포화 색채 모멘트입니다.</li>
+<li>**노란색 누름**(`` — ``): 기본 알약의 눌린 상태.</li>
+<li>**노란색 활성**(`` — ``): 깊게 눌러진 노란색 + 시스템의 금색 테두리 강조(인라인 양식 요소의 드문 1px 금색 규칙).</li>
+</ul>
+<h4 class="md-h4">표면</h4>
+<ul>
+<li>**캔버스** (`` — ``): 따뜻한 크림색 페이지 배경. 모든 페이지에서 엔드 투 엔드; 브랜드의 가장 독특한 표면 선택.</li>
+<li>**부드러운 표면** (`` — ``): 버튼-보조 채우기, 하위 탐색 스트립 배경, 인라인 코드 칩 배경.</li>
+<li>**표면 카드** (`` — ``): 크림색 캔버스 위에 놓인 실제 흰색 카드와 타일 배경입니다. 주요 카드 표면.</li>
+<li>**Surface Doc** (`` — ``): 문서 기사 본문 카드 내부에 사용되는 희미한 크림색 따뜻한 흰색 — 페이지의 톤을 통일되게 유지하기 위해 순백색보다 약간 더 부드럽습니다.</li>
+<li>**Surface Dark** (`` — ``): 코드 블록 배경으로 반전되어 사용되는 진한 올리브 숯입니다. ``과 동일한 16진수 — 브랜드는 텍스트와 어두운 코드 표면 모두에 올리브색에 가까운 검정색을 사용합니다.</li>
+<li>**가는 선** (`` — ``): 1px 카드 테두리, 표 규칙, 바닥글 열 구분선.</li>
+<li>**헤어라인 소프트**(`` — ``): 카드 내 행 구분선, 소프트 삽입 규칙.</li>
+<li>**어두운 부분** (`` — ``): `` 코드 블록의 기본 텍스트.</li>
+</ul>
+<h4 class="md-h4">텍스트</h4>
+<ul>
+<li>**잉크** (`` — ``): 헤드라인, 밝은 버튼 텍스트, 기본 탐색 링크 — 크림색 대비 검정색에 가까운 진한 올리브색 숯색.</li>
+<li>**본문**(`` — ``): 기본 단락 텍스트, 문서 기사 본문, 마우스를 올리기 전 인라인 링크 색상. 브랜드에서 가장 많이 사용되는 텍스트 색상입니다.</li>
+<li>**차콜**(`` — ``): 본문이 너무 부드러운 강조된 본문 텍스트.</li>
+<li>**음소거**(`` — ``): 메타데이터, 바닥글 링크 텍스트, 목록 내 보조 주석.</li>
+<li>**Ash** (`` — ``): 비활성화 상태 텍스트 및 가장 낮은 강조 유틸리티.</li>
+<li>**스톤** (`` — ``): 최소 강조 캡션 텍스트 및 비활성화된 아이콘 색상.</li>
+</ul>
+<h4 class="md-h4">의미</h4>
+<ul>
+<li>**링크 블루** (`` — ``): 본문 산문 내부의 인라인 앵커 링크. 시스템의 기본 정보 링크 색상입니다.</li>
+<li>**링크 청록색** (`` — ``): 문서-문서 인라인 링크 변형, 본문 텍스트와 쌍을 이룹니다.</li>
+<li>**액센트 블루** (`` — ``) + **액센트 블루 소프트** (`` — ``): 문서 내부의 "💡 팁/정보" 콜아웃 배너.</li>
+<li>**액센트 레드** (`` — ``) + **액센트 레드 소프트** (`` — ``): "⚠️ 경고/주의" 콜아웃 배너.</li>
+<li>**액센트 그린** (`` — ``) + **액센트 그린 소프트** (`` — ``): "✅ 성공/긍정" 콜아웃 배너.</li>
+<li>**액센트 퍼플**(`` — ``) + **액센트 퍼플 소프트**(`` — ``): "📘 참고/참조" 콜아웃 배너.</li>
+<li>**초점 링**(`` — `rgba(59,130,246,0.5)`): 대화형 요소 주변의 반투명 파란색 브라우저-기본 초점 링.</li>
+</ul>
+<h3 class="md-h3">타이포그래피</h3>
+<h4 class="md-h4">글꼴군</h4>
+<p>**IBM Plex Sans Variable**은 시스템의 기본 면으로 모든 페이지의 모든 텍스트 역할에 걸쳐 가중치 400(일반), 500(중간), 600(세미볼드), 700(굵게) 및 800(매우 굵게)으로 사용됩니다. `IBM Plex Sans` → `-apple-system` → `system-ui` → 광범위한 크로스 플랫폼 산스 스택으로 대체됩니다.</p>
+<p>**ui-monospace** + **소스 코드 프로**는 14px/1.43 줄 높이의 코드 샘플과 인라인 코드 칩을 전달합니다. Source Code Pro는 명시적 디스플레이 고정폭입니다. ui-monospace는 인라인 `` 칩을 처리합니다.</p>
+<p>브랜드 고유의 선택은 **혼합 무게 사다리**(400/500/600/700/800)입니다. 대부분의 크롬은 400~700 대역에 속하며 무게 800은 가정의 더 큰 디스플레이 헤드라인과 가격에만 예약되어 있습니다. 이는 시스템에 "엔지니어링 블로그" 느낌을 줍니다. 계층 구조는 크기보다 무게 대비를 통해 구축됩니다.</p>
+<h4 class="md-h4">계층</h4>
+<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
+<p>|---|---|---|---|---|---|</p>
+<p>| _`` | 36px | 700 | 1.5 | 0 | 히어로 헤드라인("제품을 만드는 새로운 방법") |</p>
+<p>| _`` | 24px | 800 | 1.33 | -0.6px | 섹션 헤드라인, 가격 책정 계층 이름 |</p>
+<p>| _`` | 21px | 700 | 1.4 | -0.5px | 하위 섹션 제목, 문서 기사 H2 |</p>
+<p>| _`` | 20픽셀 | 700 | 1.4 | 0 | 카드 그룹 제목, 그리드 내 제목 |</p>
+<p>| _`` | 18px | 700 | 1.5 | 0(대문자) | 섹션 눈썹("제품 사용법 이해") |</p>
+<p>| _`` | 18px | 600 | 1.56 | 0 | 대소문자 혼합(대문자 변환 없음)의 카드 제목 |</p>
+<p>| _`` | 16px | 400 | 1.5 | 0 | 본문 문구, 기본 단락 |</p>
+<p>| _`` | 16px | 600 | 1.5 | 0 | 인라인 강조, 기본 탐색 링크, 인카드 라벨 |</p>
+<p>| _`` | 15px | 400 | 1.71 | 0 | 문서 기사 본문, 마케팅 카드 설명 |</p>
+<p>| _`` | 15px | 600 | 1.71 | 0 | 문서 기사 내부의 하위 섹션 강조 |</p>
+<p>| _`` | 14px | 500 | 1.43 | 0 | 문서 사이드바 항목, 메타데이터, 목록 내 캡션 |</p>
+<p>| _`` | 14px | 700 | 1.71 | 0 | 카드 눈썹, 링크 클러스터 헤더 |</p>
+<p>| _`` | 13px | 500 | 1.5 | 0 | 압축 메타데이터 캡션 |</p>
+<p>| _`` | 12px | 600 | 1.33 | 0(대문자) | 인라인 배지 라벨 |</p>
+<p>| _`` | 12px | 700 | 1.33 | 0(대문자) | 섹션-눈썹 유틸리티 텍스트, 바닥글 카테고리 헤더 |</p>
+<p>| _`` | 16px | 400 | 1.5 | 0 | 인라인 본문 앵커 링크 |</p>
+<p>| _`` | 14px | 700 | 1.5 | 0 | 표준 기본/보조 버튼 라벨 |</p>
+<p>| _`` | 13px | 500 | 1 | 0 | 알약칩/콤팩트 CTA |</p>
+<p>| _`` | 14px | 400 | 1.43 | 0 | 코드 블록 내용 |</p>
+<p>| _`` | 14px | 500 | 1.43 | 0 | 인라인 코드 칩 |</p>
+<h4 class="md-h4">원칙</h4>
+<p>계층 구조는 가중치 + 크기 + 가끔 대문자 변환을 통해 명시적으로 구축됩니다. 기울임꼴 스타일, 장식 디스플레이 변형, 독점 문자가 없습니다. 가장 큰 디스플레이 순간은 -0.6px 추적으로 가중치 800을 사용하고 본문은 1.5 라인 높이로 400에 고정됩니다. 다른 모든 것은 밴드 사이를 채웁니다. 섹션 눈썹(`` 및 ``)은 일관되게 대문자를 렌더링하여 문서 레이아웃에 교과서 장의 느낌을 줍니다.</p>
+<h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
+<p>IBM Plex Sans Variable은 오픈 소스이며 Google-Fonts에서 호스팅됩니다. 대체품이 필요하지 않습니다. 직접 로드하세요. 대체품이 정말로 필요한 경우 **Inter**는 다섯 가지 가중치 모두에서 가장 가까운 기하학적 일치입니다. 디스플레이 크기에 대해 Inter의 문자 간격 -0.5~-0.6px와 쌍을 이루어 Plex의 디스플레이 추적과 유사하게 만듭니다. 고정 폭의 경우 **JetBrains Mono**는 본체 크기에서 Source Code Pro를 거의 완벽하게 대체합니다.</p>
+<h3 class="md-h3">레이아웃</h3>
+<h4 class="md-h4">간격 시스템</h4>
+<ul>
+<li>**기본 단위:** 8px(콜아웃 배너 및 알약 버튼의 인라인 간격을 좁히기 위해 더 미세한 2/4/6px 단계 포함).</li>
+<li>**토큰(머리말):** ``(2px) · ``(4px) · ``(8px) · ``(12px) · ``(16px) · ``(24px) · ``(32px) · ``(80px).</li>
+<li>**범용 섹션 리듬:** 세트의 모든 페이지는 주요 콘텐츠 블록 사이의 수직 간격으로 ``(80px)을 사용합니다. 카드 그리드는 ``(16px) 거터를 사용합니다. 카드 내부 패딩은 제품 카드의 경우 ``(24px)이고 가격 등급 카드의 경우 ``(32px)입니다.</li>
+</ul>
+<h4 class="md-h4">그리드 및 컨테이너</h4>
+<ul>
+<li>**최대 너비:** 24px 여백이 있는 데스크톱의 콘텐츠 영역 ~1280px(울트라와이드에서는 ~48px) 문서 본문은 최대 720px 너비에 위치하며 240px 사이드바는 기사 열을 중앙 오른쪽으로 밀고 있습니다.</li>
+<li>**마케팅 카드 그리드:** 데스크톱에서 4등분, 1024px에서 3등분, 768px에서 2등분, 480px에서 1등분. 카드는 고정된 1:1 또는 4:3 비율을 유지합니다.</li>
+<li>**가격 등급 그리드:** 요금제 정보의 왼쪽 레일이 있는 데스크톱의 경우 3-up, 태블릿의 경우 2-up + 1, 모바일의 경우 1-up으로 축소됩니다.</li>
+<li>**문서 레이아웃:** 데스크톱 240px 고정 왼쪽 사이드바 + ~720px 기사 본문 + (선택 사항) 200px 오른쪽 TOC 레일 = ~1160px 콘텐츠 너비.</li>
+<li>**바닥글:** 데스크탑의 6열 수평 링크 그리드, 태블릿의 경우 3열, 모바일의 경우 2열.</li>
+</ul>
+<h4 class="md-h4">공백 철학</h4>
+<p>마케팅 페이지에서는 공백이 넉넉하고 문서 페이지에서는 공백이 적습니다. 홈 및 워크플로 페이지에는 ``(16px) 여백과 24px 내부 패딩이 포함된 기능 타일이 쌓이고, 문서 기사는 정보 밀도를 최대화하기 위해 단락 사이의 내부 간격을 ``(12px)로 좁힙니다. 크림색 캔버스는 모든 섹션을 통해 연속적으로 이어집니다. 장식용 칸막이도 없고 음영 처리된 섹션 밴드도 없습니다. 섹션 눈썹과 바닥글 열 규칙 아래의 1픽셀 가는선만 콘텐츠 블록을 구분합니다.</p>
+<h3 class="md-h3">고도 및 깊이</h3>
+<p>| 레벨 | 치료 | |</p> 사용
+<p>|---|---|---|</p>
+<p>| 0 - 플랫 | 테두리 없음, 그림자 없음 | 캔버스 위 블록, 히어로 텍스트, 본문 섹션의 기본값 |</p>
+<p>| 1 - 가는선 테두리 | 1px 솔리드 `` | 마케팅 카드, 가격 등급 카드, 문서 사이드바 항목, 바닥글 열 규칙 |</p>
+<p>| 2 - 부드러운 헤어라인 | 1px 솔리드 `` | 인접한 행 사이의 카드 내 행 구분선 |</p>
+<p>| 3 — 반전된 어두운 코드 블록 | _`` 채우기 | 문서 카드 내부의 코드 샘플 — 시스템의 유일한 "높은" 표면은 그림자가 아닌 색상을 사용합니다 |</p>
+<p>시스템의 마케팅 또는 제품 크롬에는 그림자 높이가 없습니다. 카드는 얇은 올리브색 테두리가 있는 크림색 위에 평평하게 놓여 있습니다. 단일 반전 모멘트는 문서 기사 본문 카드 내부에 사용되는 어두운 코드 블록 표면입니다.</p>
+<h4 class="md-h4">장식적 깊이</h4>
+<p>깊이는 CSS 효과가 아닌 전적으로 일러스트레이션과 파스텔 콜아웃 밴드 시스템에서 나옵니다.</p>
+<ul>
+<li>**손으로 그린 고슴도치 마스코트** — 다양한 의상(실험복, 터미널, 라운지 의자, 돋보기, 해먹, 모자)을 입은 캐릭터가 여백으로 페이지 전체에 흩어져 있습니다. 항상 평면 컬러 일러스트레이션으로 렌더링되며 사진은 사용하지 않습니다.</li>
+<li>**파스텔 콜아웃 배너** — `` / `-green` / `-red` / `-purple` 문서 기사 내부의 부드러운 색조 측면 레일 패널, 각 접두사에는 이모티콘 아이콘(💡 ✅ ⚠️ 📘)이 붙고 휴대 가능 팁/경고/참고 사본.</li>
+<li>**코드 블록** — 흰색 코드 텍스트가 있는 ``의 전체 너비 짙은 올리브색 차콜 패널입니다. 흰색 문서 카드 내부에 사용되는 시스템의 가장 영화적인 표면입니다.</li>
+<li>**문서 사이드바의 제품 아이콘 개요** - 작고 둥근 사각형의 미니 그림(차트 아이콘, 유입경로, 세션 재생 아이콘)으로 각 주요 제품 섹션을 표시합니다.</li>
+</ul>
+<h3 class="md-h3">도형</h3>
+<h4 class="md-h4">테두리 반경 배율</h4>
+<p>| 토큰 | 가치 | |</p> 사용
+<p>|---|---|---|</p>
+<p>| _`` | 0픽셀 | 하위 탐색 스트립, 바닥글, 문서 사이드바, 기본 탐색 — 평평한 구조 표면 |</p>
+<p>| _`` | 2픽셀 | 인라인 `` 칩, 마이크로 규칙 하이라이트 |</p>
+<p>| _`` | 4픽셀 | 인라인 버튼, 양식 입력, 마이크로 칩 |</p>
+<p>| _`` | 6픽셀 | 마케팅 카드, 가격 카드, 문서 카드, 코드 블록, 모든 표준 CTA |</p>
+<p>| _`` | 8픽셀 | 탭 상단 모서리(활성 탭의`6px 6px 0 0`) 및 드물게 큰 컨테이너 |</p>
+<p>| _`` | 9999px | 알약 칩 및 알약 스타일 CTA('시작하기 — 탐색의 무료' 고정 CTA) |</p>
+<p>반경 어휘는 거의 모든 항목에 대해 약 4~6픽셀로 구성됩니다. 유일하게 다재다능한 요소는 알약 스타일의 끈적한 탐색 CTA와 인라인 알약 칩입니다.</p>
+<h4 class="md-h4">사진 기하학</h4>
+<p>사진이 없습니다. 시각적 요소는 다음으로 제한됩니다.</p>
+<ul>
+<li>**고슴도치 캐릭터 일러스트레이션** — ~80px(카드 내 마스코트)에서 ~240px(영웅 일러스트레이션) 범위의 평면 컬러 만화 고슴도치입니다. 항상 기본 측면에서, 프레임에 맞게 잘리지 않습니다.</li>
+<li>**문서 사이드바의 제품 아이콘 개요** — 20~24픽셀의 둥근 사각형 그림.</li>
+<li>**콜아웃 배너 내부 14~16픽셀의 인라인 이모티콘**(💡 ✅ ⚠️ 📘) — 장식이 아닌 기능적 아이콘으로 사용됩니다.</li>
+<li>**홈 페이지의 섹션 그림** — 각 "제품 사용법 이해" / "끈적끈적한 습관 형성" / "출시 전 테스트" 기능 행과 쌍을 이루는 작은 고슴도치 삽화**</li>
+</ul>
+<h3 class="md-h3">구성요소</h3>
+<p>> 시스템 정책에 따라 **호버 상태가 문서화되지 않았습니다**. 각 사양에는 기본 및 활성/누름만 포함됩니다.</p>
+<h4 class="md-h4">버튼</h4>
+<p>**`button-primary`** — 범용 PostHog CTA</p>
+<ul>
+<li>배경 ``(노란색-주황색), 텍스트 ``(진한 올리브색), 유형 ``, 패딩 `8px 16px`, 높이 `40px`, 둥근형 ``.</li>
+<li>"시작하기 — 무료"(고정 상단 탐색 CTA), "가입", "무료로 사용해 보기", "구독" — 모든 기본 작업에 사용됩니다.</li>
+<li>누른 상태는 `button-primary-pressed`에 있습니다. 배경은 ``으로 떨어집니다.</li>
+</ul>
+<p>**`button-secondary`** — 크림 캔버스의 부드러운 대안</p>
+<ul>
+<li>배경 ``(``), 텍스트 ``, 유형 ``, 패딩 `8px 16px`, 높이 `40px`, 반올림 ``.</li>
+<li>"영업 담당자에게 문의", "문서 읽기", "데모 보기" — 노란색 기본 요소와 쌍을 이루는 두 번째 단계 작업입니다.</li>
+</ul>
+<p>**`button-tertiary`** — 고스트 텍스트 버튼</p>
+<ul>
+<li>배경 투명, 텍스트 ``, 유형 ``, 패딩 `8px 12px`, 반올림 ``.</li>
+<li>최저 강조 작업: "모든 문서 보기 →", "모든 기능 찾아보기".</li>
+</ul>
+<p>**`button-disabled`**</p>
+<ul>
+<li>배경 ``, 텍스트 `` — 납작하고 부드러운 크림색 회색.</li>
+</ul>
+<h4 class="md-h4">탭 및 칩</h4>
+<p>**`product-tab`** + **`product-tab-active`** — 주요 제품 섹션 탭</p>
+<ul>
+<li>기본값: 투명한 배경, 텍스트 ``, 유형 ``, 패딩 `8px 12px`, 반올림 ``.</li>
+<li>활성: 배경이 ``(흰색), 텍스트 ``로 뒤집힙니다. 탭 카드는 선택의 시각적 신호로 크림 캔버스에서 들어 올려집니다.</li>
+</ul>
+<p>**`pill-tab`** + **`pill-tab-active`** — 소형 필터 알약</p>
+<ul>
+<li>기본값: 투명 배경, 텍스트 ``, 유형 ``, 패딩 `6px 14px`, 반올림 ``.</li>
+<li>활성: 배경이 ``로 뒤집히고 텍스트 `` — 선택 시 칩이 완전히 반전됩니다.</li>
+</ul>
+<p>**`badge-uppercase`** — 텍스트 전용 유틸리티 라벨</p>
+<ul>
+<li>배경 투명, ``(대문자)의 텍스트 `` — 목록 내 범주 접두사로 사용됩니다("FEATURE FLAG", "EXPERIMENT", "HEATMAP").</li>
+</ul>
+<p>**`badge-promo`** — 소형 인라인 알약 칩</p>
+<ul>
+<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `2px 8px`, 반올림 ``.</li>
+<li>"신규", "베타", "출시 예정" 알약 라벨이 카드에 오버레이되어 있습니다.</li>
+</ul>
+<h4 class="md-h4">입력 및 양식</h4>
+<p>**`text-input`** + **`text-input-focused`**</p>
+<ul>
+<li>기본값: 배경 ``, 텍스트 ``, 1px 단색 ``, 유형 ``, 패딩 `8px 12px`, 높이 `36px`, 반올림 ``.</li>
+<li>초점: 동일한 표면; 2px 실선 `` 테두리는 1px 가는선 + 반투명 `` 윤곽선을 대체합니다.</li>
+</ul>
+<p>_**`search-input`** — 유틸리티 검색 필드(문서 사이드바, "PostHog AI에 문의")</p>
+<ul>
+<li>``의 왼쪽 가장자리에 돋보기 문자가 있는 `text-input`과 동일한 크기.</li>
+</ul>
+<h4 class="md-h4">카드 및 용기</h4>
+<p>**`product-card`** — 마케팅 타일/기능 카드</p>
+<ul>
+<li>컨테이너: 배경 ``(흰색), 1px 단색 ``, 패딩 ``(24px), 둥근 ``.</li>
+<li>레이아웃: 왼쪽 상단의 작은 고슴도치 그림, `` 제목, `` 설명, 선택 ional `` "자세히 알아보기 →" 링크.</li>
+</ul>
+<p>**`doc-card`** — 문서 기사 본문 카드</p>
+<ul>
+<li>컨테이너: 배경 ``(`` 따뜻한 흰색), 1px 단색 ``, 패딩 ``(24px), 둥근 ``.</li>
+<li>문서 페이지 내부에 기사 본문 섹션, 코드 블록, 콜아웃 배너 및 표를 포함합니다.</li>
+</ul>
+<p>**`feature-tile`** — 작은 마케팅 기능 타일</p>
+<ul>
+<li>컨테이너: 배경 ``, 1px 단색 ``, 패딩 ``(20px), 반올림 ``.</li>
+<li>홈 및 워크플로 페이지의 3-up 또는 4-up 그리드에 사용되며 작은 아이콘 및 한 줄 설명과 함께 사용됩니다.</li>
+</ul>
+<p>**`pricing-tier-card`** — 가격 계획 카드</p>
+<ul>
+<li>컨테이너: 배경 ``, 1px 단색 ``, 패딩 ``(32px), 반올림 ``.</li>
+<li>레이아웃: ``(24px / 800 / -0.6px)의 계층 이름, 큰 가격 + 마침표, 체크 아이콘 글머리 기호가 있는 기능 체크리스트, 하단의 기본 또는 보조 CTA.</li>
+</ul>
+<p>**`hedgehog-mascot-card`** — 여백 고정 고슴도치가 있는 기능 카드</p>
+<ul>
+<li>__CODEBCK_1075___와 동일한 크롬이지만 손으로 그린 고슴도치 그림이 오른쪽 여백 또는 오른쪽 상단에 고정되어 있습니다. 브랜드의 시그니처 카드 변형입니다.</li>
+</ul>
+<h4 class="md-h4">콜아웃 배너</h4>
+<p>**`banner-tip-blue`** + **`banner-tip-green`** + **`banner-tip-red`** + **`banner-tip-purple`**</p>
+<ul>
+<li>배경 `` / `` / `` / ``, 텍스트 ``, 유형 ``, 패딩 `16px 20px`, 반올림 ``.</li>
+<li>각 항목에는 인라인 이모티콘 아이콘(💡 / ✅ / ⚠️ / 📘)이 접두사로 붙고 그 뒤에 인라인 라벨과 본문 문구가 옵니다.</li>
+<li>문서 기사 본문 내부에만 표시됩니다. 4색 콜아웃 제품군은 긴 형식 문서 내의 인라인 팁/경고/정보에 대한 브랜드의 정보 아키텍처 어휘입니다.</li>
+</ul>
+<h4 class="md-h4">코드</h4>
+<p>**`code-block`** — 문서 카드 내부의 어두운 코드 샘플</p>
+<ul>
+<li>컨테이너: 배경 ``(진한 올리브 차콜), 텍스트 ``(``), 패딩 `16px 20px`, 반올림 ``.</li>
+<li>구문 강조는 음소거된 강조 색상(키워드는 파란색, 문자열은 녹색, 숫자는 보라색)을 사용하며 콜아웃 배너에 사용되는 밝은 강조 색상은 사용하지 않습니다.</li>
+</ul>
+<p>**`inline-code`** — 작은 인라인 `` 칩</p>
+<ul>
+<li>배경 ``, ``의 텍스트 ``, 패딩 `2px 6px`, 반올림 ``(2px).</li>
+<li>본문 내에서 코드 조각 및 식별자를 표시하는 데 사용됩니다.</li>
+</ul>
+<h4 class="md-h4">탐색</h4>
+<p>**`primary-nav`**</p>
+<ul>
+<li>배경 ``(크림색 — 페이지와 동일), 텍스트 ``, 높이 `56px`, 유형 ``, 반올림 ``.</li>
+<li>레이아웃(데스크탑): 왼쪽의 PostHog 워드마크 + 고슴도치 로고, 탐색 메뉴 클러스터("가격 · 문서 · 커뮤니티 · 회사"), 검색 문자가 있는 오른쪽 클러스터, "로그인" 링크 및 항상 노란색인 `` "시작하기 — 무료" 알약이 맨 오른쪽에 고정되어 있습니다.</li>
+</ul>
+<p>**`sub-nav-strip`** — 보조 탐색 모음(기본 아래)</p>
+<ul>
+<li>배경 ``, 텍스트 ``(``, 높이 `40px`, 반올림됨 ``.</li>)
+<li>섹션 앵커 링크와 상황별 '시작하기 →' 링크가 오른쪽에 있는 워크플로/제품 페이지의 기본 탐색 메뉴 바로 아래에 있습니다.</li>
+</ul>
+<p>**`doc-sidebar`** — 고정 문서 페이지 왼쪽 사이드바</p>
+<ul>
+<li>배경 ``, 텍스트 `` in ``, 너비 `240px`, 반올림 ``.</li>
+<li>레이아웃: 상단에 검색 입력 "Ask PostHog AI", 작은 둥근 개요 아이콘 미니 그림이 있는 섹션 헤더의 수직 목록, 활성 헤더 아래에 들여쓰기된 중첩된 항목 링크.</li>
+</ul>
+<p>**상단 탐색(모바일)**</p>
+<ul>
+<li>왼쪽의 햄버거 메뉴 아이콘, 중앙의 PostHog 워드마크 + 고슴도치, 오른쪽의 검색 + 끈적끈적한 노란색 "시작하기 — 무료" CTA. 기본 탐색 메뉴는 왼쪽에서 미끄러지는 전체 높이 서랍으로 축소됩니다.</li>
+</ul>
+<h4 class="md-h4">바닥글</h4>
+<p>**`footer-section`**</p>
+<ul>
+<li>배경 ``, ``의 텍스트 ``, 패딩 `32px 24px`, 반올림 ``, 1px `` 상단 규칙.</li>
+<li>레이아웃: 6열 가로 링크 그리드(제품 · 자원 · 회사 · 커뮤니티 · 가격 · 법률), 각 열에는 ``(대문자) 헤더와 `` ``.</li>의 세로 링크 목록이 포함됩니다.
+<li>하단 행: PostHog 워드마크 + 작은 고슴도치 그림, 저작권 `` ``, 소셜 아이콘 행 맨 오른쪽.</li>
+</ul>
+<h4 class="md-h4">인라인</h4>
+<p>**`link-inline`** — 본문-산문 앵커 링크</p>
+<ul>
+기본적으로 밑줄이 없는 본문 산문의 _<li>`` (``); 초점에 밑줄이 나타납니다. 브랜드의 기본 인라인 링크 색상입니다.</li>
+</ul>
+<h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
+<h4 class="md-h4">하라</h4>
+<ul>
+<li>페이지 본문으로 ``(크림 — ``)을 사용하세요. 절대 흰색을 캔버스로 대체하지 마세요.</li>
+<li>기본 CTA 알약 전용으로 ``(노란색-주황색)을 예약하세요. "시작하기 - 무료" 서비스가 브랜드의 핵심입니다.</li>
+<li>독립형 워드마크가 아닌 고슴도치 일러스트와 함께 브랜드 워드마크를 렌더링합니다. 고슴도치는 브랜드 아이덴티티입니다.</li>
+<li>모든 텍스트 역할(본문 400, 강조 600/700, 디스플레이 800)에서 IBM Plex Sans Variable을 사용하세요.</li>
+<li>콘텐츠 섹션을 사이에 장식 구분선 없이 ``(80px) 리듬으로 쌓으세요. 크림색 캔버스가 중단 없이 계속되도록 하세요.</li>
+<li>팁/경고/참고 패널에 대한 문서 기사 본문 내에서만 `` / `-green` / `-red` / `-purple`를 사용하세요. 마케팅 크롬을 4색 설명선 제품군에서 제외하세요.</li>
+<li>모든 코드 샘플을 어두운 `` 표면과 페어링합니다. 인라인 `` 칩은 ``(크림 표면 소프트 칩)을 사용합니다.</li>
+<li>홈 및 워크플로 페이지의 기능 타일 여백에 고슴도치 마스코트 그림을 고정합니다. 이는 시스템의 시그니처 장식입니다.</li>
+</ul>
+<h4 class="md-h4">하지 마세요</h4>
+<ul>
+<li>카드에 그림자를 추가하지 마세요. 카드는 얇은 올리브 테두리만 있는 크림색 위에 평평하게 놓여 있습니다.</li>
+<li>두 번째 채도가 높은 색채 CTA를 추가하지 마세요. 노란색-주황색은 시스템에서 유일하게 큰 소리를 내는 색상입니다.</li>
+<li>크림색 캔버스를 순백색 또는 풀블리드 다크 히어로 밴드로 교체하지 마세요. 크림이 바로 브랜드입니다.</li>
+<li>4색 설명선 배너 파스텔(``, `-green`, `-red`, `-purple`)을 마케팅 카드 배경으로 사용하지 마세요. 인라인 문서 콘텐츠에만 속합니다.</li>
+<li>고슴도치 그림을 일반 아이콘 세트로 대체하지 마세요. 캐릭터 시스템이 곧 브랜드입니다.</li>
+<li>``, `` 및 `` 외부에서는 대문자 변환을 사용하지 마세요. 대문자는 눈썹 및 바닥글 카테고리 헤더용으로 예약되어 있습니다.</li>
+<li>``을 제외한 모든 면에 32px 이상으로 카드를 채우지 마세요. 표준 카드는 24px 내부 패딩으로 배치됩니다.</li>
+</ul>
+<h3 class="md-h3">반응적 행동</h3>
+<h4 class="md-h4">중단점</h4>
+<p>| 이름 | 폭 | 주요 변경 사항 |</p>
+<p>|---|---|---|</p>
+<p>| 울트라와이드 | 1920px+ | 콘텐츠 최대 너비는 1280px로 유지됩니다. 외부 홈통은 ~80px까지 커집니다 |</p>
+<p>| 데스크탑 대형 | 1440px | 기본값 — 4업 기능 타일 그리드, 240px 고정 문서 사이드바 표시 |</p>
+<p>| 데스크탑 | 1280px | 외부 홈통이 더 좁은 동일한 레이아웃 |</p>
+<p>| 데스크톱 소형 ​​| 1024px | 4개 타일이 3개 타일로 축소됩니다. 문서 사이드바는 계속 표시됩니다 |</p>
+<p>| 태블릿 | 768px | 3개 타일이 2개 타일로 축소됩니다. 문서 사이드바가 상단 아코디언으로 축소됩니다. 기본 탐색이 햄버거가 됩니다 |</p>
+<p>| 모바일 | 480px | 단일 열의 모든 것; 영웅 `` 크기는 36px → ~28px |</p>
+<p>| 모바일 좁은 | 320px | 섹션 패딩이 32px로 조여짐 |</p>
+<h4 class="md-h4">터치 대상</h4>
+<p>모든 대화형 요소는 WCAG AA(≥ 40×40px)를 충족합니다. _`` 및 ``은 16px 패딩을 사용하여 높이 40px에 위치합니다. ``은 36px(AAA 바로 아래, 이 크기에서는 AA 위)에 위치합니다. ``은 높이가 ~32~36px이고 인라인 패딩을 통해 탭할 수 있는 14px 패딩이 ~44px까지 확장됩니다. 문서 사이드바 항목은 ~44px 탭 행에 대해 ~32px 줄 높이 + 6px 세로 패딩이 있는 14px 텍스트를 사용합니다.</p>
+<h4 class="md-h4">축소 전략</h4>
+<ul>
+<li>**기본 탐색:** 데스크톱 수평 클러스터 → 768px의 태블릿 햄버거 서랍. 노란색 '시작하기 - 무료' CTA는 모든 중단점에 계속 표시됩니다.</li>
+<li>**하위 탐색 스트립:** 데스크톱 가로 앵커 행 → 태블릿 가로 스크롤 → 모바일 선택 드롭다운.</li>
+<li>**마케팅 카드 그리드:** 4등분 → 3등분 → 2등분 → 1등분(1024, 768 및 480px); 모바일에서는 여백이 16픽셀에서 12픽셀로 줄어듭니다.</li>
+<li>**가격표:** 3개 → 2+1 → 1개(태블릿 이하에 스택)</li>
+<li>**문서 레이아웃:** 데스크톱 240px 사이드바 + 720px 기사 → 태블릿 사이드바가 상단 아코디언으로 접힘 → 모바일이 완전히 접힌 아코디언.</li>
+<li>**바닥글:** 6개 링크 열 → 태블릿에서 3개 → 모바일에서 2개.</li>
+<li>**섹션 패딩:** ``(80px) 데스크톱 → 64px 태블릿 → 48px 모바일.</li>
+<li>**히어로 헤드라인:** 데스크톱에서 ``(36px), 모바일에서 최대 28px로 크기 조정, 줄 높이는 1.5.</li>로 유지
+</ul>
+<h4 class="md-h4">이미지 동작</h4>
+<p>시스템의 유일한 "이미지"는 인라인 SVG로 렌더링된 손으로 그린 고슴도치 그림입니다. CSS `width: auto; max-width: 100%`을 통해 모든 중단점과 규모에서 자연스러운 측면을 유지합니다. 사진이 없기 때문에 반응형 아트 디렉션이 필요하지 않습니다.</p>
+<h3 class="md-h3">반복 가이드</h3>
+<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 항목을 가져와서 모든 속성이 확인되는지 확인하세요.</p>
+<p>2. 구성 요소 이름 및 토큰을 직접 참조하십시오(``, ``, ``). 다른 말로 표현하지 마세요.</p>
+<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md` 실행 — `broken-ref`, `contrast-ratio` 및 `orphaned-tokens` 경고 플래그는 자동으로 문제를 표시합니다.</p>
+<p>4. 새 변형을 별도의 구성 요소 항목(`-pressed`, `-disabled`, `-focused`)으로 추가합니다. 산문 안에 묻어두지 마세요.</p>
+<p>5. 기본 본문은 ``(16px / 400 / 1.5)입니다. 강조하려면 ``에 도달하세요. ``(24px / 800)은 마케팅 표시 순간을 위해 엄격하게 예약되어 있습니다.</p>
+<p>6. 뷰포트당 `` 부족함을 유지하세요. 접힌 부분당 최대 하나의 노란색-주황색 알약입니다.</p>
+<p>7. 새로운 컴포넌트를 도입할 때, 새로운 토큰을 추가하기 전에 기존 카드 + 6px 반경 + 크림 캔버스 어휘로 표현할 수 있는지 물어보세요. 시스템의 장점은 새로운 시스템이 거의 필요하지 않다는 것입니다.</p>
+<h3 class="md-h3">알려진 격차</h3>
+<ul>
+<li>**캡처되지 않은 모바일 스크린샷** — 반응형 동작은 데스크톱 증거 및 중단점 스택에서 PostHog의 모바일 패턴(햄버거 서랍, 단일 열 그리드, 문서 사이드바 아코디언)을 합성합니다.</li>
+<li>**호버 상태는 시스템 정책에 따라 문서화되지 않았습니다**.</li>
+<li>**캡처된 세트에 없는 제품 내 앱 크롬**(PostHog 대시보드, 차트, 세션 재생 플레이어) - 제품 내 분석 인터페이스가 아닌 마케팅 사이트가 여기에 문서화되어 있습니다.</li>
+<li>**인증된 크롬**(로그인 모달, 계정 대시보드, 결제 설정)이 캡처된 페이지에 없습니다.</li>
+<li>**포커스 상태 입력 이외의 양식 유효성 검사 상태**는 캡처된 표면에 없습니다.</li>
+<li>**마케팅 일러스트레이션 세트** — 고슴도치 캐릭터 포즈의 전체 라이브러리는 여기에 열거되지 않습니다. 특정 포즈(실험실 가운 고슴도치, 터미널 고슴도치, 해먹 고슴도치)는 스크린샷에 표시되지만 전체 자산 라이브러리는 페이지마다 다릅니다.</li>
+</ul></div>
+    
+  </div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_insights">디자인 인사이트</h2>
+  <div class="body-section">
+    <div><h3 class="md-h3">Typography & Readability</h3>
+    <p>Posthog selects <strong>system font</strong> as its primary typeface, a choice that reflects a focus on readability and cross-platform consistency. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Posthog's user experience.</p>
+    <h3 class="md-h3">Typography & Readability</h3>
+    <p>Posthog selects <strong>system font</strong> as its primary typeface, a choice that reflects a focus on readability and cross-platform consistency. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Posthog's user experience.</p>
+    <h3 class="md-h3">Typography & Readability</h3>
+    <p>Posthog selects <strong>system font</strong> as its primary typeface, a choice that reflects a focus on readability and cross-platform consistency. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Posthog's user experience.</p>
+    <h3 class="md-h3">Related Design Systems</h3>
+    <p>Explore similar design languages from the same category:</p>
+    <ul><li><a href="/ko/companies/resend">Resend Design System</a></li>
+    <li><a href="/ko/companies/sanity">Sanity Design System</a></li>
+    <li><a href="/ko/companies/linear.app">Linear Design System</a></li>
+    <li><a href="/ko/companies/webflow">Webflow Design System</a></li></ul>
+  </div>
+</section>
+<section class="section seo-faq" id="faq">
+<h2 data-lang-content data-en="Frequently Asked Questions" data-ko="자주 묻는 질문" data-ja="よくある質問">자주 묻는 질문</h2>
+<div class="seo-qa"><h3>Q. What are PostHog&#x27;s brand colors?</h3><p data-lang-content data-en="The PostHog palette uses 28 colors, led by primary (#f7a501), primary-pressed (#dd9001), primary-active (#b17816), on-primary (#23251d), ink (#23251d). The primary brand color is primary (#f7a501)." data-ko="PostHog 팔레트는 28개 컬러로 구성되며, 대표적으로 primary (#f7a501), primary-pressed (#dd9001), primary-active (#b17816), on-primary (#23251d), ink (#23251d)를 사용합니다. 주요 브랜드 컬러는 primary (#f7a501)입니다." data-ja="PostHogのパレットは28色で構成され、代表色は primary (#f7a501), primary-pressed (#dd9001), primary-active (#b17816), on-primary (#23251d), ink (#23251d) です。メインブランドカラーは primary（#f7a501）です。">PostHog 팔레트는 28개 컬러로 구성되며, 대표적으로 primary (#f7a501), primary-pressed (#dd9001), primary-active (#b17816), on-primary (#23251d), ink (#23251d)를 사용합니다. 주요 브랜드 컬러는 primary (#f7a501)입니다.</p></div>
+<div class="seo-qa"><h3>Q. What fonts does the PostHog design system use?</h3><p data-lang-content data-en="Display type is set in IBM Plex Sans Variable at 36px / weight 700, while body and UI text uses IBM Plex Sans Variable at 12px / weight 600." data-ko="디스플레이 타입은 IBM Plex Sans Variable 36px / 굵기 700, 본문과 UI 텍스트는 IBM Plex Sans Variable 12px / 굵기 600를 사용합니다." data-ja="ディスプレイは IBM Plex Sans Variable 36px / ウェイト 700、本文と UI は IBM Plex Sans Variable 12px / ウェイト 600 を使います。">디스플레이 타입은 IBM Plex Sans Variable 36px / 굵기 700, 본문과 UI 텍스트는 IBM Plex Sans Variable 12px / 굵기 600를 사용합니다.</p></div>
+<div class="seo-qa"><h3>Q. What kind of website is PostHog?</h3><p data-lang-content data-en="PostHog is a Backend, Database &amp; DevOps brand. Its design system documents 28 colors, 20 type styles and a 6-step border-radius scale." data-ko="PostHog는 백엔드·데이터베이스·DevOps 브랜드입니다. 이 페이지에는 28개 컬러, 20개 타이포 스타일, 6개 보더 반경 스케일이 정리되어 있습니다." data-ja="PostHogはバックエンド・データベース・DevOpsブランドです。このページには 28 色、20 種のタイポグラフィ、6 段階のボーダー半径がまとめられています。">PostHog는 백엔드·데이터베이스·DevOps 브랜드입니다. 이 페이지에는 28개 컬러, 20개 타이포 스타일, 6개 보더 반경 스케일이 정리되어 있습니다.</p></div>
+<div class="seo-qa"><h3>Q. What border radius values does PostHog use?</h3><p data-lang-content data-en="The radius scale runs from none (0px) to full (9999px): none (0px), xs (2px), sm (4px), md (6px), lg (8px), full (9999px)." data-ko="반경 스케일은 none (0px)에서 full (9999px)까지 none (0px), xs (2px), sm (4px), md (6px), lg (8px), full (9999px) 순서로 구성됩니다." data-ja="半径スケールは none (0px) から full (9999px) まで none (0px), xs (2px), sm (4px), md (6px), lg (8px), full (9999px) の順で使われます。">반경 스케일은 none (0px)에서 full (9999px)까지 none (0px), xs (2px), sm (4px), md (6px), lg (8px), full (9999px) 순서로 구성됩니다.</p></div>
+<div class="seo-qa"><h3>Q. Where can I see the PostHog design system?</h3><p data-lang-content data-en="This page shows PostHog&#x27;s color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese." data-ko="이 페이지에서 PostHog의 컬러 팔레트, 타이포그래피, 컴포넌트, 보더 반경, 디자인 철학을 영어·한국어·일본어로 확인할 수 있습니다." data-ja="このページで PostHog のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。">이 페이지에서 PostHog의 컬러 팔레트, 타이포그래피, 컴포넌트, 보더 반경, 디자인 철학을 영어·한국어·일본어로 확인할 수 있습니다.</p></div>
+</section>
+<section class="section seo-related" id="related"><h2 data-lang-content data-en="Related Design Systems" data-ko="관련 디자인 시스템" data-ja="関連デザインシステム">관련 디자인 시스템</h2><div class="seo-related-grid"><a class="seo-related-card" href="/ko/companies/clickhouse" title="ClickHouse Design System"><span class="seo-related-dots"><i style="background:#faff69"></i><i style="background:#e6eb52"></i><i style="background:#3a3a1f"></i></span><span>ClickHouse</span></a><a class="seo-related-card" href="/ko/companies/composio" title="Composio Design System"><span class="seo-related-dots"><i style="background:#0007cd"></i><i style="background:#0005a3"></i><i style="background:#1a26ff"></i></span><span>Composio</span></a><a class="seo-related-card" href="/ko/companies/hashicorp" title="HashiCorp Design System"><span class="seo-related-dots"><i style="background:#000000"></i><i style="background:#ffffff"></i><i style="background:#2b89ff"></i></span><span>HashiCorp</span></a><a class="seo-related-card" href="/ko/companies/mongodb" title="MongoDB Design System"><span class="seo-related-dots"><i style="background:#00ed64"></i><i style="background:#00b545"></i><i style="background:#008c34"></i></span><span>MongoDB</span></a><a class="seo-related-card" href="/ko/companies/sentry" title="Sentry Design System"><span class="seo-related-dots"><i style="background:#150f23"></i><i style="background:#1f1633"></i><i style="background:#ffffff"></i></span><span>Sentry</span></a><a class="seo-related-card" href="/ko/companies/supabase" title="Supabase Design System"><span class="seo-related-dots"><i style="background:#3ecf8e"></i><i style="background:#24b47e"></i><i style="background:#4ade80"></i></span><span>Supabase</span></a></div></section>
+</main>
+<footer>
+  <span data-lang="footer">awesome-design-md 기반 — 76개 디자인 시스템</span> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/research/">Research</a> &middot; <a href="https://github.com/flffkaos-pixel/everyone-s-design">GitHub</a>
+</footer>
+
+<script>
+
+const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
+const D10N = {"en": {"hero_title": "Welcome to PostHog", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "PostHog에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "PostHogへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
+function setLang(lang){
+  try { localStorage.setItem("lang", lang); } catch(e) {}
+
+  document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-lang]").forEach(el => {
+    const key = el.dataset.lang;
+    if (L10N[key] && L10N[key][lang]) el.textContent = L10N[key][lang].replace(/\{count\}/g, "76");
+  });
+  document.querySelectorAll("[data-lang-content]").forEach(el => {
+    const val = el.getAttribute("data-" + lang);
+    if (val) el.textContent = val;
+  });
+  document.querySelectorAll("[data-lang-hero-title]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_title || el.dataset.langHeroTitle;
+  });
+  document.querySelectorAll("[data-lang-hero-desc]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_desc || el.dataset.langHeroDesc;
+  });
+  document.querySelectorAll("[data-lang-body]").forEach(container => {
+    ["en","ko","ja"].forEach(l => {
+      container.querySelectorAll("[data-lang-body-" + l + "]").forEach(el => {
+        el.style.display = l === lang ? "block" : "none";
+      });
+    });
+  });
+}
+document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+  btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
+});
+const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
+setLang(__savedLang);
+const savedTheme = localStorage.getItem("theme") || "dark";
+if (savedTheme === "light") document.body.classList.add("light");
+const themeBtn = document.getElementById("themeToggle");
+if (themeBtn) {
+  themeBtn.textContent = savedTheme === "light" ? "☀️" : "🌙";
+  themeBtn.addEventListener("click", () => {
+    const isLight = document.body.classList.toggle("light");
+    localStorage.setItem("theme", isLight ? "light" : "dark");
+    themeBtn.textContent = isLight ? "☀️" : "🌙";
+  });
+}
+</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What are PostHog's brand colors?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The PostHog palette uses 28 colors, led by primary (#f7a501), primary-pressed (#dd9001), primary-active (#b17816), on-primary (#23251d), ink (#23251d). The primary brand color is primary (#f7a501)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What fonts does the PostHog design system use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Display type is set in IBM Plex Sans Variable at 36px / weight 700, while body and UI text uses IBM Plex Sans Variable at 12px / weight 600."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What kind of website is PostHog?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "PostHog is a Backend, Database & DevOps brand. Its design system documents 28 colors, 20 type styles and a 6-step border-radius scale."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What border radius values does PostHog use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The radius scale runs from none (0px) to full (9999px): none (0px), xs (2px), sm (4px), md (6px), lg (8px), full (9999px)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I see the PostHog design system?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This page shows PostHog's color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese."
+   }
+  }
+ ]
+}</script>
+
+<section class="tk-cta" style="max-width:900px;margin:40px auto 72px;padding:0 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <div style="border:1px solid #232733;border-radius:14px;padding:24px 26px;background:#111318">
+    <h2 style="font-size:19px;font-weight:700;margin:0 0 8px;letter-spacing:-.3px">PostHog 디자인 토큰</h2>
+    <p style="font-size:14px;color:#a9b0be;line-height:1.7;margin:0 0 16px">PostHog의 컬러 팔레트와 타이포 스케일을 기계가 읽을 수 있는 토큰으로 내보냈습니다. 어떤 프로젝트에나 CSS 변수로 바로 넣거나, 토큰 파이프라인에 연결할 때 JSON을 사용하세요.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <a href="/tokens/posthog.css" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;background:#0071e3;color:#fff;text-decoration:none">CSS 내려받기</a>
+      <a href="/tokens/posthog.json" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">JSON 내려받기</a>
+      <a href="/ko/tokens/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">브랜드 76종 모두</a>
+      <a href="/ko/pro/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">Pro 팩: Figma, Tailwind, React</a>
+    </div>
+    <p style="font-size:12px;color:#6f7683;margin:16px 0 0">이 토큰으로 바로 만들기: <a href="https://www.figma.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Figma</a> &middot; <a href="https://tailwindcss.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Tailwind CSS</a> &middot; <a href="https://fontshare.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Fontshare</a></p>
+  </div>
+</section>
+</body>
+</html>

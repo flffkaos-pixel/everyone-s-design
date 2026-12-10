@@ -1,0 +1,641 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude デザインシステム - カラーパレット、フォント、コンポーネント | Everyone's Design</title>
+<meta name="description" content="Claude のウェブサイトデザインシステムを分析しました。HEX カラー 25 個、タイポグラフィスタイル 14 個、コンポーネント 29 個、角丸半径の値を確認して CSS 変数としてそのまま取り込めます。">
+<meta name="keywords" content="Claude, design system, UI design, design tokens, color palette, typography, brand design">
+<meta name="author" content="Everyone's Design">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a10b2e74042cf8d007b">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://www.google-analytics.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://ep1.adtrafficquality.google">
+<link rel="preconnect" href="https://ep2.adtrafficquality.google">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HR5F82LKBW');
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://everyonesdesign.pages.dev/ja/companies/claude">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/companies/claude">
+<link rel="alternate" hreflang="ko" href="https://everyonesdesign.pages.dev/ko/companies/claude">
+<link rel="alternate" hreflang="ja" href="https://everyonesdesign.pages.dev/ja/companies/claude">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/companies/claude">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Design System &mdash; Everyone's Design">
+<meta property="og:description" content="A warm-canvas editorial interface for Anthropic&#x27;s Claude product. The system anchors on a tinted cream canvas with serif display headlines, warm coral CTAs, and dark navy product surfaces (code editor">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/companies/claude">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta name="twitter:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:site_name" content="Everyone's Design">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude Design System &mdash; Everyone's Design">
+<meta name="twitter:description" content="A warm-canvas editorial interface for Anthropic&#x27;s Claude product. The system anchors on a tinted cream canvas with serif display headlines, warm coral CTAs, and dark navy product surfaces (code editor">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Claude Design System",
+ "keywords": "Claude design system, Claude colors, Claude typography, Claude brand",
+ "datePublished": "2026-05-19",
+ "dateModified": "2026-10-02",
+ "articleSection": "AI & LLM Platforms",
+ "author": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/"
+ },
+ "description": "A warm-canvas editorial interface for Anthropic&#x27;s Claude product. The system anchors on a tinted cream canvas with serif display headlines, warm coral",
+ "url": "https://everyonesdesign.pages.dev/companies/claude",
+ "image": "https://everyonesdesign.pages.dev/og-image.png",
+ "inLanguage": "en",
+ "about": {
+  "@type": "Thing",
+  "name": "Claude Design System"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://everyonesdesign.pages.dev/icon.png"
+  },
+  "sameAs": [
+   "https://github.com/flffkaos-pixel"
+  ]
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://everyonesdesign.pages.dev/companies/claude"
+ }
+}</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{"@type":"ListItem","position":1,"name":"Everyone's Design","item":"https://everyonesdesign.pages.dev/"},
+{"@type":"ListItem","position":2,"name":"Claude","item":"https://everyonesdesign.pages.dev/companies/claude"}
+]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "speakable": {"@type": "SpeakableSpecification", "xpath": ["/html/body//header//h1", "/html/body//header//p[@class='desc-text']", "/html/body//section[1]//h2"]}, "name": "Claude Design System", "inLanguage": ["en", "ko", "ja"]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#86868b;--lang-bar-bg:rgba(10,10,10,0.95);--lang-bar-border:#222;--btn-border:#333;--btn-color:#9d9d9d;--btn-active-bg:#ffffff;--btn-active-color:#000000;--footer-border:#222;--h2-border:#222;--body-section-bg:#141414}
+body.light{--bg:#ffffff;--text:#1d1d1f;--card:#f5f5f7;--card-border:#e5e5e5;--muted:#999;--soft:#6e6e73;--lang-bar-bg:rgba(255,255,255,0.95);--lang-bar-border:#e5e5e5;--btn-border:#d2d2d7;--btn-color:#86868b;--btn-active-bg:#0071e3;--btn-active-color:#ffffff;--footer-border:#e5e5e5;--h2-border:#e5e5e5;--body-section-bg:#f5f5f7}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s}
+.lang-bar{position:sticky;top:0;z-index:100;background:var(--lang-bar-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--lang-bar-border);padding:0 24px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.lang-bar .lang-left a{color:var(--soft);text-decoration:none;font-size:13px;transition:color .15s}
+.lang-bar .lang-left a:hover{color:var(--text)}
+.lang-bar .lang-right{display:flex;align-items:center;gap:8px}
+.lang-selector{display:flex;gap:4px}
+.lang-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.lang-btn.active{background:var(--btn-active-bg);color:var(--btn-active-color);border-color:var(--btn-active-bg)}
+.lang-btn:hover:not(.active){color:var(--text);border-color:var(--soft)}
+.theme-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.theme-btn:hover{color:var(--text);border-color:var(--soft)}
+.breadcrumb{max-width:1200px;margin:0 auto;padding:16px 24px 0;font-size:12px;color:var(--muted)}
+.breadcrumb a{color:var(--soft);text-decoration:none}
+.breadcrumb a:hover{color:var(--text)}
+.hero{max-width:1200px;margin:0 auto;padding:32px 24px 20px}
+.hero h1{font-size:28px;font-weight:700;letter-spacing:-0.5px}
+.hero .desc-text{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.6;max-width:800px}
+.section{max-width:1200px;margin:0 auto;padding:0 24px 32px}
+.section h2{font-size:16px;font-weight:600;margin-bottom:12px;padding-bottom:5px;border-bottom:1px solid var(--h2-border)}
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}
+.swatch-card{border-radius:8px;padding:14px;min-height:64px;display:flex;align-items:flex-end;cursor:default}
+.swatch-card:hover{transform:scale(1.03);transition:transform .15s}
+.swatch-label{display:flex;flex-direction:column;gap:1px;font-size:12px}
+.swatch-label strong{font-size:12px;font-weight:600}
+.types-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.type-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.type-sample{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:8px;color:var(--text)}
+.type-meta{font-size:12px;color:var(--muted)}
+.type-meta strong{display:block;font-size:12px;color:var(--soft)}
+.comps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.comp-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.comp-preview{text-align:center;margin-bottom:8px;font-size:12px;font-weight:500}
+.comp-meta{font-size:12px;color:var(--muted)}
+.comp-meta strong{display:block;font-size:12px;color:var(--soft)}
+.radius-grid{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.radius-item{display:flex;flex-direction:column;align-items:center;gap:4px}
+.radius-sample{flex-shrink:0;border:2px solid var(--card-border)}
+.radius-label{font-size:12px;color:var(--muted)}
+.body-section{background:var(--body-section-bg);border-radius:12px;padding:24px;max-height:400px;overflow-y:auto;border:1px solid var(--card-border)}
+.body-section::-webkit-scrollbar{width:6px}
+.body-section::-webkit-scrollbar-thumb{background:var(--card-border);border-radius:3px}
+.body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
+.body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
+.body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section ul{margin:4px 0;padding-left:16px}
+.body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
+.body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
+.body-section strong{color:var(--text)}
+.empty-state{color:var(--muted);font-size:13px;padding:6px 0}
+.preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+footer a:hover{color:var(--text)}
+
+.body-section a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
+</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<style>
+.seo-faq,.seo-related{--sf-bg:rgba(127,127,127,.07);--sf-bd:rgba(127,127,127,.28)}
+.seo-qa{margin:0 0 12px;padding:14px 16px;background:var(--sf-bg);border:1px solid var(--sf-bd);border-radius:12px}
+.seo-qa h3{font-size:15px;margin:0 0 6px;font-weight:600}
+.seo-qa p{margin:0;font-size:14.5px;line-height:1.65;opacity:.85}
+.seo-related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+.seo-related-card{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--sf-bd);border-radius:12px;background:var(--sf-bg);color:inherit;text-decoration:none;font-size:14px;font-weight:600;transition:border-color .15s,transform .15s}
+.seo-related-card:hover{border-color:#5865f2;transform:translateY(-2px)}
+.seo-related-dots{display:flex;gap:3px;flex:0 0 auto}
+.seo-related-dots i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(127,127,127,.35)}
+</style>
+<style>.lang-btn{text-decoration:none;display:inline-block;line-height:1.5}</style>
+</head>
+<body>
+
+<nav class="lang-bar" aria-label="Language selector">
+  <div class="lang-left"><a href="/ja/" data-lang="back">← すべてのデザインに戻る</a></div>
+  <div class="lang-right">
+    <div class="lang-selector">
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/claude" hreflang="ko">한국어</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/claude" hreflang="en">English</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/claude" hreflang="ja">日本語</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/ja/">Everyone's Design</a> <span>/</span> <span>Claude</span>
+</nav>
+<main>
+<header class="hero">
+  <h1>Claude</h1>
+  <div class="desc-wrap">
+    <p class="desc-text" data-lang-content data-en="A warm-canvas editorial interface for Anthropic&#x27;s Claude product. The system anchors on a tinted cream canvas with serif display headlines, warm coral CTAs, and dark navy product surfaces (code editor mockups, model showcase cards). Brand voltage comes from the cream/coral pairing — deliberately warm and humanist where most AI brands use cool blue + slate. Type voice runs a slab-serif display (&quot;Co" data-ko="Anthropic의 Claude 제품을 위한 따뜻한 캔버스 편집 인터페이스입니다. 시스템은 세리프 디스플레이 헤드라인, 따뜻한 산호색 CTA 및 짙은 남색 제품 표면(코드 편집기 모형, 모델 쇼케이스 카드)이 있는 색조 크림 캔버스에 고정됩니다. 브랜드 전압은 크림/산호 조합에서 비롯됩니다. 대부분의 AI 브랜드는 차가운 파란색 + 슬레이트를 사용하는 반면 의도적으로 따뜻하고 인본주의적입니다. Type voice는 h1/h2에 대해 슬랩-세리프 디스플레이(&quot;Copernicus&quot; / Tiempos Headline)를 실행하고 본문에 대해 인본주의적인 산세리프 표시를 실행합니다. 시그니처인 Anthropic 블랙 방사형 스파이크 마크가 워드마크를 고정합니다." data-ja="Anthropic の Claude 製品用の温かみのあるキャンバスの編集インターフェイス。このシステムは、セリフ表示の見出し、温かみのあるコーラルの CTA、ダークネイビーの製品表面 (コード エディターのモックアップ、モデル ショーケース カード) を備えた色合いのクリーム色のキャンバスに固定されています。ブランドのボルテージはクリームとコーラルの組み合わせから生まれます。ほとんどの AI ブランドがクールなブルーとスレートを使用しているのに対し、意図的に温かみとヒューマニズムを感じさせます。タイプボイスは、h1/h2 にスラブセリフ表示 (「コペルニクス」/ティエンポス ヘッドライン) を実行し、ボディにはヒューマニストのサンズを実行します。特徴的な Anthropic の黒い放射状のスパイク マークがワードマークを固定します。">Anthropic の Claude 製品用の温かみのあるキャンバスの編集インターフェイス。このシステムは、セリフ表示の見出し、温かみのあるコーラルの CTA、ダークネイビーの製品表面 (コード エディターのモックアップ、モデル ショーケース カード) を備えた色合いのクリーム色のキャンバスに固定されています。ブランドのボルテージはクリームとコーラルの組み合わせから生まれます。ほとんどの AI ブランドがクールなブルーとスレートを使用しているのに対し、意図的に温かみとヒューマニズムを感じさせます。タイプボイスは、h1/h2 にスラブセリフ表示 (「コペルニクス」/ティエンポス ヘッドライン) を実行し、ボディにはヒューマニストのサンズを実行します。特徴的な Anthropic の黒い放射状のスパイク マークがワードマークを固定します。</p>
+  </div>
+</header>
+
+<section class="section">
+  <h2 data-lang="homepage_example">ホームページ事例</h2>
+  <a href="https://claude.ai" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:14px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s" onmouseover="this.style.transform='scale(1.01)';this.style.boxShadow='0 4px 24px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='none'"><div class="preview-wrap">
+    
+<div class="preview-saas" style="background:#faf9f5;color:#141413">
+  <div class="pu-header" style="display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #e6dfd8">
+    <strong style="font-size:15px;color:#141413">Claude</strong>
+    <div style="display:flex;gap:14px;font-size:12px;color:#3d3d3a">
+      <span data-lang="features">機能</span>
+      <span>About</span>
+      <span style="background:#cc785c;color:#000000;padding:4px 12px;border-radius:9999px;font-size:12px;font-weight:600" data-lang="sign_up">無料登録</span>
+    </div>
+  </div>
+  <div style="padding:32px 20px;text-align:center">
+    <h3 style="font-size:24px;font-weight:700;color:#141413;margin-bottom:6px" data-lang="hero_title">Welcome to Claude</h3>
+    <p style="font-size:12px;color:#3d3d3a;max-width:280px;margin:0 auto 18px" data-lang="hero_desc">A modern, elegant design system built for the digital age.</p>
+    <div style="display:flex;gap:8px;justify-content:center">
+      <span style="display:inline-block;background:#cc785c;color:#000000;padding:8px 20px;border-radius:9999px;font-size:12px;font-weight:600" data-lang="get_started">始める</span>
+      <span style="display:inline-block;border:1.5px solid #e6dfd8;color:#141413;padding:8px 20px;border-radius:9999px;font-size:12px" data-lang="learn_more">詳しくみる</span>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #e6dfd8">
+    <div style="padding:16px 10px;text-align:center;"><div style="font-size:12px;font-weight:600;color:#141413;margin-bottom:2px" data-lang="f1_title">Pixel Perfect</div><div style="font-size:12px;color:#3d3d3a;line-height:1.4" data-lang="f1_desc">Every element is carefully crafted for consistency across all platforms.</div></div><div style="padding:16px 10px;text-align:center;border-left:1px solid #e6dfd8"><div style="font-size:12px;font-weight:600;color:#141413;margin-bottom:2px" data-lang="f2_title">Design Tokens</div><div style="font-size:12px;color:#3d3d3a;line-height:1.4" data-lang="f2_desc">A comprehensive token system that makes scaling effortless.</div></div><div style="padding:16px 10px;text-align:center;border-left:1px solid #e6dfd8"><div style="font-size:12px;font-weight:600;color:#141413;margin-bottom:2px" data-lang="f3_title">Built for Teams</div><div style="font-size:12px;color:#3d3d3a;line-height:1.4" data-lang="f3_desc">Collaborate seamlessly using a shared design language.</div></div>
+  </div>
+  <div style="border-top:1px solid #e6dfd8;padding:10px 20px;text-align:center;font-size:12px;color:#3d3d3a">&copy; 2026 Claude</div>
+</div>
+  </div>
+</a></section>
+
+<section class="section">
+  <h2 data-lang="color_palette">カラーパレット</h2>
+  <div class="palette-grid"><div class="swatch-card" style="background:#cc785c"><div class="swatch-label" style="color:#000000"><strong>primary</strong><span>#cc785c</span></div></div><div class="swatch-card" style="background:#a9583e"><div class="swatch-label" style="color:#ffffff"><strong>primary-active</strong><span>#a9583e</span></div></div><div class="swatch-card" style="background:#e6dfd8"><div class="swatch-label" style="color:#000000"><strong>primary-disabled</strong><span>#e6dfd8</span></div></div><div class="swatch-card" style="background:#141413"><div class="swatch-label" style="color:#ffffff"><strong>ink</strong><span>#141413</span></div></div><div class="swatch-card" style="background:#3d3d3a"><div class="swatch-label" style="color:#ffffff"><strong>body</strong><span>#3d3d3a</span></div></div><div class="swatch-card" style="background:#252523"><div class="swatch-label" style="color:#ffffff"><strong>body-strong</strong><span>#252523</span></div></div><div class="swatch-card" style="background:#6c6a64"><div class="swatch-label" style="color:#ffffff"><strong>muted</strong><span>#6c6a64</span></div></div><div class="swatch-card" style="background:#8e8b82"><div class="swatch-label" style="color:#000000"><strong>muted-soft</strong><span>#8e8b82</span></div></div><div class="swatch-card" style="background:#e6dfd8"><div class="swatch-label" style="color:#000000"><strong>hairline</strong><span>#e6dfd8</span></div></div><div class="swatch-card" style="background:#ebe6df"><div class="swatch-label" style="color:#000000"><strong>hairline-soft</strong><span>#ebe6df</span></div></div><div class="swatch-card" style="background:#faf9f5"><div class="swatch-label" style="color:#000000"><strong>canvas</strong><span>#faf9f5</span></div></div><div class="swatch-card" style="background:#f5f0e8"><div class="swatch-label" style="color:#000000"><strong>surface-soft</strong><span>#f5f0e8</span></div></div><div class="swatch-card" style="background:#efe9de"><div class="swatch-label" style="color:#000000"><strong>surface-card</strong><span>#efe9de</span></div></div><div class="swatch-card" style="background:#e8e0d2"><div class="swatch-label" style="color:#000000"><strong>surface-cream-strong</strong><span>#e8e0d2</span></div></div><div class="swatch-card" style="background:#181715"><div class="swatch-label" style="color:#ffffff"><strong>surface-dark</strong><span>#181715</span></div></div><div class="swatch-card" style="background:#252320"><div class="swatch-label" style="color:#ffffff"><strong>surface-dark-elevated</strong><span>#252320</span></div></div><div class="swatch-card" style="background:#1f1e1b"><div class="swatch-label" style="color:#ffffff"><strong>surface-dark-soft</strong><span>#1f1e1b</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>on-primary</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#faf9f5"><div class="swatch-label" style="color:#000000"><strong>on-dark</strong><span>#faf9f5</span></div></div><div class="swatch-card" style="background:#a09d96"><div class="swatch-label" style="color:#000000"><strong>on-dark-soft</strong><span>#a09d96</span></div></div><div class="swatch-card" style="background:#5db8a6"><div class="swatch-label" style="color:#000000"><strong>accent-teal</strong><span>#5db8a6</span></div></div><div class="swatch-card" style="background:#e8a55a"><div class="swatch-label" style="color:#000000"><strong>accent-amber</strong><span>#e8a55a</span></div></div><div class="swatch-card" style="background:#5db872"><div class="swatch-label" style="color:#000000"><strong>success</strong><span>#5db872</span></div></div><div class="swatch-card" style="background:#d4a017"><div class="swatch-label" style="color:#000000"><strong>warning</strong><span>#d4a017</span></div></div><div class="swatch-card" style="background:#c64545"><div class="swatch-label" style="color:#ffffff"><strong>error</strong><span>#c64545</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="typography">タイポグラフィ</h2>
+  <div class="types-grid"><div class="type-card"><div class="type-sample" style="font-family:Copernicus, Tiempos Headline, serif;font-size:64px;font-weight:400;line-height:1.05;letter-spacing:-1.5px">Claude</div><div class="type-meta"><strong>display-xl</strong><span>64px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Copernicus, Tiempos Headline, serif;font-size:48px;font-weight:400;line-height:1.1;letter-spacing:-1px">Claude</div><div class="type-meta"><strong>display-lg</strong><span>48px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Copernicus, Tiempos Headline, serif;font-size:36px;font-weight:400;line-height:1.15;letter-spacing:-0.5px">Claude</div><div class="type-meta"><strong>display-md</strong><span>36px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Copernicus, Tiempos Headline, serif;font-size:28px;font-weight:400;line-height:1.2;letter-spacing:-0.3px">Claude</div><div class="type-meta"><strong>display-sm</strong><span>28px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:StyreneB, Inter, sans-serif;font-size:22px;font-weight:500;line-height:1.3;letter-spacing:0">Claude</div><div class="type-meta"><strong>title-lg</strong><span>22px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:StyreneB, Inter, sans-serif;font-size:18px;font-weight:500;line-height:1.4;letter-spacing:0">Claude</div><div class="type-meta"><strong>title-md</strong><span>18px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:StyreneB, Inter, sans-serif;font-size:16px;font-weight:500;line-height:1.4;letter-spacing:0">Claude</div><div class="type-meta"><strong>title-sm</strong><span>16px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:StyreneB, Inter, sans-serif;font-size:16px;font-weight:400;line-height:1.55;letter-spacing:0">Claude</div><div class="type-meta"><strong>body-md</strong><span>16px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:StyreneB, Inter, sans-serif;font-size:14px;font-weight:400;line-height:1.55;letter-spacing:0">Claude</div><div class="type-meta"><strong>body-sm</strong><span>14px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:StyreneB, Inter, sans-serif;font-size:13px;font-weight:500;line-height:1.4;letter-spacing:0">Claude</div><div class="type-meta"><strong>caption</strong><span>13px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:StyreneB, Inter, sans-serif;font-size:12px;font-weight:500;line-height:1.4;letter-spacing:1.5px">Claude</div><div class="type-meta"><strong>caption-uppercase</strong><span>12px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:JetBrains Mono, ui-monospace, monospace;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0">Claude</div><div class="type-meta"><strong>code</strong><span>14px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:StyreneB, Inter, sans-serif;font-size:14px;font-weight:500;line-height:1;letter-spacing:0">Claude</div><div class="type-meta"><strong>button</strong><span>14px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:StyreneB, Inter, sans-serif;font-size:14px;font-weight:500;line-height:1.4;letter-spacing:0">Claude</div><div class="type-meta"><strong>nav-link</strong><span>14px &middot; weight 500</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="components">コンポーネント</h2>
+  <div class="comps-grid"><div class="comp-card"><div class="comp-preview" style="background:#cc785c;color:#000000;border-radius:8px;padding:12px 20px">button-primary</div><div class="comp-meta"><strong>button-primary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#a9583e;color:#ffffff;border-radius:8px;padding:12px 20px">button-primary-active</div><div class="comp-meta"><strong>button-primary-active</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#e6dfd8;color:#000000;border-radius:8px;padding:12px 20px">button-primary-disabled</div><div class="comp-meta"><strong>button-primary-disabled</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#faf9f5;color:#000000;border-radius:8px;padding:12px 20px">button-secondary</div><div class="comp-meta"><strong>button-secondary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#252320;color:#ffffff;border-radius:8px;padding:12px 20px">button-secondary-on-dark</div><div class="comp-meta"><strong>button-secondary-on-dark</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:8px;padding:12px 20px">button-text-link</div><div class="comp-meta"><strong>button-text-link</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#faf9f5;color:#000000;border-radius:9999px;padding:12px 20px">button-icon-circular</div><div class="comp-meta"><strong>button-icon-circular</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:8px;padding:12px 20px">text-link</div><div class="comp-meta"><strong>text-link</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#faf9f5;color:#000000;border-radius:8px;padding:12px 20px">top-nav</div><div class="comp-meta"><strong>top-nav</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#faf9f5;color:#000000;border-radius:8px;padding:96px">hero-band</div><div class="comp-meta"><strong>hero-band</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#faf9f5;color:#000000;border-radius:16px;padding:12px 20px">hero-illustration-card</div><div class="comp-meta"><strong>hero-illustration-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#efe9de;color:#000000;border-radius:12px;padding:32px">feature-card</div><div class="comp-meta"><strong>feature-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#181715;color:#ffffff;border-radius:12px;padding:32px">product-mockup-card-dark</div><div class="comp-meta"><strong>product-mockup-card-dark</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#181715;color:#ffffff;border-radius:12px;padding:24px">code-window-card</div><div class="comp-meta"><strong>code-window-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#faf9f5;color:#000000;border-radius:12px;padding:32px">model-comparison-card</div><div class="comp-meta"><strong>model-comparison-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#faf9f5;color:#000000;border-radius:12px;padding:32px">pricing-tier-card</div><div class="comp-meta"><strong>pricing-tier-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#181715;color:#ffffff;border-radius:12px;padding:32px">pricing-tier-card-featured</div><div class="comp-meta"><strong>pricing-tier-card-featured</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#cc785c;color:#000000;border-radius:12px;padding:32px">callout-card-coral</div><div class="comp-meta"><strong>callout-card-coral</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#faf9f5;color:#000000;border-radius:12px;padding:20px">connector-tile</div><div class="comp-meta"><strong>connector-tile</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#faf9f5;color:#000000;border-radius:8px;padding:10px 14px">text-input</div><div class="comp-meta"><strong>text-input</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#faf9f5;color:#000000;border-radius:8px;padding:12px 20px">text-input-focused</div><div class="comp-meta"><strong>text-input-focused</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#181715;color:#ffffff;border-radius:12px;padding:24px">cookie-consent-card</div><div class="comp-meta"><strong>cookie-consent-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:transparent;color:#f5f5f7;border-radius:8px;padding:8px 14px">category-tab</div><div class="comp-meta"><strong>category-tab</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#efe9de;color:#000000;border-radius:8px;padding:12px 20px">category-tab-active</div><div class="comp-meta"><strong>category-tab-active</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#efe9de;color:#000000;border-radius:9999px;padding:4px 12px">badge-pill</div><div class="comp-meta"><strong>badge-pill</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#cc785c;color:#000000;border-radius:9999px;padding:4px 12px">badge-coral</div><div class="comp-meta"><strong>badge-coral</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#cc785c;color:#000000;border-radius:12px;padding:64px">cta-band-coral</div><div class="comp-meta"><strong>cta-band-coral</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#181715;color:#ffffff;border-radius:12px;padding:64px">cta-band-dark</div><div class="comp-meta"><strong>cta-band-dark</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#181715;color:#ffffff;border-radius:8px;padding:64px">footer</div><div class="comp-meta"><strong>footer</strong></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="border_radius">ボーダー半径</h2>
+  <div class="radius-grid"><div class="radius-item"><div class="radius-sample" style="border-radius:4px;width:48px;height:48px;background:#cc785c"></div><span class="radius-label">xs (4px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:6px;width:48px;height:48px;background:#cc785c"></div><span class="radius-label">sm (6px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:8px;width:48px;height:48px;background:#cc785c"></div><span class="radius-label">md (8px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:12px;width:48px;height:48px;background:#cc785c"></div><span class="radius-label">lg (12px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:16px;width:48px;height:48px;background:#cc785c"></div><span class="radius-label">xl (16px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:9999px;width:48px;height:48px;background:#cc785c"></div><span class="radius-label">pill (9999px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:9999px;width:48px;height:48px;background:#cc785c"></div><span class="radius-label">full (9999px)</span></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_philosophy">デザイン哲学</h2>
+  <div class="body-section" data-lang-body>
+    
+    
+    <div data-lang-body-ja><h3 class="md-h3">概要</h3>
+<p>Claude.com は、AI 製品カテゴリの中で最も温かみのある、編集性の高いインターフェイスです。基本的な雰囲気は **着色されたクリーム色のキャンバス** (`` — #faf9f5) です。明らかに温かみがあり、他のすべての AI ブランドが使用しているクールな灰白色ではありません。見出しは、**スラブセリフ表示** (「コペルニクス」/ティエンポス見出し) をウェイト 400 で負の文字間隔で実行し、**StyreneB / Inter** ボディサンと組み合わせます。この組み合わせは、SaaS マーケティング ページではなく、文学出版物のように感じられます。</p>
+<p>ブランドのボルテージは、**クリーム + コーラルの組み合わせ**から生まれます。コーラル (`` — #cc785c) は、すべての主要な CTA、ブランドのワードマーク、およびフルブリード コールアウト カードで使用される、特徴的なアンスロピック アクセントです。コーラルは温かみがあり、わずかに落ち着いており、決してシアン/ブルーではありません。これは、OpenAI のクールなスレート、Google の飽和したブルー、および Microsoft の企業シアンに対して意図的に対置されたものです。</p>
+<p>システムには、ページごとに切り替わる 3 つのサーフェス モードがあります:</p>
+<p>1. **クリーム キャンバス** (``) — デフォルトのボディ フロア</p>
+<p>2. **ライト クリーム カード** (``) — フィーチャー カード背景</p>
+<p>3. **ダークネイビーの製品表面** (``) — コードエディターのモックアップ、モデルショーケースカード、プレフッターCTA、フッター自体</p>
+<p>暗い表面は、Claude が製品のクロム (コード ブロック、端末出力、モデル比較テーブル、エージェント フロー図) を表示する場所です。クリーム色とダーク色のコントラストは、ページのペースのリズムです。</p>
+<p>**主な特徴:**</p>
+<ul>
+<li>ウォーム クリーム キャンバス (`` — #faf9f5)、ダーク ウォーム インク テキスト (`` — #141413)。ブランドを定義する色の選択。</li>
+<li>_Coral プライマリ CTA (`` — #cc785c)。個々のボタンにはほとんど使用されず、フルブリード サンゴのコールアウト カードにはたっぷりと使用されます。</li>
+<li>_スラブセリフは、Copernicus / Tiempos 見出しを使用して、ウェイト 400、負の文字間隔で見出しを表示します。肉体を持たないヒューマニストと組み合わせて、文学的な編集者の声を表現します。</li>
+<li>ダークネイビーの製品モックアップ カード (`` — #181715) コード ブロック、端子パネル、モデル比較データが記載されています。このブランドは、抽象的なマーケティング イラストではなく、製品のクロームを大規模に示しています。</li>
+<li>ライトクリーム色のフィーチャーカード (`` — #efe9de) - キャンバスよりわずかに濃い色で、コンテンツ主導型のフィーチャー説明に使用されます。</li>
+<li>人造放射状スパイク マーク — 小さな黒いアスタリスクのようなグリフ (放射状の 4 本スポーク) — は、ブランドのワードマーク プレフィックスおよびコンテンツ マーカーとして表示されます。</li>
+<li>境界線の半径は階層的です: ボタン + 入力の場合は `` (8 ピクセル)、コンテンツ + 製品カードの場合は `` (12 ピクセル)、ヒーローのイラスト コンテナの場合は `` (16 ピクセル)、バッジの場合は `` です。</li>
+<li>セクション リズム `` (96px) — 最新の SaaS 標準。内部カードのパディングは__CODEBCK_685___ (32px).</li>と十分なままです。
+</ul>
+<h3 class="md-h3">色</h3>
+<h4 class="md-h4">ブランドとアクセント_</h4>
+<ul>
+<li>**サンゴ / プライマリー** (`` — #cc785c): 代表的な人族の暖かいサンゴ。すべての主要な CTA 背景、フルブリード コーラルの吹き出しカード、ブランドのワードマーク アクセントに使用されます。 スパイクマークのロゴ以外で最もよく知られているアンスロピック カラー。</li>
+<li>**Coral Active** (`` — #a9583e): プレス/ホバーダークのバリアント。</li>
+<li>**コーラル無効** (`` — #e6dfd8): 彩度の低いクリーム色の無効状態。</li>
+<li>**アクセント ティール** (`` — #5db8a6): 二次製品の表面 (端子ステータス インジケーター、コネクタ ページの「アクティブな接続」ドット) では控えめに使用されます。</li>
+<li>**アクセント アンバー** (`` — #e8a55a): カテゴリ バッジとインライン ハイライトで使用される小さなコンパニオン ウォーム トーン。</li>
+</ul>
+<h4 class="md-h4">サーフェス</h4>
+<ul>
+<li>**キャンバス** (`` — #faf9f5): デフォルトのページフロア。色付きのクリーム — 温かみがあり、意図的に純白ではありません。</li>
+<li>**Surface Soft** (`` — #f5f0e8): セクション分割線、非常にソフトなバンドの背景。</li>
+<li>**サーフェス カード** (`` — #efe9de): フィーチャー カード、コンテンツ カード。キャンバスよりも一段暗い。</li>
+<li>**表面クリーム ストロング** (`` — #e8e0d2): 選択したカテゴリ タブおよび強調されたセクション バンドに使用される最強のクリーム バリアント。</li>
+<li>**Surface Dark** (`` — #181715): コード エディターのモックアップ、モデル ショーケース カード、フッター。支配的な暗い表面。</li>
+<li>**サーフェス ダーク エレベーテッド** (`` — #252320): ダーク バンド内のエレベート カード (モックアップの設定パネル)。</li>
+<li>**サーフェス ダーク ソフト** (`` — #1f1e1b): わずかに明るいダークで、大きなダーク カード内のコード ブロックの背景に使用されます。</li>
+<li>**ヘアライン** (`` — #e6dfd8): クリーム色の表面上の 1 ピクセルの境界線のトーン。 `` と同じ 16 進数 — 境界線はインク ラインではなく 1 つの標高ステップのように感じられます。</li>
+<li>**ヘアライン ソフト** (`` — #ebe6df): 同じバンド内で使用されるほとんど見えない仕切り。</li>
+</ul>
+<h4 class="md-h4">テキスト</h4>
+<ul>
+<li>**インク** (`` — #141413): すべての見出しと主要なテキスト。 温かみのある濃い色で、わずかに純粋な黒とは異なります。</li>
+<li>**強固な** (`` — #252523): 段落、リードテキストを強調しました。</li>
+<li>**本文** (`` — #3d3d3a): デフォルトの実行テキストの色。</li>
+<li>**ミュート** (`` — #6c6a64): 小見出し、パンくずリスト、フッターに隣接する二次テキスト。</li>
+<li>**ミュートソフト** (`` — #8e8b82): キャプション、細字、著作権行。</li>
+<li>**プライマリ** (`` — #ffffff): サンゴのボタン上のテキスト。</li>
+<li>**ダーク上** (`` — #faf9f5): クリームがかった白を暗い表面に使用します (キャンバスのトーンをエコーします)。</li>
+<li>**Dark Soft の場合** (`` — #a09d96): フッターの本文テキスト、ダーク モックアップのセカンダリ ラベル。</li>
+</ul>
+<h4 class="md-h4">セマンティック</h4>
+<ul>
+<li>**成功** (`` — #5db872): 緑色のステータス ドット、「利用可能」インジケーター。</li>
+<li>**警告** (`` — #d4a017): 警告コールアウト (マーケティング画面ではまれです)。</li>
+<li>**エラー** (`` — #c64545): 検証エラー。</li>
+</ul>
+<h3 class="md-h3">タイポグラフィ</h3>
+<h4 class="md-h4">フォント ファミリー</h4>
+<p>_システムは、見出しのスラブセリフ表示面として **Copernicus** (または代替として **Tiempos Headline**) を実行し、本文、ナビゲーション、および UI ラベルのヒューマニスト サンズとして **StyreneB** (または代替として **Inter**) を実行します。 **JetBrains Mono** はコード ブロックを処理します。 フォールバック スタックは、表示用に__CODEBCK_712___、本文用に__CODEBCK_713___を実行します。</p>
+<p>表示と本文の分割は編集上のものです:</p>
+<ul>
+<li>コペルニクスセリフ（ウェイト400、ネガティブトラッキング）→h1、h2、h3、ヒーロー表示</li>
+<li>StyreneB なし (ウェイト 400-500) → 本文、ナビゲーション、ボタン、キャプション、ラベル</li>
+<li>JetBrains Mono → すべてのコード ブロックとターミナル テキスト</li>
+</ul>
+<h4 class="md-h4">階層</h4>
+<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
+<p>|---|---|---|---|---|---|</p>
+<p>| `` | 64ピクセル | 400 | 1.05 | -1.5ピクセル |ホームページ h1 (「考えるパートナーに会いましょう」) — コペルニクスのセリフ |</p>
+<p>| `` | 48ピクセル | 400 | 1.1 | -1ピクセル |セクションヘッド — コペルニクス |</p>
+<p>| `` | 36ピクセル | 400 | 1.15 | -0.5ピクセル |サブセクションの見出し、モデル名 — コペルニクス |</p>
+<p>| `` | 28ピクセル | 400 | 1.2 | -0.3ピクセル |価格帯の名前、吹き出しの見出し — コペルニクス |</p>
+<p>| `` | 22ピクセル | 500 | 1.3 | 0 |価格プランのサイズラベル — StyreneB |</p>
+<p>| `` | 18ピクセル | 500 | 1.4 | 0 |特集カードのタイトル、紹介文 |</p>
+<p>| `` | 16ピクセル | 500 | 1.4 | 0 |コネクタ タイル タイトル、リスト ラベル |</p>
+<p>| `` | 16ピクセル | 400 | 1.55 | 0 |デフォルトのランニングテキスト — StyreneB |</p>
+<p>| `` | 14ピクセル | 400 | 1.55 | 0 |フッター本文、細字 |</p>
+<p>| `` | 13ピクセル | 500 | 1.4 | 0 |バッジのラベル、キャプション |</p>
+<p>| `` | 12ピクセル | 500 | 1.4 | 1.5ピクセル |カテゴリ タグ、「NEW」バッジ |</p>
+<p>| `` | 14ピクセル | 400 | 1.6 | 0 |コードブロック — JetBrains Mono |</p>
+<p>| `` | 14ピクセル | 500 | 1.0 | 0 |標準のボタン ラベル |</p>
+<p>| `` | 14ピクセル | 500 | 1.4 | 0 |トップナビゲーションのメニュー項目 |</p>
+<h4 class="md-h4">原則</h4>
+<p>表示サイズではウェイト 400 (標準) が使用され、太字は使用されません。負の文字間隔 (-0.3 から -1.5 ピクセル) は必須です。これがなければ、Copernicus はブランド外と見なされます。セリフ文字は、Anthropic に文学的で考慮された声を与えるものです。サンセリフ ディスプレイに切り替えると、クロードは他の AI ツールと同じように感じるでしょう。</p>
+<p>本文のタイプは、段落のウェイト 400、ラベルおよび強調フレーズのウェイト 500 のままです。身体のないものは人間主義的 (StyreneB) であり、決して幾何学的なものではありません。インテルは似たようなヒューマニスト的なプロポーションを持っているため、代役として受け入れられる。 Helvetica や Arial は中立的すぎて、温かい編集雰囲気を壊してしまいます。</p>
+<h4 class="md-h4">フォントの代替に関する注意</h4>
+<p>Copernicus / Tiempos Headline が利用できない場合は、ウェイト 500、文字間隔 -0.02em の **Cormorant Garamond** が最も近いオープンソースの近似値となります。 **EB Garamond** はフォールバックです。 StyreneB の場合、**Inter** が最もよく一致します。どちらも、スクリーン リーディング用に設計されたヒューマニストではありません。 **Söhne** は、ライセンスがあれば、もう 1 つの近い選択肢です。</p>
+<h3 class="md-h3">レイアウト</h3>
+<h4 class="md-h4">間隔システム</h4>
+<ul>
+<li>**基本単位:** 4px.</li>
+<li>**トークン:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
+<li>**セクション パディング:** `` (96 ピクセル) — 最新の SaaS リズム。</li>
+<li>**カードの内部パディング:** `` (32 ピクセル) フィーチャー カード、価格帯カード、モデル比較カードの場合。コード ウィンドウ カードおよびコネクタ タイルの場合は `` (24 ピクセル)。</li>
+<li>**吹き出し/CTA バンド:** `` (48 ピクセル) コーラル吹き出しカード内。大きい方の暗い CTA バンド内の 64 ピクセル。</li>
+</ul>
+<h4 class="md-h4">グリッドとコンテナ</h4>
+<ul>
+<li>**コンテンツの最大幅:** 中央に最大 1200 ピクセル。</li>
+<li>**編集本文:** 単一の 12 列グリッド。主人公は 6/6 分割 (h1 左、イラスト右) をよく使用します。</li>
+<li>**フィーチャー カード グリッド:** デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
+<li>**コネクタ タイル グリッド:** デスクトップでは 4 アップまたは 6 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
+<li>**価格グリッド:** デスクトップでは 3 アップ (無料、プロ、チーム、エンタープライズが多い)、モバイルでは 1 アップ。</li>
+</ul>
+<h4 class="md-h4">ホワイトスペースの哲学</h4>
+<p>クリーム色のキャンバス + セリフ表示 + たっぷりとした内部パディングが、編集のペースを生み出します。クロードは、マーケティング テンプレートというよりも、雑誌の長編コラムのように読んでいます。バンド間の空白は 96 ピクセルで均一のままです。カード内の空白は十分にあり (32 ピクセル)、文字が呼吸できるようにします。</p>
+<h3 class="md-h3">標高と深さ</h3>
+<p>|レベル |治療 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>|フラット |影も境界線もありません |ボディセクション、トップナビゲーション、ヒーローバンド |</p>
+<p>|柔らかいヘアライン | 1px `` 境界線 |入力、サブナビゲーション、カード上に時々 |</p>
+<p>|クリームカード | `` 背景 — 影なし |フィーチャー カード、コンテンツ カード |</p>
+<p>|暗い表面のカード | `` 背景 — 影なし |コード エディターのモックアップ、モデル ショーケース カード |</p>
+<p>|微妙なドロップシャドウ |低アルファでのかすかな影 |ホバー昇格状態 (システムは__CODEBCK_743___ をほとんど使用しません) |</p>
+<p>立面図の哲学は、**カラーブロック第一、シャドウレア**です。深みのほとんどは、クリーム色とダーク色の表面のコントラストから生まれます。影は最小限です。 ダーク サーフェス モックアップには独自の内部製品クロム (コード エディターのスクロールバー、行番号、構文の強調表示) があり、外部の影を必要とせずに詳細を追加します。</p>
+<h4 class="md-h4">装飾の深さ_</h4>
+<ul>
+<li>アントロピック スパイク マーク グリフ (4 本のスポークの放射状アスタリスク) は、ブランドのワードマークに小さな黒いマークとして表示され、コンテンツ マーカーとしてインラインで表示されます。</li>
+<li>コード エディターのモックアップには、独自の内部深度があります。ミュートされた青/オレンジ/グレーで構文強調表示されたテキスト、__CODEBCK_744___ の行番号、__CODEBCK_745___ の下部のステータス バー。</li>
+<li>一部のヒーローのイラストでは、クリーム色にコーラルとダークネイビーのストロークを使用したシンプルな線画が使用されています。ミニマルで手描きの雰囲気があり、決して写実的ではありません。</li>
+</ul>
+<h3 class="md-h3">図形</h3>
+<h4 class="md-h4">境界線の半径スケール</h4>
+<p>|トークン |値 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>| `` | 4ピクセル |バッジのアクセントと小さなドロップダウン用に予約されています |</p>
+<p>| `` | 6ピクセル |小さなインライン ボタン、ドロップダウン項目 |</p>
+<p>| `` | 8ピクセル |標準 CTA ボタン、テキスト入力、カテゴリ タブ |</p>
+<p>| `` | 12ピクセル |コンテンツ カード (機能、価格、コード ウィンドウ、モデルの比較) |</p>
+<p>| `` | 16ピクセル |ヒーロー イラスト コンテナ、大きなマーキー コンポーネント |</p>
+<p>| `` | 9999ピクセル |バッジ錠剤、「NEW」タグ |</p>
+<p>| `` | 9999ピクセル / 50% |アバターの代替、アイコン ボタン |</p>
+<h4 class="md-h4">写真とイラスト</h4>
+<p>_クロードの主人公は写真をほとんど使用しません。代わりに、</p> を使用します。
+<ul>
+<li>クリーム色のキャンバスにコーラル+ダークネイビーのストロークを使用したシンプルな線画イラスト</li>
+<li>コード エディターのモックアップ (開発者中心のページでの主要な「ヒーロー」の扱い)</li>
+<li>暗い背景に等幅テキストを表示したターミナル出力モックアップ</li>
+<li>抽象的な幾何学的なサムネイルを含むモデル比較カード (オーパス / ソネット / ハイク)</li>
+</ul>
+<p>写真が使用される場合 (まれに、ほとんどが証言)、アバターは直径 40 ピクセルの完全な円に切り取られます。</p>
+<h3 class="md-h3">コンポーネント</h3>
+<h4 class="md-h4">トップナビゲーション</h4>
+<p>_**`top-nav`** — 各ページの上部に固定されたクリーム色のナビゲーション バー。高さ 64 ピクセル、__CODEBCK_754___ 背景。左側に人里離れたスパイク マーク + 「クロード」のワードマークが表示され、プライマリ水平メニュー (製品、ソリューション、ユース ケース、価格設定、リサーチ、会社) 中央左、右側のクラスターに「サインイン」テキスト リンク、「クロードを試す」__CODEBCK_755___ (サンゴ) が表示されます。 `` (StyreneB 14px / 500) のメニュー項目。</p>
+<h4 class="md-h4">ボタン</h4>
+<p>_**`button-primary`** — 代表的なコーラル CTA。背景 `` (#cc785c)、テキスト `` (白)、タイプ `` (StyreneB 14px / 500)、パディング 12px × 20px、高さ 40px、角丸 `` (8px)。アクティブ状態__CODEBCK_762___は__CODEBCK_763___ (#a9583e)に暗くなります。</p>
+<p>**`button-secondary`** — ヘアラインの輪郭を持つクリーム色のボタン。背景__CODEBCK_765___、テキスト__CODEBCK_766___、1ピクセルのヘアライン境界線、プライマリと同じパディング+高さ+半径。</p>
+<p>**`button-secondary-on-dark`** — `` カード上で使用されます。背景__CODEBCK_769___ (#252320)、テキスト__CODEBCK_770___。 暗いまま — システムが暗い表面上で明るいセカンダリに反転することはありません。</p>
+<p>**`button-text-link`** — インライン テキスト ボタン、背景なし。トップナビゲーションおよびインライン CTA リンクの「サインイン」に使用されます。</p>
+<p>_**`button-icon-circular`** — 36 ピクセルの円形アイコン ボタン。背景__CODEBCK_773___、ヘアライン枠、インク色のアイコン。カルーセル矢印、共有、「もっと見る」に使用されます。</p>
+<p>**`text-link`** — `` (サンゴ) のインライン本文リンク。プレスでは下線付き。コーラルのインライン リンクは、システムの最も特徴的な細部の 1 つです。</p>
+<h4 class="md-h4">カードとコンテナ</h4>
+<p>**`hero-band`** — 6 ～ 6 グリッドのクリーム キャンバス ヒーロー: 左側に h1 + 小見出し + ボタンの列、右側にヒーローのイラスト カードまたは製品モックアップ カード。垂直パディング `` (96px).</p>
+<p>_**`hero-illustration-card`** — ヒーローの右側のアーティファクトを保持する大きなカード — 時にはクリーム色の背景にサンゴのストロークの線のイラスト、時にはダーク色のコードエディターのモックアップ。背景__CODEBCK_779___または__CODEBCK_780___（コンテキストに応じて、四捨五入__CODEBCK_781___（16ピクセル）。</p>）
+<p>**`feature-card`** — 3 アップ フィーチャ グリッドで使用されます。背景__CODEBCK_783___ (#efe9de — わずかに濃いクリーム色)、丸い__CODEBCK_784___ (12ピクセル)、内部パディング__CODEBCK_785___ (32ピクセル)。上部に小さなアイコン、__CODEBCK_786___ の見出し、__CODEBCK_787___ で本文の説明が表示されます。</p>
+<p>_**`product-mockup-card-dark`** — 実際の Claude 製品クロム (チャット インターフェイス、コード エディター、エージェント コントロール) を示すダークネイビーのカード。背景__CODEBCK_789___、角丸__CODEBCK_790___、内部パディング__CODEBCK_791___ (32ピクセル)。 `` のテキスト ラベルと以下の製品 UI フラグメントを保持します。</p>
+<p>**`code-window-card`** — 行番号付きのコード エディター、__CODEBCK_794___ (JetBrains Mono) の構文強調表示されたコード、および場合によってはその下の [実行] ボタンまたはターミナル出力パネルを示す特殊なダーク カード。背景__CODEBCK_795___と内部コードブロックの__CODEBCK_796___、丸められた__CODEBCK_797___、パディング__CODEBCK_798___ (24ピクセル)。 Claude Code 製品ページの特徴的な視覚要素。</p>
+<p>**`model-comparison-card`** — ホームページの「どの問題に直面していますか?」で使用されます。オーパス / ソネット / ハイクを比較するセクション。ヘアライン枠付きの背景__CODEBCK_800___、丸みを帯びた__CODEBCK_801___、内部パディング__CODEBCK_802___ (32ピクセル)。モデル名、短い機能紹介、および詳細については``が記載されています。</p>
+<p>_**`pricing-tier-card`** — 標準層カード。ヘアライン枠付きの背景__CODEBCK_805___、丸みを帯びた__CODEBCK_806___、パディング__CODEBCK_807___ (32ピクセル)。プラン名が__CODEBCK_808___ (スチレンB)、価格が__CODEBCK_809___ (コペルニクスセリフ!)、機能チェックリストが__CODEBCK_810___、下部に__CODEBCK_811___が表示されます。</p>
+<p>**`pricing-tier-card-featured`** — 注目のレベル (通常は「プロ」または「チーム」)。背景が__CODEBCK_813___に反転し、テキストが__CODEBCK_814___に反転します。暗い表面は注目層の信号です。</p>
+<p>_**`callout-card-coral`** — 主要な行動喚起を含むフルブリードのサンゴカード。背景__CODEBCK_816___ (#cc785c)、テキスト__CODEBCK_817___(白)、角丸__CODEBCK_818___、パディング__CODEBCK_819___(48ピクセル)。サンゴの表面は電圧です。内部の CTA は反転ボタン スタイル (コーラルのクリーム/キャンバス ボタン) を使用しています。</p>
+<p>**`connector-tile`** — コネクタ ページの統合グリッドで使用されます。背景__CODEBCK_821___、ヘアライン枠、丸みを帯びた__CODEBCK_822___、パディング20ピクセル。 各タイルの上部にはロゴ、__CODEBCK_823___ コネクタ名、および簡単な説明が表示されます。</p>
+<h4 class="md-h4">入力とフォーム</h4>
+<p>_**`text-input`** — 標準のテキスト入力。背景 ``、テキスト ``、タイプ ``、丸め `` (8px)、パディング 10px × 14px、高さ 40px。 ``.</p> の 1 ピクセルのヘアライン境界線
+<p>**`text-input-focused`** — フォーカス状態。境界線を太くするか、__CODEBCK_831___ (サンゴ) に移動して強調します。アルファ 15% の 3 ピクセルのサンゴの外輪を保持します。</p>
+<p>_**`cookie-consent-card`** — 右下のフローティング ダーク クッキー バナー。背景__CODEBCK_833___、テキスト__CODEBCK_834___、丸め__CODEBCK_835___、パディング__CODEBCK_836___ (24ピクセル)。クリーム色のページに小さな範囲で暗い表面が現れる数少ない場所の 1 つです。</p>
+<h4 class="md-h4">タグ/バッジ</h4>
+<p>**`badge-pill`** — カテゴリ タグに使用される小さな錠剤ラベル。背景__CODEBCK_838___、テキスト__CODEBCK_839___、タイプ__CODEBCK_840___ (13px / 500)、丸め__CODEBCK_841___、パディング4px × 12px.</p>
+<p>**`badge-coral`** — 「NEW」、「BETA」のコーラルフィルバッジ、注目のハイライト。背景 ``、テキスト ``、タイプ `` (12px / 500 / 1.5px トラッキング)、丸め ``、パディング 4px × 12px.</p>
+<h4 class="md-h4">タブ/フィルター</h4>
+<p>**`category-tab`** + **`category-tab-active`** — ソリューション/コネクタ ページのサブナビゲーション行で使用されます。非アクティブ: 背景は透明、__CODEBCK_849___ テキスト。アクティブ: `` 背景、__CODEBCK_851___ テキスト。パディング 8 ピクセル × 14 ピクセル、角丸 ``.</p>
+<h4 class="md-h4">CTA / フッター</h4>
+<p>**`cta-band-coral`** — プレフッター「Try Claude」CTA カード。全幅コーラル塗りつぶし、白タイプ、丸みを帯びた__CODEBCK_854___、パディング64ピクセル。 `` (セリフのままです!) の h2、サブライン、およびクリームボタンの CTA を含みます。</p>
+<p>**`cta-band-dark`** — 開発者向けページの代替プレフッター バンド。背景__CODEBCK_857___、テキスト__CODEBCK_858___、丸め__CODEBCK_859___、パディング64ピクセル。多くの場合、コード ウィンドウ カードと組み合わせます。</p>
+<p>_**`footer`** — すべてのページを閉じるダークネイビーのフッター。背景__CODEBCK_861___ (#181715)、テキスト__CODEBCK_862___。デスクトップ上の製品/会社/リソース/法務をカバーする 4 列のリンク リスト。垂直パディング64ピクセル。 Anthropic スパイク マーク + "Anthropic" ワードマークは、__CODEBCK_863___ の先頭にあります。フッターは決して反転しません。</p>
+<h3 class="md-h3">推奨事項と禁止事項</h3>
+<h4 class="md-h4">実行</h4>
+<ul>
+<li>_クリーム色のキャンバスにすべてのページを固定します。真っ白は「その他の AI ツール」と読みます。温かみのある色合いがブランドの差別化要因となります。</li>
+<li>すべての表示見出しにコペルニクスセリフを使用します。 StyreneB sans bodyと組み合わせます。表示サイズにおける負の文字間隔は交渉の余地がありません。</li>
+<li>__CODEBCK_864___ (コーラル) はプライマリ CTA とフルブリード `` モーメント用に予約してください。アクセントの瞬間を他の場所にペイントしないでください。</li>
+<li>__CODEBCK_866___ と `` を使用して、実際のクロード製品のクロームを表示します。実際のコードを表示できる場合は、マーケティング用のコードのイラストを描かないでください。</li>
+<li>__CODEBCK_868___ (クリーム) と `` (ネイビー) をバンドを交互に組み合わせます。クリーム色からダーク色へのリズムは、ブランドのペーシング メカニズムです。</li>
+<li>_ブランドのワードマークのプレフィックスとして、人造スパイクマークのグリフを使用します。 ワードマーク自体内でマークを白地に暗色に反転しないでください。</li>
+<li>主要バンド間に__CODEBCK_870___ (96px)を適用します。</li>
+</ul>
+<h4 class="md-h4">しないでください</h4>
+<ul>
+<li>キャンバスにクールなグレーや純白を使用しないでください。 Cream がブランドです。</li>
+<li>_セリフ表示のウェイトを太字にしないでください。コペルニクスは 700 年で大げさだと読んでいます。システムは 400 のままです。</li>
+<li>クールなブルーや飽和したシアンをブランドのアクセントとして使用しないでください。サンゴはブランドのボルテージです。</li>
+<li>どこにでもサンゴを置かないでください。サンゴは個々の要素では少なく、フルブリード サンゴの吹き出しカードでのみ豊富です。</li>
+<li>表示見出しに Inter を使用しないでください。セリフ文字はブランドの声です。</li>
+<li>_同じサーフェス モードを 2 つの連続したバンドで繰り返さないでください。ペースは交互に行われます: クリーム → クリーム カード → ダーク モックアップ → クリーム → コーラル コールアウト → ダーク フッター。</li>
+<li>システムがすでにエンコードしているものを超えてホバー状態のスタイルを追加しないでください。押すとプライマリが暗くなります。他には何も変わりません。</li>
+</ul>
+<h3 class="md-h3">応答動作</h3>
+<h4 class="md-h4">ブレークポイント_</h4>
+<p>|名前 |幅 |主な変更点 |</p>
+<p>|---|---|---|</p>
+<p>|モバイル | < 768px | Hamburger nav; hero h1 64→32px; hero-illustration-card stacks below content; feature grids 1-up; connector tiles 2-up; pricing 1-up; footer 4 cols → 1 |</p>
+<p>|タブレット | 768–1024ピクセル |上部のナビゲーションは水平を保ちますが、締め付けられます。フィーチャーカード 2 アップ。コネクタ タイル 3 アップ。価格設定 2 アップ |</p>
+<p>|デスクトップ | 1024–1440ピクセル |すべてのメニュー項目を備えた完全なトップナビゲーション。 3アップのフィーチャーカード。 4 アップまたは 6 アップのコネクタ タイル。 3 段階の価格帯 |</p>
+<p>|ワイド | > 1440ピクセル |デスクトップと同じですが、より外側に呼吸するスペースがあります。コンテンツの最大幅の上限は 1200 ピクセル |</p>
+<h4 class="md-h4">タッチターゲット_</h4>
+<ul>
+<li>`` 少なくとも 40 × 40 ピクセル。</li>
+<li>`` 正確に 36 × 36 — WCAG 44 よりわずかに下回りますが、視覚的に中央に配置されます。</li>
+<li>`` 高さは 40 ピクセルです。</li>
+<li>コネクタ タイルのカード領域全体がタップ可能です。有効タップ領域 >> 44px.</li>
+</ul>
+<h4 class="md-h4">戦略の崩壊</h4>
+<ul>
+<li>__HTMLTAG_618___ で上部のナビゲーションが折りたたまれてハンバーガーになります
+<li>ヒーロー バンドの 6-6 グリッドは、モバイルでは単一列に折りたたまれます。最初に h1 + 小見出し + ボタン、次に下のイラスト/モックアップ カードです。</li>
+<li>フィーチャ グリッドは、カードを縮小するのではなく、列を削減します。</li>
+<li>_価格帯カードは 4 → 2 → 1 に崩壊します。注目層のダーク サーフェスは、どのブレークポイントでも視覚的に明確なままです。</li>
+<li>コード ウィンドウ カードは、コード行を折り返すのではなく、カード内で水平スクロールできるようにすることで、すべてのブレークポイントでコードの可読性を維持します。</li>
+</ul>
+<h4 class="md-h4">画像の動作</h4>
+<ul>
+<li>_ダーク モックアップ内のコード ブロックは固定フォント サイズのままです。モバイルでは折り返しではなく水平スクロールします。</li>
+<li>ヒーローのイラストは比例して拡大縮小します。モバイルでは線画のストロークがわずかに細くなります。</li>
+<li>紹介文内のアバター写真は、ブレークポイントごとに円形にトリミングされます。</li>
+</ul>
+<h3 class="md-h3">反復ガイド</h3>
+<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キー (``、__CODEBCK_875___) を参照します。</p>
+<p>2.既存のコンポーネント (`-active`、__CODEBCK_877___、__CODEBCK_878___) のバリアントは、__CODEBCK_879___.</p> の個別のエントリとして存在します。
+<p>3. どこでも `` を使用します。16 進数をインライン化しないでください。</p>
+<p>4.決してホバーを文書化しないでください。デフォルトおよびアクティブ/押された状態のみ。</p>
+<p>5.表示見出しは、ネガティブ トラッキングでも Copernicus serif 400 のままです。ボディはスチレンB / インター 400 のままです。分割は壊れません。</p>
+<p>6.クリーム＋コーラル＋ダークネイビーが三位一体。 4 番目の表面トーン (紫のカードや緑のセクションは禁止) を導入しないでください。</p>
+<p>7。強調に迷った場合は、太い太さの前にコペルニクスのセリフを大きくしてください。</p>
+<h3 class="md-h3">既知のギャップ</h3>
+<ul>
+<li>Copernicus と StyreneB はライセンスされた Anthropic 書体であり、パブリック Web フォントとしては利用できません。代替文字 (セリフの場合は Tiempos Headline / Cormorant Garamond / EB Garamond、サンズの場合は Inter / Söhne) がタイポグラフィのセクションに記載されています。</li>
+<li>Anthropic 放射状スパイク マークは、インライン SVG としてレンダリングされるブランド グリフです。ここではシステム トークンとして形式化されていません。ロゴ アセットとして扱います。</li>
+<li>アニメーションと遷移のタイミング (チャット メッセージの表示、ホームページ上のコード ブロック タイプライター効果、エージェント フロー図のアニメーション) は対象外です。</li>
+<li>_`` を超えるフォーム検証状態は抽出されません。エラー/成功状態を確認するにはサインアップまたはフィードバック フローが必要です。</li>
+<li>実際の Claude 製品サーフェス (claude.ai チャット インターフェイス) は、マーケティング サイトと一部のトークンを共有しますが、このマーケティング サーフェス ドキュメントの範囲外である多くの製品固有のコンポーネント (チャット バブル、メッセージ ツール、ファイル アップロード チップ、会話履歴サイドバー) を追加します。</li>
+<li>特定のページの「エージェント」/「コンピュータ使用」デモ カードには、ブラウザを制御しているクロードのアニメーションが表示されます。静的なスクリーンショットでは、アニメーション クロムが完全にキャプチャされていません。</li>
+</ul></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_insights">デザインインサイト</h2>
+  <div class="body-section">
+    <div><h3 class="md-h3">Visual Identity & Brand Recognition</h3>
+    <p>What makes Claude's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
+    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
+    <p>What makes Claude's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
+    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
+    <p>What makes Claude's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
+    <h3 class="md-h3">Related Design Systems</h3>
+    <p>Explore similar design languages from the same category:</p>
+    <ul><li><a href="/ja/companies/cohere">Cohere Design System</a></li>
+    <li><a href="/ja/companies/lovable">Lovable Design System</a></li>
+    <li><a href="/ja/companies/mistral.ai">Mistral Design System</a></li>
+    <li><a href="/ja/companies/x.ai">X Design System</a></li></ul>
+  </div>
+</section>
+<section class="section seo-faq" id="faq">
+<h2 data-lang-content data-en="Frequently Asked Questions" data-ko="자주 묻는 질문" data-ja="よくある質問">よくある質問</h2>
+<div class="seo-qa"><h3>Q. What are Claude&#x27;s brand colors?</h3><p data-lang-content data-en="The Claude palette uses 25 colors, led by primary (#cc785c), primary-active (#a9583e), primary-disabled (#e6dfd8), ink (#141413), body (#3d3d3a). The primary brand color is primary (#cc785c)." data-ko="Claude 팔레트는 25개 컬러로 구성되며, 대표적으로 primary (#cc785c), primary-active (#a9583e), primary-disabled (#e6dfd8), ink (#141413), body (#3d3d3a)를 사용합니다. 주요 브랜드 컬러는 primary (#cc785c)입니다." data-ja="Claudeのパレットは25色で構成され、代表色は primary (#cc785c), primary-active (#a9583e), primary-disabled (#e6dfd8), ink (#141413), body (#3d3d3a) です。メインブランドカラーは primary（#cc785c）です。">Claudeのパレットは25色で構成され、代表色は primary (#cc785c), primary-active (#a9583e), primary-disabled (#e6dfd8), ink (#141413), body (#3d3d3a) です。メインブランドカラーは primary（#cc785c）です。</p></div>
+<div class="seo-qa"><h3>Q. What fonts does the Claude design system use?</h3><p data-lang-content data-en="Display type is set in Copernicus at 64px / weight 400, while body and UI text uses StyreneB at 12px / weight 500." data-ko="디스플레이 타입은 Copernicus 64px / 굵기 400, 본문과 UI 텍스트는 StyreneB 12px / 굵기 500를 사용합니다." data-ja="ディスプレイは Copernicus 64px / ウェイト 400、本文と UI は StyreneB 12px / ウェイト 500 を使います。">ディスプレイは Copernicus 64px / ウェイト 400、本文と UI は StyreneB 12px / ウェイト 500 を使います。</p></div>
+<div class="seo-qa"><h3>Q. What kind of website is Claude?</h3><p data-lang-content data-en="Claude is a AI &amp; LLM Platforms brand. Its design system documents 25 colors, 14 type styles and a 7-step border-radius scale." data-ko="Claude는 AI·LLM 플랫폼 브랜드입니다. 이 페이지에는 25개 컬러, 14개 타이포 스타일, 7개 보더 반경 스케일이 정리되어 있습니다." data-ja="ClaudeはAI・LLMプラットフォームブランドです。このページには 25 色、14 種のタイポグラフィ、7 段階のボーダー半径がまとめられています。">ClaudeはAI・LLMプラットフォームブランドです。このページには 25 色、14 種のタイポグラフィ、7 段階のボーダー半径がまとめられています。</p></div>
+<div class="seo-qa"><h3>Q. What border radius values does Claude use?</h3><p data-lang-content data-en="The radius scale runs from xs (4px) to pill (9999px): xs (4px), sm (6px), md (8px), lg (12px), xl (16px), pill (9999px)." data-ko="반경 스케일은 xs (4px)에서 pill (9999px)까지 xs (4px), sm (6px), md (8px), lg (12px), xl (16px), pill (9999px) 순서로 구성됩니다." data-ja="半径スケールは xs (4px) から pill (9999px) まで xs (4px), sm (6px), md (8px), lg (12px), xl (16px), pill (9999px) の順で使われます。">半径スケールは xs (4px) から pill (9999px) まで xs (4px), sm (6px), md (8px), lg (12px), xl (16px), pill (9999px) の順で使われます。</p></div>
+<div class="seo-qa"><h3>Q. Where can I see the Claude design system?</h3><p data-lang-content data-en="This page shows Claude&#x27;s color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese." data-ko="이 페이지에서 Claude의 컬러 팔레트, 타이포그래피, 컴포넌트, 보더 반경, 디자인 철학을 영어·한국어·일본어로 확인할 수 있습니다." data-ja="このページで Claude のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。">このページで Claude のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。</p></div>
+</section>
+<section class="section seo-related" id="related"><h2 data-lang-content data-en="Related Design Systems" data-ko="관련 디자인 시스템" data-ja="関連デザインシステム">関連デザインシステム</h2><div class="seo-related-grid"><a class="seo-related-card" href="/ja/companies/cohere" title="Cohere Design System"><span class="seo-related-dots"><i style="background:#17171c"></i><i style="background:#000000"></i><i style="background:#212121"></i></span><span>Cohere</span></a><a class="seo-related-card" href="/ja/companies/elevenlabs" title="ElevenLabs Design System"><span class="seo-related-dots"><i style="background:#292524"></i><i style="background:#0c0a09"></i><i style="background:#0c0a09"></i></span><span>ElevenLabs</span></a><a class="seo-related-card" href="/ja/companies/lovable" title="Lovable Design System"><span class="seo-related-dots"><i style="background:#f7f4ed"></i><i style="background:#1c1c1c"></i><i style="background:#fcfbf8"></i></span><span>Lovable</span></a><a class="seo-related-card" href="/ja/companies/minimax" title="Minimax Design System"><span class="seo-related-dots"><i style="background:#0a0a0a"></i><i style="background:#ffffff"></i><i style="background:#181e25"></i></span><span>Minimax</span></a><a class="seo-related-card" href="/ja/companies/mistral.ai" title="Mistral AI Design System"><span class="seo-related-dots"><i style="background:#fa520f"></i><i style="background:#cc3a05"></i><i style="background:#ffffff"></i></span><span>Mistral AI</span></a><a class="seo-related-card" href="/ja/companies/ollama" title="Ollama Design System"><span class="seo-related-dots"><i style="background:#000000"></i><i style="background:#ffffff"></i><i style="background:#000000"></i></span><span>Ollama</span></a></div></section>
+</main>
+<footer>
+  <span data-lang="footer">awesome-design-md ベース — 76のデザインシステム</span> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/research/">Research</a> &middot; <a href="https://github.com/flffkaos-pixel/everyone-s-design">GitHub</a>
+</footer>
+
+<script>
+
+const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
+const D10N = {"en": {"hero_title": "Welcome to Claude", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Claude에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Claudeへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
+function setLang(lang){
+  try { localStorage.setItem("lang", lang); } catch(e) {}
+
+  document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-lang]").forEach(el => {
+    const key = el.dataset.lang;
+    if (L10N[key] && L10N[key][lang]) el.textContent = L10N[key][lang].replace(/\{count\}/g, "76");
+  });
+  document.querySelectorAll("[data-lang-content]").forEach(el => {
+    const val = el.getAttribute("data-" + lang);
+    if (val) el.textContent = val;
+  });
+  document.querySelectorAll("[data-lang-hero-title]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_title || el.dataset.langHeroTitle;
+  });
+  document.querySelectorAll("[data-lang-hero-desc]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_desc || el.dataset.langHeroDesc;
+  });
+  document.querySelectorAll("[data-lang-body]").forEach(container => {
+    ["en","ko","ja"].forEach(l => {
+      container.querySelectorAll("[data-lang-body-" + l + "]").forEach(el => {
+        el.style.display = l === lang ? "block" : "none";
+      });
+    });
+  });
+}
+document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+  btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
+});
+const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
+setLang(__savedLang);
+const savedTheme = localStorage.getItem("theme") || "dark";
+if (savedTheme === "light") document.body.classList.add("light");
+const themeBtn = document.getElementById("themeToggle");
+if (themeBtn) {
+  themeBtn.textContent = savedTheme === "light" ? "☀️" : "🌙";
+  themeBtn.addEventListener("click", () => {
+    const isLight = document.body.classList.toggle("light");
+    localStorage.setItem("theme", isLight ? "light" : "dark");
+    themeBtn.textContent = isLight ? "☀️" : "🌙";
+  });
+}
+</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What are Claude's brand colors?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Claude palette uses 25 colors, led by primary (#cc785c), primary-active (#a9583e), primary-disabled (#e6dfd8), ink (#141413), body (#3d3d3a). The primary brand color is primary (#cc785c)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What fonts does the Claude design system use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Display type is set in Copernicus at 64px / weight 400, while body and UI text uses StyreneB at 12px / weight 500."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What kind of website is Claude?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Claude is a AI & LLM Platforms brand. Its design system documents 25 colors, 14 type styles and a 7-step border-radius scale."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What border radius values does Claude use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The radius scale runs from xs (4px) to pill (9999px): xs (4px), sm (6px), md (8px), lg (12px), xl (16px), pill (9999px)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I see the Claude design system?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This page shows Claude's color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese."
+   }
+  }
+ ]
+}</script>
+
+<section class="tk-cta" style="max-width:900px;margin:40px auto 72px;padding:0 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <div style="border:1px solid #232733;border-radius:14px;padding:24px 26px;background:#111318">
+    <h2 style="font-size:19px;font-weight:700;margin:0 0 8px;letter-spacing:-.3px">Claude デザイントークン</h2>
+    <p style="font-size:14px;color:#a9b0be;line-height:1.7;margin:0 0 16px">Claude のカラーパレットとタイポグラフィスケールを、機械が読めるトークンとして書き出しました。CSS カスタムプロパティとしてそのまま組み込むか、トークンパイプラインへ JSON を渡してください。</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <a href="/tokens/claude.css" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;background:#0071e3;color:#fff;text-decoration:none">CSS をダウンロード</a>
+      <a href="/tokens/claude.json" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">JSON をダウンロード</a>
+      <a href="/ja/tokens/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">76 ブランドすべて</a>
+      <a href="/ja/pro/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">Pro パック: Figma, Tailwind, React</a>
+    </div>
+    <p style="font-size:12px;color:#6f7683;margin:16px 0 0">このトークンで構築する: <a href="https://www.figma.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Figma</a> &middot; <a href="https://tailwindcss.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Tailwind CSS</a> &middot; <a href="https://fontshare.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Fontshare</a></p>
+  </div>
+</section>
+</body>
+</html>

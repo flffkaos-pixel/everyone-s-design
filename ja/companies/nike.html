@@ -1,0 +1,716 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nike デザインシステム - カラーパレット、フォント、コンポーネント | Everyone's Design</title>
+<meta name="description" content="Nike のウェブサイトデザインシステムを分析しました。HEX カラー 23 個、タイポグラフィスタイル 13 個、コンポーネント 24 個、角丸半径の値を確認して CSS 変数としてそのまま取り込めます。">
+<meta name="keywords" content="Nike, design system, UI design, design tokens, color palette, typography, brand design">
+<meta name="author" content="Everyone's Design">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a10b2e74042cf8d007b">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://www.google-analytics.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://ep1.adtrafficquality.google">
+<link rel="preconnect" href="https://ep2.adtrafficquality.google">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HR5F82LKBW');
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://everyonesdesign.pages.dev/ja/companies/nike">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/companies/nike">
+<link rel="alternate" hreflang="ko" href="https://everyonesdesign.pages.dev/ko/companies/nike">
+<link rel="alternate" hreflang="ja" href="https://everyonesdesign.pages.dev/ja/companies/nike">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/companies/nike">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nike Design System &mdash; Everyone's Design">
+<meta property="og:description" content="A photography-first commerce system built on extreme typographic contrast — towering uppercase Futura display lockups burned into editorial campaign imagery, sitting above a dense, neutral, near-monoc">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/companies/nike">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta name="twitter:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:site_name" content="Everyone's Design">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nike Design System &mdash; Everyone's Design">
+<meta name="twitter:description" content="A photography-first commerce system built on extreme typographic contrast — towering uppercase Futura display lockups burned into editorial campaign imagery, sitting above a dense, neutral, near-monoc">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Nike Design System",
+ "keywords": "Nike design system, Nike colors, Nike typography, Nike brand",
+ "datePublished": "2026-05-19",
+ "dateModified": "2026-10-02",
+ "articleSection": "E-commerce & Retail",
+ "author": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/"
+ },
+ "description": "A photography-first commerce system built on extreme typographic contrast — towering uppercase Futura display lockups burned into editorial campaign imagery",
+ "url": "https://everyonesdesign.pages.dev/companies/nike",
+ "image": "https://everyonesdesign.pages.dev/og-image.png",
+ "inLanguage": "en",
+ "about": {
+  "@type": "Thing",
+  "name": "Nike Design System"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://everyonesdesign.pages.dev/icon.png"
+  },
+  "sameAs": [
+   "https://github.com/flffkaos-pixel"
+  ]
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://everyonesdesign.pages.dev/companies/nike"
+ }
+}</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{"@type":"ListItem","position":1,"name":"Everyone's Design","item":"https://everyonesdesign.pages.dev/"},
+{"@type":"ListItem","position":2,"name":"Nike","item":"https://everyonesdesign.pages.dev/companies/nike"}
+]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "speakable": {"@type": "SpeakableSpecification", "xpath": ["/html/body//header//h1", "/html/body//header//p[@class='desc-text']", "/html/body//section[1]//h2"]}, "name": "Nike Design System", "inLanguage": ["en", "ko", "ja"]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#86868b;--lang-bar-bg:rgba(10,10,10,0.95);--lang-bar-border:#222;--btn-border:#333;--btn-color:#9d9d9d;--btn-active-bg:#ffffff;--btn-active-color:#000000;--footer-border:#222;--h2-border:#222;--body-section-bg:#141414}
+body.light{--bg:#ffffff;--text:#1d1d1f;--card:#f5f5f7;--card-border:#e5e5e5;--muted:#999;--soft:#6e6e73;--lang-bar-bg:rgba(255,255,255,0.95);--lang-bar-border:#e5e5e5;--btn-border:#d2d2d7;--btn-color:#86868b;--btn-active-bg:#0071e3;--btn-active-color:#ffffff;--footer-border:#e5e5e5;--h2-border:#e5e5e5;--body-section-bg:#f5f5f7}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s}
+.lang-bar{position:sticky;top:0;z-index:100;background:var(--lang-bar-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--lang-bar-border);padding:0 24px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.lang-bar .lang-left a{color:var(--soft);text-decoration:none;font-size:13px;transition:color .15s}
+.lang-bar .lang-left a:hover{color:var(--text)}
+.lang-bar .lang-right{display:flex;align-items:center;gap:8px}
+.lang-selector{display:flex;gap:4px}
+.lang-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.lang-btn.active{background:var(--btn-active-bg);color:var(--btn-active-color);border-color:var(--btn-active-bg)}
+.lang-btn:hover:not(.active){color:var(--text);border-color:var(--soft)}
+.theme-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.theme-btn:hover{color:var(--text);border-color:var(--soft)}
+.breadcrumb{max-width:1200px;margin:0 auto;padding:16px 24px 0;font-size:12px;color:var(--muted)}
+.breadcrumb a{color:var(--soft);text-decoration:none}
+.breadcrumb a:hover{color:var(--text)}
+.hero{max-width:1200px;margin:0 auto;padding:32px 24px 20px}
+.hero h1{font-size:28px;font-weight:700;letter-spacing:-0.5px}
+.hero .desc-text{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.6;max-width:800px}
+.section{max-width:1200px;margin:0 auto;padding:0 24px 32px}
+.section h2{font-size:16px;font-weight:600;margin-bottom:12px;padding-bottom:5px;border-bottom:1px solid var(--h2-border)}
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}
+.swatch-card{border-radius:8px;padding:14px;min-height:64px;display:flex;align-items:flex-end;cursor:default}
+.swatch-card:hover{transform:scale(1.03);transition:transform .15s}
+.swatch-label{display:flex;flex-direction:column;gap:1px;font-size:12px}
+.swatch-label strong{font-size:12px;font-weight:600}
+.types-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.type-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.type-sample{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:8px;color:var(--text)}
+.type-meta{font-size:12px;color:var(--muted)}
+.type-meta strong{display:block;font-size:12px;color:var(--soft)}
+.comps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.comp-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.comp-preview{text-align:center;margin-bottom:8px;font-size:12px;font-weight:500}
+.comp-meta{font-size:12px;color:var(--muted)}
+.comp-meta strong{display:block;font-size:12px;color:var(--soft)}
+.radius-grid{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.radius-item{display:flex;flex-direction:column;align-items:center;gap:4px}
+.radius-sample{flex-shrink:0;border:2px solid var(--card-border)}
+.radius-label{font-size:12px;color:var(--muted)}
+.body-section{background:var(--body-section-bg);border-radius:12px;padding:24px;max-height:400px;overflow-y:auto;border:1px solid var(--card-border)}
+.body-section::-webkit-scrollbar{width:6px}
+.body-section::-webkit-scrollbar-thumb{background:var(--card-border);border-radius:3px}
+.body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
+.body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
+.body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section ul{margin:4px 0;padding-left:16px}
+.body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
+.body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
+.body-section strong{color:var(--text)}
+.empty-state{color:var(--muted);font-size:13px;padding:6px 0}
+.preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+footer a:hover{color:var(--text)}
+
+.body-section a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
+</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<style>
+.seo-faq,.seo-related{--sf-bg:rgba(127,127,127,.07);--sf-bd:rgba(127,127,127,.28)}
+.seo-qa{margin:0 0 12px;padding:14px 16px;background:var(--sf-bg);border:1px solid var(--sf-bd);border-radius:12px}
+.seo-qa h3{font-size:15px;margin:0 0 6px;font-weight:600}
+.seo-qa p{margin:0;font-size:14.5px;line-height:1.65;opacity:.85}
+.seo-related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+.seo-related-card{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--sf-bd);border-radius:12px;background:var(--sf-bg);color:inherit;text-decoration:none;font-size:14px;font-weight:600;transition:border-color .15s,transform .15s}
+.seo-related-card:hover{border-color:#5865f2;transform:translateY(-2px)}
+.seo-related-dots{display:flex;gap:3px;flex:0 0 auto}
+.seo-related-dots i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(127,127,127,.35)}
+</style>
+<style>.lang-btn{text-decoration:none;display:inline-block;line-height:1.5}</style>
+</head>
+<body>
+
+<nav class="lang-bar" aria-label="Language selector">
+  <div class="lang-left"><a href="/ja/" data-lang="back">← すべてのデザインに戻る</a></div>
+  <div class="lang-right">
+    <div class="lang-selector">
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/nike" hreflang="ko">한국어</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/nike" hreflang="en">English</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/nike" hreflang="ja">日本語</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/ja/">Everyone's Design</a> <span>/</span> <span>Nike</span>
+</nav>
+<main>
+<header class="hero">
+  <h1>Nike</h1>
+  <div class="desc-wrap">
+    <p class="desc-text" data-lang-content data-en="A photography-first commerce system built on extreme typographic contrast — towering uppercase Futura display lockups burned into editorial campaign imagery, sitting above a dense, neutral, near-monochrome retail chrome of pill-shaped black CTAs, gray search and tag pills, and tight 8px-grid product cards. The brand&#x27;s voice is athletic, kinetic, and absolute: pure black, pure white, a single soft " data-ko="극단적인 인쇄상의 대비를 바탕으로 구축된 사진 우선 상거래 시스템입니다. 우뚝 솟은 대문자 Futura 디스플레이 잠금이 편집 캠페인 이미지로 바뀌고, 알약 모양의 검은색 CTA, 회색 검색 및 태그 알약, 빽빽한 ​​8px 그리드 제품 카드로 구성된 촘촘하고 중립적이며 거의 단색에 가까운 소매 크롬 위에 자리잡고 있습니다. 브랜드의 목소리는 운동적이고 역동적이며 절대적입니다. 순수한 검정색, 순수한 흰색, 단일의 부드러운 표면 회색 및 의도적으로 작은 의미 강조 세트(세일 빨간색, 성공 녹색, 제한적인 카테고리 색조) — 모든 색채의 순간은 편집 사진이나 가격 신호를 위해 예약되어 있으며 결코 장식적인 크롬이 아닙니다." data-ja="極端なタイポグラフィーのコントラストに基づいて構築された写真ファーストのコマース システム。そびえ立つ大文字の Futura ディスプレイ ロックアップが編集キャンペーン画像に焼き付けられ、丸薬の形をした黒い CTA、灰色の検索およびタグの丸薬、タイトな 8 ピクセル グリッドの製品カードで構成される高密度でニュートラルなほぼモノクロの小売用クロムの上に置かれています。ブランドの声は、運動的、運動的、そして絶対的なものです。純粋な黒、純粋な白、単一の柔らかい表面のグレー、および意図的に小さな一連の意味論的なアクセント (セールの赤、成功の緑、抑制されたカテゴリーの色合い) です。すべての色彩の瞬間は、編集用の写真や価格設定のシグナルのために確保されており、決して装飾的なクロムではありません。">極端なタイポグラフィーのコントラストに基づいて構築された写真ファーストのコマース システム。そびえ立つ大文字の Futura ディスプレイ ロックアップが編集キャンペーン画像に焼き付けられ、丸薬の形をした黒い CTA、灰色の検索およびタグの丸薬、タイトな 8 ピクセル グリッドの製品カードで構成される高密度でニュートラルなほぼモノクロの小売用クロムの上に置かれています。ブランドの声は、運動的、運動的、そして絶対的なものです。純粋な黒、純粋な白、単一の柔らかい表面のグレー、および意図的に小さな一連の意味論的なアクセント (セールの赤、成功の緑、抑制されたカテゴリーの色合い) です。すべての色彩の瞬間は、編集用の写真や価格設定のシグナルのために確保されており、決して装飾的なクロムではありません。</p>
+  </div>
+</header>
+
+<section class="section">
+  <h2 data-lang="homepage_example">ホームページ事例</h2>
+  <a href="https://nike.com" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:14px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s" onmouseover="this.style.transform='scale(1.01)';this.style.boxShadow='0 4px 24px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='none'"><div class="preview-wrap">
+    
+<div class="preview-store" style="background:#ffffff;color:#111111">
+  <div class="pu-bar" style="background:#f5f5f5;color:#3f3f3f;padding:6px 20px;font-size:12px;text-align:right">
+    <span>Free Shipping · 30-Day Returns</span>
+  </div>
+  <div class="pu-header" style="display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #cacacb">
+    <strong style="font-size:17px;color:#111111">Nike</strong>
+    <div style="display:flex;gap:16px;font-size:12px;color:#3f3f3f">
+      <span data-lang="sign_up">無料登録</span>
+      <span>Cart (0)</span>
+    </div>
+  </div>
+  <div style="background:#f5f5f5;padding:32px 20px;text-align:center">
+    <h3 style="font-size:24px;font-weight:700;color:#111111;margin-bottom:4px" data-lang="hero_title">Welcome to Nike</h3>
+    <p style="font-size:13px;color:#3f3f3f;margin-bottom:16px" data-lang="hero_desc">A modern, elegant design system built for the digital age.</p>
+    <span style="display:inline-block;background:#d30005;color:#ffffff;padding:10px 28px;border-radius:9999px;font-size:13px;font-weight:600" data-lang="shop_now">Shop Now</span>
+  </div>
+  <div style="padding:16px 20px">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px">
+      <div style="background:#f5f5f5;border-radius:8px;padding:20px 8px;text-align:center"><div style="width:32px;height:32px;border-radius:50%;background:#111111;margin:0 auto 6px"></div><div style="font-size:12px;color:#3f3f3f">$91</div></div><div style="background:#f5f5f5;border-radius:8px;padding:20px 8px;text-align:center"><div style="width:32px;height:32px;border-radius:50%;background:#ffffff;margin:0 auto 6px"></div><div style="font-size:12px;color:#3f3f3f">$29</div></div><div style="background:#f5f5f5;border-radius:8px;padding:20px 8px;text-align:center"><div style="width:32px;height:32px;border-radius:50%;background:#ffffff;margin:0 auto 6px"></div><div style="font-size:12px;color:#3f3f3f">$71</div></div><div style="background:#f5f5f5;border-radius:8px;padding:20px 8px;text-align:center"><div style="width:32px;height:32px;border-radius:50%;background:#f5f5f5;margin:0 auto 6px"></div><div style="font-size:12px;color:#3f3f3f">$185</div></div>
+    </div>
+  </div>
+  <div style="border-top:1px solid #cacacb;padding:12px 20px;text-align:center;font-size:12px;color:#3f3f3f">&copy; 2026 Nike</div>
+</div>
+  </div>
+</a></section>
+
+<section class="section">
+  <h2 data-lang="color_palette">カラーパレット</h2>
+  <div class="palette-grid"><div class="swatch-card" style="background:#111111"><div class="swatch-label" style="color:#ffffff"><strong>primary</strong><span>#111111</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>on-primary</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>canvas</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#f5f5f5"><div class="swatch-label" style="color:#000000"><strong>soft-cloud</strong><span>#f5f5f5</span></div></div><div class="swatch-card" style="background:#111111"><div class="swatch-label" style="color:#ffffff"><strong>ink</strong><span>#111111</span></div></div><div class="swatch-card" style="background:#39393b"><div class="swatch-label" style="color:#ffffff"><strong>charcoal</strong><span>#39393b</span></div></div><div class="swatch-card" style="background:#4b4b4d"><div class="swatch-label" style="color:#ffffff"><strong>ash</strong><span>#4b4b4d</span></div></div><div class="swatch-card" style="background:#707072"><div class="swatch-label" style="color:#ffffff"><strong>mute</strong><span>#707072</span></div></div><div class="swatch-card" style="background:#9e9ea0"><div class="swatch-label" style="color:#000000"><strong>stone</strong><span>#9e9ea0</span></div></div><div class="swatch-card" style="background:#cacacb"><div class="swatch-label" style="color:#000000"><strong>hairline</strong><span>#cacacb</span></div></div><div class="swatch-card" style="background:#e5e5e5"><div class="swatch-label" style="color:#000000"><strong>hairline-soft</strong><span>#e5e5e5</span></div></div><div class="swatch-card" style="background:#d30005"><div class="swatch-label" style="color:#ffffff"><strong>sale</strong><span>#d30005</span></div></div><div class="swatch-card" style="background:#780700"><div class="swatch-label" style="color:#ffffff"><strong>sale-deep</strong><span>#780700</span></div></div><div class="swatch-card" style="background:#007d48"><div class="swatch-label" style="color:#ffffff"><strong>success</strong><span>#007d48</span></div></div><div class="swatch-card" style="background:#1eaa52"><div class="swatch-label" style="color:#000000"><strong>success-bright</strong><span>#1eaa52</span></div></div><div class="swatch-card" style="background:#1151ff"><div class="swatch-label" style="color:#ffffff"><strong>info</strong><span>#1151ff</span></div></div><div class="swatch-card" style="background:#0034e3"><div class="swatch-label" style="color:#ffffff"><strong>info-deep</strong><span>#0034e3</span></div></div><div class="swatch-card" style="background:#ed1aa0"><div class="swatch-label" style="color:#000000"><strong>accent-pink</strong><span>#ed1aa0</span></div></div><div class="swatch-card" style="background:#ffb0dd"><div class="swatch-label" style="color:#000000"><strong>accent-pink-soft</strong><span>#ffb0dd</span></div></div><div class="swatch-card" style="background:#beaffd"><div class="swatch-label" style="color:#000000"><strong>accent-purple-soft</strong><span>#beaffd</span></div></div><div class="swatch-card" style="background:#d6d1ff"><div class="swatch-label" style="color:#000000"><strong>accent-purple-pale</strong><span>#d6d1ff</span></div></div><div class="swatch-card" style="background:#0a7281"><div class="swatch-label" style="color:#ffffff"><strong>accent-teal</strong><span>#0a7281</span></div></div><div class="swatch-card" style="background:#4c012d"><div class="swatch-label" style="color:#ffffff"><strong>accent-pink-deep</strong><span>#4c012d</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="typography">タイポグラフィ</h2>
+  <div class="types-grid"><div class="type-card"><div class="type-sample" style="font-family:Nike Futura ND;font-size:96px;font-weight:500;line-height:0.9;letter-spacing:0">Nike</div><div class="type-meta"><strong>display-campaign</strong><span>96px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Display Medium;font-size:32px;font-weight:500;line-height:1.2;letter-spacing:0">Nike</div><div class="type-meta"><strong>heading-xl</strong><span>32px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Display Medium;font-size:24px;font-weight:500;line-height:1.2;letter-spacing:0">Nike</div><div class="type-meta"><strong>heading-lg</strong><span>24px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Display Medium;font-size:16px;font-weight:500;line-height:1.75;letter-spacing:0">Nike</div><div class="type-meta"><strong>heading-md</strong><span>16px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Text;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0">Nike</div><div class="type-meta"><strong>body-md</strong><span>16px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Text Medium;font-size:16px;font-weight:500;line-height:1.5;letter-spacing:0">Nike</div><div class="type-meta"><strong>body-strong</strong><span>16px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Display Medium;font-size:24px;font-weight:500;line-height:1.2;letter-spacing:0">Nike</div><div class="type-meta"><strong>button-lg</strong><span>24px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Text Medium;font-size:16px;font-weight:500;line-height:1.5;letter-spacing:0">Nike</div><div class="type-meta"><strong>button-md</strong><span>16px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Text Medium;font-size:14px;font-weight:500;line-height:1.5;letter-spacing:0">Nike</div><div class="type-meta"><strong>button-sm</strong><span>14px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Text;font-size:16px;font-weight:500;line-height:1.75;letter-spacing:0">Nike</div><div class="type-meta"><strong>link-md</strong><span>16px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Text Medium;font-size:14px;font-weight:500;line-height:1.5;letter-spacing:0">Nike</div><div class="type-meta"><strong>caption-md</strong><span>14px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Now Text Medium;font-size:12px;font-weight:500;line-height:1.5;letter-spacing:0">Nike</div><div class="type-meta"><strong>caption-sm</strong><span>12px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:Helvetica Neue;font-size:12px;font-weight:500;line-height:1.75;letter-spacing:0">Nike</div><div class="type-meta"><strong>utility-xs</strong><span>9px &middot; weight 500</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="components">コンポーネント</h2>
+  <div class="comps-grid"><div class="comp-card"><div class="comp-preview" style="background:#111111;color:#ffffff;border-radius:9999px;padding:16px 32px">button-primary</div><div class="comp-meta"><strong>button-primary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#111111;color:#ffffff;border-radius:9999px;padding:12px 20px">button-primary-active</div><div class="comp-meta"><strong>button-primary-active</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f5f5f5;color:#000000;border-radius:9999px;padding:16px 32px">button-secondary</div><div class="comp-meta"><strong>button-secondary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:12px 24px">button-outline-on-image</div><div class="comp-meta"><strong>button-outline-on-image</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f5f5f5;color:#000000;border-radius:9999px;padding:12px 20px">button-icon-circular</div><div class="comp-meta"><strong>button-icon-circular</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f5f5f5;color:#000000;border-radius:24px;padding:8px 16px">search-pill</div><div class="comp-meta"><strong>search-pill</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:24px;padding:12px 20px">search-pill-focused</div><div class="comp-meta"><strong>search-pill-focused</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:8px 16px">filter-chip</div><div class="comp-meta"><strong>filter-chip</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#111111;color:#ffffff;border-radius:9999px;padding:12px 20px">filter-chip-active</div><div class="comp-meta"><strong>filter-chip-active</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:4px 12px">badge-promo</div><div class="comp-meta"><strong>badge-promo</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#eee;color:#000000;border-radius:8px;padding:12px 20px">badge-sale-text</div><div class="comp-meta"><strong>badge-sale-text</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:0px;padding:0px">product-card</div><div class="comp-meta"><strong>product-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f5f5f5;color:#000000;border-radius:0px;padding:12px 20px">product-card-image</div><div class="comp-meta"><strong>product-card-image</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#111111;color:#ffffff;border-radius:9999px;padding:12px 20px">swatch-dot</div><div class="comp-meta"><strong>swatch-dot</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#111111;color:#ffffff;border-radius:9999px;padding:12px 20px">swatch-dot-active</div><div class="comp-meta"><strong>swatch-dot-active</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#111111;color:#ffffff;border-radius:0px;padding:12px 20px">campaign-tile</div><div class="comp-meta"><strong>campaign-tile</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:0px;padding:12px 20px">category-icon-card</div><div class="comp-meta"><strong>category-icon-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#111111;color:#ffffff;border-radius:0px;padding:12px 20px">member-benefit-card</div><div class="comp-meta"><strong>member-benefit-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:0px;padding:24px 0px">faq-row</div><div class="comp-meta"><strong>faq-row</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:0px;padding:24px 0px">pdp-disclosure-row</div><div class="comp-meta"><strong>pdp-disclosure-row</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f5f5f5;color:#000000;border-radius:0px;padding:12px 20px">utility-bar</div><div class="comp-meta"><strong>utility-bar</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:0px;padding:12px 20px">primary-nav</div><div class="comp-meta"><strong>primary-nav</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:0px;padding:12px 20px">filter-sidebar</div><div class="comp-meta"><strong>filter-sidebar</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:0px;padding:12px 20px">footer</div><div class="comp-meta"><strong>footer</strong></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="border_radius">ボーダー半径</h2>
+  <div class="radius-grid"><div class="radius-item"><div class="radius-sample" style="border-radius:0px;width:48px;height:48px;background:#111111"></div><span class="radius-label">none (0px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:18px;width:48px;height:48px;background:#111111"></div><span class="radius-label">sm (18px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:24px;width:48px;height:48px;background:#111111"></div><span class="radius-label">md (24px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:30px;width:48px;height:48px;background:#111111"></div><span class="radius-label">lg (30px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:9999px;width:48px;height:48px;background:#111111"></div><span class="radius-label">full (9999px)</span></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_philosophy">デザイン哲学</h2>
+  <div class="body-section" data-lang-body>
+    
+    
+    <div data-lang-body-ja><h3 class="md-h3">概要</h3>
+<p>Nike のコマース システムは、ほぼ暴力的に単純な 1 つのアイデアに基づいて構築されています。写真は語るが、クロムは語りません。どのページもアスレチックな社説のように読めます。そびえ立つ大文字の Futura ディスプレイ ロックアップ (``) がフルブリードのキャンペーン画像に焼き付けられ、その他すべて (ナビゲーション、フィルター、ボタン、カード、フッター) が__CODEBCK_813___ と `` ではニュートラルなタイポグラフィーと錠剤のジオメトリに縮小されています。装飾的なグラデーションも、ノスタルジックなソフトシャドウも、「トーン」に使用されるアクセントカラーもありません。このシステムは、製品写真と、実際に信号を送る必要があるほんの一握りの瞬間（販売価格__CODEBCK_815___、成功__CODEBCK_816___、スウォッチドット）のためにすべての色彩エネルギーを節約します。</p>
+<p>_その結果、キャンペーン ヒーロー、製品グリッド、スポーツ タイル、フッターが、典型的な SaaS ランディング ページのようにアニメーション化されるのではなく、印刷されたカタログのように積み重ねられた物理的なレイアウトになります。密度は高いですが、混雑することはありません。これは、システムが 3 つの容赦ないデバイスに依存しているためです。__CODEBCK_817___ 上の正方形または正方形に近い 1:1 製品画像、すべての実行可能な表面を固定する錠剤型の黒い CTA (``)、PLP、PDP、およびエディトリアル全体でカードとフィルターを数学的に整列させる狭い 8 ピクセルベースの間隔スケールです。ページ。</p>
+<p>__CODEBCK_819___、トレイルランニング リスト、Zegama PDP、__CODEBCK_820___、およびジョーダン ゴルフをまたいで、同じクロムが同じ比率で表示されます。写真とコピーのみが異なります。それがこのシステムの特徴です。画像内では最大限の編集表現が行われ、その他の箇所では最大限の機械的拘束が行われます。</p>
+<p>_**主な特徴:**</p>
+<ul>
+<li>__CODEBCK_821___ (ナイキ フューチュラ ND、96 ピクセル、行の高さ 0.9、大文字) をフルブリード写真に直接焼き付けた編集キャンペーンのヒーロー</li>
+<li>純粋な黒/白/単一グレーの UI パレット: ``、__CODEBCK_823___、__CODEBCK_824___ はクロム表面積の約 95% を占めます</li>
+<li>どこでもピル ジオメトリ: すべての CTA、検索フィールド、フィルター チップ、バッジで `` (30 ピクセル) または `` (24 ピクセル) が使用されます。システムには角の鋭いボタンはありません</li>
+<li>商品カードは半径ゼロ、影ゼロで、__CODEBCK_827___ 見本の背景に直接配置されます — 写真はカード</li>
+<li>ツートンカラーの CTA 階層: `` (明るいものの上では黒) と `` (明るいものの上では``) — 同じ表面上で同時に両方を使用することはありません</li>
+<li>8px のスペース システムと `` (48 ピクセル) のセクション リズムにより、PLP、PDP、編集ページ全体で一貫した垂直方向の呼吸が生成されます</li>
+<li>販売シグナルは、小売用クロムでニュートラル以外の色が表示される唯一の場所です: `` 価格 + 取り消し線の元の価格、バッジの背景なし</li>
+</ul>
+<h3 class="md-h3">色</h3>
+<p>> **ソース ページ:** `/men` (プライマリ)、__CODEBCK_834___、__CODEBCK_835___、__CODEBCK_836___、__CODEBCK_837___。クロム パレットは 5 つすべてで同じです。写真のみが異なります。</p>
+<h4 class="md-h4">ブランドとアクセント_</h4>
+<ul>
+<li>**ナイキ ブラック** (`` — ``): ブランドの唯一の「色」。これは、プライマリ CTA、スウォッチ ドット、アクティブ フィルター チップ、キャンペーン オーバーレイ、見出しの色、本文テキストです。ナイキが何かを主張したいときは黒になります。</li>
+<li>**ピュア ホワイト** (``、__CODEBCK_841___ — ``): 黒と同等のパートナー。 すべてのページの背景、画像上の CTA、__CODEBCK_843___ 表面上の反転テキストを保持します。</li>
+</ul>
+<h4 class="md-h4">サーフェス</h4>
+<ul>
+<li>**ソフト クラウド** (`` — ``): システム全体で最も使用される非白色のサーフェス。製品カード画像の背景、検索ピル、セカンダリ CTA、ユーティリティ バー、スポーツ カテゴリの見本タイル。すべての商品写真の段階の「色」です。</li>
+<li>**ヘアライン** (`` — ``): フィルター行、フッター列、および PDP 開示行の間の 1 ピクセルの区切り線。</li>
+<li>**ヘアライン ソフト** (`` — ``): スティッキー バーとタブ ストリップの下に 1 ピクセルのシャドウを挿入します。システムが使用する唯一の「シャドウ」です。</li>
+</ul>
+<h4 class="md-h4">テキスト</h4>
+<ul>
+<li>**インク** (`` — ``): 明るい表面上の主要なテキスト — 見出し、製品名、価格、ナビゲーション</li>
+<li>**チャコール** (`` — ``): インクが重すぎる場合は、少し柔らかめのボディ。</li>
+<li>**アッシュ** (`` — ``): 暗い表面上の二次境界線と非常に強調度の低いユーティリティ テキストを無効にしました。</li>
+<li>**ミュート** (`` — ``): 製品カテゴリのサブタイトル (「メンズ トレイル ランニング シューズ」)、フッター リンク テキスト、二次メタデータ。</li>
+<li>**Stone** (`` — ``): 暗い表面と最も強調度の低いユーティリティ テキストの二次テキストを反転します。</li>
+</ul>
+<h4 class="md-h4">セマンティック</h4>
+<ul>
+<li>**セール** (`` — ``): 割引価格の色と「% オフ」のコピー — 小売クロム全体で唯一の赤です。</li>
+<li>**セールディープ** (`` — ``): セール価格ホバー/押下およびダークモードセールアンカー。</li>
+<li>**成功** (`` — ``): 確認メッセージ、在庫インジケーター、資格チェック。</li>
+<li>**明るい成功** (`` — ``): 暗い表面では逆の成功。</li>
+<li>**情報** (`` — ``): メンバー エクスペリエンス コールアウトの情報リンク/バッジのアクセント。</li>
+<li>**情報ディープ** (`` — ``): 情報アクセントの押された状態。</li>
+</ul>
+<h4 class="md-h4">カテゴリ アクセント (スポーツ / コレクション チップ)</h4>
+<p>これらは、ほとんど独占的に小さなチップの背景、スウォッチ ドット、またはエディトリアル タイル内のカテゴリのイラストとしてのみ表示されます。 これらはテキストや CTA の主要な色として使用されることはありません。</p>
+<ul>
+<li>**アクセント ピンク** (`` — ``): SKIMS / レディース コレクションの瞬間。</li>
+<li>**アクセント ピンク ソフト** (`` — ``): メンバー エクスペリエンス タイルのソフトな色合い。</li>
+<li>**アクセント パープル ソフト** (`` — ``): 編集用スウォッチ ドット、ソフト カテゴリ チップ。</li>
+<li>**アクセント パープル ペール** (`` — ``): 最も軽いソフト タイル塗りつぶし。</li>
+<li>**アクセント ティール** (`` — ``): ロックアップのトレイル/アウトドア/ACG 編集アクセント。</li>
+<li>**アクセント ピンク ディープ** (`` — ``): 最も深いエディトリアル オーバーレイの色合い。ヘリテージ/ジョーダン タイルのウォッシュとして使用されます。</li>
+</ul>
+<h3 class="md-h3">タイポグラフィ</h3>
+<h4 class="md-h4">フォント ファミリー</h4>
+<ul>
+<li>**ナイキ フューチュラ ND** (ディスプレイ キャンペーンのみ) — キャンペーンのヒーロー写真に焼き付けられたそびえ立つ大文字の見出しを独自の幾何学模様で表現しません。 Helvetica Now Text Medium → Helvetica → Arial に戻ります。</li>
+<li>**Helvetica Now Display Medium** (見出し 16 ～ 32px) — ディスプレイ サイズに合わせて調整された最新の Helvetica カット。すべてのセクション タイトル、PDP 製品名、ダイアログの見出しが含まれます。</li>
+<li>**Helvetica Now Text Medium** (UI 12 ～ 16 ピクセル) — ボタン、キャプション、見本ラベル、バッジ テキスト。システムの UI の主力製品。</li>
+<li>**Helvetica Now Text** (本文とリンク) — 長い形式の本文と下線付きのインライン リンク。</li>
+<li>**Neue Frutiger アラビア語** — `` およびキャプション サイズのアラビア語ロケールの RTL ペア。</li>
+<li>**Helvetica Neue 9px** — 法的細字ユーティリティ行のみ (``)。</li>
+</ul>
+<p>独自の Nike フォントを持たないシステムで置き換える場合: **Inter** (ボディ クロムにはディスプレイ 700、ボタンにはディスプレイ 500) と、キャンペーン見出し層の行高 96 ピクセル/0.9 の **Bebas Neue** または **Anton** を組み合わせます。 Futura ND の光学重量を近似するために、代替文字の文字間隔をわずかに (-0.5%) 狭めます。</p>
+<h4 class="md-h4">階層_</h4>
+<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
+<p>|---|---|---|---|---|---|</p>
+<p>| `` | 96ピクセル | 500 | 0.9 | 0 |ヒーローの写真に焼き付けられた社説キャンペーンの見出し (大文字) |</p>
+<p>| `` | 32ピクセル | 500 | 1.2 | 0 |セクションヘッダー - 「注目の靴」、「最新の衣類」、PDP 製品タイトルブロック |</p>
+<p>| `` | 24ピクセル | 500 | 1.2 | 0 |サブセクション / 会員特典カードのタイトル、大きな CTA ラベル、PDP 価格 |</p>
+<p>| `` | 16ピクセル | 500 | 1.75 | 0 |カード タイトル、FAQ 行ラベル、フィルター グループ ヘッダー |</p>
+<p>| `` | 16ピクセル | 400 | 1.5 | 0 |本文コピー、検索ピルのプレースホルダー、製品説明 |</p>
+<p>| `` | 16ピクセル | 500 | 1.5 | 0 |製品カード名、フィルター行ラベル、プライマリ ナビゲーション リンク |</p>
+<p>| `` | 24ピクセル | 500 | 1.2 | 0 |ヒーロー ブロック内の押し手紙キャンペーン CTA |</p>
+<p>| `` | 16ピクセル | 500 | 1.5 | 0 |システム全体の標準ピル CTA |</p>
+<p>| `` | 14ピクセル | 500 | 1.5 | 0 |コンパクト ピル CTA、バッジ ラベル、地域選択ボタン |</p>
+<p>| `` | 16ピクセル | 500 | 1.75 | 0 |下線付きのインライン リンク、「製品の詳細を表示」 |</p>
+<p>| `` | 14ピクセル | 500 | 1.5 | 0 |製品サブタイトル (「メンズ トレイル ランニング シューズ」)、フィルター数、フッター リンク |</p>
+<p>| `` | 12ピクセル | 500 | 1.5 | 0 |フィルター チップ ラベル、バッジ テキスト、色数 |</p>
+<p>| `` | 9ピクセル | 500 | 1.75 | 0 |法的著作権 / 細字の行は最下部 |</p>
+<h4 class="md-h4">原則</h4>
+<p>このシステムは、極端なタイポグラフィック コントラストで動作します。編集キャンペーンの瞬間のために予約された単一の 96 ピクセルの大文字ディスプレイ層と、その他すべてを保持する静かな 12 ～ 16 ピクセルの Helvetica Now Text/Medium 層です。中間点はほとんどありません。__CODEBCK_899___ (32 ピクセル) から `` (16 ピクセル) への直接のジャンプは意図的であり、すべてのページにわたって「上に看板、下にカタログ」効果を生み出します。文字間隔は 0 のままです (Futura ND と Helvetica Now は両方とも、スケールにぴったりと光学的にフィットするようにカットされています)。</p>
+<h4 class="md-h4">フォントの代替に関する注意</h4>
+<p>Nike のディスプレイ層に最も近いオープンソース パスは、96px / 0.9 / 大文字 / 500 の **Bebas Neue** (無料、幾何学的圧縮) です。UI テキストの場合、**Inter** が最も安全な代替品です。ウェイトは 400/500 に一致し、システムはボタンとキャプションのサイズでほぼ同じように読み取ります。</p>
+<h3 class="md-h3">レイアウト</h3>
+<h4 class="md-h4">間隔システム</h4>
+<ul>
+<li>**ベースユニット:** 8px</li>
+<li>**トークン (前付):** `` (2px) · `` (4px) · `` (8px) · `` (12px) · `` (18px) · `` (24 ピクセル) · `` (30 ピクセル) · `` (48 ピクセル +)</li>
+<li>**ユニバーサル リズム:** セット内のすべてのページでは、主要なコンテンツ ブロック間の垂直方向のギャップとして `` (48 ピクセル) が使用されます (キャンペーン ヒーロー → トレンド行 → 注目行 → スポーツ別ショップ → 最新衣料品 → フッター)。 PLP カード グリッドは `` (8px) ガターを使用します。 PDP 開示行は、__CODEBCK_911___ (24 ピクセル) の垂直パディングでスタックされます。</li>
+<li>**カードの内部パディング:** 製品カードは 0px の内部パディングを使用します — 画像はフルブリードです。メタデータ行は、名前、サブタイトル、価格の間に `` (8 ピクセル) の隙間を置いて真下に配置されます。</li>
+</ul>
+<h4 class="md-h4">グリッドとコンテナ</h4>
+<ul>
+<li>**最大幅:** 1920 ピクセルで最大 80 ピクセルまで拡大されるエッジ ガター付きのコンテンツ領域 ~1440 ピクセル (システムにより、非常に広いビューポートが伸びるのではなく呼吸できるようになります)。</li>
+<li>**列パターン:** PLP リストはデスクトップで 3 アップを使用し、1023 ピクセルで 2 アップ、599 ピクセルで 1 アップに折りたたまれます。メンズ ホーム `/men` には、2 つのキャンペーン ヒーロー行、3 つまたは 4 つの「Trending Now」行、水平スクロールの「Shop by Sport」レール、および 4 つの「latest in Clothing」サムネイル グリッドが混在しています。</li>
+<li>**フィルター サイドバー:** デスクトップの PLP 上の ~220 ピクセルの固定幅の左レール。狭い幅では `Hide Filters` トグル ボタンに折りたたまれます。</li>
+</ul>
+<h4 class="md-h4">ホワイトスペースの哲学</h4>
+<p>ホワイトスペースは分離のためのツールであり、呼吸のためのツールではありません。セクションは__CODEBCK_915___のリズムで垂直方向に互いに直接隣接しており、製品写真はグリッド内で端から端まで並べて配置されます。製品画像自体の周囲にパディングはありません。 「空気」はレイアウトの余白からではなく、写真の__CODEBCK_916___の背景から来ています。見出しの上には装飾的な空白はありません。これらはセクション区切り線のすぐ下に配置されます。</p>
+<h3 class="md-h3">標高と深さ</h3>
+<p>|レベル |治療 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>| 0 — フラット |影も境界線もありません |カード、ボタン、セクションのデフォルト — 主要な処理 |</p>
+<p>| 1 — ヘアライン ディバイダー | 1px ソリッド `` |フィルター行区切り文字、フッター列境界線、PDP 開示行区切り文字 |</p>
+<p>| 2 — 差し込みボトムライン | `box-shadow: inset 0 -1px 0 ` |スティッキー ユーティリティ/サブナビゲーション バーの下端、タブ ストリップの下線 |</p>
+<p>このシステムには、小売用クロムにドロップ シャドウの標高がまったくありません。カードがページ上で浮き上がりません。 唯一の奥行きのヒントは、粘着ストリップ上の 1 ピクセルの差し込みヘアラインと、フルブリード写真と `` 製品の背景の間のコントラストです。</p>
+<h4 class="md-h4">装飾の深さ</h4>
+<p>Nike のシステムの奥深さは CSS 効果ではなく、完全に写真によって決まります:</p>
+<ul>
+<li>**編集キャンペーン タイル**は、映画のような視点 (トレイルを走るランナー、中庭のモデル) によって奥行きを生み出し、Futura ディスプレイの見出しを白でオーバーレイするか、__CODEBCK_920___ を画像に直接重ねます。</li>
+<li>**製品カードの写真**は、背景の奥行きを除去するために平面__CODEBCK_921___で撮影されているため、ページ上にフォームがあるのは製品自体だけです。</li>
+ホーム ページの <li>**スポーツ カテゴリ タイル** は、左下に小さな `` 錠剤が固定されたフルブリードの映画のような写真で、雰囲気のある画像に対して鮮明な白い錠剤の瞬間を与えています。</li>
+</ul>
+<h3 class="md-h3">図形</h3>
+<h4 class="md-h4">境界線の半径スケール</h4>
+<p>|トークン |値 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>| `` | 0ピクセル |カード、キャンペーン タイル、製品画像、ナビゲーション、フッター — システム内のすべてのコンテナ |</p>
+<p>| `` | 18ピクセル |メンバー特典ロックアップのアバター/アイコン コンテナ |</p>
+<p>| `` | 24ピクセル |ピルの検索、検索の送信、入力のフィルター |</p>
+<p>| `` | 30ピクセル |すべての CTA ピル - プライマリ、セカンダリ、オンイメージ、フィルター チップ、地域セレクター、「通知する」 |</p>
+<p>| `` | 9999ピクセル |カラー見本のドットと円形のアイコン ボタン (戻る、共有、お気に入り、カルーセル パドル) |</p>
+<h4 class="md-h4">写真の幾何学</h4>
+<ul>
+<li>**商品カード:** 一貫した 1:1 の正方形またはほぼ正方形 (背の高い製品クロップでは約 4:5 のポートレート)、パッドなしでカード内にフルブリードがあり、__CODEBCK_928___ 背景に配置されます。</li>
+<li>**編集キャンペーンのヒーロー:** 〜16:9 以上の幅の映画のクロップ、コンテンツの最大幅全体にわたるフルブリード、左下または左上の 3 分の 1 に Futura ディスプレイの見出しが焼き付けられます。</li>
+<li>**スポーツ カテゴリ レール:** 左下に小さな CTA 錠剤が固定された 4:5 ポートレートのフルブリード サムネイル。</li>
+<li>**PDP メイン画像:** 左側に垂直のサムネイル レールが付いた正方形の主画像 (小さいサイズで約 5 ～ 7 個のサムネイルが積み重ねられている)。ページを離れることなく、迅速なカラー/角度の閲覧が可能です。</li>
+<li>**アバター/カテゴリ アイコン カード:** `` の ~80 ～ 96 ピクセルのイラスト付きアイコンを中央に配置し、その下に `` ラベルを付けます。</li>
+</ul>
+<h3 class="md-h3">コンポーネント</h3>
+<p>> **システム ポリシーごとにホバー状態は文書化されていません**。 各仕様はデフォルトとアクティブ/押下のみを対象としています。バリアントは、前付の個別の `components:` エントリとして存在します。</p>
+<h4 class="md-h4">ボタン</h4>
+<p>**`button-primary`** — ユニバーサル ナイキ CTA</p>
+<ul>
+<li>背景__CODEBCK_933___、テキスト__CODEBCK_934___、タイプ__CODEBCK_935___、パディング__CODEBCK_936___、高さ__CODEBCK_937___ (48ピクセル)、丸め__CODEBCK_938___ (30ピクセル丸薬)。</li>
+<li>システム内のすべての主要なアクションで使用されます:「サインアップ」、「通知してください」、「購入」、「トゥルキエ」地理確認、スポーツ タイル上の「ショップ」オーバーレイ、「続行」。</li>
+<li>押された状態は__CODEBCK_939___にあります — 背景は__CODEBCK_940___のままですが、表面は__CODEBCK_942___で__CODEBCK_941___に縮小します(5ページすべてにわたって抽出されたナイキの特徴的な「タップ折りたたみ」フィードバック)。</li>
+</ul>
+<p>**`button-secondary`** — 軽い表面上のソフトな代替品</p>
+<ul>
+<li>背景__CODEBCK_944___、テキスト__CODEBCK_945___、入力__CODEBCK_946___、パディング__CODEBCK_947___、丸め__CODEBCK_948___.</li>
+<li>_プライマリ CTA がすでに存在する場合に、より低い強調の代替として使用されます。例: 黒の「Türkiye」確認の隣に「United States」の地理的衰退が表示されます。ライト カードの「キャンセル」または「もっと見る」</li>
+</ul>
+<p>**`button-outline-on-image`** — 写真に CTA をオーバーレイ</p>
+<ul>
+<li>背景__CODEBCK_950___、テキスト__CODEBCK_951___、入力__CODEBCK_952___、パディング__CODEBCK_953___、丸め__CODEBCK_954___.</li>
+<li>すべてのフルブリードのスポーツ カテゴリとエディトリアル キャンペーン タイルの左下に固定されている鮮明な白い錠剤。</li>
+</ul>
+<p>_**`button-icon-circular`** — クロム アイコン コントロール</p>
+<ul>
+<li>背景__CODEBCK_956___または透明、アイコン__CODEBCK_957___、角丸__CODEBCK_958___、サイズ40ピクセル</li>
+<li>戻る矢印、カルーセル パドル (左/右)、ウィッシュリストのハート、共有、および「フィルターの非表示」切り替えに使用されます。</li>
+</ul>
+<p>**`filter-chip`** + **`filter-chip-active`**</p>
+<ul>
+<li>デフォルト: 背景__CODEBCK_961___、テキスト__CODEBCK_962___、1ピクセルのヘアライン__CODEBCK_963___、タイプ__CODEBCK_964___、丸め__CODEBCK_965___、パディング__CODEBCK_966___.</li>
+<li>アクティブ: 背景__CODEBCK_967___、テキスト__CODEBCK_968___ — 選択するとチップが完全に反転します。中間状態はありません。</li>
+</ul>
+<h4 class="md-h4">入力とフォーム</h4>
+<p>**`search-pill`** + **`search-pill-focused`**</p>
+<ul>
+<li>デフォルト: 背景__CODEBCK_971___、テキスト__CODEBCK_972___、タイプ__CODEBCK_973___、丸め__CODEBCK_974___ (24ピクセル)、パディング__CODEBCK_975___、高さ__CODEBCK_976___。プライマリ ナビゲーションの右側に小さな拡大鏡アイコンが固定されています。</li>
+<li>フォーカス: 背景__CODEBCK_977___、2ピクセルの実線__CODEBCK_978___、__CODEBCK_979___の12ピクセルの外側ハロー(システムの唯一の「フォーカスリング」効果)。 錠剤の形状は__CODEBCK_980____のままであるため、ハローは硬い輪郭ではなく、柔らかい手袋として読み取れます。</li>
+</ul>
+<h4 class="md-h4">カードとコンテナ</h4>
+<p>**`product-card`**</p>
+<ul>
+<li>コンテナ: 背景__CODEBCK_982___、丸め__CODEBCK_983___、パディング0、影なし。</li>
+<li>画像領域: `` — `` 広場のフルブリードの製品写真。</li>
+<li>下の画像 (__CODEBCK_986___ の間にこの順序で): スウォッチ ドット行 (12 ピクセルの円形に 3 ～ 6 個のドット)、該当する場合はプロモーション バッジ (`` 「Just In」、「Coming Soon」、「Recycled Materials」)、製品名 `` ``、カテゴリのサブタイトル`` ``、価格行。</li>
+<li>価格行: 通常価格__CODEBCK_992___ ``。セールの場合: 割引価格 `` に取り消し線のオリジナル `` が続き、__CODEBCK_996___ で「% オフ」が続きます。</li>
+</ul>
+<p>**`campaign-tile`** — ブランドを代表する編集ユニット</p>
+<ul>
+<li>__CODEBCK_998___ の見出しが焼き付けられたフルブリード写真 (大文字、96 ピクセル、行の高さ 0.9)。</li>
+<li>見出しの色は、基礎となる画像に対して読み取った__CODEBCK_999___または__CODEBCK_1000___のいずれかになります。パラメータ化されていません。アセットごとに選択。</li>
+<li>タイルの左下に固定された単一の__CODEBCK_1001___錠剤には行動喚起が含まれています。</li>
+</ul>
+<p>_**`category-icon-card`**</p>
+<ul>
+<li>コンテナ: 背景__CODEBCK_1003___、角丸__CODEBCK_1004___.</li>
+<li>カテゴリの図を中央に配置 (約 80 ピクセル) + ラベル `` `` の直下。 `/men`.</li> の「最新の衣料品」4 ～ 8 枚のアイコン ストリップで使用されています
+</ul>
+<p>**`member-benefit-card`**</p>
+<ul>
+<li>暗い画像の背景にフルブリードの写真カード。左下のコピースロットに__CODEBCK_1009___の見出し__CODEBCK_1010___とその下に__CODEBCK_1011___の「探索」という項目があります。</li>
+<li>`/membership`「メンバー特典」の 3 段階グリッドで使用されます。</li>
+</ul>
+<p>**`swatch-dot`** + **`swatch-dot-active`**</p>
+<ul>
+<li>12px の円、丸みを帯びた ``、デフォルト状態では枠線なし。すべての製品カードと PDP カラー ピッカーでカラーウェイ オプションをレンダリングします。</li>
+<li>デフォルト: カラーウェイの実際の製品カラー (製品画像から実行時に抽出) で塗りつぶされます。白/明るいカラーウェイの場合は `` に 1 ピクセルの微妙な外側のリングがあり、__CODEBCK_1017___ で表示されたままになります。</li>
+<li>アクティブ: 2 ピクセルの `` 外側リングと 2 ピクセルの白い内側ギャップで同一の塗りつぶしを行い、Nike の特徴である同心リングの「選択」状態を作成します。 デフォルトとアクティブの間でサイズは変更されません。</li>
+</ul>
+<p>**`badge-promo`**</p>
+<ul>
+<li>背景__CODEBCK_1020___、1ピクセルのヘアライン__CODEBCK_1021___、テキスト__CODEBCK_1022___、タイプ__CODEBCK_1023___、丸め__CODEBCK_1024___、パディング__CODEBCK_1025___.</li>
+<li>商品画像の上 (カードの左上) に「Just In」、「Coming Soon」、「Recycled Materials」、「Member Exclusive」などのコピーが表示されます。</li>
+</ul>
+<p>_**`badge-sale-text`**</p>
+<ul>
+<li>__CODEBCK_1027___ の背景なしのインライン価格行テキスト。システム内でコンテナを持たない唯一の「バッジ」です。</li>
+</ul>
+<h4 class="md-h4">ナビゲーション</h4>
+<p>**`utility-bar`** — 上部のユーティリティ ストリップ</p>
+<ul>
+<li>背景__CODEBCK_1029___、テキスト__CODEBCK_1030___、タイプ__CODEBCK_1031___、高さ ~36px、丸め__CODEBCK_1032___.</li>
+<li>右揃えクラスター: 「ストアを探す · ヘルプ · 参加する · サインイン」。 常に存在します。決して崩壊しません。</li>
+</ul>
+<p>_**`primary-nav`** — メイン ナビゲーション</p>
+<ul>
+<li>背景__CODEBCK_1034___、テキスト__CODEBCK_1035___、ナビゲーションリンク用に__CODEBCK_1036___と入力、高さ56～64ピクセル、丸め__CODEBCK_1037___.</li>
+<li>レイアウト: 左側に Nike のスウッシュ ロゴ (32×32)、中央にナビゲーション行 (「新着 & 注目 · メンズ · レディース · キッズ · ジョーダン · Nike SKIMS · スポーツ」)、右側のクラスター (検索ピル、ウィッシュリストのハートのアイコン、バッグのアイコン)。</li>
+<li>__CODEBCK_1038___ ではアクティブなセクションに下 2 ピクセルの下線が付きます — 背景は塗りつぶされません。</li>
+</ul>
+<p>**サブナビゲーション ストリップ** (PLP) — ブレッドクラム + 並べ替え + 非表示フィルター コントロールを備えたプライマリ ナビゲーションの下に表示されます。</p>
+<ul>
+<li>同じ `` 背景に 1 ピクセルのインセット ヘアライン ソフト下端。</li>
+<li>左: `` `` のパンくずリストを「 / 」で区切ります。</li>
+<li>右: [フィルターを非表示] トグル + [並べ替え: …] ドロップダウン — どちらも__CODEBCK_1042___ に山形アイコンが付いています。</li>
+</ul>
+<p>**トップナビゲーション (モバイル)**</p>
+<ul>
+<li>ハンバーガー メニュー アイコン (左)、ナイキ スウッシュ (中央)、検索 + バッグ アイコン (右)。</li>
+<li>_検索ピルは、狭い幅ではアイコンのみのボタンに折りたたまれます。タップすると、__CODEBCK_1043___.</li> の全幅オーバーレイ検索ピルが展開されます。
+<li>プライマリ ナビゲーションは、左からスライドして入るフルハイトのドロワーに折りたたまれ、__CODEBCK_1044___ 垂直パディングでナビゲーション行が上から下にリストされます。</li>
+</ul>
+<h4 class="md-h4">署名コンポーネント</h4>
+<p>**`pdp-disclosure-row`** — PDP 情報アコーディオン行</p>
+<ul>
+<li>「商品の詳細の表示」、「配送と返品」、「レビュー (n)」の行が積み上げられ、__CODEBCK_1046___ 垂直方向のパディングとそれぞれの下に 1 ピクセルの__CODEBCK_1047___ の区切り線が配置されます。</li>
+<li>ラベル `` `` 左揃え。シェブロン `` 右揃え。</li>
+</ul>
+<p>**`faq-row`** — `/membership` FAQ アコーディオン</p>
+<ul>
+<li>_`pdp-disclosure-row` と同じパターンですが、__CODEBCK_1054___ ラベルの重みが異なります。それぞれの下に 1 ピクセル `` の区切り線。</li>
+</ul>
+<p>**`filter-sidebar`** — PLP 左レール</p>
+<ul>
+<li>コンテナ__CODEBCK_1057___、丸め__CODEBCK_1058___.</li>
+<li>セクション ヘッダー `` ``、グループ間の垂直方向のギャップ `` (18 ピクセル)。</li>
+<li>アクティブなフィルターには 1 ピクセルのインクの下線が付きます。括弧内のカウントには ``.</li> を使用します
+</ul>
+<p>**`footer`**</p>
+<ul>
+<li>背景__CODEBCK_1064___、単一の1ピクセル__CODEBCK_1065___上部分割線。</li>
+<li>4 つの列: リソース / ヘルプ / 会社 / プロモーションと割引、それぞれに列ヘッダー `` `` およびリンク リスト `` ``.</li>
+<li>列の下: 水平罫線、次に `` `` (著作権、ロケール スイッチャー、規約、プライバシー、サプライ チェーン法) が記載された細字行。</li>
+</ul>
+<h3 class="md-h3">推奨事項と禁止事項</h3>
+<h4 class="md-h4">実行</h4>
+<ul>
+<li>__CODEBCK_1072___ は編集キャンペーンのヒーロー ロックアップ専用に予約してください。セクション ヘッダーや製品タイトルには 96px Futura を決して使用しないでください。</li>
+<li>__CODEBCK_1073___ (`` 錠剤) をビューポートごとの単一のプライマリ アクションとして使用します。 ソフトな代替品として、最大でも `` (`` 錠剤) と組み合わせてください。</li>
+<li>__CODEBCK_1077___ ですべての製品写真をステージします — 灰色はシステムの「スタジオ」です。</li>
+<li>すべての CTA を__CODEBCK_1078___ (30 ピクセル) の錠剤型に保ちます。四角形や__CODEBCK_1079___ボタンは決して導入しないでください。</li>
+<li>__CODEBCK_1080___ は価格行のみに使用してください。背景、バッジ、クロムには使用しないでください。</li>
+<li>コンテンツ セクションを__CODEBCK_1081___ (48 ピクセル) のリズムで積み重ね、間に装飾的な仕切りを付けません。写真の裁ち切りは区切り線です。</li>
+<li>__CODEBCK_1082___ (白い錠剤) を使用して画像上の CTA を左下に固定します。これは、システムの共通の「この画像を購入する」位置です。</li>
+</ul>
+<h4 class="md-h4">しないでください</h4>
+<ul>
+<li>_ドロップ シャドウやカードのエレベーションを導入しないでください。カードはページ上に平らに置かれます。唯一の深度キューは、スティッキー バーの 1 ピクセルの差し込みヘアラインです。</li>
+<li>カテゴリのアクセント カラー (``、__CODEBCK_1084___、__CODEBCK_1085___) をプライマリ クロムに使用しないでください。これらはスウォッチ ドット、ソフト タイルの塗りつぶし、および編集上の瞬間にのみ属します。</li>
+<li>CTA の `` を `` のような黒に近いグレーに置き換えないでください — Nike の主な薬は真実です ``.</li>
+<li>製品カード内にパッドを入れないでください。画像はフルブリードです。メタデータは行間に__CODEBCK_1089___ (8px)を挟んで真下に配置されます。</li>
+<li>2 つのキャンペーン タイルのロックアップを同じ行に同じ縮尺で配置しないでください。Nike では、1 つのフルブリードのエディトリアル タイルと 2 アップまたは 4 アップの商品/カテゴリ グリッドを交互に配置しています。</li>
+<li>__`` インライン リンクとアクティブなプライマリ ナビゲーション インジケーター以外には下線を引かないでください。ボタン、見出し、価格には下線が引かれません。</li>
+<li>3 番目のボタンの形状を導入しないでください。錠剤または円形のアイコン — これがボタンの形状に関する語彙全体です。</li>
+</ul>
+<h3 class="md-h3">応答動作</h3>
+<h4 class="md-h4">ブレークポイント_</h4>
+<p>|名前 |幅 |主な変更点 |</p>
+<p>|---|---|---|</p>
+<p>|ウルトラワイド | 1920px以上 |コンテンツの最大幅は ~1440px に保たれます。外側の溝は各辺で最大 80 ピクセルまで拡大します |</p>
+<p>|デスクトップ-大 | 1440ピクセル |デフォルトのデスクトップ レイアウト — 3 アップの製品グリッド、4 アップの衣類ストリップ、完全なプライマリ ナビゲーション |</p>
+<p>|デスクトップ | 1200ピクセル |大型と同じですが、外側の溝がわずかに狭い |</p>
+<p>|デスクトップ-小型 | 1024ピクセル |フィルターサイドバーの圧縮が開始されます。スポーツ レールには、表示可能なタイルが最大 3 つ表示されます |</p>
+<p>|タブレット | 1023–961ピクセル | 3-up PLP は 2-up に崩壊します。 「フィルターを非表示」がデフォルトのトグルになります |</p>
+<p>|タブレット-ナロー | 960–640ピクセル |プライマリナビセンタークラスターはハンバーガーの引き出しに折りたたまれます。検索ピルがアイコンのみになる |</p>
+<p>|モバイル-風景 | 639–600ピクセル | 2-up PLP は 1-up に崩壊します。製品カードが全幅になり、画像とメタデータがスタッキングされる |</p>
+<p>|モバイル | 599–320ピクセル |すべてを単一列にします。キャンペーン タイルは、短い Futura サイズ (~64px) で全画面幅でレンダリングされます |</p>
+<h4 class="md-h4">タッチターゲット_</h4>
+<p>_すべてのインタラクティブ要素は WCAG AAA (最小 44×44 ピクセル) を満たしています。錠剤 (``、__CODEBCK_1092___) は、高さ 48 ピクセル、水平方向のパディング 32 ピクセルに配置されます。アイコン円形ボタン (``) は 40 ピクセルに配置されています。ナイキの PDP カルーセル パドルとウィッシュリスト ハートは AAA のすぐ下、AA より上の 40×40 に配置されており、ヒット ターゲット パディングによりタップ可能な領域が 48 ピクセル以上に拡張されています。 フィルター チップの錠剤は、高さ 40 ピクセル、パディング 16 ピクセルです。</p>
+<h4 class="md-h4">戦略の崩壊</h4>
+<ul>
+<li>**プライマリ ナビゲーション:** デスクトップ センター クラスター → スウッシュの左側にあるハンバーガーによってトリガーされるモバイル ドロワー。</li>
+<li>**PLP グリッド:** 1023、599 以下では 3-up → 2-up → 1-up;モバイルでは溝が__CODEBCK_1094___から__CODEBCK_1095___に下がります。</li>
+<li>**フィルター サイドバー:** 220 ピクセル固定 → [フィルターを非表示] 切り替え → モバイルのオフキャンバス全画面フィルター ドロワー。</li>
+<li>**スポーツ レール:** デスクトップ水平スクロール (最大 5 個表示) → モバイル水平スクロール (最大 1.5 個表示) (次のカードを覗くパターン)。</li>
+<li>**セクションの間隔:** `` デスクトップ 48 ピクセル → タブレット 32 ピクセル → モバイル 24 ピクセル。小さな画面でも編集リズムをしっかり保ちます。</li>
+<li>**編集キャンペーンの見出し:** デスクトップ 96 ピクセル → タブレット 64 ピクセル → モバイル 48 ピクセル、行の高さはすべてのサイズで 0.9 のままです。</li>
+</ul>
+<h4 class="md-h4">画像の動作</h4>
+<ul>
+<li>商品画像は、すべてのブレークポイントにわたって同じ 1:1 の比率で応答します。画像は拡大縮小されますが、比率は変化しません。</li>
+<li>エディトリアル キャンペーン タイルでは、アート ディレクション クロップが使用されています。デスクトップ上の 16:9 ワイドのヒーローが、モバイルでは 4:5 のポートレートに切り替わるので、図は中央に留まり、見出しには焼き付きスペースが残ります。</li>
+<li>ユーザーが次のグリッド行にスクロールすると、重要でない製品画像はすべて遅延読み込みされます。</li>
+</ul>
+<h3 class="md-h3">反復ガイド</h3>
+<p>1.一度に 1 つのコンポーネントに焦点を当てます。前付から YAML エントリを取得し、すべてのプロパティが解決されることを確認します。</p>
+<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_1098___、__CODEBCK_1099___)。色の名前や半径を散文で言い換えないでください。</p>
+<p>3.編集後に `npx @google/design.md lint DESIGN.md` を実行します — `broken-ref`、__CODEBCK_1102___、__CODEBCK_1103___ の警告フラグが自動的に発行されます。</p>
+<p>4.新しいバリアントを個別のコンポーネント エントリ (`-active`、__CODEBCK_1105___、__CODEBCK_1106___) として追加します。散文の中に埋め込まないでください。 Nike の押された状態 (`scale(0.5) opacity 0.5`) は意図的なものであり、ホバーの代役ではなく、独自のエントリである必要があります。</p>
+<p>5.デフォルトの本文は `` です。製品名とプライマリ ナビゲーション リンクについては、__CODEBCK_1109___ にアクセスしてください。 `` はヒーロー キャンペーンのロックアップ専用に予約してください。</p>
+<p>6.ビューポートごとに__CODEBCK_1111___を少なくしておきます — 同じフォールドに複数の黒一色の丸薬またはブロックが表示される場合は、1つを__CODEBCK_1112___または__CODEBCK_1113___に無力化します。</p>
+<p>7。新しいコンポーネントを導入するときは、新しいトークンを追加する前に、既存の錠剤 + フラット カード +__CODEBCK_1114___ 上の写真の語彙で表現できるかどうかを検討してください。 このシステムの強みは、新しいシステムがほとんど必要ないことです。</p>
+<h3 class="md-h3">既知のギャップ</h3>
+<ul>
+<li>**モバイルのスクリーンショットはキャプチャされません** — 上記の応答動作は、デスクトップの証拠とトークンから抽出されたブレークポイント リストから、Nike の既知のモバイル パターン (ハンバーガー ドロワー、1 アップ グリッド、ヘッドライン ダウンスケール) を合成します。</li>
+<li>**ホバー状態はシステム ポリシーによって文書化されていません** — Nike の CSS は `--pds-color-element-hover` および `--pds-color-text-hover` トークンを使用しますが、これらはここには含まれていません。</li>
+<li>**地理セレクターを超えるダイアログ/モーダル スタイル**と国確認ピル ペアは、キャプチャされたサーフェスから確認できませんでした。バッグ、ウィッシュリスト、ログイン オーバーレイは文書化されていません。</li>
+<li>**チェックアウト、サインアップ、およびアドレス フォームのフォーム フィールド スタイル**は、キャプチャされたサーフェスには存在しません。文書化されるのは検索ピルのみです。</li>
+<li>**バッグとウィッシュリスト** アイコン状態のバリアント (塗りつぶされたカウント バッジ) は、キャプチャされたページには表示されません。</li>
+</ul></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_insights">デザインインサイト</h2>
+  <div class="body-section">
+    <div><h3 class="md-h3">Industry Context</h3>
+    <p>In the landscape of modern digital products, Nike's design system stands out for its distinctive visual identity. Compared to peers, Nike invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
+    <h3 class="md-h3">Industry Context</h3>
+    <p>In the landscape of modern digital products, Nike's design system stands out for its distinctive visual identity. Compared to peers, Nike invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
+    <h3 class="md-h3">Industry Context</h3>
+    <p>In the landscape of modern digital products, Nike's design system stands out for its distinctive visual identity. Compared to peers, Nike invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
+    <h3 class="md-h3">Related Design Systems</h3>
+    <p>Explore similar design languages from the same category:</p>
+    <ul><li><a href="/ja/companies/playstation">Playstation Design System</a></li>
+    <li><a href="/ja/companies/wired">Wired Design System</a></li>
+    <li><a href="/ja/companies/meta">Meta Design System</a></li></ul>
+  </div>
+</section>
+<section class="section seo-faq" id="faq">
+<h2 data-lang-content data-en="Frequently Asked Questions" data-ko="자주 묻는 질문" data-ja="よくある質問">よくある質問</h2>
+<div class="seo-qa"><h3>Q. What are Nike&#x27;s brand colors?</h3><p data-lang-content data-en="The Nike palette uses 23 colors, led by primary (#111111), on-primary (#ffffff), canvas (#ffffff), soft-cloud (#f5f5f5), ink (#111111). The primary brand color is primary (#111111)." data-ko="Nike 팔레트는 23개 컬러로 구성되며, 대표적으로 primary (#111111), on-primary (#ffffff), canvas (#ffffff), soft-cloud (#f5f5f5), ink (#111111)를 사용합니다. 주요 브랜드 컬러는 primary (#111111)입니다." data-ja="Nikeのパレットは23色で構成され、代表色は primary (#111111), on-primary (#ffffff), canvas (#ffffff), soft-cloud (#f5f5f5), ink (#111111) です。メインブランドカラーは primary（#111111）です。">Nikeのパレットは23色で構成され、代表色は primary (#111111), on-primary (#ffffff), canvas (#ffffff), soft-cloud (#f5f5f5), ink (#111111) です。メインブランドカラーは primary（#111111）です。</p></div>
+<div class="seo-qa"><h3>Q. What fonts does the Nike design system use?</h3><p data-lang-content data-en="Display type is set in Nike Futura ND at 96px / weight 500, while body and UI text uses Helvetica Neue at 9px / weight 500." data-ko="디스플레이 타입은 Nike Futura ND 96px / 굵기 500, 본문과 UI 텍스트는 Helvetica Neue 9px / 굵기 500를 사용합니다." data-ja="ディスプレイは Nike Futura ND 96px / ウェイト 500、本文と UI は Helvetica Neue 9px / ウェイト 500 を使います。">ディスプレイは Nike Futura ND 96px / ウェイト 500、本文と UI は Helvetica Neue 9px / ウェイト 500 を使います。</p></div>
+<div class="seo-qa"><h3>Q. What kind of website is Nike?</h3><p data-lang-content data-en="Nike is a E-commerce &amp; Retail brand. Its design system documents 23 colors, 13 type styles and a 5-step border-radius scale." data-ko="Nike는 이커머스·리테일 브랜드입니다. 이 페이지에는 23개 컬러, 13개 타이포 스타일, 5개 보더 반경 스케일이 정리되어 있습니다." data-ja="NikeはEコマース・小売ブランドです。このページには 23 色、13 種のタイポグラフィ、5 段階のボーダー半径がまとめられています。">NikeはEコマース・小売ブランドです。このページには 23 色、13 種のタイポグラフィ、5 段階のボーダー半径がまとめられています。</p></div>
+<div class="seo-qa"><h3>Q. What border radius values does Nike use?</h3><p data-lang-content data-en="The radius scale runs from none (0px) to full (9999px): none (0px), sm (18px), md (24px), lg (30px), full (9999px)." data-ko="반경 스케일은 none (0px)에서 full (9999px)까지 none (0px), sm (18px), md (24px), lg (30px), full (9999px) 순서로 구성됩니다." data-ja="半径スケールは none (0px) から full (9999px) まで none (0px), sm (18px), md (24px), lg (30px), full (9999px) の順で使われます。">半径スケールは none (0px) から full (9999px) まで none (0px), sm (18px), md (24px), lg (30px), full (9999px) の順で使われます。</p></div>
+<div class="seo-qa"><h3>Q. Where can I see the Nike design system?</h3><p data-lang-content data-en="This page shows Nike&#x27;s color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese." data-ko="이 페이지에서 Nike의 컬러 팔레트, 타이포그래피, 컴포넌트, 보더 반경, 디자인 철학을 영어·한국어·일본어로 확인할 수 있습니다." data-ja="このページで Nike のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。">このページで Nike のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。</p></div>
+</section>
+<section class="section seo-related" id="related"><h2 data-lang-content data-en="Related Design Systems" data-ko="관련 디자인 시스템" data-ja="関連デザインシステム">関連デザインシステム</h2><div class="seo-related-grid"><a class="seo-related-card" href="/ja/companies/airbnb" title="Airbnb Design System"><span class="seo-related-dots"><i style="background:#ff385c"></i><i style="background:#e00b41"></i><i style="background:#ffd1da"></i></span><span>Airbnb</span></a><a class="seo-related-card" href="/ja/companies/meta" title="Meta Design System"><span class="seo-related-dots"><i style="background:#0064e0"></i><i style="background:#0457cb"></i><i style="background:#0091ff"></i></span><span>Meta</span></a><a class="seo-related-card" href="/ja/companies/shopify" title="Shopify Design System"><span class="seo-related-dots"><i style="background:#000000"></i><i style="background:#000000"></i><i style="background:#ffffff"></i></span><span>Shopify</span></a><a class="seo-related-card" href="/ja/companies/starbucks" title="Starbucks Design System"><span class="seo-related-dots"><i style="background:#006241"></i><i style="background:#00754A"></i><i style="background:#1E3932"></i></span><span>Starbucks</span></a><a class="seo-related-card" href="/ja/companies/claude" title="Claude Design System"><span class="seo-related-dots"><i style="background:#cc785c"></i><i style="background:#a9583e"></i><i style="background:#e6dfd8"></i></span><span>Claude</span></a><a class="seo-related-card" href="/ja/companies/cohere" title="Cohere Design System"><span class="seo-related-dots"><i style="background:#17171c"></i><i style="background:#000000"></i><i style="background:#212121"></i></span><span>Cohere</span></a></div></section>
+</main>
+<footer>
+  <span data-lang="footer">awesome-design-md ベース — 76のデザインシステム</span> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/research/">Research</a> &middot; <a href="https://github.com/flffkaos-pixel/everyone-s-design">GitHub</a>
+</footer>
+
+<script>
+
+const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
+const D10N = {"en": {"hero_title": "Welcome to Nike", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Nike에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Nikeへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
+function setLang(lang){
+  try { localStorage.setItem("lang", lang); } catch(e) {}
+
+  document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-lang]").forEach(el => {
+    const key = el.dataset.lang;
+    if (L10N[key] && L10N[key][lang]) el.textContent = L10N[key][lang].replace(/\{count\}/g, "76");
+  });
+  document.querySelectorAll("[data-lang-content]").forEach(el => {
+    const val = el.getAttribute("data-" + lang);
+    if (val) el.textContent = val;
+  });
+  document.querySelectorAll("[data-lang-hero-title]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_title || el.dataset.langHeroTitle;
+  });
+  document.querySelectorAll("[data-lang-hero-desc]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_desc || el.dataset.langHeroDesc;
+  });
+  document.querySelectorAll("[data-lang-body]").forEach(container => {
+    ["en","ko","ja"].forEach(l => {
+      container.querySelectorAll("[data-lang-body-" + l + "]").forEach(el => {
+        el.style.display = l === lang ? "block" : "none";
+      });
+    });
+  });
+}
+document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+  btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
+});
+const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
+setLang(__savedLang);
+const savedTheme = localStorage.getItem("theme") || "dark";
+if (savedTheme === "light") document.body.classList.add("light");
+const themeBtn = document.getElementById("themeToggle");
+if (themeBtn) {
+  themeBtn.textContent = savedTheme === "light" ? "☀️" : "🌙";
+  themeBtn.addEventListener("click", () => {
+    const isLight = document.body.classList.toggle("light");
+    localStorage.setItem("theme", isLight ? "light" : "dark");
+    themeBtn.textContent = isLight ? "☀️" : "🌙";
+  });
+}
+</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What are Nike's brand colors?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Nike palette uses 23 colors, led by primary (#111111), on-primary (#ffffff), canvas (#ffffff), soft-cloud (#f5f5f5), ink (#111111). The primary brand color is primary (#111111)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What fonts does the Nike design system use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Display type is set in Nike Futura ND at 96px / weight 500, while body and UI text uses Helvetica Neue at 9px / weight 500."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What kind of website is Nike?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nike is a E-commerce & Retail brand. Its design system documents 23 colors, 13 type styles and a 5-step border-radius scale."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What border radius values does Nike use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The radius scale runs from none (0px) to full (9999px): none (0px), sm (18px), md (24px), lg (30px), full (9999px)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I see the Nike design system?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This page shows Nike's color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese."
+   }
+  }
+ ]
+}</script>
+
+<section class="tk-cta" style="max-width:900px;margin:40px auto 72px;padding:0 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <div style="border:1px solid #232733;border-radius:14px;padding:24px 26px;background:#111318">
+    <h2 style="font-size:19px;font-weight:700;margin:0 0 8px;letter-spacing:-.3px">Nike デザイントークン</h2>
+    <p style="font-size:14px;color:#a9b0be;line-height:1.7;margin:0 0 16px">Nike のカラーパレットとタイポグラフィスケールを、機械が読めるトークンとして書き出しました。CSS カスタムプロパティとしてそのまま組み込むか、トークンパイプラインへ JSON を渡してください。</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <a href="/tokens/nike.css" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;background:#0071e3;color:#fff;text-decoration:none">CSS をダウンロード</a>
+      <a href="/tokens/nike.json" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">JSON をダウンロード</a>
+      <a href="/ja/tokens/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">76 ブランドすべて</a>
+      <a href="/ja/pro/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">Pro パック: Figma, Tailwind, React</a>
+    </div>
+    <p style="font-size:12px;color:#6f7683;margin:16px 0 0">このトークンで構築する: <a href="https://www.figma.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Figma</a> &middot; <a href="https://tailwindcss.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Tailwind CSS</a> &middot; <a href="https://fontshare.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Fontshare</a></p>
+  </div>
+</section>
+</body>
+</html>

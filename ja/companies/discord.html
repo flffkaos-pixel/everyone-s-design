@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discord デザインシステム - カラーパレット、フォント、コンポーネント | Everyone's Design</title>
+<meta name="description" content="Discord のウェブサイトデザインシステムを分析しました。HEX カラー 13 個、タイポグラフィスタイル 10 個、コンポーネント 16 個、角丸半径の値を確認して CSS 変数としてそのまま取り込めます。">
+<meta name="keywords" content="Discord, design system, UI design, design tokens, color palette, typography, brand design">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a10b2e74042cf8d007b">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://www.google-analytics.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://ep1.adtrafficquality.google">
+<link rel="preconnect" href="https://ep2.adtrafficquality.google">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HR5F82LKBW');
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://everyonesdesign.pages.dev/ja/companies/discord">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/companies/discord">
+<link rel="alternate" hreflang="ko" href="https://everyonesdesign.pages.dev/ko/companies/discord">
+<link rel="alternate" hreflang="ja" href="https://everyonesdesign.pages.dev/ja/companies/discord">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/companies/discord">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Discord Design System &mdash; Everyone's Design">
+<meta property="og:description" content="Discord's marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/companies/discord">
+<meta property="og:site_name" content="Everyone's Design">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Discord Design System &mdash; Everyone's Design">
+<meta name="twitter:description" content="Discord's marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Discord Design System",
+ "keywords": "Discord design system, Discord colors, Discord typography, Discord brand",
+ "datePublished": "2026-10-02",
+ "dateModified": "2026-10-02",
+ "articleSection": "Productivity & SaaS",
+ "author": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/"
+ },
+ "description": "Discord's marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps",
+ "url": "https://everyonesdesign.pages.dev/companies/discord",
+ "image": "https://everyonesdesign.pages.dev/og-image.png",
+ "inLanguage": "en",
+ "about": {
+  "@type": "Thing",
+  "name": "Discord Design System"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://everyonesdesign.pages.dev/icon.png"
+  },
+  "sameAs": [
+   "https://github.com/flffkaos-pixel"
+  ]
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://everyonesdesign.pages.dev/companies/discord"
+ }
+}</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{"@type":"ListItem","position":1,"name":"Everyone's Design","item":"https://everyonesdesign.pages.dev/"},
+{"@type":"ListItem","position":2,"name":"Discord","item":"https://everyonesdesign.pages.dev/companies/discord"}
+]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#868687;--lang-bar-bg:rgba(10,10,10,0.95);--lang-bar-border:#222;--btn-border:#333;--btn-color:#9d9d9d;--btn-active-bg:#ffffff;--btn-active-color:#000000;--footer-border:#222;--h2-border:#222;--body-section-bg:#141414}
+body.light{--bg:#ffffff;--text:#1d1d1f;--card:#f5f5f7;--card-border:#e5e5e5;--muted:#999;--soft:#6e6e73;--lang-bar-bg:rgba(255,255,255,0.95);--lang-bar-border:#e5e5e5;--btn-border:#d2d2d7;--btn-color:#868687;--btn-active-bg:#0071e3;--btn-active-color:#ffffff;--footer-border:#e5e5e5;--h2-border:#e5e5e5;--body-section-bg:#f5f5f7}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s}
+.lang-bar{position:sticky;top:0;z-index:100;background:var(--lang-bar-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--lang-bar-border);padding:0 24px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.lang-bar .lang-left a{color:var(--soft);text-decoration:none;font-size:13px;transition:color .15s}
+.lang-bar .lang-left a:hover{color:var(--text)}
+.lang-bar .lang-right{display:flex;align-items:center;gap:8px}
+.lang-selector{display:flex;gap:4px}
+.lang-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.lang-btn.active{background:var(--btn-active-bg);color:var(--btn-active-color);border-color:var(--btn-active-bg)}
+.lang-btn:hover:not(.active){color:var(--text);border-color:var(--soft)}
+.theme-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.theme-btn:hover{color:var(--text);border-color:var(--soft)}
+.breadcrumb{max-width:1200px;margin:0 auto;padding:16px 24px 0;font-size:12px;color:var(--muted)}
+.breadcrumb a{color:var(--soft);text-decoration:none}
+.breadcrumb a:hover{color:var(--text)}
+.hero{max-width:1200px;margin:0 auto;padding:32px 24px 20px}
+.hero h1{font-size:28px;font-weight:700;letter-spacing:-0.5px}
+.hero .desc-text{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.6;max-width:800px}
+.section{max-width:1200px;margin:0 auto;padding:0 24px 32px}
+.section h2{font-size:16px;font-weight:600;margin-bottom:12px;padding-bottom:5px;border-bottom:1px solid var(--h2-border)}
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}
+.swatch-card{border-radius:8px;padding:14px;min-height:64px;display:flex;align-items:flex-end;cursor:default}
+.swatch-card:hover{transform:scale(1.03);transition:transform .15s}
+.swatch-label{display:flex;flex-direction:column;gap:1px;font-size:12px}
+.swatch-label strong{font-size:12px;font-weight:600}
+.types-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.type-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.type-sample{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:8px;color:var(--text)}
+.type-meta{font-size:12px;color:var(--muted)}
+.type-meta strong{display:block;font-size:12px;color:var(--soft)}
+.comps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.comp-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.comp-preview{text-align:center;margin-bottom:4px;font-size:12px;font-weight:500;color:inherit}
+.comp-meta{font-size:12px;color:var(--muted)}
+.comp-meta strong{display:block;font-size:12px;color:var(--soft)}
+.radius-grid{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.radius-item{display:flex;flex-direction:column;align-items:center;gap:4px}
+.radius-sample{flex-shrink:0;border:2px solid var(--card-border)}
+.radius-label{font-size:12px;color:var(--muted)}
+.body-section{background:var(--body-section-bg);border-radius:12px;padding:24px;max-height:400px;overflow-y:auto;border:1px solid var(--card-border)}
+.body-section::-webkit-scrollbar{width:6px}
+.body-section::-webkit-scrollbar-thumb{background:var(--card-border);border-radius:3px}
+.body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
+.body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
+.body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section ul{margin:4px 0;padding-left:16px}
+.body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
+.body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
+.body-section strong{color:var(--text)}
+.body-section code{background:var(--card);padding:1px 4px;border-radius:4px;font-size:12px}
+.empty-state{color:var(--muted);font-size:13px;padding:6px 0}
+.preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+footer a:hover{color:var(--text)}
+
+.body-section a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
+</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Everyone's Design - visual design systems from iconic brands">
+<meta name="twitter:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:image:alt" content="Everyone's Design - visual design systems from iconic brands">
+<style>
+.seo-faq,.seo-related{--sf-bg:rgba(127,127,127,.07);--sf-bd:rgba(127,127,127,.28)}
+.seo-qa{margin:0 0 12px;padding:14px 16px;background:var(--sf-bg);border:1px solid var(--sf-bd);border-radius:12px}
+.seo-qa h3{font-size:15px;margin:0 0 6px;font-weight:600}
+.seo-qa p{margin:0;font-size:14.5px;line-height:1.65;opacity:.85}
+.seo-related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+.seo-related-card{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--sf-bd);border-radius:12px;background:var(--sf-bg);color:inherit;text-decoration:none;font-size:14px;font-weight:600;transition:border-color .15s,transform .15s}
+.seo-related-card:hover{border-color:#5865f2;transform:translateY(-2px)}
+.seo-related-dots{display:flex;gap:3px;flex:0 0 auto}
+.seo-related-dots i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(127,127,127,.35)}
+</style>
+<style>.lang-btn{text-decoration:none;display:inline-block;line-height:1.5}</style>
+</head>
+<body>
+
+<nav class="lang-bar" aria-label="Language selector">
+  <div class="lang-left"><a href="/ja/" data-lang="back">&larr; Back to all designs</a></div>
+  <div class="lang-right">
+    <div class="lang-selector">
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/discord" hreflang="ko">한국어</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/discord" hreflang="en">English</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/discord" hreflang="ja">日本語</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/ja/">Everyone's Design</a> <span>/</span> <span>Discord</span>
+</nav>
+
+<header class="hero">
+  <h1>Discord</h1>
+  <div class="desc-wrap">
+    <p class="desc-text" data-lang-content data-en="Discord&#x27;s marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps ABC Ginto Nord, and keeps geometry soft with 40px media corners. Blurple (#5865f2) owns every action, electric green (#35ed7e) is reserved for the single highest-intent CTA, and vibrant magenta (#ec48bd) fills the gradient feature panels and step cards." data-ko="" data-ja=""></p>
+  </div>
+</header>
+
+<section class="section">
+  <h2 data-lang="homepage_example">Homepage Example</h2>
+  <a href="https://discord.com" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:14px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s" onmouseover="this.style.transform='scale(1.01)';this.style.boxShadow='0 4px 24px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='none'"><div class="preview-wrap">
+    <div class="preview-platform" style="background:#0a0d3a;color:#ffffff;position:relative;overflow:hidden">
+  <div style="position:absolute;inset:0;background:radial-gradient(circle at 18% -10%, #5865f2 0%, transparent 55%),radial-gradient(circle at 88% 30%, #ec48bd 0%, transparent 52%);opacity:0.6"></div>
+  <div style="position:relative">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #23272a">
+      <strong style="font-size:15px;letter-spacing:0.4px">Discord</strong>
+      <div style="display:flex;gap:12px;align-items:center;font-size:12px">
+        <span>Download</span>
+        <span style="background:#5865f2;border-radius:12px;padding:5px 14px;color:#ffffff;font-weight:600">Open Discord</span>
+      </div>
+    </div>
+    <div style="padding:24px 20px 16px;text-align:center">
+      <div style="font-size:26px;font-weight:800;line-height:1.05;text-transform:uppercase;font-family:'Arial Black',Arial,sans-serif">YOUR PLACE<br>TO TALK</div>
+      <div style="font-size:12px;color:#cfd2ff;margin:8px 0 14px">Voice, video and text conversations for communities.</div>
+      <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+        <span style="background:#35ed7e;color:#000000;border-radius:12px;padding:8px 16px;font-size:12px;font-weight:700">Download for Linux</span>
+        <span style="background:#5865f2;color:#ffffff;border-radius:12px;padding:8px 16px;font-size:12px;font-weight:600">Open in Browser</span>
+      </div>
+    </div>
+    <div style="margin:2px 16px 16px;background:linear-gradient(115deg,#ec48bd,#5865f2);border-radius:40px;padding:16px;text-align:center;font-size:12px;font-weight:800;letter-spacing:1px">PLAY &middot; CHAT &middot; HANG OUT</div>
+  </div>
+</div>
+  </div>
+</a></section>
+
+<section class="section">
+  <h2 data-lang="color_palette">Color Palette <span style="font-weight:400;color:#8f8f8f;font-size:13px">(13)</span></h2>
+  <div class="palette-grid"><div class="swatch-card" style="background:#5865f2"><div class="swatch-label" style="color:#000000"><strong>Blurple</strong><span>#5865f2</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>On-primary</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#35ed7e"><div class="swatch-label" style="color:#000000"><strong>Electric Green</strong><span>#35ed7e</span></div></div><div class="swatch-card" style="background:#ec48bd"><div class="swatch-label" style="color:#000000"><strong>Vibrant Magenta</strong><span>#ec48bd</span></div></div><div class="swatch-card" style="background:#00b0f4"><div class="swatch-label" style="color:#000000"><strong>Link Cyan</strong><span>#00b0f4</span></div></div><div class="swatch-card" style="background:#0a0d3a"><div class="swatch-label" style="color:#ffffff"><strong>Indigo Canvas</strong><span>#0a0d3a</span></div></div><div class="swatch-card" style="background:#1e2353"><div class="swatch-label" style="color:#ffffff"><strong>Raised Indigo</strong><span>#1e2353</span></div></div><div class="swatch-card" style="background:#23272a"><div class="swatch-label" style="color:#ffffff"><strong>Onyx</strong><span>#23272a</span></div></div><div class="swatch-card" style="background:#000000"><div class="swatch-label" style="color:#ffffff"><strong>Surface Black</strong><span>#000000</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>Ink</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#000000"><div class="swatch-label" style="color:#ffffff"><strong>Ink Dark</strong><span>#000000</span></div></div><div class="swatch-card" style="background:#333333"><div class="swatch-label" style="color:#ffffff"><strong>Muted Ink</strong><span>#333333</span></div></div><div class="swatch-card" style="background:#23272a"><div class="swatch-label" style="color:#ffffff"><strong>Hairline</strong><span>#23272a</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="typography">Typography <span style="font-weight:400;color:#8f8f8f;font-size:13px">(10)</span></h2>
+  <div class="types-grid"><div class="type-card"><div class="type-sample" style="font-family:'ABC Ginto Nord,Arial';font-size:82px;font-weight:800;line-height:1.0;letter-spacing:0">display-xl</div><div class="type-meta"><strong>display-xl</strong><span>82px &middot; weight 800</span></div></div><div class="type-card"><div class="type-sample" style="font-family:'ABC Ginto Nord,Arial';font-size:62px;font-weight:800;line-height:1.05;letter-spacing:0">display-lg</div><div class="type-meta"><strong>display-lg</strong><span>62px &middot; weight 800</span></div></div><div class="type-card"><div class="type-sample" style="font-family:'ABC Ginto Nord,Arial';font-size:56px;font-weight:700;line-height:1.05;letter-spacing:0">display-md</div><div class="type-meta"><strong>display-md</strong><span>56px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:'ABC Ginto Nord,Arial';font-size:48px;font-weight:700;line-height:1.1;letter-spacing:0">heading-lg</div><div class="type-meta"><strong>heading-lg</strong><span>48px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:'ABC Ginto Nord,Arial';font-size:22px;font-weight:700;line-height:1.2;letter-spacing:0">heading-sm</div><div class="type-meta"><strong>heading-sm</strong><span>22px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:'ABC Ginto,Arial';font-size:20px;font-weight:500;line-height:1.4;letter-spacing:0">body-lg</div><div class="type-meta"><strong>body-lg</strong><span>20px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:'ABC Ginto,Arial';font-size:18px;font-weight:500;line-height:1.4;letter-spacing:0">link-lg</div><div class="type-meta"><strong>link-lg</strong><span>18px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:'ggsans,Segoe UI,Arial';font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0">body</div><div class="type-meta"><strong>body</strong><span>16px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:'ABC Ginto,Arial';font-size:16px;font-weight:500;line-height:1.4;letter-spacing:0">link</div><div class="type-meta"><strong>link</strong><span>16px &middot; weight 500</span></div></div><div class="type-card"><div class="type-sample" style="font-family:'ABC Ginto,Arial';font-size:14px;font-weight:500;line-height:1.4;letter-spacing:0">link-sm</div><div class="type-meta"><strong>link-sm</strong><span>14px &middot; weight 500</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="components">Components <span style="font-weight:400;color:#8f8f8f;font-size:13px">(16)</span></h2>
+  <div class="comps-grid"><div class="comp-card"><div class="comp-preview" style="background:#0a0d3a;color:#ffffff;border-radius:0px;padding:10px 18px">nav-bar</div><div class="comp-meta"><strong>nav-bar</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#5865f2;color:#ffffff;border-radius:12px;padding:10px 18px">button-primary</div><div class="comp-meta"><strong>button-primary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#35ed7e;color:#000000;border-radius:12px;padding:10px 18px">button-green</div><div class="comp-meta"><strong>button-green</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:16px;padding:10px 18px">button-white</div><div class="comp-meta"><strong>button-white</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#1e2353;color:#ffffff;border-radius:16px;padding:10px 18px">button-ghost</div><div class="comp-meta"><strong>button-ghost</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#1e2353;color:#ffffff;border-radius:6px;padding:10px 18px">button-ghost-sm</div><div class="comp-meta"><strong>button-ghost-sm</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ec48bd;color:#000000;border-radius:40px;padding:10px 18px">feature-card-gradient</div><div class="comp-meta"><strong>feature-card-gradient</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#1e2353;color:#ffffff;border-radius:40px;padding:10px 18px">feature-card-dark</div><div class="comp-meta"><strong>feature-card-dark</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:40px;padding:10px 18px">showcase-band-black</div><div class="comp-meta"><strong>showcase-band-black</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#5865f2;color:#ffffff;border-radius:40px;padding:10px 18px">stat-card</div><div class="comp-meta"><strong>stat-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ec48bd;color:#000000;border-radius:16px;padding:10px 18px">step-card</div><div class="comp-meta"><strong>step-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#5865f2;color:#ffffff;border-radius:40px;padding:10px 18px">cta-band</div><div class="comp-meta"><strong>cta-band</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#5865f2;color:#ffffff;border-radius:0px;padding:10px 18px">marquee-band</div><div class="comp-meta"><strong>marquee-band</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#1e2353;color:#ffffff;border-radius:16px;padding:10px 18px">pricing-table</div><div class="comp-meta"><strong>pricing-table</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ec48bd;color:#000000;border-radius:16px;padding:10px 18px">badge</div><div class="comp-meta"><strong>badge</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#0a0d3a;color:#ffffff;border-radius:0px;padding:10px 18px">footer</div><div class="comp-meta"><strong>footer</strong></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="border_radius">Border Radius</h2>
+  <div class="radius-grid"><div class="radius-item"><div class="radius-sample" style="border-radius:6px;width:48px;height:48px;background:#5865f2"></div><span class="radius-label">6 (6px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:12px;width:48px;height:48px;background:#5865f2"></div><span class="radius-label">12 (12px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:14px;width:48px;height:48px;background:#5865f2"></div><span class="radius-label">14 (14px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:16px;width:48px;height:48px;background:#5865f2"></div><span class="radius-label">16 (16px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:40px;width:48px;height:48px;background:#5865f2"></div><span class="radius-label">40 (40px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:120px;width:48px;height:48px;background:#5865f2"></div><span class="radius-label">120 (120px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:9999px;width:48px;height:48px;background:#5865f2"></div><span class="radius-label">pill (9999px)</span></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_philosophy">Design Philosophy</h2>
+  <div class="body-section" data-lang-body>
+    
+    
+    <div data-lang-body-ja><h3 class="md-h3">概要</h3>
+<p>Discord のマーケティングデザインは意図的に騒がしい。ページはディープ・インディゴのキャンバス(<code>#0a0d3a</code>)の上にあり、ブループル、バイオレット、鮮やかなマゼンタによるアニメーションのメッシュグラデーションが流れる。ほとんどのプロダクトサイトが抑制されたニュートラルで囁く中、Discord は重い全大文字の ABC Ginto Nord で叫び、遊び心のある 3D キャラクターアートを重ね、一つのエレクトリックグリーンの CTA を涼しいインディゴの上に際立たせる。全体はアーケード筐体のようだ — 充電し、彩度が高く、確かにゲーミング・ネイティブ。</p>
+<h3 class="md-h3">主要な特徴</h3>
+<ul>
+<li>ブループルからマゼンタへ動くアニメーショングラデーションメッシュに照らされたディープ・インディゴのキャンバス(<code>#0a0d3a</code>) — 平坦な背景やニュートラル背景は使わない</li>
+<li>ブループル(<code>#5865f2</code>)が CTA・マーキーバンド・統計カード・ブランドマークを担い、エレクトリックグリーン(<code>#35ed7e</code>)は最も意図の強い唯一のアクション専用</li>
+<li>ビビッドマゼンタ(<code>#ec48bd</code>)がグラデーションのフィーチャーパネル、ステップカード、バッジを満たす</li>
+<li>ABC Ginto Nord 800(ヒーロー 82px)の重い大文字ディスプレイ書体が 16px / 400 の本文の上で叫ぶ</li>
+<li>柔らかく玩具的なジオメトリ: コントロールは 12-16px、メディアとフィーチャーパネルは 40px、象徴的な形は最大 120px</li>
+<li>ページのリズム: ダークインディゴのヒーロー、グラデーションとダークのフィーチャーカード、ブラックのショーケースバンド、ブループルのマーキー / CTA バンド、巨大ワードマークのフッター</li>
+</ul>
+<h3 class="md-h3">Do's and Don'ts</h3>
+<p>インディゴのキャンバスから始め、動くグラデーションに空気感を担わせる。グリーンは最も意図の強い CTA 一つに、ブループルはそれ以外のアクション全般に使う。メディアとフィーチャーパネルは 40px 以上と大胆に丸める。キャンバスをニュートラルグレーまたは純黒で平坦にせず、見出しを控えめな中間の太さにせず、奥行きのためにドロップシャドウに頼らず、4 番目に大きなアクセントカラーを持ち込まないこと — ブループル、グリーン、マゼンタで完結する。</p></div>
+  </div>
+</section>
+
+<section class="section seo-faq" id="faq">
+<h2 data-lang-content data-en="Frequently Asked Questions" data-ko="자주 묻는 질문" data-ja="よくある質問">よくある質問</h2>
+<div class="seo-qa"><h3>Q. What are Discord&#x27;s brand colors?</h3><p data-lang-content data-en="The Discord palette uses 13 colors, led by Blurple (#5865f2), On-primary (#ffffff), Electric Green (#35ed7e), Vibrant Magenta (#ec48bd), Link Cyan (#00b0f4). The primary brand color is Blurple (#5865f2)." data-ko="Discord 팔레트는 13개 컬러로 구성되며, 대표적으로 Blurple (#5865f2), On-primary (#ffffff), Electric Green (#35ed7e), Vibrant Magenta (#ec48bd), Link Cyan (#00b0f4)를 사용합니다. 주요 브랜드 컬러는 Blurple (#5865f2)입니다." data-ja="Discordのパレットは13色で構成され、代表色は Blurple (#5865f2), On-primary (#ffffff), Electric Green (#35ed7e), Vibrant Magenta (#ec48bd), Link Cyan (#00b0f4) です。メインブランドカラーは Blurple（#5865f2）です。">Discordのパレットは13色で構成され、代表色は Blurple (#5865f2), On-primary (#ffffff), Electric Green (#35ed7e), Vibrant Magenta (#ec48bd), Link Cyan (#00b0f4) です。メインブランドカラーは Blurple（#5865f2）です。</p></div>
+<div class="seo-qa"><h3>Q. What fonts does the Discord design system use?</h3><p data-lang-content data-en="Display type is set in ABC Ginto Nord at 82px / weight 800, while body and UI text uses ABC Ginto at 14px / weight 500." data-ko="디스플레이 타입은 ABC Ginto Nord 82px / 굵기 800, 본문과 UI 텍스트는 ABC Ginto 14px / 굵기 500를 사용합니다." data-ja="ディスプレイは ABC Ginto Nord 82px / ウェイト 800、本文と UI は ABC Ginto 14px / ウェイト 500 を使います。">ディスプレイは ABC Ginto Nord 82px / ウェイト 800、本文と UI は ABC Ginto 14px / ウェイト 500 を使います。</p></div>
+<div class="seo-qa"><h3>Q. What kind of website is Discord?</h3><p data-lang-content data-en="Discord is a Productivity &amp; SaaS brand. Its design system documents 13 colors, 10 type styles and a 7-step border-radius scale." data-ko="Discord는 생산성·SaaS 브랜드입니다. 이 페이지에는 13개 컬러, 10개 타이포 스타일, 7개 보더 반경 스케일이 정리되어 있습니다." data-ja="Discordは生産性・SaaSブランドです。このページには 13 色、10 種のタイポグラフィ、7 段階のボーダー半径がまとめられています。">Discordは生産性・SaaSブランドです。このページには 13 色、10 種のタイポグラフィ、7 段階のボーダー半径がまとめられています。</p></div>
+<div class="seo-qa"><h3>Q. What border radius values does Discord use?</h3><p data-lang-content data-en="The radius scale runs from 6 (6px) to 120 (120px): 6 (6px), 12 (12px), 14 (14px), 16 (16px), 40 (40px), 120 (120px)." data-ko="반경 스케일은 6 (6px)에서 120 (120px)까지 6 (6px), 12 (12px), 14 (14px), 16 (16px), 40 (40px), 120 (120px) 순서로 구성됩니다." data-ja="半径スケールは 6 (6px) から 120 (120px) まで 6 (6px), 12 (12px), 14 (14px), 16 (16px), 40 (40px), 120 (120px) の順で使われます。">半径スケールは 6 (6px) から 120 (120px) まで 6 (6px), 12 (12px), 14 (14px), 16 (16px), 40 (40px), 120 (120px) の順で使われます。</p></div>
+<div class="seo-qa"><h3>Q. Where can I see the Discord design system?</h3><p data-lang-content data-en="This page shows Discord&#x27;s color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese." data-ko="이 페이지에서 Discord의 컬러 팔레트, 타이포그래피, 컴포넌트, 보더 반경, 디자인 철학을 영어·한국어·일본어로 확인할 수 있습니다." data-ja="このページで Discord のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。">このページで Discord のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。</p></div>
+</section>
+<section class="section seo-related" id="related"><h2 data-lang-content data-en="Related Design Systems" data-ko="관련 디자인 시스템" data-ja="関連デザインシステム">関連デザインシステム</h2><div class="seo-related-grid"><a class="seo-related-card" href="/ja/companies/cal" title="Cal.com Design System"><span class="seo-related-dots"><i style="background:#111111"></i><i style="background:#242424"></i><i style="background:#e5e7eb"></i></span><span>Cal.com</span></a><a class="seo-related-card" href="/ja/companies/intercom" title="Intercom Design System"><span class="seo-related-dots"><i style="background:#111111"></i><i style="background:#ffffff"></i><i style="background:#111111"></i></span><span>Intercom</span></a><a class="seo-related-card" href="/ja/companies/linear.app" title="Linear Design System"><span class="seo-related-dots"><i style="background:#5e6ad2"></i><i style="background:#ffffff"></i><i style="background:#828fff"></i></span><span>Linear</span></a><a class="seo-related-card" href="/ja/companies/mintlify" title="Mintlify Design System"><span class="seo-related-dots"><i style="background:#0a0a0a"></i><i style="background:#ffffff"></i><i style="background:#00d4a4"></i></span><span>Mintlify</span></a><a class="seo-related-card" href="/ja/companies/notion" title="Notion Design System"><span class="seo-related-dots"><i style="background:#5645d4"></i><i style="background:#4534b3"></i><i style="background:#3a2a99"></i></span><span>Notion</span></a><a class="seo-related-card" href="/ja/companies/resend" title="Resend Design System"><span class="seo-related-dots"><i style="background:#fcfdff"></i><i style="background:#000000"></i><i style="background:#fcfdff"></i></span><span>Resend</span></a></div></section>
+<footer>
+  <span data-lang="footer">Built from awesome-design-md &mdash; 76 design systems</span> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/research/">Research</a> &middot; <a href="https://github.com/flffkaos-pixel/everyone-s-design">GitHub</a>
+</footer>
+
+<script>
+const L10N = {
+  en: {"back":"&larr; Back to all designs","color_palette":"Color Palette","typography":"Typography","components":"Components","border_radius":"Border Radius","design_philosophy":"Design Philosophy","homepage_example":"Homepage Example","footer":"Built from awesome-design-md &mdash; {count} designs"},
+  ko: {"back":"&larr; 모든 디자인으로 돌아가기","color_palette":"컬러 팔레트","typography":"타이포그래피","components":"컴포넌트","border_radius":"모서리 반경","design_philosophy":"디자인 철학","homepage_example":"홈페이지 예시","footer":"awesome-design-md 기반 &mdash; {count}개 디자인 시스템"},
+  ja: {"back":"&larr; すべてのデザインに戻る","color_palette":"カラーパレット","typography":"タイポグラフィ","components":"コンポーネント","border_radius":"ボーダー半径","design_philosophy":"デザイン哲学","homepage_example":"ホームページ例","footer":"awesome-design-md ベース &mdash; {count}のデザインシステム"}
+};
+function setLang(lang){
+  document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-lang]").forEach(el => {
+    const key = el.dataset.lang;
+    if (L10N[key] && L10N[key][lang]) el.innerHTML = L10N[key][lang].replace("{count}", "76");
+  });
+  document.querySelectorAll("[data-lang-content]").forEach(el => {
+    const val = el.getAttribute("data-" + lang);
+    if (val) el.textContent = val;
+  });
+  document.querySelectorAll("[data-lang-body]").forEach(container => {
+    ["en","ko","ja"].forEach(l => {
+      container.querySelectorAll("[data-lang-body-" + l + "]").forEach(el => {
+        el.style.display = l === lang ? "block" : "none";
+      });
+    });
+  });
+}
+document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+  btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
+});
+const savedTheme = localStorage.getItem("theme") || "dark";
+if (savedTheme === "light") document.body.classList.add("light");
+const themeBtn = document.getElementById("themeToggle");
+if (themeBtn) {
+  themeBtn.textContent = savedTheme === "light" ? "☀️" : "🌙";
+  themeBtn.addEventListener("click", () => {
+    const isLight = document.body.classList.toggle("light");
+    localStorage.setItem("theme", isLight ? "light" : "dark");
+    themeBtn.textContent = isLight ? "☀️" : "🌙";
+  });
+}
+</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What are Discord's brand colors?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Discord palette uses 13 colors, led by Blurple (#5865f2), On-primary (#ffffff), Electric Green (#35ed7e), Vibrant Magenta (#ec48bd), Link Cyan (#00b0f4). The primary brand color is Blurple (#5865f2)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What fonts does the Discord design system use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Display type is set in ABC Ginto Nord at 82px / weight 800, while body and UI text uses ABC Ginto at 14px / weight 500."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What kind of website is Discord?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Discord is a Productivity & SaaS brand. Its design system documents 13 colors, 10 type styles and a 7-step border-radius scale."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What border radius values does Discord use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The radius scale runs from 6 (6px) to 120 (120px): 6 (6px), 12 (12px), 14 (14px), 16 (16px), 40 (40px), 120 (120px)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I see the Discord design system?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This page shows Discord's color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese."
+   }
+  }
+ ]
+}</script>
+
+<section class="tk-cta" style="max-width:900px;margin:40px auto 72px;padding:0 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <div style="border:1px solid #232733;border-radius:14px;padding:24px 26px;background:#111318">
+    <h2 style="font-size:19px;font-weight:700;margin:0 0 8px;letter-spacing:-.3px">Discord デザイントークン</h2>
+    <p style="font-size:14px;color:#a9b0be;line-height:1.7;margin:0 0 16px">Discord のカラーパレットとタイポグラフィスケールを、機械が読めるトークンとして書き出しました。CSS カスタムプロパティとしてそのまま組み込むか、トークンパイプラインへ JSON を渡してください。</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <a href="/tokens/discord.css" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;background:#0071e3;color:#fff;text-decoration:none">CSS をダウンロード</a>
+      <a href="/tokens/discord.json" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">JSON をダウンロード</a>
+      <a href="/ja/tokens/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">76 ブランドすべて</a>
+      <a href="/ja/pro/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">Pro パック: Figma, Tailwind, React</a>
+    </div>
+    <p style="font-size:12px;color:#6f7683;margin:16px 0 0">このトークンで構築する: <a href="https://www.figma.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Figma</a> &middot; <a href="https://tailwindcss.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Tailwind CSS</a> &middot; <a href="https://fontshare.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Fontshare</a></p>
+  </div>
+</section>
+</body>
+</html>

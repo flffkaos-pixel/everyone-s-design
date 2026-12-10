@@ -1,0 +1,686 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figma デザインシステム - カラーパレット、フォント、コンポーネント | Everyone's Design</title>
+<meta name="description" content="Figma のウェブサイトデザインシステムを分析しました。HEX カラー 20 個、タイポグラフィスタイル 12 個、コンポーネント 23 個、角丸半径の値を確認して CSS 変数としてそのまま取り込めます。">
+<meta name="keywords" content="Figma, design system, UI design, design tokens, color palette, typography, brand design">
+<meta name="author" content="Everyone's Design">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a10b2e74042cf8d007b">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://www.google-analytics.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://ep1.adtrafficquality.google">
+<link rel="preconnect" href="https://ep2.adtrafficquality.google">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HR5F82LKBW');
+</script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://everyonesdesign.pages.dev/ja/companies/figma">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/companies/figma">
+<link rel="alternate" hreflang="ko" href="https://everyonesdesign.pages.dev/ko/companies/figma">
+<link rel="alternate" hreflang="ja" href="https://everyonesdesign.pages.dev/ja/companies/figma">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/companies/figma">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Figma Design System &mdash; Everyone's Design">
+<meta property="og:description" content="A confident black-and-white editorial frame interrupted by oversized, hand-cut pastel color blocks. The marketing canvas is rigorously monochrome — figmaSans variable type, pure white surfaces, pure b">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/companies/figma">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta name="twitter:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:image:alt" content="Everyone's Design — visual design systems from iconic brands">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:site_name" content="Everyone's Design">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Figma Design System &mdash; Everyone's Design">
+<meta name="twitter:description" content="A confident black-and-white editorial frame interrupted by oversized, hand-cut pastel color blocks. The marketing canvas is rigorously monochrome — figmaSans variable type, pure white surfaces, pure b">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Figma Design System",
+ "keywords": "Figma design system, Figma colors, Figma typography, Figma brand",
+ "datePublished": "2026-05-19",
+ "dateModified": "2026-10-02",
+ "articleSection": "Design & Creative Tools",
+ "author": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/"
+ },
+ "description": "A confident black-and-white editorial frame interrupted by oversized, hand-cut pastel color blocks. The marketing canvas is rigorously monochrome — figmaSans",
+ "url": "https://everyonesdesign.pages.dev/companies/figma",
+ "image": "https://everyonesdesign.pages.dev/og-image.png",
+ "inLanguage": "en",
+ "about": {
+  "@type": "Thing",
+  "name": "Figma Design System"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Everyone's Design",
+  "url": "https://everyonesdesign.pages.dev/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://everyonesdesign.pages.dev/icon.png"
+  },
+  "sameAs": [
+   "https://github.com/flffkaos-pixel"
+  ]
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://everyonesdesign.pages.dev/companies/figma"
+ }
+}</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{"@type":"ListItem","position":1,"name":"Everyone's Design","item":"https://everyonesdesign.pages.dev/"},
+{"@type":"ListItem","position":2,"name":"Figma","item":"https://everyonesdesign.pages.dev/companies/figma"}
+]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "speakable": {"@type": "SpeakableSpecification", "xpath": ["/html/body//header//h1", "/html/body//header//p[@class='desc-text']", "/html/body//section[1]//h2"]}, "name": "Figma Design System", "inLanguage": ["en", "ko", "ja"]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#86868b;--lang-bar-bg:rgba(10,10,10,0.95);--lang-bar-border:#222;--btn-border:#333;--btn-color:#9d9d9d;--btn-active-bg:#ffffff;--btn-active-color:#000000;--footer-border:#222;--h2-border:#222;--body-section-bg:#141414}
+body.light{--bg:#ffffff;--text:#1d1d1f;--card:#f5f5f7;--card-border:#e5e5e5;--muted:#999;--soft:#6e6e73;--lang-bar-bg:rgba(255,255,255,0.95);--lang-bar-border:#e5e5e5;--btn-border:#d2d2d7;--btn-color:#86868b;--btn-active-bg:#0071e3;--btn-active-color:#ffffff;--footer-border:#e5e5e5;--h2-border:#e5e5e5;--body-section-bg:#f5f5f7}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s}
+.lang-bar{position:sticky;top:0;z-index:100;background:var(--lang-bar-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--lang-bar-border);padding:0 24px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.lang-bar .lang-left a{color:var(--soft);text-decoration:none;font-size:13px;transition:color .15s}
+.lang-bar .lang-left a:hover{color:var(--text)}
+.lang-bar .lang-right{display:flex;align-items:center;gap:8px}
+.lang-selector{display:flex;gap:4px}
+.lang-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.lang-btn.active{background:var(--btn-active-bg);color:var(--btn-active-color);border-color:var(--btn-active-bg)}
+.lang-btn:hover:not(.active){color:var(--text);border-color:var(--soft)}
+.theme-btn{background:transparent;border:1px solid var(--btn-border);color:var(--btn-color);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;transition:all .15s;font-weight:500;font-family:inherit}
+.theme-btn:hover{color:var(--text);border-color:var(--soft)}
+.breadcrumb{max-width:1200px;margin:0 auto;padding:16px 24px 0;font-size:12px;color:var(--muted)}
+.breadcrumb a{color:var(--soft);text-decoration:none}
+.breadcrumb a:hover{color:var(--text)}
+.hero{max-width:1200px;margin:0 auto;padding:32px 24px 20px}
+.hero h1{font-size:28px;font-weight:700;letter-spacing:-0.5px}
+.hero .desc-text{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.6;max-width:800px}
+.section{max-width:1200px;margin:0 auto;padding:0 24px 32px}
+.section h2{font-size:16px;font-weight:600;margin-bottom:12px;padding-bottom:5px;border-bottom:1px solid var(--h2-border)}
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}
+.swatch-card{border-radius:8px;padding:14px;min-height:64px;display:flex;align-items:flex-end;cursor:default}
+.swatch-card:hover{transform:scale(1.03);transition:transform .15s}
+.swatch-label{display:flex;flex-direction:column;gap:1px;font-size:12px}
+.swatch-label strong{font-size:12px;font-weight:600}
+.types-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.type-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.type-sample{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:8px;color:var(--text)}
+.type-meta{font-size:12px;color:var(--muted)}
+.type-meta strong{display:block;font-size:12px;color:var(--soft)}
+.comps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.comp-card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--card-border)}
+.comp-preview{text-align:center;margin-bottom:8px;font-size:12px;font-weight:500}
+.comp-meta{font-size:12px;color:var(--muted)}
+.comp-meta strong{display:block;font-size:12px;color:var(--soft)}
+.radius-grid{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.radius-item{display:flex;flex-direction:column;align-items:center;gap:4px}
+.radius-sample{flex-shrink:0;border:2px solid var(--card-border)}
+.radius-label{font-size:12px;color:var(--muted)}
+.body-section{background:var(--body-section-bg);border-radius:12px;padding:24px;max-height:400px;overflow-y:auto;border:1px solid var(--card-border)}
+.body-section::-webkit-scrollbar{width:6px}
+.body-section::-webkit-scrollbar-thumb{background:var(--card-border);border-radius:3px}
+.body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
+.body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
+.body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section ul{margin:4px 0;padding-left:16px}
+.body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
+.body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
+.body-section strong{color:var(--text)}
+.empty-state{color:var(--muted);font-size:13px;padding:6px 0}
+.preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+footer a:hover{color:var(--text)}
+
+.body-section a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
+</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<style>
+.seo-faq,.seo-related{--sf-bg:rgba(127,127,127,.07);--sf-bd:rgba(127,127,127,.28)}
+.seo-qa{margin:0 0 12px;padding:14px 16px;background:var(--sf-bg);border:1px solid var(--sf-bd);border-radius:12px}
+.seo-qa h3{font-size:15px;margin:0 0 6px;font-weight:600}
+.seo-qa p{margin:0;font-size:14.5px;line-height:1.65;opacity:.85}
+.seo-related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+.seo-related-card{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--sf-bd);border-radius:12px;background:var(--sf-bg);color:inherit;text-decoration:none;font-size:14px;font-weight:600;transition:border-color .15s,transform .15s}
+.seo-related-card:hover{border-color:#5865f2;transform:translateY(-2px)}
+.seo-related-dots{display:flex;gap:3px;flex:0 0 auto}
+.seo-related-dots i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(127,127,127,.35)}
+</style>
+<style>.lang-btn{text-decoration:none;display:inline-block;line-height:1.5}</style>
+</head>
+<body>
+
+<nav class="lang-bar" aria-label="Language selector">
+  <div class="lang-left"><a href="/ja/" data-lang="back">← すべてのデザインに戻る</a></div>
+  <div class="lang-right">
+    <div class="lang-selector">
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/figma" hreflang="ko">한국어</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/figma" hreflang="en">English</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/figma" hreflang="ja">日本語</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/ja/">Everyone's Design</a> <span>/</span> <span>Figma</span>
+</nav>
+<main>
+<header class="hero">
+  <h1>Figma</h1>
+  <div class="desc-wrap">
+    <p class="desc-text" data-lang-content data-en="A confident black-and-white editorial frame interrupted by oversized, hand-cut pastel color blocks. The marketing canvas is rigorously monochrome — figmaSans variable type, pure white surfaces, pure black ink, pill-shaped CTAs — while each story section drops the page into a saturated lime, lavender, cream, mint, or pink panel that reads like a sticky note placed on a clean desk. The result is a d" data-ko="손으로 자른 대형 파스텔 컬러 블록이 자신감 넘치는 흑백 편집 프레임을 방해합니다. 마케팅 캔버스는 엄격한 단색(figmaSans 가변 유형, 순백색 표면, 순검정색 잉크, 알약 모양의 CTA)으로 구성되어 있으며, 각 스토리 섹션은 깨끗한 책상 위에 놓인 스티커 메모처럼 읽히는 강렬한 라임, 라벤더, 크림, 민트 또는 분홍색 패널에 페이지를 배치합니다. 그 결과 기술적인 동시에 즐거운 느낌을 주는 디자인 시스템, 즉 색상을 좋아하는 사람들이 만든 진지한 작업을 위한 도구가 탄생했습니다." data-ja="自信に満ちた白黒の編集フレームに、ハンドカットされた特大のパステル カラー ブロックが割り込まれています。マーケティング キャンバスは厳密にモノクロであり、figmaSans の可変タイプ、純白の表面、純黒のインク、丸薬の形の CTA で構成されていますが、ストーリーの各セクションではページが飽和したライム、ラベンダー、クリーム、ミント、またはピンクのパネルにドロップされ、きれいな机の上に置かれた付箋のように見えます。その結果、技術的でありながら楽しいデザイン システムが誕生しました。色を愛する人々によって作られた、本格的な作業のためのツールです。">自信に満ちた白黒の編集フレームに、ハンドカットされた特大のパステル カラー ブロックが割り込まれています。マーケティング キャンバスは厳密にモノクロであり、figmaSans の可変タイプ、純白の表面、純黒のインク、丸薬の形の CTA で構成されていますが、ストーリーの各セクションではページが飽和したライム、ラベンダー、クリーム、ミント、またはピンクのパネルにドロップされ、きれいな机の上に置かれた付箋のように見えます。その結果、技術的でありながら楽しいデザイン システムが誕生しました。色を愛する人々によって作られた、本格的な作業のためのツールです。</p>
+  </div>
+</header>
+
+<section class="section">
+  <h2 data-lang="homepage_example">ホームページ事例</h2>
+  <a href="https://figma.com" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:14px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s" onmouseover="this.style.transform='scale(1.01)';this.style.boxShadow='0 4px 24px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='none'"><div class="preview-wrap">
+    
+<div class="preview-showcase" style="background:#ffffff;color:#000000">
+  <div class="pu-header" style="display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #e6e6e6">
+    <strong style="font-size:17px;color:#000000">Figma</strong>
+    <div style="display:flex;gap:14px;font-size:12px;color:#3f3f3f">
+      <span>Products</span><span>Support</span><span data-lang="sign_up">無料登録</span>
+    </div>
+  </div>
+  <div style="background:#ffffff;padding:32px 20px;text-align:center">
+    <h3 style="font-size:22px;font-weight:700;color:#000000;margin-bottom:4px">Figma Pro</h3>
+    <p style="font-size:12px;color:#3f3f3f;margin-bottom:14px">Next-generation innovation. Engineered for excellence.</p>
+    <span style="display:inline-block;background:#000000;color:#ffffff;padding:10px 28px;border-radius:50px;font-size:12px;font-weight:600" data-lang="learn_more">詳しくみる</span>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr)">
+    <div style="padding:16px 12px;text-align:center;border-top:1px solid #e6e6e6;"><div style="width:24px;height:24px;border-radius:50%;background:#000000;margin:0 auto 4px"></div><div style="font-size:12px;font-weight:600;color:#000000">Feature A</div><div style="font-size:12px;color:#3f3f3f">Innovative</div></div><div style="padding:16px 12px;text-align:center;border-top:1px solid #e6e6e6;border-left:1px solid #e6e6e6"><div style="width:24px;height:24px;border-radius:50%;background:#ffffff;margin:0 auto 4px"></div><div style="font-size:12px;font-weight:600;color:#000000">Feature B</div><div style="font-size:12px;color:#3f3f3f">Innovative</div></div><div style="padding:16px 12px;text-align:center;border-top:1px solid #e6e6e6;border-left:1px solid #e6e6e6"><div style="width:24px;height:24px;border-radius:50%;background:#000000;margin:0 auto 4px"></div><div style="font-size:12px;font-weight:600;color:#000000">Feature C</div><div style="font-size:12px;color:#3f3f3f">Innovative</div></div>
+  </div>
+  <div style="border-top:1px solid #e6e6e6;padding:10px 20px;text-align:center;font-size:12px;color:#3f3f3f">&copy; 2026 Figma</div>
+</div>
+  </div>
+</a></section>
+
+<section class="section">
+  <h2 data-lang="color_palette">カラーパレット</h2>
+  <div class="palette-grid"><div class="swatch-card" style="background:#000000"><div class="swatch-label" style="color:#ffffff"><strong>primary</strong><span>#000000</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>on-primary</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#000000"><div class="swatch-label" style="color:#ffffff"><strong>ink</strong><span>#000000</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>canvas</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#000000"><div class="swatch-label" style="color:#ffffff"><strong>inverse-canvas</strong><span>#000000</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>inverse-ink</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#ffffff"><div class="swatch-label" style="color:#000000"><strong>on-inverse-soft</strong><span>#ffffff</span></div></div><div class="swatch-card" style="background:#e6e6e6"><div class="swatch-label" style="color:#000000"><strong>hairline</strong><span>#e6e6e6</span></div></div><div class="swatch-card" style="background:#f1f1f1"><div class="swatch-label" style="color:#000000"><strong>hairline-soft</strong><span>#f1f1f1</span></div></div><div class="swatch-card" style="background:#f7f7f5"><div class="swatch-label" style="color:#000000"><strong>surface-soft</strong><span>#f7f7f5</span></div></div><div class="swatch-card" style="background:#dceeb1"><div class="swatch-label" style="color:#000000"><strong>block-lime</strong><span>#dceeb1</span></div></div><div class="swatch-card" style="background:#c5b0f4"><div class="swatch-label" style="color:#000000"><strong>block-lilac</strong><span>#c5b0f4</span></div></div><div class="swatch-card" style="background:#f4ecd6"><div class="swatch-label" style="color:#000000"><strong>block-cream</strong><span>#f4ecd6</span></div></div><div class="swatch-card" style="background:#efd4d4"><div class="swatch-label" style="color:#000000"><strong>block-pink</strong><span>#efd4d4</span></div></div><div class="swatch-card" style="background:#c8e6cd"><div class="swatch-label" style="color:#000000"><strong>block-mint</strong><span>#c8e6cd</span></div></div><div class="swatch-card" style="background:#f3c9b6"><div class="swatch-label" style="color:#000000"><strong>block-coral</strong><span>#f3c9b6</span></div></div><div class="swatch-card" style="background:#1f1d3d"><div class="swatch-label" style="color:#ffffff"><strong>block-navy</strong><span>#1f1d3d</span></div></div><div class="swatch-card" style="background:#ff3d8b"><div class="swatch-label" style="color:#000000"><strong>accent-magenta</strong><span>#ff3d8b</span></div></div><div class="swatch-card" style="background:#1ea64a"><div class="swatch-label" style="color:#000000"><strong>semantic-success</strong><span>#1ea64a</span></div></div><div class="swatch-card" style="background:#000000"><div class="swatch-label" style="color:#ffffff"><strong>overlay-scrim</strong><span>#000000</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="typography">タイポグラフィ</h2>
+  <div class="types-grid"><div class="type-card"><div class="type-sample" style="font-family:figmaSans;font-size:86px;font-weight:340;line-height:1.0;letter-spacing:-1.72px">Figma</div><div class="type-meta"><strong>display-xl</strong><span>86px &middot; weight 340</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaSans;font-size:64px;font-weight:340;line-height:1.1;letter-spacing:-0.96px">Figma</div><div class="type-meta"><strong>display-lg</strong><span>64px &middot; weight 340</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaSans;font-size:26px;font-weight:540;line-height:1.35;letter-spacing:-0.26px">Figma</div><div class="type-meta"><strong>headline</strong><span>26px &middot; weight 540</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaSans;font-size:26px;font-weight:340;line-height:1.35;letter-spacing:-0.26px">Figma</div><div class="type-meta"><strong>subhead</strong><span>26px &middot; weight 340</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaSans;font-size:24px;font-weight:700;line-height:1.45;letter-spacing:0">Figma</div><div class="type-meta"><strong>card-title</strong><span>24px &middot; weight 700</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaSans;font-size:20px;font-weight:330;line-height:1.4;letter-spacing:-0.14px">Figma</div><div class="type-meta"><strong>body-lg</strong><span>20px &middot; weight 330</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaSans;font-size:18px;font-weight:320;line-height:1.45;letter-spacing:-0.26px">Figma</div><div class="type-meta"><strong>body</strong><span>18px &middot; weight 320</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaSans;font-size:16px;font-weight:330;line-height:1.45;letter-spacing:-0.14px">Figma</div><div class="type-meta"><strong>body-sm</strong><span>16px &middot; weight 330</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaSans;font-size:20px;font-weight:480;line-height:1.4;letter-spacing:-0.10px">Figma</div><div class="type-meta"><strong>link</strong><span>20px &middot; weight 480</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaSans;font-size:20px;font-weight:480;line-height:1.4;letter-spacing:-0.10px">Figma</div><div class="type-meta"><strong>button</strong><span>20px &middot; weight 480</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaMono;font-size:18px;font-weight:400;line-height:1.3;letter-spacing:0.54px">Figma</div><div class="type-meta"><strong>eyebrow</strong><span>18px &middot; weight 400</span></div></div><div class="type-card"><div class="type-sample" style="font-family:figmaMono;font-size:12px;font-weight:400;line-height:1.0;letter-spacing:0.60px">Figma</div><div class="type-meta"><strong>caption</strong><span>12px &middot; weight 400</span></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="components">コンポーネント</h2>
+  <div class="comps-grid"><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:50px;padding:10px 20px">button-primary</div><div class="comp-meta"><strong>button-primary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:50px;padding:12px 20px">button-primary-pressed</div><div class="comp-meta"><strong>button-primary-pressed</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:50px;padding:8px 18px 10px">button-secondary</div><div class="comp-meta"><strong>button-secondary</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:8px 12px">button-tertiary-text</div><div class="comp-meta"><strong>button-tertiary-text</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f7f7f5;color:#000000;border-radius:9999px;padding:12px 20px">button-icon-circular</div><div class="comp-meta"><strong>button-icon-circular</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:12px 20px">button-icon-circular-inverse</div><div class="comp-meta"><strong>button-icon-circular-inverse</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ff3d8b;color:#000000;border-radius:50px;padding:10px 18px">button-magenta-promo</div><div class="comp-meta"><strong>button-magenta-promo</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:50px;padding:8px 18px">pricing-tab-default</div><div class="comp-meta"><strong>pricing-tab-default</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:50px;padding:8px 18px">pricing-tab-selected</div><div class="comp-meta"><strong>pricing-tab-selected</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:12px 14px">text-input</div><div class="comp-meta"><strong>text-input</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:8px;padding:12px 14px">text-input-focused</div><div class="comp-meta"><strong>text-input-focused</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:24px;padding:24px">pricing-card</div><div class="comp-meta"><strong>pricing-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:2px;padding:12px 20px">pricing-card-feature-row</div><div class="comp-meta"><strong>pricing-card-feature-row</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#dceeb1;color:#000000;border-radius:24px;padding:48px">color-block-section</div><div class="comp-meta"><strong>color-block-section</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#c5b0f4;color:#000000;border-radius:24px;padding:48px">color-block-section-lilac</div><div class="comp-meta"><strong>color-block-section-lilac</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#1f1d3d;color:#ffffff;border-radius:24px;padding:48px">color-block-section-navy</div><div class="comp-meta"><strong>color-block-section-navy</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#c5b0f4;color:#000000;border-radius:8px;padding:16px 24px">promo-banner-lilac</div><div class="comp-meta"><strong>promo-banner-lilac</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f7f7f5;color:#000000;border-radius:8px;padding:16px">template-card</div><div class="comp-meta"><strong>template-card</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#f7f7f5;color:#000000;border-radius:8px;padding:24px">feature-illustration-tile</div><div class="comp-meta"><strong>feature-illustration-tile</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:2px;padding:12px 20px">top-nav</div><div class="comp-meta"><strong>top-nav</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#000000;color:#ffffff;border-radius:2px;padding:12px 20px">marquee-strip</div><div class="comp-meta"><strong>marquee-strip</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:9999px;padding:12px 20px">comparison-checkmark</div><div class="comp-meta"><strong>comparison-checkmark</strong></div></div><div class="comp-card"><div class="comp-preview" style="background:#ffffff;color:#000000;border-radius:2px;padding:64px 32px">footer</div><div class="comp-meta"><strong>footer</strong></div></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="border_radius">ボーダー半径</h2>
+  <div class="radius-grid"><div class="radius-item"><div class="radius-sample" style="border-radius:2px;width:48px;height:48px;background:#000000"></div><span class="radius-label">xs (2px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:6px;width:48px;height:48px;background:#000000"></div><span class="radius-label">sm (6px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:8px;width:48px;height:48px;background:#000000"></div><span class="radius-label">md (8px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:24px;width:48px;height:48px;background:#000000"></div><span class="radius-label">lg (24px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:32px;width:48px;height:48px;background:#000000"></div><span class="radius-label">xl (32px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:50px;width:48px;height:48px;background:#000000"></div><span class="radius-label">pill (50px)</span></div><div class="radius-item"><div class="radius-sample" style="border-radius:9999px;width:48px;height:48px;background:#000000"></div><span class="radius-label">full (9999px)</span></div></div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_philosophy">デザイン哲学</h2>
+  <div class="body-section" data-lang-body>
+    
+    
+    <div data-lang-body-ja><h3 class="md-h3">概要</h3>
+<p>Figma のマーケティング キャンバスは、システム レベルでは、エディターのクリーンな白黒フレームです。クロム (トップ ナビゲーション、ボディ タイプ、フッター、プライマリ CTA) はモノクロです。見出しは、積極的なネガティブ トラッキングを備えた `figmaSans` で設定された特大の `` であり、ボディ コピーは同じ変数ファミリーのウェイト 320 ～ 340 の周りに浮かんでおり、小さなモノラル `` および `` ラベル (figmaMono、すべて大文字、ポジティブ トラッキング) がセクション マーカーとして機能します。すべての CTA は錠剤 — `` — であり、サイト全体の主なアクションは、同じ黒の `` と同じ白の `` を組み合わせたものです。</p>
+<p>このデザインをユニークにしているのは、これらのモノクロのブックエンド**の間**で起こっていることです。ページは、特大のパステルカラーの**カラーブロックセクション** (ライム、ラベンダー、クリーム、ミント、ピンク、コーラル、深いネイビー) に繰り返し落ちます。これらのセクションは、__CODEBCK_709___ のコーナーと__CODEBCK_710___ の内部パディングを備えたコンテンツ幅全体に広がっています。これらのブロックは、ストーリーテリングが存在する場所です。それらはカードに組み込まれたアクセントではありません。デザイナーがきれいな壁に巨大な付箋を並べるように、ビューポート全体に相当する垂直方向のスペースを占有します。 FigJam はパステルが最も多く含まれており、ホームページはフルセットを通して循環し、価格設定ページはライムの FAQ パネルで終わります。語彙は同じですが、ルートごとにリズムが異なります。</p>
+<p>これはコントラストに基づいて構築されたシステムです。モノクロ クロムによりカラー ブロックは装飾的ではなく意図的なものに感じられ、カラー ブロックによりモノクロ クロムはエンタープライズ SaaS ではなく編集用紙のように感じられます。密度は十分で、表示サイズに対して行の高さは厳しく、カラー ブロックや信頼性の高いタイポグラフィがすでに行っている作業を実行するために、インターフェイスは影やグラデーションに手を伸ばすことはありません。</p>
+<p>_**主な特徴:**</p>
+<ul>
+<li>モノクロ システム コア: `` (黒) および `` (白) には、すべての CTA、すべての本文行、すべてのフッター リンクが含まれます。</li>
+<li>特大のパステル **カラーブロック セクション** (``、__CODEBCK_714___、__CODEBCK_715___、__CODEBCK_716___、__CODEBCK_717___、__CODEBCK_718___、__CODEBCK_719___) は、すべての長編の物語のリズムを定義しますページ。</li>
+<li>ピルは唯一のボタン形状です。テキスト CTA の場合は ``、アイコン ボタンの場合は `` です。どこにも四角いボタンがありません。</li>
+<li>`figmaSans` 異常に細かいウェイト増分 (320、330、340、450、480、540) で使用される可変書体 — タイプ システムは、複数のウェイト ファミリではなく、屈曲する単一の音声として読み取られます。</li>
+<li>ディスプレイ サイズでの狭い負の文字間隔 (86 ピクセルで -1.72 ピクセル、64 ピクセルで -0.96 ピクセル) により、自信に満ちた編集リズムが生まれます。</li>
+<li>`figmaMono` カテゴリ ラベル、眉毛、およびキャプション用に予約されています。表示タイプと競合せずに分類にフラグを立てるため、常に大文字でポジティブなトラッキングを行います。</li>
+<li>カラーブロック ページのリズム (ホーム): 白のヒーロー → マーキー ストリップ → 白のフィーチャー → ライム システム ブロック → 海軍船舶製品ブロック → コーラル開発者ブロック → 白のテンプレート グリッド → 白のフッター。</li>
+</ul>
+<h3 class="md-h3">色</h3>
+<p>> ソース ページ: figma.com (ホーム)、/design/、/figjam/brainstorming-tool/、/pricing/、/contact/。</p>
+<h4 class="md-h4">ブランドとアクセント_</h4>
+<ul>
+<li>**黒** ({colors.primary}): システムのプライマリ。 すべての主要 CTA、すべての見出し、すべての本文行、マーキー ストリップ、暗いセクションの逆キャンバス。</li>
+<li>**白** ({colors.on-primary}): 黒い表面の反転テキスト。また、2 番目のピル ボタンの前景として使用されるキャンバスの色 (``)。</li>
+<li>**マゼンタ プロモーション** ({colors.accent-magenta}): プロモーション インライン ボタン用に予約された単一の飽和 CTA ピンク — たとえば、ライラック色の「Save your Spot」リリース ノート バナーに表示されます。ほとんど使用しないでください。セクションの色ではありません。</li>
+</ul>
+<h4 class="md-h4">表面</h4>
+<ul>
+<li>**キャンバス** ({colors.canvas}): デフォルトのページ背景とすべての白いカードの本文。</li>
+<li>**反転キャンバス** ({colors.inverse-canvas}): フッター、マーキー ストリップ、および「出荷製品」スタイルのストーリー セクションのサブセット。</li>
+<li>**Surface Soft** ({colors.surface-soft}): アイコン ボタン、テンプレート カード、フィーチャー イラスト タイルが白いキャンバス上に配置されるときに使用されるオフホワイトのタイル背景。</li>
+<li>**ヘアライン** ({colors.hairline}): フォーム入力、価格設定カード、および表の区切り線に 1 ピクセルの境界線を付けます。</li>
+<li>**ヘアライン ソフト** ({colors.hairline-soft}): さらに微妙な区切り線 - 比較表の行区切り文字とフッター列のルール。</li>
+<li>**ブロック ライム** ({colors.block-lime}): **システム/FAQ/お問い合わせフォーム**の特徴的なカラー ブロック。ホーム、価格設定、連絡先にわたって繰り返し発生します。</li>
+<li>**ライラックをブロック** ({colors.block-lilac}): `/design/` のヒーロー ブロック。インライン リリース ノートのプロモーション バナーも含まれます。</li>
+<li>**ブロック クリーム** ({colors.block-cream}): 柔らかく温かみのある背景 — FigJam ヒーロー ストリップ、テンプレート グリッド セクション。</li>
+<li>**ブロック ミント** ({colors.block-mint}): FigJam パステル セクション。</li>
+<li>**ブロック ピンク** ({colors.block-pink}): FigJam パステル セクション。</li>
+<li>**ブロック コーラル** ({colors.block-coral}): ホーム上の「製品の発送」コーラル ストーリー ブロック。</li>
+<li>**ブロック ネイビー** ({colors.block-navy}): 濃いインディゴのストーリー ブロック — フッターの上に暗い表面のみが表示されます。</li>
+</ul>
+<h4 class="md-h4">テキスト</h4>
+<ul>
+<li>**インク** ({colors.ink}): すべての見出し、本文、およびキャプション タイプがライト サーフェス上にあります。マーケティングにおいて、これより柔らかいミッドグレーのテキストの役割はありません。ボディコピーは常に黒でウェイト 320 ～ 340 であり、ウェイト (不透明度ではなく) によって階層が決まります。</li>
+<li>**反転インク** ({colors.inverse-ink}): 逆キャンバス表面 (フッター、マーキー ストリップ、ネイビー カラー ブロック) に入力します。</li>
+<li>**オン反転ソフト** ({colors.on-inverse-soft}): 暗いセクションに対する円形のアイコン ボタンの表面に、最大 16% の不透明度で白が使用されます (トークンは基本色をキャプチャし、半透明はレンダリング時に適用されます)。</li>
+</ul>
+<h4 class="md-h4">セマンティック</h4>
+<ul>
+<li>**サクセス グリーン** ({colors.semantic-success}): 価格に関する比較表のチェックマーク。サーフェスではなく、グリフの塗りつぶしとして使用されます。</li>
+<li>**オーバーレイ スクリム** ({colors.overlay-scrim}): モーダル/ビデオ オーバーレイ サーフェスの背後で最大 60% の不透明度で黒が使用されます (トークンはベースをキャプチャし、不透明度はレンダリング時に適用されます)。</li>
+</ul>
+<h3 class="md-h3">タイポグラフィ</h3>
+<h4 class="md-h4">フォント ファミリー</h4>
+<ul>
+<li>**figmaSans** — Figma 独自の可変書体。フォールバック スタック `figmaSans Fallback, SF Pro Display, system-ui, helvetica`。可変ウェイト軸は、異常に細かい増分 (320、330、340、450、480、540、700) で実行されます。設計システムは、段階的なウェイト ファミリではなく、単一の音声変調として読み取ります。</li>
+<li>**figmaMono** — 独自の等空間。フォールバック__CODEBCK_727___。 眉毛のラベルとキャプションにのみ使用され、常に大文字で、文字間隔は正の値になります。</li>
+</ul>
+<p>OpenType `kern` はすべての役割にわたって有効です。</p>
+<h4 class="md-h4">階層_</h4>
+<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
+<p>|---|---|---|---|---|---|</p>
+<p>| `` | 86ピクセル | 340 | 1.00 | -1.72ピクセル |ヒーローの見出し (ホーム、FigJam) |</p>
+<p>| `` | 64ピクセル | 340 | 1.10 | -0.96ピクセル |セクション冒頭の見出し |</p>
+<p>| `` | 26ピクセル | 540 | 1.35 | -0.26ピクセル |カラーブロック内のストーリーブロックのタイトル |</p>
+<p>| `` | 26ピクセル | 340 | 1.35 | -0.26ピクセル |見出しに近い規模の長いイントロ段落 |</p>
+<p>| `` | 24ピクセル | 700 | 1.45 | 0 |価格帯のタイトル、機能カードのタイトル |</p>
+<p>| `` | 20ピクセル | 330 | 1.40 | -0.14ピクセル |ヒーローの本文のコピー、お問い合わせフォームのラベル |</p>
+<p>| `` | 18ピクセル | 320 | 1.45 | -0.26ピクセル |デフォルトの本文 |</p>
+<p>| `` | 16ピクセル | 330 | 1.45 | -0.14ピクセル |カード本文、フッター リンク リスト |</p>
+<p>| `` | 20ピクセル | 480 | 1.40 | -0.10ピクセル |インラインリンクの強調 |</p>
+<p>| `` | 20ピクセル | 480 | 1.40 | -0.10ピクセル |すべてのピル ボタン (プライマリおよびセカンダリ) |</p>
+<p>| `` | 18ピクセル | 400 | 1.30 | 0.54ピクセル | figmaMono 大文字セクション眉毛 |</p>
+<p>| `` | 12ピクセル | 400 | 1.00 | 0.60ピクセル | figmaMono 大文字のキャプション、フッター列見出し |</p>
+<h4 class="md-h4">原則</h4>
+<ul>
+<li>**サイズではなくウェイトがボディ コピーの階層を伝えます。** ウェイト 330 の 20 ピクセルの段落がウェイト 480 の 20 ピクセルのリンクの隣に配置されます。目はスケールを変更せずに強調を読み取ります。</li>
+<li>**負の文字間隔はサイズに応じて調整されます。** Display-xl は -1.72px をプルします。小見出しは -0.26px のみをプルします。ボディコピーはほぼゼロのままです。その結果、本体サイズでの読みやすさを犠牲にすることなく、編集感覚の表示タイプが実現しました。</li>
+<li>**Mono は分類法であり、本文ではありません。** figmaMono は眉毛とキャプション用に予約されており、段落の設定には決して使用されません。</li>
+<li>**ディスプレイの行の高さはタイトに、本体はゆったりとしています。** ディスプレイのサイズは 1.00 ～ 1.10 です。ボディは1.40〜1.45を実行します。コントラストは、見出しがグラフィックであり、本文が読み物であることを強調しています。</li>
+</ul>
+<h4 class="md-h4">フォントの代替に関する注意</h4>
+<p>figmaSans / figmaMono にアクセスせずに実装する場合、適切なオープンソース代替品は、サンの場合は **Inter** (または **Geist**)、モノの場合は **JetBrains Mono** (または **Geist Mono**) です。 可変ウェイトの Inter は、figmaSans が使用する細粒度のウェイト軸とほぼ一致しています。 Inter のわずかに高い x-height を補うために、行の高さを手動で ~0.02 下げて調整することを期待してください。</p>
+<h3 class="md-h3">レイアウト</h3>
+<h4 class="md-h4">間隔システム_</h4>
+<ul>
+<li>**ベースユニット**: 8px.</li>
+<li>**トークン (前付)**: `` 1px · `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
+<li>セクション内部のパディング: カラーブロック セクションの__CODEBCK_750___ (48ピクセル)。</li>
+<li>カード内部のパディング: 価格カードとテンプレート タイルの `` (24 ピクセル)。</li>
+<li>フォーム入力パディング: `` 縦 12 ピクセル、横 14 ピクセル</li>
+<li>ボタン パディング: ピル ボタンの場合は `` 垂直 8 ピクセル、水平 24 ピクセル `button-secondary` で抽出された非対称 `8px 18px 10px` は、錠剤の内側でタイプを光学的に微調整します。</li>
+<li>ユニバーサル リズム定数: `` (96px) — 主要なコンテンツ セクション間の垂直方向のギャップは、ホーム、価格設定、および FigJam ページにわたって保持されます。</li>
+</ul>
+<h4 class="md-h4">グリッドとコンテナ</h4>
+<ul>
+<li>コンテンツの最大幅は約 1280 ピクセル (明示的なブレークポイントの 1 つ) で、サイドガターはデスクトップの `` からモバイルの `` まで拡大します。</li>
+<li>デスクトップの価格比較と FigJam テンプレート ギャラリーの 3 列および 4 列のグリッド。</li>
+<li>カラー ブロック セクションは列グリッドを分割します。コンテンツの幅にまたがり、丸みを帯びた `` の角の内側に完全な裁ち落としがあり、その内側に見出しと本文の 1 つの編集列を配置します。</li>
+</ul>
+<h4 class="md-h4">ホワイトスペースの哲学</h4>
+<p>_ホワイトスペースは、カラーブロックに意図的な印象を与えるために使用されます。各色のパネルと次のパネルの間で、ページは白いキャンバスに戻り、__CODEBCK_761___ という一息つきます。カラー ブロック内では、活字自体に十分なサイド マージン (多くの場合、ブロックの各辺の幅の 1/4 以上) が与えられるため、パネルはコピーの壁ではなく、ポスターとして読み取れます。</p>
+<h3 class="md-h3">標高と深さ</h3>
+<p>|レベル |治療 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>| 0 (フラット) |影も境界線もありません |カラーブロックセクション、反転キャンバスフッター、ヒーローのデフォルト |</p>
+<p>| 1 (生え際) | `` の 1 ピクセル `` の境界線 |価格カード、フォーム入力、比較表のセル |</p>
+<p>| 2 (ソフトエレベーション) |微妙なドロップ シャドウ約 0 4px 16px rgba(0,0,0,0.06) |フローティング テンプレート タイル、ドロップダウン メニュー |</p>
+<p>| 3 (モーダル) |より強い影 + `` の後ろ |ビデオ/画像ライトボックス オーバーレイ |</p>
+<p>Figma のマーケティング システムは設計上影が薄いように設計されており、カラー ブロックが従来の立面図の代わりになります。ほとんどの SaaS サイトでは注意を引くために影付きの白いカードが使用されますが、Figma では飽和した背景パネルが使用されます。これにより、まれな実際の影 (クリーム セクションの上に浮かんでいるフローティング テンプレート カードなど) が注目に値する例外のように感じられます。</p>
+<h4 class="md-h4">装飾の深さ</h4>
+<ul>
+<li>**カラーブロック セクション** は、主要な深度デバイスです。 白いキャンバスからライム/ラベンダー/クリームへの変化がセクション区切りです。</li>
+<li>**FigJam の付箋スタイルのコンポーネント サムネイル** — ボード上のメモのように配置された、軸からわずかにずれたパステルの長方形 — カード スタックではなく、コラージュとして読み取れます。</li>
+<li>**埋め込まれた製品 UI モック** (Figma デザイン パネル、FigJam キャンバス スニペット) は、カラー ブロック上のフラットなコンポジションとして表示されます。内部の影は微妙で、モック内にとどまります。</li>
+</ul>
+<h3 class="md-h3">図形</h3>
+<h4 class="md-h4">境界線の半径スケール</h4>
+<p>|トークン |値 | |</p> を使用します
+<p>|---|---|---|</p>
+<p>| `` | 2ピクセル | Anchor / link decoration corners |</p>
+<p>| `` | 6ピクセル |小さなチップ、サブナビゲーション タブ |</p>
+<p>| `` | 8ピクセル |フォーム入力、リスト項目、画像フレーム |</p>
+<p>| `` | 24ピクセル |価格カード、カラーブロックセクション、大きな画像コンテナ |</p>
+<p>| `` | 32ピクセル |ヒーロー機能パネル、特大吹き出し |</p>
+<p>| `` | 50ピクセル |すべてのテキスト CTA (プライマリ、セカンダリ、タブ切り替え) |</p>
+<p>| `` | 9999ピクセル |円形のアイコン ボタン、比較表のチェックマーク グリフ |</p>
+<h4 class="md-h4">写真とイラストの幾何学</h4>
+<ul>
+<li>画像フレームは__CODEBCK_772___ (8ピクセル)を使用します。フレンドリーに感じるには十分であり、編集として読むには十分保守的です。</li>
+<li>ホーム グリッド上のテンプレート サムネイルは、__CODEBCK_773___ タイル内に配置され、埋め込みプレビューの周りに__CODEBCK_774___ の内部パディングが施されます。</li>
+<li>FigJam パステル付箋コンポーネントのサムネイルには、実際の付箋紙を模倣した小さな `` コーナーが保存されています。</li>
+<li>マーケティング画面にアバター サークルは表示されません — Figma のマーケティングでは擬人化が避けられています。</li>
+</ul>
+<h3 class="md-h3">コンポーネント</h3>
+<h4 class="md-h4">ボタン</h4>
+<p>**`button-primary`** — 上部のナビゲーション、すべてのヒーロー、およびすべての最後の CTA に表示される黒い「無料で始めましょう」の錠剤。</p>
+<ul>
+<li>背景__CODEBCK_777___、テキスト__CODEBCK_778___、入力__CODEBCK_779___、パディング10px 20px、丸め__CODEBCK_780___.</li>
+<li>押された状態は__CODEBCK_781___ (同じ表面。ライブ サイトは暗い塗りつぶしではなくマイクロスケールに依存します)。</li>
+</ul>
+<p>**`button-secondary`** — 黒い文字の白い錠剤。三次ナビゲーション アクション (「営業に問い合わせる」) に使用され、主要な錠剤の視覚的な対応物として使用されます。</p>
+<ul>
+<li>背景__CODEBCK_783___、テキスト__CODEBCK_784___、タイプ__CODEBCK_785___、パディング8px 18px 10px (タイプを光学的に中央に配置する非対称垂直)、丸め__CODEBCK_786___。 枠線なし。</li>
+</ul>
+<p>**`button-tertiary-text`** — 上部ナビゲーションとフッター内のボタン ヒット ターゲットとしてスタイル設定されたプレーン テキスト リンク。</p>
+<ul>
+<li>背景__CODEBCK_788___、テキスト__CODEBCK_789___、入力__CODEBCK_790___、丸め__CODEBCK_791___ (ターゲットのみにヒット)、パディング__CODEBCK_792___ ``.</li>
+</ul>
+<p>**`button-icon-circular`** — カルーセル コントロール、ソーシャル リンク、ライト サーフェス上のインライン アクションに使用される 40 ピクセルの円形アイコン ボタン。</p>
+<ul>
+<li>背景__CODEBCK_795___、テキスト__CODEBCK_796___、角丸__CODEBCK_797___、サイズ40ピクセル</li>
+</ul>
+<p>_**`button-icon-circular-inverse`** — 同じ形状で、逆キャンバス/ダークカラーのブロックで使用されます。</p>
+<ul>
+<li>背景__CODEBCK_799___（半透明の白）、テキスト__CODEBCK_800___、角丸__CODEBCK_801___、サイズ40px。</li>
+</ul>
+<p>**`button-magenta-promo`** — 飽和したピンク色の錠剤は、薄紫色の「Save your Spot」リリース ノート バナーなどの宣伝面内でのみ使用されます。 Figma の製品チームが、すでに色付けされたパネルに対して CTA をポップアップ表示したい場合のために予約されています。</p>
+<ul>
+<li>背景__CODEBCK_803___、テキスト__CODEBCK_804___、入力__CODEBCK_805___、丸め__CODEBCK_806___、パディング10ピクセル18ピクセル。</li>
+</ul>
+<h4 class="md-h4">価格タブ</h4>
+<p>**`pricing-tab-default`** + **`pricing-tab-selected`** — `/pricing/`.</p> でスターター / プロフェッショナル / 組織 / エンタープライズを切り替えるピルトグル
+<ul>
+<li>デフォルト: `` 背景、__CODEBCK_811___ テキスト、角丸__CODEBCK_812___.</li>
+<li>選択済み: `` 背景、__CODEBCK_814___ テキスト — `button-primary` とまったく同じ表面であり、選択したタブがパッシブな状態ではなく、アクティブな CTA のように感じられます。</li>
+</ul>
+<h4 class="md-h4">入力とフォーム</h4>
+<p>**`text-input`** + **`text-input-focused`** - `/contact/` のフォーム フィールドとシート数ステッパーの価格設定。</p>
+<ul>
+<li>背景__CODEBCK_819___、テキスト__CODEBCK_820___、入力__CODEBCK_821___、丸め__CODEBCK_822___、パディング12ピクセル14ピクセル。</li>
+<li>フォーカスされた状態は同じサーフェスを保持します — フォーカスは塗りつぶしの変更ではなく、リングを介して伝達されます。</li>
+</ul>
+<h4 class="md-h4">カードとコンテナ</h4>
+<p>**`pricing-card`** — `/pricing/`.</p> の各層
+<ul>
+<li>背景__CODEBCK_825___、テキスト__CODEBCK_826___、入力__CODEBCK_827___、丸め__CODEBCK_828___、パディング__CODEBCK_829___。影付けではなく``でストロークしました。</li>
+</ul>
+<p>**`pricing-card-feature-row`** — 比較テーブル内の 1 行。</p>
+<ul>
+<li>背景__CODEBCK_832___、テキスト__CODEBCK_833___、入力__CODEBCK_834___。 行区切り文字は ``.</li> です
+</ul>
+<p>_**`template-card`** — ホームの「ユーザーが作成しているものを探索する」グリッドと FigJam テンプレート ギャラリーのサムネイル タイル。</p>
+<ul>
+<li>背景__CODEBCK_837___、テキスト__CODEBCK_838___、入力__CODEBCK_839___、丸め__CODEBCK_840___、パディング__CODEBCK_841___.</li>
+</ul>
+<p>**`feature-illustration-tile`** — 製品 UI モックまたはパステル イラストを保持する大きなコンポジション タイル。</p>
+<ul>
+<li>背景__CODEBCK_843___、テキスト__CODEBCK_844___、入力__CODEBCK_845___、丸め__CODEBCK_846___、パディング__CODEBCK_847___.</li>
+</ul>
+<h4 class="md-h4">カラーブロックセクション (署名)</h4>
+<p>Figma のマーケティングの特徴的な部分。それぞれは、__CODEBCK_848___ コーナーと `` 内部パディングを備えたコンテンツ幅全体のパネルです。バリエーション:</p>
+<p>**`color-block-section`** — 「システム」のストーリー (ホーム)、価格に関する FAQ、お問い合わせフォームの石灰地。</p>
+<ul>
+<li>背景__CODEBCK_851___、テキスト__CODEBCK_852___、入力__CODEBCK_853___、丸め__CODEBCK_854___、パディング__CODEBCK_855___.</li>
+</ul>
+<p>**`color-block-section-lilac`** — `/design/` ヒーローと FigJam ハイライト セクションのラベンダー畑。</p>
+<ul>
+<li>背景__CODEBCK_858___、それ以外は同一構造</li>
+</ul>
+<p>**`color-block-section-navy`** — ホーム「船舶製品」ストーリー ブロック用の深い藍色の地色。フッターの上にある唯一の逆カラーブロック サーフェス。</p>
+<ul>
+<li>背景__CODEBCK_860___、テキスト__CODEBCK_861___、それ以外は同一の構造。</li>
+</ul>
+<p>(クリーム、ミント、ピンク、コーラルのブロック バリアントは、それぞれの__CODEBCK_862___ 表面と同じ形状に従います。)</p>
+<h4 class="md-h4">プロモーション バナー</h4>
+<p>**`promo-banner-lilac`** — リリース ノート / お問い合わせフォームの上に表示される「スポットを保存」インライン バナー。</p>
+<ul>
+<li>背景__CODEBCK_864___、テキスト__CODEBCK_865___、入力__CODEBCK_866___、丸め__CODEBCK_867___、パディング__CODEBCK_868___ ``。 右端に `button-magenta-promo` が表示されます。</li>
+</ul>
+<h4 class="md-h4">ナビゲーション</h4>
+<p>**`top-nav`** — ロゴ、プライマリ ナビゲーション リンク、サインイン リンク、および右アンカー付き__CODEBCK_872___ (「営業担当者へのお問い合わせ」) + `button-primary` (「無料で開始する」) のペアを含む固定された白いバー。</p>
+<ul>
+<li>背景__CODEBCK_874___、テキスト__CODEBCK_875___、タイプ__CODEBCK_876___、高さ56ピクセル</li>
+<li>モバイル: プライマリ リンクをハンバーガーに折りたたんで、キャンバス全体のオーバーレイを開きます。 2 つの錠剤 CTA はバーに表示されたままになります。</li>
+</ul>
+<p>_**`marquee-strip`** — ナビゲーションのすぐ下にある薄い黒いリボンで、白の顧客ロゴがスクロールします。</p>
+<ul>
+<li>背景__CODEBCK_878___、テキスト__CODEBCK_879___、タイプ__CODEBCK_880___、高さ36ピクセル</li>
+</ul>
+<h4 class="md-h4">グリフの比較</h4>
+<p>**`comparison-checkmark`** — 価格比較マトリックスで使用される緑色のチェック。</p>
+<ul>
+<li>背景__CODEBCK_882___、グリフカラー__CODEBCK_883___、角丸__CODEBCK_884___、サイズ16px.</li>
+</ul>
+<h4 class="md-h4">フッター</h4>
+<p>_**`footer`** — 白いキャンバス上の密なリンク グリッドと、左上の表示ウェイトに設定されたワードマーク「Figma」。</p>
+<ul>
+<li>背景__CODEBCK_886___、テキスト__CODEBCK_887___、列見出しと小さなリンクに__CODEBCK_888___と入力し、パディング__CODEBCK_889___上/下、__CODEBCK_890___側面。</li>
+</ul>
+<h3 class="md-h3">推奨事項と禁止事項</h3>
+<h4 class="md-h4">実行</h4>
+<ul>
+<li>__CODEBCK_891___ は、本物のプライマリ CTA および選択された州 (_`pricing-tab-selected`) 用に予約します。装飾的なアクセントとして使用しないでください。</li>
+<li>ストーリー セクションを導入するときは、__CODEBCK_893___ ファミリーから**1つ**のカラー ブロックを選択し、__CODEBCK_894___ のコーナーと__CODEBCK_895___ の内部パディングでコンテンツ幅全体に広がるようにします。</li>
+<li>_`figmaSans` を可変の重みで入力し続けます。階層を表現するには 320、330、340、480、540、700 から選択します。このセット以外の中間の重みは避けてください。</li>
+<li>__CODEBCK_897___ は眉毛とキャプションにのみ使用し、必ず大文字で、文書化された正の文字間隔を使用してください。</li>
+<li>すべての CTA を錠剤 (``) として、すべてのアイコン ボタンを円 (``) として構成します。</li>
+<li>2 つのカラー ブロックごとにページが **白いキャンバスに戻る**ようにして、各ブロックが意図的に読み取れるようにします。</li>
+<li>__CODEBCK_900___ と `button-secondary` をペアにする (セクションで主なアクションと販売/副次的なアクションの両方が必要な場合) — 黒と白のペアがブランド シグネチャです。</li>
+</ul>
+<h4 class="md-h4">しないでください</h4>
+<ul>
+<li>_中間灰色のテキストを導入しないでください。ボディの階層は、不透明度ではなく、__CODEBCK_902___ の重さによって決まります。</li>
+<li>カラーブロック セクションにドロップ シャドウを追加しないでください。色は深度デバイスです。</li>
+<li>文書化された__CODEBCK_903___パレットおよび__CODEBCK_904___以外の新しいアクセントカラーを導入しないでください。たとえば、飽和したブランド オレンジを追加すると、システムが壊れます。</li>
+<li>単一のビューポート内に表示される複数のカラー ブロックを組み合わせないでください。Figma のペースにより、常に白いキャンバスがカラー ブロックを分離します。</li>
+<li>CTA を四角形にしないでください。 四角いボタンは別のブランドとして表示されます。</li>
+<li>_`figmaMono` を本文に含めないでください。これは分類ツールであり、読み上げ書体ではありません。</li>
+<li>__CODEBCK_906___ の黒い塗りつぶしを色付きのタブに置き換えないでください。ブランド パターンは「選択 = プライマリ サーフェス」です。</li>
+</ul>
+<h3 class="md-h3">応答動作</h3>
+<h4 class="md-h4">ブレークポイント</h4>
+<p>|名前 |幅 |主な変更点 |</p>
+<p>|---|---|---|</p>
+<p>| 4K | 1920ピクセル |コンテンツの最大幅は 1280 ピクセルに保たれます。溝を拡張 |</p>
+<p>|デスクトップXL | 1440ピクセル |デフォルトのデスクトップ レイアウト |</p>
+<p>|デスクトップ | 1400ピクセル |比較テーブルの列幅が正規化されます |</p>
+<p>|デスクトップS | 1280ピクセル | 4 層以上のグリッドを維持した価格設定 |</p>
+<p>|タブレット | 960ピクセル |価格は4アップ→2アップと崩壊。ナビがハンバーガーになります |</p>
+<p>|モバイルL | 768ピクセル |カラーブロック セクションはフルブリードになります (端の角が丸くなりません) |</p>
+<p>|モバイル | 560ピクセル | Display-xl は 86 ピクセルから最大 48 ピクセルに減少します。錠剤の CTA は全角になります |</p>
+<p>|モバイルXS | 559ピクセル | 2 列のフッターを 1 列に折りたたむ |</p>
+<h4 class="md-h4">タッチターゲット_</h4>
+<ul>
+<li>ピル ボタン (`button-primary`、__CODEBCK_908___) は、すべてのビューポートにわたって最小 44 ピクセルのタップ高さを維持します。これは、__CODEBCK_909___ 20 ピクセルの行の高さと文書化された垂直パディングを組み合わせることで実現されます。</li>
+<li>円形アイコン ボタン (`button-icon-circular`) は、デスクトップでは 40 ピクセルですが、タッチ ビューポートでは 44 ピクセルまで拡大されます。</li>
+<li>_`/contact/` のフォーム入力の最小タップ ターゲットは高さ 48 ピクセルです。</li>
+</ul>
+<h4 class="md-h4">戦略の崩壊</h4>
+<ul>
+<li>**ナビゲーション**: 右にアンカーされた 2 つの錠剤があるデスクトップの水平ナビゲーションは、960 ピクセル未満でハンバーガー オーバーレイに折りたたまれます。 2 つの錠剤 (`Contact sales`、__CODEBCK_913___) は 560 ピクセルより上のバーに表示されたままになり、下のオーバーレイに重ねられます。</li>
+<li>**価格階層グリッド**: 4 アップ → 960 ピクセルで 2 アップ → 768 ピクセル未満で 1 アップ。ピルのトグルは水平のままで、560 ピクセル未満では必要に応じて水平にスクロールします。</li>
+<li>**カラーブロック セクション**: 768 ピクセルを超えるセクションでは、キャンバスの周囲に `` が保持されるため、角が丸くなっています。 768 ピクセル未満ではコーナーが削除され、ポスター効果のためにブロックがビューポートの端まではみ出します。</li>
+<li>**比較表**: 960 ピクセル未満では、水平スクロールを避けるために、マトリックスは層ごとのアコーディオンに折りたたまれます。</li>
+</ul>
+<h4 class="md-h4">画像の動作</h4>
+<ul>
+<li>カラー ブロック内の製品 UI モックは比例的に拡大縮小され、切り取られることはありません。 768 ピクセル未満では、リフローではなく縮小します。</li>
+<li>ホーム グリッドのテンプレート サムネイルは遅延読み込みを使用し、スクロール時にアニメーションします。</li>
+<li>付箋スタイルの FigJam サムネイルは、ブレークポイント間でわずかに軸から外れた回転を維持します。回転はブランドのシグナルであり、デスクトップのみの繁栄ではありません。</li>
+</ul>
+<h3 class="md-h3">反復ガイド</h3>
+<p>1.一度に 1 つのコンポーネントに注目し、__CODEBCK_915___ トークン名 (_``、__CODEBCK_917___) で参照します。</p>
+<p>2.新しいセクションを導入するときは、**最初に**、どの__CODEBCK_918___ トークンを配置するかを決定します。表面の選択は最も重要な決定です。</p>
+<p>3.デフォルトの本文タイプは `` です。カラー ブロック内でのみ `` または `` に到達します。</p>
+<p>4. 編集後に `npx @google/design.md lint DESIGN.md` を実行します。_`broken-ref`、__CODEBCK_924___、__CODEBCK_925___ の警告が自動的に発行されます。</p>
+<p>5.新しいバリアントを個別のコンポーネント エントリとして追加します (`-pressed`、__CODEBCK_927___)。散文の中に埋め込まないでください。</p>
+<p>6. `` を希少なものにしておきます。 2 つの `button-primary` インスタンスが同じビューポートに表示される場合、セクションは過剰な処理を行っています。一方を `button-secondary`.</p> に中立化します。
+<p>7。 `` を単発カラーとして扱います。プロモーション CTA はページごとに 1 つであり、2 つではありません。</p>
+<h3 class="md-h3">既知のギャップ</h3>
+<ul>
+<li>`` の正確なパステル 16 進値は、スクリーンショットのピクセルから導出されます。実稼働ソースは、CSS 変数を介して公開されていない名前付きトークンを使用している可能性があります。文書化された 16 進値は、正確なブランド仕様ではなく、忠実な近似値として扱ってください。</li>
+<li>マーケティング サイトにはダーク テーマが同梱されていないため、ダーク モードは文書化されていません。最も近いものは、ネイビーのカラー ブロック (`color-block-section-navy`) と反転キャンバス フッターです。</li>
+<li>フォーム フィールドのエラーと検証のスタイルは、__CODEBCK_934___ では表示されません。これは、静的なスクリーンショットではエラー状態がレンダリングされないためです。入力にはヘアラインの境界線があり、__CODEBCK_935___ の角が丸くなっています。エラー処理は文書化されていません。</li>
+<li>マーキー ストリップとカラーブロックのアニメーション表示アニメーションは文書化されていません (インタラクション禁止ポリシーに従って)。</li>
+</ul></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 data-lang="design_insights">デザインインサイト</h2>
+  <div class="body-section">
+    <div><h3 class="md-h3">Accessibility Considerations</h3>
+    <p>Figma's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    <h3 class="md-h3">Accessibility Considerations</h3>
+    <p>Figma's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    <h3 class="md-h3">Accessibility Considerations</h3>
+    <p>Figma's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    <h3 class="md-h3">Related Design Systems</h3>
+    <p>Explore similar design languages from the same category:</p>
+    <ul><li><a href="/ja/companies/framer">Framer Design System</a></li>
+    <li><a href="/ja/companies/zapier">Zapier Design System</a></li>
+    <li><a href="/ja/companies/clickhouse">Clickhouse Design System</a></li>
+    <li><a href="/ja/companies/superhuman">Superhuman Design System</a></li></ul>
+  </div>
+</section>
+<section class="section seo-faq" id="faq">
+<h2 data-lang-content data-en="Frequently Asked Questions" data-ko="자주 묻는 질문" data-ja="よくある質問">よくある質問</h2>
+<div class="seo-qa"><h3>Q. What are Figma&#x27;s brand colors?</h3><p data-lang-content data-en="The Figma palette uses 20 colors, led by primary (#000000), on-primary (#ffffff), ink (#000000), canvas (#ffffff), inverse-canvas (#000000). The primary brand color is primary (#000000)." data-ko="Figma 팔레트는 20개 컬러로 구성되며, 대표적으로 primary (#000000), on-primary (#ffffff), ink (#000000), canvas (#ffffff), inverse-canvas (#000000)를 사용합니다. 주요 브랜드 컬러는 primary (#000000)입니다." data-ja="Figmaのパレットは20色で構成され、代表色は primary (#000000), on-primary (#ffffff), ink (#000000), canvas (#ffffff), inverse-canvas (#000000) です。メインブランドカラーは primary（#000000）です。">Figmaのパレットは20色で構成され、代表色は primary (#000000), on-primary (#ffffff), ink (#000000), canvas (#ffffff), inverse-canvas (#000000) です。メインブランドカラーは primary（#000000）です。</p></div>
+<div class="seo-qa"><h3>Q. What fonts does the Figma design system use?</h3><p data-lang-content data-en="Display type is set in figmaSans at 86px / weight 340, while body and UI text uses figmaMono at 12px / weight 400." data-ko="디스플레이 타입은 figmaSans 86px / 굵기 340, 본문과 UI 텍스트는 figmaMono 12px / 굵기 400를 사용합니다." data-ja="ディスプレイは figmaSans 86px / ウェイト 340、本文と UI は figmaMono 12px / ウェイト 400 を使います。">ディスプレイは figmaSans 86px / ウェイト 340、本文と UI は figmaMono 12px / ウェイト 400 を使います。</p></div>
+<div class="seo-qa"><h3>Q. What kind of website is Figma?</h3><p data-lang-content data-en="Figma is a Design &amp; Creative Tools brand. Its design system documents 20 colors, 12 type styles and a 7-step border-radius scale." data-ko="Figma는 디자인·크리에이티브 도구 브랜드입니다. 이 페이지에는 20개 컬러, 12개 타이포 스타일, 7개 보더 반경 스케일이 정리되어 있습니다." data-ja="Figmaはデザイン・クリエイティブツールブランドです。このページには 20 色、12 種のタイポグラフィ、7 段階のボーダー半径がまとめられています。">Figmaはデザイン・クリエイティブツールブランドです。このページには 20 色、12 種のタイポグラフィ、7 段階のボーダー半径がまとめられています。</p></div>
+<div class="seo-qa"><h3>Q. What border radius values does Figma use?</h3><p data-lang-content data-en="The radius scale runs from xs (2px) to pill (50px): xs (2px), sm (6px), md (8px), lg (24px), xl (32px), pill (50px)." data-ko="반경 스케일은 xs (2px)에서 pill (50px)까지 xs (2px), sm (6px), md (8px), lg (24px), xl (32px), pill (50px) 순서로 구성됩니다." data-ja="半径スケールは xs (2px) から pill (50px) まで xs (2px), sm (6px), md (8px), lg (24px), xl (32px), pill (50px) の順で使われます。">半径スケールは xs (2px) から pill (50px) まで xs (2px), sm (6px), md (8px), lg (24px), xl (32px), pill (50px) の順で使われます。</p></div>
+<div class="seo-qa"><h3>Q. Where can I see the Figma design system?</h3><p data-lang-content data-en="This page shows Figma&#x27;s color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese." data-ko="이 페이지에서 Figma의 컬러 팔레트, 타이포그래피, 컴포넌트, 보더 반경, 디자인 철학을 영어·한국어·일본어로 확인할 수 있습니다." data-ja="このページで Figma のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。">このページで Figma のカラーパレット、タイポグラフィ、コンポーネント、ボーダー半径、デザイン哲学を英語・韓国語・日本語で確認できます。</p></div>
+</section>
+<section class="section seo-related" id="related"><h2 data-lang-content data-en="Related Design Systems" data-ko="관련 디자인 시스템" data-ja="関連デザインシステム">関連デザインシステム</h2><div class="seo-related-grid"><a class="seo-related-card" href="/ja/companies/airtable" title="Airtable Design System"><span class="seo-related-dots"><i style="background:#181d26"></i><i style="background:#0d1218"></i><i style="background:#181d26"></i></span><span>Airtable</span></a><a class="seo-related-card" href="/ja/companies/clay" title="Clay Design System"><span class="seo-related-dots"><i style="background:#0a0a0a"></i><i style="background:#1f1f1f"></i><i style="background:#e5e5e5"></i></span><span>Clay</span></a><a class="seo-related-card" href="/ja/companies/framer" title="Framer Design System"><span class="seo-related-dots"><i style="background:#ffffff"></i><i style="background:#000000"></i><i style="background:#0099ff"></i></span><span>Framer</span></a><a class="seo-related-card" href="/ja/companies/miro" title="Miro Design System"><span class="seo-related-dots"><i style="background:#1c1c1e"></i><i style="background:#ffffff"></i><i style="background:#ffd02f"></i></span><span>Miro</span></a><a class="seo-related-card" href="/ja/companies/mobbin" title="Mobbin Design System"><span class="seo-related-dots"><i style="background:#141414"></i><i style="background:#262626"></i><i style="background:#707070"></i></span><span>Mobbin</span></a><a class="seo-related-card" href="/ja/companies/webflow" title="Webflow Design System"><span class="seo-related-dots"><i style="background:#080808"></i><i style="background:#ffffff"></i><i style="background:#080808"></i></span><span>Webflow</span></a></div></section>
+</main>
+<footer>
+  <span data-lang="footer">awesome-design-md ベース — 76のデザインシステム</span> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/research/">Research</a> &middot; <a href="https://github.com/flffkaos-pixel/everyone-s-design">GitHub</a>
+</footer>
+
+<script>
+
+const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
+const D10N = {"en": {"hero_title": "Welcome to Figma", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Figma에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Figmaへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
+function setLang(lang){
+  try { localStorage.setItem("lang", lang); } catch(e) {}
+
+  document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-lang]").forEach(el => {
+    const key = el.dataset.lang;
+    if (L10N[key] && L10N[key][lang]) el.textContent = L10N[key][lang].replace(/\{count\}/g, "76");
+  });
+  document.querySelectorAll("[data-lang-content]").forEach(el => {
+    const val = el.getAttribute("data-" + lang);
+    if (val) el.textContent = val;
+  });
+  document.querySelectorAll("[data-lang-hero-title]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_title || el.dataset.langHeroTitle;
+  });
+  document.querySelectorAll("[data-lang-hero-desc]").forEach(el => {
+    if (D10N[lang]) el.textContent = D10N[lang].hero_desc || el.dataset.langHeroDesc;
+  });
+  document.querySelectorAll("[data-lang-body]").forEach(container => {
+    ["en","ko","ja"].forEach(l => {
+      container.querySelectorAll("[data-lang-body-" + l + "]").forEach(el => {
+        el.style.display = l === lang ? "block" : "none";
+      });
+    });
+  });
+}
+document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+  btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
+});
+const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
+setLang(__savedLang);
+const savedTheme = localStorage.getItem("theme") || "dark";
+if (savedTheme === "light") document.body.classList.add("light");
+const themeBtn = document.getElementById("themeToggle");
+if (themeBtn) {
+  themeBtn.textContent = savedTheme === "light" ? "☀️" : "🌙";
+  themeBtn.addEventListener("click", () => {
+    const isLight = document.body.classList.toggle("light");
+    localStorage.setItem("theme", isLight ? "light" : "dark");
+    themeBtn.textContent = isLight ? "☀️" : "🌙";
+  });
+}
+</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What are Figma's brand colors?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Figma palette uses 20 colors, led by primary (#000000), on-primary (#ffffff), ink (#000000), canvas (#ffffff), inverse-canvas (#000000). The primary brand color is primary (#000000)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What fonts does the Figma design system use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Display type is set in figmaSans at 86px / weight 340, while body and UI text uses figmaMono at 12px / weight 400."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What kind of website is Figma?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Figma is a Design & Creative Tools brand. Its design system documents 20 colors, 12 type styles and a 7-step border-radius scale."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What border radius values does Figma use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The radius scale runs from xs (2px) to pill (50px): xs (2px), sm (6px), md (8px), lg (24px), xl (32px), pill (50px)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I see the Figma design system?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This page shows Figma's color palette, typography scale, components, border radii and design philosophy in English, Korean and Japanese."
+   }
+  }
+ ]
+}</script>
+
+<section class="tk-cta" style="max-width:900px;margin:40px auto 72px;padding:0 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <div style="border:1px solid #232733;border-radius:14px;padding:24px 26px;background:#111318">
+    <h2 style="font-size:19px;font-weight:700;margin:0 0 8px;letter-spacing:-.3px">Figma デザイントークン</h2>
+    <p style="font-size:14px;color:#a9b0be;line-height:1.7;margin:0 0 16px">Figma のカラーパレットとタイポグラフィスケールを、機械が読めるトークンとして書き出しました。CSS カスタムプロパティとしてそのまま組み込むか、トークンパイプラインへ JSON を渡してください。</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <a href="/tokens/figma.css" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;background:#0071e3;color:#fff;text-decoration:none">CSS をダウンロード</a>
+      <a href="/tokens/figma.json" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">JSON をダウンロード</a>
+      <a href="/ja/tokens/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">76 ブランドすべて</a>
+      <a href="/ja/pro/" style="font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid #333;color:#c7c7cf;text-decoration:none">Pro パック: Figma, Tailwind, React</a>
+    </div>
+    <p style="font-size:12px;color:#6f7683;margin:16px 0 0">このトークンで構築する: <a href="https://www.figma.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Figma</a> &middot; <a href="https://tailwindcss.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Tailwind CSS</a> &middot; <a href="https://fontshare.com/" rel="nofollow noopener" target="_blank" style="color:#8fa6ff">Fontshare</a></p>
+  </div>
+</section>
+</body>
+</html>
