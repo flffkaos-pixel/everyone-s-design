@@ -132,20 +132,20 @@ def build_token_css(brand, name, tok):
     lines.append('')
     css_text = '\n'.join(lines)
 
-    # Tailwind v4 @theme tokens
+    # Tailwind v4 @theme tokens (shadcn cssVars keys carry no "--" prefix)
     theme = {}
     for key in sorted(colors):
         val = colors[key].get('$value')
         if isinstance(val, str):
-            theme['--color-%s-%s' % (brand, css_ident(key))] = val
+            theme['color-%s-%s' % (brand, css_ident(key))] = val
     for key in sorted(typo):
         val = typo[key].get('$value') or {}
         if isinstance(val, dict) and val.get('fontFamily'):
-            theme['--font-%s-%s' % (brand, css_ident(key))] = val['fontFamily']
+            theme['font-%s-%s' % (brand, css_ident(key))] = val['fontFamily']
     for key in sorted(radius):
         val = radius[key].get('$value')
         if isinstance(val, str):
-            theme['--radius-%s-%s' % (brand, css_ident(key))] = norm_dim(val)
+            theme['radius-%s-%s' % (brand, css_ident(key))] = norm_dim(val)
 
     return css_text, vars_, theme
 
@@ -194,47 +194,47 @@ def shadcn_theme_vars(brand, tok):
             radius_value = norm_dim(first)
 
     light = {
-        '--primary': primary,
-        '--primary-foreground': on_primary,
-        '--secondary': muted,
-        '--secondary-foreground': fg,
-        '--muted': muted,
-        '--muted-foreground': muted_fg,
-        '--accent': accent,
-        '--accent-foreground': fg,
-        '--destructive': pick_color(colors, ['negative-red', 'red'], '#dc2626'),
-        '--background': bg,
-        '--foreground': fg,
-        '--card': card,
-        '--card-foreground': fg,
-        '--popover': bg,
-        '--popover-foreground': fg,
-        '--border': border,
-        '--input': border,
-        '--ring': primary,
-        '--radius': radius_value,
+        'primary': primary,
+        'primary-foreground': on_primary,
+        'secondary': muted,
+        'secondary-foreground': fg,
+        'muted': muted,
+        'muted-foreground': muted_fg,
+        'accent': accent,
+        'accent-foreground': fg,
+        'destructive': pick_color(colors, ['negative-red', 'red'], '#dc2626'),
+        'background': bg,
+        'foreground': fg,
+        'card': card,
+        'card-foreground': fg,
+        'popover': bg,
+        'popover-foreground': fg,
+        'border': border,
+        'input': border,
+        'ring': primary,
+        'radius': radius_value,
     }
     dark = {
-        '--primary': primary_dark,
-        '--primary-foreground': pick_color(colors, ['surface-black', 'near-black', 'black'],
+        'primary': primary_dark,
+        'primary-foreground': pick_color(colors, ['surface-black', 'near-black', 'black'],
                                           '#0a0a0a'),
-        '--secondary': dark_muted,
-        '--secondary-foreground': dark_fg,
-        '--muted': dark_muted,
-        '--muted-foreground': pick_color(colors, ['body-muted', 'silver'], '#a1a1aa'),
-        '--accent': primary_dark,
-        '--accent-foreground': dark_fg,
-        '--destructive': pick_color(colors, ['negative-red', 'red'], '#ef4444'),
-        '--background': dark_bg,
-        '--foreground': dark_fg,
-        '--card': dark_muted,
-        '--card-foreground': dark_fg,
-        '--popover': dark_bg,
-        '--popover-foreground': dark_fg,
-        '--border': dark_border,
-        '--input': dark_border,
-        '--ring': primary_dark,
-        '--radius': radius_value,
+        'secondary': dark_muted,
+        'secondary-foreground': dark_fg,
+        'muted': dark_muted,
+        'muted-foreground': pick_color(colors, ['body-muted', 'silver'], '#a1a1aa'),
+        'accent': primary_dark,
+        'accent-foreground': dark_fg,
+        'destructive': pick_color(colors, ['negative-red', 'red'], '#ef4444'),
+        'background': dark_bg,
+        'foreground': dark_fg,
+        'card': dark_muted,
+        'card-foreground': dark_fg,
+        'popover': dark_bg,
+        'popover-foreground': dark_fg,
+        'border': dark_border,
+        'input': dark_border,
+        'ring': primary_dark,
+        'radius': radius_value,
     }
     return light, dark
 
@@ -354,7 +354,7 @@ def build_page(items):
                 'ncolors': ncolors, 'ntypo': ntypo, 'nrad': nrad,
             })
 
-    total_colors = sum(len([k for k in i['cssVars']['theme'] if k.startswith('--color-')])
+    total_colors = sum(len([k for k in i['cssVars']['theme'] if k.startswith('color-')])
                        for _, _, i, _, _, _, _ in items)
     html = """<!DOCTYPE html>
 <html lang="en">
