@@ -463,7 +463,7 @@ def main():
         io.open(os.path.join(OUT, '%s-theme.json' % brand), 'w',
                 encoding='utf-8', newline='\n').write(
                     json.dumps(item, ensure_ascii=False, indent=2) + '\n')
-        colors = [(k, v) for k, v in sorted(tok.get('color', {}).items())
+        colors = [(k, v['$value']) for k, v in sorted(tok.get('color', {}).items())
                   if isinstance(v.get('$value'), str)]
         items.append((brand, name, item, colors, len(tok.get('color', {})),
                       len(tok.get('typography', {})), len(tok.get('radius', {}))))
