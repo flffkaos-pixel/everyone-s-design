@@ -156,7 +156,7 @@ for c in sorted(cc):
 A("")
 A("## Free packs")
 A("")
-A("- `%s/packs/` - Apple, Stripe and Spotify packs, each with 10 files (DTCG JSON, Figma variables, "
+A("- `%s/packs/` - Apple, Stripe, Spotify and Starbucks packs, each with 10 files (DTCG JSON, Figma variables, "
   "Figma local variables payload, Tailwind preset, React theme, CSS custom properties, component CSS, "
   "Style Dictionary config, usage spec and readme)" % BASE)
 A("- `%s/packs/free-sample-pack.zip` - all three sample brands in one archive" % BASE)
@@ -172,8 +172,8 @@ lt = io.open(lp, encoding='utf-8').read()
 if '## Free packs' not in lt:
     block = """
 ## Free packs (downloadable, no signup)
-- https://everyonesdesign.pages.dev/packs/ : Free design-system packs for Apple, Stripe and Spotify - Figma variables, Tailwind preset, React theme, CSS custom properties, DTCG 2025.10 tokens, component CSS and a usage spec
-- https://everyonesdesign.pages.dev/packs/free-sample-pack.zip : All three sample brands in one archive
+- https://everyonesdesign.pages.dev/packs/ : Free design-system packs for Apple, Stripe, Spotify and Starbucks - Figma variables, Tailwind preset, React theme, CSS custom properties, DTCG 2025.10 tokens, component CSS and a usage spec
+- https://everyonesdesign.pages.dev/packs/free-sample-pack.zip : All 4 sample brands in one archive
 - https://everyonesdesign.pages.dev/packs/<brand>/tokens.json : Design Tokens Format Module 2025.10 (a W3C Community Group report)
 - https://everyonesdesign.pages.dev/packs/<brand>/figma-variables.json : Tokens Studio format for Figma import
 - https://everyonesdesign.pages.dev/packs/<brand>/figma-variable-collections.json : Figma local variables API payload

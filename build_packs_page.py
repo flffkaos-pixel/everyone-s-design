@@ -11,6 +11,7 @@ BRANDS = [
     ('apple', 'Apple'),
     ('stripe', 'Stripe'),
     ('spotify', 'Spotify'),
+    ('starbucks', 'Starbucks'),
 ]
 
 CATS = [('ai-llm-platforms', 'AI & LLM Platforms'),
@@ -77,7 +78,7 @@ def build():
           </div>
           <p class="pmeta">%d colors &middot; %d type styles &middot; %d components &middot; %d radius steps</p>
           <ul class="files">%s</ul>
-          <p class="pnote">Also available as a single archive with all three sample brands: <a href="/packs/free-sample-pack.zip" download>free-sample-pack.zip</a>.</p>
+          <p class="pnote">Also available as a single archive with every sample brand: <a href="/packs/free-sample-pack.zip" download>free-sample-pack.zip</a>.</p>
         </div>
       </article>""" % (bid, strip, name, bid, c, t, comp, r, '\n'.join(rows)))
 
@@ -102,7 +103,7 @@ def build():
 <link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/packs/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Free Design Token Packs &mdash; Figma, Tailwind & React">
-<meta property="og:description" content="Three complete brand design systems as importable files. No signup, no email.">
+<meta property="og:description" content="Complete brand design systems as importable files. No signup, no email.">
 <meta property="og:url" content="https://everyonesdesign.pages.dev/packs/">
 <meta property="og:site_name" content="Everyone's Design">
 <meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
@@ -195,9 +196,9 @@ __CATNAV__<div class="wrap">
   <header class="hero">
     <span class="eyebrow">Free sample packs &middot; updated __TODAY__</span>
     <h1>Download a design system</h1>
-    <p class="lede">Three complete brand design systems, packaged as the files a front-end team actually needs: Figma variables, a Tailwind preset, a typed React theme, CSS custom properties and a Design Tokens (DTCG 2025.10) JSON file. Every file is downloadable directly from this page. No signup, no email, no paywall.</p>
+    <p class="lede">Complete brand design systems, packaged as the files a front-end team actually needs: Figma variables, a Tailwind preset, a typed React theme, CSS custom properties and a Design Tokens (DTCG 2025.10) JSON file. Every file is downloadable directly from this page. No signup, no email, no paywall.</p>
     <div class="stats">
-      <div class="stat"><b>3</b><span>free sample brands</span></div>
+      <div class="stat"><b>__N_BRANDS__</b><span>free sample brands</span></div>
       <div class="stat"><b>10</b><span>files per pack</span></div>
       <div class="stat"><b>__TOT_C__</b><span>colors in the samples</span></div>
       <div class="stat"><b>__TOT_COMP__</b><span>component styles</span></div>
@@ -272,7 +273,7 @@ __CARDS__
 
   <section class="upsell">
     <div>
-      <h2>Want the other 73 brands?</h2>
+      <h2>Want the other __N_OTHER__ brands?</h2>
       <p>The Pro pack contains every one of the 76 documented brand systems in exactly these formats, plus the full component inventory, the accessibility contrast report and a commercial licence. A single-brand pack is $19, the complete set is $99.</p>
     </div>
     <div style="display:flex;gap:10px;flex-wrap:wrap">
@@ -311,6 +312,8 @@ __CARDS__
 """
     html = html.replace('__CATNAV__', catnav) \
                .replace('__TODAY__', TODAY) \
+               .replace('__N_BRANDS__', str(len(BRANDS))) \
+               .replace('__N_OTHER__', str(76 - len(BRANDS))) \
                .replace('__TOT_C__', str(tot_c)) \
                .replace('__TOT_COMP__', str(tot_comp)) \
                .replace('__TOT_T__', str(tot_t)) \

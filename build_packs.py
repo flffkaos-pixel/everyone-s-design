@@ -18,7 +18,7 @@ TOKENS = os.path.join(ROOT, 'tokens')
 PACKS = os.path.join(ROOT, 'packs')
 
 # Brands published as a free sample pack. Extend this list to publish more.
-FREE_SAMPLE = ['apple', 'stripe', 'spotify']
+FREE_SAMPLE = ['apple', 'stripe', 'spotify', 'starbucks']
 
 TODAY = datetime.date.today().isoformat()
 
