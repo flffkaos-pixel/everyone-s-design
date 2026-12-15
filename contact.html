@@ -41,6 +41,12 @@ a:hover{color:#5ac8fa}
 .preorder .cta:hover{background:#4752c4}
 .preorder .fine{font-size:13px;color:#7d838f;margin-top:12px}
 .preorder .fine a{color:#8fa6ff}
+
+<style>
+.intent-banner{margin:0 0 26px;padding:16px 18px;border:1px solid rgba(88,101,242,.45);border-radius:12px;background:rgba(88,101,242,.1)}
+.intent-banner b{display:block;font-size:14px;color:#8fa6ff;margin-bottom:6px}
+.intent-banner p{margin:0;font-size:13px;line-height:1.7;color:#c3c8d4}
+</style>
 </style>
 </style>
 </style>
@@ -146,5 +152,30 @@ a:hover{color:#5ac8fa}
     <p><a class="cta" href="mailto:flffkaos@gmail.com?subject=Pro%20pack%20pre-order&body=Brand%20or%20plan%3A%0AEmail%3A%0APayment%20method%3A">Email the pre-order</a></p>
     <p class="fine">Prefer to browse first? The <a href="/tokens/">free design token library</a> has every brand in CSS and JSON, no sign-up required.</p>
   </section>
+
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var intent = q.get('intent');
+  if (!intent || intent.indexOf('pro-') !== 0) return;
+  var copy = {
+    'pro-single': 'Single brand pack ($19, one-time). Tell us the brand and your payment method.',
+    'pro-all': 'All 76 brands pack ($99, one-time). Tell us your payment method and billing country.',
+    'pro-team': 'Team license ($299/year, up to 10 seats). Tell us the team size and your payment method.'
+  };
+  var box = document.createElement('div');
+  box.className = 'intent-banner';
+  box.setAttribute('role', 'status');
+  var h = document.createElement('b');
+  h.textContent = 'Pro pack pre-order';
+  var p2 = document.createElement('p');
+  p2.textContent = (copy[intent] || 'Pro pack pre-order.') + ' Use the form below or email flffkaos@gmail.com and we will reply with an invoice.';
+  box.appendChild(h); box.appendChild(p2);
+  var anchor = document.querySelector('main') || document.querySelector('.container') || document.body;
+  anchor.insertBefore(box, anchor.firstChild);
+  var pre = document.getElementById('preorder');
+  if (pre) pre.scrollIntoView({block:'start'});
+})();
+</script>
 </body>
 </html>
