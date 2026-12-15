@@ -146,11 +146,27 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
   </div>
 
   <div class="sec">
+    <h2>Use it without the CLI</h2>
+    <p>Every item and token sheet is a static file, so it can also be loaded straight from a CDN or copied into a project. The registry index follows the public shadcn registry schema, so any tool that reads a registry can read this one.</p>
+    <div class="code"><span class="c"># css via a public CDN</span>
+<span class="k">$</span> <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@master/registry/apple-theme.css"></div>
+    <div class="code"><span class="c"># or fetch the raw item</span>
+<span class="k">$</span> curl https://everyonesdesign.pages.dev/registry/apple-theme.json</div>
+    <div class="links">
+      <a href="https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@master/registry/registry.json">registry.json (CDN)</a>
+      <a href="https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@master/tokens/index.json">token manifest (CDN)</a>
+      <a href="/tokens/index.json">token manifest</a>
+      <a href="https://github.com/flffkaos-pixel/everyone-s-design">source on GitHub</a>
+    </div>
+  </div>
+
+  <div class="sec">
     <h2>What gets installed</h2>
     <p>Each item is a <code>registry:theme</code> document. It contributes the full token sheet as CSS custom properties (colors, type scale, radii, component styles), exposes the brand palette as Tailwind v4 <code>@theme</code> tokens, and maps the palette onto the shadcn/ui light and dark variable contract. The raw token sheet is also written as a standalone stylesheet, so the same values can be used outside a shadcn project.</p>
     <div class="links">
       <a href="/packs/">Download the full packs</a>
       <a href="/tokens/">Browse all 76 brands</a>
+      <a href="/tokens/index.json">Token manifest (JSON)</a>
       <a href="/research/">How the tokens were extracted</a>
     </div>
   </div>

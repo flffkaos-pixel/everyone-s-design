@@ -41,6 +41,13 @@ h1{font-size:clamp(30px,5vw,46px);font-weight:700;letter-spacing:-1px;line-heigh
 .stat b{display:block;font-size:26px;font-weight:700;letter-spacing:-.5px}
 .stat span{font-size:12px;color:var(--muted)}
 .controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:22px 0}
+.api-box{margin:30px 0 6px;background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:22px 24px}
+.api-box h2{font-size:17px;font-weight:650;letter-spacing:-.2px;margin-bottom:8px}
+.api-box p{color:var(--soft);font-size:14px;line-height:1.7;max-width:760px}
+.api-box code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px}
+.api-box pre{background:#0d0f14;border:1px solid var(--card-border);border-radius:10px;padding:13px 16px;overflow:auto;margin:14px 0 12px}
+body.light .api-box pre{background:#fff}
+.api-box .acts{display:flex;gap:8px;flex-wrap:wrap}
 #q{flex:1;min-width:240px;background:var(--card);border:1px solid var(--card-border);color:var(--text);border-radius:8px;padding:11px 14px;font-size:14px;font-family:inherit}
 #q:focus{outline:2px solid var(--accent);outline-offset:-1px}
 .chip{background:transparent;border:1px solid var(--card-border);color:var(--soft);border-radius:999px;padding:7px 14px;font-size:12px;cursor:pointer;font-family:inherit}
@@ -112,6 +119,18 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
       <div class="stat"><b>479</b><span>radius values</span></div>
     </div>
   </header>
+
+  <section class="api-box" aria-label="Machine-readable manifest">
+    <h2>One endpoint for the whole library</h2>
+    <p><code>index.json</code> lists every brand with its token counts and direct links to the CSS custom properties and the DTCG JSON. No key, no quota, no sign-up - fetch it from a build script, a design-system generator or an AI assistant. The same files are served from a public CDN if you prefer a pinned URL.</p>
+    <pre><code>curl https://everyonesdesign.pages.dev/tokens/index.json</code></pre>
+    <div class="acts">
+      <a href="/tokens/index.json">manifest JSON</a>
+      <a href="https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@master/tokens/index.json">jsDelivr CDN</a>
+      <a href="/llms.txt">llms.txt</a>
+      <a href="/research/">how tokens were extracted</a>
+    </div>
+  </section>
 
   <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="5567017715" data-ad-format="auto" data-full-width-responsive="true"></ins>
