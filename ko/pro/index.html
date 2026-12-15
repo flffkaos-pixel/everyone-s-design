@@ -64,6 +64,13 @@ h1{font-size:clamp(30px,5vw,44px);font-weight:700;letter-spacing:-1px;line-heigh
 .faq p{margin-top:10px;font-size:13px;color:var(--soft);line-height:1.7}
 footer{text-align:center;padding:26px;color:var(--muted);font-size:12px;border-top:1px solid var(--card-border);margin-top:40px}
 footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+
+.cat-nav{margin:26px 0 8px;padding:16px 18px;border:1px solid rgba(127,127,127,.25);border-radius:14px;background:rgba(127,127,127,.06)}
+.cat-nav b{display:block;font-size:14px;font-weight:650;margin-bottom:2px}
+.cat-nav>span{display:block;font-size:12px;color:#8b8f99;margin-bottom:11px}
+.cat-nav>div{display:flex;flex-wrap:wrap;gap:7px}
+.cat-chip{display:inline-block;font-size:12px;color:#b9bec9;text-decoration:none;border:1px solid rgba(127,127,127,.3);border-radius:999px;padding:5px 12px}
+.cat-chip:hover{color:#fff;border-color:#5865f2;background:rgba(88,101,242,.12)}
 </style>
 </head>
 <body>
@@ -72,7 +79,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
   <div style="display:flex;gap:14px"><a href="/ko/tokens/">토큰 라이브러리</a><a href="/contact/">문의</a></div>
 </div>
 
-<div class="wrap">
+<nav class="cat-nav" aria-label="카테고리별로 탐색"><b>카테고리별로 탐색</b><span>9개 카테고리에서 브랜드 디자인 시스템을 찾아보세요.</span><div><a class="cat-chip" href="/ko/category/ai-llm-platforms/">AI 및 LLM 플랫폼</a><a class="cat-chip" href="/ko/category/developer-tools-ides/">개발자 도구 및 IDE</a><a class="cat-chip" href="/ko/category/backend-database-devops/">백엔드, 데이터베이스 및 DevOps</a><a class="cat-chip" href="/ko/category/productivity-saas/">생산성 도구 및 SaaS</a><a class="cat-chip" href="/ko/category/design-creative-tools/">디자인 및 창작 도구</a><a class="cat-chip" href="/ko/category/fintech-crypto/">핀테크 및 암호화폐</a><a class="cat-chip" href="/ko/category/e-commerce-retail/">이커머스 및 리테일</a><a class="cat-chip" href="/ko/category/media-consumer-tech/">미디어 및 소비자 테크</a><a class="cat-chip" href="/ko/category/automotive/">자동차</a></div></nav><div class="wrap">
   <header class="hero">
     <h1>Pro 팩</h1>
     <p class="lede">무료 토큰 라이브러리에서는 팔레트와 타이포 스케일을 받을 수 있습니다. Pro 팩은 브랜드 하나의 디자인 시스템을 팀이 바로 배포할 수 있는 파일로 바꿔 드립니다. Figma 변수, Tailwind 프리셋, React 테마, 그리고 프로젝트에 붙여넣을 수 있는 컴포넌트 CSS가 들어 있습니다.</p>
@@ -91,7 +98,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
         <li>컴포넌트 CSS 라이브러리</li>
         <li>개인 프로젝트 라이선스</li>
       </ul>
-      <a class="cta ghost" href="https://buy.stripe.com/REPLACE_WITH_YOUR_PAYMENT_LINK">브랜드 선택하기</a>
+      <a class="cta ghost" href="/contact/?intent=pro-single">브랜드 선택하기</a>
     </div>
 
     <div class="plan feature">
@@ -107,7 +114,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
         <li>상업 프로젝트 라이선스</li>
         <li>12개월 업데이트</li>
       </ul>
-      <a class="cta" href="https://buy.stripe.com/REPLACE_WITH_YOUR_PAYMENT_LINK">전체 브랜드 받기</a>
+      <a class="cta" href="/contact/?intent=pro-all">전체 브랜드 받기</a>
     </div>
 
     <div class="plan">
@@ -122,9 +129,10 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
         <li>Figma 변수 CI 동기화</li>
         <li>새 브랜드 우선 분석 요청</li>
       </ul>
-      <a class="cta ghost" href="https://buy.stripe.com/REPLACE_WITH_YOUR_PAYMENT_LINK">팀 라이선스 시작하기</a>
+      <a class="cta ghost" href="/contact/?intent=pro-all">팀 라이선스 시작하기</a>
     </div>
-  </div>
+  <p class="note" style="margin-top:18px">결제는 현재 사전 예약제로 운영합니다. 브랜드(또는 전체/팀 플랜)와 결제 수단을 <a href="mailto:flffkaos@gmail.com?subject=Pro%20pack%20pre-order">flffkaos@gmail.com</a>으로 알려주시면 견적과 발송 방법을 안내드립니다. 무료 티어(<a href="/ko/tokens/">토큰 라이브러리</a>)는 지금 바로 이용하실 수 있습니다.</p>
+</div>
   <p class="note">결제는 Stripe의 안전한 결제를 사용합니다. 파일은 이메일 링크로 전달되며 구매 계정에서 계속 확인할 수 있습니다.</p>
 
   <section class="fmt">

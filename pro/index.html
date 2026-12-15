@@ -64,6 +64,13 @@ h1{font-size:clamp(30px,5vw,44px);font-weight:700;letter-spacing:-1px;line-heigh
 .faq p{margin-top:10px;font-size:13px;color:var(--soft);line-height:1.7}
 footer{text-align:center;padding:26px;color:var(--muted);font-size:12px;border-top:1px solid var(--card-border);margin-top:40px}
 footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+
+.cat-nav{margin:26px 0 8px;padding:16px 18px;border:1px solid rgba(127,127,127,.25);border-radius:14px;background:rgba(127,127,127,.06)}
+.cat-nav b{display:block;font-size:14px;font-weight:650;margin-bottom:2px}
+.cat-nav>span{display:block;font-size:12px;color:#8b8f99;margin-bottom:11px}
+.cat-nav>div{display:flex;flex-wrap:wrap;gap:7px}
+.cat-chip{display:inline-block;font-size:12px;color:#b9bec9;text-decoration:none;border:1px solid rgba(127,127,127,.3);border-radius:999px;padding:5px 12px}
+.cat-chip:hover{color:#fff;border-color:#5865f2;background:rgba(88,101,242,.12)}
 </style>
 </head>
 <body>
@@ -72,7 +79,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
   <div style="display:flex;gap:14px"><a href="/tokens/">Token library</a><a href="/contact/">Contact</a></div>
 </div>
 
-<div class="wrap">
+<nav class="cat-nav" aria-label="Browse by category"><b>Browse by category</b><span>Find a brand design system by category.</span><div><a class="cat-chip" href="/category/ai-llm-platforms/">AI &amp; LLM Platforms</a><a class="cat-chip" href="/category/developer-tools-ides/">Developer Tools &amp; IDEs</a><a class="cat-chip" href="/category/backend-database-devops/">Backend, Database &amp; DevOps</a><a class="cat-chip" href="/category/productivity-saas/">Productivity &amp; SaaS</a><a class="cat-chip" href="/category/design-creative-tools/">Design &amp; Creative Tools</a><a class="cat-chip" href="/category/fintech-crypto/">Fintech &amp; Crypto</a><a class="cat-chip" href="/category/e-commerce-retail/">E-commerce &amp; Retail</a><a class="cat-chip" href="/category/media-consumer-tech/">Media &amp; Consumer Tech</a><a class="cat-chip" href="/category/automotive/">Automotive</a></div></nav><div class="wrap">
   <header class="hero">
     <h1>Pro packs</h1>
     <p class="lede">The free token library gives you palettes and type scales. A Pro pack turns one brand system into files your team can ship: Figma variables, a Tailwind preset, a React theme, and component CSS you can paste into a project.</p>
@@ -91,7 +98,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
         <li>Component CSS library</li>
         <li>Personal project license</li>
       </ul>
-      <a class="cta ghost" href="https://buy.stripe.com/REPLACE_WITH_YOUR_PAYMENT_LINK">Choose a brand</a>
+      <a class="cta ghost" href="/contact/?intent=pro-single">Choose a brand</a>
     </div>
 
     <div class="plan feature">
@@ -107,7 +114,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
         <li>Commercial project license</li>
         <li>Updates for 12 months</li>
       </ul>
-      <a class="cta" href="https://buy.stripe.com/REPLACE_WITH_YOUR_PAYMENT_LINK">Get all brands</a>
+      <a class="cta" href="/contact/?intent=pro-all">Get all brands</a>
     </div>
 
     <div class="plan">
@@ -122,9 +129,10 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
         <li>CI sync for Figma variables</li>
         <li>Priority requests for new brands</li>
       </ul>
-      <a class="cta ghost" href="https://buy.stripe.com/REPLACE_WITH_YOUR_PAYMENT_LINK">Start a team license</a>
+      <a class="cta ghost" href="/contact/?intent=pro-all">Start a team license</a>
     </div>
-  </div>
+  <p class="note" style="margin-top:18px">Checkout is open as a pre-order while the payment provider is being finalised. Tell us the brand (or the All brands / Team plan) and your preferred payment method at <a href="mailto:flffkaos@gmail.com?subject=Pro%20pack%20pre-order">flffkaos@gmail.com</a> and we will send an invoice with the exact files and licence terms. The free tier (<a href="/tokens/">token library</a>) is available right now with no sign-up.</p>
+</div>
   <p class="note">Secure checkout by Stripe. Files are delivered by email link and stay available in your account.</p>
 
   <section class="fmt">
