@@ -69,6 +69,35 @@ def count_components(data):
     return n
 
 
+def preview_colors(data, limit=3):
+    """First few distinct colour values, used as tiny palette dots in UIs."""
+    out = []
+    g = data.get('color')
+    if not isinstance(g, dict):
+        return out
+    preferred = ['primary', 'brand', 'accent', 'ink', 'body', 'canvas']
+    ordered = []
+    for p in preferred:
+        if p in g:
+            ordered.append(p)
+    for k in g.keys():
+        if k not in ordered:
+            ordered.append(k)
+    for k in ordered:
+        node = g[k]
+        if not isinstance(node, dict):
+            continue
+        v = node.get('$value')
+        hexv = v if isinstance(v, str) else None
+        if not hexv and isinstance(v, dict):
+            hexv = v.get('value') if isinstance(v.get('value'), str) else None
+        if isinstance(hexv, str) and hexv.startswith('#') and hexv.lower() not in out:
+            out.append(hexv.lower())
+        if len(out) >= limit:
+            break
+    return out
+
+
 brands = []
 for fn in sorted(os.listdir(TOK)):
     if not fn.endswith('.json') or fn == 'index.json':
@@ -95,6 +124,7 @@ for fn in sorted(os.listdir(TOK)):
         'css': '/tokens/%s.css' % slug,
         'page': '/companies/%s' % slug,
         'source': source,
+        'preview': preview_colors(data),
     })
 
 tot_c = sum(b['colors'] for b in brands)

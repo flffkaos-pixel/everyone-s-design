@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compare Two Brand Design Systems — Palette, Type & Radius Diff | Everyone's Design</title>
+<meta name="description" content="Compare the design tokens of any two of 76 brands side by side: colours, typography scale, radius steps and component coverage, with a computed diff. Free, no signup.">
+<meta name="keywords" content="compare brand design systems, design token diff, color palette comparison, typography comparison, brand color palette, css variables comparison">
+<meta name="robots" content="index, follow">
+<meta name="google-adsense-account" content="ca-pub-1955893232253258">
+<link rel="canonical" href="https://everyonesdesign.pages.dev/compare/">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/compare/">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/compare/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Compare Two Brand Design Systems — Palette, Type & Radius Diff">
+<meta property="og:description" content="Side-by-side diff of any two of 76 brand design systems: colours, type scale, radius steps and component coverage.">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/compare/">
+<meta property="og:site_name" content="Everyone's Design">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-HR5F82LKBW');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#08080b;--panel:#0e0e13;--panel-2:#121218;--line:#1e1e26;--line-2:#2a2a35;
+  --text:#f2f1ee;--muted:#8d8c96;--dim:#6a6974;
+  --a:#4d8dff;--b:#ff8a3d;--ok:#41d98d;--warn:#ffcc55;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --pad:clamp(18px,4vw,44px);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background:
+    radial-gradient(1100px 620px at 12% -8%,rgba(77,141,255,.14),transparent 62%),
+    radial-gradient(900px 520px at 92% 4%,rgba(255,138,61,.10),transparent 60%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 44px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.022) 0 1px,transparent 1px 44px);}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.035;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/></filter><rect width='120' height='120' filter='url(%23n)'/></svg>")}
+.shell{position:relative;z-index:2}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono)}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(8,8,11,.78);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:13px;padding-bottom:13px}
+.brandmark{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--text);white-space:nowrap}
+.brandmark span{color:var(--dim)}
+.navlinks{display:flex;gap:20px;font-family:var(--mono);font-size:12px}
+.navlinks a{color:var(--muted);text-decoration:none;transition:color .2s}
+.navlinks a:hover{color:var(--text)}
+
+/* hero */
+.hero{padding:clamp(46px,8vw,96px) 0 40px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--a)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,8.4vw,104px);line-height:.92;letter-spacing:-.02em;margin:24px 0 0;max-width:16ch}
+h1 em{font-style:italic;color:var(--a)}
+h1 em.b{color:var(--b)}
+.lede{margin-top:26px;max-width:62ch;font-size:clamp(15px,1.5vw,18px);color:var(--muted)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.pill{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--muted);border:1px solid var(--line-2);border-radius:999px;padding:6px 13px}
+.pill b{color:var(--text);font-weight:500}
+
+/* controls */
+.controls{position:sticky;top:51px;z-index:15;background:rgba(8,8,11,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:16px 0}
+.controls-inner{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pick{display:flex;align-items:center;gap:9px;background:var(--panel);border:1px solid var(--line-2);border-radius:11px;padding:8px 13px}
+.pick label{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.pick.a label{color:var(--a)}.pick.b label{color:var(--b)}
+select{font-family:var(--sans);font-size:14px;color:var(--text);background:transparent;border:0;outline:none;cursor:pointer;padding-right:4px;max-width:190px}
+select option{background:#14141a;color:var(--text)}
+.btn{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--panel);border:1px solid var(--line-2);border-radius:11px;padding:10px 15px;cursor:pointer;transition:.2s;font-family:var(--mono)}
+.btn:hover{color:var(--text);border-color:var(--muted);transform:translateY(-1px)}
+.btn.solid{background:var(--text);color:#0a0a0c;border-color:var(--text)}
+.btn.solid:hover{background:#fff}
+.spacer{flex:1}
+
+/* panels */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid var(--line)}
+.panel{padding:clamp(24px,3.4vw,44px) clamp(18px,3vw,40px);border-right:1px solid var(--line);position:relative;animation:rise .7s cubic-bezier(.16,.84,.44,1) both}
+.panel:last-child{border-right:0}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.panel.a{animation-delay:.04s}.panel.b{animation-delay:.12s}
+.phead{display:flex;align-items:baseline;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:22px;flex-wrap:wrap}
+.pname{font-family:var(--serif);font-size:clamp(34px,4.6vw,58px);line-height:1;letter-spacing:-.01em}
+.panel.a .pname{color:var(--a)}.panel.b .pname{color:var(--b)}
+.pstat{font-family:var(--mono);font-size:11px;color:var(--dim);text-align:right;line-height:1.9}
+.pstat b{color:var(--text);font-weight:500}
+.sec-title{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin:30px 0 13px;display:flex;align-items:center;gap:10px}
+.sec-title::after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* colors */
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.sw{position:relative;border-radius:9px;overflow:hidden;border:1px solid var(--line-2);background:var(--panel-2);transition:transform .25s cubic-bezier(.16,.84,.44,1),border-color .25s}
+.sw:hover{transform:translateY(-3px);border-color:var(--muted)}
+.sw .chip{height:58px}
+.sw .meta{padding:7px 9px 9px}
+.sw .nm{font-family:var(--mono);font-size:10px;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sw .hx{font-family:var(--mono);font-size:9.5px;color:var(--dim);text-transform:uppercase}
+.sw .shared{position:absolute;top:6px;right:6px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,0,0,.72);color:var(--ok);border:1px solid rgba(65,217,141,.5);border-radius:999px;padding:2px 6px}
+
+/* type */
+.types{display:flex;flex-direction:column;gap:2px}
+.type-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px dashed var(--line)}
+.type-row:last-child{border-bottom:0}
+.type-name{font-family:var(--mono);font-size:10.5px;color:var(--dim)}
+.type-sample{font-size:clamp(19px,2.1vw,26px);line-height:1.2;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.type-vals{font-family:var(--mono);font-size:10px;color:var(--muted);text-align:right;white-space:nowrap}
+
+/* radii */
+.radii{display:flex;flex-wrap:wrap;gap:10px}
+.rad{width:64px;text-align:center}
+.rad .box{height:64px;background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid var(--line-2)}
+.rad .lab{font-family:var(--mono);font-size:9.5px;color:var(--dim);margin-top:6px;display:block}
+
+/* diff ledger */
+.ledger{margin:clamp(30px,5vw,64px) 0;border:1px solid var(--line-2);border-radius:18px;background:var(--panel);overflow:hidden}
+.ledger h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,40px);padding:26px clamp(18px,3vw,34px) 6px;line-height:1.05}
+.ledger .sub{font-family:var(--mono);font-size:11px;color:var(--dim);padding:0 clamp(18px,3vw,34px) 20px}
+.rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));border-top:1px solid var(--line)}
+.cell{padding:20px clamp(18px,3vw,34px);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cell:last-child{border-right:0}
+.cell .k{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.cell .v{font-family:var(--serif);font-size:34px;line-height:1.1;margin-top:8px}
+.cell .v small{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:4px}
+.cell .n{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:6px}
+.cell.a .v{color:var(--a)}.cell.b .v{color:var(--b)}
+.matchbar{height:6px;border-radius:999px;background:var(--line-2);overflow:hidden;margin-top:12px;display:flex}
+.matchbar i{display:block;height:100%}
+.matchbar i:first-child{background:var(--a)}
+.matchbar i:last-child{background:var(--b)}
+.closest{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:18px clamp(18px,3vw,34px);border-top:1px solid var(--line);font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.closest .dot{width:16px;height:16px;border-radius:4px;border:1px solid rgba(255,255,255,.22)}
+
+/* install */
+.install{margin:clamp(30px,5vw,60px) 0;border:1px solid var(--line-2);border-radius:18px;background:linear-gradient(180deg,#0f1016,#0b0b10);padding:clamp(22px,3vw,34px)}
+.install h3{font-family:var(--serif);font-weight:400;font-size:26px;margin-bottom:8px}
+.install p{color:var(--muted);font-size:14px;max-width:70ch;margin-bottom:16px}
+.code{font-family:var(--mono);font-size:12.5px;background:#08080c;border:1px solid var(--line-2);border-radius:11px;padding:14px 16px;overflow:auto;white-space:pre;color:#d8d6cf}
+.code .c{color:var(--dim)}.code .k{color:var(--a)}.code .s{color:#a8e06a}
+.codewrap{position:relative}
+.copy{position:absolute;top:9px;right:9px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:#111119;border:1px solid var(--line-2);border-radius:7px;padding:5px 10px;cursor:pointer}
+.copy:hover{color:var(--text)}
+
+/* brand index */
+.index{margin:clamp(30px,5vw,64px) 0}
+.index h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,40px);margin-bottom:6px}
+.index p{color:var(--muted);font-size:14px;max-width:70ch;margin-bottom:20px}
+.brandgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.brandgrid a{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 13px;transition:.2s}
+.brandgrid a:hover{border-color:var(--muted);transform:translateY(-2px)}
+.brandgrid .bn{font-size:13px}
+.brandgrid .bc{font-family:var(--mono);font-size:10px;color:var(--dim)}
+.brandgrid .dots{display:flex;gap:3px}
+.brandgrid .dots i{width:8px;height:8px;border-radius:3px;display:block}
+
+.cta-strip{margin:clamp(30px,5vw,60px) 0;border:1px solid var(--line-2);border-radius:18px;background:var(--panel);padding:clamp(22px,3vw,34px);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.cta-strip h3{font-family:var(--serif);font-weight:400;font-size:24px}
+.cta-strip p{color:var(--muted);font-size:13.5px;max-width:52ch;margin-top:5px}
+footer{border-top:1px solid var(--line);padding:34px 0 60px;color:var(--dim);font-family:var(--mono);font-size:11.5px}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--text)}
+.foot-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+noscript .fallback{display:block;padding:18px;border:1px solid var(--line-2);border-radius:12px;color:var(--muted);font-size:14px}
+@media(max-width:880px){
+  .grid2{grid-template-columns:1fr}
+  .panel{border-right:0;border-bottom:1px solid var(--line)}
+  .controls{top:0;position:relative}
+  .navlinks{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Brand Design System Compare",
+  "url": "https://everyonesdesign.pages.dev/compare/",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any",
+  "description": "Compare the design tokens of any two of 76 brands side by side: colours, typography scale, radius steps and component coverage.",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "publisher": {"@type": "Organization", "name": "Everyone's Design", "url": "https://everyonesdesign.pages.dev/"}
+}
+</script>
+</head>
+<body>
+<div class="shell">
+  <div class="topbar">
+    <div class="wrap">
+      <a class="brandmark" href="/">Everyone's Design <span>/ compare</span></a>
+      <nav class="navlinks">
+        <a href="/tokens/">Token library</a>
+        <a href="/registry/">shadcn themes</a>
+        <a href="/packs/">Free packs</a>
+        <a href="/pro/">Pro packs</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Brand diff tool &middot; 76 design systems</p>
+      <h1>Put two brand systems <em>side by side</em> and see where they <em class="b">actually differ</em>.</h1>
+      <p class="lede">Every brand on this site is published as machine-readable tokens. Pick any two and this page lines up their colour palettes, type scales, radius steps and component coverage &mdash; then does the maths on what is shared, what is unique, and which single colour pair sits closest across the two systems. No account, no upload, nothing to install.</p>
+      <div class="hero-meta">
+        <span class="pill"><b>76</b> brands</span>
+        <span class="pill"><b>1,604</b> colour tokens</span>
+        <span class="pill"><b>988</b> type styles</span>
+        <span class="pill"><b>479</b> radius steps</span>
+        <span class="pill"><b>1,701</b> component tokens</span>
+        <span class="pill">source: <b>public brand pages</b></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="wrap controls-inner">
+      <div class="pick a"><label for="pickA">A</label><select id="pickA" aria-label="First brand"></select></div>
+      <button class="btn" id="swap" title="Swap the two brands">&harr; swap</button>
+      <div class="pick b"><label for="pickB">B</label><select id="pickB" aria-label="Second brand"></select></div>
+      <button class="btn" id="shuffle">random pair</button>
+      <span class="spacer"></span>
+      <button class="btn" id="copyLink">copy link</button>
+      <a class="btn solid" href="/tokens/">browse all tokens</a>
+    </div>
+  </div>
+
+  <main>
+    <div class="grid2">
+      <section class="panel a" id="panelA" aria-live="polite">
+        <div class="phead">
+          <h2 class="pname" id="nameA">—</h2>
+          <div class="pstat" id="statA"></div>
+        </div>
+        <div id="bodyA"></div>
+      </section>
+      <section class="panel b" id="panelB" aria-live="polite">
+        <div class="phead">
+          <h2 class="pname" id="nameB">—</h2>
+          <div class="pstat" id="statB"></div>
+        </div>
+        <div id="bodyB"></div>
+      </section>
+    </div>
+
+    <div class="wrap">
+      <section class="ledger" id="ledger">
+        <h2>The diff</h2>
+        <p class="sub">computed in the browser from the published token files</p>
+        <div class="rows" id="ledgerRows"></div>
+        <div class="closest" id="closest"></div>
+      </section>
+
+      <aside class="ad-slot" aria-label="advertisement" style="margin:34px 0;min-height:90px">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="5567017715" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+
+      <section class="install">
+        <h3>Take the tokens with you</h3>
+        <p>Both sides of this comparison are free to download: the CSS custom properties and the DTCG JSON for every brand. If you want the same data wired into Figma variables, a Tailwind preset, a typed React theme and component CSS, the Pro packs cover all 76 brands.</p>
+        <div class="codewrap">
+          <button class="copy" data-copy="tokens-cmd">copy</button>
+          <div class="code" id="tokens-cmd"><span class="c"># css custom properties for any brand</span>
+<span class="k">$</span> curl https://everyonesdesign.pages.dev/tokens/<span class="s">brand</span>.css
+
+<span class="c"># machine-readable manifest of all 76 brands</span>
+<span class="k">$</span> curl https://everyonesdesign.pages.dev/tokens/index.json</div>
+        </div>
+      </section>
+
+      <section class="index">
+        <h2>All 76 brands</h2>
+        <p>Every brand system in the archive, with its token counts and first three palette colours. Each brand has its own page with the full palette, type scale, radius ladder and component breakdown.</p>
+        <div class="brandgrid" id="brandgrid"></div>
+      </section>
+
+      <section class="cta-strip">
+        <div>
+          <h3>Need this as a theme you can install?</h3>
+          <p>Apple, Stripe, Spotify and Starbucks ship as shadcn/ui registry items &mdash; one command installs the palette, type scale and radius steps mapped onto the shadcn light and dark variables.</p>
+        </div>
+        <a class="btn solid" href="/registry/">Open the registry</a>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap foot-row">
+      <span>&copy; 2026 Everyone's Design &middot; MIT licensed token data</span>
+      <span><a href="/">Home</a> &middot; <a href="/tokens/">Tokens</a> &middot; <a href="/registry/">shadcn themes</a> &middot; <a href="/packs/">Free packs</a> &middot; <a href="/pro/">Pro</a> &middot; <a href="/research/">Research</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a></span>
+    </div>
+  </footer>
+</div>
+
+<noscript>
+  <div class="wrap" style="padding:26px 0">
+    <div class="fallback">
+      <b>JavaScript is off,</b> so the live diff cannot run here. The underlying data is still free and open:
+      <a href="/tokens/">browse the token library</a>,
+      <a href="/tokens/index.json">fetch the manifest JSON</a>, or
+      <a href="/tokens/apple.css">download one brand's CSS custom properties</a>.
+      Every brand also has a static page under <a href="/companies/apple">/companies/</a>.
+    </div>
+  </div>
+</noscript>
+
+<script>
+(function(){
+  "use strict";
+  var BASE = "https://everyonesdesign.pages.dev";
+  var cache = {};
+  var state = {a:null,b:null,list:[],dataA:null,dataB:null};
+
+  function $(id){return document.getElementById(id);}
+  function el(tag, cls, text){var n=document.createElement(tag); if(cls)n.className=cls; if(text!=null)n.textContent=text; return n;}
+
+  function fetchJSON(url){
+    if(cache[url]) return Promise.resolve(cache[url]);
+    return fetch(url).then(function(r){
+      if(!r.ok) throw new Error(url+" -> "+r.status);
+      return r.json();
+    }).then(function(d){cache[url]=d; return d;});
+  }
+
+  function entries(data, group){
+    var g = data && data[group];
+    if(!g || typeof g!=="object") return [];
+    return Object.keys(g).map(function(k){return {name:k, node:g[k]};})
+      .filter(function(e){return e.node && typeof e.node==="object" && "$value" in e.node;});
+  }
+
+  function hexOf(node){
+    var v = node.$value;
+    if(typeof v === "string") return v;
+    if(v && typeof v==="object"){
+      if(typeof v.value === "string") return v.value;
+      if(typeof v.hex === "string") return v.hex;
+      if(typeof v.color === "string") return v.color;
+      if(v.color && typeof v.color.value === "string") return v.color.value;
+    }
+    return null;
+  }
+  function isHex(h){ return typeof h==="string" && /^#([0-9a-f]{3}|[0-9a-f]{6}|[0-9a-f]{8})$/i.test(h.trim()); }
+
+  function rgbOf(h){
+    if(!isHex(h)) return null;
+    var s=h.replace("#","");
+    if(s.length===3) s=s[0]+s[0]+s[1]+s[1]+s[2]+s[2];
+    if(s.length===8) s=s.slice(0,6);
+    var n=parseInt(s,16);
+    return [(n>>16)&255,(n>>8)&255,n&255];
+  }
+  function dist(a,b){
+    var x=rgbOf(a), y=rgbOf(b);
+    if(!x||!y) return Infinity;
+    var dx=x[0]-y[0],dy=x[1]-y[1],dz=x[2]-y[2];
+    return Math.sqrt(dx*dx+dy*dy+dz*dz);
+  }
+  function hexOfRgb(rgb){ return "#"+rgb.map(function(v){var s=v.toString(16); return s.length===1?"0"+s:s;}).join(""); }
+  function luma(rgb){ return (0.2126*rgb[0]+0.7152*rgb[1]+0.0722*rgb[2])/255; }
+  function readableOn(hex){
+    var rgb=rgbOf(hex); if(!rgb) return "#fff";
+    return luma(rgb)>0.55 ? "#0a0a0c" : "#ffffff";
+  }
+
+  function colorList(data){
+    return entries(data,"color").map(function(e){
+      return {name:e.name, hex:hexOf(e.node)};
+    }).filter(function(c){return isHex(c.hex);});
+  }
+  function typeList(data){
+    return entries(data,"typography").map(function(e){
+      var v=e.node.$value||{};
+      return {name:e.name, family:v.fontFamily||"", size:v.fontSize||"", weight:v.fontWeight||"", lh:v.lineHeight||"", ls:v.letterSpacing||""};
+    });
+  }
+  function radiusList(data){
+    return entries(data,"radius").map(function(e){
+      var v=e.node.$value;
+      var s=(v&&typeof v==="object")?(v.value||v.radius||""):v;
+      return {name:e.name, value:String(s==null?"":s)};
+    });
+  }
+  function componentNames(data){
+    var g=data&&data.component;
+    if(!g||typeof g!=="object") return [];
+    return Object.keys(g);
+  }
+
+  function renderPanel(side, data, brand){
+    var body=$(side==="a"?"bodyA":"bodyB");
+    body.innerHTML="";
+    var colors=colorList(data), types=typeList(data), radii=radiusList(data), comps=componentNames(data);
+    $(side==="a"?"nameA":"nameB").textContent=brand.name;
+    $(side==="a"?"statA":"statB").innerHTML =
+      "<b>"+colors.length+"</b> colours &middot; <b>"+types.length+"</b> type styles<br>"+
+      "<b>"+radii.length+"</b> radius steps &middot; <b>"+comps.length+"</b> components";
+
+    var cs=el("div","sec-title","Colour palette");
+    body.appendChild(cs);
+    var grid=el("div","swatches");
+    colors.forEach(function(c){
+      var w=el("div","sw");
+      var chip=el("div","chip"); chip.style.background=c.hex;
+      w.appendChild(chip);
+      var m=el("div","meta");
+      m.appendChild(el("span","nm",c.name));
+      m.appendChild(el("span","hx",c.hex));
+      w.appendChild(m);
+      w.dataset.hex=c.hex;
+      grid.appendChild(w);
+    });
+    body.appendChild(grid);
+
+    body.appendChild(el("div","sec-title","Type scale"));
+    var tw=el("div","types");
+    types.forEach(function(t){
+      var row=el("div","type-row");
+      var left=el("div");
+      left.appendChild(el("div","type-name",t.name));
+      var samp=el("div","type-sample","Ag");
+      if(t.family) samp.style.fontFamily=t.family;
+      if(t.size) samp.style.fontSize=t.size;
+      samp.style.fontWeight=t.weight||"400";
+      left.appendChild(samp);
+      row.appendChild(left);
+      row.appendChild(el("div","type-vals",[t.size||"-",t.weight||"-",t.lh||"-"].join(" / ")));
+      tw.appendChild(row);
+    });
+    body.appendChild(tw);
+
+    body.appendChild(el("div","sec-title","Radius ladder"));
+    var rw=el("div","radii");
+    radii.forEach(function(r){
+      var b=el("div","rad");
+      var box=el("div","box");
+      box.style.borderRadius=r.value;
+      b.appendChild(box);
+      b.appendChild(el("span","lab",r.value));
+      rw.appendChild(b);
+    });
+    body.appendChild(rw);
+
+    if(comps.length){
+      body.appendChild(el("div","sec-title","Component coverage"));
+      var cw=el("div","types");
+      comps.forEach(function(c){
+        var row=el("div","type-row");
+        row.appendChild(el("div","type-name",c));
+        row.appendChild(el("div","type-vals","token"));
+        cw.appendChild(row);
+      });
+      body.appendChild(cw);
+    }
+
+    body.appendChild(el("div","sec-title","Files"));
+    var links=el("div","swatches");
+    var l1=el("a","btn","tokens.json"); l1.href=BASE+"/tokens/"+brand.id+".json"; l1.style.textDecoration="none";
+    var l2=el("a","btn","tokens.css"); l2.href=BASE+"/tokens/"+brand.id+".css"; l2.style.textDecoration="none";
+    var l3=el("a","btn","brand page"); l3.href=BASE+"/companies/"+brand.id; l3.style.textDecoration="none";
+    links.appendChild(l1); links.appendChild(l2); links.appendChild(l3);
+    body.appendChild(links);
+  }
+
+  function renderLedger(){
+    var A=colorList(state.dataA), B=colorList(state.dataB);
+    var setB={}, setA={};
+    B.forEach(function(c){setB[c.hex.toLowerCase()]=c;});
+    A.forEach(function(c){setA[c.hex.toLowerCase()]=c;});
+    var shared=A.filter(function(c){return setB[c.hex.toLowerCase()];});
+    var onlyA=A.filter(function(c){return !setB[c.hex.toLowerCase()];});
+    var onlyB=B.filter(function(c){return !setA[c.hex.toLowerCase()];});
+
+    var best=null;
+    A.forEach(function(a){
+      B.forEach(function(b){
+        var d=dist(a.hex,b.hex);
+        if(d!==Infinity && (!best || d<best.d)) best={a:a,b:b,d:d};
+      });
+    });
+
+    var tA=typeList(state.dataA), tB=typeList(state.dataB);
+    var famsA={}, famsB={};
+    tA.forEach(function(t){if(t.family)famsA[t.family]=1;});
+    tB.forEach(function(t){if(t.family)famsB[t.family]=1;});
+    var famA=Object.keys(famsA).length, famB=Object.keys(famsB).length;
+
+    var rA=radiusList(state.dataA), rB=radiusList(state.dataB);
+    var rSetB={}; rB.forEach(function(r){rSetB[r.value]=1;});
+    var radShared=rA.filter(function(r){return rSetB[r.value];}).length;
+
+    var rows=$("ledgerRows");
+    rows.innerHTML="";
+    function cell(cls,k,v,small,n,bar){
+      var c=el("div","cell "+(cls||""));
+      c.appendChild(el("div","k",k));
+      var vv=el("div","v",String(v));
+      if(small){var s=el("small",null,small);vv.appendChild(s);}
+      c.appendChild(vv);
+      if(n)c.appendChild(el("div","n",n));
+      if(bar){
+        var mb=el("div","matchbar");
+        var i1=el("i"),i2=el("i");
+        i1.style.width=bar[0]+"%"; i2.style.width=bar[1]+"%";
+        mb.appendChild(i1); mb.appendChild(i2);
+        c.appendChild(mb);
+      }
+      rows.appendChild(c);
+    }
+    var total=Math.max(A.length+B.length,1);
+    var pctA=Math.round(A.length/total*100), pctB=100-pctA;
+    cell("a","Colours in A",A.length,null,state.a.name+" palette size",[pctA,pctB]);
+    cell("b","Colours in B",B.length,null,state.b.name+" palette size",[pctA,pctB]);
+    cell("","Shared colours",shared.length,null, shared.length? "exact hex match in both palettes" : "no exact hex overlap");
+    cell("","Unique to A",onlyA.length,null,"hex values that appear in only one palette");
+    cell("","Unique to B",onlyB.length,null,"hex values that appear in only one palette");
+    cell("","Type families",famA+" / "+famB,null,"distinct font stacks per side");
+    cell("","Radius overlap",radShared,null,"identical radius values in both ladders");
+
+    var c=$("closest");
+    c.innerHTML="";
+    if(best){
+      c.appendChild(el("span",null,"closest cross-brand pair:"));
+      var d1=el("span","dot"); d1.style.background=best.a.hex; c.appendChild(d1);
+      c.appendChild(el("span",null,best.a.name+" "+best.a.hex));
+      c.appendChild(el("span",null,"~"));
+      var d2=el("span","dot"); d2.style.background=best.b.hex; c.appendChild(d2);
+      c.appendChild(el("span",null,best.b.name+" "+best.b.hex));
+      c.appendChild(el("span",null,"(rgb distance "+best.d.toFixed(1)+")"));
+    }else{
+      c.appendChild(el("span",null,"no comparable hex pairs in this pair"));
+    }
+
+    // mark shared swatches
+    [ ["bodyA",setB], ["bodyB",setA] ].forEach(function(pair){
+      var body=$(pair[0]), other=pair[1];
+      Array.prototype.forEach.call(body.querySelectorAll(".sw"), function(sw){
+        var hex=(sw.dataset.hex||"").toLowerCase();
+        if(other[hex]){
+          var tag=el("span","shared","shared");
+          sw.appendChild(tag);
+        }
+      });
+    });
+  }
+
+  function renderBrandIndex(){
+    var grid=$("brandgrid");
+    grid.innerHTML="";
+    state.list.forEach(function(b){
+      var a=document.createElement("a");
+      a.href="/companies/"+b.id;
+      var left=el("div");
+      left.appendChild(el("div","bn",b.name));
+      left.appendChild(el("div","bc",b.colors+" colours / "+b.typography+" type"));
+      a.appendChild(left);
+      var dots=el("div","dots");
+      (b.preview||[]).slice(0,3).forEach(function(h){
+        var i=el("i"); i.style.background=h; dots.appendChild(i);
+      });
+      a.appendChild(dots);
+      grid.appendChild(a);
+    });
+  }
+
+  function setUrl(){
+    var u=new URL(window.location.href);
+    u.searchParams.set("a",state.a.id);
+    u.searchParams.set("b",state.b.id);
+    window.history.replaceState({}, "", u.toString());
+  }
+
+  function loadPair(aId,bId){
+    state.a=state.list.find(function(b){return b.id===aId;})||state.list[0];
+    state.b=state.list.find(function(b){return b.id===bId;})||state.list[1]||state.list[0];
+    $("pickA").value=state.a.id; $("pickB").value=state.b.id;
+    setUrl();
+    return Promise.all([
+      fetchJSON("/tokens/"+state.a.id+".json"),
+      fetchJSON("/tokens/"+state.b.id+".json")
+    ]).then(function(res){
+      state.dataA=res[0]; state.dataB=res[1];
+      renderPanel("a",state.dataA,state.a);
+      renderPanel("b",state.dataB,state.b);
+      renderLedger();
+      document.title = state.a.name+" vs "+state.b.name+" — Brand Design Token Diff | Everyone's Design";
+      var d=document.querySelector('meta[property="og:title"]');
+      if(d) d.setAttribute("content", state.a.name+" vs "+state.b.name+" — brand design token diff");
+    }).catch(function(e){
+      $("bodyA").textContent="Could not load token files: "+e.message;
+      $("bodyB").textContent="Could not load token files: "+e.message;
+    });
+  }
+
+  function init(){
+    fetchJSON("/tokens/index.json").then(function(idx){
+      state.list=idx.brands.slice();
+      var a=$("pickA"), b=$("pickB");
+      state.list.forEach(function(br){
+        var o=document.createElement("option"); o.value=br.id; o.textContent=br.name;
+        a.appendChild(o.cloneNode(true)); b.appendChild(o.cloneNode(true));
+      });
+      // fill first swatch previews in the index grid
+      var grid=$("brandgrid");
+      renderBrandIndex();
+      var params=new URLSearchParams(window.location.search);
+      var aId=params.get("a"), bId=params.get("b");
+      if(!aId||!state.list.some(function(x){return x.id===aId;})) aId="apple";
+      if(!bId||!state.list.some(function(x){return x.id===bId;})) bId="stripe";
+      return loadPair(aId,bId);
+    }).catch(function(e){
+      document.getElementById("bodyA").textContent="Token manifest unavailable: "+e.message;
+      document.getElementById("bodyB").textContent="Token manifest unavailable: "+e.message;
+    });
+
+    $("pickA").addEventListener("change",function(){loadPair(this.value,state.b.id);});
+    $("pickB").addEventListener("change",function(){loadPair(state.a.id,this.value);});
+    $("swap").addEventListener("click",function(){loadPair(state.b.id,state.a.id);});
+    $("shuffle").addEventListener("click",function(){
+      var i=Math.floor(Math.random()*state.list.length), j=Math.floor(Math.random()*state.list.length);
+      if(i===j) j=(j+1)%state.list.length;
+      loadPair(state.list[i].id,state.list[j].id);
+    });
+    $("copyLink").addEventListener("click",function(){
+      var btn=this, txt=window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(function(){btn.textContent="copied";setTimeout(function(){btn.textContent="copy link";},1600);});
+      } else { btn.textContent=txt; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".copy"),function(btn){
+      btn.addEventListener("click",function(){
+        var target=$(btn.dataset.copy);
+        var text=target?target.innerText:"";
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(function(){btn.textContent="copied";setTimeout(function(){btn.textContent="copy";},1500);});
+        }
+      });
+    });
+  }
+
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",init);
+  else init();
+})();
+</script>
+</body>
+</html>
