@@ -159,8 +159,16 @@ A("")
 A("- `%s/packs/` - Apple, Stripe, Spotify and Starbucks packs, each with 10 files (DTCG JSON, Figma variables, "
   "Figma local variables payload, Tailwind preset, React theme, CSS custom properties, component CSS, "
   "Style Dictionary config, usage spec and readme)" % BASE)
-A("- `%s/packs/free-sample-pack.zip` - all three sample brands in one archive" % BASE)
+A("- `%s/packs/free-sample-pack.zip` - all four sample brands in one archive" % BASE)
 A("- Licence: MIT on the pack files. Brand marks and identities are not included.")
+A("")
+A("## shadcn/ui registry")
+A("")
+A("- `%s/registry/` - brand design tokens as shadcn/ui themes; one command installs a palette, type scale and radius steps" % BASE)
+A("- `%s/registry/registry.json` - registry index (Apple, Stripe, Spotify, Starbucks)" % BASE)
+A("- `%s/registry/<brand>-theme.json` - one `registry:theme` item per brand (CSS custom properties, Tailwind v4 `@theme` tokens, light and dark shadcn variables)" % BASE)
+A("- `%s/registry/<brand>-theme.css` - standalone token sheet" % BASE)
+A("- Install: `npx shadcn@latest add %s/registry/apple-theme.json`" % BASE)
 A("")
 
 io.open(os.path.join(ROOT, 'llms-full.txt'), 'w', encoding='utf-8', newline='\n').write('\n'.join(out))

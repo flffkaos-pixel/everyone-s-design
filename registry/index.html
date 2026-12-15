@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>shadcn/ui Brand Themes &mdash; Install Design Tokens with One Command | Everyone's Design</title>
+<meta name="description" content="Install Apple's, Stripe's, Spotify's and Starbucks' design tokens as a shadcn/ui theme with one command. CSS custom properties, Tailwind v4 @theme tokens, light and dark mode. No signup.">
+<meta name="keywords" content="shadcn registry, shadcn theme, design tokens css variables, tailwind theme, apple design system, stripe design system, spotify design system, starbucks design system">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a00b2e74042cf8d007b">
+<link rel="canonical" href="https://everyonesdesign.pages.dev/registry/">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/registry/">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/registry/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="shadcn/ui Brand Themes &mdash; Install Design Tokens with One Command">
+<meta property="og:description" content="Brand design tokens as installable shadcn/ui themes: CSS custom properties and Tailwind v4 @theme tokens, light and dark mode.">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/registry/">
+<meta property="og:site_name" content="Everyone's Design">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-HR5F82LKBW');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#86868b;--accent:#0071e3;--radius:10px;--mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);padding-bottom:60px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;border-bottom:1px solid var(--card-border)}
+.topbar a{color:var(--soft);text-decoration:none;font-size:13px}
+.topbar a:hover{color:var(--text)}
+.topbar .rlinks{display:flex;gap:14px;align-items:center}
+.hero{padding:54px 0 26px;border-bottom:1px solid var(--card-border)}
+.eyebrow{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 10px;margin-bottom:16px}
+h1{font-size:clamp(30px,5vw,44px);font-weight:700;letter-spacing:-1px;line-height:1.1}
+.lede{margin-top:14px;font-size:16px;color:var(--soft);max-width:760px;line-height:1.65}
+.stats{display:flex;flex-wrap:wrap;gap:30px;margin-top:28px}
+.stat b{display:block;font-size:26px;font-weight:700;letter-spacing:-.5px}
+.stat span{font-size:12px;color:var(--muted)}
+.cards{margin:40px 0 8px;display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:24px}
+.chead{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.chead h3{font-size:20px;font-weight:650;letter-spacing:-.3px}
+.swatches{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.swatches i{width:34px;height:34px;border-radius:8px;border:1px solid rgba(127,127,127,.25)}
+.code{background:#0d0f14;border:1px solid var(--card-border);border-radius:12px;padding:16px 18px;overflow:auto;font-family:var(--mono);font-size:12.5px;line-height:1.7;color:#d6d9e0;margin-top:14px}
+.code .c{color:#6c7481}.code .k{color:#ff7ab2}.code .s{color:#a8e06a}
+.links{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.links a{font-size:12.5px;font-family:var(--mono);text-decoration:none;color:#c7c7cf;border:1px solid var(--card-border);border-radius:8px;padding:8px 13px}
+.links a:hover{color:#fff;border-color:#5865f2}
+.note{font-size:13px;color:var(--muted);line-height:1.7;margin-top:26px}
+.note a{color:#c7c7cf}
+.sec{margin:48px 0 8px}
+.sec h2{font-size:20px;font-weight:650;letter-spacing:-.3px;margin-bottom:10px}
+.sec>p{color:var(--soft);font-size:14px;line-height:1.7;max-width:760px}
+pre.json{background:#0d0f14;border:1px solid var(--card-border);border-radius:12px;padding:18px;overflow:auto;font-family:var(--mono);font-size:12px;line-height:1.7;color:#d6d9e0}
+footer{text-align:center;padding:26px;color:var(--muted);font-size:12px;border-top:1px solid var(--card-border);margin-top:48px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:640px){.stats{gap:18px}.stat b{font-size:21px}}
+</style>
+<meta name="google-adsense-account" content="ca-pub-1955893232253258">
+</head>
+<body>
+<div class="topbar">
+  <a href="/">&larr; Everyone's Design</a>
+  <div class="rlinks">
+    <a href="/tokens/">Token library</a>
+    <a href="/packs/">Free packs</a>
+    <a href="/pro/">Pro packs</a>
+    <a href="/about">About</a>
+  </div>
+</div>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">shadcn/ui registry &middot; updated 2026-12-15</span>
+    <h1>Brand themes for shadcn/ui</h1>
+    <p class="lede">Every brand token sheet on this site is also a shadcn/ui registry item. One command installs the palette, type scale and radius steps as CSS custom properties and Tailwind v4 <code>@theme</code> tokens, mapped onto the shadcn variables (<code>--primary</code>, <code>--background</code>, <code>--foreground</code>, <code>--ring</code>, ...) for both light and dark mode. The registry is public and needs no account.</p>
+    <div class="stats">
+      <div class="stat"><b>4</b><span>brand themes</span></div>
+      <div class="stat"><b>63</b><span>brand colors</span></div>
+      <div class="stat"><b>1</b><span>command to install</span></div>
+      <div class="stat"><b>0</b><span>accounts needed</span></div>
+    </div>
+  </header>
+
+  <div class="cards">
+    <div class="card">
+      <div class="chead"><h3>Apple</h3><span style="font-family:var(--mono);font-size:12px;color:var(--muted)">21 colors &middot; 16 type styles &middot; 7 radius steps</span></div>
+      <div class="swatches"><i style="background:{'$type': 'color', '$value': '#1d1d1f'}" title="body"></i><i style="background:{'$type': 'color', '$value': '#cccccc'}" title="body-muted"></i><i style="background:{'$type': 'color', '$value': '#ffffff'}" title="body-on-dark"></i><i style="background:{'$type': 'color', '$value': '#ffffff'}" title="canvas"></i><i style="background:{'$type': 'color', '$value': '#f5f5f7'}" title="canvas-parchment"></i><i style="background:{'$type': 'color', '$value': '#f0f0f0'}" title="divider-soft"></i><i style="background:{'$type': 'color', '$value': '#e0e0e0'}" title="hairline"></i><i style="background:{'$type': 'color', '$value': '#1d1d1f'}" title="ink"></i><i style="background:{'$type': 'color', '$value': '#7a7a7a'}" title="ink-muted-48"></i><i style="background:{'$type': 'color', '$value': '#333333'}" title="ink-muted-80"></i><i style="background:{'$type': 'color', '$value': '#ffffff'}" title="on-dark"></i><i style="background:{'$type': 'color', '$value': '#ffffff'}" title="on-primary"></i></div>
+      <div class="code"><span class="c"># install this brand theme</span>
+<span class="k">$</span> npx shadcn@latest add https://everyonesdesign.pages.dev/registry/apple-theme.json</div>
+      <div class="links">
+        <a href="/registry/apple-theme.json">item JSON</a>
+        <a href="/registry/apple-theme.css">token CSS</a>
+        <a href="/companies/apple">brand page</a>
+        <a href="/packs/apple-design-system-pack.zip" download>full pack (ZIP)</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="chead"><h3>Stripe</h3><span style="font-family:var(--mono);font-size:12px;color:var(--muted)">20 colors &middot; 15 type styles &middot; 6 radius steps</span></div>
+      <div class="swatches"><i style="background:{'$type': 'color', '$value': '#1c1e54'}" title="brand-dark-900"></i><i style="background:{'$type': 'color', '$value': '#ffffff'}" title="canvas"></i><i style="background:{'$type': 'color', '$value': '#f5e9d4'}" title="canvas-cream"></i><i style="background:{'$type': 'color', '$value': '#f6f9fc'}" title="canvas-soft"></i><i style="background:{'$type': 'color', '$value': '#e3e8ee'}" title="hairline"></i><i style="background:{'$type': 'color', '$value': '#a8c3de'}" title="hairline-input"></i><i style="background:{'$type': 'color', '$value': '#0d253d'}" title="ink"></i><i style="background:{'$type': 'color', '$value': '#64748d'}" title="ink-mute"></i><i style="background:{'$type': 'color', '$value': '#61718a'}" title="ink-mute-2"></i><i style="background:{'$type': 'color', '$value': '#273951'}" title="ink-secondary"></i><i style="background:{'$type': 'color', '$value': '#9b6829'}" title="lemon"></i><i style="background:{'$type': 'color', '$value': '#f96bee'}" title="magenta"></i></div>
+      <div class="code"><span class="c"># install this brand theme</span>
+<span class="k">$</span> npx shadcn@latest add https://everyonesdesign.pages.dev/registry/stripe-theme.json</div>
+      <div class="links">
+        <a href="/registry/stripe-theme.json">item JSON</a>
+        <a href="/registry/stripe-theme.css">token CSS</a>
+        <a href="/companies/stripe">brand page</a>
+        <a href="/packs/stripe-design-system-pack.zip" download>full pack (ZIP)</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="chead"><h3>Spotify</h3><span style="font-family:var(--mono);font-size:12px;color:var(--muted)">11 colors &middot; 6 type styles &middot; 7 radius steps</span></div>
+      <div class="swatches"><i style="background:{'$type': 'color', '$value': '#539df5'}" title="announcement-blue"></i><i style="background:{'$type': 'color', '$value': '#4d4d4d'}" title="border-gray"></i><i style="background:{'$type': 'color', '$value': '#181818'}" title="dark-surface"></i><i style="background:{'$type': 'color', '$value': '#7c7c7c'}" title="light-border"></i><i style="background:{'$type': 'color', '$value': '#1f1f1f'}" title="mid-dark"></i><i style="background:{'$type': 'color', '$value': '#121212'}" title="near-black"></i><i style="background:{'$type': 'color', '$value': '#f3727f'}" title="negative-red"></i><i style="background:{'$type': 'color', '$value': '#b3b3b3'}" title="silver"></i><i style="background:{'$type': 'color', '$value': '#1ed760'}" title="spotify-green"></i><i style="background:{'$type': 'color', '$value': '#ffa42b'}" title="warning-orange"></i><i style="background:{'$type': 'color', '$value': '#ffffff'}" title="white"></i></div>
+      <div class="code"><span class="c"># install this brand theme</span>
+<span class="k">$</span> npx shadcn@latest add https://everyonesdesign.pages.dev/registry/spotify-theme.json</div>
+      <div class="links">
+        <a href="/registry/spotify-theme.json">item JSON</a>
+        <a href="/registry/spotify-theme.css">token CSS</a>
+        <a href="/companies/spotify">brand page</a>
+        <a href="/packs/spotify-design-system-pack.zip" download>full pack (ZIP)</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="chead"><h3>Starbucks</h3><span style="font-family:var(--mono);font-size:12px;color:var(--muted)">11 colors &middot; 7 type styles &middot; 3 radius steps</span></div>
+      <div class="swatches"><i style="background:{'$type': 'color', '$value': '#000000'}" title="black"></i><i style="background:{'$type': 'color', '$value': '#edebe9'}" title="ceramic"></i><i style="background:{'$type': 'color', '$value': '#cba258'}" title="gold"></i><i style="background:{'$type': 'color', '$value': '#00754A'}" title="green-accent"></i><i style="background:{'$type': 'color', '$value': '#d4e9e2'}" title="green-light"></i><i style="background:{'$type': 'color', '$value': '#2b5148'}" title="green-uplift"></i><i style="background:{'$type': 'color', '$value': '#1E3932'}" title="house-green"></i><i style="background:{'$type': 'color', '$value': '#f2f0eb'}" title="neutral-warm"></i><i style="background:{'$type': 'color', '$value': '#c82014'}" title="red"></i><i style="background:{'$type': 'color', '$value': '#006241'}" title="starbucks-green"></i><i style="background:{'$type': 'color', '$value': '#ffffff'}" title="white"></i></div>
+      <div class="code"><span class="c"># install this brand theme</span>
+<span class="k">$</span> npx shadcn@latest add https://everyonesdesign.pages.dev/registry/starbucks-theme.json</div>
+      <div class="links">
+        <a href="/registry/starbucks-theme.json">item JSON</a>
+        <a href="/registry/starbucks-theme.css">token CSS</a>
+        <a href="/companies/starbucks">brand page</a>
+        <a href="/packs/starbucks-design-system-pack.zip" download>full pack (ZIP)</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Use the whole registry</h2>
+    <p>Point the shadcn CLI at the index to browse and install every brand theme:</p>
+    <div class="code"><span class="k">$</span> npx shadcn@latest add https://everyonesdesign.pages.dev/registry/registry.json</div>
+    <div class="links">
+      <a href="/registry/registry.json">registry.json</a>
+      <a href="/registry/index.html">registry index</a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>What gets installed</h2>
+    <p>Each item is a <code>registry:theme</code> document. It contributes the full token sheet as CSS custom properties (colors, type scale, radii, component styles), exposes the brand palette as Tailwind v4 <code>@theme</code> tokens, and maps the palette onto the shadcn/ui light and dark variable contract. The raw token sheet is also written as a standalone stylesheet, so the same values can be used outside a shadcn project.</p>
+    <div class="links">
+      <a href="/packs/">Download the full packs</a>
+      <a href="/tokens/">Browse all 76 brands</a>
+      <a href="/research/">How the tokens were extracted</a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Registry format</h2>
+    <p>The index follows the public shadcn registry schema, so any tool that reads a registry can read this one.</p>
+  </div>
+</div>
+<footer>
+  <a href="/">&larr; Everyone's Design</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/research/">Research</a> &middot; <a href="https://github.com/flffkaos-pixel/everyone-s-design">GitHub</a>
+</footer>
+</body>
+</html>

@@ -70,3 +70,18 @@ annotations stay consistent, with reciprocal alternates in `sitemap.xml`.
 Code is MIT licensed — see [LICENSE](LICENSE). Brand names, logos, and visual identities are
 the property of their respective owners and are not licensed by this project. Recorded token
 values are observations of publicly published values and are provided for reference purposes.
+
+### shadcn/ui registry
+
+`build_registry.py` turns the published brand tokens into a shadcn/ui registry:
+
+- `registry/registry.json` - registry index (schema: https://ui.shadcn.com/schema/registry.json)
+- `registry/<brand>-theme.json` - one `registry:theme` item per brand (CSS custom properties + Tailwind v4 `@theme` tokens + light/dark shadcn variables)
+- `registry/<brand>-theme.css` - standalone token sheet
+- `registry/index.html` - landing page with the install commands
+
+Install a brand theme with:
+
+```bash
+npx shadcn@latest add https://everyonesdesign.pages.dev/registry/apple-theme.json
+```

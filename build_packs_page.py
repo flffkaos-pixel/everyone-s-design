@@ -186,6 +186,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
   <a href="/">&larr; Everyone's Design</a>
   <div class="rlinks">
     <a href="/tokens/">Token library</a>
+    <a href="/registry/">shadcn themes</a>
     <a href="/pro/">Pro packs</a>
     <a href="/research/">Research</a>
     <a href="/about">About</a>
@@ -293,7 +294,7 @@ __CARDS__
 </div>
 
 <footer>
-  <a href="/">Home</a> &middot; <a href="/contact?intent=pro-single">Pro pre-order</a> &middot; <a href="/tokens/">Token library</a> &middot; <a href="/pro/">Pro packs</a> &middot; <a href="/research/">Research</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/advertise/">Advertise</a>
+  <a href="/">Home</a> &middot; <a href="/contact?intent=pro-single">Pro pre-order</a> &middot; <a href="/tokens/">Token library</a> &middot; <a href="/registry/">shadcn themes</a> &middot; <a href="/pro/">Pro packs</a> &middot; <a href="/research/">Research</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/advertise/">Advertise</a>
 </footer>
 <script>
 (function(){
