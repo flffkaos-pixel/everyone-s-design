@@ -1,0 +1,64 @@
+# Everyone's Design
+
+A free, searchable reference archive of **76 public brand design systems**, with documented
+color, typography, component, and radius tokens plus free CSS and JSON downloads.
+
+**Live site:** https://everyonesdesign.pages.dev
+
+| | |
+|---|---|
+| Brands | 76 |
+| Color tokens | 1,604 |
+| Type styles | 988 |
+| Component styles | 1,701 |
+| Radius values | 479 |
+| Languages | English, Korean (`/ko/`), Japanese (`/ja/`) |
+
+## What is inside
+
+- `/companies/<brand>` — one page per brand system with palettes, type scales, component
+  styles, radius scales, source links, and capture information.
+- `/tokens/<brand>.json` and `/tokens/<brand>.css` — free downloads, no sign-up required.
+- `/tokens/` — the full token library.
+- `/category/<category>/` — browse by category (AI, DevTools, DevOps, SaaS, Design, Fintech,
+  E-commerce, Media, Automotive).
+- `/pro/` — paid packs (Figma variables, Tailwind preset, React theme, component CSS).
+- `/advertise/` — sponsorship and placement details.
+
+## Source and scope
+
+The static site, token-generation scripts, and data-cleaning notes are open source at:
+https://github.com/flffkaos-pixel/everyone-s-design
+
+Everyone's Design records publicly observable design values from 76 brand design systems.
+Original source values and normalized values are kept distinguishable wherever possible.
+Each brand page includes its source links and capture information.
+
+This project is independent and is not affiliated with or endorsed by any brand shown.
+Brand names and visual identities remain the property of their respective owners.
+
+> Token values are observations from publicly available stylesheets and documentation at the
+> recorded capture date. They may be incomplete or outdated, and they do not represent an
+> official brand specification.
+
+## How it is built
+
+The site is plain static HTML/CSS with no runtime framework, hosted on Cloudflare Pages and
+deployed from this repository. Generation and maintenance scripts live at the repository root:
+
+| Script | Purpose |
+|---|---|
+| `generate_new_companies.py` | Brand data and page generation for the catalogue |
+| `generate_more_companies.py` | Extended brand dataset and page generation |
+| `translate_body.py` | Localizes existing page bodies into Korean and Japanese |
+| `add_ga.py`, `add_links.py`, `fix_urls.py` | Maintenance helpers for analytics, internal links, and URL repair |
+| `check_urls.py` | Link and status checker for the published site |
+
+Localized versions are static routes (`/ko/`, `/ja/`) so that canonical and `hreflang`
+annotations stay consistent, with reciprocal alternates in `sitemap.xml`.
+
+## License
+
+Code is MIT licensed — see [LICENSE](LICENSE). Brand names, logos, and visual identities are
+the property of their respective owners and are not licensed by this project. Recorded token
+values are observations of publicly published values and are provided for reference purposes.
