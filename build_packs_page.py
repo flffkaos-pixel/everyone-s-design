@@ -280,6 +280,7 @@ __CARDS__
     <div style="display:flex;gap:10px;flex-wrap:wrap">
       <a class="cta" href="/pro/">See Pro packs</a>
       <a class="cta ghost" href="/contact?intent=pro-all">Pre-order all brands</a>
+      <a class="cta ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSdDLaPtGWZFCHCUdz79c7QssH13MDPBz12n4Wupq7Jc_T_8bw/viewform" target="_blank" rel="noopener">Join the early-access list</a>
     </div>
   </section>
 
