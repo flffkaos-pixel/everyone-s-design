@@ -77,7 +77,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
 <body>
 <div class="topbar">
   <a href="/">&larr; Everyone's Design</a>
-  <div style="display:flex;gap:14px"><a href="/tokens/">Token library</a><a href="/contact">Contact</a></div>
+  <div style="display:flex;gap:14px"><a href="/packs/">Free packs</a><a href="/tokens/">Token library</a><a href="/contact">Contact</a></div>
 </div>
 
 <nav class="cat-nav" aria-label="Browse by category"><b>Browse by category</b><span>Find a brand design system by category.</span><div><a class="cat-chip" href="/category/ai-llm-platforms/">AI &amp; LLM Platforms</a><a class="cat-chip" href="/category/developer-tools-ides/">Developer Tools &amp; IDEs</a><a class="cat-chip" href="/category/backend-database-devops/">Backend, Database &amp; DevOps</a><a class="cat-chip" href="/category/productivity-saas/">Productivity &amp; SaaS</a><a class="cat-chip" href="/category/design-creative-tools/">Design &amp; Creative Tools</a><a class="cat-chip" href="/category/fintech-crypto/">Fintech &amp; Crypto</a><a class="cat-chip" href="/category/e-commerce-retail/">E-commerce &amp; Retail</a><a class="cat-chip" href="/category/media-consumer-tech/">Media &amp; Consumer Tech</a><a class="cat-chip" href="/category/automotive/">Automotive</a></div></nav><div class="wrap">
@@ -134,18 +134,67 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
     </div>
   <p class="note" style="margin-top:18px">Checkout is open as a pre-order while the payment provider is being finalised. Tell us the brand (or the All brands / Team plan) and your preferred payment method at <a href="mailto:flffkaos@gmail.com?subject=Pro%20pack%20pre-order">flffkaos@gmail.com</a> and we will send an invoice with the exact files and licence terms. The free tier (<a href="/tokens/">token library</a>) is available right now with no sign-up.</p>
 </div>
-  <p class="note">Secure checkout by Stripe. Files are delivered by email link and stay available in your account.</p>
+  <p class="note">Checkout is currently invoice-based. We email you a PDF invoice with the exact file list and licence terms, and the archive follows as soon as the invoice is settled. No card details are ever collected on this site.</p>
+
+  <section class="fmt">
+    <h2>Try it before you buy</h2>
+    <p style="color:var(--soft);font-size:14px;line-height:1.7;max-width:760px;margin-bottom:18px">Three complete brand systems are published as free packs in exactly the format you would receive: Figma variables, a Tailwind preset, a typed React theme, CSS custom properties, DTCG 2025.10 tokens, component CSS and a written specification with contrast results. Download them, use them in a real project, then decide.</p>
+    <div class="cards" style="margin:0">
+      <div class="card">
+        <h3>Apple pack</h3>
+        <div class="price" style="font-size:22px">Free</div>
+        <p>21 colors, 16 type styles, 24 components, 7 radius steps.</p>
+        <ul>
+          <li><a href="/packs/apple-design-system-pack.zip" download>ZIP archive</a></li>
+          <li><a href="/packs/apple/tokens.json" download>tokens.json</a></li>
+          <li><a href="/packs/apple/figma-variables.json" download>Figma / Tokens Studio</a></li>
+          <li><a href="/packs/apple/tailwind-preset.js" download>Tailwind preset</a></li>
+          <li><a href="/packs/apple/theme.ts" download>React theme</a></li>
+          <li><a href="/packs/apple/spec.md" download>Usage spec</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Stripe pack</h3>
+        <div class="price" style="font-size:22px">Free</div>
+        <p>20 colors, 15 type styles, 15 components, 6 radius steps.</p>
+        <ul>
+          <li><a href="/packs/stripe-design-system-pack.zip" download>ZIP archive</a></li>
+          <li><a href="/packs/stripe/tokens.json" download>tokens.json</a></li>
+          <li><a href="/packs/stripe/figma-variables.json" download>Figma / Tokens Studio</a></li>
+          <li><a href="/packs/stripe/tailwind-preset.js" download>Tailwind preset</a></li>
+          <li><a href="/packs/stripe/theme.ts" download>React theme</a></li>
+          <li><a href="/packs/stripe/spec.md" download>Usage spec</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Spotify pack</h3>
+        <div class="price" style="font-size:22px">Free</div>
+        <p>11 colors, 6 type styles, 5 components, 7 radius steps.</p>
+        <ul>
+          <li><a href="/packs/spotify-design-system-pack.zip" download>ZIP archive</a></li>
+          <li><a href="/packs/spotify/tokens.json" download>tokens.json</a></li>
+          <li><a href="/packs/spotify/figma-variables.json" download>Figma / Tokens Studio</a></li>
+          <li><a href="/packs/spotify/tailwind-preset.js" download>Tailwind preset</a></li>
+          <li><a href="/packs/spotify/theme.ts" download>React theme</a></li>
+          <li><a href="/packs/spotify/spec.md" download>Usage spec</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note" style="margin-top:16px"><a href="/packs/">Open the pack download page &rarr;</a></p>
+  </section>
 
   <section class="fmt">
     <h2>What is inside a pack</h2>
     <table>
       <tr><th>File</th><th>Use it for</th></tr>
-      <tr><td><code>tokens.json</code></td><td>W3C Design Tokens Community Group format. Feed straight into Style Dictionary or Tokens Studio.</td></tr>
-      <tr><td><code>figma-variables.json</code></td><td>Import into Figma via Tokens Studio or the Figma variables importer.</td></tr>
+      <tr><td><code>tokens.json</code></td><td>Design Tokens Format Module 2025.10 (a W3C Community Group report). Feed straight into Style Dictionary or Tokens Studio.</td></tr>
+      <tr><td><code>figma-variables.json</code></td><td>Tokens Studio format. Import into Figma via the Tokens Studio plugin.</td></tr>
+      <tr><td><code>figma-variable-collections.json</code></td><td>Figma local variables payload for <code>POST /v1/files/:key/variables/local</code>.</td></tr>
       <tr><td><code>tailwind-preset.js</code></td><td>Drop into <code>tailwind.config.js</code> to expose the brand palette and type scale as utilities.</td></tr>
       <tr><td><code>theme.ts</code></td><td>React and TypeScript theme object with typed color and spacing scales.</td></tr>
       <tr><td><code>tokens.css</code></td><td>CSS custom properties for static sites and vanilla templates.</td></tr>
       <tr><td><code>components/</code></td><td>Copy-paste HTML and CSS for each documented component, with the documented states.</td></tr>
+      <tr><td><code>style-dictionary.config.json</code></td><td>Ready-to-run build pipeline for CSS, JS, Android and iOS output.</td></tr>
       <tr><td><code>spec.md</code></td><td>Usage rules, do and do not guidance, and accessibility notes extracted from the source site.</td></tr>
     </table>
   </section>

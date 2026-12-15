@@ -20,10 +20,15 @@ color, typography, component, and radius tokens plus free CSS and JSON downloads
   styles, radius scales, source links, and capture information.
 - `/tokens/<brand>.json` and `/tokens/<brand>.css` — free downloads, no sign-up required.
 - `/tokens/` — the full token library.
+- `/packs/` — free downloadable packs (Apple, Stripe, Spotify) with 10 files each:
+  DTCG 2025.10 tokens, Figma variables (Tokens Studio + Figma API payload), a Tailwind
+  preset, a typed React theme, CSS custom properties, component CSS, a Style Dictionary
+  config and a written spec with computed contrast results.
 - `/category/<category>/` — browse by category (AI, DevTools, DevOps, SaaS, Design, Fintech,
   E-commerce, Media, Automotive).
 - `/pro/` — paid packs (Figma variables, Tailwind preset, React theme, component CSS).
 - `/advertise/` — sponsorship and placement details.
+- `/llms.txt` and `/llms-full.txt` — machine-readable index and full data dump.
 
 ## Source and scope
 
@@ -51,6 +56,9 @@ deployed from this repository. Generation and maintenance scripts live at the re
 | `generate_new_companies.py` | Brand data and page generation for the catalogue |
 | `generate_more_companies.py` | Extended brand dataset and page generation |
 | `translate_body.py` | Localizes existing page bodies into Korean and Japanese |
+| `build_packs.py` | Generates the downloadable packs (DTCG, Figma, Tailwind, TS, CSS, spec) |
+| `build_packs_page.py` | Generates the `/packs/` download page from the token data |
+| `build_llms_full.py` | Regenerates `llms.txt` and `llms-full.txt` from the token data |
 | `add_ga.py`, `add_links.py`, `fix_urls.py` | Maintenance helpers for analytics, internal links, and URL repair |
 | `check_urls.py` | Link and status checker for the published site |
 
