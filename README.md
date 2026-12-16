@@ -19,16 +19,28 @@ color, typography, component, and radius tokens plus free CSS and JSON downloads
 - `/companies/<brand>` — one page per brand system with palettes, type scales, component
   styles, radius scales, source links, and capture information.
 - `/tokens/<brand>.json` and `/tokens/<brand>.css` — free downloads, no sign-up required.
+- `/tokens/index.json` — a machine-readable manifest of the whole library.
 - `/tokens/` — the full token library.
-- `/packs/` — free downloadable packs (Apple, Stripe, Spotify) with 10 files each:
+- `/packs/` — free downloadable packs (Apple, Stripe, Spotify, Starbucks) with 10 files each:
   DTCG 2025.10 tokens, Figma variables (Tokens Studio + Figma API payload), a Tailwind
   preset, a typed React theme, CSS custom properties, component CSS, a Style Dictionary
   config and a written spec with computed contrast results.
+- `/registry/` — the same four brands as installable shadcn/ui themes.
+- `/compare/` — put any two brand systems side by side and compute the diff.
+- `/research/` — analysis reports written from the published token data, so the figures
+  and the data cannot drift apart.
 - `/category/<category>/` — browse by category (AI, DevTools, DevOps, SaaS, Design, Fintech,
   E-commerce, Media, Automotive).
-- `/pro/` — paid packs (Figma variables, Tailwind preset, React theme, component CSS).
+- `/pro/` — the complete set of 76 brand systems in the same formats, plus the full component
+  inventory, an accessibility contrast report and a commercial licence.
 - `/advertise/` — sponsorship and placement details.
 - `/llms.txt` and `/llms-full.txt` — machine-readable index and full data dump.
+
+## Releases
+
+The free packs are also published as a GitHub release, with the archive attached:
+
+https://github.com/flffkaos-pixel/everyone-s-design/releases/tag/v1.0.0
 
 ## Source and scope
 
