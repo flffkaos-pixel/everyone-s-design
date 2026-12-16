@@ -292,6 +292,7 @@ __CARDS__
     </div>
     <div style="display:flex;gap:10px;flex-wrap:wrap">
       <a class="cta" href="/pro/">See Pro packs</a>
+      <a class="cta ghost" href="/pro/preview/">Preview the files</a>
       <a class="cta ghost" href="/contact?intent=pro-all">Pre-order all brands</a>
       <a class="cta ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSdDLaPtGWZFCHCUdz79c7QssH13MDPBz12n4Wupq7Jc_T_8bw/viewform" target="_blank" rel="noopener">Join the early-access list</a>
     </div>
@@ -308,7 +309,7 @@ __CARDS__
 </div>
 
 <footer>
-  <a href="/">Home</a> &middot; <a href="/contact?intent=pro-single">Pro pre-order</a> &middot; <a href="/tokens/">Token library</a> &middot; <a href="/registry/">shadcn themes</a> &middot; <a href="/pro/">Pro packs</a> &middot; <a href="/research/">Research</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/advertise/">Advertise</a>
+  <a href="/">Home</a> &middot; <a href="/contact?intent=pro-single">Pro pre-order</a> &middot; <a href="/tokens/">Token library</a> &middot; <a href="/registry/">shadcn themes</a> &middot; <a href="/pro/">Pro packs</a> &middot; <a href="/pro/preview/">Pack preview</a> &middot; <a href="/research/">Research</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/advertise/">Advertise</a>
 </footer>
 <script>
 (function(){
