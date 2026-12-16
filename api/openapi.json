@@ -1,0 +1,200 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Everyone's Design token API",
+    "version": "1.0.0",
+    "description": "A key-free HTTP API over the design tokens of 76 public brand design systems. Every endpoint is a static file served from a CDN. No account, no key, no rate limit, no tracking.",
+    "license": {
+      "name": "MIT",
+      "identifier": "MIT"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://everyonesdesign.pages.dev"
+    }
+  ],
+  "paths": {
+    "/tokens/index.json": {
+      "get": {
+        "summary": "Brand manifest",
+        "description": "Every brand with its token counts, preview palette and URLs.",
+        "responses": {
+          "200": {
+            "description": "The manifest.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Manifest"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tokens/{brand}.json": {
+      "get": {
+        "summary": "Token sheet for one brand",
+        "description": "The full token sheet in Design Tokens (DTCG 2025.10) format.",
+        "parameters": [
+          {
+            "name": "brand",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "stripe",
+            "description": "Brand id from the manifest."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The token sheet.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tokens/{brand}.css": {
+      "get": {
+        "summary": "CSS custom properties for one brand",
+        "description": "The same values as --ed-* custom properties.",
+        "parameters": [
+          {
+            "name": "brand",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "stripe"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The stylesheet.",
+            "content": {
+              "text/css": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/registry/registry.json": {
+      "get": {
+        "summary": "shadcn/ui registry index",
+        "responses": {
+          "200": {
+            "description": "The registry index.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/registry/{brand}-theme.json": {
+      "get": {
+        "summary": "One shadcn/ui registry item",
+        "parameters": [
+          {
+            "name": "brand",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "apple"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The registry item.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Brand": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "colors": {
+            "type": "integer"
+          },
+          "typography": {
+            "type": "integer"
+          },
+          "components": {
+            "type": "integer"
+          },
+          "radius": {
+            "type": "integer"
+          },
+          "url": {
+            "type": "string"
+          },
+          "css": {
+            "type": "string"
+          },
+          "page": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "preview": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "Manifest": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "integer"
+          },
+          "brands": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Brand"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -100,6 +100,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
   <div style="display:flex;gap:14px;align-items:center">
     <a href="/packs/">Free packs</a>
     <a href="/registry/">shadcn themes</a>
+    <a href="/api/">API</a>
     <a href="/compare/">Compare</a>
     <a href="/pro/">Pro packs</a>
     <a href="/research/">Research</a>
@@ -2679,8 +2680,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
 
   <section class="promo">
     <h2>Pro pack: tokens that ship</h2>
-    <p>The free tier gives you the palette and the type scale for all 76 brands. Four sample brands &mdash; <a href="/packs/">Apple, Stripe, Spotify and Starbucks</a> &mdash; also ship as complete packs with a Figma variables file, a Tailwind preset, a React theme object, component CSS and a written spec, at no cost. The Pro pack turns the same research into those production files for every brand, plus the accessibility contrast report and a commercial licence.</p>
-    <div class="plist">
+    <p>The free tier gives you the palette and the type scale for all 76 brands. Four sample brands &mdash; <a href="/packs/">Apple, Stripe, Spotify and Starbucks</a> &mdash; also ship as complete packs with a Figma variables file, a Tailwind preset, a React theme object, component CSS and a written spec, at no cost. The Pro pack turns the same research into those production files for every brand, plus the accessibility contrast report and a commercial licence.</p>    <div class="plist">
       <div>Figma variables file per brand</div>
       <div>tailwind.config.js preset</div>
       <div>React + TypeScript theme</div>
@@ -2689,6 +2689,19 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
       <div>Commercial project license</div>
     </div>
     <a class="cta" href="/contact?intent=pro-all">See pricing and formats</a>
+  </section>
+
+  <section class="promo">
+    <h2>All of it is an HTTP API</h2>
+    <p>Every file on this page is served as a static endpoint, so a build script can read the manifest and fetch the sheet for the brand it needs &mdash; no account, no API key, no rate limit. There is an OpenAPI 3.1 description at <a href="/api/openapi.json">/api/openapi.json</a> and a plain-text index at <a href="/llms.txt">/llms.txt</a>.</p>
+    <div class="plist">
+      <div>GET /tokens/index.json</div>
+      <div>GET /tokens/{brand}.json</div>
+      <div>GET /tokens/{brand}.css</div>
+      <div>GET /registry/{brand}-theme.json</div>
+      <div>GET /packs/{brand}-design-system-pack.zip</div>
+    </div>
+    <a class="cta" href="/api/">Read the API</a>
   </section>
 
   <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
