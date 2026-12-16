@@ -5,6 +5,8 @@ color, typography, component, and radius tokens plus free CSS and JSON downloads
 
 **Live site:** https://everyonesdesign.pages.dev
 
+[![Everyone's Design](https://everyonesdesign.pages.dev/badge.svg)](https://everyonesdesign.pages.dev/)
+
 | | |
 |---|---|
 | Brands | 76 |
@@ -26,6 +28,8 @@ color, typography, component, and radius tokens plus free CSS and JSON downloads
   preset, a typed React theme, CSS custom properties, component CSS, a Style Dictionary
   config and a written spec with computed contrast results.
 - `/registry/` — the same four brands as installable shadcn/ui themes.
+- `/api/` — the whole dataset as a key-free HTTP API, with an OpenAPI 3.1 description at
+  `/api/openapi.json` (JSON, CSS, registry and ZIP endpoints; no account, no rate limit).
 - `/compare/` — put any two brand systems side by side and compute the diff.
 - `/research/` — analysis reports written from the published token data, so the figures
   and the data cannot drift apart.
@@ -33,6 +37,8 @@ color, typography, component, and radius tokens plus free CSS and JSON downloads
   E-commerce, Media, Automotive).
 - `/pro/` — the complete set of 76 brand systems in the same formats, plus the full component
   inventory, an accessibility contrast report and a commercial licence.
+- `/pro/preview/` — a real sample of a Pro pack: the computed WCAG contrast report, the Figma
+  variables payload, the Tailwind preset and the component CSS, generated from the token data.
 - `/advertise/` — sponsorship and placement details.
 - `/llms.txt` and `/llms-full.txt` — machine-readable index and full data dump.
 
@@ -82,6 +88,11 @@ deployed from this repository. Generation and maintenance scripts live at the re
 | `translate_body.py` | Localizes existing page bodies into Korean and Japanese |
 | `build_packs.py` | Generates the downloadable packs (DTCG, Figma, Tailwind, TS, CSS, spec) |
 | `build_packs_page.py` | Generates the `/packs/` download page from the token data |
+| `build_pack_pages.py` | Generates one detail page per free pack under `/packs/<brand>/` |
+| `build_api_page.py` | Generates `/api/` and the OpenAPI 3.1 description at `/api/openapi.json` |
+| `build_pro_preview.py` | Generates `/pro/preview/` - the sample pack, computed from the token data |
+| `build_registry.py` | Generates the shadcn/ui registry items under `registry/` |
+| `build_research.py` | Generates the research reports from the token data |
 | `build_llms_full.py` | Regenerates `llms.txt` and `llms-full.txt` from the token data |
 | `add_ga.py`, `add_links.py`, `fix_urls.py` | Maintenance helpers for analytics, internal links, and URL repair |
 | `check_urls.py` | Link and status checker for the published site |
