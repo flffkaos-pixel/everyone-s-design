@@ -160,17 +160,21 @@ a:hover{color:#5ac8fa}
 (function(){
   var q = new URLSearchParams(location.search);
   var intent = q.get('intent');
-  if (!intent || intent.indexOf('pro-') !== 0) return;
+  if (!intent || (intent.indexOf('pro-') !== 0 && intent.indexOf('custom-') !== 0)) return;
   var copy = {
     'pro-single': 'Single brand pack ($19, one-time). Tell us the brand and your payment method.',
     'pro-all': 'All 76 brands pack ($99, one-time). Tell us your payment method and billing country.',
-    'pro-team': 'Team license ($299/year, up to 10 seats). Tell us the team size and your payment method.'
+    'pro-team': 'Team license ($299/year, up to 10 seats). Tell us the team size and your payment method.',
+    'custom-brand': 'Custom brand research ($249, one-time). Tell us the brand you want documented and your payment method.'
+  };
+  var heading = {
+    'custom-brand': 'Custom brand research request'
   };
   var box = document.createElement('div');
   box.className = 'intent-banner';
   box.setAttribute('role', 'status');
   var h = document.createElement('b');
-  h.textContent = 'Pro pack pre-order';
+  h.textContent = heading[intent] || 'Pro pack pre-order';
   var p2 = document.createElement('p');
   p2.textContent = (copy[intent] || 'Pro pack pre-order.') + ' Use the form below or email flffkaos@gmail.com and we will reply with an invoice.';
   box.appendChild(h); box.appendChild(p2);
