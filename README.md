@@ -42,6 +42,18 @@ The free packs are also published as a GitHub release, with the archive attached
 
 https://github.com/flffkaos-pixel/everyone-s-design/releases/tag/v1.0.0
 
+## Distribution
+
+Every published file is reachable three ways, none of which need an account:
+
+| | |
+|---|---|
+| This site | `https://everyonesdesign.pages.dev/packs/apple-design-system-pack.zip` |
+| GitHub release | `https://github.com/flffkaos-pixel/everyone-s-design/releases/tag/v1.0.0` |
+| jsDelivr CDN | `https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@v1.0.0/packs/free-sample-pack.zip` |
+
+The CDN URLs are version-pinned (`@v1.0.0`) or track the latest commit (`@master`).
+
 ## Source and scope
 
 The static site, token-generation scripts, and data-cleaning notes are open source at:

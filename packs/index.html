@@ -117,7 +117,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
       <div class="stat"><b>44</b><span>type styles</span></div>
       <div class="stat"><b>MIT</b><span>licence on the files</span></div>
     </div>
-    <p class="pnote" style="margin-top:14px">Prefer GitHub? The same archive is attached to the <a href="https://github.com/flffkaos-pixel/everyone-s-design/releases/tag/v1.0.0" target="_blank" rel="noopener">v1.0.0 release</a>, and every brand ships as a <a href="/registry/">shadcn/ui theme</a>.</p>
+    <p class="pnote" style="margin-top:14px">Prefer GitHub? The same archive is attached to the <a href="https://github.com/flffkaos-pixel/everyone-s-design/releases/tag/v1.0.0" target="_blank" rel="noopener">v1.0.0 release</a>, every brand ships as a <a href="/registry/">shadcn/ui theme</a>, and every file is mirrored on a <a href="#cdn">public CDN</a>.</p>
   </header>
 
   <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
@@ -265,6 +265,16 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
                  <span class="f">'Content-Type'</span>: <span class="s">'application/json'</span> },
     <span class="f">body</span>: <span class="k">JSON</span>.stringify(pack) });</pre>
     </div>
+  </section>
+
+  <section class="usage" id="cdn">
+    <h2>Pull it from a CDN</h2>
+    <p>Every file is also published on GitHub, so jsDelivr can serve it from a version-pinned URL. No npm account, no install step, no account of any kind:</p>
+    <div class="code"><span class="c"># the whole free sample pack</span>
+<span class="k">$</span> curl -LO https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@v1.0.0/packs/free-sample-pack.zip</div>
+    <div class="code"><span class="c"># or a single token sheet, straight in the page</span>
+<span class="k"><</span><span class="f">link</span> rel=<span class="s">"stylesheet"</span> href=<span class="s">"https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@v1.0.0/tokens/stripe.css"</span><span class="k">></span></div>
+    <p class="pnote">The same files are served from this site, so you can move between them freely: <a href="/tokens/stripe.css">/tokens/stripe.css</a>, <a href="/tokens/apple.json">/tokens/apple.json</a>. A version-pinned URL such as <code>@v1.0.0</code> never changes under you; <code>@master</code> follows the latest commit.</p>
   </section>
 
   <section class="upsell">
