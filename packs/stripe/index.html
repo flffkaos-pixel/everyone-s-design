@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stripe Design System Pack: Figma Variables, Tailwind Preset & CSS</title>
+<meta name="description" content="Stripe design system pack: Figma variables, Tailwind preset, React theme, CSS variables, DTCG tokens, component CSS and a written spec. Free.">
+<meta name="keywords" content="stripe design system, stripe design tokens, stripe figma variables, stripe tailwind preset, stripe color palette, stripe css variables, design tokens json, style dictionary">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a00b2e74042cf8d007b">
+<link rel="canonical" href="https://everyonesdesign.pages.dev/packs/stripe/">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/packs/stripe/">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/packs/stripe/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stripe Design System Pack: Figma Variables, Tailwind Preset & CSS">
+<meta property="og:description" content="Stripe design system pack: Figma variables, Tailwind preset, React theme, CSS variables, DTCG tokens, component CSS and a written spec. Free.">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/packs/stripe/">
+<meta property="og:site_name" content="Everyone's Design">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stripe Design System Pack: Figma Variables, Tailwind Preset & CSS">
+<meta name="twitter:description" content="Stripe design system pack: Figma variables, Tailwind preset, React theme, CSS variables, DTCG tokens, component CSS and a written spec. Free.">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-HR5F82LKBW');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#86868b;--accent:#0071e3;--radius:10px;--mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+body.light{--bg:#fff;--text:#1d1d1f;--card:#f5f5f7;--card-border:#e5e5e5;--muted:#999;--soft:#6e6e73}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s;padding-bottom:60px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;border-bottom:1px solid var(--card-border)}
+.topbar a{color:var(--soft);text-decoration:none;font-size:13px}
+.topbar a:hover{color:var(--text)}
+.topbar .rlinks{display:flex;gap:14px;align-items:center}
+.hero{padding:46px 0 22px;border-bottom:1px solid var(--card-border)}
+.eyebrow{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 10px;margin-bottom:16px}
+h1{font-size:clamp(28px,4.6vw,42px);font-weight:700;letter-spacing:-1px;line-height:1.12}
+.lede{margin-top:14px;font-size:16px;color:var(--soft);max-width:720px;line-height:1.65}
+.stats{display:flex;flex-wrap:wrap;gap:30px;margin-top:26px}
+.stat b{display:block;font-size:26px;font-weight:700;letter-spacing:-.5px}
+.stat span{font-size:12px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:12px 22px;border-radius:8px}
+.cta:hover{filter:brightness(1.12)}
+.cta.ghost{background:transparent;color:var(--soft);border:1px solid var(--card-border)}
+.strip{display:flex;height:10px;margin:26px 0 0;border-radius:999px;overflow:hidden}
+.strip i{flex:1}
+.sec{margin:48px 0 8px}
+.sec h2{font-size:21px;font-weight:650;letter-spacing:-.3px;margin-bottom:10px}
+.sec>p{color:var(--soft);font-size:14px;line-height:1.7;max-width:760px}
+.files{list-style:none;margin-top:18px;border-top:1px solid var(--card-border)}
+.files li{border-bottom:1px solid var(--card-border);padding:13px 2px}
+.file{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);font-size:13px}
+.file:hover .fname{color:var(--accent)}
+.fname{font-family:var(--mono);font-size:12.5px}
+.flabel{color:var(--muted);font-size:12px;margin-left:auto;text-align:right}
+.dot{width:7px;height:7px;border-radius:2px;background:var(--muted);flex:none}
+.dot.json{background:#f0b429}.dot.figma{background:#a259ff}.dot.js{background:#f7df1e}.dot.ts{background:#3178c6}.dot.css{background:#38b2ac}.dot.md{background:#8f8f8f}
+.fdesc{color:var(--muted);font-size:12.5px;line-height:1.6;margin-top:5px}
+.fsize{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.swatches{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:10px;margin-top:18px}
+.swatches li{background:var(--card);border:1px solid var(--card-border);border-radius:10px;padding:10px;display:flex;align-items:center;gap:9px}
+.sw{width:26px;height:26px;border-radius:6px;border:1px solid rgba(127,127,127,.35);flex:none}
+.sname{font-family:var(--mono);font-size:11.5px;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sval{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-left:auto}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:12.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--card-border);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em}
+td code{font-family:var(--mono);font-size:11.5px;color:var(--soft)}
+.grade{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid}
+.grade.pass{color:#7ee787;border-color:#2ea04326;background:#2ea0431a}
+.grade.fail{color:#ff7b72;border-color:#f8514926;background:#f851491a}
+.code{background:var(--card);border:1px solid var(--card-border);border-radius:12px;padding:18px 20px;overflow:auto;font-family:var(--mono);font-size:12.5px;line-height:1.75;color:#d6d9e0;margin-top:14px;white-space:pre}
+.code .k{color:#ff7ab2}.code .s{color:#a8e06a}.code .c{color:#6c7481}.code .f{color:#79c0ff}
+.note{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.6}
+.note a{color:var(--soft)}
+.faq{margin:48px 0;max-width:820px}
+.faq h2{font-size:18px;font-weight:600;margin-bottom:14px}
+.faq details{border:1px solid var(--card-border);border-radius:10px;padding:14px 16px;margin-bottom:8px;background:var(--card)}
+.faq summary{cursor:pointer;font-size:14px;font-weight:600}
+.faq p{margin-top:10px;font-size:13px;color:var(--soft);line-height:1.7}
+.related{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.related a{display:inline-block;font-size:12.5px;color:var(--soft);text-decoration:none;border:1px solid var(--card-border);border-radius:999px;padding:6px 13px}
+.related a:hover{color:#fff;border-color:#5865f2;background:rgba(88,101,242,.12)}
+footer{text-align:center;padding:26px;color:var(--muted);font-size:12px;border-top:1px solid var(--card-border);margin-top:40px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:640px){.stats{gap:18px}.stat b{font-size:21px}}
+</style>
+<meta name="google-adsense-account" content="ca-pub-1955893232253258">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Stripe design system pack",
+  "description": "The Stripe design system as Figma variables, a Tailwind preset, a typed React theme, CSS custom properties, DTCG tokens, component CSS and a written spec.",
+  "url": "https://everyonesdesign.pages.dev/packs/stripe/",
+  "license": "https://opensource.org/licenses/MIT",
+  "creator": {
+    "@type": "Organization",
+    "name": "Everyone's Design",
+    "url": "https://everyonesdesign.pages.dev/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/zip",
+      "contentUrl": "https://everyonesdesign.pages.dev/packs/stripe-design-system-pack.zip"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://everyonesdesign.pages.dev/tokens/stripe.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/css",
+      "contentUrl": "https://everyonesdesign.pages.dev/tokens/stripe.css"
+    }
+  ],
+  "variableMeasured": [
+    "20 colors",
+    "15 type styles",
+    "15 component styles",
+    "6 radius steps"
+  ]
+}</script>
+</head>
+<body>
+<div class="topbar">
+  <a href="/">&larr; Everyone's Design</a>
+  <div class="rlinks">
+    <a href="/packs/">All packs</a>
+    <a href="/tokens/">Token library</a>
+    <a href="/registry/">shadcn themes</a>
+    <a href="/pro/">Pro packs</a>
+    <a href="/research/">Research</a>
+    <a href="/about">About</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free sample pack &middot; updated 2026-12-16</span>
+    <h1>Stripe design system pack</h1>
+    <p class="lede">The Stripe design system, packaged as the files a front-end team actually needs: 20 colours, 15 type styles, 15 component styles and 6 radius steps, in ten formats that drop straight into Figma, Tailwind, React and plain CSS. No signup, no email, no paywall.</p>    <div class="stats">
+      <div class="stat"><b>20</b><span>colours</span></div>
+      <div class="stat"><b>15</b><span>type styles</span></div>
+      <div class="stat"><b>15</b><span>component styles</span></div>
+      <div class="stat"><b>6</b><span>radius steps</span></div>
+      <div class="stat"><b>10</b><span>files</span></div>
+      <div class="stat"><b>MIT</b><span>licence</span></div>
+    </div>
+    <div class="btns">
+      <a class="cta" href="/packs/stripe-design-system-pack.zip" download>Download the ZIP</a>
+      <a class="cta ghost" href="/packs/free-sample-pack.zip" download>All four samples</a>
+      <a class="cta ghost" href="/companies/stripe">Read the full system</a>
+    </div>
+    <div class="strip"><i style="background:#533afd"></i><i style="background:#4434d4"></i><i style="background:#2e2b8c"></i><i style="background:#665efd"></i><i style="background:#b9b9f9"></i><i style="background:#1c1e54"></i><i style="background:#0d253d"></i><i style="background:#273951"></i><i style="background:#64748d"></i><i style="background:#61718a"></i><i style="background:#ffffff"></i><i style="background:#ffffff"></i></div>
+  </header>
+
+  <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="5567017715" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+
+  <section class="sec">
+    <h2>What is in the pack</h2>
+    <p>Ten files, each one a format a different part of your stack reads. Download them one at a time or take the whole archive.</p>
+    <ul class="files"><li><a class="file" href="/packs/stripe/tokens.json" download><span class="dot json"></span><span class="fname">tokens.json</span><span class="flabel">Design Tokens (DTCG 2025.10)</span></a><p class="fdesc">The full token set in the Design Tokens Community Group format. Feed it to Style Dictionary, Tokens Studio or any DTCG-aware tool.</p><span class="fsize">12.1 kB</span></li>
+<li><a class="file" href="/packs/stripe/tokens.css" download><span class="dot css"></span><span class="fname">tokens.css</span><span class="flabel">CSS custom properties</span></a><p class="fdesc">The same values as `--ed-*` custom properties, ready to link or import.</p><span class="fsize">4.6 kB</span></li>
+<li><a class="file" href="/packs/stripe/figma-variables.json" download><span class="dot figma"></span><span class="fname">figma-variables.json</span><span class="flabel">Figma / Tokens Studio</span></a><p class="fdesc">Import format for the Tokens Studio plugin, with modes for light and dark.</p><span class="fsize">8.6 kB</span></li>
+<li><a class="file" href="/packs/stripe/figma-variable-collections.json" download><span class="dot figma"></span><span class="fname">figma-variable-collections.json</span><span class="flabel">Figma Variables API</span></a><p class="fdesc">A payload for `POST /v1/files/:key/variables/local`, so the tokens can be pushed into a Figma file directly.</p><span class="fsize">47.4 kB</span></li>
+<li><a class="file" href="/packs/stripe/tailwind-preset.js" download><span class="dot js"></span><span class="fname">tailwind-preset.js</span><span class="flabel">Tailwind preset</span></a><p class="fdesc">A Tailwind CSS preset that maps the palette, type scale and radius steps onto utility names.</p><span class="fsize">4.4 kB</span></li>
+<li><a class="file" href="/packs/stripe/theme.ts" download><span class="dot ts"></span><span class="fname">theme.ts</span><span class="flabel">Typed React theme</span></a><p class="fdesc">A TypeScript theme object with literal types, for use in React components.</p><span class="fsize">6.0 kB</span></li>
+<li><a class="file" href="/packs/stripe/components.css" download><span class="dot css"></span><span class="fname">components.css</span><span class="flabel">Component CSS</span></a><p class="fdesc">One class per observed component style, so you can adopt a single component instead of the whole library.</p><span class="fsize">1.7 kB</span></li>
+<li><a class="file" href="/packs/stripe/style-dictionary.config.json" download><span class="dot json"></span><span class="fname">style-dictionary.config.json</span><span class="flabel">Style Dictionary config</span></a><p class="fdesc">A build config that turns the tokens into CSS, JS and platform output.</p><span class="fsize">0.9 kB</span></li>
+<li><a class="file" href="/packs/stripe/spec.md" download><span class="dot md"></span><span class="fname">spec.md</span><span class="flabel">Usage spec + a11y notes</span></a><p class="fdesc">The written specification: colour, typography, radius, the contrast results and the do/don&#x27;t rules.</p><span class="fsize">7.0 kB</span></li>
+<li><a class="file" href="/packs/stripe/README.md" download><span class="dot md"></span><span class="fname">README.md</span><span class="flabel">Readme</span></a><p class="fdesc">Short usage notes for this brand.</p><span class="fsize">1.6 kB</span></li></ul>
+    <p class="note">The whole pack is also attached to the <a href="https://github.com/flffkaos-pixel/everyone-s-design/releases/tag/v1.0.0" target="_blank" rel="noopener">v1.0.0 GitHub release</a>.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Colour palette</h2>
+    <p>20 colours observed on Stripe's public pages. Each one keeps its token name, so the JSON, the CSS, the Tailwind preset and the React theme all use the same key.</p>
+    <ul class="swatches"><li><span class="sw" style="background:#533afd"></span><span class="sname">primary</span><span class="sval">#533afd</span></li>
+<li><span class="sw" style="background:#4434d4"></span><span class="sname">primary-deep</span><span class="sval">#4434d4</span></li>
+<li><span class="sw" style="background:#2e2b8c"></span><span class="sname">primary-press</span><span class="sval">#2e2b8c</span></li>
+<li><span class="sw" style="background:#665efd"></span><span class="sname">primary-soft</span><span class="sval">#665efd</span></li>
+<li><span class="sw" style="background:#b9b9f9"></span><span class="sname">primary-bg-subdued-hover</span><span class="sval">#b9b9f9</span></li>
+<li><span class="sw" style="background:#1c1e54"></span><span class="sname">brand-dark-900</span><span class="sval">#1c1e54</span></li>
+<li><span class="sw" style="background:#0d253d"></span><span class="sname">ink</span><span class="sval">#0d253d</span></li>
+<li><span class="sw" style="background:#273951"></span><span class="sname">ink-secondary</span><span class="sval">#273951</span></li>
+<li><span class="sw" style="background:#64748d"></span><span class="sname">ink-mute</span><span class="sval">#64748d</span></li>
+<li><span class="sw" style="background:#61718a"></span><span class="sname">ink-mute-2</span><span class="sval">#61718a</span></li>
+<li><span class="sw" style="background:#ffffff"></span><span class="sname">on-primary</span><span class="sval">#ffffff</span></li>
+<li><span class="sw" style="background:#ffffff"></span><span class="sname">canvas</span><span class="sval">#ffffff</span></li>
+<li><span class="sw" style="background:#f6f9fc"></span><span class="sname">canvas-soft</span><span class="sval">#f6f9fc</span></li>
+<li><span class="sw" style="background:#f5e9d4"></span><span class="sname">canvas-cream</span><span class="sval">#f5e9d4</span></li>
+<li><span class="sw" style="background:#e3e8ee"></span><span class="sname">hairline</span><span class="sval">#e3e8ee</span></li>
+<li><span class="sw" style="background:#a8c3de"></span><span class="sname">hairline-input</span><span class="sval">#a8c3de</span></li>
+<li><span class="sw" style="background:#ea2261"></span><span class="sname">ruby</span><span class="sval">#ea2261</span></li>
+<li><span class="sw" style="background:#f96bee"></span><span class="sname">magenta</span><span class="sval">#f96bee</span></li>
+<li><span class="sw" style="background:#9b6829"></span><span class="sname">lemon</span><span class="sval">#9b6829</span></li>
+<li><span class="sw" style="background:#003770"></span><span class="sname">shadow-blue</span><span class="sval">#003770</span></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2>Typography</h2>
+    <p>The type styles recorded for Stripe, with the family stack exactly as the site loads it. Proprietary families are listed first with a system fallback after them, so you need your own licence for those fonts.</p>
+    <table><thead><tr><th>Style</th><th>Family</th><th>Size</th><th>Weight</th><th>Line height</th><th>Letter spacing</th></tr></thead><tbody><tr><td>`display-xxl`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>56px</td><td>300</td><td>1.03</td><td>-1.4px</td></tr><tr><td>`display-xl`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>48px</td><td>300</td><td>1.15</td><td>-0.96px</td></tr><tr><td>`display-lg`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>32px</td><td>300</td><td>1.1</td><td>-0.64px</td></tr><tr><td>`display-md`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>26px</td><td>300</td><td>1.12</td><td>-0.26px</td></tr><tr><td>`heading-lg`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>22px</td><td>300</td><td>1.1</td><td>-0.22px</td></tr><tr><td>`heading-md`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>20px</td><td>300</td><td>1.4</td><td>-0.2px</td></tr><tr><td>`heading-sm`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>18px</td><td>300</td><td>1.4</td><td>0</td></tr><tr><td>`body-lg`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>16px</td><td>300</td><td>1.4</td><td>0</td></tr><tr><td>`body-md`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>15px</td><td>300</td><td>1.4</td><td>0</td></tr><tr><td>`body-tabular`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>14px</td><td>300</td><td>1.4</td><td>-0.42px</td></tr><tr><td>`button-md`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>16px</td><td>400</td><td>1.0</td><td>0</td></tr><tr><td>`button-sm`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>14px</td><td>400</td><td>1.0</td><td>0</td></tr><tr><td>`caption`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>13px</td><td>400</td><td>1.4</td><td>-0.39px</td></tr><tr><td>`micro`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>11px</td><td>300</td><td>1.4</td><td>0</td></tr><tr><td>`micro-cap`</td><td>sohne-var, &#x27;SF Pro Display&#x27;, system-ui, -apple-system, sans-serif</td><td>10px</td><td>400</td><td>1.15</td><td>0.1px</td></tr></tbody></table>
+  </section>
+
+  <section class="sec">
+    <h2>Radius steps</h2>
+    <p>The corner radii observed across the site, from the square edges to the pill buttons.</p>
+    <table><thead><tr><th>Token</th><th>Value</th></tr></thead><tbody><tr><td>`xs-4px`</td><td>4.0</td></tr><tr><td>`sm-6px`</td><td>6.0</td></tr><tr><td>`md-8px`</td><td>8.0</td></tr><tr><td>`lg-12px`</td><td>12.0</td></tr><tr><td>`xl-16px`</td><td>16.0</td></tr><tr><td>`pill-9999px`</td><td>9999.0</td></tr></tbody></table>
+  </section>
+
+  <section class="sec">
+    <h2>Components and contrast</h2>
+    <p>15 component styles were captured, each emitted as a standalone class in <code>components.css</code>. The contrast ratios below were computed from the observed foreground and background pairs.</p>
+    <table><thead><tr><th>Component</th><th>Background</th><th>Foreground</th><th>Ratio</th><th>WCAG</th></tr></thead><tbody><tr><td><code>Component</code></td><td>Background</td><td>Foreground</td><td>Ratio</td><td><span class="grade fail">WCAG AA (4.5:1)</span></td></tr>
+<tr><td><code>`button-primary-pill`</code></td><td>`#533afd`</td><td>`#ffffff`</td><td>6.19:1</td><td><span class="grade pass">AA</span></td></tr>
+<tr><td><code>`pill-tag-soft`</code></td><td>`#b9b9f9`</td><td>`#000000`</td><td>11.37:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`button-primary-pill-pressed`</code></td><td>`#2e2b8c`</td><td>`#ffffff`</td><td>11.41:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`button-on-dark`</code></td><td>`#1c1e54`</td><td>`#ffffff`</td><td>15.41:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`card-pricing-featured`</code></td><td>`#1c1e54`</td><td>`#ffffff`</td><td>15.41:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`card-cream-band`</code></td><td>`#f5e9d4`</td><td>`#000000`</td><td>17.49:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`button-secondary`</code></td><td>`#ffffff`</td><td>`#000000`</td><td>21.00:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`text-input`</code></td><td>`#ffffff`</td><td>`#000000`</td><td>21.00:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`text-input-focused`</code></td><td>`#ffffff`</td><td>`#000000`</td><td>21.00:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`card-feature-light`</code></td><td>`#ffffff`</td><td>`#000000`</td><td>21.00:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`card-pricing`</code></td><td>`#ffffff`</td><td>`#000000`</td><td>21.00:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`card-dashboard-mockup`</code></td><td>`#ffffff`</td><td>`#000000`</td><td>21.00:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`nav-bar-on-mesh`</code></td><td>`#ffffff`</td><td>`#000000`</td><td>21.00:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`link-on-light`</code></td><td>`#ffffff`</td><td>`#000000`</td><td>21.00:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`footer-light`</code></td><td>`#ffffff`</td><td>`#000000`</td><td>21.00:1</td><td><span class="grade pass">AAA</span></td></tr></tbody></table>
+  </section>
+
+  <section class="sec">
+    <h2>Install it</h2>
+    <p>The pack is a set of static files, so every route into your project is a single command.</p>
+    <div class="code"><span class="c"># shadcn/ui theme (light + dark, mapped onto the shadcn variables)</span>
+<span class="k">$</span> npx shadcn@latest add https://everyonesdesign.pages.dev/registry/stripe-theme.json</div>
+    <div class="code"><span class="c"># CSS custom properties, straight from this site</span>
+<span class="k"><</span><span class="f">link</span> rel=<span class="s">"stylesheet"</span> href=<span class="s">"https://everyonesdesign.pages.dev/tokens/stripe.css"</span><span class="k">></span></div>
+    <div class="code"><span class="c"># the same file from a CDN, version pinned</span>
+<span class="k"><</span><span class="f">link</span> rel=<span class="s">"stylesheet"</span> href=<span class="s">"https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@v1.0.0/tokens/stripe.css"</span><span class="k">></span></div>
+    <div class="code"><span class="c"># Tailwind preset</span>
+<span class="k">const</span> stripe = <span class="k">require</span>(<span class="s">'./packs/stripe/tailwind-preset.js'</span>);
+
+<span class="k">module</span>.exports = {
+  <span class="f">presets</span>: [stripe],
+  <span class="f">content</span>: [<span class="s">'./src'</span>],
+};</div>
+    <div class="code"><span class="c"># Figma: install the Tokens Studio plugin, then Import -> Tokens Studio</span>
+<span class="c"># and upload packs/stripe/figma-variables.json</span></div>
+    <div class="code"><span class="c"># Style Dictionary build</span>
+<span class="k">$</span> npx style-dictionary build</div>
+    <p class="note">The React theme and the Tailwind preset are in the download; the CSS and JSON files are served from <code>/tokens/stripe.css</code> and <code>/tokens/stripe.json</code>.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Where the values come from</h2>
+    <p>Every number on this page was observed from publicly accessible pages by Everyone's Design. Nothing here is official Stripe guidance, and no brand has reviewed or approved it. The token names, the recorded values and the capture date are kept on the brand page and in the <code>spec.md</code> inside the pack.</p>
+    <div class="related">
+      <a href="/companies/stripe">Stripe design system</a>
+      <a href="/tokens/stripe.json">Raw tokens (JSON)</a>
+      <a href="/tokens/stripe.css">Raw tokens (CSS)</a>
+      <a href="/registry/stripe-theme.json">shadcn registry item</a>
+      <a href="/compare/?a=stripe">Compare with another brand</a>
+      <a href="/research/logo-design-signature-analysis">How the logos were analysed</a>
+      <a href="/research/token-extraction-method">How tokens were extracted</a>
+      <a href="/pro/">Get the other 72 brands</a>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Questions about this pack</h2>
+    <details><summary>Are these the official Stripe values?</summary><p>No. They were observed independently from publicly accessible pages by Everyone's Design. No brand has reviewed or approved them. Confirm against the official guidelines before shipping anything to production.</p></details>
+    <details><summary>Can I use them in a commercial project?</summary><p>Yes. The pack files are MIT licensed. The brand names, logos and visual identities remain the property of their respective owners and are not included in the files.</p></details>
+    <details><summary>Which fonts do I need?</summary><p>The type stacks reference the fonts the source site actually loads. Several of those are licensed (SF Pro, sohne). You need your own licence for those fonts; the free fallbacks in each stack are what a visitor without them sees. The font files themselves are not redistributed.</p></details>
+    <details><summary>What is the difference between this pack and the free token library?</summary><p>The <a href="/tokens/">token library</a> gives you the colour, type and radius values as CSS and JSON for all 76 brands. This pack adds the formats you need to actually use them: Figma variables, a Tailwind preset, a typed React theme, component CSS and a written specification with contrast results.</p></details>
+    <details><summary>How often is it rebuilt?</summary><p>It is regenerated from the token data set by a script in the public repository, so the files and the site never drift apart. Each pack carries a generation date in its spec.md.</p></details>
+  </section>
+</div>
+
+<footer>
+  <a href="/">Home</a> &middot; <a href="/packs/">Packs</a> &middot; <a href="/tokens/">Token library</a> &middot; <a href="/registry/">shadcn themes</a> &middot; <a href="/pro/">Pro packs</a> &middot; <a href="/research/">Research</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/advertise/">Advertise</a>
+</footer>
+</body>
+</html>

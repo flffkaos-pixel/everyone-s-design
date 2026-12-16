@@ -78,9 +78,9 @@ def build():
           </div>
           <p class="pmeta">%d colors &middot; %d type styles &middot; %d components &middot; %d radius steps</p>
           <ul class="files">%s</ul>
-          <p class="pnote">Also available as a single archive with every sample brand: <a href="/packs/free-sample-pack.zip" download>free-sample-pack.zip</a>.</p>
+          <p class="pnote"><a href="/packs/%s/">Pack details, palette and contrast results</a> &middot; also available as a single archive with every sample brand: <a href="/packs/free-sample-pack.zip" download>free-sample-pack.zip</a>.</p>
         </div>
-      </article>""" % (bid, strip, name, bid, c, t, comp, r, '\n'.join(rows)))
+      </article>""" % (bid, strip, name, bid, c, t, comp, r, '\n'.join(rows), bid))
 
     catnav = ('<nav class="cat-nav" aria-label="Browse by category"><b>Browse by category</b>'
               '<span>Find a brand design system by category.</span><div>'
@@ -93,8 +93,8 @@ def build():
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Free Design Token Packs &mdash; Figma, Tailwind & React | Everyone's Design</title>
-<meta name="description" content="Free download packs for the Apple, Stripe and Spotify design systems. Figma variables, Tailwind preset, React theme, CSS custom properties, DTCG 2025.10 tokens and component CSS. No signup.">
-<meta name="keywords" content="figma variables, tailwind preset, design tokens json, style dictionary, react theme, css variables, apple design system, stripe design system, spotify design system">
+<meta name="description" content="Free download packs for the Apple, Stripe, Spotify and Starbucks design systems. Figma variables, Tailwind preset, React theme, CSS custom properties, DTCG 2025.10 tokens and component CSS. No signup.">
+<meta name="keywords" content="figma variables, tailwind preset, design tokens json, style dictionary, react theme, css variables, apple design system, stripe design system, spotify design system, starbucks design system">
 <meta name="robots" content="index, follow">
 <meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
 <meta name="naver-site-verification" content="67009018b9cb68ec475b6a00b2e74042cf8d007b">
@@ -206,6 +206,7 @@ __CATNAV__<div class="wrap">
       <div class="stat"><b>__TOT_T__</b><span>type styles</span></div>
       <div class="stat"><b>MIT</b><span>licence on the files</span></div>
     </div>
+    <p class="pnote" style="margin-top:14px">Prefer GitHub? The same archive is attached to the <a href="https://github.com/flffkaos-pixel/everyone-s-design/releases/tag/v1.0.0" target="_blank" rel="noopener">v1.0.0 release</a>, every brand ships as a <a href="/registry/">shadcn/ui theme</a>, and every file is mirrored on a <a href="#cdn">public CDN</a>.</p>
   </header>
 
   <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
@@ -272,6 +273,16 @@ __CARDS__
     </div>
   </section>
 
+  <section class="usage" id="cdn">
+    <h2>Pull it from a CDN</h2>
+    <p>Every file is also published on GitHub, so jsDelivr can serve it from a version-pinned URL. No npm account, no install step, no account of any kind:</p>
+    <div class="code"><span class="c"># the whole free sample pack</span>
+<span class="k">$</span> curl -LO https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@v1.0.0/packs/free-sample-pack.zip</div>
+    <div class="code"><span class="c"># or a single token sheet, straight in the page</span>
+<span class="k"><</span><span class="f">link</span> rel=<span class="s">"stylesheet"</span> href=<span class="s">"https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@v1.0.0/tokens/stripe.css"</span><span class="k">></span></div>
+    <p class="pnote">The same files are served from this site, so you can move between them freely: <a href="/tokens/stripe.css">/tokens/stripe.css</a>, <a href="/tokens/apple.json">/tokens/apple.json</a>. A version-pinned URL such as <code>@v1.0.0</code> never changes under you; <code>@master</code> follows the latest commit.</p>
+  </section>
+
   <section class="upsell">
     <div>
       <h2>Want the other __N_OTHER__ brands?</h2>
@@ -287,7 +298,7 @@ __CARDS__
   <section class="faq">
     <h2>Questions about these packs</h2>
     <details><summary>Are these the official brand values?</summary><p>No. Every value was observed independently from publicly accessible pages by Everyone's Design. No brand has reviewed or approved these packs. Confirm against the official guidelines before shipping anything to production.</p></details>
-    <details><summary>Can I use them in a commercial project?</summary><p>Yes. The pack files are MIT licensed, including the three free samples. The brand names, logos and visual identities remain the property of their respective owners and are not included in the files.</p></details>
+    <details><summary>Can I use them in a commercial project?</summary><p>Yes. The pack files are MIT licensed, including the four free samples. The brand names, logos and visual identities remain the property of their respective owners and are not included in the files.</p></details>
     <details><summary>Which fonts do I need?</summary><p>The type stacks reference the fonts the source site actually loads. Several of those are licensed (SF Pro, sohne). You need your own licence for those fonts; the free fallbacks in each stack are what a visitor without them sees. The font files themselves are not redistributed.</p></details>
     <details><summary>What is the difference between the free library and these packs?</summary><p>The <a href="/tokens/">token library</a> gives you the colour, type and radius values as CSS and JSON for all 76 brands. These packs add the file formats you need to actually use them: Figma variables, a Tailwind preset, a typed React theme, component CSS and a written specification with contrast results.</p></details>
     <details><summary>How often are the packs rebuilt?</summary><p>They are regenerated from the token data set by a script in the public repository, so the files and the site never drift apart. Each pack carries a generation date in its spec.md.</p></details>

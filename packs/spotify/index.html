@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spotify Design System Pack: Figma Variables, Tailwind Preset & CSS</title>
+<meta name="description" content="Spotify design system pack: Figma variables, Tailwind preset, React theme, CSS variables, DTCG tokens, component CSS and a written spec. Free.">
+<meta name="keywords" content="spotify design system, spotify design tokens, spotify figma variables, spotify tailwind preset, spotify color palette, spotify css variables, design tokens json, style dictionary">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
+<meta name="naver-site-verification" content="67009018b9cb68ec475b6a00b2e74042cf8d007b">
+<link rel="canonical" href="https://everyonesdesign.pages.dev/packs/spotify/">
+<link rel="alternate" hreflang="en" href="https://everyonesdesign.pages.dev/packs/spotify/">
+<link rel="alternate" hreflang="x-default" href="https://everyonesdesign.pages.dev/packs/spotify/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Spotify Design System Pack: Figma Variables, Tailwind Preset & CSS">
+<meta property="og:description" content="Spotify design system pack: Figma variables, Tailwind preset, React theme, CSS variables, DTCG tokens, component CSS and a written spec. Free.">
+<meta property="og:url" content="https://everyonesdesign.pages.dev/packs/spotify/">
+<meta property="og:site_name" content="Everyone's Design">
+<meta property="og:image" content="https://everyonesdesign.pages.dev/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spotify Design System Pack: Figma Variables, Tailwind Preset & CSS">
+<meta name="twitter:description" content="Spotify design system pack: Figma variables, Tailwind preset, React theme, CSS variables, DTCG tokens, component CSS and a written spec. Free.">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HR5F82LKBW"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-HR5F82LKBW');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955893232253258" crossorigin="anonymous"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--text:#f5f5f7;--card:#141414;--card-border:#222;--muted:#8f8f8f;--soft:#86868b;--accent:#0071e3;--radius:10px;--mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+body.light{--bg:#fff;--text:#1d1d1f;--card:#f5f5f7;--card-border:#e5e5e5;--muted:#999;--soft:#6e6e73}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s;padding-bottom:60px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;border-bottom:1px solid var(--card-border)}
+.topbar a{color:var(--soft);text-decoration:none;font-size:13px}
+.topbar a:hover{color:var(--text)}
+.topbar .rlinks{display:flex;gap:14px;align-items:center}
+.hero{padding:46px 0 22px;border-bottom:1px solid var(--card-border)}
+.eyebrow{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 10px;margin-bottom:16px}
+h1{font-size:clamp(28px,4.6vw,42px);font-weight:700;letter-spacing:-1px;line-height:1.12}
+.lede{margin-top:14px;font-size:16px;color:var(--soft);max-width:720px;line-height:1.65}
+.stats{display:flex;flex-wrap:wrap;gap:30px;margin-top:26px}
+.stat b{display:block;font-size:26px;font-weight:700;letter-spacing:-.5px}
+.stat span{font-size:12px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:12px 22px;border-radius:8px}
+.cta:hover{filter:brightness(1.12)}
+.cta.ghost{background:transparent;color:var(--soft);border:1px solid var(--card-border)}
+.strip{display:flex;height:10px;margin:26px 0 0;border-radius:999px;overflow:hidden}
+.strip i{flex:1}
+.sec{margin:48px 0 8px}
+.sec h2{font-size:21px;font-weight:650;letter-spacing:-.3px;margin-bottom:10px}
+.sec>p{color:var(--soft);font-size:14px;line-height:1.7;max-width:760px}
+.files{list-style:none;margin-top:18px;border-top:1px solid var(--card-border)}
+.files li{border-bottom:1px solid var(--card-border);padding:13px 2px}
+.file{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);font-size:13px}
+.file:hover .fname{color:var(--accent)}
+.fname{font-family:var(--mono);font-size:12.5px}
+.flabel{color:var(--muted);font-size:12px;margin-left:auto;text-align:right}
+.dot{width:7px;height:7px;border-radius:2px;background:var(--muted);flex:none}
+.dot.json{background:#f0b429}.dot.figma{background:#a259ff}.dot.js{background:#f7df1e}.dot.ts{background:#3178c6}.dot.css{background:#38b2ac}.dot.md{background:#8f8f8f}
+.fdesc{color:var(--muted);font-size:12.5px;line-height:1.6;margin-top:5px}
+.fsize{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.swatches{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:10px;margin-top:18px}
+.swatches li{background:var(--card);border:1px solid var(--card-border);border-radius:10px;padding:10px;display:flex;align-items:center;gap:9px}
+.sw{width:26px;height:26px;border-radius:6px;border:1px solid rgba(127,127,127,.35);flex:none}
+.sname{font-family:var(--mono);font-size:11.5px;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sval{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-left:auto}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:12.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--card-border);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em}
+td code{font-family:var(--mono);font-size:11.5px;color:var(--soft)}
+.grade{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid}
+.grade.pass{color:#7ee787;border-color:#2ea04326;background:#2ea0431a}
+.grade.fail{color:#ff7b72;border-color:#f8514926;background:#f851491a}
+.code{background:var(--card);border:1px solid var(--card-border);border-radius:12px;padding:18px 20px;overflow:auto;font-family:var(--mono);font-size:12.5px;line-height:1.75;color:#d6d9e0;margin-top:14px;white-space:pre}
+.code .k{color:#ff7ab2}.code .s{color:#a8e06a}.code .c{color:#6c7481}.code .f{color:#79c0ff}
+.note{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.6}
+.note a{color:var(--soft)}
+.faq{margin:48px 0;max-width:820px}
+.faq h2{font-size:18px;font-weight:600;margin-bottom:14px}
+.faq details{border:1px solid var(--card-border);border-radius:10px;padding:14px 16px;margin-bottom:8px;background:var(--card)}
+.faq summary{cursor:pointer;font-size:14px;font-weight:600}
+.faq p{margin-top:10px;font-size:13px;color:var(--soft);line-height:1.7}
+.related{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.related a{display:inline-block;font-size:12.5px;color:var(--soft);text-decoration:none;border:1px solid var(--card-border);border-radius:999px;padding:6px 13px}
+.related a:hover{color:#fff;border-color:#5865f2;background:rgba(88,101,242,.12)}
+footer{text-align:center;padding:26px;color:var(--muted);font-size:12px;border-top:1px solid var(--card-border);margin-top:40px}
+footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:640px){.stats{gap:18px}.stat b{font-size:21px}}
+</style>
+<meta name="google-adsense-account" content="ca-pub-1955893232253258">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Spotify design system pack",
+  "description": "The Spotify design system as Figma variables, a Tailwind preset, a typed React theme, CSS custom properties, DTCG tokens, component CSS and a written spec.",
+  "url": "https://everyonesdesign.pages.dev/packs/spotify/",
+  "license": "https://opensource.org/licenses/MIT",
+  "creator": {
+    "@type": "Organization",
+    "name": "Everyone's Design",
+    "url": "https://everyonesdesign.pages.dev/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/zip",
+      "contentUrl": "https://everyonesdesign.pages.dev/packs/spotify-design-system-pack.zip"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://everyonesdesign.pages.dev/tokens/spotify.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/css",
+      "contentUrl": "https://everyonesdesign.pages.dev/tokens/spotify.css"
+    }
+  ],
+  "variableMeasured": [
+    "11 colors",
+    "6 type styles",
+    "5 component styles",
+    "7 radius steps"
+  ]
+}</script>
+</head>
+<body>
+<div class="topbar">
+  <a href="/">&larr; Everyone's Design</a>
+  <div class="rlinks">
+    <a href="/packs/">All packs</a>
+    <a href="/tokens/">Token library</a>
+    <a href="/registry/">shadcn themes</a>
+    <a href="/pro/">Pro packs</a>
+    <a href="/research/">Research</a>
+    <a href="/about">About</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Free sample pack &middot; updated 2026-12-16</span>
+    <h1>Spotify design system pack</h1>
+    <p class="lede">The Spotify design system, packaged as the files a front-end team actually needs: 11 colours, 6 type styles, 5 component styles and 7 radius steps, in ten formats that drop straight into Figma, Tailwind, React and plain CSS. No signup, no email, no paywall.</p>    <div class="stats">
+      <div class="stat"><b>11</b><span>colours</span></div>
+      <div class="stat"><b>6</b><span>type styles</span></div>
+      <div class="stat"><b>5</b><span>component styles</span></div>
+      <div class="stat"><b>7</b><span>radius steps</span></div>
+      <div class="stat"><b>10</b><span>files</span></div>
+      <div class="stat"><b>MIT</b><span>licence</span></div>
+    </div>
+    <div class="btns">
+      <a class="cta" href="/packs/spotify-design-system-pack.zip" download>Download the ZIP</a>
+      <a class="cta ghost" href="/packs/free-sample-pack.zip" download>All four samples</a>
+      <a class="cta ghost" href="/companies/spotify">Read the full system</a>
+    </div>
+    <div class="strip"><i style="background:#1ed760"></i><i style="background:#121212"></i><i style="background:#181818"></i><i style="background:#1f1f1f"></i><i style="background:#ffffff"></i><i style="background:#b3b3b3"></i><i style="background:#f3727f"></i><i style="background:#ffa42b"></i><i style="background:#539df5"></i><i style="background:#4d4d4d"></i><i style="background:#7c7c7c"></i></div>
+  </header>
+
+  <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="5567017715" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+
+  <section class="sec">
+    <h2>What is in the pack</h2>
+    <p>Ten files, each one a format a different part of your stack reads. Download them one at a time or take the whole archive.</p>
+    <ul class="files"><li><a class="file" href="/packs/spotify/tokens.json" download><span class="dot json"></span><span class="fname">tokens.json</span><span class="flabel">Design Tokens (DTCG 2025.10)</span></a><p class="fdesc">The full token set in the Design Tokens Community Group format. Feed it to Style Dictionary, Tokens Studio or any DTCG-aware tool.</p><span class="fsize">6.2 kB</span></li>
+<li><a class="file" href="/packs/spotify/tokens.css" download><span class="dot css"></span><span class="fname">tokens.css</span><span class="flabel">CSS custom properties</span></a><p class="fdesc">The same values as `--ed-*` custom properties, ready to link or import.</p><span class="fsize">2.1 kB</span></li>
+<li><a class="file" href="/packs/spotify/figma-variables.json" download><span class="dot figma"></span><span class="fname">figma-variables.json</span><span class="flabel">Figma / Tokens Studio</span></a><p class="fdesc">Import format for the Tokens Studio plugin, with modes for light and dark.</p><span class="fsize">4.0 kB</span></li>
+<li><a class="file" href="/packs/spotify/figma-variable-collections.json" download><span class="dot figma"></span><span class="fname">figma-variable-collections.json</span><span class="flabel">Figma Variables API</span></a><p class="fdesc">A payload for `POST /v1/files/:key/variables/local`, so the tokens can be pushed into a Figma file directly.</p><span class="fsize">22.7 kB</span></li>
+<li><a class="file" href="/packs/spotify/tailwind-preset.js" download><span class="dot js"></span><span class="fname">tailwind-preset.js</span><span class="flabel">Tailwind preset</span></a><p class="fdesc">A Tailwind CSS preset that maps the palette, type scale and radius steps onto utility names.</p><span class="fsize">2.2 kB</span></li>
+<li><a class="file" href="/packs/spotify/theme.ts" download><span class="dot ts"></span><span class="fname">theme.ts</span><span class="flabel">Typed React theme</span></a><p class="fdesc">A TypeScript theme object with literal types, for use in React components.</p><span class="fsize">2.7 kB</span></li>
+<li><a class="file" href="/packs/spotify/components.css" download><span class="dot css"></span><span class="fname">components.css</span><span class="flabel">Component CSS</span></a><p class="fdesc">One class per observed component style, so you can adopt a single component instead of the whole library.</p><span class="fsize">0.8 kB</span></li>
+<li><a class="file" href="/packs/spotify/style-dictionary.config.json" download><span class="dot json"></span><span class="fname">style-dictionary.config.json</span><span class="flabel">Style Dictionary config</span></a><p class="fdesc">A build config that turns the tokens into CSS, JS and platform output.</p><span class="fsize">0.9 kB</span></li>
+<li><a class="file" href="/packs/spotify/spec.md" download><span class="dot md"></span><span class="fname">spec.md</span><span class="flabel">Usage spec + a11y notes</span></a><p class="fdesc">The written specification: colour, typography, radius, the contrast results and the do/don&#x27;t rules.</p><span class="fsize">4.8 kB</span></li>
+<li><a class="file" href="/packs/spotify/README.md" download><span class="dot md"></span><span class="fname">README.md</span><span class="flabel">Readme</span></a><p class="fdesc">Short usage notes for this brand.</p><span class="fsize">1.7 kB</span></li></ul>
+    <p class="note">The whole pack is also attached to the <a href="https://github.com/flffkaos-pixel/everyone-s-design/releases/tag/v1.0.0" target="_blank" rel="noopener">v1.0.0 GitHub release</a>.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Colour palette</h2>
+    <p>11 colours observed on Spotify's public pages. Each one keeps its token name, so the JSON, the CSS, the Tailwind preset and the React theme all use the same key.</p>
+    <ul class="swatches"><li><span class="sw" style="background:#1ed760"></span><span class="sname">spotify-green</span><span class="sval">#1ed760</span></li>
+<li><span class="sw" style="background:#121212"></span><span class="sname">near-black</span><span class="sval">#121212</span></li>
+<li><span class="sw" style="background:#181818"></span><span class="sname">dark-surface</span><span class="sval">#181818</span></li>
+<li><span class="sw" style="background:#1f1f1f"></span><span class="sname">mid-dark</span><span class="sval">#1f1f1f</span></li>
+<li><span class="sw" style="background:#ffffff"></span><span class="sname">white</span><span class="sval">#ffffff</span></li>
+<li><span class="sw" style="background:#b3b3b3"></span><span class="sname">silver</span><span class="sval">#b3b3b3</span></li>
+<li><span class="sw" style="background:#f3727f"></span><span class="sname">negative-red</span><span class="sval">#f3727f</span></li>
+<li><span class="sw" style="background:#ffa42b"></span><span class="sname">warning-orange</span><span class="sval">#ffa42b</span></li>
+<li><span class="sw" style="background:#539df5"></span><span class="sname">announcement-blue</span><span class="sval">#539df5</span></li>
+<li><span class="sw" style="background:#4d4d4d"></span><span class="sname">border-gray</span><span class="sval">#4d4d4d</span></li>
+<li><span class="sw" style="background:#7c7c7c"></span><span class="sname">light-border</span><span class="sval">#7c7c7c</span></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2>Typography</h2>
+    <p>The type styles recorded for Spotify, with the family stack exactly as the site loads it. Proprietary families are listed first with a system fallback after them, so you need your own licence for those fonts.</p>
+    <table><thead><tr><th>Style</th><th>Family</th><th>Size</th><th>Weight</th><th>Line height</th><th>Letter spacing</th></tr></thead><tbody><tr><td>`section-title`</td><td>&#x27;SpotifyMixUITitle,Helvetica,Arial&#x27;</td><td>24px</td><td>700</td><td>1.3</td><td>normal</td></tr><tr><td>`feature-heading`</td><td>&#x27;SpotifyMixUI,Helvetica,Arial&#x27;</td><td>18px</td><td>600</td><td>1.30</td><td>normal</td></tr><tr><td>`body`</td><td>&#x27;SpotifyMixUI,Helvetica,Arial&#x27;</td><td>16px</td><td>400</td><td>1.4</td><td>normal</td></tr><tr><td>`button-uppercase`</td><td>&#x27;SpotifyMixUI,Helvetica,Arial&#x27;</td><td>14px</td><td>600</td><td>1.00</td><td>1.4px</td></tr><tr><td>`nav-link`</td><td>&#x27;SpotifyMixUI,Helvetica,Arial&#x27;</td><td>14px</td><td>700</td><td>1.2</td><td>normal</td></tr><tr><td>`caption`</td><td>&#x27;SpotifyMixUI,Helvetica,Arial&#x27;</td><td>14px</td><td>400</td><td>1.5</td><td>normal</td></tr></tbody></table>
+  </section>
+
+  <section class="sec">
+    <h2>Radius steps</h2>
+    <p>The corner radii observed across the site, from the square edges to the pill buttons.</p>
+    <table><thead><tr><th>Token</th><th>Value</th></tr></thead><tbody><tr><td>`2-2px`</td><td>2.0</td></tr><tr><td>`4-4px`</td><td>4.0</td></tr><tr><td>`6-6px`</td><td>6.0</td></tr><tr><td>`8-8px`</td><td>8.0</td></tr><tr><td>`100-100px`</td><td>100.0</td></tr><tr><td>`500-500px`</td><td>500.0</td></tr><tr><td>`pill-9999px`</td><td>9999.0</td></tr></tbody></table>
+  </section>
+
+  <section class="sec">
+    <h2>Components and contrast</h2>
+    <p>5 component styles were captured, each emitted as a standalone class in <code>components.css</code>. The contrast ratios below were computed from the observed foreground and background pairs.</p>
+    <table><thead><tr><th>Component</th><th>Background</th><th>Foreground</th><th>Ratio</th><th>WCAG</th></tr></thead><tbody><tr><td><code>Component</code></td><td>Background</td><td>Foreground</td><td>Ratio</td><td><span class="grade fail">WCAG AA (4.5:1)</span></td></tr>
+<tr><td><code>`button-light-pill`</code></td><td>`#eeeeee`</td><td>`#181818`</td><td>15.30:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`button-dark-pill`</code></td><td>`#1f1f1f`</td><td>`#ffffff`</td><td>16.48:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`button-circular-play`</code></td><td>`#1f1f1f`</td><td>`#ffffff`</td><td>16.48:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`search-input`</code></td><td>`#1f1f1f`</td><td>`#ffffff`</td><td>16.48:1</td><td><span class="grade pass">AAA</span></td></tr>
+<tr><td><code>`button-outlined-pill`</code></td><td>`transparent`</td><td>`#ffffff`</td><td>21.00:1</td><td><span class="grade pass">AAA</span></td></tr></tbody></table>
+  </section>
+
+  <section class="sec">
+    <h2>Install it</h2>
+    <p>The pack is a set of static files, so every route into your project is a single command.</p>
+    <div class="code"><span class="c"># shadcn/ui theme (light + dark, mapped onto the shadcn variables)</span>
+<span class="k">$</span> npx shadcn@latest add https://everyonesdesign.pages.dev/registry/spotify-theme.json</div>
+    <div class="code"><span class="c"># CSS custom properties, straight from this site</span>
+<span class="k"><</span><span class="f">link</span> rel=<span class="s">"stylesheet"</span> href=<span class="s">"https://everyonesdesign.pages.dev/tokens/spotify.css"</span><span class="k">></span></div>
+    <div class="code"><span class="c"># the same file from a CDN, version pinned</span>
+<span class="k"><</span><span class="f">link</span> rel=<span class="s">"stylesheet"</span> href=<span class="s">"https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@v1.0.0/tokens/spotify.css"</span><span class="k">></span></div>
+    <div class="code"><span class="c"># Tailwind preset</span>
+<span class="k">const</span> spotify = <span class="k">require</span>(<span class="s">'./packs/spotify/tailwind-preset.js'</span>);
+
+<span class="k">module</span>.exports = {
+  <span class="f">presets</span>: [spotify],
+  <span class="f">content</span>: [<span class="s">'./src'</span>],
+};</div>
+    <div class="code"><span class="c"># Figma: install the Tokens Studio plugin, then Import -> Tokens Studio</span>
+<span class="c"># and upload packs/spotify/figma-variables.json</span></div>
+    <div class="code"><span class="c"># Style Dictionary build</span>
+<span class="k">$</span> npx style-dictionary build</div>
+    <p class="note">The React theme and the Tailwind preset are in the download; the CSS and JSON files are served from <code>/tokens/spotify.css</code> and <code>/tokens/spotify.json</code>.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Where the values come from</h2>
+    <p>Every number on this page was observed from publicly accessible pages by Everyone's Design. Nothing here is official Spotify guidance, and no brand has reviewed or approved it. The token names, the recorded values and the capture date are kept on the brand page and in the <code>spec.md</code> inside the pack.</p>
+    <div class="related">
+      <a href="/companies/spotify">Spotify design system</a>
+      <a href="/tokens/spotify.json">Raw tokens (JSON)</a>
+      <a href="/tokens/spotify.css">Raw tokens (CSS)</a>
+      <a href="/registry/spotify-theme.json">shadcn registry item</a>
+      <a href="/compare/?a=spotify">Compare with another brand</a>
+      <a href="/research/logo-design-signature-analysis">How the logos were analysed</a>
+      <a href="/research/token-extraction-method">How tokens were extracted</a>
+      <a href="/pro/">Get the other 72 brands</a>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Questions about this pack</h2>
+    <details><summary>Are these the official Spotify values?</summary><p>No. They were observed independently from publicly accessible pages by Everyone's Design. No brand has reviewed or approved them. Confirm against the official guidelines before shipping anything to production.</p></details>
+    <details><summary>Can I use them in a commercial project?</summary><p>Yes. The pack files are MIT licensed. The brand names, logos and visual identities remain the property of their respective owners and are not included in the files.</p></details>
+    <details><summary>Which fonts do I need?</summary><p>The type stacks reference the fonts the source site actually loads. Several of those are licensed (SF Pro, sohne). You need your own licence for those fonts; the free fallbacks in each stack are what a visitor without them sees. The font files themselves are not redistributed.</p></details>
+    <details><summary>What is the difference between this pack and the free token library?</summary><p>The <a href="/tokens/">token library</a> gives you the colour, type and radius values as CSS and JSON for all 76 brands. This pack adds the formats you need to actually use them: Figma variables, a Tailwind preset, a typed React theme, component CSS and a written specification with contrast results.</p></details>
+    <details><summary>How often is it rebuilt?</summary><p>It is regenerated from the token data set by a script in the public repository, so the files and the site never drift apart. Each pack carries a generation date in its spec.md.</p></details>
+  </section>
+</div>
+
+<footer>
+  <a href="/">Home</a> &middot; <a href="/packs/">Packs</a> &middot; <a href="/tokens/">Token library</a> &middot; <a href="/registry/">shadcn themes</a> &middot; <a href="/pro/">Pro packs</a> &middot; <a href="/research/">Research</a> &middot; <a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/advertise/">Advertise</a>
+</footer>
+</body>
+</html>
