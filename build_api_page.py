@@ -343,6 +343,7 @@ tokens = requests.<span class="f">get</span>(<span class="s">'__BASE__/tokens/st
     <div class="code"><span class="c"># download the spec</span>
 <span class="k">$</span> curl -s __BASE__/api/openapi.json -o everyone-design.openapi.json</div>
     <p class="note"><a href="/api/openapi.json">/api/openapi.json</a> &middot; <a href="/llms.txt">/llms.txt</a> lists every endpoint in plain text &middot; <a href="/llms-full.txt">/llms-full.txt</a> dumps the whole dataset.</p>
+    <p class="note">Using the API in a project? A badge in your README is the whole ask: <code><a href="https://everyonesdesign.pages.dev/"><img src="https://everyonesdesign.pages.dev/badge.svg" alt="Everyone's Design" height="20"></a></code></p>
   </section>
 
   <section class="sec">

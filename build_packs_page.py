@@ -282,6 +282,7 @@ __CARDS__
     <div class="code"><span class="c"># or a single token sheet, straight in the page</span>
 <span class="k"><</span><span class="f">link</span> rel=<span class="s">"stylesheet"</span> href=<span class="s">"https://cdn.jsdelivr.net/gh/flffkaos-pixel/everyone-s-design@v1.0.0/tokens/stripe.css"</span><span class="k">></span></div>
     <p class="pnote">The same files are served from this site, so you can move between them freely: <a href="/tokens/stripe.css">/tokens/stripe.css</a>, <a href="/tokens/apple.json">/tokens/apple.json</a>. A version-pinned URL such as <code>@v1.0.0</code> never changes under you; <code>@master</code> follows the latest commit.</p>
+    <p class="pnote">Using a pack in your project? Link back with the badge: <code><a href="https://everyonesdesign.pages.dev/"><img src="https://everyonesdesign.pages.dev/badge.svg" alt="Everyone's Design" height="20"></a></code></p>
   </section>
 
   <section class="upsell">
