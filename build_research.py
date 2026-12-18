@@ -178,10 +178,23 @@ for b in B:
             pass
 
 comp_groups = collections.Counter()
+comp_sem = collections.Counter()
 for b in B:
-    for name in (json.load(io.open(os.path.join(TOK, b['id'] + '.json'), encoding='utf-8'))
-                 .get('component') or {}):
+    keys = list((json.load(io.open(os.path.join(TOK, b['id'] + '.json'), encoding='utf-8'))
+                 .get('component') or {}).keys())
+    for name in keys:
         comp_groups[name] += 1
+    # Brand level coverage, counted on the component itself and not on one
+    # exact token name: a brand whose primary button is called
+    # button-primary-pill still ships a primary button.
+    if any('button' in k and 'primary' in k for k in keys):
+        comp_sem['primary-button'] += 1
+    if any('input' in k or 'field' in k for k in keys):
+        comp_sem['input'] += 1
+    if any('button' in k and 'disabled' in k for k in keys):
+        comp_sem['primary-button-disabled'] += 1
+    if any('input' in k and 'focus' in k for k in keys):
+        comp_sem['input-focused'] += 1
 
 cats = collections.defaultdict(list)
 for b in B:

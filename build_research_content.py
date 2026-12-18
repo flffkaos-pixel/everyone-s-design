@@ -143,8 +143,8 @@ body01 = {
         'minlh': min(R.lhs), 'maxlh': max(R.lhs),
         'non_system': len(R.non_system), 'mono': len(R.mono_brands), 'inter': len(R.inter_brands),
         'notype': ', '.join(b['label'] for b in R.no_type),
-        'bp': R.comp_groups['button-primary'], 'ti': R.comp_groups['text-input'],
-        'bid': R.comp_groups['button-primary-disabled'], 'tif': R.comp_groups['text-input-focused'],
+        'bp': R.comp_sem['primary-button'], 'ti': R.comp_sem['input'],
+        'bid': R.comp_sem['primary-button-disabled'], 'tif': R.comp_sem['input-focused'],
         'comp_table': R.table(['Component group', 'Brands that define it', 'Share of archive'], comp_rows),
     }),
     'related': RELATED,
@@ -153,7 +153,7 @@ body01 = {
 R.page('brand-design-system-trends',
         'What 76 brand design systems actually do in 2026',
         'A data report on 76 real brand sites: canvas polarity, palette size, radius convergence, type weights and component coverage - every figure computed from the published token files.',
-        'analysis report 01', body01)
+        'analysis report 01', body01, date_mod='2026-12-18')
 
 # ---------------------------------------------------------------- report 02
 
