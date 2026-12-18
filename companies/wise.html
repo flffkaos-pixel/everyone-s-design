@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -456,7 +457,7 @@ footer a:hover{color:var(--text)}
 <li>Background <code>{colors.negative-bg}</code>, text white, body in <code>{typography.body-sm-strong}</code>, padding <code>{spacing.xs} {spacing.md}</code>, shape <code>{rounded.pill}</code>.</li>
 </ul>
 <h4 class="md-h4">Examples (illustrative)</h4>
-<p>&gt; Auto-derived kit-mirror demonstration surfaces (<code>scripts/derive-examples-block.mjs</code>). Each <code>ex-*</code> entry references brand-native primitives so downstream consumers (<code>/preview-design</code>, <code>/generate-kit</code>) re-skin the same 10 surfaces consistently. <code>TO_FILL</code> markers indicate missing primitives — resolve in the LLM judgment pass.</p>
+<blockquote class="md-quote">Auto-derived kit-mirror demonstration surfaces (<code>scripts/derive-examples-block.mjs</code>). Each <code>ex-*</code> entry references brand-native primitives so downstream consumers (<code>/preview-design</code>, <code>/generate-kit</code>) re-skin the same 10 surfaces consistently. <code>TO_FILL</code> markers indicate missing primitives — resolve in the LLM judgment pass.</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — Default Pricing tier card. Re-uses feature-card chrome with brand canvas-soft surface.</p>
 <ul>
 <li>Properties: <code>backgroundColor</code>, <code>textColor</code>, <code>borderColor</code>, <code>rounded</code>, <code>padding</code></li>
@@ -570,7 +571,7 @@ footer a:hover{color:var(--text)}
 <p>1. <strong>Wise Sans</strong> — 모든 영웅 디스플레이에 사용되는 비정상적으로 무거운 900의 기하학적 산입니다. 얼굴은 브랜드의 타이포그래피 시그니처입니다. 항상 무게 900으로 마케팅 표면에서는 결코 가볍지 않습니다.</p>
 <p>2. <strong>인터</strong> — 하위 디스플레이(가중치 600), 모든 본문 및 양식 라벨에 사용됩니다. 상황별 대체를 위해 <code>font-feature-settings: &quot;calt&quot;</code>로 로드됩니다.</p>
 <h4 class="md-h4">계층</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-mega}</code></td><td>126px</td><td>900</td><td>107.1px</td><td>0</td><td>최대 규모의 영웅 스텐실.</td></tr><tr><td>_<code>{typography.display-xxl}</code></td><td>96px</td><td>900</td><td>81.6px</td><td>0</td><td>서브 히어로 스케일.</td></tr><tr><td>_<code>{typography.display-xl}</code></td><td>64px</td><td>900</td><td>54.4px</td><td>0</td><td>표준 영웅 헤드라인.</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>47px</td><td>400</td><td>70.5px</td><td>-0.108px</td><td>더 가벼운 하위 디스플레이.</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>40px</td><td>900</td><td>34px</td><td>0</td><td>섹션/카드 헤드라인.</td></tr><tr><td>_<code>{typography.display-sm}</code></td><td>32px</td><td>600</td><td>38.4px</td><td>-0.96px</td><td>상호 렌더링된 섹션 제목.</td></tr><tr><td>_<code>{typography.display-xs}</code></td><td>24px</td><td>600</td><td>31.2px</td><td>-0.48px</td><td>하위 섹션이 표시됩니다.</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>20픽셀</td><td>400</td><td>30px</td><td>0</td><td>단락을 리드합니다.</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>24px</td><td>0</td><td>기본 본체.</td></tr><tr><td>_<code>{typography.body-md-strong}</code></td><td>16px</td><td>600</td><td>24px</td><td>0</td><td>굵은 인라인 본문.</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>20픽셀</td><td>0</td><td>보조 본체.</td></tr><tr><td>_<code>{typography.body-sm-strong}</code></td><td>14px</td><td>600</td><td>20픽셀</td><td>0</td><td>굵은 캡션/nav-link.</td></tr><tr><td>_<code>{typography.caption}</code></td><td>12px</td><td>400</td><td>16px</td><td>0</td><td>작은 글씨.</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>16px</td><td>600</td><td>24px</td><td>0</td><td>버튼 라벨.</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td><code>{typography.display-mega}</code></td><td>126px</td><td>900</td><td>107.1px</td><td>0</td><td>최대 규모의 영웅 스텐실.</td></tr><tr><td><code>{typography.display-xxl}</code></td><td>96px</td><td>900</td><td>81.6px</td><td>0</td><td>서브 히어로 스케일.</td></tr><tr><td><code>{typography.display-xl}</code></td><td>64px</td><td>900</td><td>54.4px</td><td>0</td><td>표준 영웅 헤드라인.</td></tr><tr><td><code>{typography.display-lg}</code></td><td>47px</td><td>400</td><td>70.5px</td><td>-0.108px</td><td>더 가벼운 하위 디스플레이.</td></tr><tr><td><code>{typography.display-md}</code></td><td>40px</td><td>900</td><td>34px</td><td>0</td><td>섹션/카드 헤드라인.</td></tr><tr><td><code>{typography.display-sm}</code></td><td>32px</td><td>600</td><td>38.4px</td><td>-0.96px</td><td>상호 렌더링된 섹션 제목.</td></tr><tr><td><code>{typography.display-xs}</code></td><td>24px</td><td>600</td><td>31.2px</td><td>-0.48px</td><td>하위 섹션이 표시됩니다.</td></tr><tr><td><code>{typography.body-lg}</code></td><td>20픽셀</td><td>400</td><td>30px</td><td>0</td><td>단락을 리드합니다.</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>24px</td><td>0</td><td>기본 본체.</td></tr><tr><td><code>{typography.body-md-strong}</code></td><td>16px</td><td>600</td><td>24px</td><td>0</td><td>굵은 인라인 본문.</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>20픽셀</td><td>0</td><td>보조 본체.</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>14px</td><td>600</td><td>20픽셀</td><td>0</td><td>굵은 캡션/nav-link.</td></tr><tr><td><code>{typography.caption}</code></td><td>12px</td><td>400</td><td>16px</td><td>0</td><td>작은 글씨.</td></tr><tr><td><code>{typography.button-md}</code></td><td>16px</td><td>600</td><td>24px</td><td>0</td><td>버튼 라벨.</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li><strong>영웅의 무게는 900이고, 그 밖의 모든 것의 무게는 600입니다.</strong> 브랜드의 디스플레이 천장은 풀 블랙 무게입니다. 아래의 모든 내용은 세미볼드체입니다.</li>
@@ -598,7 +599,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">반응형 전략</h4>
 <h4 class="md-h4">중단점</h4>
-<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>_&lt; 768px</td><td>Hero stacks; converter card full-width below headline; grids 1-up.</td></tr><tr><td>태블릿</td><td>768~1023px</td><td>그리드 2업.</td></tr><tr><td>데스크탑</td><td>≥ 1024px</td><td>영웅 분할; 전체 그리드.</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>&lt; 768px</td><td>Hero stacks; converter card full-width below headline; grids 1-up.</td></tr><tr><td>태블릿</td><td>768~1023px</td><td>그리드 2업.</td></tr><tr><td>데스크탑</td><td>≥ 1024px</td><td>영웅 분할; 전체 그리드.</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <p>버튼은 높이가 ~48px(세로 패딩 12개 + 줄 24개)로 렌더링됩니다. 모든 너비의 WCAG AAA.</p>
 <h4 class="md-h4">이미지 동작</h4>
@@ -608,7 +609,7 @@ footer a:hover{color:var(--text)}
 <p>브랜드는 표면 대비(<code>{colors.canvas-soft}</code> 배경 대 <code>{colors.canvas}</code> 카드)를 기본 고도 신호로 사용합니다.</p>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">테두리 반경 배율</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>풀 블리드 밴드.</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>8픽셀</td><td>인라인 알약, 작은 배지.</td></tr><tr><td>_<code>{rounded.md}</code></td><td>12px</td><td>양식 입력, 더 작은 크롬.</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>16px</td><td>중간 크기 카드.</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>24px</td><td>브랜드의 표준 버튼 + 카드 반경.</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>상태 알약과 전체 반경 악센트.</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>원형 아이콘 컨테이너.</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0픽셀</td><td>풀 블리드 밴드.</td></tr><tr><td><code>{rounded.sm}</code></td><td>8픽셀</td><td>인라인 알약, 작은 배지.</td></tr><tr><td><code>{rounded.md}</code></td><td>12px</td><td>양식 입력, 더 작은 크롬.</td></tr><tr><td><code>{rounded.lg}</code></td><td>16px</td><td>중간 크기 카드.</td></tr><tr><td><code>{rounded.xl}</code></td><td>24px</td><td>브랜드의 표준 버튼 + 카드 반경.</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999px</td><td>상태 알약과 전체 반경 악센트.</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>원형 아이콘 컨테이너.</td></tr></tbody></table>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">버튼</h4>
 <p><strong><code>button-primary</code></strong> — 라임 그린 CTA 알약.</p>
@@ -688,7 +689,7 @@ footer a:hover{color:var(--text)}
 <li>배경 <code>{colors.negative-bg}</code>, 텍스트 흰색, 본문 <code>{typography.body-sm-strong}</code>, 패딩 <code>{spacing.xs} {spacing.md}</code>, 모양 <code>{rounded.pill}</code>.</li>
 </ul>
 <h4 class="md-h4">예(예시)</h4>
-<p>> 자동 파생 키트-미러 데모 표면(<code>scripts/derive-examples-block.mjs</code>). 각 <code>ex-*</code> 항목은 브랜드 기본 기본 요소를 참조하므로 다운스트림 소비자(<code>/preview-design</code>, <code>/generate-kit</code>)는 동일한 10개 표면을 일관되게 다시 스킨합니다. <code>TO_FILL</code> 마커는 누락된 기본 요소를 나타냅니다. LLM 판단 단계에서 해결됩니다.</p>
+<blockquote class="md-quote">자동 파생 키트-미러 데모 표면(<code>scripts/derive-examples-block.mjs</code>). 각 <code>ex-*</code> 항목은 브랜드 기본 기본 요소를 참조하므로 다운스트림 소비자(<code>/preview-design</code>, <code>/generate-kit</code>)는 동일한 10개 표면을 일관되게 다시 스킨합니다. <code>TO_FILL</code> 마커는 누락된 기본 요소를 나타냅니다. LLM 판단 단계에서 해결됩니다.</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — 기본 가격 등급 카드. 브랜드 캔버스처럼 부드러운 표면에 기능 카드 크롬을 재사용합니다.</p>
 <ul>
 <li>속성: <code>backgroundColor</code>, <code>textColor</code>, <code>borderColor</code>, <code>rounded</code>, <code>padding</code></li>
@@ -801,7 +802,7 @@ footer a:hover{color:var(--text)}
 <p>2 つの顔がシステムを梯子します:</p>
 <p>1. <strong>Wise Sans</strong> — すべてのヒーロー ディスプレイに使用される異常に重いウェイト 900 を備えた独自の幾何学的なサンズ。文字盤はブランドのタイポグラフィーのサインです。重量は常に 900 であり、マーケティング面で軽量化されることはありません。</p>
 <p>2. <strong>Inter</strong> — サブディスプレイ (ウェイト 600)、すべてのボディ、フォーム ラベルに使用されます。コンテキストに応じた代替案として <code>font-feature-settings: &quot;calt&quot;</code> がロードされています。</p>
-<h4 class="md-h4">階層_</h4>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-mega}</code></td><td>126ピクセル</td><td>900</td><td>107.1ピクセル</td><td>0</td><td>最大スケールのヒーロー ステンシル。</td></tr><tr><td><code>{typography.display-xxl}</code></td><td>96ピクセル</td><td>900</td><td>81.6ピクセル</td><td>0</td><td>サブヒーロースケール。</td></tr><tr><td><code>{typography.display-xl}</code></td><td>64ピクセル</td><td>900</td><td>54.4ピクセル</td><td>0</td><td>標準的なヒーローの見出し。</td></tr><tr><td><code>{typography.display-lg}</code></td><td>47ピクセル</td><td>400</td><td>70.5ピクセル</td><td>-0.108ピクセル</td><td>サブディスプレイの軽量化。</td></tr><tr><td><code>{typography.display-md}</code></td><td>40ピクセル</td><td>900</td><td>34ピクセル</td><td>0</td><td>セクション/カードの見出し。</td></tr><tr><td><code>{typography.display-sm}</code></td><td>32ピクセル</td><td>600</td><td>38.4ピクセル</td><td>-0.96ピクセル</td><td>インターレンダリングされたセクション見出し。</td></tr><tr><td><code>{typography.display-xs}</code></td><td>24ピクセル</td><td>600</td><td>31.2ピクセル</td><td>-0.48ピクセル</td><td>サブセクションが表示されます。</td></tr><tr><td><code>{typography.body-lg}</code></td><td>20ピクセル</td><td>400</td><td>30ピクセル</td><td>0</td><td>段落をリードします。</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>24ピクセル</td><td>0</td><td>デフォルトの本体。</td></tr><tr><td><code>{typography.body-md-strong}</code></td><td>16ピクセル</td><td>600</td><td>24ピクセル</td><td>0</td><td>太字のインラインボディ。</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>20ピクセル</td><td>0</td><td>二次本体。</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>14ピクセル</td><td>600</td><td>20ピクセル</td><td>0</td><td>太字のキャプション/ナビゲーションリンク。</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>16ピクセル</td><td>0</td><td>細かい文字。</td></tr><tr><td><code>{typography.button-md}</code></td><td>16ピクセル</td><td>600</td><td>24ピクセル</td><td>0</td><td>ボタンのラベル。</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
@@ -920,7 +921,7 @@ footer a:hover{color:var(--text)}
 <li>背景<code>{colors.negative-bg}</code>、テキスト白、本文<code>{typography.body-sm-strong}</code>、パディング<code>{spacing.xs} {spacing.md}</code>、形状<code>{rounded.pill}</code>.</li>
 </ul>
 <h4 class="md-h4">例 (説明)</h4>
-<p>> 自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<blockquote class="md-quote">自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — デフォルトの価格帯カード。 ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
 <ul>
 <li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>borderColor</code>、<code>rounded</code>、<code>padding</code></li>
@@ -962,8 +963,8 @@ footer a:hover{color:var(--text)}
 <li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code>、<code>typography</code></li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
-<h4 class="md-h4"></h4> を実行してください
-<ul>
+<h4 class="md-h4"> を実行してください
+</h4><ul>
 <li>予約 <code>{colors.primary}</code> すべての主要 CTA に適した賢明なグリーン。ライムグリーンの錠剤は、ブランドのコンバージョンのサインです。</li>
 <li><code>{typography.display-mega}</code> / <code>{typography.display-xl}</code> でヒーローの見出しを設定します。Wise Sans ウェイト 900。決して軽くなりません。</li>
 <li>ボタンとカードには<code>{rounded.xl}</code> 24 ピクセルを使用します。ゆったりとした半径がブランドの親しみやすさの特徴です。</li>

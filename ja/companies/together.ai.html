@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -289,7 +290,7 @@ footer a:hover{color:var(--text)}
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
 <p>Together AI は AI クラウド インフラストラクチャ プラットフォームであり、モデル推論、GPU クラスター、微調整、「AI ネイティブ クラウド」を開発者チームに提供できるようにするすべての配管です。ブランドの Web 表面はまさにその姿勢を示しています。上部に黒に近いヒーロー、中央に白い技術コンテンツの長いリボン、そして繰り返し使用される単一のブランド クロム (オレンジ、マゼンタ、ツルニチニチソウの 3 色のグラデーション リボン) です。これは、「当社は単なる灰色の企業 SaaS ではありません」という役割を果たします。他にイラストシステムはありません。グラデーションがブランドです。</p>
 <p>Type は 2 番目の決定的な音声です。各ページには 2 つの面が表示されます。見出しと本文には (<code>The Future</code> として抽出) を含まないカスタムの幾何学的な表示があり、ウェイト 500 に設定され、文字間隔が狭くわずかに負の間隔になっているため、64 ピクセルのヒーロー タイプは入力されたというよりも流し込まれたように感じられます。そして、すべてのセクション、すべてのボタン、すべてのセル ヘッダーにラベルを付ける大文字の等幅眉毛 (<code>PP Neue Montreal Mono</code>)。見出しは文例ごとに決まります。技術的なものはすべて大文字のモノラルです。このコントラストは、ブランドのトーン ジョークです。このプラットフォームは等幅ラベルを使用するほど真剣でありながら、見出しを入れないほど現代的です。</p>
-<p>サーフェスは積極的に交互に表示されます。<code>{colors.canvas-dark}</code> (<code>#010120</code>) バンドはヒーロー / 研究 / 「最先端の研究に基づいている」 — 続いて <code>{colors.canvas}</code> (白) が製品、価格設定、および紹介文に使用され、_<code>{colors.hairline}</code> はテーブル ヘッダー行と背景の切り替え用に予約されています。パステル色の <code>{colors.accent-mint}</code> 色の統計タイルが白い中央を分割します。カードは全体的に軽く丸みを帯びており (<code>{rounded.sm}</code> 4 ピクセル)、ヘアラインの境界線があり、影が浮いてしまうことはありません。</p>
+<p>サーフェスは積極的に交互に表示されます。<code>{colors.canvas-dark}</code> (<code>#010120</code>) バンドはヒーロー / 研究 / 「最先端の研究に基づいている」 — 続いて <code>{colors.canvas}</code> (白) が製品、価格設定、および紹介文に使用され、<code>{colors.hairline}</code> はテーブル ヘッダー行と背景の切り替え用に予約されています。パステル色の <code>{colors.accent-mint}</code> 色の統計タイルが白い中央を分割します。カードは全体的に軽く丸みを帯びており (<code>{rounded.sm}</code> 4 ピクセル)、ヘアラインの境界線があり、影が浮いてしまうことはありません。</p>
 <p><strong>主な特徴:</strong></p>
 <ul>
 <li>単一の黒い <code>{colors.primary}</code> CTA ピルには、価格設定、フッター、ログインに至るまでのあらゆるコンバージョン目標が含まれます。ミント <code>{colors.accent-mint}</code> および白い錠剤のバリアントは、ヒーロー コンテキスト専用に予約されています。</li>
@@ -300,7 +301,7 @@ footer a:hover{color:var(--text)}
 <li>すべてのページの最下部にある巨大な<code>together.ai</code>ワードマーク バナー。<code>{typography.display-xxl}</code>で設定され、キャンバスのほぼ内側に色付けされています(<code>{colors.hairline}</code>)。フッター区切り文字としても機能する「ここにいます」というサインオフです。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>インク ブラック</strong> (<code>{colors.primary}</code> — <code>#000000</code>): CTA の単一の原色。黒い錠剤には、「サインイン」、「営業へのお問い合わせ」、「今すぐ始めましょう」、すべてのフッター CTA が含まれています。</li>
 <li><strong>ブランド オレンジ</strong> (<code>{colors.accent-orange}</code> — <code>#fc4c02</code>): 3 色のブランド グラデーションの 1 脚。 ヒーローのリボングラフィックに表示されます。単独で UI 塗りつぶしとして使用されることはありません。</li>
@@ -333,7 +334,7 @@ footer a:hover{color:var(--text)}
 <p>2 つのファミリーがシステム全体を搭載:</p>
 <p>1. <strong>すべての見出し、リード段落、本文、大文字ではないボタン ラベル、およびインライン リンクのカスタム幾何学的表示はありません</strong> (<code>The Future</code> として抽出されます)。重み 400 と 500 が動作ペアです。顔が太字 (700) 以上で表示されることはありません。 負の文字間隔が狭い (<code>-1.92 px</code> 64 ピクセルのディスプレイ、<code>-0.16 px</code> 16 ピクセルの本体) により、顔にわずかに凝縮された、ページ上に注がれたような雰囲気が与えられます。</p>
 <p>2. <strong>すべての眉毛、ボタン ラベル、テーブル ヘッダー セル、および価格表タブの、大文字のモノクロ キャプション面</strong> (<code>PP Neue Montreal Mono</code> として抽出)。 11 ～ 16 ピクセルでウェイト 500。常に大文字。正の文字間隔 (<code>0.05 – 0.55 px</code>)。モノラルには、ブランドの技術的な声が伝えられています。「価格」、「推論」、「モデル」、「GPU」、「GA-DEC '25」というすべてのラベルがこの面に設定されています。</p>
-<h4 class="md-h4">階層_</h4>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>64ピクセル</td><td>500</td><td>70.4ピクセル</td><td>-1.92ピクセル</td><td>ヒーローの見出し (「AI ネイティブ クラウドで次のものを構築する」)。</td></tr><tr><td><code>{typography.display-xl}</code></td><td>40ピクセル</td><td>500</td><td>48ピクセル</td><td>-0.8ピクセル</td><td>セクションの見出し (「Togetter AI プラットフォーム」、「Togetter AI の構築を開始」)。</td></tr><tr><td><code>{typography.display-lg}</code></td><td>28ピクセル</td><td>500</td><td>32.2ピクセル</td><td>-0.42ピクセル</td><td>サブセクションの見出しと統計タイルの大きな数字。</td></tr><tr><td><code>{typography.display-md}</code></td><td>22ピクセル</td><td>500</td><td>25.3ピクセル</td><td>-0.22ピクセル</td><td>カードのタイトル、研究カードの見出し。</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>400</td><td>23.4ピクセル</td><td>-0.18ピクセル</td><td>セクションの見出しの下に段落を置きます。</td></tr><tr><td><code>{typography.body-lg-strong}</code></td><td>18ピクセル</td><td>500</td><td>23.4ピクセル</td><td>-0.18ピクセル</td><td>強調は先頭段落内に実行されます。</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>20.8ピクセル</td><td>-0.16ピクセル</td><td>デフォルトの本文段落。</td></tr><tr><td><code>{typography.body-md-strong}</code></td><td>16ピクセル</td><td>500</td><td>20.8ピクセル</td><td>-0.16ピクセル</td><td>太字のインライン本文。</td></tr><tr><td><code>{typography.caption}</code></td><td>14ピクセル</td><td>400</td><td>19.6ピクセル</td><td>0</td><td>細字、フッターの補助テキスト。</td></tr><tr><td><code>{typography.caption-strong}</code></td><td>14ピクセル</td><td>500</td><td>19.6ピクセル</td><td>0</td><td>太字のキャプション。</td></tr><tr><td><code>{typography.mono-caps-button}</code></td><td>16ピクセル</td><td>500</td><td>16ピクセル</td><td>0.08ピクセル</td><td>プライマリ ボタン ラベル — 大文字、モノラル。</td></tr><tr><td><code>{typography.mono-caps-eyebrow}</code></td><td>11ピクセル</td><td>500</td><td>11ピクセル</td><td>0.55ピクセル</td><td>セクションの眉毛、テーブルヘッダーのセルラベル。</td></tr><tr><td><code>{typography.mono-caps-label}</code></td><td>11ピクセル</td><td>500</td><td>15.4ピクセル</td><td>0.055ピクセル</td><td>テキストコンテキスト内のインラインタグラベル。</td></tr><tr><td><code>{typography.mono-caption}</code></td><td>10ピクセル</td><td>400</td><td>14ピクセル</td><td>0.05ピクセル</td><td>モノラルの細字 (コード エディターのモックアップ内)。</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
@@ -390,7 +391,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">標高と深さ</h3>
 <table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>レベル 0 — フラット</td><td>影も境界線もありません。</td><td>明るい表面上のほとんどのカードは、影ではなくヘアラインの境界線に寄りかかっています。</td></tr><tr><td>レベル 1 — ヘアライン</td><td><code>{colors.hairline}</code> カード上の 1 ピクセルのソリッド <code>{colors.canvas}</code>。</td><td>お客様の声カード、記事カード、データテーブルの行。</td></tr><tr><td>レベル 2 — 暗い色のヘアライン</td><td><code>{colors.surface-dark-soft}</code> カード上の 1 ピクセルのソリッド <code>{colors.canvas-dark}</code>。</td><td>研究バンドカード、オンダークバッジ。</td></tr><tr><td>レベル 3 — ソフト ドロップ</td><td><code>rgba(1, 1, 32, 0.1) 0px 4px 10px 0px</code> — ブランドのダークネイビーで着色された、かろうじて認識できる影。</td><td>フローティング要素 (チャットランチャーオーブ、表示される場合はスティッキーボトムのナビゲーション行)。</td></tr></tbody></table>
-<h4 class="md-h4">装飾の深さ_</h4>
+<h4 class="md-h4">装飾の深さ</h4>
 <ul>
 <li><strong>深さとしてのグラデーション リボン</strong>: ヒーローの 3 ストップのグラデーション リボンは、ページの唯一の真の雰囲気効果です。 ブランド パレットから離れることなく、深さを暗示するレイヤー状の半透明の形状をループします。</li>
 <li><strong>セクション深度ブレークとしてのコード エディターのモックアップ</strong>: 白い製品バンド内の暗いコード エディターの表面は、ヒーローの極性反転を反映して、1 段階のリフトとして機能します。</li>
@@ -460,11 +461,11 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
 <p><strong><code>nav-bar</code></strong> — スティッキートップナビゲーション</p>
-<ul>
-ヒーロー バンドの <li>背景 <code>{colors.canvas-dark}</code> は、ユーザーがヒーローをスクロールして通過すると <code>{colors.canvas}</code> に切り替わります。濃い色に<code>{colors.on-dark}</code>、白に_<code>{colors.ink}</code>というテキストを入力します。レイアウト: 左にロゴ、中央にリンク行、右に「営業へのお問い合わせ」+「サインイン」。</li>
+<ul><li>
+ヒーロー バンドの 背景 <code>{colors.canvas-dark}</code> は、ユーザーがヒーローをスクロールして通過すると <code>{colors.canvas}</code> に切り替わります。濃い色に<code>{colors.on-dark}</code>、白に_<code>{colors.ink}</code>というテキストを入力します。レイアウト: 左にロゴ、中央にリンク行、右に「営業へのお問い合わせ」+「サインイン」。</li>
 </ul>
-<p><strong><code>nav-link</code></strong> — <code>nav-bar</code>.</p> 内の中央にあるリンク行
-<ul>
+<p><strong><code>nav-link</code></strong> — <code>nav-bar</code> 内の中央にあるリンク行.
+</p><ul>
 <li>テキスト <code>{colors.on-dark}</code> (またはスクロール後の<code>{colors.ink}</code>)、<code>{typography.body-md}</code> 400 ウェイトに設定。 兄弟間のリンクは<code>{spacing.2xl}</code> 24 ピクセルで区切られます。</li>
 </ul>
 <p><strong><code>footer</code></strong> — 下部の 4 列ナビゲーション</p>
@@ -513,7 +514,7 @@ footer a:hover{color:var(--text)}
 <li>背景<code>{colors.canvas}</code>、ワードマークの色<code>{colors.hairline}</code>(薄いステンシルの色合い)、<code>{typography.display-xxl}</code>で設定され、ビューポートの幅に合わせて柔軟にスケールされます。端から端まで、直角なコーナー。最終ページの承認として機能します。</li>
 </ul>
 <h4 class="md-h4">例 (説明)</h4>
-<p>> 自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<blockquote class="md-quote">自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — デフォルトの価格帯カード。ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
 <ul>
 <li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>borderColor</code>、<code>rounded</code>、<code>padding</code></li>
@@ -561,8 +562,8 @@ footer a:hover{color:var(--text)}
 <li><code>{typography.mono-caps-button}</code> / <code>{typography.mono-caps-eyebrow}</code> ですべてのセクションの眉とボタンのラベルを設定します — 大文字のモノラル、ポジティブ トラッキング。</li>
 <li>ブランド グラデーション (<code>{colors.accent-orange}</code> → <code>{colors.accent-magenta}</code> → <code>{colors.accent-periwinkle}</code>) をヒーロー スケールでのみペアリングします。グラデーションはブランドのクロムです。アイコン サイズまで縮小することはありません。</li>
 <li><code>{colors.canvas-dark}</code> → <code>{colors.canvas}</code> → <code>{colors.canvas-dark}</code> のリズムでページ画面を循環させます。暗い部分と明るい部分のコントラストは、どんな影よりも高揚感をもたらします。</li>
-<li><code>{rounded.sm}</code> システム全体の正規のカード/ボタン半径として 4 ピクセルを使用します。単一のフローティング チャット ランチャー オーブ用に  を予約します。</li>
-<li><code>{rounded.full}</code> のすべての長いページの下部にある巨大な<code>together.ai</code> ワードマーク バナーを、, <code>{typography.display-xxl}</code><code>{colors.hairline}</code> に向かって色を付けてレンダリングします。これにより、重いフッター タイトルとしてではなく、ステンシルとして読み取れるようになります。</li>
+<li><code>{rounded.sm}</code> システム全体の正規のカード/ボタン半径として 4 ピクセルを使用します。単一のフローティング チャット ランチャー オーブ用に <code>{rounded.full}</code>  を予約します。</li>
+<li>Render the giant <code>together.ai</code> wordmark banner at the bottom of every long page in <code>{typography.display-xxl}</code>, tinted toward <code>{colors.hairline}</code> so it reads as a stencil — not as a heavy footer title.</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>

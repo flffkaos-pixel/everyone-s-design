@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -297,7 +298,7 @@ footer a:hover{color:var(--text)}
 <li>主人公の署名乗車リクエスト フォーム カード: ピックアップ PIN 入力 + 目的地入力 + 日付/時刻チップ + 黒の「料金を表示」錠剤。すべて <code>{rounded.xl}</code> 影付きカードの中に積み重ねられています。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>インク ブラック</strong> (<code>{colors.primary}</code> — <code>#000000</code>): ブランドの唯一の変換カラー。すべての主要な CTA ピル、フッターの塗りつぶし、すべてのダーク プロモーション バンド、すべてのナビゲーション ログイン ボタン。このシステムには二次アクセントはありません。</li>
 <li><strong>表面押下</strong> (<code>{colors.surface-pressed}</code> — <code>#e2e2e2</code>): 白い錠剤の押された状態の塗りつぶし — アクティブ/押された状態でのみ使用される柔らかいグレー。</li>
@@ -341,7 +342,7 @@ footer a:hover{color:var(--text)}
 <li><strong>Text sans</strong> — <em>Inter</em> ウェイト 400 / 500 は、幾何学的な幅と X 高さに一致します。 <em>Plus Jakarta Sans</em> は、ブランドがよりニュートラルな雰囲気を求めている場合に、よりソフトな選択肢となります。</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">間隔システム_</h4>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>基本単位</strong>: 4 ピクセル。キャプチャされた値のほとんどは 4 の倍数で、ボタンのパディング内にいくつかの 6 ピクセルの約数 (10、14) が含まれています。</li>
 <li><strong>トークン</strong>: <code>{spacing.xxs}</code> 4 px · <code>{spacing.xs}</code> 6 px · <code>{spacing.sm}</code> 8 px · <code>{spacing.md}</code> 12 px · <code>{spacing.lg}</code> 16 px · <code>{spacing.xl}</code> 20 px · <code>{spacing.2xl}</code> 24 ピクセル · <code>{spacing.3xl}</code> 32 ピクセル.</li>
@@ -365,7 +366,7 @@ footer a:hover{color:var(--text)}
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 600px</td><td>Nav collapses to hamburger; promo cards stack; ride-request form becomes full-width.</td></tr><tr><td>モバイル-大</td><td>600–767ピクセル</td><td>モバイルと同じ。チップ行により水平スクロールが可能になります。</td></tr><tr><td>タブレット</td><td>768–1119ピクセル</td><td>上部の幅に 2 アップのプロモーション グリッド。ナビゲーションは 1120 ピクセル以上になるまで水平を保ちます。</td></tr><tr><td>デスクトップ</td><td>1120–1135ピクセル</td><td>完全なナビゲーション行が表示されます。プロモカード2アップ。</td></tr><tr><td>デスクトップ-大</td><td>≥ 1136 ピクセル</td><td>コンテナのキャップは約 1200 ピクセルです。コンテンツは中心にありながら、バンドは端から端まで留まります。</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <p>錠剤 <code>button-primary</code> は、高さ約 44 ピクセル (垂直方向のパディング 10 ピクセル + ラベルの行の高さ 24 ピクセル) でレンダリングされます。大きい<code>button-large-rounded</code>は約56ピクセルです。どちらもすべてのブレークポイントで WCAG AAA を満たしています。カテゴリ チップは、タッチ ビューポートの追加パディングによって高さ 44 ピクセル以上に膨張します。</p>
-<p>_#### 戦略の崩壊</p>
+<h4 class="md-h4">戦略の崩壊</h4>
 <ul>
 <li><strong>ナビゲーション</strong>: 完全なリンク行 + ヘルプ / ログイン / デスクトップでの錠剤のサインアップ。モバイルではロゴとハンバーガーに折りたたまれます。メニューは、同じリンク リストが積み重ねられた状態で全画面にオーバーレイされます。</li>
 <li><strong>配車リクエスト フォーム カード</strong>: デスクトップでは、フォームは影付きの最大 490 ピクセルの <code>{rounded.xl}</code> カード内に配置されます。モバイルでは、全幅で端から端まで。</li>
@@ -468,11 +469,11 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
 <p><strong><code>nav-bar</code></strong> — スティッキートップナビゲーション</p>
-<ul>
-ライト ページでは <li>背景 <code>{colors.canvas}</code>、まれにダーク ページ (Uber Eats ヒーローなど) では <code>{colors.ink}</code> に切り替わります。パディング <code>{spacing.lg} {spacing.3xl}</code>.</li>
+<ul><li>
+ライト ページでは 背景 <code>{colors.canvas}</code>、まれにダーク ページ (Uber Eats ヒーローなど) では <code>{colors.ink}</code> に切り替わります。パディング <code>{spacing.lg} {spacing.3xl}</code>.</li>
 </ul>
-<p><strong><code>nav-link</code></strong> — <code>nav-bar</code>.</p> 内のリンク行
-<ul>
+<p><strong><code>nav-link</code></strong> — <code>nav-bar</code> 内のリンク行.
+</p><ul>
 <li>テキスト<code>{colors.ink}</code>、<code>{typography.body-md-strong}</code> 500ウェイトで設定。</li>
 </ul>
 <p><strong><code>footer</code></strong> — 真っ黒のフッター バンド。</p>
@@ -522,7 +523,7 @@ footer a:hover{color:var(--text)}
 <li>テキスト<code>{colors.mute}</code>、本文は<code>{typography.body-md}</code>.</li>
 </ul>
 <h4 class="md-h4">例 (説明)</h4>
-<p>> 自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<blockquote class="md-quote">自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — デフォルトの価格帯カード。ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
 <ul>
 <li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>borderColor</code>、<code>rounded</code>、<code>padding</code></li>
@@ -576,7 +577,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">しないでください</h4>
 <ul>
 <li>_ブランドの 2 番目のアクセント カラー (オレンジ、青、緑) を導入しないでください。ブランドの UI 全体は白黒とグレースケールです。新しいアクセントによりシステムがフラット化されます。</li>
-<li>より大きな配車リクエスト フロー内を除き、プライマリ CTA を <code>{rounded.xl}</code> 四角形としてレンダリングしないでください (_<code>button-large-rounded</code> は文書化された例外です)。</li>
+<li>より大きな配車リクエスト フロー内を除き、プライマリ CTA を <code>{rounded.xl}</code> 四角形としてレンダリングしないでください (<code>button-large-rounded</code> は文書化された例外です)。</li>
 <li>_すべて大文字の表示見出しを使用しないでください。文のケースは音声です。大文字は、まれな眉毛タグに限定されます。</li>
 <li>すべてのカードにソフト ドロップ シャドウを適用しないでください。このブランドはデフォルトとしてレベル 0 フラットを使用します。シャドウは、フローティング ピルと配車リクエスト フォーム用に予約されています。</li>
 <li>ブランドをイラスト システムだけに還元しないでください。錠剤の幾何学模様 + 黒/白のデュエットは、イラストがなくてもブランドを伝えます。</li>

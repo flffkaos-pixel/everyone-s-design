@@ -331,8 +331,8 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p><strong>BMW Type Next Latin</strong> は、BMW がライセンスを取得したディスプレイ + 本文の書体です。このシステムでは、レギュラーとライトの 2 つのカットが使用されます。 フォールバック スタックは<code>-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code>.</p> を歩きます
-<p>この分割は意図的なウェイトペアです:</p>
+<p><strong>BMW Type Next Latin</strong> は、BMW がライセンスを取得したディスプレイ + 本文の書体です。このシステムでは、レギュラーとライトの 2 つのカットが使用されます。 フォールバック スタックは<code>-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code> を歩きます.
+</p><p>この分割は意図的なウェイトペアです:</p>
 <ul>
 <li>見出し、ナビゲーション ラベル、ボタン テキスト、カテゴリ ラベルの表示 (700) — 「スタンプされた」音声</li>
 <li>本文段落、説明コピー、および二次メタデータ用のライト (300) — 「設計された」音声</li>
@@ -367,7 +367,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">標高と深さ</h3>
 <table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット</td><td>影も境界線もありません</td><td>本文セクション、トップナビゲーション、フッター、フォトバンド</td></tr><tr><td>柔らかいヘアライン</td><td>1px <code>{colors.hairline}</code> 境界線</td><td>セクション区切り、カードのアウトライン、テーブルの行</td></tr><tr><td>カード表面</td><td><code>{colors.surface-card}</code> キャンバス上の背景 — 影なし</td><td>特集写真カード、雑誌カード、チャットボット ランチャー</td></tr><tr><td>写真の奥行き</td><td>端から端までクロップしたフルブリード写真</td><td>ヒーロー バンド、モータースポーツ特集 — クロムではなく、主題による深み</td></tr></tbody></table>
 <p>このシステムでは、ドロップ シャドウやレイヤー化されたクロムは使用されていません。奥行きは完全に写真 (被写体 + レンズ + 照明) と、黒いキャンバスとわずかに高くなった場所との間のコントラストから生まれます <code>{colors.surface-card}</code>.</p>
-<h4 class="md-h4">装飾の深さ_</h4>
+<h4 class="md-h4">装飾の深さ</h4>
 <ul>
 <li><strong>M ストライプ ディバイダ</strong> (<code>{component.m-stripe-divider}</code>): M トリコロールを含む高さ 4 ピクセルの水平ディバイダ (<code>{colors.m-blue-light}</code> → <code>{colors.m-blue-dark}</code> → <code>{colors.m-red}</code>)。モータースポーツのクローム、モデル詳細のヘッダー、ブランド アイデンティティの瞬間に使用されます。ストライプはシステムの唯一の真の「装飾」要素であり、重要性を示すために控えめに使用されます。</li>
 <li><strong>カーボンファイバー表面</strong>: 技術仕様ページでは、微妙なテクスチャ オーバーレイを備えた <code>{colors.carbon-gray}</code> (#2b2b2b) セルが使用されています。これは単一ページの処理であり、システム全体のパターンではありません。</li>
@@ -430,7 +430,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 768px</td><td>Hamburger nav; hero h1 scales 80→48px; demo grid 1-up; photo cards stack full-width; footer 4 cols → 1</td></tr><tr><td>タブレット</td><td>768–1024ピクセル</td><td>上部のナビゲーションは水平を保ちますが、締め付けられます。 2アップのカードグリッド。スペック表 2-up</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>完全なトップナビゲーション。 3 アップのカード グリッド。スペック表 4-up</td></tr><tr><td>ワイド</td><td>> 1440ピクセル</td><td>デスクトップと同じですが、より広いスペースを備えています。最大コンテンツ 1440px</td></tr></tbody></table>
-<h4 class="md-h4">タッチターゲット_</h4>
+<h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li><code>{component.button-primary}</code> は最小 48 × 48 ピクセルでレンダリングされます — WCAG AAA に適合します。</li>
 <li><code>{component.button-icon}</code> と <code>{component.carousel-arrow}</code> は正確に 48 × 48 であり、最小の 44 × 44 を余裕で上回っています。</li>
@@ -454,8 +454,8 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キー (<code>{component.hero-photo-band}</code>、<code>{component.spec-cell}</code>) を参照します。</p>
 <p>2.新しいコンポーネントのデフォルトは <code>{rounded.none}</code> (0px) です。円形のアイコン ボタンの場合のみ <code>{rounded.full}</code> を使用してください。</p>
-<p>3.バリアント (<code>-active</code>、<code>-disabled</code>) は、<code>components:</code>.</p> の個別のエントリとして存在します。
-<p>4.どこでも <code>{token.refs}</code> を使用します。16 進数をインライン化しないでください。</p>
+<p>3.バリアント (<code>-active</code>、<code>-disabled</code>) は、<code>components:</code> の個別のエントリとして存在します。
+</p><p>4.どこでも <code>{token.refs}</code> を使用します。16 進数をインライン化しないでください。</p>
 <p>5.ホバー状態を文書化しないでください。デフォルトおよびアクティブ/押下時のみ。</p>
 <p>6.表示見出しは大文字 700 のままです。本文は文例 300 のままです。コントラストをぼかさないでください。</p>
 <p>7。 M トリコロールはブランド アイデンティティのみを表すものであり、「主要なアクション」のシステム トークンに拡張しないでください。</p>

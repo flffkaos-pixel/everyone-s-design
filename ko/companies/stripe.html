@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -286,7 +287,7 @@ footer a:hover{color:var(--text)}
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
 <p>Stripi의 디자인 언어는 그라디언트 메쉬로 열립니다. 파스텔 크림, 샤베트 오렌지, 라벤더, 일렉트릭 인디고, 루비 핑크의 넓은 수평 밴드가 거의 모든 마케팅 페이지의 상단 3분의 1을 차지하며 브랜드의 분위기를 즉시 알아볼 수 있습니다. 유형 및 제품 UI 모형은 <code>{colors.canvas}</code>(흰색) 위에 떠 있으며 그라데이션은 장식 및 시각적 앵커 역할을 합니다. 페이지의 아래쪽 부분은 <code>{colors.canvas-soft}</code>(거의 착색되지 않은 시원한 황백색)에 대한 기능 설명과 짙은 남색의 가짜 IDE/콘솔 패널로 합성된 대시보드 제품 모형과 함께 흰색으로 돌아옵니다.</p>
 <p>색상 시스템에는 두 가지 주요 역할이 있습니다. <strong>인디고</strong>(<code>{colors.primary}</code> — <code>#533afd</code>)는 브랜드의 시그니처 CTA 색상으로, 밴드당 알약이 한 개만 채워져 드물게 사용됩니다. <strong>딥 네이비</strong>(<code>{colors.ink}</code> — <code>#0d253d</code>)는 범용 본문 텍스트 색상이자 대시보드 모형의 채우기, 주요 가격 책정 계층 및 대시보드 트랙의 다크 앱 표면입니다. 루비(<code>{colors.ruby}</code>) 및 마젠타색(<code>{colors.magenta}</code>)은 그라디언트 메쉬 내부에 표시되고 제품 UI 모형에서는 강조점으로 표시됩니다. 버튼 색상으로 사용되지 않습니다.</p>
-<p>타이포그래피는 브랜드의 편집 밀도 디스플레이 시그니처인 음수 문자 간격을 사용하여 무게 300의 <strong>Sohne</strong>을 중심으로 제작되었습니다. 디스플레이 크기(32~56px)는 -1.4px~-0.64px 추적을 사용합니다. 신체 크기는 0을 사용합니다. 표 형식 캡션 크기(돈과 숫자가 중요한 경우)는 OpenType <code>tnum</code> 기능과 -0.36~-0.42px 추적을 강화합니다. _<code>ss01</code> 스타일 세트는 모든 역할에서 활성화됩니다.</p>
+<p>타이포그래피는 브랜드의 편집 밀도 디스플레이 시그니처인 음수 문자 간격을 사용하여 무게 300의 <strong>Sohne</strong>을 중심으로 제작되었습니다. 디스플레이 크기(32~56px)는 -1.4px~-0.64px 추적을 사용합니다. 신체 크기는 0을 사용합니다. 표 형식 캡션 크기(돈과 숫자가 중요한 경우)는 OpenType <code>tnum</code> 기능과 -0.36~-0.42px 추적을 강화합니다. <code>ss01</code> 스타일 세트는 모든 역할에서 활성화됩니다.</p>
 <p><strong>주요 특성:</strong></p>
 <ul>
 <li>모든 마케팅 영웅의 그라데이션 메쉬 배경 - 페이지 상단 3분의 1을 가로로 가로로 씻어낸 크림/오렌지/라벤더/인디고/루비.</li>
@@ -298,7 +299,7 @@ footer a:hover{color:var(--text)}
 <li>크림색 밴드 기능 카드(<code>{colors.canvas-cream}</code>)는 브랜드의 색채 논리를 깨지 않으면서 파란색/흰색 섹션 사이에 따뜻한 간격을 도입합니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> <strong>소스 페이지:</strong> 홈(<code>/</code>), <code>/payments</code>, <code>/pricing</code>, <code>dashboard.stripe.com/register/payments</code>.</p>
+<blockquote class="md-quote"><strong>소스 페이지:</strong> 홈(<code>/</code>), <code>/payments</code>, <code>/pricing</code>, <code>dashboard.stripe.com/register/payments</code>.</blockquote>
 <h4 class="md-h4">브랜드 및 강조</h4>
 <ul>
 <li><strong>인디고</strong> (<code>{colors.primary}</code> — <code>#533afd</code>): 브랜드의 시그니처 CTA 색상입니다. 채워진 알약 버튼, 링크 강조, 그라데이션 앵커.</li>
@@ -334,7 +335,7 @@ footer a:hover{color:var(--text)}
 <p>디스플레이 및 UI 계층은 무게가 300(얇음) 및 400(일반)인 <strong>Sohne</strong>(독점, Klim Type Foundry에서 라이선스 획득)입니다. 가변 글꼴(<code>sohne-var</code>)은 전 세계적으로 활성화된 <code>font-feature-settings: &quot;ss01&quot;</code>과 함께 로드됩니다. 스타일 세트는 단층의 <code>a</code> 및 브랜드 인쇄 시그니처의 일부인 기타 문자 변형을 대체합니다.</p>
 <p>Sohne을 사용할 수 없는 경우 얇은 무게로 <strong>SF Pro Display</strong>로 대체한 다음 system-ui로 대체합니다. 브랜드 충실도를 최대화하기 위해 디스플레이 크기에 <code>font-feature-settings: &quot;ss01&quot;</code> 및 <code>letter-spacing: -1.4px</code>이 포함된 가중치 300의 <strong>Inter</strong>(오픈 소스)가 리듬과 거의 유사합니다.</p>
 <h4 class="md-h4">계층</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xxl}</code></td><td>56px</td><td>300</td><td>1.03</td><td>-1.4px</td><td>영웅 헤드라인</td></tr><tr><td>_<code>{typography.display-xl}</code></td><td>48px</td><td>300</td><td>1.15</td><td>-0.96px</td><td>섹션 오프너</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>32px</td><td>300</td><td>1.1</td><td>-0.64px</td><td>카드 제목/하위 섹션</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>26px</td><td>300</td><td>1.12</td><td>-0.26px</td><td>콤팩트 카드 제목</td></tr><tr><td>_<code>{typography.heading-lg}</code></td><td>22px</td><td>300</td><td>1.1</td><td>-0.22px</td><td>가격 책정 계층 이름</td></tr><tr><td>_<code>{typography.heading-md}</code></td><td>20픽셀</td><td>300</td><td>1.4</td><td>-0.2px</td><td>섹션 부제목</td></tr><tr><td>_<code>{typography.heading-sm}</code></td><td>18px</td><td>300</td><td>1.4</td><td>0</td><td>미니 섹션 라벨</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>16px</td><td>300</td><td>1.4</td><td>0</td><td>마케팅 담당자</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>15px</td><td>300</td><td>1.4</td><td>0</td><td>기본 UI 본문</td></tr><tr><td>_<code>{typography.body-tabular}</code></td><td>14px</td><td>300</td><td>1.4</td><td>-0.42px</td><td>돈/숫자 테이블(<code>tnum</code> 사용)</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>16px</td><td>400</td><td>1.0</td><td>0</td><td>알약 버튼 라벨</td></tr><tr><td>_<code>{typography.button-sm}</code></td><td>14px</td><td>400</td><td>1.0</td><td>0</td><td>소형 알약 라벨</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>400</td><td>1.4</td><td>-0.39px</td><td>도우미, 테이블 라벨</td></tr><tr><td>_<code>{typography.micro}</code></td><td>11px</td><td>300</td><td>1.4</td><td>0</td><td>작은 글씨</td></tr><tr><td>_<code>{typography.micro-cap}</code></td><td>10픽셀</td><td>400</td><td>1.15</td><td>0.1픽셀</td><td>올캡 눈썹</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>56px</td><td>300</td><td>1.03</td><td>-1.4px</td><td>영웅 헤드라인</td></tr><tr><td><code>{typography.display-xl}</code></td><td>48px</td><td>300</td><td>1.15</td><td>-0.96px</td><td>섹션 오프너</td></tr><tr><td><code>{typography.display-lg}</code></td><td>32px</td><td>300</td><td>1.1</td><td>-0.64px</td><td>카드 제목/하위 섹션</td></tr><tr><td><code>{typography.display-md}</code></td><td>26px</td><td>300</td><td>1.12</td><td>-0.26px</td><td>콤팩트 카드 제목</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>22px</td><td>300</td><td>1.1</td><td>-0.22px</td><td>가격 책정 계층 이름</td></tr><tr><td><code>{typography.heading-md}</code></td><td>20픽셀</td><td>300</td><td>1.4</td><td>-0.2px</td><td>섹션 부제목</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>18px</td><td>300</td><td>1.4</td><td>0</td><td>미니 섹션 라벨</td></tr><tr><td><code>{typography.body-lg}</code></td><td>16px</td><td>300</td><td>1.4</td><td>0</td><td>마케팅 담당자</td></tr><tr><td><code>{typography.body-md}</code></td><td>15px</td><td>300</td><td>1.4</td><td>0</td><td>기본 UI 본문</td></tr><tr><td><code>{typography.body-tabular}</code></td><td>14px</td><td>300</td><td>1.4</td><td>-0.42px</td><td>돈/숫자 테이블(<code>tnum</code> 사용)</td></tr><tr><td><code>{typography.button-md}</code></td><td>16px</td><td>400</td><td>1.0</td><td>0</td><td>알약 버튼 라벨</td></tr><tr><td><code>{typography.button-sm}</code></td><td>14px</td><td>400</td><td>1.0</td><td>0</td><td>소형 알약 라벨</td></tr><tr><td><code>{typography.caption}</code></td><td>13px</td><td>400</td><td>1.4</td><td>-0.39px</td><td>도우미, 테이블 라벨</td></tr><tr><td><code>{typography.micro}</code></td><td>11px</td><td>300</td><td>1.4</td><td>0</td><td>작은 글씨</td></tr><tr><td><code>{typography.micro-cap}</code></td><td>10픽셀</td><td>400</td><td>1.15</td><td>0.1픽셀</td><td>올캡 눈썹</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li><strong>얇은 무게가 브랜드입니다.</strong> 디스플레이 계층은 항상 가중치 300으로 렌더링됩니다. 400 이상으로 높이면 브랜드의 편집 분위기가 사라집니다.</li>
@@ -361,12 +362,12 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>그라디언트 메쉬는 페이지의 상단 1/3을 차지합니다. 아래 흰색 캔버스는 넉넉하게 채워져 있습니다. 섹션 간격은 96픽셀에 가까운 경향이 있으며 사용자가 비교하고 행동하는 대시보드/가격 페이지의 콘텐츠는 32픽셀로 좁아집니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0</td><td>플랫</td><td>기본 표면</td></tr><tr><td>1</td><td>_<code>box-shadow: rgba(0,55,112,0.08) 0 1px 3px</code></td><td>흰색 카드 리프트</td></tr><tr><td>2</td><td>_<code>box-shadow: rgba(0,55,112,0.08) 0 8px 24px, rgba(0,55,112,0.04) 0 2px 6px</code></td><td>플로팅 패널, 대시보드 모형 크롬</td></tr><tr><td>3</td><td>그라디언트 메쉬 배경</td><td>브랜드의 기본 깊이 매체 - 문자 그대로의 그림자가 아닌 분위기 있는 색상</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0</td><td>플랫</td><td>기본 표면</td></tr><tr><td>1</td><td><code>box-shadow: rgba(0,55,112,0.08) 0 1px 3px</code></td><td>흰색 카드 리프트</td></tr><tr><td>2</td><td><code>box-shadow: rgba(0,55,112,0.08) 0 8px 24px, rgba(0,55,112,0.04) 0 2px 6px</code></td><td>플로팅 패널, 대시보드 모형 크롬</td></tr><tr><td>3</td><td>그라디언트 메쉬 배경</td><td>브랜드의 기본 깊이 매체 - 문자 그대로의 그림자가 아닌 분위기 있는 색상</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <p>그라디언트 메쉬는 깊이 시스템입니다. CSS 그래디언트 대신 계층화된 SVG 또는 큰 배경 이미지로 구현됩니다(실제 메시에는 CSS로 렌더링할 수 없는 유기적 얼룩 모양이 있습니다). 메쉬는 브랜드의 시그니처 리프트를 제공합니다. 문자 그대로의 그림자는 제품 UI 모형용으로 예약되어 있으며 미묘하게 유지됩니다.</p>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_, <code>{rounded.xs}</code><code>{rounded.sm}</code></td><td>4픽셀</td><td>헤어라인 태그, 테이블 크롬</td></tr><tr><td>_<code>{rounded.md}</code></td><td>6픽셀</td><td>양식 입력</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>8픽셀</td><td>콤팩트 카드, 알림</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>12px</td><td>가격 카드, 기능 카드</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>16px</td><td>대시보드 제품 모형 크롬</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>9999px</td><td>모든 버튼, 알약 태그</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4픽셀</td><td>헤어라인 태그, 테이블 크롬</td></tr><tr><td><code>{rounded.sm}</code></td><td>6픽셀</td><td>양식 입력</td></tr><tr><td><code>{rounded.md}</code></td><td>8픽셀</td><td>콤팩트 카드, 알림</td></tr><tr><td><code>{rounded.lg}</code></td><td>12px</td><td>가격 카드, 기능 카드</td></tr><tr><td><code>{rounded.xl}</code></td><td>16px</td><td>대시보드 제품 모형 크롬</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999px</td><td>모든 버튼, 알약 태그</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
 <p>브랜드에서는 사진보다 <strong>제품 UI 모형</strong>을 더 많이 사용합니다. 대시보드 합성은 미묘한 <code>box-shadow</code>을 포함하는  12px 컨테이너 내부의 가짜 IDE/터미널/대시보드 크롬으로 렌더링됩니다. 실제 사진은 고객 로고 스트립과 희귀한 사례 연구 카드에 나타납니다. 그림자가 없는 인세트 4:3으로 처리됩니다.</p>
 <h3 class="md-h3">구성요소</h3>
@@ -454,7 +455,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>와이드</td><td>≥ 1440px</td><td>전체 그래디언트 메쉬 가장자리에서 가장자리까지; 전체 규모의 대시보드 복합</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>기본 콘텐츠 최대 너비; 가격 4-up</td></tr><tr><td>태블릿</td><td>768~1023px</td><td>2인용 가격; 대시보드 복합이 2개의 패널로 단순화됨</td></tr><tr><td>모바일</td><td>_&lt; 768px</td><td>Pricing 1-up; hamburger nav; display drops 56 → 36px</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>와이드</td><td>≥ 1440px</td><td>전체 그래디언트 메쉬 가장자리에서 가장자리까지; 전체 규모의 대시보드 복합</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>기본 콘텐츠 최대 너비; 가격 4-up</td></tr><tr><td>태블릿</td><td>768~1023px</td><td>2인용 가격; 대시보드 복합이 2개의 패널로 단순화됨</td></tr><tr><td>모바일</td><td>&lt; 768px</td><td>Pricing 1-up; hamburger nav; display drops 56 → 36px</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>알약 버튼은 패딩 크기 조정을 통해 모바일에서 ≥ 40×40px에 도달합니다. 작은 화면에서는 WCAG AAA를 유지하기 위해 버튼 크기가 최대 44×44px입니다.</li>
@@ -472,10 +473,10 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요.</p>
 <p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.primary}</code>, <code>{button-primary-pill}-pressed</code>, <code>{rounded.pill}</code>).</p>
-<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
+<p>3. 편집 후 <code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
 <p>4. 새 변형을 별도의 항목으로 추가합니다.</p>
-<p>5. 기본 본문은 <code>{typography.body-md}</code>(15px)입니다. 돈/숫자 셀에는 _<code>{typography.body-tabular}</code>을(를) 사용하세요.</p>
-<p>6. _<code>ss01</code>을 본문에 전체적으로 적용합니다. 숫자 콘텐츠에 요소당 <code>tnum</code>을 적용합니다.</p>
+<p>5. 기본 본문은 <code>{typography.body-md}</code>(15px)입니다. 돈/숫자 셀에는 <code>{typography.body-tabular}</code>을(를) 사용하세요.</p>
+<p>6. <code>ss01</code>을 본문에 전체적으로 적용합니다. 숫자 콘텐츠에 요소당 <code>tnum</code>을 적용합니다.</p>
 <p>7. 그라디언트 메쉬는 마케팅 영웅에게 있어서 타협할 수 없는 요소입니다. 맨 캔버스 영웅은 브랜드를 무너뜨립니다.</p></div>
     
   </div>

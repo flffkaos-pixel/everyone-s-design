@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -294,7 +295,7 @@ footer a:hover{color:var(--text)}
 <li>A single chromatic accent <code>{colors.accent-blue}</code> reserved for hyperlinks, focus, and selection — never decorative.</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
-<p>&gt; Source pages: framer.com (home), /ai/, /startups/, /marketplace/templates/nudge/, /gallery/a16z-speedrun-×-tonik, /pricing.</p>
+<blockquote class="md-quote">Source pages: framer.com (home), /ai/, /startups/, /marketplace/templates/nudge/, /gallery/a16z-speedrun-×-tonik, /pricing.</blockquote>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
 <li><strong>Pure White</strong> ({colors.primary}): The brand primary surface. Every primary CTA pill, every display headline, every body line on canvas.</li>
@@ -536,7 +537,7 @@ footer a:hover{color:var(--text)}
 <li>단일 색채 악센트 <code>{colors.accent-blue}</code> 하이퍼링크, 초점 및 선택용으로 예약되어 있으며 결코 장식적이지 않습니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> 소스 페이지: Framer.com(홈), /ai/, /startups/, /marketplace/templates/nudge/, /gallery/a16z-speedrun-×-tonik, /pricing.</p>
+<blockquote class="md-quote">소스 페이지: Framer.com(홈), /ai/, /startups/, /marketplace/templates/nudge/, /gallery/a16z-speedrun-×-tonik, /pricing.</blockquote>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
 <li><strong>퓨어 화이트</strong>({colors.primary}): 브랜드 기본 표면입니다. 모든 기본 CTA 알약, 모든 디스플레이 헤드라인, 캔버스의 모든 바디 라인.</li>
@@ -572,11 +573,11 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">글꼴군</h4>
 <ul>
 <li><strong>GT Walsheim Framer Medium</strong> / <strong>GT Walsheim Medium</strong> — Framer의 디스플레이 서체입니다. 기하학적이고 약간 인본주의적이며 극단적인 네거티브 트래킹을 통해 큰 크기에 매우 자신감이 있습니다. 대체: <code>GT Walsheim Medium Placeholder</code> 시스템 글꼴.</li>
-<li><strong>상호 변수</strong> — 시스템 본문 서체. 광범위한 OpenType 문자 변형과 함께 사용됩니다: <code>cv01</code>(대체 "1"), <code>cv05</code>(대체 "g"), <code>cv09</code>(대체 "i" / "l"), <code>cv11</code>(대체 "0"), <code>ss03</code> / _<code>ss07</code> 스타일 세트, <code>dlig</code> 임의 합자 및 표 형식의 숫자에 대한 <code>tnum</code>. 그 결과 맞춤형 얼굴을 의뢰하지 않고도 맞춤형 느낌을 주는 신체 음성이 탄생했습니다.</li>
+<li><strong>상호 변수</strong> — 시스템 본문 서체. 광범위한 OpenType 문자 변형과 함께 사용됩니다: <code>cv01</code>(대체 "1"), <code>cv05</code>(대체 "g"), <code>cv09</code>(대체 "i" / "l"), <code>cv11</code>(대체 "0"), <code>ss03</code> / <code>ss07</code> 스타일 세트, <code>dlig</code> 임의 합자 및 표 형식의 숫자에 대한 <code>tnum</code>. 그 결과 맞춤형 얼굴을 의뢰하지 않고도 맞춤형 느낌을 주는 신체 음성이 탄생했습니다.</li>
 <li><strong>Inter</strong> — <code>{typography.headline}</code>(22px/20px 계층)에 선택적으로 사용됩니다. 비변수 컷은 가변 파일이 라운드하는 작은 추적 대상을 포착합니다.</li>
 </ul>
 <h4 class="md-h4">계층</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xxl}</code></td><td>110px</td><td>500</td><td>0.85</td><td>-5.5px</td><td>최대 영웅 헤드라인(홈, AI 페이지)</td></tr><tr><td>_<code>{typography.display-xl}</code></td><td>85px</td><td>500</td><td>0.95</td><td>-4.25px</td><td>섹션 오프너 헤드라인</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>62px</td><td>500</td><td>1.00</td><td>-3.1px</td><td>하위 섹션 오프너</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>32px</td><td>500</td><td>1.13</td><td>-1.0px</td><td>카드 제목, 더 작은 디스플레이</td></tr><tr><td>_<code>{typography.headline}</code></td><td>22px</td><td>700</td><td>1.20</td><td>-0.8px</td><td>가격 등급 헤드라인, FAQ 카테고리 제목</td></tr><tr><td>_<code>{typography.subhead}</code></td><td>24px</td><td>400</td><td>1.30</td><td>-0.01px</td><td>디스플레이 헤드라인 옆의 리드 본문</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>18px</td><td>400</td><td>1.30</td><td>-0.18px</td><td>주요 부제목, 리드 단락</td></tr><tr><td>_<code>{typography.body}</code></td><td>15px</td><td>400</td><td>1.30</td><td>-0.15px</td><td>기본 본문, 카드 설명</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>500</td><td>1.40</td><td>-0.14px</td><td>가격 비교 행, 밀집된 데이터</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>500</td><td>1.20</td><td>-0.13px</td><td>눈썹, 바닥글 열, 메타</td></tr><tr><td>_<code>{typography.micro}</code></td><td>12px</td><td>400</td><td>1.20</td><td>-0.12px</td><td>면책조항, 각주</td></tr><tr><td>_<code>{typography.button}</code></td><td>14px</td><td>500</td><td>1.0</td><td>-0.14px</td><td>알약 버튼</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>110px</td><td>500</td><td>0.85</td><td>-5.5px</td><td>최대 영웅 헤드라인(홈, AI 페이지)</td></tr><tr><td><code>{typography.display-xl}</code></td><td>85px</td><td>500</td><td>0.95</td><td>-4.25px</td><td>섹션 오프너 헤드라인</td></tr><tr><td><code>{typography.display-lg}</code></td><td>62px</td><td>500</td><td>1.00</td><td>-3.1px</td><td>하위 섹션 오프너</td></tr><tr><td><code>{typography.display-md}</code></td><td>32px</td><td>500</td><td>1.13</td><td>-1.0px</td><td>카드 제목, 더 작은 디스플레이</td></tr><tr><td><code>{typography.headline}</code></td><td>22px</td><td>700</td><td>1.20</td><td>-0.8px</td><td>가격 등급 헤드라인, FAQ 카테고리 제목</td></tr><tr><td><code>{typography.subhead}</code></td><td>24px</td><td>400</td><td>1.30</td><td>-0.01px</td><td>디스플레이 헤드라인 옆의 리드 본문</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18px</td><td>400</td><td>1.30</td><td>-0.18px</td><td>주요 부제목, 리드 단락</td></tr><tr><td><code>{typography.body}</code></td><td>15px</td><td>400</td><td>1.30</td><td>-0.15px</td><td>기본 본문, 카드 설명</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>500</td><td>1.40</td><td>-0.14px</td><td>가격 비교 행, 밀집된 데이터</td></tr><tr><td><code>{typography.caption}</code></td><td>13px</td><td>500</td><td>1.20</td><td>-0.13px</td><td>눈썹, 바닥글 열, 메타</td></tr><tr><td><code>{typography.micro}</code></td><td>12px</td><td>400</td><td>1.20</td><td>-0.12px</td><td>면책조항, 각주</td></tr><tr><td><code>{typography.button}</code></td><td>14px</td><td>500</td><td>1.0</td><td>-0.14px</td><td>알약 버튼</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li><strong>문자 간격은 크기에 따라 조정됩니다.</strong> Display-xxl은 -5.5px(크기의 5%)를 가져옵니다. 본문은 약 -1%(15px에서 -0.15px)에 고정됩니다. 결과: 상단에 포스터가 있고 몸에서 편안하게 읽을 수 있습니다.</li>
@@ -604,7 +605,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>어두운 캔버스는 공백입니다. 가벼운 브랜드가 흰색 공기에 기대어 섹션을 분리한 반면, Framer는 중앙에 떠 있는 하나의 대형 문구와 함께 길게 늘어진 검정색에 기대어 있습니다. 모드 변경에 따라 섹션이 구분됩니다. 목탄색 카드 밴드, 그라데이션 스포트라이트가 있는 검정색 밴드, 그리고 다시 목탄색으로 돌아갑니다. 어두운 영화의 컷과 같습니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자 없음, 테두리 없음</td><td>캔버스 장착 디스플레이 유형, FAQ 행, 바닥글에 대한 기본값</td></tr><tr><td>1(숯)</td><td>_<code>{colors.surface-1}</code> 캔버스 위의 리프트</td><td>가격 카드, 모형 타일, 보조 버튼</td></tr><tr><td>2(밝은 가장자리)</td><td><code>rgba(255,255,255,0.10)</code> 0.5px 상단 가장자리 + <code>rgba(0,0,0,0.25)</code> 0px 10px 30px 드롭</td><td>플로팅 제품 카드, 모달 카드</td></tr><tr><td>3개(선택됨)</td><td><code>rgba(0,153,255,0.15)</code> 0px 0px 0px 1px 링</td><td>집중된 입력, 선택된 옵션</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자 없음, 테두리 없음</td><td>캔버스 장착 디스플레이 유형, FAQ 행, 바닥글에 대한 기본값</td></tr><tr><td>1(숯)</td><td><code>{colors.surface-1}</code> 캔버스 위의 리프트</td><td>가격 카드, 모형 타일, 보조 버튼</td></tr><tr><td>2(밝은 가장자리)</td><td><code>rgba(255,255,255,0.10)</code> 0.5px 상단 가장자리 + <code>rgba(0,0,0,0.25)</code> 0px 10px 30px 드롭</td><td>플로팅 제품 카드, 모달 카드</td></tr><tr><td>3개(선택됨)</td><td><code>rgba(0,153,255,0.15)</code> 0px 0px 0px 1px 링</td><td>집중된 입력, 선택된 옵션</td></tr></tbody></table>
 <p>네 가지 그림자 서명은 홈페이지 전반에 걸쳐 반복됩니다. 1픽셀의 미묘한 드롭, 반투명 파란색 링, 검은색에 가까운 두꺼운 2픽셀 윤곽선(하위 탐색의 활성 요소 마커로 사용됨), 플로팅 카드에 사용되는 계층화된 밝은 가장자리 + 드롭 섀도우입니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
@@ -615,7 +616,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
 <p>Framer의 추출된 반경 세트는 비정상적으로 세분화되어 있습니다(1px, 4px, 5px, 6px, 8px, 10px, 12px, 15px, 20px, 30px, 40px, 100px). 아래 명명된 척도는 마케팅 표면이 실제로 소비하는 수준을 선택합니다.</p>
-<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>소형 칩/유틸리티 반경</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>인라인 태그, 배지</td></tr><tr><td>_<code>{rounded.md}</code></td><td>10픽셀</td><td>양식 입력, 목록 항목</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>15px</td><td>템플릿 카드 미리보기 이미지</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>20픽셀</td><td>가격 카드, 모형 타일</td></tr><tr><td>_<code>{rounded.xxl}</code></td><td>30px</td><td>그라데이션 스포트라이트 카드, 대형 패널</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>100px</td><td>모든 기본 텍스트 CTA</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>원형 아이콘 버튼, 아바타 서클</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4픽셀</td><td>소형 칩/유틸리티 반경</td></tr><tr><td><code>{rounded.sm}</code></td><td>6픽셀</td><td>인라인 태그, 배지</td></tr><tr><td><code>{rounded.md}</code></td><td>10픽셀</td><td>양식 입력, 목록 항목</td></tr><tr><td><code>{rounded.lg}</code></td><td>15px</td><td>템플릿 카드 미리보기 이미지</td></tr><tr><td><code>{rounded.xl}</code></td><td>20픽셀</td><td>가격 카드, 모형 타일</td></tr><tr><td><code>{rounded.xxl}</code></td><td>30px</td><td>그라데이션 스포트라이트 카드, 대형 패널</td></tr><tr><td><code>{rounded.pill}</code></td><td>100px</td><td>모든 기본 텍스트 CTA</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>원형 아이콘 버튼, 아바타 서클</td></tr></tbody></table>
 <h4 class="md-h4">사진 및 일러스트레이션 기하학</h4>
 <ul>
 <li>삽입된 사이트 모형(Framer 구축 사이트의 브라우저 크롬 미리보기)은 <code>{rounded.xl}</code> 20픽셀 타일에 <code>{spacing.md}</code> 15픽셀 내부 패딩을 사용합니다.</li>
@@ -642,8 +643,8 @@ footer a:hover{color:var(--text)}
 <li>배경 <code>{colors.surface-1}</code>, 텍스트 <code>{colors.ink}</code>, 반올림 <code>{rounded.full}</code>, 크기 40px.</li>
 </ul>
 <h4 class="md-h4">가격 탭</h4>
-<p><strong><code>pricing-tab-default</code></strong> + <strong><code>pricing-tab-selected</code></strong> — <code>/pricing</code>.</p>에서 Basic/Pro/Business/Enterprise 간을 전환하는 알약 토글입니다.
-<ul>
+<p><strong><code>pricing-tab-default</code></strong> + <strong><code>pricing-tab-selected</code></strong> — <code>/pricing</code>에서 Basic/Pro/Business/Enterprise 간을 전환하는 알약 토글입니다.
+</p><ul>
 <li>기본값: <code>{colors.canvas}</code> 배경, <code>{colors.ink-muted}</code> 텍스트, 반올림 <code>{rounded.pill}</code>.</li>
 <li>선택됨: <code>{colors.surface-2}</code> 배경, <code>{colors.ink}</code> 텍스트 — 선택됨 = 색상이 아닌 리프트. 표면 깊이는 색채 채우기 없이도 "활성"을 전달합니다.</li>
 </ul>
@@ -738,7 +739,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li><strong>Nav</strong>: 중앙에 링크 그룹이 있고 오른쪽에 고정된 알약 쌍이 있는 가로 탐색이 810px 아래의 햄버거 오버레이로 축소됩니다. _<code>button-primary</code>은 막대에 계속 표시됩니다.</li>
+<li><strong>Nav</strong>: 중앙에 링크 그룹이 있고 오른쪽에 고정된 알약 쌍이 있는 가로 탐색이 810px 아래의 햄버거 오버레이로 축소됩니다. <code>button-primary</code>은 막대에 계속 표시됩니다.</li>
 <li><strong>카드 그리드</strong>: 갤러리와 템플릿 카드 그리드는 데스크톱에서는 2배로 표시되고 모바일에서는 1배로 표시됩니다. 그라데이션 스포트라이트 카드는 모든 뷰포트에서 <code>{rounded.xxl}</code> 모서리를 유지하며 번지지 않습니다.</li>
 <li><strong>가격 비교표</strong>: 가로 스크롤을 피하기 위해 810px 미만의 계층별 아코디언으로 축소됩니다.</li>
 <li><strong>디스플레이 유형</strong>: <code>{typography.display-xxl}</code> 110px는 태블릿에서 <code>{typography.display-lg}</code> 62px로 축소되고 모바일에서는 <code>{typography.display-md}</code> 32px로 축소되어 백분율 음수 문자 간격을 유지합니다.</li>
@@ -752,9 +753,9 @@ footer a:hover{color:var(--text)}
 <p>1. 한 번에 하나의 구성 요소에 집중하고 <code>components:</code> 토큰 이름(예: <code>{components.button-primary}</code>, <code>{components.gradient-spotlight-card}</code>)으로 참조합니다.</p>
 <p>2. 어두운 캔버스에 새 섹션을 도입할 때 영웅/FAQ의 경우 <code>{colors.canvas}</code>, 카드의 경우 <code>{colors.surface-1}</code>, 추천 카드의 경우 <code>{colors.surface-2}</code>과 같이 해당 섹션이 어느 표면에 있는지 먼저 결정하세요. 깊이 선택이 가장 중요한 결정입니다.</p>
 <p>3. 문서화된 모든 OpenType 변형이 포함된 <code>{typography.body}</code>의 기본 본문입니다. 스포트라이트 카드 내에서만 <code>{typography.subhead}</code>에 도달합니다.</p>
-<p>4. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code> 실행 — <code>broken-ref</code>, <code>contrast-ratio</code> 및 <code>orphaned-tokens</code> 경고 플래그는 자동으로 문제를 표시합니다.</p>
+<p>4. 편집 후 <code>npx @google/design.md lint DESIGN.md</code> 실행 — <code>broken-ref</code>, <code>contrast-ratio</code> 및 <code>orphaned-tokens</code> 경고 플래그는 자동으로 문제를 표시합니다.</p>
 <p>5. 새 변형을 별도의 구성 요소 항목(<code>-pressed</code>, <code>-featured</code>, <code>-selected</code>)으로 추가합니다. 산문체로 묻어두지 마세요.</p>
-<p>6. _<code>{colors.accent-blue}</code>을 단발 신호 색상(하이퍼링크, 초점 및 선택)으로 처리합니다. 그게 전부입니다. 두 번째 파란색에 도달했다면 브랜드는 표류하고 있는 것입니다.</p>
+<p>6. <code>{colors.accent-blue}</code>을 단발 신호 색상(하이퍼링크, 초점 및 선택)으로 처리합니다. 그게 전부입니다. 두 번째 파란색에 도달했다면 브랜드는 표류하고 있는 것입니다.</p>
 <p>7. 그라데이션 스포트라이트 카드는 설계상 부족합니다. 긴 페이지당 하나 또는 두 개가 사양입니다. 세 번째는 무드보드입니다.</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
@@ -778,7 +779,7 @@ footer a:hover{color:var(--text)}
 <li>単一の半音アクセント<code>{colors.accent-blue}</code>はハイパーリンク、フォーカス、選択用に予約されており、決して装飾的ではありません。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> ソース ページ: Framer.com (home)、/ai/、/startups/、/marketplace/templates/nudge/、/gallery/a16z-speedrun-×-tonik、/pricing.</p>
+<blockquote class="md-quote">ソース ページ: Framer.com (home)、/ai/、/startups/、/marketplace/templates/nudge/、/gallery/a16z-speedrun-×-tonik、/pricing.</blockquote>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>ピュア ホワイト</strong> ({colors.primary}): ブランドの主要な表面。すべての主要 CTA ピル、すべての表示見出し、キャンバス上のすべての本文。</li>
@@ -817,7 +818,7 @@ footer a:hover{color:var(--text)}
 <li><strong>内部変数</strong> — システム本文の書体。広範な OpenType 文字バリアントで使用されます: <code>cv01</code> (代替 "1")、<code>cv05</code> (代替 "g")、<code>cv09</code> (代替 "i" / "l")、<code>cv11</code> (代替 "0")、<code>ss03</code> / <code>ss07</code>スタイル セット、<code>dlig</code> 任意の合字、および表形式コンテキストの数値用の <code>tnum</code>。その結果、カスタムフェイスを依頼しなくても、オーダーメイドのようなボディボイスが得られます。</li>
 <li><strong>Inter</strong> — <code>{typography.headline}</code> (22px / 20px 層) に選択的に使用されます。 非変数カットは、変数ファイルが丸める小さな追跡ターゲットを捕捉します。</li>
 </ul>
-<h4 class="md-h4">階層_</h4>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>110ピクセル</td><td>500</td><td>0.85</td><td>-5.5ピクセル</td><td>最大のヒーローの見出し (ホーム、AI ページ)</td></tr><tr><td><code>{typography.display-xl}</code></td><td>85ピクセル</td><td>500</td><td>0.95</td><td>-4.25ピクセル</td><td>セクション冒頭の見出し</td></tr><tr><td><code>{typography.display-lg}</code></td><td>62ピクセル</td><td>500</td><td>1.00</td><td>-3.1ピクセル</td><td>サブセクションのオープナー</td></tr><tr><td><code>{typography.display-md}</code></td><td>32ピクセル</td><td>500</td><td>1.13</td><td>-1.0ピクセル</td><td>カード タイトル、小さい表示</td></tr><tr><td><code>{typography.headline}</code></td><td>22ピクセル</td><td>700</td><td>1.20</td><td>-0.8ピクセル</td><td>価格帯の見出し、FAQ カテゴリのタイトル</td></tr><tr><td><code>{typography.subhead}</code></td><td>24ピクセル</td><td>400</td><td>1.30</td><td>-0.01ピクセル</td><td>表示見出しの隣に本文を表示</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>400</td><td>1.30</td><td>-0.18ピクセル</td><td>ヒーローの小見出し、先頭段落</td></tr><tr><td><code>{typography.body}</code></td><td>15ピクセル</td><td>400</td><td>1.30</td><td>-0.15ピクセル</td><td>デフォルトの本文、カードの説明</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>500</td><td>1.40</td><td>-0.14ピクセル</td><td>価格比較行、高密度データ</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>500</td><td>1.20</td><td>-0.13ピクセル</td><td>眉毛、フッター列、メタ</td></tr><tr><td><code>{typography.micro}</code></td><td>12ピクセル</td><td>400</td><td>1.20</td><td>-0.12ピクセル</td><td>免責事項、脚注</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>500</td><td>1.0</td><td>-0.14ピクセル</td><td>ピル ボタン</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
@@ -884,8 +885,8 @@ footer a:hover{color:var(--text)}
 <li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、角丸<code>{rounded.full}</code>、サイズ40px.</li>
 </ul>
 <h4 class="md-h4">価格タブ</h4>
-<p><strong><code>pricing-tab-default</code></strong> + <strong><code>pricing-tab-selected</code></strong> — <code>/pricing</code>.</p> で Basic / Pro / Business / Enterprise を切り替えるピルトグル
-<ul>
+<p><strong><code>pricing-tab-default</code></strong> + <strong><code>pricing-tab-selected</code></strong> — <code>/pricing</code> で Basic / Pro / Business / Enterprise を切り替えるピルトグル.
+</p><ul>
 <li>デフォルト: <code>{colors.canvas}</code> 背景、<code>{colors.ink-muted}</code> テキスト、角丸<code>{rounded.pill}</code>.</li>
 <li>選択済み: <code>{colors.surface-2}</code> 背景、<code>{colors.ink}</code> テキスト — 選択 = カラーではなくリフト。 表面の深さは、彩色塗りつぶしを必要とせずに「アクティブ」であることを伝えます。</li>
 </ul>
@@ -896,8 +897,8 @@ footer a:hover{color:var(--text)}
 <li>_フォーカスされた状態は同じ表面を保持します。フォーカス リングはレベル 3 の青みがかったシャドウ <code>rgba(0,153,255,0.15)</code> 0 0 0 1px.</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p><strong><code>pricing-card</code></strong> — <code>/pricing</code>.</p> の各層
-<ul>
+<p><strong><code>pricing-card</code></strong> — <code>/pricing</code> の各層.
+</p><ul>
 <li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.xl}</code>、パディング24ピクセル。</li>
 </ul>
 <p><strong><code>pricing-card-featured</code></strong> — Pro レベル (視覚的に強調)。</p>
@@ -953,7 +954,7 @@ footer a:hover{color:var(--text)}
 <ul>
 <li><code>{colors.primary}</code> (白) と <code>{colors.canvas}</code> (黒に近い) をシステムの 2 つのアンカー サーフェスとして予約します。ページの各バンドはどちらかを選択します。</li>
 <li>表示サイズの文字間隔を積極的にマイナスに設定します — <code>{typography.display-xxl}</code> -5.5px はブランドの特徴であり、スタイル上の偶然ではありません。</li>
-<li>_<code>{colors.accent-blue}</code> は、ハイパーリンク、フォーカス リング、および選択したインジケーターにのみ使用します。決して背景やボタンの塗りつぶしとして使用しないでください。</li>
+<li><code>{colors.accent-blue}</code> は、ハイパーリンク、フォーカス リング、および選択したインジケーターにのみ使用します。決して背景やボタンの塗りつぶしとして使用しないでください。</li>
 <li>1 つまたは 2 つの<code>gradient-spotlight-card</code> バリアントをカード グリッドにドロップします。それらはブランドの雰囲気を演出するデバイスです。やりすぎないでください。同じビューポート内に 3 つ以上あると、システムではなくムードボードとして読み込まれます。</li>
 <li>すべての CTA を丸薬として作成します (<code>{rounded.pill}</code>)。二次アクションは木炭丸薬として存在し、境界線付きのゴースト ボタンとしては存在しません。</li>
 <li>文字バリアントでボディ タイプのインター変数を維持<code>cv01</code>、<code>cv05</code>、<code>cv09</code>、<code>cv11</code>、<code>ss03</code>、<code>ss07</code> を有効にします。ブランドの声はそれらに依存します。</li>
@@ -963,7 +964,7 @@ footer a:hover{color:var(--text)}
 <ul>
 <li>ライトモードのマーケティング ページを配布しないでください。フレーマーの正体は闇です。</li>
 <li><code>{colors.ink-muted}</code> の外側に中間調の灰色のテキストを導入しないでください。階層はバイナリです: <code>ink</code> または <code>ink-muted</code>.</li>
-<li>_<code>{colors.accent-blue}</code> をブランドの塗りつぶしとして使用しないでください (例: 青い CTA ピル)。青は信号色であり、表面ではありません。</li>
+<li><code>{colors.accent-blue}</code> をブランドの塗りつぶしとして使用しないでください (例: 青い CTA ピル)。青は信号色であり、表面ではありません。</li>
 <li>CTA を四角形にしないでください。錠剤 (<code>{rounded.pill}</code>) または完全な円がブランドの語彙です。</li>
 <li>_「アクセシビリティのため」表示サイズの負の文字間隔を狭くしないでください。圧縮はブランドの声に本質的なものです。必要に応じて SIZE を減らしますが、パーセンテージは維持します。</li>
 <li>セクション全体にグラデーションの背景を適用しないでください。グラデーションはカードであり、セクションのグラウンドではありません。</li>
@@ -991,7 +992,7 @@ footer a:hover{color:var(--text)}
 <li>グラデーション スポットライト カードは、ブレークポイントを越えてグラデーションの方向を維持します。グラデーションの方向はブランド仕様の一部です。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに注目し、<code>components:</code> トークン名 (_<code>{components.button-primary}</code>、<code>{components.gradient-spotlight-card}</code>) で参照します。</p>
+<p>1.一度に 1 つのコンポーネントに注目し、<code>components:</code> トークン名 (<code>{components.button-primary}</code>、<code>{components.gradient-spotlight-card}</code>) で参照します。</p>
 <p>2.ダーク キャンバスに新しいセクションを導入するときは、最初にそれがどのサーフェス リフトに属するかを決定します。ヒーロー/FAQ の場合は <code>{colors.canvas}</code>、カードの場合は <code>{colors.surface-1}</code>、注目のカードの場合は <code>{colors.surface-2}</code> です。深さの選択は最も重要な決定です。</p>
 <p>3.デフォルトの本文は <code>{typography.body}</code> で、文書化されたすべての OpenType バリアントが含まれます。スポットライト カード内でのみ <code>{typography.subhead}</code> に到達します。</p>
 <p>4.編集後に <code>npx @google/design.md lint DESIGN.md</code> を実行します — <code>broken-ref</code>、<code>contrast-ratio</code>、<code>orphaned-tokens</code> の警告は問題に自動的にフラグを立てます。</p>

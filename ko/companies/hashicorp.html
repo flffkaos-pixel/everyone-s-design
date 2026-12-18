@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -298,7 +299,7 @@ footer a:hover{color:var(--text)}
 <li>눈썹 타이포그래피(12~13px, 600 두께, 0.6px 포지티브 트래킹, 대문자)는 모든 섹션을 카테고리 라벨로 표시합니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> 소스 페이지: hashicorp.com/en(홈), /en/infrastructure-cloud, /en/products/terraform, /en/pricing, /en/resources?contentType=PDF.</p>
+<blockquote class="md-quote">소스 페이지: hashicorp.com/en(홈), /en/infrastructure-cloud, /en/products/terraform, /en/pricing, /en/resources?contentType=PDF.</blockquote>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
 <li><strong>검은색</strong> ({colors.primary}): 시스템 기본 표면. 캔버스, 바닥글, 비교표, 히어로 — 모두 검정색입니다.</li>
@@ -350,7 +351,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <p>동일한 제품군에는 디스플레이, 본문, 버튼 및 캡션이 포함되며 별도의 디스플레이 + 본문 페어링이 없습니다. 계층 구조는 가중치(본문 500 / 강조 600 / 디스플레이 700)와 의도적인 줄 높이 대비(디스플레이에서는 단단하고 본문에서는 느슨함)에 의해 전달됩니다.</p>
 <h4 class="md-h4">계층</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xl}</code></td><td>80px</td><td>700</td><td>1.17</td><td>-2.5px</td><td>가장 큰 영웅 헤드라인</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>56px</td><td>700</td><td>1.18</td><td>-1.6px</td><td>섹션 오프너 헤드라인</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>40px</td><td>600</td><td>1.19</td><td>-1.0px</td><td>하위 섹션 헤드라인</td></tr><tr><td>_<code>{typography.headline}</code></td><td>28px</td><td>600</td><td>1.21</td><td>-0.6px</td><td>가격 등급 제목, CTA 배너 제목</td></tr><tr><td>_<code>{typography.card-title}</code></td><td>22px</td><td>600</td><td>1.18</td><td>-0.4px</td><td>기능 카드 제목</td></tr><tr><td>_<code>{typography.subhead}</code></td><td>20픽셀</td><td>600</td><td>1.35</td><td>-0.2px</td><td>긴 형식의 소개 단락</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>18px</td><td>500</td><td>1.69</td><td>0</td><td>영웅 부제목, 본문</td></tr><tr><td>_<code>{typography.body}</code></td><td>16px</td><td>500</td><td>1.50</td><td>0</td><td>기본 본문</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>500</td><td>1.71</td><td>0</td><td>카드 본문, 바닥글 열</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>500</td><td>1.38</td><td>0.2px</td><td>메타, 비교 셀 라벨</td></tr><tr><td>_<code>{typography.button}</code></td><td>14px</td><td>600</td><td>1.29</td><td>0</td><td>알약/사각형 CTA 버튼</td></tr><tr><td>_<code>{typography.eyebrow}</code></td><td>12px</td><td>600</td><td>1.23</td><td>0.6px</td><td>대문자 부분 눈썹</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>80px</td><td>700</td><td>1.17</td><td>-2.5px</td><td>가장 큰 영웅 헤드라인</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56px</td><td>700</td><td>1.18</td><td>-1.6px</td><td>섹션 오프너 헤드라인</td></tr><tr><td><code>{typography.display-md}</code></td><td>40px</td><td>600</td><td>1.19</td><td>-1.0px</td><td>하위 섹션 헤드라인</td></tr><tr><td><code>{typography.headline}</code></td><td>28px</td><td>600</td><td>1.21</td><td>-0.6px</td><td>가격 등급 제목, CTA 배너 제목</td></tr><tr><td><code>{typography.card-title}</code></td><td>22px</td><td>600</td><td>1.18</td><td>-0.4px</td><td>기능 카드 제목</td></tr><tr><td><code>{typography.subhead}</code></td><td>20픽셀</td><td>600</td><td>1.35</td><td>-0.2px</td><td>긴 형식의 소개 단락</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18px</td><td>500</td><td>1.69</td><td>0</td><td>영웅 부제목, 본문</td></tr><tr><td><code>{typography.body}</code></td><td>16px</td><td>500</td><td>1.50</td><td>0</td><td>기본 본문</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>500</td><td>1.71</td><td>0</td><td>카드 본문, 바닥글 열</td></tr><tr><td><code>{typography.caption}</code></td><td>13px</td><td>500</td><td>1.38</td><td>0.2px</td><td>메타, 비교 셀 라벨</td></tr><tr><td><code>{typography.button}</code></td><td>14px</td><td>600</td><td>1.29</td><td>0</td><td>알약/사각형 CTA 버튼</td></tr><tr><td><code>{typography.eyebrow}</code></td><td>12px</td><td>600</td><td>1.23</td><td>0.6px</td><td>대문자 부분 눈썹</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li><strong>디스플레이는 딱 맞고 본체는 편안합니다.</strong> 디스플레이는 줄 높이 1.17~1.21에 위치합니다. 신체 리프트는 1.50–1.71입니다. 크기 + 줄 높이 대비는 계층 구조를 전달합니다.</li>
@@ -379,7 +380,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>어두운 캔버스는 공백입니다. 흰색의 간격이 아닌 표면 리프트(캔버스 → 표면-1)로 섹션이 분리됩니다. 섹션 내에는 넉넉한 <code>{spacing.xl}</code> 32px 간격의 별도 카드가 있습니다. <code>{spacing.lg}</code> 24px는 행을 구분합니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자 없음, 테두리 없음</td><td>캔버스 장착 디스플레이 유형, 영웅, 바닥글</td></tr><tr><td>1(숯 리프트)</td><td><code>{colors.surface-1}</code> 배경 + 1px <code>rgba(178,182,189,0.1)</code> 테두리</td><td>기본 카드, 리소스 타일, 가격 카드</td></tr><tr><td>2(표면-2 리프트)</td><td>_<code>{colors.surface-2}</code> 배경 + 1px <code>{colors.hairline}</code> 테두리</td><td>추천 가격 카드, 마우스 오버 카드, 하위 탐색</td></tr><tr><td>3(제품 반음계)</td><td>제품별 강조 색상 배경 ​​— Terraform 보라색, Vault 노란색, Waypoint 청록색</td><td>제품 쇼케이스 카드</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자 없음, 테두리 없음</td><td>캔버스 장착 디스플레이 유형, 영웅, 바닥글</td></tr><tr><td>1(숯 리프트)</td><td><code>{colors.surface-1}</code> 배경 + 1px <code>rgba(178,182,189,0.1)</code> 테두리</td><td>기본 카드, 리소스 타일, 가격 카드</td></tr><tr><td>2(표면-2 리프트)</td><td><code>{colors.surface-2}</code> 배경 + 1px <code>{colors.hairline}</code> 테두리</td><td>추천 가격 카드, 마우스 오버 카드, 하위 탐색</td></tr><tr><td>3(제품 반음계)</td><td>제품별 강조 색상 배경 ​​— Terraform 보라색, Vault 노란색, Waypoint 청록색</td><td>제품 쇼케이스 카드</td></tr></tbody></table>
 <p>제품 색채 수준은 "모달 리프트"가 아니라 식별 장치입니다. Terraform 카드는 기능 카드와 동일한 z 평면에 위치합니다. 차이점은 깊이가 아니라 의미입니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
@@ -389,7 +390,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>작은 칩/배지</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>인라인 태그</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>모든 CTA 버튼, 양식 입력, 목록 항목</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>기능 카드, 제품 카드, 가격 카드</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>대형 일러스트 타일</td></tr><tr><td>_<code>{rounded.xxl}</code></td><td>24px</td><td>CTA 배너 패널</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>눈썹형 제품 알약(작은 칩)</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>아바타 서클(마케팅에서는 드물다)</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4픽셀</td><td>작은 칩/배지</td></tr><tr><td><code>{rounded.sm}</code></td><td>6픽셀</td><td>인라인 태그</td></tr><tr><td><code>{rounded.md}</code></td><td>8픽셀</td><td>모든 CTA 버튼, 양식 입력, 목록 항목</td></tr><tr><td><code>{rounded.lg}</code></td><td>12px</td><td>기능 카드, 제품 카드, 가격 카드</td></tr><tr><td><code>{rounded.xl}</code></td><td>16px</td><td>대형 일러스트 타일</td></tr><tr><td><code>{rounded.xxl}</code></td><td>24px</td><td>CTA 배너 패널</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999px</td><td>눈썹형 제품 알약(작은 칩)</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>아바타 서클(마케팅에서는 드물다)</td></tr></tbody></table>
 <h4 class="md-h4">사진 및 일러스트레이션 기하학</h4>
 <ul>
 <li>제품 3D 일러스트레이션은 컨테이너 내에서 풀 블리드를 사용하며 둥근 내부 마스크가 없습니다.</li>
@@ -446,8 +447,8 @@ footer a:hover{color:var(--text)}
 <ul>
 <li>배경 <code>{colors.surface-1}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.body}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 24px.</li>
 </ul>
-<p><strong><code>pricing-card</code></strong> — <code>/en/pricing</code>.</p>의 가격 등급
-<ul>
+<p><strong><code>pricing-card</code></strong> — <code>/en/pricing</code>의 가격 등급.
+</p><ul>
 <li>배경 <code>{colors.surface-1}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.body}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 32px.</li>
 </ul>
 <p><strong><code>pricing-card-featured</code></strong> — 권장 계층(표면 리프트를 통해 시각적으로 강조됨).</p>
@@ -513,8 +514,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>데스크탑-XL</td><td>1440px</td><td>기본 데스크탑 레이아웃</td></tr><tr><td>데스크탑</td><td>1280px</td><td>가격 3업 그리드 유지</td></tr><tr><td>태블릿</td><td>1024px</td><td>제품 카드 그리드 3업 → 2업</td></tr><tr><td>모바일LG</td><td>768px</td><td>가격 비교는 계층별 아코디언이 됩니다. nav가 햄버거가 됩니다</td></tr><tr><td>모바일</td><td>480px</td><td>단일 열의 모든 것; display-xl은 80px → ~36px</td></tr></tbody></table> 크기를 조정합니다.
-<h4 class="md-h4">터치 대상</h4>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Desktop-XL</td><td>1440px</td><td>Default desktop layout</td></tr><tr><td>Desktop</td><td>1280px</td><td>Pricing 3-up grid maintained</td></tr><tr><td>Tablet</td><td>1024px</td><td>Product card grid 3-up → 2-up</td></tr><tr><td>Mobile-Lg</td><td>768px</td><td>Pricing comparison becomes per-tier accordion; nav becomes hamburger</td></tr><tr><td>Mobile</td><td>480px</td><td>Single-column everything; display-xl scales 80px → ~36px</td></tr></tbody></table><h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>CTA 버튼(<code>button-primary</code>, <code>button-secondary</code>)은 뷰포트 전체에서 ≥40px 탭 높이를 유지합니다.</li>
 <li>제품 알약의 높이는 데스크톱에서 24픽셀이고 터치 뷰포트에서는 28픽셀까지 늘어납니다.</li>
@@ -536,7 +536,7 @@ footer a:hover{color:var(--text)}
 <p>1. 한 번에 하나의 구성 요소에 집중하고 <code>components:</code> 토큰 이름으로 참조하세요.</p>
 <p>2. 새 섹션을 도입할 때 먼저 일반 기능(표면-1)인지 제품 ID 섹션(제품-* 색상)인지 결정하세요.</p>
 <p>3. 기본 몸체는 500 가중치에서 <code>{typography.body}</code>입니다. CTA 배너 및 기능 카드 내에서만 <code>{typography.subhead}</code>에 도달하세요.</p>
-<p>4. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
+<p>4. 편집 후 <code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
 <p>5. 새 제품 변형을 별도의 구성 요소 항목(<code>product-card-nomad</code>, <code>button-product-consul</code> 등)으로 추가합니다.</p>
 <p>6. 제품별 팔레트를 장식이 아닌 ID 토큰으로 취급하십시오. 제품 맥락 밖에서 제품 색상에 도달하면 브랜드는 표류하고 있는 것입니다.</p>
 <p>7. 눈썹 유형은 모든 섹션 위에 필수입니다. 이를 건너뛰면 섹션이 떠 있는 것으로 읽혀집니다.</p>

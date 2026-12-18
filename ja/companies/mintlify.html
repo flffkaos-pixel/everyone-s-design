@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -300,7 +301,7 @@ footer a:hover{color:var(--text)}
 <li>鮮やかなお客様の声カード (<code>{colors.testimonial-orange}</code>) は、感情的な影響を与えるために意図的に色のリズムを崩しています</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> ソース ページ: mintlify.com/ (ホームページ)、/startups (プログラム ページ)、/pricing (比較)、/docs/components/tabs (ライブ ドキュメント)。 トークンの適用範囲は 4 ページすべてで同一でした。</p>
+<blockquote class="md-quote">ソース ページ: mintlify.com/ (ホームページ)、/startups (プログラム ページ)、/pricing (比較)、/docs/components/tabs (ライブ ドキュメント)。 トークンの適用範囲は 4 ページすべてで同一でした。</blockquote>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>Mintlify Mint</strong> ({colors.brand-green}): 署名アクセント — ヒーローの「はじめる」ピル ボタン、機能リストの緑色のチェックマーク、注目の価格帯の境界線のアクセント、サイドバーのアクティブ インジケーター ドットで使用されます。</li>
@@ -358,7 +359,7 @@ footer a:hover{color:var(--text)}
 <li><strong>文字間隔 +0.5 ピクセルの大文字のマイクロ ラベル</strong>には、サイドバー セクションのヘッダーと「必須」の注釈タグが含まれます</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">間隔システム_</h4>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>基本単位</strong>: 4px (主増分 8px)</li>
 <li><strong>トークン</strong>: <code>{spacing.xxs}</code> (4px) · <code>{spacing.xs}</code> (8px) · <code>{spacing.sm}</code> (12px) · <code>{spacing.md}</code> (16px) · <code>{spacing.lg}</code> (20px) · <code>{spacing.xl}</code> (24 ピクセル) · <code>{spacing.xxl}</code> (32 ピクセル) · <code>{spacing.xxxl}</code> (40 ピクセル) · <code>{spacing.section-sm}</code> (48 ピクセル) · <code>{spacing.section}</code> (64 ピクセル) · <code>{spacing.section-lg}</code> (96 ピクセル) · <code>{spacing.hero}</code> (120px)</li>
@@ -378,7 +379,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">標高と深さ</h3>
 <p>システムは戦略的な大気深度で主に平坦に動作します。</p>
 <table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影はありません。 <code>{colors.hairline}</code> 境界線</td><td>デフォルトのカード、テーブル行、フォーム入力</td></tr><tr><td>1 (微妙)</td><td><code>rgba(0, 0, 0, 0.04) 0px 1px 2px 0px</code></td><td>ホバーで高くしたタイル、微妙なハイライト</td></tr><tr><td>2 (カード)</td><td><code>rgba(0, 0, 0, 0.08) 0px 4px 12px 0px</code></td><td>標準機能カード</td></tr><tr><td>3 (モックアップ)</td><td><code>rgba(0, 0, 0, 0.12) 0px 24px 48px -8px</code></td><td>ヒーロー製品のモックアップ フレーム — ホームページのヒーロー ドキュメント プレビューのディープ ディフューズ ドロップ</td></tr><tr><td>4 (ブランド色)</td><td><code>rgba(0, 212, 164, 0.08) 0px 8px 24px</code></td><td>注目の価格帯のグロー</td></tr></tbody></table>
-<h4 class="md-h4">装飾の深さ_</h4>
+<h4 class="md-h4">装飾の深さ</h4>
 <ul>
 <li>ホームページのヒーローは、奥行き感を出すために雰囲気のある写真の背景 (空のグラデーションに雲のイラスト) を使用しています。影は必要ありません。画像が役に立ちます</li>
 <li>スタートアップのヒーローは、濃い青緑のグラデーションを横切るロケット発射のイラストで同様の処理を使用しています</li>
@@ -396,7 +397,7 @@ footer a:hover{color:var(--text)}
 </li><li>コード エディターのモックアップ ヒーロー画像は、ヘアラインで縁取られたカードの<code>{rounded.lg}</code> (12 ピクセル) コーナーを使用し、深い拡散ドロップ シャドウが付いています</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
-<p>> ホバー禁止ポリシーに従って、ホバー状態は文書化されません。 デフォルトおよび押下/アクティブ状態のみ。</p>
+<blockquote class="md-quote">ホバー禁止ポリシーに従って、ホバー状態は文書化されません。 デフォルトおよび押下/アクティブ状態のみ。</blockquote>
 <h4 class="md-h4">ボタン</h4>
 <p><strong><code>button-primary</code></strong> — 黒丸薬のプライマリ CTA、すべてのサーフェイスにわたる主要なアクション。</p>
 <ul>
@@ -598,7 +599,7 @@ footer a:hover{color:var(--text)}
 <p><strong><code>faq-accordion-item</code></strong> — よくある質問のパネル項目 (価格設定ページに表示されます)。</p>
 <ul>
 <li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline-soft}</code>.</li>
-<li>_<code>{typography.heading-5}</code> の質問、<code>{typography.body-md}</code> の拡張回答 <code>{colors.steel}</code>、<code>{colors.steel}</code> の山形アイコン 16px.</li>
+<li><code>{typography.heading-5}</code> の質問、<code>{typography.body-md}</code> の拡張回答 <code>{colors.steel}</code>、<code>{colors.steel}</code> の山形アイコン 16px.</li>
 </ul>
 <p><strong><code>footer-region</code></strong> — 複数列のサイト フッター。</p>
 <ul>
@@ -614,8 +615,8 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">実行</h4>
 <ul>
 <li><code>{colors.brand-green}</code> (Mintlify mint) はアクセント CTA とアクティブ ステート インジケーターのみに予約してください — ビューポートごとに 1 つのアクセント ボタンでも重みがかかります</li>
-<li>明るい背景の主要な CTA として <code>{colors.primary}</code> (黒) を使用します。ダーク ヒーロー バンド</li> の <code>button-on-dark</code> (白い錠剤) に切り替えます
-<li><code>{rounded.full}</code> をすべてのボタンと錠剤に適用します。錠剤の角を決して柔らかくしないでください</li>
+<li>明るい背景の主要な CTA として <code>{colors.primary}</code>  (黒) を使用します。ダーク ヒーロー バンド の <code>button-on-dark</code> (白い錠剤) に切り替えます
+</li><li><code>{rounded.full}</code> をすべてのボタンと錠剤に適用します。錠剤の角を決して柔らかくしないでください</li>
 <li>Inter (UI 散文) と Geist Mono (コード) をペアにする — 3 番目の書体を導入しない</li>
 <li>大気のグラデーションのヒーロー バンドは控えめに使用してください (ホームページとスタートアップ ページのみ)。より深い表面を平坦かつ緻密に保つ</li>
 <li><code>{rounded.lg}</code> (12 ピクセル) をカードに一貫して適用します。 <code>{rounded.md}</code> (8px) は、検索ピルやコード ブロックなどのコンパクト UI でのみ使用してください</li>
@@ -637,17 +638,17 @@ footer a:hover{color:var(--text)}
 <ul>
 <li>ピル ボタンは有効高さ 36 ～ 40 ピクセルで表示されます — モバイルではパディング オーバーライドにより 44 ピクセルに増加します</li>
 <li>円形アイコン ボタン: デスクトップ 32×32 ピクセル → モバイル 44×44 ピクセル</li>
-<li>フォーム入力は 40 ピクセルの高さでレンダリングされます。 mobile</li> が 44 ピクセルに増加
-<li>サイドバーのナビゲーション項目は最大 32 ピクセルの高さでレンダリングされます — モバイル ドロワーは 44 ピクセルまで増加します</li>
+<li>フォーム入力は 40 ピクセルの高さでレンダリングされます。 mobile が 44 ピクセルに増加
+</li><li>サイドバーのナビゲーション項目は最大 32 ピクセルの高さでレンダリングされます — モバイル ドロワーは 44 ピクセルまで増加します</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li><strong>プロモーション バナー</strong> は全幅のままです。 &lt; 480px</li> で切り捨てられます
-<li><strong>1024 ピクセル未満のトップ ナビゲーション</strong> はハンバーガーに折りたたまれます。水平リンクがドロワー</li> に移動します
-<li><strong>ヒーロー バンド</strong>: 2 列のヒーロー (テキスト + モックアップ) が折りたたまれて &lt; 1024px; mockup rendered below text on mobile</li> に積み重ねられます
-<li><strong>ドキュメント グリッド</strong>: 3 列のデスクトップ → &lt; 1024px → single-column at &lt; 768px</li> のサイドバー ドロワー
-<li><strong>価格比較</strong>: &lt; 768px; comparison table becomes horizontal-scroll</li> で 3 列階層 → 1 列スタック
-<li><strong>ヒーローのタイポグラフィ</strong>: <code>{typography.hero-display}</code> (72 ピクセル) → 56 ピクセルのタブレット → 44 ピクセルのモバイル (大) → 36 ピクセルのモバイル (小)</li>
+<li><strong>プロモーション バナー</strong> は全幅のままです。 &lt; 480px で切り捨てられます
+</li><li><strong>1024 ピクセル未満のトップ ナビゲーション</strong> はハンバーガーに折りたたまれます。水平リンクがドロワー に移動します
+</li><li><strong>ヒーロー バンド</strong>: 2 列のヒーロー (テキスト + モックアップ) が折りたたまれて &lt; 1024px; mockup rendered below text on mobile に積み重ねられます
+</li><li><strong>ドキュメント グリッド</strong>: 3 列のデスクトップ → &lt; 1024px → single-column at &lt; 768px のサイドバー ドロワー
+</li><li><strong>価格比較</strong>: &lt; 768px; comparison table becomes horizontal-scroll で 3 列階層 → 1 列スタック
+</li><li><strong>ヒーローのタイポグラフィ</strong>: <code>{typography.hero-display}</code> (72 ピクセル) → 56 ピクセルのタブレット → 44 ピクセルのモバイル (大) → 36 ピクセルのモバイル (小)</li>
 <li><strong>顧客ロゴ ウォール</strong>: 6 アップ → タブレットで 3 アップ → モバイルで 2 アップ</li>
 <li><strong>フッター</strong>: デスクトップ 5 列 → タブレット 2 列 → モバイルのアコーディオン</li>
 </ul>

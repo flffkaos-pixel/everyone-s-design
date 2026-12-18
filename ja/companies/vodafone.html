@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -286,8 +287,8 @@ footer a:hover{color:var(--text)}
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
 <p>Vodafone は世界的な通信スーパー ブランドであり、その Web サーフェスはまさにその姿勢を示しています。英雄的なエディトリアル写真、時にはポートレートをきつくトリミングして視線と電話の手だけが見えるようにし、ブランド独自の重いディスプレイ ウェイトの上部に巨大な大文字の見出しが 1 つ浮かんでいます。このページは、企業サイトというよりはキャンペーン ポスターのように見えますが、その後、ライト キャンバスのストーリー カードと、ブランドの重心に目を引く 1 つの赤いマーカー (象徴的なスピーチマーク ロゴ) の穏やかなコンテンツ リズムに突入します。競合する 2 番目のアクセント カラーはありません。装飾パレット全体は、<code>{colors.primary}</code> Vodafone の赤、黒に近い<code>{colors.ink}</code>、そして周囲の白とグレースケールのニュートラルです。</p>
 <p>Type は 2 番目の決定的な音声です。 Vodafone のカスタム ディスプレイ サンズ (<code>Vodafone</code> として抽出) では、すべての見出しがヒーロー スケール (<code>{typography.display-hero}</code> 144 ピクセル、<code>{typography.display-xxl}</code> 126 ピクセル) ではありえないほど重い大文字の 800 で表示され、その後のサブディスプレイでは軽い 300 で表示されます。本文テキストは、ニュートラル トラッキングを使用してウェイト 400 で同じファミリーに留まります。ディスプレイ ウェイト 800 とディスプレイ ウェイト 300 のコントラストは、ブランドのタイポグラフィー ストーリーです。叫び声の後に穏やかな文章が続きます。</p>
-<p>すべてのインタラクティブ CTA は、寛大な丸みを帯びた錠剤 (<code>{rounded.pill-lg}</code> 60 ピクセル) としてレンダリングされます。ボーダフォンはここ数年、マーケティング画面で四角いボタンを使用したことがありません。また、ブランドの錠剤スケールのはしごは、32 ピクセル (バッジの錠剤) から 60 ピクセル (CTA 錠剤)、最大 9999 ピクセル (アイコンの円形コンテナー) まで続きます。 <code>{rounded.card}</code> 6 ピクセル</p> では、カードはより穏やかなままになります。
-<p><strong>主な特徴:</strong></p>
+<p>すべてのインタラクティブ CTA は、寛大な丸みを帯びた錠剤 (<code>{rounded.pill-lg}</code> 60 ピクセル) としてレンダリングされます。ボーダフォンはここ数年、マーケティング画面で四角いボタンを使用したことがありません。また、ブランドの錠剤スケールのはしごは、32 ピクセル (バッジの錠剤) から 60 ピクセル (CTA 錠剤)、最大 9999 ピクセル (アイコンの円形コンテナー) まで続きます。 <code>{rounded.card}</code> 6 ピクセル では、カードはより穏やかなままになります。
+</p><p><strong>主な特徴:</strong></p>
 <ul>
 <li>単一のプライマリ CTA カラー <code>{colors.primary}</code> (<code>#e60000</code>) — Vodafone Red。プライマリには錠剤が充填され、セカンダリには錠剤の輪郭が表示されます。 3 番目のボタンのバリエーションはありません。</li>
 <li>大文字の大文字表示ウェイト 800 (<code>{typography.display-hero}</code> とその兄弟) がブランドのシグネチャーです。 300 ウェイトのヘッドライン兄弟 (<code>{typography.display-lg}</code> / <code>{typography.display-md}</code>) は、二次的な穏やかな瞬間を処理します。</li>
@@ -320,9 +321,9 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">フォント ファミリー</h4>
 <p>_単一のカスタム フェイスがシステム全体をサポートします: <strong>Vodafone</strong>、ブランド独自のディスプレイはありません。フェースのウェイトは 300 (ライト)、400 (レギュラー)、600、700、800 におよび、システム内のすべての役割はこの 1 つのファミリーから得られます。モノラルのコンパニオンはありません。テクニカル ラベル (マーケティング面では珍しい) は、小さいサイズでも同じ顔を借りています。</p>
 <p>icomoon アイコン フォントは独自のグリフ用にロードされますが、活版印刷の役割としてレンダリングされません。</p>
-<h4 class="md-h4">階層_</h4>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-hero}</code></td><td>144ピクセル</td><td>800</td><td>114ピクセル</td><td>-1ピクセル</td><td>ヒーロー ステンシル (<code>&quot;STAY CONNECTED&quot;</code>) – 大文字、超タイト トラッキング、ブランドの特徴的なサイズ。</td></tr><tr><td><code>{typography.display-xxl}</code></td><td>126ピクセル</td><td>800</td><td>113ピクセル</td><td>-1ピクセル</td><td>わずかに小さいヒーローのバリエーション。</td></tr><tr><td><code>{typography.display-xl}</code></td><td>90ピクセル</td><td>800</td><td>84ピクセル</td><td>0</td><td>ミッドヒーロースケール。</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48ピクセル</td><td>300</td><td>52ピクセル</td><td>0</td><td>軽量化されたセクション見出しサブディスプレイ。</td></tr><tr><td><code>{typography.display-md}</code></td><td>40ピクセル</td><td>300</td><td>44ピクセル</td><td>0</td><td>サブセクションが表示されます。</td></tr><tr><td><code>{typography.display-sm}</code></td><td>32ピクセル</td><td>700</td><td>40ピクセル</td><td>0</td><td>カードの見出し、ストーリーカードのタイトル。</td></tr><tr><td><code>{typography.display-xs}</code></td><td>24ピクセル</td><td>700</td><td>24ピクセル</td><td>0</td><td>インライン表示のマイクロ見出し。</td></tr><tr><td><code>{typography.eyebrow-uppercase}</code></td><td>16ピクセル</td><td>800</td><td>24ピクセル</td><td>0</td><td>セクション見出しの上に大文字の眉タグ。</td></tr><tr><td><code>{typography.body-lg}</code></td><td>22ピクセル</td><td>400</td><td>24ピクセル</td><td>0</td><td>本文の段落をリードします。</td></tr><tr><td><code>{typography.body-md}</code></td><td>18ピクセル</td><td>400</td><td>28ピクセル</td><td>0</td><td>デフォルトの段落本文。</td></tr><tr><td><code>{typography.body-md-strong}</code></td><td>18ピクセル</td><td>600</td><td>28ピクセル</td><td>0</td><td>太字のインライン本文。</td></tr><tr><td><code>{typography.body-sm}</code></td><td>16ピクセル</td><td>400</td><td>20ピクセル</td><td>0</td><td>二次本体。</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>16ピクセル</td><td>700</td><td>22ピクセル</td><td>0</td><td>大胆なショートボディ。</td></tr><tr><td><code>{typography.caption}</code></td><td>14ピクセル</td><td>400</td><td>16ピクセル</td><td>0</td><td>キャプション、細かい文字。</td></tr><tr><td><code>{typography.caption-strong}</code></td><td>14ピクセル</td><td>700</td><td>21ピクセル</td><td>0</td><td>太字のキャプション、バッジのラベル。</td></tr><tr><td><code>{typography.caption-uppercase}</code></td><td>12ピクセル</td><td>600</td><td>16ピクセル</td><td>0.57ピクセル</td><td>大文字のメタデータ、フッターの眉毛。</td></tr><tr><td><code>{typography.button-md}</code></td><td>18ピクセル</td><td>400</td><td>28ピクセル</td><td>0</td><td>デフォルトのボタンのラベル。</td></tr></tbody></table>
-<h4 class="md-h4">原則_</h4>
+<h4 class="md-h4">原則</h4>
 <ul>
 <li><strong>ウェイト 800 + 大文字 = ヒーローの声。</strong> これが、このブランドが技術サイトではなく看板として読まれる理由のすべてです。</li>
 <li><strong>ウェイト 300 = 穏やかな副音声。</strong> サブディスプレイには 40 ～ 48 ピクセルで使用されます。読みやすさを保つため、24 ピクセルを下回らないようにしてください。</li>
@@ -336,7 +337,7 @@ footer a:hover{color:var(--text)}
 <li><strong>より軽い表示ウェイト (300)</strong> — <em>インター</em> ウェイト 300 は、48 ピクセルの表示サイズでも行の高さを適切に維持します。</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">_間隔システム_</h4>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>基本単位</strong>: 4 ピクセル (ほとんどは 4 の倍数。アイコン パディング補正内にいくつかの 5/7 ピクセルが表示されます)。</li>
 <li><strong>トークン</strong>: <code>{spacing.xxs}</code> 2 px · <code>{spacing.xs}</code> 4 px · <code>{spacing.sm}</code> 8 px · <code>{spacing.md}</code> 12 px · <code>{spacing.lg}</code> 16 px · <code>{spacing.xl}</code> 20 px · <code>{spacing.2xl}</code> 24 ピクセル · <code>{spacing.3xl}</code> 32 ピクセル.</li>
@@ -413,7 +414,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <p><strong><code>card-hero</code></strong> — リード ストーリーとして使用されるわずかに大きいカード バリアント。</p>
 <ul>
-<li>_<code>card-content</code> と同じクロムですが、見出しは <code>{typography.display-sm}</code> にスケールされます。</li>
+<li><code>card-content</code> と同じクロムですが、見出しは <code>{typography.display-sm}</code> にスケールされます。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
 <p><strong><code>text-input</code></strong> — 正規のテキスト入力。</p>
@@ -425,8 +426,8 @@ footer a:hover{color:var(--text)}
 <ul>
 <li>背景<code>{colors.ink}</code>、テキスト<code>{colors.on-dark}</code>、パディング<code>{spacing.lg} {spacing.3xl}</code>。レイアウト: 左にロゴ、右にログイン/検索アフォーダンスのリンク行。</li>
 </ul>
-<p><strong><code>nav-link</code></strong> — <code>nav-bar</code>.</p> 内のリンク項目
-<ul>
+<p><strong><code>nav-link</code></strong> — <code>nav-bar</code> 内のリンク項目.
+</p><ul>
 <li>テキスト<code>{colors.on-dark}</code>、<code>{typography.body-sm}</code>に設定。</li>
 </ul>
 <p><strong><code>footer</code></strong> — ダークフッターバンド。</p>
@@ -459,7 +460,7 @@ footer a:hover{color:var(--text)}
 <li>1 ピクセルのソリッド <code>{colors.on-dark}</code> (通常、コンポーネント レベルで 25 % の不透明度)。</li>
 </ul>
 <h4 class="md-h4">例 (説明)</h4>
-<p>> 自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<blockquote class="md-quote">自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — デフォルトの価格帯カード。ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
 <ul>
 <li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>borderColor</code>、<code>rounded</code>、<code>padding</code></li>
@@ -501,7 +502,7 @@ footer a:hover{color:var(--text)}
 <li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code>、<code>typography</code></li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
-<h4 class="md-h4">_実行</h4>
+<h4 class="md-h4">実行</h4>
 <ul>
 <li><code>{colors.primary}</code> Vodafone Red をプライマリ CTA および <code>speechmark-logo-orb</code> 用に予約します。すべてのコンバージョン ターゲットには赤い丸薬が使用されます。</li>
 <li> ヒーローの見出しを<code>{typography.display-hero}</code> ウェイト 800 大文字で設定し、<code>-1px</code> を厳密に追跡します。そのステンシルの外観はブランドの声です。</li>
@@ -517,7 +518,7 @@ footer a:hover{color:var(--text)}
 <li>_プライマリ CTA を正方形の長方形としてレンダリングしないでください。 60 ピクセルの丸薬は交渉の余地がありません。</li>
 <li>カードにソフト ドロップ シャドウをドロップしないでください。このブランドは、影ではなく、表面の色のコントラストに依存しています。</li>
 <li>_スピーチマークのロゴの球体をワードマークや別の形状に置き換えないでください。オーブが象徴的なマークです。</li>
-<li>ウェイト 800 の表示面と 144 ピクセルの文字間隔 0 を組み合わせないでください。_<code>-1px</code> 追跡はブランドの調整の一部です。</li>
+<li>ウェイト 800 の表示面と 144 ピクセルの文字間隔 0 を組み合わせないでください。<code>-1px</code> 追跡はブランドの調整の一部です。</li>
 </ul></div>
   </div>
 </section>

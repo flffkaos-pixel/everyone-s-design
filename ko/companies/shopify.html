@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -301,7 +302,7 @@ footer a:hover{color:var(--text)}
 <li>디스플레이 크기의 문자 간격이 빡빡하여(96px 디스플레이에서 2.4px 포지티브 추적) 얇은 무게에 시각적인 효과를 더해줍니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> <strong>소스 페이지:</strong> 홈(<code>/</code>), <code>/start</code>, <code>/website/builder</code>, <code>/pricing</code>.</p>
+<blockquote class="md-quote"><strong>소스 페이지:</strong> 홈(<code>/</code>), <code>/start</code>, <code>/website/builder</code>, <code>/pricing</code>.</blockquote>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
 <li><strong>알로에</strong> (<code>{colors.aloe-10}</code> — <code>#c1fbd4</code>): 추천 계층 및 "성장" 악센트입니다. 밝은 표면의 알약 버튼 배경으로 사용되며 가격 비교 밴드를 채우는 기능 카드로 사용됩니다.</li>
@@ -338,7 +339,7 @@ footer a:hover{color:var(--text)}
 <p>코드 계층은 시스템 모노인 <strong>ui-monospace</strong>입니다. 불필요한 다운로드를 피하기 위해 웹폰트 모노보다 선호됩니다.</p>
 <p>OpenType <code>ss03</code> 스타일 세트는 모든 역할에서 활성화됩니다. 좀 더 기하학적인 문자를 위해 특정 문자 모양(소문자 <code>a</code>, <code>g</code>, 단층 숫자)을 변경합니다. 본문 요소 또는 루트에 <code>font-feature-settings: &quot;ss03&quot;</code>을(를) 통해 적용합니다.</p>
 <h4 class="md-h4">계층</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xxl}</code></td><td>96px</td><td>330</td><td>1.0</td><td>2.4px</td><td>시네마틱 히어로 헤드라인</td></tr><tr><td>_<code>{typography.display-xl}</code></td><td>70px</td><td>330</td><td>1.0</td><td>0</td><td>영화 페이지의 섹션 오프너</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>55px</td><td>330</td><td>1.16</td><td>0</td><td>가격 페이지 페이지 제목</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>48px</td><td>330</td><td>1.14</td><td>0</td><td>라이트 트랙의 하위 섹션 헤드라인</td></tr><tr><td>_<code>{typography.heading-xl}</code></td><td>28px</td><td>500</td><td>1.28</td><td>0.42px</td><td>카드 제목/가격 등급 이름</td></tr><tr><td>_<code>{typography.heading-lg}</code></td><td>24px</td><td>400</td><td>1.14</td><td>0.36px</td><td>콤팩트 카드 제목</td></tr><tr><td>_<code>{typography.heading-md}</code></td><td>20픽셀</td><td>500</td><td>1.4</td><td>0.3px</td><td>섹션 부제목</td></tr><tr><td>_<code>{typography.heading-sm}</code></td><td>18px</td><td>500</td><td>1.25</td><td>0.72px</td><td>눈썹/소형 라벨</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>18px</td><td>550</td><td>1.56</td><td>0</td><td>마케팅 담당자, 대규모 담당자</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>420</td><td>1.5</td><td>0</td><td>기본 UI 본문, 알약 버튼 라벨</td></tr><tr><td>_<code>{typography.body-strong}</code></td><td>16px</td><td>550</td><td>1.5</td><td>0</td><td>강조된 바디 런</td></tr><tr><td>_<code>{typography.caption}</code></td><td>14px</td><td>500</td><td>1.49</td><td>0.28px</td><td>도우미 사본, 각주</td></tr><tr><td>_<code>{typography.micro}</code></td><td>13px</td><td>500</td><td>1.5</td><td>-0.13px</td><td>작은 활자 가격</td></tr><tr><td>_<code>{typography.eyebrow-cap}</code></td><td>12px</td><td>400</td><td>1.2</td><td>0.72px</td><td>큰 헤드라인 위의 대문자 눈썹</td></tr><tr><td>_<code>{typography.code}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>코드 블록</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>96px</td><td>330</td><td>1.0</td><td>2.4px</td><td>시네마틱 히어로 헤드라인</td></tr><tr><td><code>{typography.display-xl}</code></td><td>70px</td><td>330</td><td>1.0</td><td>0</td><td>영화 페이지의 섹션 오프너</td></tr><tr><td><code>{typography.display-lg}</code></td><td>55px</td><td>330</td><td>1.16</td><td>0</td><td>가격 페이지 페이지 제목</td></tr><tr><td><code>{typography.display-md}</code></td><td>48px</td><td>330</td><td>1.14</td><td>0</td><td>라이트 트랙의 하위 섹션 헤드라인</td></tr><tr><td><code>{typography.heading-xl}</code></td><td>28px</td><td>500</td><td>1.28</td><td>0.42px</td><td>카드 제목/가격 등급 이름</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>24px</td><td>400</td><td>1.14</td><td>0.36px</td><td>콤팩트 카드 제목</td></tr><tr><td><code>{typography.heading-md}</code></td><td>20픽셀</td><td>500</td><td>1.4</td><td>0.3px</td><td>섹션 부제목</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>18px</td><td>500</td><td>1.25</td><td>0.72px</td><td>눈썹/소형 라벨</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18px</td><td>550</td><td>1.56</td><td>0</td><td>마케팅 담당자, 대규모 담당자</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>420</td><td>1.5</td><td>0</td><td>기본 UI 본문, 알약 버튼 라벨</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16px</td><td>550</td><td>1.5</td><td>0</td><td>강조된 바디 런</td></tr><tr><td><code>{typography.caption}</code></td><td>14px</td><td>500</td><td>1.49</td><td>0.28px</td><td>도우미 사본, 각주</td></tr><tr><td><code>{typography.micro}</code></td><td>13px</td><td>500</td><td>1.5</td><td>-0.13px</td><td>작은 활자 가격</td></tr><tr><td><code>{typography.eyebrow-cap}</code></td><td>12px</td><td>400</td><td>1.2</td><td>0.72px</td><td>큰 헤드라인 위의 대문자 눈썹</td></tr><tr><td><code>{typography.code}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>코드 블록</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li><strong>디스플레이 두께가 브랜드입니다.</strong> 디스플레이 크기를 항상 무게 330으로 렌더링하며 절대 400+로 렌더링하지 않습니다. 얇은 두께는 거대한 크기가 조용하게 느껴지도록 의도적인 편집상의 선택입니다.</li>
@@ -364,12 +365,12 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>영화 트랙은 공백을 브랜드의 가장 귀중한 자산으로 취급합니다. 섹션에는 종종 콘텐츠 블록 사이에 128~192px의 수직 공백이 있고 사진이 나머지를 채웁니다. 사용자가 스캔하고, 비교하고, 행동하기 때문에 트랜잭션 트랙이 밴드 간 ~48~64px로 좁아집니다. 두 공백 철학 사이의 대조는 브랜드 보이스의 일부입니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0</td><td>평면, 그림자 없음</td><td>기본 표면</td></tr><tr><td>1</td><td>_<code>0 1px 2px rgba(255,255,255,0.05), inset 0 1px 0 rgba(255,255,255,0.04)</code></td><td>어두운 카드에 미묘한 삽입 강조 표시(상단 가장자리 광택)</td></tr><tr><td>2</td><td>_<code>0 0 0 1px rgba(255,255,255,0.08), 0 1px 3px rgba(0,0,0,0.3), 0 5px 10px rgba(0,0,0,0.2)</code></td><td>헤어라인 + 그림자 스택이 있는 어두운 양각 카드</td></tr><tr><td>3</td><td>_<code>0 8px 8px rgba(0,0,0,0.1), 0 4px 4px rgba(0,0,0,0.1), 0 2px 2px rgba(0,0,0,0.1), 0 0 0 1px rgba(0,0,0,0.1)</code></td><td>밝은 표면에 쌓인 그림자 카드; 겹겹이 쌓인 작은 그림자가 부드러운 후광을 만들어냅니다</td></tr><tr><td>4</td><td>_<code>0 25px 50px -12px rgba(0,0,0,0.25)</code></td><td>조명 위의 모달/플로팅 패널</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0</td><td>평면, 그림자 없음</td><td>기본 표면</td></tr><tr><td>1</td><td><code>0 1px 2px rgba(255,255,255,0.05), inset 0 1px 0 rgba(255,255,255,0.04)</code></td><td>어두운 카드에 미묘한 삽입 강조 표시(상단 가장자리 광택)</td></tr><tr><td>2</td><td><code>0 0 0 1px rgba(255,255,255,0.08), 0 1px 3px rgba(0,0,0,0.3), 0 5px 10px rgba(0,0,0,0.2)</code></td><td>헤어라인 + 그림자 스택이 있는 어두운 양각 카드</td></tr><tr><td>3</td><td><code>0 8px 8px rgba(0,0,0,0.1), 0 4px 4px rgba(0,0,0,0.1), 0 2px 2px rgba(0,0,0,0.1), 0 0 0 1px rgba(0,0,0,0.1)</code></td><td>밝은 표면에 쌓인 그림자 카드; 겹겹이 쌓인 작은 그림자가 부드러운 후광을 만들어냅니다</td></tr><tr><td>4</td><td><code>0 25px 50px -12px rgba(0,0,0,0.25)</code></td><td>조명 위의 모달/플로팅 패널</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <p>영화 트랙에서 깊이는 사진에서 비롯됩니다. 카드 뒤에 층층이 쌓인 풀 블리드 판매자 이미지와 미묘한 삽입 상단 가장자리 하이라이트로 빛이 유리 표면에 닿는 듯한 착각을 불러일으킵니다. 밝은 트랙에서 계층화된 작은 그림자 스택(레벨 3)은 가격 책정 카드 주위에 부드럽고 종이 같은 후광을 생성합니다. 가혹하지 않은 깊이입니다.</p>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>입력, 가는선 태그</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>5픽셀</td><td>이미지 컨테이너(소형)</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>양식 입력, 비디오 프레임, 소형 카드</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>가격 카드, 기능 카드</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>20px(일부 비대칭 카드의 경우 상단에만 해당)</td><td>영웅 사진 프레임, 시네마틱 카드 크롬</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>모든 버튼, 알약 태그, 민트 칩</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4픽셀</td><td>입력, 가는선 태그</td></tr><tr><td><code>{rounded.sm}</code></td><td>5픽셀</td><td>이미지 컨테이너(소형)</td></tr><tr><td><code>{rounded.md}</code></td><td>8픽셀</td><td>양식 입력, 비디오 프레임, 소형 카드</td></tr><tr><td><code>{rounded.lg}</code></td><td>12px</td><td>가격 카드, 기능 카드</td></tr><tr><td><code>{rounded.xl}</code></td><td>20px(일부 비대칭 카드의 경우 상단에만 해당)</td><td>영웅 사진 프레임, 시네마틱 카드 크롬</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999px</td><td>모든 버튼, 알약 태그, 민트 칩</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
 <p>사진은 테두리 없이 풀 블리드입니다. 영화 페이지에서는 컨테이너를 완전히 벗어납니다. 트랜잭션 페이지에서는 섀도우가 없는 <code>{rounded.lg}</code> 컨테이너 안에 위치합니다. 고객 로고 스트립의 아바타 처리는 단일 수평 스트립에 정렬된 균일한 높이(~24~32px)의 단순한 회색조 워드마크입니다.</p>
 <h3 class="md-h3">구성요소</h3>
@@ -470,7 +471,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>와이드</td><td>≥ 1440px</td><td>최첨단 사진을 갖춘 완전한 영화 영웅; 가격 4-up</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>기본 콘텐츠 최대 너비; 가격 4업 강화</td></tr><tr><td>태블릿</td><td>768~1023px</td><td>2인용 가격; 영화 영웅 사진 작물</td></tr><tr><td>모바일</td><td>_&lt; 768px</td><td>Pricing 1-up; hamburger nav; display-xxl drops to ~56–64px</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>와이드</td><td>≥ 1440px</td><td>최첨단 사진을 갖춘 완전한 영화 영웅; 가격 4-up</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>기본 콘텐츠 최대 너비; 가격 4업 강화</td></tr><tr><td>태블릿</td><td>768~1023px</td><td>2인용 가격; 영화 영웅 사진 작물</td></tr><tr><td>모바일</td><td>&lt; 768px</td><td>Pricing 1-up; hamburger nav; display-xxl drops to ~56–64px</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>알약 버튼은 12px 세로 패딩 × 16px 줄 높이를 통해 모바일에서 ≥ 44×44px에 도달합니다. WCAG AAA 규격을 준수합니다.</li>
@@ -488,7 +489,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요.</p>
 <p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.aloe-10}</code>, <code>{button-primary-pill}-pressed</code>, <code>{rounded.pill}</code>).</p>
-<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
+<p>3. 편집 후 <code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
 <p>4. 새 변형을 별도의 항목으로 추가합니다.</p>
 <p>5. 기본 본문은 <code>{typography.body-md}</code>입니다. 마케팅 리드용으로 <code>{typography.body-lg}</code>을 예약하세요.</p>
 <p>6. 두 개의 캔버스 트랙을 분리된 상태로 유지하세요. 새 페이지를 디자인할 때 시네마틱 또는 트랜잭션을 선택하세요. 둘 다 선택할 수는 없습니다.</p>

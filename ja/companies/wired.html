@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -325,7 +326,7 @@ footer a:hover{color:var(--text)}
 <p>2. <strong>BreveText</strong> — 長編本文、署名欄、編集キャプションに使用される独自の人文主義的なセリフ。快適な読書密度のために、16 ～ 19 ピクセルの行高さ 1.45 ～ 1.50 で使用されます。</p>
 <p>3. <strong>Apercu</strong> — ナビゲーション、ボタンのラベル、カテゴリの眉毛、メタデータ、キャプションに使用されないヒューマニスト。重み 400 / 700.</p>
 <p>Inter は、埋め込みユーティリティ画面 (コメント セクション、アカウント ページ) の 4 番目のフォールバック画面として読み込まれますが、メインのマーケティング/記事画面には表示されません。</p>
-<h4 class="md-h4">階層_</h4>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-hero}</code></td><td>64ピクセル</td><td>400</td><td>59.5ピクセル</td><td>-0.5ピクセル</td><td>カバーストーリーの見出し。</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48ピクセル</td><td>400</td><td>50.4ピクセル</td><td>-0.4ピクセル</td><td>主要なセクション/特集の見出し。</td></tr><tr><td><code>{typography.display-md}</code></td><td>32ピクセル</td><td>400</td><td>35.2ピクセル</td><td>-0.3ピクセル</td><td>ストーリーカードの大型異形。</td></tr><tr><td><code>{typography.display-sm}</code></td><td>26ピクセル</td><td>400</td><td>28ピクセル</td><td>0</td><td>長文記事内の見出しをサブ表示します。</td></tr><tr><td><code>{typography.display-xs}</code></td><td>20ピクセル</td><td>700</td><td>24ピクセル</td><td>-0.28ピクセル</td><td>Sans (Apercu) は、カテゴリ コールアウトのマイクロ見出しを表示します。</td></tr><tr><td><code>{typography.body-serif-lg}</code></td><td>19ピクセル</td><td>400</td><td>27.93ピクセル</td><td>0.108ピクセル</td><td>記事の先頭段落 (BreveText)。</td></tr><tr><td><code>{typography.body-serif-md}</code></td><td>16ピクセル</td><td>400</td><td>24ピクセル</td><td>0.09ピクセル</td><td>デフォルトの記事本文 (BreveText)。</td></tr><tr><td><code>{typography.body-md}</code></td><td>17ピクセル</td><td>400</td><td>20ピクセル</td><td>0</td><td>ナビゲーション/メタデータ用の Sans body (Apercu)。</td></tr><tr><td><code>{typography.body-md-strong}</code></td><td>17ピクセル</td><td>700</td><td>22ピクセル</td><td>-0.144ピクセル</td><td>ボディを持たない大胆なデザイン。</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>18ピクセル</td><td>0.4ピクセル</td><td>ボディのないセカンダリ。</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>14ピクセル</td><td>700</td><td>18ピクセル</td><td>0.4ピクセル</td><td>太字のキャプション/ナビゲーションリンク。</td></tr><tr><td><code>{typography.byline}</code></td><td>12.73ピクセル</td><td>700</td><td>28ピクセル</td><td>0.108ピクセル</td><td>記事の署名欄 (BreveText)。</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>16ピクセル</td><td>0</td><td>細かい文字、画像のキャプション。</td></tr><tr><td><code>{typography.button-md}</code></td><td>16ピクセル</td><td>700</td><td>20ピクセル</td><td>0.3ピクセル</td><td>ボタンのラベル。</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
@@ -365,7 +366,7 @@ footer a:hover{color:var(--text)}
 <li>_マガジン グリッド: ヒーローは全幅のままです。モバイルでは 2-up のセカンダリが 1-up に減少します。</li>
 <li>ストーリー行: すべてのビューポートで単一列のままです。</li>
 </ul>
-<p>_#### 画像の動作</p>
+<h4 class="md-h4">画像の動作</h4>
 <ul>
 <li>カバー画像: フルブリード 16:9 ヒーロー / 4:3 セカンダリ。</li>
 <li>記事本文画像: 記事列内は全幅。</li>
@@ -450,8 +451,8 @@ footer a:hover{color:var(--text)}
 <ul>
 <li>1 ピクセルの実線<code>{colors.hairline}</code>.</li>
 </ul>
-<h4 class="md-h4">_例 (説明)</h4>
-<p>> 自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<h4 class="md-h4">例 (説明)</h4>
+<blockquote class="md-quote">自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — デフォルトの価格帯カード。ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
 <ul>
 <li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>borderColor</code>、<code>rounded</code>、<code>padding</code></li>
@@ -493,7 +494,7 @@ footer a:hover{color:var(--text)}
 <li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code>、<code>typography</code></li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
-<h4 class="md-h4">_実行</h4>
+<h4 class="md-h4">実行</h4>
 <ul>
 <li>ワードマーク、すべてのCTA、およびフッターの塗りつぶし用に<code>{colors.primary}</code>黒を予約します。ブランドは、黒と白の厳密なデュエットです。</li>
 <li><code>{typography.display-hero}</code> でヒーロー ヘッドラインを設定します (WiredDisplay 64 px ウェイト 400)。独自のセリフはブランドの活版印刷の署名です。</li>

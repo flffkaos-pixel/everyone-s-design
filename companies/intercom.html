@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -300,7 +301,7 @@ footer a:hover{color:var(--text)}
 <li>Card corners stay modest at <code>{rounded.lg}</code> 12px and <code>{rounded.xl}</code> 16px — never pill-rounded; never square.</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
-<p>&gt; Source pages: intercom.com (home), /pricing, /helpdesk, /customers, /helpdesk/inbox.</p>
+<blockquote class="md-quote">Source pages: intercom.com (home), /pricing, /helpdesk, /customers, /helpdesk/inbox.</blockquote>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
 <li><strong>Charcoal</strong> ({colors.ink}): The system primary surface. Headlines, body type, primary CTA pill background — all charcoal.</li>
@@ -544,7 +545,7 @@ footer a:hover{color:var(--text)}
 </li><li>카드 모서리는 <code>{rounded.lg}</code> 12px 및 <code>{rounded.xl}</code> 16px로 적당하게 유지됩니다. 알약 모양이 아닙니다. 절대 정사각형이 아닙니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> 소스 페이지: intercom.com(홈), /pricing, /helpdesk, /customers, /helpdesk/inbox.</p>
+<blockquote class="md-quote">소스 페이지: intercom.com(홈), /pricing, /helpdesk, /customers, /helpdesk/inbox.</blockquote>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
 <li><strong>차콜</strong>({colors.ink}): 시스템 기본 표면. 헤드라인, 체형, 기본 CTA 알약 배경 — 모두 차콜색입니다.</li>
@@ -590,7 +591,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <p>동일한 계열이 전체 계층 구조를 전달합니다. 계층 구조는 제품군 변경이 아닌 크기 + 무게 + 추적을 기준으로 수행됩니다.</p>
 <h4 class="md-h4">계층</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xl}</code></td><td>72px</td><td>500</td><td>1.05</td><td>-2.0px</td><td>가장 큰 영웅 헤드라인</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>56px</td><td>500</td><td>1.10</td><td>-1.4px</td><td>섹션 오프너 헤드라인</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>40px</td><td>500</td><td>1.15</td><td>-0.8px</td><td>하위 섹션 헤드라인</td></tr><tr><td>_<code>{typography.headline}</code></td><td>28px</td><td>500</td><td>1.20</td><td>-0.5px</td><td>가격 등급 제목, CTA 배너</td></tr><tr><td>_<code>{typography.card-title}</code></td><td>22px</td><td>500</td><td>1.25</td><td>-0.3px</td><td>카드 제목, 기능 카드</td></tr><tr><td>_<code>{typography.subhead}</code></td><td>20픽셀</td><td>400</td><td>1.40</td><td>-0.2px</td><td>본문, 소개 단락</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>18px</td><td>400</td><td>1.50</td><td>-0.1px</td><td>주요 부제목, 리드 단락</td></tr><tr><td>_<code>{typography.body}</code></td><td>16px</td><td>400</td><td>1.50</td><td>0</td><td>기본 본문</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>카드 본문, 바닥글</td></tr><tr><td>_<code>{typography.caption}</code></td><td>12px</td><td>400</td><td>1.40</td><td>0</td><td>캡션, 메타</td></tr><tr><td>_<code>{typography.button}</code></td><td>15px</td><td>500</td><td>1.20</td><td>0</td><td>알약/사각형 버튼 라벨</td></tr><tr><td>_<code>{typography.eyebrow}</code></td><td>14px</td><td>500</td><td>1.30</td><td>0</td><td>섹션 눈썹(문장 케이스)</td></tr><tr><td>_<code>{typography.mono}</code></td><td>13px</td><td>400</td><td>1.50</td><td>0</td><td>모형의 코드를 위한 SaansMono</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>72px</td><td>500</td><td>1.05</td><td>-2.0px</td><td>가장 큰 영웅 헤드라인</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56px</td><td>500</td><td>1.10</td><td>-1.4px</td><td>섹션 오프너 헤드라인</td></tr><tr><td><code>{typography.display-md}</code></td><td>40px</td><td>500</td><td>1.15</td><td>-0.8px</td><td>하위 섹션 헤드라인</td></tr><tr><td><code>{typography.headline}</code></td><td>28px</td><td>500</td><td>1.20</td><td>-0.5px</td><td>가격 등급 제목, CTA 배너</td></tr><tr><td><code>{typography.card-title}</code></td><td>22px</td><td>500</td><td>1.25</td><td>-0.3px</td><td>카드 제목, 기능 카드</td></tr><tr><td><code>{typography.subhead}</code></td><td>20픽셀</td><td>400</td><td>1.40</td><td>-0.2px</td><td>본문, 소개 단락</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18px</td><td>400</td><td>1.50</td><td>-0.1px</td><td>주요 부제목, 리드 단락</td></tr><tr><td><code>{typography.body}</code></td><td>16px</td><td>400</td><td>1.50</td><td>0</td><td>기본 본문</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>카드 본문, 바닥글</td></tr><tr><td><code>{typography.caption}</code></td><td>12px</td><td>400</td><td>1.40</td><td>0</td><td>캡션, 메타</td></tr><tr><td><code>{typography.button}</code></td><td>15px</td><td>500</td><td>1.20</td><td>0</td><td>알약/사각형 버튼 라벨</td></tr><tr><td><code>{typography.eyebrow}</code></td><td>14px</td><td>500</td><td>1.30</td><td>0</td><td>섹션 눈썹(문장 케이스)</td></tr><tr><td><code>{typography.mono}</code></td><td>13px</td><td>400</td><td>1.50</td><td>0</td><td>모형의 코드를 위한 SaansMono</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li><strong>무게 500은 디스플레이를 나타냅니다.</strong> 500의 Saans는 굵은 글씨 없이 자신감 있게 읽힙니다.</li>
@@ -619,7 +620,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>크림색 캔버스는 다른 브랜드의 공백을 대신합니다. 충분한 수직 호흡 공간(<code>{spacing.section}</code> 96px)과 리프트 온투 화이트 카드로 구분된 섹션입니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자 없음, 테두리 없음</td><td>본문 유형, 영웅 텍스트, 바닥글 기본값</td></tr><tr><td>1 (리프트 온 크림)</td><td>_<code>{colors.surface-1}</code> <code>{colors.canvas}</code> 크림에 흰색 배경</td><td>가격 카드, 기능 카드, 제품 모형</td></tr><tr><td>2 (헤어라인 리프트)</td><td>_<code>{colors.surface-1}</code> + 1px <code>{colors.hairline}</code> 테두리</td><td>추가 정의가 포함된 플로팅 타일</td></tr><tr><td>3(깊은 악센트)</td><td>_<code>{colors.inverse-canvas}</code> 트루 블랙</td><td>인용문/평가 콜아웃 스트립</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자 없음, 테두리 없음</td><td>본문 유형, 영웅 텍스트, 바닥글 기본값</td></tr><tr><td>1 (리프트 온 크림)</td><td><code>{colors.surface-1}</code> <code>{colors.canvas}</code> 크림에 흰색 배경</td><td>가격 카드, 기능 카드, 제품 모형</td></tr><tr><td>2 (헤어라인 리프트)</td><td><code>{colors.surface-1}</code> + 1px <code>{colors.hairline}</code> 테두리</td><td>추가 정의가 포함된 플로팅 타일</td></tr><tr><td>3(깊은 악센트)</td><td><code>{colors.inverse-canvas}</code> 트루 블랙</td><td>인용문/평가 콜아웃 스트립</td></tr></tbody></table>
 <p>Intercom은 그림자를 방지합니다. 크림색 표면의 흰색 변화로 깊이가 전달됩니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
@@ -628,7 +629,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>작은 칩, 배지</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>인라인 태그</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>모든 버튼, 양식 입력</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>가격 카드, 기능 카드, FAQ 행</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>제품 모형 카드</td></tr><tr><td>_<code>{rounded.xxl}</code></td><td>24px</td><td>대형 CTA 배너</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>탭 토글</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>아바타 서클</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4픽셀</td><td>작은 칩, 배지</td></tr><tr><td><code>{rounded.sm}</code></td><td>6픽셀</td><td>인라인 태그</td></tr><tr><td><code>{rounded.md}</code></td><td>8픽셀</td><td>모든 버튼, 양식 입력</td></tr><tr><td><code>{rounded.lg}</code></td><td>12px</td><td>가격 카드, 기능 카드, FAQ 행</td></tr><tr><td><code>{rounded.xl}</code></td><td>16px</td><td>제품 모형 카드</td></tr><tr><td><code>{rounded.xxl}</code></td><td>24px</td><td>대형 CTA 배너</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999px</td><td>탭 토글</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>아바타 서클</td></tr></tbody></table>
 <h4 class="md-h4">사진 및 일러스트레이션 기하학</h4>
 <ul>
 <li>제품 UI 스크린샷이 마케팅 표면을 지배합니다. <code>{rounded.xl}</code> 16픽셀 타일에 위치합니다.</li>
@@ -737,8 +738,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>데스크탑-XL</td><td>1440px</td><td>기본 데스크탑 레이아웃</td></tr><tr><td>데스크탑</td><td>1280px</td><td>카드 그리드 3업 유지</td></tr><tr><td>태블릿</td><td>1024px</td><td>카드 그리드 3업 → 2업</td></tr><tr><td>모바일LG</td><td>768px</td><td>가격 비교가 아코디언이 됩니다. 탐색 햄버거</td></tr><tr><td>모바일</td><td>480px</td><td>단일 열; display-xl은 72px → ~32px</td></tr></tbody></table> 크기를 조정합니다.
-<h4 class="md-h4">터치 대상</h4>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Desktop-XL</td><td>1440px</td><td>Default desktop layout</td></tr><tr><td>Desktop</td><td>1280px</td><td>Card grid 3-up maintained</td></tr><tr><td>Tablet</td><td>1024px</td><td>Card grid 3-up → 2-up</td></tr><tr><td>Mobile-Lg</td><td>768px</td><td>Pricing comparison becomes accordion; nav hamburger</td></tr><tr><td>Mobile</td><td>480px</td><td>Single-column; display-xl scales 72px → ~32px</td></tr></tbody></table><h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>CTA는 뷰포트 전체에서 40px 이상의 탭 높이를 유지합니다.</li>
 <li>가격 탭 알약은 ≥40px 탭 높이를 유지합니다.</li>
@@ -760,7 +760,7 @@ footer a:hover{color:var(--text)}
 <p>1. 한 번에 하나의 구성 요소에 집중하고 <code>components:</code> 토큰 이름으로 참조하세요.</p>
 <p>2. 섹션을 소개할 때 먼저 <code>{colors.canvas}</code> 크림(기본값) 위에 놓일지 아니면 <code>{colors.surface-1}</code> 흰색 카드 위에 올려놓을지 결정하세요.</p>
 <p>3. 기본 본문은 무게 400에서 <code>{typography.body}</code>입니다.</p>
-<p>4. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
+<p>4. 편집 후 <code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
 <p>5. 별도의 구성 요소 항목으로 새 변형을 추가합니다.</p>
 <p>6. Fin Orange를 제품 액센트로 취급: Fin CTA 및 Fin 배지만 해당.</p>
 <p>7. 제품 스크린샷으로 모든 섹션을 안내하세요.</p>
@@ -788,7 +788,7 @@ footer a:hover{color:var(--text)}
 </li><li>カードの角は<code>{rounded.lg}</code> 12pxおよび<code>{rounded.xl}</code> 16pxと控えめであり、丸くすることはありません。決して正方形にはなりません。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> ソース ページ: intercom.com (home)、/pricing、/helpdesk、/customers、/helpdesk/inbox。</p>
+<blockquote class="md-quote">ソース ページ: intercom.com (home)、/pricing、/helpdesk、/customers、/helpdesk/inbox。</blockquote>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>Charcoal</strong> ({colors.ink}): システムのプライマリ サーフェス。見出し、本文のタイプ、主要な CTA 錠剤の背景 — すべて木炭。</li>
@@ -833,7 +833,7 @@ footer a:hover{color:var(--text)}
 <li><strong>SaansMono</strong> — プロプライエタリなモノラル、フォールバック <code>SaansMono Fallback, ui-monospace</code>。製品モックアップに表示されるコード スニペット内で使用されます。</li>
 </ul>
 <p>_同じファミリーが階層全体を保持します。 階層は、家族の変更ではなく、サイズ + 重量 + 追跡によって決まります。</p>
-<h4 class="md-h4">階層_</h4>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>72ピクセル</td><td>500</td><td>1.05</td><td>-2.0ピクセル</td><td>最大のヒーローの見出し</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>500</td><td>1.10</td><td>-1.4ピクセル</td><td>セクション冒頭の見出し</td></tr><tr><td><code>{typography.display-md}</code></td><td>40ピクセル</td><td>500</td><td>1.15</td><td>-0.8ピクセル</td><td>サブセクションの見出し</td></tr><tr><td><code>{typography.headline}</code></td><td>28ピクセル</td><td>500</td><td>1.20</td><td>-0.5ピクセル</td><td>価格帯のタイトル、CTA バナー</td></tr><tr><td><code>{typography.card-title}</code></td><td>22ピクセル</td><td>500</td><td>1.25</td><td>-0.3ピクセル</td><td>カード タイトル、機能カード</td></tr><tr><td><code>{typography.subhead}</code></td><td>20ピクセル</td><td>400</td><td>1.40</td><td>-0.2ピクセル</td><td>リード本文、導入段落</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>400</td><td>1.50</td><td>-0.1ピクセル</td><td>ヒーローの小見出し、先頭段落</td></tr><tr><td><code>{typography.body}</code></td><td>16ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>デフォルトの本文</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>カード本文、フッター</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>1.40</td><td>0</td><td>キャプション、メタ</td></tr><tr><td><code>{typography.button}</code></td><td>15ピクセル</td><td>500</td><td>1.20</td><td>0</td><td>錠剤 / 四角ボタン ラベル</td></tr><tr><td><code>{typography.eyebrow}</code></td><td>14ピクセル</td><td>500</td><td>1.30</td><td>0</td><td>セクション眉毛（文例）</td></tr><tr><td><code>{typography.mono}</code></td><td>13ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>モックアップ内のコード用の SaansMono</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
@@ -846,7 +846,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>Saan なしで実装する場合、適切な代替手段には <strong>Söhne</strong> (有料)、<strong>Inter</strong> (無料、ウェイト 500)、または <strong>Geist Sans</strong> (無料) が含まれます。 体重500のインテルがフリーの代替選手に最も近い。 SaansMono は、重み 400 の <strong>JetBrains Mono</strong> で近似できます。</p>
 <h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">間隔システム_</h4>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>ベースユニット</strong>: 8px.</li>
 <li><strong>トークン (前付)</strong>: <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
@@ -865,7 +865,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">標高と深さ</h3>
 <table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影も境界線もありません</td><td>本文タイプ、ヒーロー テキスト、フッターのデフォルト</td></tr><tr><td>1 (クリームをリフトアップ)</td><td><code>{colors.surface-1}</code> 白い背景に <code>{colors.canvas}</code> クリーム色</td><td>価格カード、機能カード、製品モックアップ</td></tr><tr><td>2 (生え際リフト)</td><td><code>{colors.surface-1}</code> + 1px <code>{colors.hairline}</code> 境界線</td><td>追加の定義を備えたフローティング タイル</td></tr><tr><td>3 (深いアクセント)</td><td><code>{colors.inverse-canvas}</code> トゥルーブラック</td><td>引用/紹介の吹き出しストリップ</td></tr></tbody></table>
 <p>_インターコムはドロップ シャドウに耐性があります。 クリーム色に白の表面の変化によって奥行きが表現されます。</p>
-<h4 class="md-h4">装飾の深さ_</h4>
+<h4 class="md-h4">装飾の深さ</h4>
 <ul>
 <li><strong>製品 UI モックアップ</strong> は、すべてのセクションの右側の列または中央バンドを占めています。これらはイラストではなくスクリーンショットです。</li>
 <li><strong>雰囲気のグラデーション、スポットライト カード、パステル セクション ブロックはありません。</strong> クリーム + 白のシステムは意図的に抑制されています。</li>
@@ -899,14 +899,14 @@ footer a:hover{color:var(--text)}
 <li>背景<code>{colors.fin-orange}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.md}</code>、パディング10ピクセル18ピクセル。</li>
 </ul>
 <h4 class="md-h4">価格タブ</h4>
-<p><strong><code>pricing-tab-default</code></strong> + <strong><code>pricing-tab-selected</code></strong> — <code>/pricing</code>.</p> のピルトグル
-<ul>
+<p><strong><code>pricing-tab-default</code></strong> + <strong><code>pricing-tab-selected</code></strong> — <code>/pricing</code> のピルトグル.
+</p><ul>
 <li>デフォルト: <code>{colors.canvas}</code> 背景、<code>{colors.ink-muted}</code> テキスト、角丸<code>{rounded.pill}</code>.</li>
 <li>選択済み: <code>{colors.surface-1}</code> 白の背景、<code>{colors.ink}</code> テキスト - 選択 = 白に持ち上げます。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p><strong><code>pricing-card</code></strong> — <code>/pricing</code>.</p> の各層
-<ul>
+<p><strong><code>pricing-card</code></strong> — <code>/pricing</code> の各層.
+</p><ul>
 <li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.lg}</code>、パディング24ピクセル</li>
 </ul>
 <p><strong><code>pricing-card-featured</code></strong> — 注目/推奨レベル — チャコールに反転します。</p>
@@ -981,8 +981,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>デスクトップXL</td><td>1440ピクセル</td><td>デフォルトのデスクトップ レイアウト</td></tr><tr><td>デスクトップ</td><td>1280ピクセル</td><td>カード グリッド 3 アップを維持</td></tr><tr><td>タブレット</td><td>1024ピクセル</td><td>カード グリッド 3 アップ → 2 アップ</td></tr><tr><td>モバイルLG</td><td>768ピクセル</td><td>価格比較はアコーディオンになります。ナビハンバーガー</td></tr><tr><td>モバイル</td><td>480ピクセル</td><td>単一列。 display-xl は 72 ピクセル → ~32 ピクセル</td></tr></tbody></table> をスケールします
-<h4 class="md-h4">タッチターゲット</h4>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Desktop-XL</td><td>1440px</td><td>Default desktop layout</td></tr><tr><td>Desktop</td><td>1280px</td><td>Card grid 3-up maintained</td></tr><tr><td>Tablet</td><td>1024px</td><td>Card grid 3-up → 2-up</td></tr><tr><td>Mobile-Lg</td><td>768px</td><td>Pricing comparison becomes accordion; nav hamburger</td></tr><tr><td>Mobile</td><td>480px</td><td>Single-column; display-xl scales 72px → ~32px</td></tr></tbody></table><h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>CTA はビューポート全体で 40 ピクセル以上のタップ高さを保持します。</li>
 <li>価格タブ錠剤のタップ高さは 40 ピクセル以上を保持します。</li>
@@ -1000,7 +999,7 @@ footer a:hover{color:var(--text)}
 <li>製品 UI のスクリーンショットはアスペクト比を維持し、トリミングされません。</li>
 <li>マーキー内の顧客のロゴは、768 ピクセル未満で最大 6 から 3 まで折りたたまれる場合があります。</li>
 </ul>
-<h3 class="md-h3">_反復ガイド</h3>
+<h3 class="md-h3">反復ガイド</h3>
 <p>1. 一度に 1 つのコンポーネントに注目し、<code>components:</code> トークン名で参照します。</p>
 <p>2.セクションを導入するときは、最初に<code>{colors.canvas}</code> クリーム (デフォルト) の上に置くか、<code>{colors.surface-1}</code> の白いカードの上に置くかを決定します。</p>
 <p>3.デフォルトのボディは<code>{typography.body}</code>、ウェイト400です。</p>

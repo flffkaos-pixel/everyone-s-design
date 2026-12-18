@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -298,8 +299,8 @@ footer a:hover{color:var(--text)}
 <li>80 ピクセルのディスプレイで 0.95 のタイトな行高 — 垂直方向の圧縮がエンジニアリングの美学です。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> <strong>ソース ページ:</strong> ホーム (<code>/</code>)、<code>/shop</code>、<code>/vehicles/starship</code>、<code>/humanspaceflight/overview</code>、<code>/mission</code>.</p>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<blockquote class="md-quote"><strong>ソース ページ:</strong> ホーム (<code>/</code>)、<code>/shop</code>、<code>/vehicles/starship</code>、<code>/humanspaceflight/overview</code>、<code>/mission</code>.</blockquote>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <p>このブランドにはアクセントカラーがありません。黒と白はすべての色彩の仕事をします。写真は 1 つおきの色相を提供します。</p>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
@@ -329,7 +330,7 @@ footer a:hover{color:var(--text)}
 <p>D-DIN は <strong>DIN Type Foundry</strong> から無料で入手できます (また、同じ名前の無料バージョンが広く配布されています)。ブランドの忠実性を最大限に高めるには、D-DIN を直接使用します。代わりに、文字間隔 1.6 ピクセルのポジティブ トラッキングを使用した重いウェイト (700+) の <strong>Inter</strong> がリズムに近づきます。 セリフや人文主義的な代替文は避けてください。</p>
 <h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>80ピクセル</td><td>700</td><td>0.95</td><td>1.6ピクセル</td><td>ヒーローの見出し (大文字)</td></tr><tr><td><code>{typography.display-xl}</code></td><td>60ピクセル</td><td>700</td><td>1.2</td><td>1.2ピクセル</td><td>セクションオープナー (大文字)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48ピクセル</td><td>700</td><td>1.25</td><td>0.96ピクセル</td><td>サブセクションの見出し (大文字)</td></tr><tr><td><code>{typography.body-lg}</code></td><td>16ピクセル</td><td>400</td><td>1.7</td><td>0.32ピクセル</td><td>マーケティング団体のリーダー</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0.32ピクセル</td><td>デフォルトの UI 本文</td></tr><tr><td><code>{typography.button-cap}</code></td><td>13.008ピクセル</td><td>700</td><td>0.94</td><td>1.17ピクセル</td><td>すべて大文字のボタン ラベル</td></tr><tr><td><code>{typography.micro-cap}</code></td><td>12ピクセル</td><td>400</td><td>2.0</td><td>0.96ピクセル</td><td>すべて大文字の眉毛 / ナビゲーション アイテム</td></tr><tr><td><code>{typography.caption}</code></td><td>13.008ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>ヘルパー/フッター テキスト</td></tr></tbody></table>
-<h4 class="md-h4">原則_</h4>
+<h4 class="md-h4">原則</h4>
 <ul>
 <li><strong>表示全体で大文字。</strong> すべての表示層が大文字で表示されます。このブランドでは、文例を大文字で表示する見出しは決して使用しません。</li>
 <li><strong>表示上の垂直方向の行送りがタイトです。</strong> 80 ピクセルで 0.95、60 ピクセルで 1.2 — タイプはエンジニア的に厳密にスタックされます。</li>
@@ -337,7 +338,7 @@ footer a:hover{color:var(--text)}
 <li><strong>モノラルではありません。</strong> コード ブロックはブランドのタイポグラフィ システムの一部ではありません。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p><strong>D-DIN</strong> は自由に利用できます (その名前の元の DIN スタイルのフェイスは広く配布されています)。使用できない場合は、表示サイズとして<code>letter-spacing: 1.6px</code>、<code>text-transform: uppercase</code>、_<code>line-height: 0.95</code> でウェイト 700 の <strong>Inter</strong> を使用します。これはリズムと一致します。 Helvetica や Arial をデフォルトの重量で使用することは避けてください。このブランドには凝縮された工業用カットが必要です。セリフのフォールバックを完全に避けてください。</p>
+<p><strong>D-DIN</strong> は自由に利用できます (その名前の元の DIN スタイルのフェイスは広く配布されています)。使用できない場合は、表示サイズとして<code>letter-spacing: 1.6px</code>、<code>text-transform: uppercase</code>、<code>line-height: 0.95</code> でウェイト 700 の <strong>Inter</strong> を使用します。これはリズムと一致します。 Helvetica や Arial をデフォルトの重量で使用することは避けてください。このブランドには凝縮された工業用カットが必要です。セリフのフォールバックを完全に避けてください。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
@@ -356,7 +357,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">標高と深さ</h3>
 <table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0</td><td>フラット</td><td>デフォルト — マーケティング面での唯一のレベル</td></tr><tr><td>1</td><td>写真 — フルブリード画像またはビデオ</td><td>主要な深さ媒体。写真がすべての効果を発揮します</td></tr></tbody></table>
 <p>このブランドでは、ドロップ シャドウ、ぼかし、グロー、グラデーション オーバーレイを使用していません。深さは写真のようなものです。夕暮れ時に打ち上げられるロケットには、CSS シャドウではシミュレートできない自然な大気の深さがあります。文字と画像を分離する必要がある場合、画像はスクリムされるのではなく、より暗くグレーディングされます。</p>
-<h4 class="md-h4">装飾の深さ_</h4>
+<h4 class="md-h4">装飾の深さ</h4>
 <p>写真と自動再生されるロケット発射ビデオが唯一の装飾的な深みです。ナビゲーションおよび CTA ホバー状態では、いくつかの最小限の SVG 矢印シェブロンを超えるイラストやアイコンはありません。</p>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
@@ -431,7 +432,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ワイド</td><td>≥ 1500 ピクセル</td><td>完全なヒーロー写真。 1200 ピクセルの最大コンテンツ タイプ列</td></tr><tr><td>デスクトップ</td><td>1280–1499ピクセル</td><td>デフォルトのデスクトップ レイアウト</td></tr><tr><td>ラップトップ</td><td>961–1279ピクセル</td><td>カラムを締めるタイプ。写真のトリミングを調整</td></tr><tr><td>タブレット</td><td>768–960ピクセル</td><td>ディスプレイは 80 → 60px に低下します。ナビ圧縮</td></tr><tr><td>モバイル</td><td>600–767ピクセル</td><td>ディスプレイは 48 ピクセルに低下します。ゴースト ボタンは錠剤の形状を保持します</td></tr><tr><td>小型モバイル</td><td>&lt; 600px</td><td>Display drops to 40px; nav becomes hamburger</td></tr></tbody></table>
-<h4 class="md-h4">_タッチターゲット_</h4>
+<h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>垂直方向のパディングが 18 ピクセル × 行の高さが 13 ピクセルであるため、ゴースト ピル ボタンは 50 × 50 ピクセル以上に達します。 WCAG AAA 準拠。</li>
 <li>フォーム フィールドは最小の高さ 44 ピクセルのままです。</li>

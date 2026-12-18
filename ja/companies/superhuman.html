@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -300,7 +301,7 @@ footer a:hover{color:var(--text)}
 <li>淡い紫色の錠剤型のオンヒーロー CTA (<code>{colors.surface-violet-soft}</code>);他の場所では角丸長方形の CTA が使用されます。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> <strong>ソース ページ:</strong> ホーム (<code>/</code>)、<code>/products/go-ai-assistant</code>、<code>/contact-sales</code>、<code>/plans</code>.</p>
+<blockquote class="md-quote"><strong>ソース ページ:</strong> ホーム (<code>/</code>)、<code>/products/go-ai-assistant</code>、<code>/contact-sales</code>、<code>/plans</code>.</blockquote>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>プライマリ インディゴ ネイビー</strong> (<code>{colors.primary}</code> — <code>#1b1938</code>): ブランドのプライマリ サーフェスと CTA カラー。ヒーロー キャンバス、塗りつぶされた角丸長方形のボタン、注目の価格帯。</li>
@@ -331,7 +332,7 @@ footer a:hover{color:var(--text)}
 <p>置換には <strong>Inter Variable</strong> (オープンソース) を重み 460 / 540 / 600 で使用します。Inter の変数軸は Super Sans VF の動作とよく一致します。 400 / 500 / 600 の固定ウェイト インターは避けてください。ブランドは特に中間のウェイトを選択します。</p>
 <h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>64ピクセル</td><td>540</td><td>0.96</td><td>0</td><td>ヒーローの見出し</td></tr><tr><td><code>{typography.display-xl}</code></td><td>48ピクセル</td><td>460</td><td>0.96</td><td>-1.32ピクセル</td><td>ライト サーフェス上のセクション オープナー</td></tr><tr><td><code>{typography.display-lg}</code></td><td>28ピクセル</td><td>540</td><td>1.14</td><td>-0.63ピクセル</td><td>サブセクション / 機能のタイトル</td></tr><tr><td><code>{typography.display-md}</code></td><td>22ピクセル</td><td>460</td><td>1.1</td><td>-0.315ピクセル</td><td>カードのタイトル</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>20ピクセル</td><td>460</td><td>1.2</td><td>-0.4ピクセル</td><td>コンパクトなカードのタイトル</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>540</td><td>1.5</td><td>-0.135ピクセル</td><td>マーケティング団体のリーダー</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>460</td><td>1.5</td><td>0</td><td>デフォルトの UI 本文</td></tr><tr><td><code>{typography.body-strong}</code></td><td>18.72ピクセル</td><td>700</td><td>1.5</td><td>0</td><td>強調された本文</td></tr><tr><td><code>{typography.button-md}</code></td><td>16ピクセル</td><td>700</td><td>1.0</td><td>0</td><td>角丸長方形のボタン ラベル</td></tr><tr><td><code>{typography.button-cap}</code></td><td>14ピクセル</td><td>600</td><td>1.0</td><td>0</td><td>コンパクトなボタン ラベル</td></tr><tr><td><code>{typography.caption}</code></td><td>14ピクセル</td><td>460</td><td>1.4</td><td>0</td><td>ヘルパー、脚注</td></tr><tr><td><code>{typography.micro}</code></td><td>12ピクセル</td><td>540</td><td>1.4</td><td>0</td><td>錠剤のラベル、細字</td></tr></tbody></table>
-<h4 class="md-h4">原則_</h4>
+<h4 class="md-h4">原則</h4>
 <ul>
 <li><strong>サブデフォルトのウェイト。</strong> ブランドは 400 / 500 / 700 ではなく 460 / 540 / 600 を選択しています。これは、デフォルトの SaaS システムと区別するタイポグラフィーの静かな暖かさです。</li>
 <li><strong>タイトなディスプレイ リード。</strong> 48 ～ 64 ピクセルのディスプレイで 0.96 — タイプは非常にコンパクトにスタックされます。</li>
@@ -340,7 +341,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p><strong>Inter Variable</strong> (Google Fonts 経由のオープンソース) が推奨される代替手段です。表示に <code>font-variation-settings: &quot;wght&quot; 540</code> 、本体に 460 を設定します — Inter の変数軸が一致します。固定体重のインターは避けてください。中間のウェイトはブランドの特徴です。</p>
 <h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">_間隔システム_</h4>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>基本単位</strong>: 8 ピクセル (細かい作業用に 2 / 4 / 12 のサブトークン付き)。</li>
 <li><strong>トークン</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 64px.</li>
@@ -357,7 +358,7 @@ footer a:hover{color:var(--text)}
 <p>このブランドは、ダーク ヒーローと白人ボディの両方の極性について、編集上の余白をたっぷりと使用しています。セクションのギャップは 96px に近づく傾向があります。青緑色の閉鎖バンドは最大 128 ピクセルの垂直空気を取り込みます。 ホワイトスペース自体は、ブランドの「考慮されたスローテンポ」の雰囲気の一部です。</p>
 <h3 class="md-h3">標高と深さ</h3>
 <table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0</td><td>フラット</td><td>デフォルトのサーフェス</td></tr><tr><td>1</td><td><code>box-shadow: 0 1px 3px rgba(0,0,0,0.08)</code></td><td>微妙なカードリフト</td></tr><tr><td>2</td><td><code>box-shadow: 0 8px 24px rgba(0,0,0,0.12)</code></td><td>フローティング パネル、モーダル</td></tr><tr><td>3</td><td>大気の背景 (藍の上の紫色の空)</td><td>主人公の深さの媒体</td></tr></tbody></table>
-<h4 class="md-h4">装飾の深さ_</h4>
+<h4 class="md-h4">装飾の深さ</h4>
 <p>主人公の深みは、<strong>紫空の大気背景</strong>です。ポートレートの被写体の後ろにある、柔らかい藍色から紫、そして空色への放射状の淡い色合いです。 CSS 放射状グラデーションまたは大きな背景画像として実装されます。ヒーローの下では、奥行きは最小限です。白いキャンバスは平らです。</p>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
@@ -435,7 +436,7 @@ footer a:hover{color:var(--text)}
 <li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink-mute}</code>、入力<code>{typography.caption}</code>、パディング<code>{spacing.huge} {spacing.xl}</code> (64px 24px)。リンク グループ、ソーシャル アイコン、および小さな法的/著作権行の 4 列が含まれます。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
-<h4 class="md-h4">_実行</h4>
+<h4 class="md-h4">実行</h4>
 <ul>
 <li>すべてのヒーローを、可能であれば、紫色の空の雰囲気の背景と半分にじみ出るポートレートの被写体と組み合わせます。</li>
 <li>デフォルト未満のウェイト (460 / 540) で表示層をレンダリングします — 暖かみがタイポグラフィーの特徴です。</li>
@@ -453,7 +454,7 @@ footer a:hover{color:var(--text)}
 <li>インディゴ、バイオレットソフト、ティール、オフウォームグレー以外の追加のアクセントカラーを導入しないでください。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
-<h4 class="md-h4">ブレークポイント_</h4>
+<h4 class="md-h4">ブレークポイント</h4>
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ワイド</td><td>≥ 1440 ピクセル</td><td>実物大のハーフブリードポートレート。ティール バンド 高さ 128 ピクセル</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>デフォルトのコンテンツの最大幅。価格設定 3 アップ</td></tr><tr><td>タブレット</td><td>768–1023ピクセル</td><td>価格は2倍。ポートレートをよりタイトにトリミング</td></tr><tr><td>モバイル</td><td>&lt; 768px</td><td>Pricing 1-up; hamburger nav; display drops 64 → 36px</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>

@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -298,7 +299,7 @@ footer a:hover{color:var(--text)}
 <li>_すべてのニュートラルに微妙な温かみのある色合いが浸透しています。本文テキストや区切り線にも、ニュートラル グレーではなく温かみが感じられます。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>オフホワイト プライマリー</strong> (<code>{colors.primary}</code> — <code>#f7f5f0</code>): ブランドの「プライマリー」は温かみのあるオフホワイトです。ボタンの主な塗りつぶし、キャンバス上のデフォルトのテキスト、ワードマークの色として使用されます。有彩色のブランドアクセントはありません。オフホワイトがブランドの特徴的なトーンです。</li>
 </ul>
@@ -321,9 +322,9 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">フォント ファミリー</h4>
 <p>3 つの面がシステムをはしごする:</p>
 <p>1.すべてのディスプレイ、本文、ボタン、リンク、ラベルの役割の <strong>Inter</strong>。ウェイト 400 / 500 が動作ペアです。メトリック互換システム フォールバックとして、ブランドの「Inter Fallback」カスタム フェイスとともに使用されます。</p>
-<p>2. <strong>DM Mono</strong> 端末モックアップ、コマンド スニペット、コード ブロック用。重量400のみ。 <code>--font-dm-mono</code>.</p> としてロードされました
-<p>3. <strong>インストゥルメント セリフ</strong> は、時折編集上のイタリックな瞬間に使用されます。マーケティングの表面ではまれですが、強調されたキャッチフレーズ スタイルのフレーズの 3 番目の顔として文書化されています。 <strong>Abel</strong> は、見出しを強調するための 4 番目のフォールバックとしてもロードされます。</p>
-<h4 class="md-h4">階層_</h4>
+<p>2. <strong>DM Mono</strong> 端末モックアップ、コマンド スニペット、コード ブロック用。重量400のみ。 <code>--font-dm-mono</code> としてロードされました.
+</p><p>3. <strong>インストゥルメント セリフ</strong> は、時折編集上のイタリックな瞬間に使用されます。マーケティングの表面ではまれですが、強調されたキャッチフレーズ スタイルのフレーズの 3 番目の顔として文書化されています。 <strong>Abel</strong> は、見出しを強調するための 4 番目のフォールバックとしてもロードされます。</p>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>64ピクセル</td><td>400</td><td>70.4ピクセル</td><td>-1.6ピクセル</td><td>ヒーローの見出し (「Warp はエージェント開発環境」)。</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48ピクセル</td><td>400</td><td>52.8ピクセル</td><td>-1.2ピクセル</td><td>セクションの見出し。</td></tr><tr><td><code>{typography.display-md}</code></td><td>32ピクセル</td><td>500</td><td>40ピクセル</td><td>-0.8ピクセル</td><td>サブセクションが表示されます。</td></tr><tr><td><code>{typography.display-sm}</code></td><td>24ピクセル</td><td>500</td><td>32ピクセル</td><td>-0.4ピクセル</td><td>カードのタイトルとリードの強調。</td></tr><tr><td><code>{typography.display-serif}</code></td><td>48ピクセル</td><td>400</td><td>52ピクセル</td><td>-0.5ピクセル</td><td>インストゥルメントセリフイタリック編集の瞬間。</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>400</td><td>28ピクセル</td><td>0</td><td>段落をリードします。</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>24ピクセル</td><td>0</td><td>デフォルトの本体。</td></tr><tr><td><code>{typography.body-md-strong}</code></td><td>16ピクセル</td><td>500</td><td>24ピクセル</td><td>0</td><td>太字のインラインボディ。</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>20ピクセル</td><td>0</td><td>二次本体。</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>14ピクセル</td><td>500</td><td>20ピクセル</td><td>0</td><td>ナビゲーションリンク/ボタンのラベル。</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>16ピクセル</td><td>0</td><td>キャプション、細かい文字。</td></tr><tr><td><code>{typography.code}</code></td><td>13ピクセル</td><td>400</td><td>18ピクセル</td><td>0</td><td>端末モックアップ本体。</td></tr><tr><td><code>{typography.code-md}</code></td><td>14ピクセル</td><td>400</td><td>20ピクセル</td><td>0</td><td>インラインコマンドスニペット。</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>500</td><td>20ピクセル</td><td>0</td><td>ボタンのラベル。</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
@@ -339,7 +340,7 @@ footer a:hover{color:var(--text)}
 <li><strong>インストゥルメントセリフ</strong> — Google Fonts のオープンソース。</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">間隔システム_</h4>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>基本単位</strong>: 4 ピクセル (ボタンのパディングには 10 ピクセルと 6 ピクセルの値が使用される場合もあります)。</li>
 <li><strong>トークン</strong>: <code>{spacing.xxs}</code> 2 px · <code>{spacing.xs}</code> 4 px · <code>{spacing.sm}</code> 8 px · <code>{spacing.md}</code> 10 px · <code>{spacing.lg}</code> 16 px · <code>{spacing.xl}</code> 24 px · <code>{spacing.2xl}</code> 32 ピクセル · <code>{spacing.3xl}</code> 48 ピクセル · <code>{spacing.4xl}</code> 64 ピクセル · <code>{spacing.5xl}</code> 96 ピクセル.</li>
@@ -358,7 +359,7 @@ footer a:hover{color:var(--text)}
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 768px</td><td>Hero stacks; 1-up grids; nav hamburger.</td></tr><tr><td>タブレット</td><td>768–1023ピクセル</td><td>2アップグリッド。</td></tr><tr><td>デスクトップ</td><td>≥ 1024 ピクセル</td><td>完全なヒーロー分割。 3 アップのダウンロード タイル。</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <p>ボタンは高さ約 36 ピクセル (垂直方向のパディング 8 ピクセル + 行の高さ 20 ピクセル) でレンダリングされます。モバイルは、WCAG 44 × 44 ピクセルのフロアを満たすために、追加のパディングによってタッチ エリアを拡張します。</p>
-<p>_#### 戦略の崩壊</p>
+<h4 class="md-h4">戦略の崩壊</h4>
 <ul>
 <li>Nav: 完全なリンク行 + サインイン / デスクトップで右のクラスターをダウンロードします。モバイルでのハンバーガー</li>
 <li>ヒーロー端末とモックアップの分割: モバイルでは垂直に積み重ねられます。</li>
@@ -403,7 +404,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <p><strong><code>card-mockup</code></strong> — ターミナルのスクリーンショットのモックアップ カード。</p>
 <ul>
-<li>_<code>card-content</code> と同じクロムですが、テキストが内部に表示される場合は本文が<code>{typography.code}</code> (DM Mono) になります。</li>
+<li><code>card-content</code> と同じクロムですが、テキストが内部に表示される場合は本文が<code>{typography.code}</code> (DM Mono) になります。</li>
 </ul>
 <p><strong><code>download-tile</code></strong> — Mac / Linux / Windows のダウンロード タイル。</p>
 <ul>
@@ -441,8 +442,8 @@ footer a:hover{color:var(--text)}
 </ul>
 <p><strong><code>footer</code></strong> — フッター バンド。</p>
 <ul>
-<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.body}</code>、パディング<code>{spacing.3xl} {spacing.xl}</code>。 <code>{typography.body-sm}</code>.</li> の本文
-</ul>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.body}</code>、パディング<code>{spacing.3xl} {spacing.xl}</code>。 <code>{typography.body-sm}</code> の本文.
+</li></ul>
 <h4 class="md-h4">署名コンポーネント</h4>
 <p><strong><code>hero-band</code></strong> — 64 ピクセルのインテルのヘッドラインを主催するダーク ヒーロー バンド。</p>
 <ul>
@@ -453,7 +454,7 @@ footer a:hover{color:var(--text)}
 <li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.5xl} {spacing.xl}</code>。セクション見出し <code>{typography.display-md}</code>.</li>
 </ul>
 <h4 class="md-h4">例 (説明)</h4>
-<p>> 自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<blockquote class="md-quote">自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — デフォルトの価格帯カード。 ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
 <ul>
 <li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>borderColor</code>、<code>rounded</code>、<code>padding</code></li>

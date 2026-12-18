@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -298,8 +299,8 @@ footer a:hover{color:var(--text)}
 <li>ナビゲーション ジャンプではなく、ページ コンテンツ上のソフト スクリムを使用したモーダル オーバーレイ (ログイン/サインアップ)</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> <strong>ソース ページ:</strong> <code>/</code> (ホーム)、<code>/search/pins/?q=bold lip</code> (検索結果)、<code>create.pinterest.com/</code> (クリエイター マーケティング)、<code>create.pinterest.com/product-features/how-to-create-boards/</code> (クリエイターの記事)。クロム パレットは 4 ページすべてで同一です。</p>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<blockquote class="md-quote"><strong>ソース ページ:</strong> <code>/</code> (ホーム)、<code>/search/pins/?q=bold lip</code> (検索結果)、<code>create.pinterest.com/</code> (クリエイター マーケティング)、<code>create.pinterest.com/product-features/how-to-create-boards/</code> (クリエイターの記事)。クロム パレットは 4 ページすべてで同一です。</blockquote>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>Pinterest レッド</strong> (<code>{colors.primary}</code> — <code>#e60023</code>): ブランド唯一の彩度の高い色です。 サインアップ CTA、固定トップナビゲーション アンカー、タブ ストリップのアクティブ状態、およびブランドのワードマーク。</li>
 <li><strong>Pinterest 赤が押されました</strong> (<code>{colors.primary-pressed}</code> — <code>#cc001f</code>): 主ボタンが押された状態 — ブランドの赤より 1 ノッチ深いです。</li>
@@ -389,7 +390,7 @@ footer a:hover{color:var(--text)}
 <li><strong>フィーチャー カードの画像:</strong> 通常、ホームページ カテゴリ カードでは 4:5 の縦長で、写真がカードの最大 60% を占め、その下に見出しと CTA が重ねられます。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
-<p>> <strong>システム ポリシーごとにホバー状態は文書化されていません</strong>。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</p>
+<blockquote class="md-quote"><strong>システム ポリシーごとにホバー状態は文書化されていません</strong>。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</blockquote>
 <h4 class="md-h4">ボタン</h4>
 <p><strong><code>button-primary</code></strong> — Pinterest のユニバーサル CTA</p>
 <ul>
@@ -450,7 +451,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <p><strong><code>pin-card-large</code></strong> — ホームページ機能ピン</p>
 <ul>
-<li>_<code>pin-card</code> と同じですが、丸みを帯びた <code>{rounded.lg}</code> (32 ピクセル) — ホームページの特集行を固定する大きな編集ピンに使用されます。</li>
+<li><code>pin-card</code> と同じですが、丸みを帯びた <code>{rounded.lg}</code> (32 ピクセル) — ホームページの特集行を固定する大きな編集ピンに使用されます。</li>
 </ul>
 <p><strong><code>pin-overlay-pill</code></strong> — ピン画像に固定されたチップ</p>
 <ul>
@@ -473,8 +474,8 @@ footer a:hover{color:var(--text)}
 <li>レイアウト: <code>{typography.heading-lg}</code> (「Pinterest へようこそ」) のタイトル、<code>{typography.body-md}</code> のサブタイトル、積み重ねられた <code>{component.text-input}</code> フィールド (電子メール、パスワード、生年月日、国)、主 <code>{component.button-primary}</code> 「続行」、小さな「すでにメンバーですか? ログイン」リンク以下。</li>
 <li>ページ コンテンツ全体を 16 ピクセルのアンビエント シャドウで覆う、不透明度 50% のスクリム上に浮かび上がります。</li>
 </ul>
-<p><strong><code>hero-cta-strip</code></strong> — <code>create.pinterest.com</code></p> の暗い CTA ストリップ
-<ul>
+<p><strong><code>hero-cta-strip</code></strong> — <code>create.pinterest.com</code> の暗い CTA ストリップ
+</p><ul>
 <li>背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>、入力<code>{typography.heading-xl}</code>、パディング<code>48px 32px</code>、丸め<code>{rounded.none}</code>.</li>
 <li>クリエイター マーケティング ページの上部にあり、右側に <code>{component.button-primary}</code> 赤い CTA が 1 つあります。</li>
 </ul>
@@ -493,8 +494,8 @@ footer a:hover{color:var(--text)}
 <p><strong><code>footer-section</code></strong></p>
 <ul>
 <li>背景<code>{colors.canvas}</code>、<code>{colors.mute}</code>内のテキスト<code>{typography.body-sm}</code>、パディング<code>32px 24px</code>、丸め<code>{rounded.none}</code>、1ピクセル<code>{colors.hairline}</code>のトップルール。</li>
-<li>レイアウト: 4 列のリンク グリッド (アプリの入手 — iOS / Android · クイック リンク — 探索 / ショップ / ユーザー / コレクション / ショッピング · Pinterest for · 概要 — プライバシー / 利用規約 / ヘルプ センター) <code>{typography.body-sm-strong}</code> に列ヘッダーがあり、<code>{typography.body-sm}</code> <code>{colors.mute}</code>.</li> にリンク リストがあります。
-<li>下の行: Pinterest の赤いワードマーク + <code>{typography.caption-sm}</code> の「© 2026 Pinterest」 <code>{colors.mute}</code>.</li>
+<li>レイアウト: 4 列のリンク グリッド (アプリの入手 — iOS / Android · クイック リンク — 探索 / ショップ / ユーザー / コレクション / ショッピング · Pinterest for · 概要 — プライバシー / 利用規約 / ヘルプ センター) <code>{typography.body-sm-strong}</code> に列ヘッダーがあり、<code>{typography.body-sm}</code> <code>{colors.mute}</code> にリンク リストがあります。
+</li><li>下の行: Pinterest の赤いワードマーク + <code>{typography.caption-sm}</code> の「© 2026 Pinterest」 <code>{colors.mute}</code>.</li>
 </ul>
 <h4 class="md-h4">インライン</h4>
 <p><strong><code>link-inline</code></strong> — 本文散文アンカー リンク</p>
@@ -510,13 +511,13 @@ footer a:hover{color:var(--text)}
 <li>コンテンツ セクションを <code>{spacing.section}</code> (64 ピクセル) のリズムでスタックします。画像が効果的に触れるようにピン グリッドを <code>{spacing.sm}</code> (8px) の溝に締めます。</li>
 <li><code>{component.pin-overlay-pill}</code> を使用して、カテゴリ タイルのピン写真の隅に検索語タグを固定します。これは、システムの特徴的な装飾ジェスチャーです。</li>
 <li>色の濃淡ではなく、フォントの太さ (400 → 600 → 700) とサイズから階層を構築します。セクションのコンテキストに関係なく、本文は<code>{colors.body}</code>のままです。</li>
-<li>_<code>{typography.display-xl}</code> と <code>{typography.heading-xl}</code> に -1.2 ピクセルの文字間隔を適用します。ネガティブ トラッキングはブランド ボイスの一部です。</li>
+<li><code>{typography.display-xl}</code> と <code>{typography.heading-xl}</code> に -1.2 ピクセルの文字間隔を適用します。ネガティブ トラッキングはブランド ボイスの一部です。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
 <li>角の鋭いボタンやカードは使用しないでください。システムには <code>{rounded.none}</code> インタラクティブな要素がありません。</li>
-<li>カードにドロップ シャドウを導入しないでください。システム内の唯一のシャドウは、<code>{component.modal-card}</code>.</li> の下の 16 ピクセルのアンビエントです。
-<li><code>{component.pin-card}</code> を内部的にパディングしないでください。画像はフルブリードです。メタデータは、画像の下ではなく、オーバーレイ ピルとして画像の上に配置されます。</li>
+<li>カードにドロップ シャドウを導入しないでください。システム内の唯一のシャドウは、<code>{component.modal-card}</code> の下の 16 ピクセルのアンビエントです。
+</li><li><code>{component.pin-card}</code> を内部的にパディングしないでください。画像はフルブリードです。メタデータは、画像の下ではなく、オーバーレイ ピルとして画像の上に配置されます。</li>
 <li><code>{colors.primary}</code> を別の赤色に置き換えないでください。ブランドの赤は正確です — <code>#e60023</code>.</li>
 <li><code>{colors.ink-soft}</code> (本文と散文のリンクの色合い) をインライン本文アンカー リンクの外側で使用しないでください。クロム色ではありません。</li>
 <li>16 ピクセルから 32 ピクセルまでの 3 番目の半径値を導入しないでください。 システムは間に何も介さずに md から lg に直接ジャンプします。</li>
@@ -524,7 +525,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ウルトラワイド</td><td>1920px以上</td><td>ピングリッドは 5 ～ 6 列に拡張されます。コンテンツの最大幅は ~1280px に保たれます</td></tr><tr><td>デスクトップ-大</td><td>1440ピクセル</td><td>デフォルト — 4 列のピン グリッド、完全なプライマリ ナビゲーション</td></tr><tr><td>デスクトップ</td><td>1280ピクセル</td><td>外側の側溝を狭くした同じレイアウト</td></tr><tr><td>デスクトップ-小型</td><td>1024ピクセル</td><td>ピングリッドは 3 列に折りたたまれます。サブナビゲーションは水平のまま</td></tr><tr><td>タブレット</td><td>768ピクセル</td><td>ピングリッドは 2 列に折りたたまれます。プライマリナビゲーションはハンバーガードロワーになります。検索バーがアイコンのみになります</td></tr><tr><td>モバイル</td><td>480ピクセル</td><td>単一列ピングリッド。ヒーロー <code>{typography.display-xl}</code> 70 ピクセル → ~44 ピクセル</td></tr><tr><td>モバイルナロー</td><td>320ピクセル</td><td>Hero はさらに 36 ピクセルまでスケールします。セクションのパディングが 32 ピクセルに狭くなります</td></tr></tbody></table>
-<h4 class="md-h4">タッチターゲット_</h4>
+<h4 class="md-h4">タッチターゲット</h4>
 <p>_すべてのインタラクティブ要素は WCAG AA (≥ 44×44px) を満たしています。 <code>{component.button-primary}</code> と <code>{component.button-secondary}</code> は、高さ約 40 ピクセル、水平方向のパディングが 14 ピクセル (実質的に約 40×80 ピクセルでタップ可能) に配置されます。 <code>{component.search-bar}</code> は 48 ピクセルにあります。 <code>{component.text-input}</code> は 44 ピクセルにあります。 <code>{component.filter-chip}</code> は、高さ約 36 ～ 40 ピクセル、パディング 16 ピクセルです。インライン パディングを介してタップ可能な 44 ピクセルまで拡張されます。 <code>{component.button-icon-circular}</code> は正確に 40×40 で、親内のヒット ターゲット パディングが 48×48 に拡張されています。</p>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>

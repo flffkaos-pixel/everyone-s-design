@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -298,7 +299,7 @@ footer a:hover{color:var(--text)}
 <li>「アクティブ CPU」の価格設定リズム: <code>pricing-card</code> は、白カードの兄弟に対して <code>pricing-card-featured</code> (プロ ティア) の極性が <code>{colors.primary}</code> に反転され、価格ページに 3 アップをレイアウトします。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>インク</strong> (<code>{colors.primary}</code> — <code>#171717</code>): 単一の CTA プライマリ カラー。すべてのサインアップ錠剤、すべてのフッター CTA、ダークバンド極性反転を搭載した、黒に近い純粋なインク。ページ全体の明るい表面上のテキストの色として使用されます。 (<code>--ds-gray-1000</code> から解決されました。)</li>
 <li><strong>シアン</strong> (<code>{colors.cyan}</code> — <code>#50e3c2</code>): ブランドのグラデーションと Geist システムのスポットライト トークン内で使用される特徴的なミント シアン。 ヒーローのグラデーション停止の内側に表示されます。</li>
@@ -362,7 +363,7 @@ footer a:hover{color:var(--text)}
 <li><strong>Monospace</strong> — 12 ～ 13 ピクセルの <em>JetBrains Mono</em> (400) は技術的な声と一致します。 <em>IBM Plex Mono</em> は次善の選択肢です。</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">間隔システム_</h4>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>基本単位</strong>: 4 ピクセル。ブランドの <code>--geist-space</code> トークンは正確に 4 ピクセルで、キャプチャされたすべての値は 4 の倍数です。</li>
 <li><strong>トークン</strong>: <code>{spacing.xxs}</code> 4 px · <code>{spacing.xs}</code> 8 px · <code>{spacing.sm}</code> 12 px · <code>{spacing.md}</code> 16 px · <code>{spacing.lg}</code> 24 px · <code>{spacing.xl}</code> 32 ピクセル · <code>{spacing.2xl}</code> 40 ピクセル · <code>{spacing.3xl}</code> 48 ピクセル · <code>{spacing.4xl}</code> 64 ピクセル · <code>{spacing.5xl}</code> 96 ピクセル · <code>{spacing.6xl}</code> 128 ピクセル · <code>{spacing.section}</code> 192 px.</li>
@@ -395,7 +396,7 @@ footer a:hover{color:var(--text)}
 <li><strong>価格カードのグリッド</strong>: デスクトップでは 3 段、モバイルでは垂直にスタックされ、<code>pricing-card-featured</code> は常に中央に配置されます。</li>
 <li><strong>テンプレート グリッド</strong>: 5 アップ → 3 アップ → 2 アップ → 1 アップ。 各 <code>template-card</code> は、画像上で 16:9 のアスペクトを維持します。</li>
 </ul>
-<p>_#### 画像の動作</p>
+<h4 class="md-h4">画像の動作</h4>
 <ul>
 <li><strong>メッシュ グラデーション</strong>: インライン SVG またはキャンバスにペイントされたグラデーションとしてレンダリングされます。ヒーローコンテナに合わせて流動的にスケールします。決してクロップしたりタイル化したりしません。</li>
 <li><strong>顧客ロゴ</strong>: ロゴ ストリップ内でモノクロ SVG としてレンダリングされます。一貫した 24 ピクセルの高さ。</li>
@@ -436,8 +437,8 @@ footer a:hover{color:var(--text)}
 <ul>
 <li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、ラベルは<code>{typography.button-md}</code> (14ピクセル/500)で設定、形状<code>{rounded.pill}</code>.</li>
 </ul>
-<p><strong><code>button-secondary-sm</code></strong> — <code>button-primary-sm</code>.</p> と組み合わせた小型の白い錠剤
-<ul>
+<p><strong><code>button-secondary-sm</code></strong> — <code>button-primary-sm</code> と組み合わせた小型の白い錠剤.
+</p><ul>
 <li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、<code>button-primary-sm</code>と同じタイポグラフィと形状。</li>
 </ul>
 <p><strong><code>tab-ghost</code></strong> — 中央行のタブ ピル (「AI アプリ / ウェブ アプリ / e コマース / マーケティング / プラットフォーム」)。</p>
@@ -497,19 +498,19 @@ footer a:hover{color:var(--text)}
 </ul>
 <p><strong><code>form-input-sm</code></strong> — タイトなフォーム向けの高さの低いバリアント (高さ 32 ピクセル)。</p>
 <ul>
-<li>_<code>form-input</code> と同じですが、高さは 32 ピクセルです (<code>--geist-form-small-height</code>)。</li>
+<li><code>form-input</code> と同じですが、高さは 32 ピクセルです (<code>--geist-form-small-height</code>)。</li>
 </ul>
 <p><strong><code>form-input-lg</code></strong> — ヒーロー CTA 用の高さの大きいバリアント (高さ 48 ピクセル)。</p>
 <ul>
-<li>_<code>form-input</code> と同じですが、高さは 48 ピクセルです (_<code>--geist-form-large-height</code>)。 <code>{typography.body-md}</code> 16 ピクセルの本文。</li>
+<li><code>form-input</code> と同じですが、高さは 48 ピクセルです (<code>--geist-form-large-height</code>)。 <code>{typography.body-md}</code> 16 ピクセルの本文。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
 <p><strong><code>nav-bar</code></strong> — スティッキートップナビゲーション</p>
 <ul>
 <li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、高さ64ピクセル（ブランドの<code>--header-height</code>）、パディング<code>{spacing.sm} {spacing.lg}</code>。レイアウト: 左にロゴ、中央にリンク行、右に「Ask AI / ログイン / サインアップ」クラスター。</li>
 </ul>
-<p><strong><code>nav-link</code></strong> — <code>nav-bar</code>.</p> 内の中央にあるリンク行
-<ul>
+<p><strong><code>nav-link</code></strong> — <code>nav-bar</code> 内の中央にあるリンク行.
+</p><ul>
 <li>テキスト<code>{colors.body}</code>、<code>{typography.body-sm}</code>で設定、パディング<code>{spacing.xs} {spacing.sm}</code>、形状<code>{rounded.full}</code> (ゴーストピル - ホバー時またはアクティブ時にのみ表示されますが、半径は文書化されます)。</li>
 </ul>
 <p><strong><code>footer</code></strong> — 下部の 4 列ナビゲーション</p>
@@ -549,8 +550,8 @@ footer a:hover{color:var(--text)}
 <ul>
 <li>テキスト<code>{colors.link}</code> (<code>#0070f3</code>)、本文は<code>{typography.body-md}</code>、下線付き。</li>
 </ul>
-<h4 class="md-h4">_例 (説明)</h4>
-<p>> 自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<h4 class="md-h4">例 (説明)</h4>
+<blockquote class="md-quote">自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — デフォルトの価格帯カード。 ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
 <ul>
 <li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>borderColor</code>、<code>rounded</code>、<code>padding</code></li>
@@ -600,7 +601,7 @@ footer a:hover{color:var(--text)}
 <li>ブランド メッシュ グラデーションは、ヒーロー スケールでのみ雰囲気の装飾として使用します。決してアイコンに縮小したり、単色に減らしたりしないでください。</li>
 <li>_単一の重いドロップではなく、レイヤーを重ねたシャドウ (ヘアラインが差し込まれた複数の小さなオフセット)。 素材よりもブランドの格上げが落ち着いています。</li>
 <li><code>{colors.canvas-soft}</code> → <code>{colors.canvas}</code> → <code>{colors.primary}</code> 極性反転バンドでページ サーフェスを循環します。暗い帯は深度の手がかりです。</li>
-<li>_<code>{typography.code}</code> / <code>{typography.caption-mono}</code> ですべてのコード ブロックと技術的な眉毛を設定します。 Mono はプラットフォームの声です。</li>
+<li><code>{typography.code}</code> / <code>{typography.caption-mono}</code> ですべてのコード ブロックと技術的な眉毛を設定します。 Mono はプラットフォームの声です。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>

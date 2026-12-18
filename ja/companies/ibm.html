@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -300,7 +301,7 @@ footer a:hover{color:var(--text)}
 <li>ページのリズム: ユーティリティ バー → トップ ナビゲーション → 軽量見出し付きヒーロー → フィーチャー カード グリッド → 顧客ロゴ マーキー → エンタープライズ機能行 → トレーニング セクション → ニュースレター/サインイン CTA → ダーク フッター。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> ソース ページ: ibm.com (home)、/software/ai-productivity、/consulting、/products/cloud-pak-for-aiops、/products/bare-metal-servers、community.ibm.com.</p>
+<blockquote class="md-quote">ソース ページ: ibm.com (home)、/software/ai-productivity、/consulting、/products/cloud-pak-for-aiops、/products/bare-metal-servers、community.ibm.com.</blockquote>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>IBM ブルー</strong> ({colors.primary}): 単一ブランドのアクセント。 リンク、プライマリ CTA、CTA バナーの背景、フォーカス リング。</li>
@@ -349,7 +350,7 @@ footer a:hover{color:var(--text)}
 <li><strong>眉のタイポグラフィは文例 14px を使用しています</strong> — カーボンは、他の企業ブランドによくあるすべて大文字で追跡された眉に抵抗します。</li>
 <li><strong>行の高さはディスプレイでは引き締められ、本体では緩められます</strong>: ディスプレイ xl で 1.17、本体で 1.50 — サイズに比例します。</li>
 </ul>
-<h4 class="md-h4">_フォントの代替に関する注意</h4>
+<h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>IBM Plex Sans は <strong>無料かつオープンソース</strong> (SIL OFL ライセンス) で、Google Fonts で入手できます。推奨される実装です。 Plex ファミリには、拡張されたタイポグラフィーのニーズが生じた場合に備えて、Plex Mono および Plex Serif も含まれています。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
@@ -372,7 +373,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">標高と深さ</h3>
 <table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影も境界線もありません</td><td>本文タイプ、ヒーロー テキスト、フッター本文のデフォルト</td></tr><tr><td>1 (生え際)</td><td>キャンバス上の 1px <code>{colors.hairline}</code> 境界線</td><td>フィーチャー カード、入力、リスト項目</td></tr><tr><td>2 (表面リフト)</td><td><code>{colors.surface-1}</code> キャンバスの背景</td><td>交互行バナー、ホバーカード</td></tr><tr><td>3（フォーカスリング）</td><td>2 ピクセル <code>{colors.primary}</code> アウトライン + 1 ピクセル <code>{colors.hairline-strong}</code> 下線</td><td>フォーカスされた入力、フォーカスされたボタン</td></tr></tbody></table>
 <p>_カーボンはマーケティング上のドロップ シャドウに耐性があります。深さは表面の変化と 1 ピクセルのヘアラインによって伝えられます。 例外は製品/アプリの表面 (高架パネル用のカーボン ドキュメント シャドウ トークン) ですが、マーケティング サイトではそれらをほとんど使用しません。</p>
-<h4 class="md-h4">装飾の深さ_</h4>
+<h4 class="md-h4">装飾の深さ</h4>
 <ul>
 <li><strong>柔らかい青のグラデーションの背景</strong>がいくつかのヒーローのイラストの背後に表示されます。これは、見出しと競合することなくキャンバスを暖める、淡い青から白の淡い色合いです。</li>
 <li><strong>大気深度はありません。</strong> スポットライト カード、パステル セクション ブロック、グラデーション パネルはありません。</li>
@@ -471,13 +472,13 @@ footer a:hover{color:var(--text)}
 <li>背景<code>{colors.inverse-canvas}</code>、テキスト<code>{colors.inverse-ink-muted}</code>、入力<code>{typography.body-sm}</code>、パディング64ピクセル32ピクセル。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
-<h4 class="md-h4">_実行</h4>
+<h4 class="md-h4">実行</h4>
 <ul>
 <li>すべての CTA、カード、入力、コンテナで <code>{rounded.none}</code> 0px を使用します。平面的な正方形の美学がブランドです。</li>
 <li>ディスプレイ サイズ (42px+) の Plex Sans ウェイト 300 と本体のウェイト 400 をペアにします。見出しを太字にしたい衝動を抑えてください。</li>
 <li><code>{colors.primary}</code> プライマリ CTA、リンク、集中入力の下線、および CTA バナー用に IBM Blue を予約します。カードの背景や眉毛の色として使用しないでください。</li>
 <li><code>letter-spacing: 0.16px</code> をボディ サイズに適用します。これは、Carbon の精密なディテールであり、タイポグラフィーの音声の一部です。</li>
-<li>サーフェス変更 (_<code>canvas</code> → <code>surface-1</code>) とカード階層に 1 ピクセルのヘアラインを使用します。ドロップ シャドウをスキップします。</li>
+<li>サーフェス変更 (<code>canvas</code> → <code>surface-1</code>) とカード階層に 1 ピクセルのヘアラインを使用します。ドロップ シャドウをスキップします。</li>
 <li>眉毛とセクションのラベルは文の大文字と小文字を区別するようにしてください — Carbon はすべて大文字の追跡に抵抗します。</li>
 <li>フッターのみ_<code>{colors.inverse-canvas}</code>に反転します。ページの残りの部分は明るいままです。</li>
 </ul>
@@ -494,7 +495,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>マックス</td><td>1584ピクセル</td><td>カーボンマックスグリッド。溝を拡張</td></tr><tr><td>デスクトップXL</td><td>1312ピクセル</td><td>デフォルトのデスクトップ レイアウト</td></tr><tr><td>デスクトップ</td><td>1056ピクセル</td><td>カード グリッド 4 アップを維持</td></tr><tr><td>タブレット</td><td>672ピクセル</td><td>カードグリッド 4-up → 2-up;ナビがハンバーガーになります</td></tr><tr><td>モバイル</td><td>320ピクセル</td><td>単一列。 display-xl は 76 ピクセル → ~32 ピクセルにスケールします</td></tr></tbody></table>
-<h4 class="md-h4">タッチターゲット_</h4>
+<h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>Carbon 仕様: 最小タップ ターゲット 48 ピクセル。ボタンと入力はタッチ ビューポートで 48 ピクセルを保持します。</li>
 <li>トップナビゲーションのリンクは、タッチするとタップの高さが 36 ピクセルから 48 ピクセルに増加します。</li>
@@ -513,7 +514,7 @@ footer a:hover{color:var(--text)}
 <li>マーキー内の顧客のロゴはアスペクト比を維持し、672 ピクセル未満では 2 行スクロールに折りたたまれる場合があります。</li>
 <li>ヒーローのイラストは比例して拡大縮小します。 672 ピクセル未満では、見出しの横に配置されるのではなく、見出しの上に重ねて配置される場合があります。</li>
 </ul>
-<h3 class="md-h3">_反復ガイド</h3>
+<h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに注目し、<code>components:</code> トークン名で参照します。</p>
 <p>2.デフォルトのボディは<code>{typography.body}</code>、ウェイト400、<code>letter-spacing: 0.16px</code>です。追跡を削除しないでください。</p>
 <p>3.新しいセクションを導入するときは、<code>{colors.canvas}</code> (デフォルト) に配置するか、<code>{colors.surface-1}</code> (代替バンド) に配置するかを決定します。両面のリズムがリズムです。</p>

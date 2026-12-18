@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -296,7 +297,7 @@ footer a:hover{color:var(--text)}
 <li>主要なバンド間では垂直方向のリズムが<code>{spacing.section}</code> (96ピクセル) — すべてのページで共通です。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>プライマリ</strong> (<code>{colors.primary}</code> — #181d26): 主要なブランド カラー。プライマリ CTA 背景、h1/h2 表示タイプ、<code>{component.surface-dark}</code> バンドに使用されます。 「青、次に黒」ではありません。マーケティング システム全体では黒が基本です。</li>
 <li><strong>プライマリアクティブ</strong> (<code>{colors.primary-active}</code> — #0d1218): プライマリボタンの押下状態。</li>
@@ -334,9 +335,9 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>_システムは <strong>Haas / Haas Groot Disp</strong> (Airtable のライセンスを受けたディスプレイ + テキスト タイプ) を実行します。 Haas Groot Disp はディスプレイ サイズ (h1 / h2) をカバーします。 Haas Grotesk は 24 ピクセル以下のすべてをカバーします。フォールバック スタックは <code>-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Fira Sans&quot;, &quot;Droid Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif</code>.</p> を歩きます
-<p>価格設定面では、中程度のウェイト (475 / 575) で別個の <strong>Inter Display</strong> スタックが実行されます。これは、商用精度を示す意図的なサブシステムです。</p>
-<h4 class="md-h4">階層_</h4>
+<p>_システムは <strong>Haas / Haas Groot Disp</strong> (Airtable のライセンスを受けたディスプレイ + テキスト タイプ) を実行します。 Haas Groot Disp はディスプレイ サイズ (h1 / h2) をカバーします。 Haas Grotesk は 24 ピクセル以下のすべてをカバーします。フォールバック スタックは <code>-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Fira Sans&quot;, &quot;Droid Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif</code> を歩きます.
+</p><p>価格設定面では、中程度のウェイト (475 / 575) で別個の <strong>Inter Display</strong> スタックが実行されます。これは、商用精度を示す意図的なサブシステムです。</p>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>48ピクセル</td><td>500</td><td>1.1</td><td>0</td><td>記事ページ h2 — 第 2 層の編集見出し</td></tr><tr><td><code>{typography.display-lg}</code></td><td>40ピクセル</td><td>400</td><td>1.2</td><td>0</td><td>ホームページ h1 ヒーロー</td></tr><tr><td><code>{typography.display-md}</code></td><td>32ピクセル</td><td>400</td><td>1.2</td><td>0</td><td>プラットフォーム ページ h2 — 機能セクションの見出し</td></tr><tr><td><code>{typography.title-lg}</code></td><td>24ピクセル</td><td>400</td><td>1.35</td><td>0.12ピクセル</td><td>セクションのタイトル</td></tr><tr><td><code>{typography.title-md}</code></td><td>20ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>タブ付き機能カードのサブセクション タイトル</td></tr><tr><td><code>{typography.title-sm}</code></td><td>18ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>記事カードのタイトル</td></tr><tr><td><code>{typography.label-md}</code></td><td>16ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>デモカードのタイトル、リストのラベル</td></tr><tr><td><code>{typography.button}</code></td><td>16ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>標準 CTA ボタン ラベル</td></tr><tr><td><code>{typography.body-md}</code></td><td>14ピクセル</td><td>400</td><td>1.25</td><td>0</td><td>本文コピー、フッター リンク、トップナビゲーション項目</td></tr><tr><td><code>{typography.caption}</code></td><td>14ピクセル</td><td>500</td><td>1.35</td><td>0.16ピクセル</td><td>ライトキャプションとメタテキスト</td></tr><tr><td><code>{typography.legal}</code></td><td>13.12ピクセル</td><td>600</td><td>1.2</td><td>0</td><td>Cookie/法的 CTA ボタン</td></tr><tr><td><code>{typography.pricing-display}</code></td><td>44.8ピクセル</td><td>475</td><td>1.1</td><td>0</td><td>価格ページ h1</td></tr><tr><td><code>{typography.pricing-section}</code></td><td>28ピクセル</td><td>475</td><td>1.2</td><td>0</td><td>価格設定ページのセクションの見出し</td></tr><tr><td><code>{typography.pricing-card-title}</code></td><td>20ピクセル</td><td>475</td><td>1.3</td><td>0</td><td>価格帯カード プラン名</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <p>Haas システムでは、表示サイズのウェイト 400 が優先されます。40 ピクセルの h1 は <strong>太字ではありません</strong>。視覚的な強調は、サイズ、色のコントラスト、署名表面のカードに委ねられています。システムが重みを必要とする場合は、編集本文で 600 や 700 ではなく、500 (サブタイトル、ボタン、記事タイトル) にピボットします。唯一の真の太字 (600) は <code>{typography.legal}</code> にあります。これは、太字がマーケティングではなく、利用規約の表面のために予約されていることを示しています。</p>
@@ -344,7 +345,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>Haas Groot Disp と Haas Grotesk が利用できない場合は、<strong>Inter Display</strong> (変数) が両方に最も近いオープンソースの代替品になります。Haas のより厳しいキャップハイトに合わせて、行の高さを最大 5% 低く調整します。価格設定サブシステムについては、Inter Display を直接使用します。 macOS / iOS では、<strong>system-ui</strong> で十分です。 Windows では、チェーンは Segoe UI に移行します。これは、便利ですが、少しクールな代替品です。</p>
 <h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">間隔システム_</h4>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>基本単位:</strong> 4 ピクセル (すべての間隔は 4 の倍数にスナップ)。</li>
 <li><strong>トークン:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
@@ -366,7 +367,7 @@ footer a:hover{color:var(--text)}
 <p>_立面図の哲学は、<strong>カラーブロックが第一、影が二番目</strong>です。影は最小限です。奥行きは、白いキャンバスと署名表面のカードの間のコントラストに委ねられています。マーケティング システムのどこにも、柔らかな光、大気の影、高度の高い表現はありません。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
-<li><strong>縦のレインボー ストライプ</strong> は記事の主人公のみに表示されます。_<code>{colors.surface-dark-elevated}</code> にあるマルチカラーの縦の帯です。 これは単一ページの処理であり、システム全体の署名ではありません。</li>
+<li><strong>縦のレインボー ストライプ</strong> は記事の主人公のみに表示されます。<code>{colors.surface-dark-elevated}</code> にあるマルチカラーの縦の帯です。 これは単一ページの処理であり、システム全体の署名ではありません。</li>
 <li><strong>デモカード グリッドの深さとしての写真</strong>: すべてのカードには実際の製品 UI スクリーンショットまたはモックアップが含まれており、装飾効果ではなく、読みやすいアーティファクトの密度によって奥行きをもたらします。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
@@ -375,7 +376,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">写真の幾何学</h4>
 <p>デモカード グリッド内の製品 UI スクリーンショットは、ネイティブのアスペクト比 (通常は 4:3 または 16:10) を保持し、<code>{rounded.md}</code> コンテナに切り取られます。ヒーローのイラストは四捨五入せずに全幅に裁ち落としされます。記事カードのサムネイルは 16:9、<code>{rounded.md}</code> コーナーを使用します。紹介文のアバターは<code>{rounded.full}</code> (正円) を使用します。価格比較表の画像は、角丸なしの長方形のままです。</p>
 <h3 class="md-h3">コンポーネント</h3>
-<p>> <strong>ホバー状態は文書化されていません。</strong> グローバルなホバーなしポリシー (ステップ 6) に従って、以下のすべてのコンポーネント仕様には、デフォルト状態とアクティブ/押下状態のみが文書化されています。バリアントは、<code>components:</code> 前付の個別のエントリとして存在します。</p>
+<blockquote class="md-quote"><strong>ホバー状態は文書化されていません。</strong> グローバルなホバーなしポリシー (ステップ 6) に従って、以下のすべてのコンポーネント仕様には、デフォルト状態とアクティブ/押下状態のみが文書化されています。バリアントは、<code>components:</code> 前付の個別のエントリとして存在します。</blockquote>
 <p><strong><code>top-nav</code></strong> — 各ページの上部に固定された高さ 64 ピクセルの白いバー。 Airtable のワードマークは左側にあります。主要な水平メニュー (プラットフォーム、ソリューション、リソース、エンタープライズ、価格設定) は <code>{typography.body-md}</code> の中央左にあります。右側のクラスターには、「ブックデモ」アウトラインリンク、「無料サインアップ」<code>{component.button-primary}</code>、および「ログイン」テキストリンクがあります。ナビゲーションはどのページでも明るいままです — Airtable は暗いセクションではナビゲーションを反転しません。</p>
 <h4 class="md-h4">ボタン</h4>
 <p><strong><code>button-primary</code></strong> — 署名のプライマリ CTA。背景 <code>{colors.primary}</code> (黒に近い)、テキスト <code>{colors.on-primary}</code>、タイプ <code>{typography.button}</code>、パディング 16px × 24px、丸め <code>{rounded.lg}</code> (12px)。これは、すべてのヒーローに表示される「無料で始める」/「無料でサインアップ」ボタンです。これは、装飾的なものではなく、自信と最終的なものとして読み取れます。そのため、システムはこれを控えめに使用します (ビューポートごとに 1 つ)。</p>
@@ -387,8 +388,8 @@ footer a:hover{color:var(--text)}
 <p><strong><code>button-pricing-pill</code></strong> — 価格設定ページの CTA ファミリー。背景<code>{colors.canvas}</code>、テキスト<code>{colors.pricing-ink}</code>、角丸<code>{rounded.pill}</code> (9999px)、パディング12px × 24px。マーケティング システムで錠剤の形が現れるのは唯一の場所です。 これを価格設定サブシステム シグナリングの一部として扱います。</p>
 <p><strong><code>button-legal</code></strong> — Cookie 同意および法的バナー CTA。背景<code>{colors.link}</code>、テキスト<code>{colors.on-primary}</code>、タイプ<code>{typography.legal}</code> (13.12px / 600)、丸め<code>{rounded.xs}</code> (2px)、パディング12px × 10px。 2 ピクセルのコーナー半径と 600 のウェイトは、「これは必要なシステム サーフェスであり、デザインされたブランド サーフェスではない」ことを示しています。</p>
 <p><strong><code>button-icon-circular</code></strong> — <code>{colors.canvas}</code> 背景、ヘアライン枠、<code>{colors.ink}</code> アイコンが付いた 40 ピクセル × 40 ピクセルの円形ボタン。カルーセル コントロール、「共有」、および「戻る」アフォーダンスに使用されます。</p>
-<p><strong><code>text-link</code></strong> — <code>{colors.link}</code> のインライン本文リンク (#1b61c9、実際のリンクは青色)。デフォルトでは下線はありません。型は<code>{typography.body-md}</code>.</p>を継承します。
-<h4 class="md-h4">カードとコンテナ</h4>
+<p><strong><code>text-link</code></strong> — <code>{colors.link}</code> のインライン本文リンク (#1b61c9、実際のリンクは青色)。デフォルトでは下線はありません。型は<code>{typography.body-md}</code>を継承します。
+</p><h4 class="md-h4">カードとコンテナ</h4>
 <p><strong><code>hero-band</code></strong> — ページ全幅の白いキャンバスのヒーロー。表面カード、境界線、影、雰囲気のグラデーションはなく、見出し、小見出し、および主ボタンと副ボタンのペアが 96 ピクセルの空白に収まっているだけです。垂直パディング <code>{spacing.section}</code> (96px).</p>
 <p><strong><code>signature-coral-card</code></strong> — ホームページ上の大きなフルブリードのコーラル カード (「プロトタイプの速度での運用アプリ」)。背景<code>{colors.signature-coral}</code> (#aa2d00、ダークコーラル/オキサイドレッド)、テキスト<code>{colors.on-primary}</code>、丸みを帯びた<code>{rounded.lg}</code> (12ピクセル)、内部パディング<code>{spacing.xxl}</code> (48ピクセル)。 <code>{typography.display-md}</code> で h2 を運び、<code>{typography.body-md}</code> でのコピー、および CTA として <code>{component.button-secondary-on-dark}</code> をサポートします。</p>
 <p><strong><code>signature-forest-card</code></strong> — ホームページ上のコーラル カードのデモ グリッドの兄弟として使用される深緑色の署名カード (<code>{colors.signature-forest}</code> — #0a2e0e)。</p>
@@ -400,15 +401,15 @@ footer a:hover{color:var(--text)}
 <p><strong><code>article-card</code></strong> — 記事ページのトレンド ストーリー グリッド。背景<code>{colors.canvas}</code>、角丸<code>{rounded.md}</code> (10ピクセル)、内部パディング<code>{spacing.md}</code> (16ピクセル)。 各カードには、カラフルなイラスト付きサムネイル (16:9)、小さな大文字のカテゴリ タグ、<code>{typography.title-sm}</code> タ​​イトル、およびメタ行が含まれています。デスクトップで 3 アップ。</p>
 <p><strong><code>topic-filter-rail</code></strong> — 記事ページの左側のレール。幅 240 ピクセル、<code>{colors.canvas}</code> 背景、<code>{typography.body-md}</code>、縦にグループ化されたカテゴリ見出し (「マーケティング」、「製品」、「プロジェクト管理」、「運用」) とサブ箇条書き。アクティブなアイテムには小さな数値カウントのバッジが付いています。</p>
 <h4 class="md-h4">入力とフォーム</h4>
-<p><strong><code>text-input</code></strong> — 標準のテキスト入力。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.body-md}</code>、丸め<code>{rounded.sm}</code> (6px)、パディング12px × 16px、高さ44px。 <code>{colors.hairline}</code>.</p> の 1 ピクセルのヘアライン境界線
-<p><strong><code>text-input-focus</code></strong> — フォーカス状態。境界線を太くするか、<code>{colors.info-border}</code>.</p> に色を変更します
-<h4 class="md-h4">価格サブシステム</h4>
+<p><strong><code>text-input</code></strong> — 標準のテキスト入力。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.body-md}</code>、丸め<code>{rounded.sm}</code> (6px)、パディング12px × 16px、高さ44px。 <code>{colors.hairline}</code> の 1 ピクセルのヘアライン境界線.
+</p><p><strong><code>text-input-focus</code></strong> — フォーカス状態。境界線を太くするか、<code>{colors.info-border}</code> に色を変更します.
+</p><h4 class="md-h4">価格サブシステム</h4>
 <p><strong><code>pricing-tier-card</code></strong> — 標準層カード。背景<code>{colors.canvas}</code>、テキスト<code>{colors.pricing-ink}</code>、プラン名として<code>{typography.pricing-card-title}</code>、四捨五入<code>{rounded.md}</code> (10ピクセル)、内部パディング<code>{spacing.xl}</code> (32ピクセル)。プラン名、<code>{typography.pricing-display}</code> (44.8px / 475) の価格ブロック、機能チェックリスト、下部に <code>{component.button-pricing-pill}</code> が表示されます。</p>
 <p><strong><code>pricing-tier-card-featured</code></strong> — 注目の層 (通常は「チーム」または「ビジネス」)。背景が<code>{colors.surface-soft}</code>に移行します。アクセントの境界線やバッジはありません。背景のトーンの変化が唯一の信号です。</p>
 <p><strong><code>pricing-comparison-row</code></strong> — 価格ページの下部にある長い比較表の各行。左側の列のラベル。 4 つの計画列にわたるチェックマークまたは値。行ごとに 12 ピクセルの垂直パディング、行間のヘアライン区切り。</p>
 <h4 class="md-h4">ナビゲーションのバリエーション</h4>
-<p><strong><code>footer</code></strong> — ライト サーフェス (<code>{colors.canvas}</code>)、プラットフォーム / ソリューション / リソース / 学習 / 会社のサブツリーをカバーするデスクトップの 6 列のリンク リスト。垂直パディング <code>{spacing.section}</code> は、上部のリンク ブロックと下部の正当な行にわたって分割されます。 <code>{typography.body-md}</code>.</p> と入力します
-<p><strong><code>cta-band-light</code></strong> — フッター近くのライトグレーの「Airtable で構築を開始」CTA ストリップ。背景<code>{colors.surface-strong}</code> (#e0e2e6)、テキスト<code>{colors.ink}</code>、丸め<code>{rounded.lg}</code> (12ピクセル)、パディング<code>{spacing.xxl}</code> (48ピクセル)。 <code>{typography.display-md}</code> および <code>{component.button-primary}</code> に h2 を運びます。</p>
+<p><strong><code>footer</code></strong> — ライト サーフェス (<code>{colors.canvas}</code>)、プラットフォーム / ソリューション / リソース / 学習 / 会社のサブツリーをカバーするデスクトップの 6 列のリンク リスト。垂直パディング <code>{spacing.section}</code> は、上部のリンク ブロックと下部の正当な行にわたって分割されます。 <code>{typography.body-md}</code> と入力します.
+</p><p><strong><code>cta-band-light</code></strong> — フッター近くのライトグレーの「Airtable で構築を開始」CTA ストリップ。背景<code>{colors.surface-strong}</code> (#e0e2e6)、テキスト<code>{colors.ink}</code>、丸め<code>{rounded.lg}</code> (12ピクセル)、パディング<code>{spacing.xxl}</code> (48ピクセル)。 <code>{typography.display-md}</code> および <code>{component.button-primary}</code> に h2 を運びます。</p>
 <h4 class="md-h4">署名コンポーネント</h4>
 <p><strong>記事の垂直レインボー ストライプ ヒーロー</strong> — 記事ページのヒーローの扱い。 <code>{colors.surface-dark-elevated}</code> にあるさまざまな幅のマルチカラーの垂直バンド。 h1 + サブヘッド + CTA クラスターは、ストライプの上部中央左に位置します。これは単一ページのヒーロー処理であり、システム全体の署名ではありません。複数ページのパターンに昇格しないでください。</p>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
@@ -416,16 +417,16 @@ footer a:hover{color:var(--text)}
 <ul>
 <li><code>{component.button-primary}</code> をほぼ黒に保ちます。ブランドの主要 CTA は<code>{colors.primary}</code> であり、青いリンクではありません。これらを混同すると、自信に満ちたヒーローが混乱したヒーローに変わってしまいます。</li>
 <li><code>{component.button-primary}</code> は、ビューポートごとに 1 つのプライマリ アクション用に予約してください。このシステムは、ブランド アクション層での希少性を考慮して設計されています。</li>
-<li>_<code>{component.button-secondary}</code> (ヘアラインの輪郭のある白) を <code>{component.button-primary}</code> との自然なペアとして使用します。 2 つを合わせて Airtable の特徴的なボタン列を形成します。</li>
+<li><code>{component.button-secondary}</code> (ヘアラインの輪郭のある白) を <code>{component.button-primary}</code> との自然なペアとして使用します。 2 つを合わせて Airtable の特徴的なボタン列を形成します。</li>
 <li>空白をヒーローの雰囲気として信頼してください。ヒーロー バンドは意図的に穏やかです。グラデーションやメッシュ、雰囲気のある背景はありません。これに反すると、オフブランドとみなされます。</li>
-<li>_<code>{component.signature-coral-card}</code>、<code>{component.signature-forest-card}</code>、<code>{component.hero-card-dark}</code> を使用して、編集の単調さを打破します。 これらはブランドのボルテージを高める瞬間です。</li>
+<li><code>{component.signature-coral-card}</code>、<code>{component.signature-forest-card}</code>、<code>{component.hero-card-dark}</code> を使用して、編集の単調さを打破します。 これらはブランドのボルテージを高める瞬間です。</li>
 <li><code>{component.demo-grid-card}</code> グリッド内の高さを不均一に保ちます。均一な高さは仕様書のように感じられます。</li>
 <li>価格設定面を独自の言語として扱います。<code>{typography.pricing-display}</code>、<code>{typography.pricing-card-title}</code>、<code>{component.button-pricing-pill}</code> をまとめて保持します。これらを Haas Grotesk ボタン タイプと組み合わせると、サブシステムの音声が壊れます。</li>
 <li><code>{spacing.section}</code> (96 ピクセル) の垂直パディングを使用してすべての編集バンドを固定します。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
-<li>_<code>{colors.link}</code> (#1b61c9) をボタンの主色にしないでください。リンクの色です。主ボタンは <code>{colors.primary}</code> (#181d26、黒に近い) です。 link-blue をブランド アクションとして扱うことは、Airtable の CSS 変数を読み取るときに最もよくある間違いです。</li>
+<li><code>{colors.link}</code> (#1b61c9) をボタンの主色にしないでください。リンクの色です。主ボタンは <code>{colors.primary}</code> (#181d26、黒に近い) です。 link-blue をブランド アクションとして扱うことは、Airtable の CSS 変数を読み取るときに最もよくある間違いです。</li>
 <li>ヒーローにグラデーションの背景を追加しないでください。 Airtable のヒーローは白、終点です。メッシュ、オーロラ、スポットライト グラデーションはすべて、Airtable ではなく、「別の SaaS テンプレート」として読み取られます。</li>
 <li>表示ウェイトのタイプを太字にしないでください。 <code>{typography.display-xl}</code> と <code>{typography.display-lg}</code> は意図的にウェイト 400 / 500 になっており、マーケティング ページ テンプレートとして 700 回の読み取りになります。</li>
 <li>価格設定範囲外では <code>{rounded.pill}</code> を使用しないでください。これはサブシステム信号であり、一般的な半径オプションではありません。</li>
@@ -446,7 +447,7 @@ footer a:hover{color:var(--text)}
 <ul>
 <li>&lt; 768px; the menu opens as a full-screen sheet rather than a dropdown. で上部のナビゲーションが折りたたまれてハンバーガーになります
 </li><li>カード グリッドは、カードを縮小するのではなく、列を削減します。</li>
-<li>_<code>{component.feature-card-tabbed}</code> は、モバイルのコンテンツ ペインの上にタブ レールを再スタックします。</li>
+<li><code>{component.feature-card-tabbed}</code> は、モバイルのコンテンツ ペインの上にタブ レールを再スタックします。</li>
 <li>価格比較表は、&lt; 1024px; the four plan headers stay visible while body rows scroll. で水平スクロール可能なスワイプに変換されます
 </li></ul>
 <h4 class="md-h4">画像の動作</h4>
@@ -468,7 +469,7 @@ footer a:hover{color:var(--text)}
 <li>パステル デモ グリッド サーフェスの正確な 16 進値 (<code>{colors.signature-peach}</code>、<code>{colors.signature-mint}</code>、<code>{colors.signature-yellow}</code>、<code>{colors.signature-mustard}</code>) は、スクリーンショットのピクセル サンプリングから推測されます。 一部の製品の発売では、季節ごとにこれらの表面が入れ替わる場合があります。</li>
 <li>すべてのコンポーネントにわたるホバー動作は文書化されていません (グローバル非ホバー ポリシーに従って)。</li>
 <li>アニメーションと遷移のタイミングは対象外です。</li>
-<li>_<code>text-input-focus</code> を超えるフォーム検証状態は抽出されません。入力のエラー状態と成功状態を確認するには、専用のフォーム ページが必要です。</li>
+<li><code>text-input-focus</code> を超えるフォーム検証状態は抽出されません。入力のエラー状態と成功状態を確認するには、専用のフォーム ページが必要です。</li>
 <li>価格比較表のチェックマークのグリフと列区切りの幅は構造的に記述されていますが、トークンとして形式化されていません。</li>
 <li>CSS 変数 <code>--theme_button-background-primary: #1b61c9</code> は <code>:root</code> に存在しますが、マーケティング サイトのどこにもプライマリ CTA カラーとして使用されていません。代わりに、リンク/情報の色の役割にマップされます。今後の抽出で誤解を招く変数名を再度使用しないように、ここに文書化されています。</li>
 </ul></div>

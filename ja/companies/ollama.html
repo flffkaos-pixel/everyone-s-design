@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -301,8 +302,8 @@ footer a:hover{color:var(--text)}
 <li>最上位の「Max」プランの反転ダーク<code>{component.pricing-card-dark}</code>、ページごとに 1 回だけフラット ホワイト リズムを破る</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> <strong>ソース ページ:</strong> <code>/</code> (ホーム) および <code>/pricing</code>。 Chrome パレットは両方とも同一であり、コンテンツのみが異なります。</p>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<blockquote class="md-quote"><strong>ソース ページ:</strong> <code>/</code> (ホーム) および <code>/pricing</code>。 Chrome パレットは両方とも同一であり、コンテンツのみが異なります。</blockquote>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>ピュア ブラック</strong> (<code>{colors.primary}</code> — <code>#000000</code>): ブランド。すべてのプライマリ CTA、すべての黒い錠剤、ナビゲーション内のすべてのリンク、すべての固体アイコン。他に「ブランドカラー」はありません。</li>
 <li><strong>インクディープ</strong> (<code>{colors.ink-deep}</code> — <code>#090909</code>): 主要錠剤のプレス状態の黒 — 純粋より 1 ノッチ低い。</li>
@@ -346,12 +347,12 @@ footer a:hover{color:var(--text)}
 <p>SF Pro の丸みを帯びたディスプレイ + ボディを持たないシステム + システムのモノラル コードの組み合わせは、意図的に「純正 Apple」です。デザイン上の決定は、タイポグラフィーの決定を行わないことです。ブランドの表示面は、システムのドキュメントの雰囲気と競合します。</p>
 <h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>36ピクセル</td><td>500</td><td>1.11</td><td>0</td><td>ヒーロー見出し (「オープン モデルを使用して構築する最も簡単な方法」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>30ピクセル</td><td>500</td><td>1.2</td><td>0</td><td>主要セクションの見出し (「価格」、「よくある質問」)</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>24ピクセル</td><td>600</td><td>1.33</td><td>0</td><td>本文内のセクションの小見出し (「作業を自動化する」、「ローカルで開始。クラウドを拡張する。」)</td></tr><tr><td><code>{typography.heading-md}</code></td><td>20ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>価格帯名 (「Free」、「Pro」、「Max」)、カード タイトル</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>18ピクセル</td><td>500</td><td>1.56</td><td>0</td><td>よくある質問の質問ラベル、カード内のサブタイトル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>デフォルトの本文、FAQ の回答、段落のコピー</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16ピクセル</td><td>500</td><td>1.5</td><td>0</td><td>インライン強調、プライマリ ナビゲーション リンク</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.43</td><td>0</td><td>機能箇条書き (「データセンターグレードのハードウェアで大規模なモデルにアクセス」)、フッター リンク</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>14ピクセル</td><td>500</td><td>1.43</td><td>0</td><td>ボタン ラベル、価格カードの眉毛 (「難しいタスクをより速く解決する」)</td></tr><tr><td><code>{typography.caption-sm}</code></td><td>12ピクセル</td><td>400</td><td>1.33</td><td>0</td><td>フッターの著作権行、最小のメタ テキスト</td></tr><tr><td><code>{typography.code-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>インストール スニペット <code>curl</code> 行、ターミナル内コマンド</td></tr><tr><td><code>{typography.code-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.43</td><td>0</td><td>ターミナル出力ライン、インライン <code>&lt;code&gt;</code> チップ</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>500</td><td>1</td><td>0</td><td>システム全体のすべてのボタンのラベル</td></tr></tbody></table>
-<h4 class="md-h4">原則_</h4>
+<h4 class="md-h4">原則</h4>
 <p>タイポグラフィは、平らな白いキャンバス上で小さいサイズでも読みやすいように作成されています。 SF Pro Rounded の見出し面の柔らかい端子は、ブランド表現のほぼすべてを行っています。 20px 未満のものはすべてオペレーティング システムのデフォルトの sans に折りたたまれ、docs.ollama.com および Ollama CLI 独自のヘルプ テキストがターミナルに表示される方法と同じように表示されます。文字間隔の変化、表示のみのウェイト、斜体はほとんどなく、見出しと本文の比率が緊密に圧縮されている (36 → 30 → 24 → 20 → 16) ため、ページはマーケティング ピラミッドではなく、単一の読みやすい列として読み取れます。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>SF Pro Rounded は Apple ライセンスを取得しており、macOS/iOS でのみ出荷されます。他のシステムでは、<code>system-ui</code> (プラットフォームに応じて Segoe UI / Roboto / DejaVu Sans) に戻ります。Ollama は、Windows/Linux では見出しの面が若干異なって見えることを明示的に受け入れています。最も近いオープンソースの代替物は <strong>Nunito</strong> (丸みを帯びた幾何学模様、重み 500/600) です。ボディの面の場合、<strong>Inter</strong> は <code>system-ui</code> でレンダリングされたメトリクスにほぼ完全に一致します。 コードについては、<strong>JetBrains Mono</strong> または <strong>Fira Code</strong> が <code>ui-monospace</code>.</p> の正規のオープンソース代替品です。
-<h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">間隔システム_</h4>
+<p>SF Pro Rounded は Apple ライセンスを取得しており、macOS/iOS でのみ出荷されます。他のシステムでは、<code>system-ui</code> (プラットフォームに応じて Segoe UI / Roboto / DejaVu Sans) に戻ります。Ollama は、Windows/Linux では見出しの面が若干異なって見えることを明示的に受け入れています。最も近いオープンソースの代替物は <strong>Nunito</strong> (丸みを帯びた幾何学模様、重み 500/600) です。ボディの面の場合、<strong>Inter</strong> は <code>system-ui</code> でレンダリングされたメトリクスにほぼ完全に一致します。 コードについては、<strong>JetBrains Mono</strong> または <strong>Fira Code</strong> が <code>ui-monospace</code> の正規のオープンソース代替品です。
+</p><h3 class="md-h3">レイアウト</h3>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>基本単位:</strong> 8 ピクセル (インライン ギャップが狭い場合は、より細かい 2/4/6 ピクセルのステップが利用可能)</li>
 <li><strong>トークン (前付):</strong> <code>{spacing.xxs}</code> (2px) · <code>{spacing.xs}</code> (4px) · <code>{spacing.sm}</code> (8px) · <code>{spacing.md}</code> (12px) · <code>{spacing.lg}</code> (16px) · <code>{spacing.xl}</code> (24 ピクセル) · <code>{spacing.xxl}</code> (32 ピクセル) · <code>{spacing.section}</code> (88 ピクセル)</li>
@@ -371,7 +372,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">標高と深度</h3>
 <table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 — フラット</td><td>境界線も影もありません</td><td>ヒーロー、仕事を自動化、データは自分のもののまま、フッター — ページ全体での主要な扱い</td></tr><tr><td>1 — ヘアラインの境界線</td><td>1px ソリッド <code>{colors.hairline}</code></td><td>価格カード、FAQ 行区切り、端子モックアップ カード</td></tr><tr><td>2 — 反転ダーク</td><td><code>{colors.surface-dark}</code> 記入</td><td>ダークな「Max」価格設定カードとダークな CTA ストリップ — システムの唯一の「エレベーテッド」サーフェスでは、影ではなく色が使用されます</td></tr></tbody></table>
 <p>_システムにはドロップ シャドウの標高がまったくありません。何も持ち上げず、何も浮かず、何も重ねません。髪の生え際の境界線を超える唯一の奥行きの手がかりは、注意を引くために最上位の価格カードで使用されている単一の暗い表面です。</p>
-<h4 class="md-h4">装飾の深さ_</h4>
+<h4 class="md-h4">装飾の深さ</h4>
 <p>_このサイトには、伝統的な意味での装飾的な深さは事実上ゼロです。 「深さ」は完全に 2 つの繰り返しデバイスから生まれます:</p>
 <ul>
 <li><strong>手描きのラマ マスコット</strong> — ヒーローの上部に 1 回、各価格設定カードの上部に 1 回、「データはあなたのものです」セクションの鍵アイコンの横に 1 回表示されます。 これはシステム内の唯一のイラストです。</li>
@@ -389,7 +390,7 @@ footer a:hover{color:var(--text)}
 <li><strong>macOS 信号機のドット</strong> — 端末モックアップ カード内の 12 ピクセル (<code>{rounded.full}</code>) の 3 つの塗りつぶされた円。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
-<p>> <strong>システム ポリシーごとにホバー状態は文書化されていません</strong>。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</p>
+<blockquote class="md-quote"><strong>システム ポリシーごとにホバー状態は文書化されていません</strong>。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</blockquote>
 <h4 class="md-h4">ボタン</h4>
 <p><strong><code>button-primary</code></strong> — ユニバーサル Ollama CTA</p>
 <ul>
@@ -430,7 +431,7 @@ footer a:hover{color:var(--text)}
 <p><strong><code>command-tag</code></strong> — 小型インライン コマンド チップ</p>
 <ul>
 <li>背景<code>{colors.surface-soft}</code>、<code>{colors.ink}</code>内のテキスト<code>{typography.code-sm}</code>、パディング<code>6px 12px</code>、丸め<code>{rounded.full}</code>.</li>
-<li>_<code>ollama launch openclaw</code> サンプル チップおよび同様のインライン コマンド デモの「作業の自動化」セクション内で使用されます。</li>
+<li><code>ollama launch openclaw</code> サンプル チップおよび同様のインライン コマンド デモの「作業の自動化」セクション内で使用されます。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
 <p><strong><code>terminal-card</code></strong> — ホーム ページの唯一の「製品プレビュー」</p>
@@ -450,7 +451,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <p><strong><code>pricing-card-dark</code></strong> — 最大階層 (反転)</p>
 <ul>
-<li>_<code>pricing-card</code> と同じレイアウトですが、<code>{colors.surface-dark}</code> 背景、<code>{colors.on-dark}</code> テキスト、<code>{colors.on-dark-mute}</code> セカンダリ テキスト、_<code>{component.button-pill-on-dark}</code> CTA が含まれています。反転は、システムの単一の「ここを見てください」という合図です。</li>
+<li><code>pricing-card</code> と同じレイアウトですが、<code>{colors.surface-dark}</code> 背景、<code>{colors.on-dark}</code> テキスト、<code>{colors.on-dark-mute}</code> セカンダリ テキスト、<code>{component.button-pill-on-dark}</code> CTA が含まれています。反転は、システムの単一の「ここを見てください」という合図です。</li>
 </ul>
 <p><strong><code>feature-bullet</code></strong> — 価格表アイテム</p>
 <ul>
@@ -469,8 +470,8 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">インライン</h4>
 <p><strong><code>link-inline</code></strong> — 本文散文アンカー リンク</p>
 <ul>
-<li><code>{colors.ink}</code> 下線付きのテキスト。 デフォルトの装飾は<code>text-decoration: underline</code>.</li>です。
-</ul>
+<li><code>{colors.ink}</code> 下線付きのテキスト。 デフォルトの装飾は<code>text-decoration: underline</code>です。
+</li></ul>
 <p><strong><code>link-mute</code></strong> — 長い散文の二次アンカー</p>
 <ul>
 <li><code>{colors.body}</code> デフォルトで表示される下線付きのテキスト — FAQ の回答 (「<a href="mailto:hello@ollama.com">hello@ollama.com</a> を参照」) およびフッターで使用されます。</li>
@@ -512,9 +513,9 @@ footer a:hover{color:var(--text)}
 <li>長い形式のページをマーケティング クロムで埋めないでください。 FAQ の回答は<code>{colors.body}</code> body-md 散文にとどまり、装飾的なコンテナはありません。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
-<h4 class="md-h4">ブレークポイント_</h4>
+<h4 class="md-h4">ブレークポイント</h4>
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>デスクトップ-大</td><td>1280ピクセル以上</td><td>デフォルトのデスクトップ — 720 ピクセルのコンテンツ列、3 アップの価格グリッド</td></tr><tr><td>デスクトップ</td><td>1024ピクセル</td><td>同じレイアウト。ナビゲーションは水平のまま</td></tr><tr><td>タブレット</td><td>850ピクセル</td><td>価格は 3-up から 2-up + 1 に下がります。ナビ検索ピル圧縮</td></tr><tr><td>タブレット-ナロー</td><td>768ピクセル</td><td>価格は 1 アップ スタックまで下がります。プライマリ ナビゲーションがハンバーガーになります</td></tr><tr><td>モバイル</td><td>640ピクセル</td><td>ヒーローの見出しは <code>{typography.display-xl}</code> (36 ピクセル) から ~28 ピクセルに減少します。インストールスニペットラップ;セクションのパディングが引き締められます</td></tr></tbody></table>
-<h4 class="md-h4">_タッチターゲット_</h4>
+<h4 class="md-h4">タッチターゲット</h4>
 <p>すべてのインタラクティブ要素は、高さ 36 ～ 40 ピクセルの範囲で WCAG AA に適合します。 <code>{component.button-primary}</code> と <code>{component.button-secondary}</code> は高さ 36 ピクセル、水平方向のパディングが 20 ピクセルで、タップ可能な有効領域は約 36 × 80 ピクセルで、インライン パディングによる 44 × 44 ピクセルの AAA しきい値を超えています。 <code>{component.text-input}</code> は 40 ピクセルにあります。 <code>{component.search-pill}</code> は高さ 36 ピクセル、パディング 16 ピクセルに配置されます。フッター リンクは <code>{typography.caption-sm}</code> (12 ピクセル) を使用しますが、最大 32 ～ 36 ピクセルのタップ可能な行に対して最大 12 ピクセルの行の高さと最大 8 ピクセルの垂直パディングを受け取ります。</p>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
@@ -528,7 +529,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <p>唯一の画像アセットはラマのマスコットです (複数の解像度のラスター PNG: 16/32/48/64/180/192/512px)。ヒーローおよび価格カードでは、応答性に応じて拡大縮小するのではなく、固定ピクセル サイズでレンダリングされます。ブランド資産は、ヒーロー画像ではなくロゴのように扱われます。</p>
-<h3 class="md-h3">_反復ガイド</h3>
+<h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに焦点を当てます。前付から YAML エントリを取得し、すべてのプロパティが解決されることを確認します。</p>
 <p>2.コンポーネント名とトークンを直接参照します (<code>{colors.primary}</code>、<code>{component.button-primary-active}</code>、<code>{rounded.full}</code>)。言い換えはしないでください。</p>
 <p>3.編集後に <code>npx @google/design.md lint DESIGN.md</code> を実行します — <code>broken-ref</code>、<code>contrast-ratio</code>、<code>orphaned-tokens</code> の警告は問題に自動的にフラグを立てます。</p>

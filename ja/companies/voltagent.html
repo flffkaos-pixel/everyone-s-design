@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -300,7 +301,7 @@ footer a:hover{color:var(--text)}
 <li>ボタンは 6 ピクセルの丸い長方形です (錠剤ではありません)。インライン ステータス タグのみが 9999 ピクセルのフル ピルを使用します。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>エレクトリック グリーン</strong> (<code>{colors.primary}</code> — <code>#00d992</code>): 単一ブランドのアクセント。すべての主要な CTA、すべてのステータス ピル、すべての「ライブ」インジケーター、ブランドの稲妻のグリフそのもの。予約済み</li>
 <li><strong>プライマリ ソフト</strong> (<code>{colors.primary-soft}</code> — <code>#2fd6a1</code>): ボタン ゴースト バリアントおよびツールチップ/フォーカス インジケーター内で使用される、少し落ち着いた緑色。</li>
@@ -328,7 +329,7 @@ footer a:hover{color:var(--text)}
 <p>2 つの顔がシステムを担っています:</p>
 <p>1。すべてのディスプレイ、ボディ、ボタン、リンクの役割の <strong>Inter</strong>。ウェイト 400 / 500 / 600 / 700 がワーキング セットです。ページ全体で有効になっている OpenType 機能 <code>&quot;calt&quot;</code> および <code>&quot;rlig&quot;</code> とともに使用すると、幾何学的な合字と文脈に応じた代替文字が正しく表示されます。</p>
 <p>2. <strong>SF Mono</strong> (<code>SFMono-Regular</code> with Menlo / Monaco / Consolas / Liberation Mono フォールバック) インライン コード、コマンド スニペット、端末モックアップ、およびブランドの数値カウンター用。ウェイト 400 / 549 / 550 / 700 が存在します。珍しい 549 / 550 のサブボールドウェイトは、モノラルに「通常よりもわずかに重い」音声を与えて強調します。</p>
-<h4 class="md-h4">階層_</h4>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>60ピクセル</td><td>400</td><td>60ピクセル</td><td>-0.65ピクセル</td><td>ヒーローの見出し (「AI エージェント エンジニアリング プラットフォーム」)。</td></tr><tr><td><code>{typography.display-lg}</code></td><td>36ピクセル</td><td>400</td><td>40ピクセル</td><td>-0.9ピクセル</td><td>セクションの見出し。</td></tr><tr><td><code>{typography.display-md}</code></td><td>24ピクセル</td><td>700</td><td>32ピクセル</td><td>-0.6ピクセル</td><td>サブセクション/カードタイトルが表示されます。</td></tr><tr><td><code>{typography.display-sm}</code></td><td>20ピクセル</td><td>600</td><td>28ピクセル</td><td>0</td><td>密集したグリッド内のカード タイトル。</td></tr><tr><td><code>{typography.eyebrow-mono}</code></td><td>14ピクセル</td><td>600</td><td>20ピクセル</td><td>2.52ピクセル</td><td>大文字の眉タグ (「必要なものすべて」)。</td></tr><tr><td><code>{typography.eyebrow-uppercase}</code></td><td>18ピクセル</td><td>600</td><td>28ピクセル</td><td>0.45ピクセル</td><td>ヒーローのサブセクションの上にある大きな大文字の眉毛。</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>400</td><td>28ピクセル</td><td>0</td><td>段落をリードします。</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>26ピクセル</td><td>0</td><td>デフォルトの本文段落。</td></tr><tr><td><code>{typography.body-md-strong}</code></td><td>16ピクセル</td><td>600</td><td>24ピクセル</td><td>0</td><td>太字のインライン本文。</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>20ピクセル</td><td>0</td><td>二次本体。</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>14ピクセル</td><td>600</td><td>23ピクセル</td><td>0</td><td>太字のキャプション/ピルタグラベル。</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>16ピクセル</td><td>0</td><td>細かい文字。</td></tr><tr><td><code>{typography.caption-strong}</code></td><td>12ピクセル</td><td>500</td><td>16ピクセル</td><td>0</td><td>太字のキャプション。</td></tr><tr><td><code>{typography.code}</code></td><td>13ピクセル</td><td>400</td><td>18ピクセル</td><td>0</td><td>コードブロック、インラインコマンドスニペット。</td></tr><tr><td><code>{typography.code-strong}</code></td><td>13ピクセル</td><td>550</td><td>16ピクセル</td><td>0</td><td>インライン コードを強調しました (SF Mono の「ほぼ太字」の重み)。</td></tr><tr><td><code>{typography.button-md}</code></td><td>16ピクセル</td><td>600</td><td>24ピクセル</td><td>0</td><td>ボタンのラベル。</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
@@ -441,7 +442,7 @@ footer a:hover{color:var(--text)}
 <li>背景<code>{colors.canvas}</code>、2ピクセルの実線<code>{colors.primary}</code>の上下の境界線。ブランド唯一のクロマチックディバイダー。</li>
 </ul>
 <h4 class="md-h4">例 (説明)</h4>
-<p>> 自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<blockquote class="md-quote">自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — デフォルトの価格帯カード。 ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
 <ul>
 <li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>borderColor</code>、<code>rounded</code>、<code>padding</code></li>
@@ -483,7 +484,7 @@ footer a:hover{color:var(--text)}
 <li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code>、<code>typography</code></li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
-<h4 class="md-h4">_実行</h4>
+<h4 class="md-h4">実行</h4>
 <ul>
 <li><code>{colors.primary}</code> (<code>#00d992</code>) は、すべてのプライマリ CTA、稲妻ロゴ グリフ、ライブ ステータス インジケーター用に予約します。緑はブランドの重心です。</li>
 <li>濃い色の <code>{colors.canvas}</code> (<code>#101010</code>) を唯一のページ表面として使用します。ライトモードのリズムはありません。</li>

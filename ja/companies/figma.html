@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -296,8 +297,8 @@ footer a:hover{color:var(--text)}
 <li>カラーブロック ページのリズム (ホーム): 白のヒーロー → マーキー ストリップ → 白のフィーチャー → ライム システム ブロック → 海軍船舶製品ブロック → コーラル開発者ブロック → 白のテンプレート グリッド → 白のフッター。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> ソース ページ: figma.com (ホーム)、/design/、/figjam/brainstorming-tool/、/pricing/、/contact/。</p>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<blockquote class="md-quote">ソース ページ: figma.com (ホーム)、/design/、/figjam/brainstorming-tool/、/pricing/、/contact/。</blockquote>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>黒</strong> ({colors.primary}): システムのプライマリ。 すべての主要 CTA、すべての見出し、すべての本文行、マーキー ストリップ、暗いセクションの逆キャンバス。</li>
 <li><strong>白</strong> ({colors.on-primary}): 黒い表面の反転テキスト。また、2 番目のピル ボタンの前景として使用されるキャンバスの色 (<code>{components.button-secondary}</code>)。</li>
@@ -336,7 +337,7 @@ footer a:hover{color:var(--text)}
 <li><strong>figmaMono</strong> — 独自の等空間。フォールバック<code>figmaMono Fallback, SF Mono, menlo</code>。 眉毛のラベルとキャプションにのみ使用され、常に大文字で、文字間隔は正の値になります。</li>
 </ul>
 <p>OpenType <code>kern</code> はすべての役割にわたって有効です。</p>
-<h4 class="md-h4">階層_</h4>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>86ピクセル</td><td>340</td><td>1.00</td><td>-1.72ピクセル</td><td>ヒーローの見出し (ホーム、FigJam)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>64ピクセル</td><td>340</td><td>1.10</td><td>-0.96ピクセル</td><td>セクション冒頭の見出し</td></tr><tr><td><code>{typography.headline}</code></td><td>26ピクセル</td><td>540</td><td>1.35</td><td>-0.26ピクセル</td><td>カラーブロック内のストーリーブロックのタイトル</td></tr><tr><td><code>{typography.subhead}</code></td><td>26ピクセル</td><td>340</td><td>1.35</td><td>-0.26ピクセル</td><td>見出しに近い規模の長いイントロ段落</td></tr><tr><td><code>{typography.card-title}</code></td><td>24ピクセル</td><td>700</td><td>1.45</td><td>0</td><td>価格帯のタイトル、機能カードのタイトル</td></tr><tr><td><code>{typography.body-lg}</code></td><td>20ピクセル</td><td>330</td><td>1.40</td><td>-0.14ピクセル</td><td>ヒーローの本文のコピー、お問い合わせフォームのラベル</td></tr><tr><td><code>{typography.body}</code></td><td>18ピクセル</td><td>320</td><td>1.45</td><td>-0.26ピクセル</td><td>デフォルトの本文</td></tr><tr><td><code>{typography.body-sm}</code></td><td>16ピクセル</td><td>330</td><td>1.45</td><td>-0.14ピクセル</td><td>カード本文、フッター リンク リスト</td></tr><tr><td><code>{typography.link}</code></td><td>20ピクセル</td><td>480</td><td>1.40</td><td>-0.10ピクセル</td><td>インラインリンクの強調</td></tr><tr><td><code>{typography.button}</code></td><td>20ピクセル</td><td>480</td><td>1.40</td><td>-0.10ピクセル</td><td>すべてのピル ボタン (プライマリおよびセカンダリ)</td></tr><tr><td><code>{typography.eyebrow}</code></td><td>18ピクセル</td><td>400</td><td>1.30</td><td>0.54ピクセル</td><td>figmaMono 大文字セクション眉毛</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>1.00</td><td>0.60ピクセル</td><td>figmaMono 大文字のキャプション、フッター列見出し</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
@@ -348,15 +349,15 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>figmaSans / figmaMono にアクセスせずに実装する場合、適切なオープンソース代替品は、サンの場合は <strong>Inter</strong> (または <strong>Geist</strong>)、モノの場合は <strong>JetBrains Mono</strong> (または <strong>Geist Mono</strong>) です。 可変ウェイトの Inter は、figmaSans が使用する細粒度のウェイト軸とほぼ一致しています。 Inter のわずかに高い x-height を補うために、行の高さを手動で ~0.02 下げて調整することを期待してください。</p>
 <h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">間隔システム_</h4>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>ベースユニット</strong>: 8px.</li>
 <li><strong>トークン (前付)</strong>: <code>{spacing.hair}</code> 1px · <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
 <li>セクション内部のパディング: カラーブロック セクションの<code>{spacing.xxl}</code> (48ピクセル)。</li>
 <li>カード内部のパディング: 価格カードとテンプレート タイルの <code>{spacing.lg}</code> (24 ピクセル)。</li>
 <li>フォーム入力パディング: <code>{spacing.sm}</code> 縦 12 ピクセル、横 14 ピクセル</li>
-<li>ボタン パディング: ピル ボタンの場合は <code>{spacing.xs}</code> 垂直 8 ピクセル、水平 24 ピクセル <code>{spacing.lg}</code> で抽出された非対称 <code>8px 18px 10px</code> は、錠剤の内側でタイプを光学的に微調整します。</li>
-<li>ユニバーサル リズム定数: , <code>button-secondary</code><code>{spacing.section}</code> (96px) — 主要なコンテンツ セクション間の垂直方向のギャップは、ホーム、価格設定、および FigJam ページにわたって保持されます。</li>
+<li>ボタン パディング: ピル ボタンの場合は <code>{spacing.xs}</code> 垂直 8 ピクセル、水平 24 ピクセル <code>{spacing.lg}</code> で抽出された非対称 <code>8px 18px 10px</code> <code>button-secondary</code> は、錠剤の内側でタイプを光学的に微調整します。</li>
+<li>Universal rhythm constant: <code>{spacing.section}</code> (96px) — the vertical gap between major content sections holds across home, pricing, and FigJam pages.</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
@@ -413,8 +414,8 @@ footer a:hover{color:var(--text)}
 <li>背景<code>{colors.accent-magenta}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.pill}</code>、パディング10ピクセル18ピクセル。</li>
 </ul>
 <h4 class="md-h4">価格タブ</h4>
-<p><strong><code>pricing-tab-default</code></strong> + <strong><code>pricing-tab-selected</code></strong> — <code>/pricing/</code>.</p> でスターター / プロフェッショナル / 組織 / エンタープライズを切り替えるピルトグル
-<ul>
+<p><strong><code>pricing-tab-default</code></strong> + <strong><code>pricing-tab-selected</code></strong> — <code>/pricing/</code> でスターター / プロフェッショナル / 組織 / エンタープライズを切り替えるピルトグル.
+</p><ul>
 <li>デフォルト: <code>{colors.canvas}</code> 背景、<code>{colors.ink}</code> テキスト、角丸<code>{rounded.pill}</code>.</li>
 <li>選択済み: <code>{colors.primary}</code> 背景、<code>{colors.on-primary}</code> テキスト — <code>button-primary</code> とまったく同じ表面であり、選択したタブがパッシブな状態ではなく、アクティブな CTA のように感じられます。</li>
 </ul>
@@ -425,8 +426,8 @@ footer a:hover{color:var(--text)}
 <li>フォーカスされた状態は同じサーフェスを保持します — フォーカスは塗りつぶしの変更ではなく、リングを介して伝達されます。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p><strong><code>pricing-card</code></strong> — <code>/pricing/</code>.</p> の各層
-<ul>
+<p><strong><code>pricing-card</code></strong> — <code>/pricing/</code> の各層.
+</p><ul>
 <li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code>。影付けではなく<code>{colors.hairline}</code>でストロークしました。</li>
 </ul>
 <p><strong><code>pricing-card-feature-row</code></strong> — 比較テーブル内の 1 行。</p>
@@ -484,9 +485,9 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li><code>{colors.primary}</code> は、本物のプライマリ CTA および選択された州 (_<code>pricing-tab-selected</code>) 用に予約します。装飾的なアクセントとして使用しないでください。</li>
+<li><code>{colors.primary}</code> は、本物のプライマリ CTA および選択された州 (<code>pricing-tab-selected</code>) 用に予約します。装飾的なアクセントとして使用しないでください。</li>
 <li>ストーリー セクションを導入するときは、<code>{colors.block-*}</code> ファミリーから<strong>1つ</strong>のカラー ブロックを選択し、<code>{rounded.lg}</code> のコーナーと<code>{spacing.xxl}</code> の内部パディングでコンテンツ幅全体に広がるようにします。</li>
-<li>_<code>figmaSans</code> を可変の重みで入力し続けます。階層を表現するには 320、330、340、480、540、700 から選択します。このセット以外の中間の重みは避けてください。</li>
+<li><code>figmaSans</code> を可変の重みで入力し続けます。階層を表現するには 320、330、340、480、540、700 から選択します。このセット以外の中間の重みは避けてください。</li>
 <li><code>figmaMono</code> は眉毛とキャプションにのみ使用し、必ず大文字で、文書化された正の文字間隔を使用してください。</li>
 <li>すべての CTA を錠剤 (<code>{rounded.pill}</code>) として、すべてのアイコン ボタンを円 (<code>{rounded.full}</code>) として構成します。</li>
 <li>2 つのカラー ブロックごとにページが <strong>白いキャンバスに戻る</strong>ようにして、各ブロックが意図的に読み取れるようにします。</li>
@@ -499,17 +500,17 @@ footer a:hover{color:var(--text)}
 <li>文書化された<code>{colors.block-*}</code>パレットおよび<code>{colors.accent-magenta}</code>以外の新しいアクセントカラーを導入しないでください。たとえば、飽和したブランド オレンジを追加すると、システムが壊れます。</li>
 <li>単一のビューポート内に表示される複数のカラー ブロックを組み合わせないでください。Figma のペースにより、常に白いキャンバスがカラー ブロックを分離します。</li>
 <li>CTA を四角形にしないでください。 四角いボタンは別のブランドとして表示されます。</li>
-<li>_<code>figmaMono</code> を本文に含めないでください。これは分類ツールであり、読み上げ書体ではありません。</li>
+<li><code>figmaMono</code> を本文に含めないでください。これは分類ツールであり、読み上げ書体ではありません。</li>
 <li><code>pricing-tab-selected</code> の黒い塗りつぶしを色付きのタブに置き換えないでください。ブランド パターンは「選択 = プライマリ サーフェス」です。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>4K</td><td>1920ピクセル</td><td>コンテンツの最大幅は 1280 ピクセルに保たれます。溝を拡張</td></tr><tr><td>デスクトップXL</td><td>1440ピクセル</td><td>デフォルトのデスクトップ レイアウト</td></tr><tr><td>デスクトップ</td><td>1400ピクセル</td><td>比較テーブルの列幅が正規化されます</td></tr><tr><td>デスクトップS</td><td>1280ピクセル</td><td>4 層以上のグリッドを維持した価格設定</td></tr><tr><td>タブレット</td><td>960ピクセル</td><td>価格は4アップ→2アップと崩壊。ナビがハンバーガーになります</td></tr><tr><td>モバイルL</td><td>768ピクセル</td><td>カラーブロック セクションはフルブリードになります (端の角が丸くなりません)</td></tr><tr><td>モバイル</td><td>560ピクセル</td><td>Display-xl は 86 ピクセルから最大 48 ピクセルに減少します。錠剤の CTA は全角になります</td></tr><tr><td>モバイルXS</td><td>559ピクセル</td><td>2 列のフッターを 1 列に折りたたむ</td></tr></tbody></table>
-<h4 class="md-h4">タッチターゲット_</h4>
+<h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>ピル ボタン (<code>button-primary</code>、<code>button-secondary</code>) は、すべてのビューポートにわたって最小 44 ピクセルのタップ高さを維持します。これは、<code>{typography.button}</code> 20 ピクセルの行の高さと文書化された垂直パディングを組み合わせることで実現されます。</li>
 <li>円形アイコン ボタン (<code>button-icon-circular</code>) は、デスクトップでは 40 ピクセルですが、タッチ ビューポートでは 44 ピクセルまで拡大されます。</li>
-<li>_<code>/contact/</code> のフォーム入力の最小タップ ターゲットは高さ 48 ピクセルです。</li>
+<li><code>/contact/</code> のフォーム入力の最小タップ ターゲットは高さ 48 ピクセルです。</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
@@ -525,13 +526,13 @@ footer a:hover{color:var(--text)}
 <li>付箋スタイルの FigJam サムネイルは、ブレークポイント間でわずかに軸から外れた回転を維持します。回転はブランドのシグナルであり、デスクトップのみの繁栄ではありません。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに注目し、<code>components:</code> トークン名 (_<code>{components.button-primary}</code>、<code>{components.color-block-section}</code>) で参照します。</p>
+<p>1.一度に 1 つのコンポーネントに注目し、<code>components:</code> トークン名 (<code>{components.button-primary}</code>、<code>{components.color-block-section}</code>) で参照します。</p>
 <p>2.新しいセクションを導入するときは、<strong>最初に</strong>、どの<code>{colors.block-*}</code> トークンを配置するかを決定します。表面の選択は最も重要な決定です。</p>
 <p>3.デフォルトの本文タイプは <code>{typography.body}</code> です。カラー ブロック内でのみ <code>{typography.subhead}</code> または <code>{typography.headline}</code> に到達します。</p>
-<p>4. 編集後に <code>npx @google/design.md lint DESIGN.md</code> を実行します。_<code>broken-ref</code>、<code>contrast-ratio</code>、<code>orphaned-tokens</code> の警告が自動的に発行されます。</p>
+<p>4. 編集後に <code>npx @google/design.md lint DESIGN.md</code> を実行します。<code>broken-ref</code>、<code>contrast-ratio</code>、<code>orphaned-tokens</code> の警告が自動的に発行されます。</p>
 <p>5.新しいバリアントを個別のコンポーネント エントリとして追加します (<code>-pressed</code>、<code>-selected</code>)。散文の中に埋め込まないでください。</p>
-<p>6. <code>{colors.primary}</code> を希少なものにしておきます。 2 つの <code>button-primary</code> インスタンスが同じビューポートに表示される場合、セクションは過剰な処理を行っています。一方を <code>button-secondary</code>.</p> に中立化します。
-<p>7。 <code>{colors.accent-magenta}</code> を単発カラーとして扱います。プロモーション CTA はページごとに 1 つであり、2 つではありません。</p>
+<p>6. <code>{colors.primary}</code> を希少なものにしておきます。 2 つの <code>button-primary</code> インスタンスが同じビューポートに表示される場合、セクションは過剰な処理を行っています。一方を <code>button-secondary</code> に中立化します。
+</p><p>7。 <code>{colors.accent-magenta}</code> を単発カラーとして扱います。プロモーション CTA はページごとに 1 つであり、2 つではありません。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
 <li><code>{colors.block-*}</code> の正確なパステル 16 進値は、スクリーンショットのピクセルから導出されます。実稼働ソースは、CSS 変数を介して公開されていない名前付きトークンを使用している可能性があります。文書化された 16 進値は、正確なブランド仕様ではなく、忠実な近似値として扱ってください。</li>

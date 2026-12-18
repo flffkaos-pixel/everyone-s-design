@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -297,7 +298,7 @@ footer a:hover{color:var(--text)}
 <li>Documentation pages add a sticky 240px <code>{component.doc-sidebar}</code> with rounded outline-icon section nav and an &quot;Ask PostHog AI&quot; CTA at the top</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
-<p>&gt; <strong>Source pages:</strong> <code>/</code> (home), <code>/pricing</code> (pricing detail), <code>/docs/product-analytics</code> (docs article), <code>/workflows</code> (product feature page). The chrome palette is identical across all four pages — only doc-specific accents (callout-banner pastels, code-block dark surface) appear exclusively inside the docs experience.</p>
+<blockquote class="md-quote"><strong>Source pages:</strong> <code>/</code> (home), <code>/pricing</code> (pricing detail), <code>/docs/product-analytics</code> (docs article), <code>/workflows</code> (product feature page). The chrome palette is identical across all four pages — only doc-specific accents (callout-banner pastels, code-block dark surface) appear exclusively inside the docs experience.</blockquote>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
 <li><strong>PostHog Yellow</strong> (<code>{colors.primary}</code> — <code>#f7a501</code>): the universal primary CTA. Sticky &quot;Get started — free&quot; pill in the top-right of every nav, hero CTAs, pricing-tier subscribe buttons, footer signup pill. The system&#x27;s only saturated chromatic moment.</li>
@@ -386,7 +387,7 @@ footer a:hover{color:var(--text)}
 <li><strong>Section illustrations</strong> on the home page — small hedgehog vignettes paired with each &quot;Understand product usage&quot; / &quot;Build sticky habits&quot; / &quot;Test before launch&quot; feature row.</li>
 </ul>
 <h3 class="md-h3">Components</h3>
-<p>&gt; <strong>No hover states documented</strong> per system policy. Each spec covers Default and Active/Pressed only.</p>
+<blockquote class="md-quote"><strong>No hover states documented</strong> per system policy. Each spec covers Default and Active/Pressed only.</blockquote>
 <h4 class="md-h4">Buttons</h4>
 <p><strong><code>button-primary</code></strong> — the universal PostHog CTA</p>
 <ul>
@@ -585,7 +586,7 @@ footer a:hover{color:var(--text)}
 <li>문서 페이지는 둥근 윤곽선 아이콘 섹션 탐색 기능과 상단에 "PostHog AI에 문의" CTA가 있는 고정 240px <code>{component.doc-sidebar}</code>을 추가합니다</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> <strong>소스 페이지:</strong> <code>/</code>(홈), <code>/pricing</code>(가격 세부 정보), <code>/docs/product-analytics</code>(문서 문서), <code>/workflows</code>(제품 기능 페이지). 크롬 팔레트는 4개 페이지 모두에서 동일합니다. 문서 관련 강조(콜아웃 배너 파스텔, 코드 블록 어두운 표면)만 문서 환경 내에만 나타납니다.</p>
+<blockquote class="md-quote"><strong>소스 페이지:</strong> <code>/</code>(홈), <code>/pricing</code>(가격 세부 정보), <code>/docs/product-analytics</code>(문서 문서), <code>/workflows</code>(제품 기능 페이지). 크롬 팔레트는 4개 페이지 모두에서 동일합니다. 문서 관련 강조(콜아웃 배너 파스텔, 코드 블록 어두운 표면)만 문서 환경 내에만 나타납니다.</blockquote>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
 <li><strong>PostHog Yellow</strong> (<code>{colors.primary}</code> — <code>#f7a501</code>): 범용 기본 CTA. 모든 탐색 오른쪽 상단에 고정된 "시작하기 - 무료" 알약, 주요 CTA, 가격 등급 구독 버튼, 바닥글 가입 알약. 시스템의 유일한 포화 색채 모멘트입니다.</li>
@@ -628,7 +629,7 @@ footer a:hover{color:var(--text)}
 <p><strong>ui-monospace</strong> + <strong>소스 코드 프로</strong>는 14px/1.43 줄 높이의 코드 샘플과 인라인 코드 칩을 전달합니다. Source Code Pro는 명시적 디스플레이 고정폭입니다. ui-monospace는 인라인 <code>&lt;code&gt;</code> 칩을 처리합니다.</p>
 <p>브랜드 고유의 선택은 <strong>혼합 무게 사다리</strong>(400/500/600/700/800)입니다. 대부분의 크롬은 400~700 대역에 속하며 무게 800은 가정의 더 큰 디스플레이 헤드라인과 가격에만 예약되어 있습니다. 이는 시스템에 "엔지니어링 블로그" 느낌을 줍니다. 계층 구조는 크기보다 무게 대비를 통해 구축됩니다.</p>
 <h4 class="md-h4">계층</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xl}</code></td><td>36px</td><td>700</td><td>1.5</td><td>0</td><td>히어로 헤드라인("제품을 만드는 새로운 방법")</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>24px</td><td>800</td><td>1.33</td><td>-0.6px</td><td>섹션 헤드라인, 가격 책정 계층 이름</td></tr><tr><td>_<code>{typography.heading-lg}</code></td><td>21px</td><td>700</td><td>1.4</td><td>-0.5px</td><td>하위 섹션 제목, 문서 기사 H2</td></tr><tr><td>_<code>{typography.heading-md}</code></td><td>20픽셀</td><td>700</td><td>1.4</td><td>0</td><td>카드 그룹 제목, 그리드 내 제목</td></tr><tr><td>_<code>{typography.heading-sm}</code></td><td>18px</td><td>700</td><td>1.5</td><td>0(대문자)</td><td>섹션 눈썹("제품 사용법 이해")</td></tr><tr><td>_<code>{typography.heading-sm-mixed}</code></td><td>18px</td><td>600</td><td>1.56</td><td>0</td><td>대소문자 혼합(대문자 변환 없음)의 카드 제목</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>본문 문구, 기본 단락</td></tr><tr><td>_<code>{typography.body-strong}</code></td><td>16px</td><td>600</td><td>1.5</td><td>0</td><td>인라인 강조, 기본 탐색 링크, 인카드 라벨</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>15px</td><td>400</td><td>1.71</td><td>0</td><td>문서 기사 본문, 마케팅 카드 설명</td></tr><tr><td>_<code>{typography.body-sm-strong}</code></td><td>15px</td><td>600</td><td>1.71</td><td>0</td><td>문서 기사 내부의 하위 섹션 강조</td></tr><tr><td>_<code>{typography.body-xs}</code></td><td>14px</td><td>500</td><td>1.43</td><td>0</td><td>문서 사이드바 항목, 메타데이터, 목록 내 캡션</td></tr><tr><td>_<code>{typography.caption-md}</code></td><td>14px</td><td>700</td><td>1.71</td><td>0</td><td>카드 눈썹, 링크 클러스터 헤더</td></tr><tr><td>_<code>{typography.caption-sm}</code></td><td>13px</td><td>500</td><td>1.5</td><td>0</td><td>압축 메타데이터 캡션</td></tr><tr><td>_<code>{typography.caption-xs}</code></td><td>12px</td><td>600</td><td>1.33</td><td>0(대문자)</td><td>인라인 배지 라벨</td></tr><tr><td>_<code>{typography.utility-xs}</code></td><td>12px</td><td>700</td><td>1.33</td><td>0(대문자)</td><td>섹션-눈썹 유틸리티 텍스트, 바닥글 카테고리 헤더</td></tr><tr><td>_<code>{typography.link-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>인라인 본문 앵커 링크</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>14px</td><td>700</td><td>1.5</td><td>0</td><td>표준 기본/보조 버튼 라벨</td></tr><tr><td>_<code>{typography.button-sm}</code></td><td>13px</td><td>500</td><td>1</td><td>0</td><td>알약칩/콤팩트 CTA</td></tr><tr><td>_<code>{typography.code-sm}</code></td><td>14px</td><td>400</td><td>1.43</td><td>0</td><td>코드 블록 내용</td></tr><tr><td>_<code>{typography.code-xs}</code></td><td>14px</td><td>500</td><td>1.43</td><td>0</td><td>인라인 코드 칩</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>36px</td><td>700</td><td>1.5</td><td>0</td><td>히어로 헤드라인("제품을 만드는 새로운 방법")</td></tr><tr><td><code>{typography.display-lg}</code></td><td>24px</td><td>800</td><td>1.33</td><td>-0.6px</td><td>섹션 헤드라인, 가격 책정 계층 이름</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>21px</td><td>700</td><td>1.4</td><td>-0.5px</td><td>하위 섹션 제목, 문서 기사 H2</td></tr><tr><td><code>{typography.heading-md}</code></td><td>20픽셀</td><td>700</td><td>1.4</td><td>0</td><td>카드 그룹 제목, 그리드 내 제목</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>18px</td><td>700</td><td>1.5</td><td>0(대문자)</td><td>섹션 눈썹("제품 사용법 이해")</td></tr><tr><td><code>{typography.heading-sm-mixed}</code></td><td>18px</td><td>600</td><td>1.56</td><td>0</td><td>대소문자 혼합(대문자 변환 없음)의 카드 제목</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>본문 문구, 기본 단락</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16px</td><td>600</td><td>1.5</td><td>0</td><td>인라인 강조, 기본 탐색 링크, 인카드 라벨</td></tr><tr><td><code>{typography.body-sm}</code></td><td>15px</td><td>400</td><td>1.71</td><td>0</td><td>문서 기사 본문, 마케팅 카드 설명</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>15px</td><td>600</td><td>1.71</td><td>0</td><td>문서 기사 내부의 하위 섹션 강조</td></tr><tr><td><code>{typography.body-xs}</code></td><td>14px</td><td>500</td><td>1.43</td><td>0</td><td>문서 사이드바 항목, 메타데이터, 목록 내 캡션</td></tr><tr><td><code>{typography.caption-md}</code></td><td>14px</td><td>700</td><td>1.71</td><td>0</td><td>카드 눈썹, 링크 클러스터 헤더</td></tr><tr><td><code>{typography.caption-sm}</code></td><td>13px</td><td>500</td><td>1.5</td><td>0</td><td>압축 메타데이터 캡션</td></tr><tr><td><code>{typography.caption-xs}</code></td><td>12px</td><td>600</td><td>1.33</td><td>0(대문자)</td><td>인라인 배지 라벨</td></tr><tr><td><code>{typography.utility-xs}</code></td><td>12px</td><td>700</td><td>1.33</td><td>0(대문자)</td><td>섹션-눈썹 유틸리티 텍스트, 바닥글 카테고리 헤더</td></tr><tr><td><code>{typography.link-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>인라인 본문 앵커 링크</td></tr><tr><td><code>{typography.button-md}</code></td><td>14px</td><td>700</td><td>1.5</td><td>0</td><td>표준 기본/보조 버튼 라벨</td></tr><tr><td><code>{typography.button-sm}</code></td><td>13px</td><td>500</td><td>1</td><td>0</td><td>알약칩/콤팩트 CTA</td></tr><tr><td><code>{typography.code-sm}</code></td><td>14px</td><td>400</td><td>1.43</td><td>0</td><td>코드 블록 내용</td></tr><tr><td><code>{typography.code-xs}</code></td><td>14px</td><td>500</td><td>1.43</td><td>0</td><td>인라인 코드 칩</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <p>계층 구조는 가중치 + 크기 + 가끔 대문자 변환을 통해 명시적으로 구축됩니다. 기울임꼴 스타일, 장식 디스플레이 변형, 독점 문자가 없습니다. 가장 큰 디스플레이 순간은 -0.6px 추적으로 가중치 800을 사용하고 본문은 1.5 라인 높이로 400에 고정됩니다. 다른 모든 것은 밴드 사이를 채웁니다. 섹션 눈썹(<code>{typography.heading-sm}</code> 및 <code>{typography.utility-xs}</code>)은 일관되게 대문자를 렌더링하여 문서 레이아웃에 교과서 장의 느낌을 줍니다.</p>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
@@ -651,7 +652,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>마케팅 페이지에서는 공백이 넉넉하고 문서 페이지에서는 공백이 적습니다. 홈 및 워크플로 페이지에는 <code>{spacing.lg}</code>(16px) 여백과 24px 내부 패딩이 포함된 기능 타일이 쌓이고, 문서 기사는 정보 밀도를 최대화하기 위해 단락 사이의 내부 간격을 <code>{spacing.md}</code>(12px)로 좁힙니다. 크림색 캔버스는 모든 섹션을 통해 연속적으로 이어집니다. 장식용 칸막이도 없고 음영 처리된 섹션 밴드도 없습니다. 섹션 눈썹과 바닥글 열 규칙 아래의 1픽셀 가는선만 콘텐츠 블록을 구분합니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0 - 플랫</td><td>테두리 없음, 그림자 없음</td><td>캔버스 위 블록, 히어로 텍스트, 본문 섹션의 기본값</td></tr><tr><td>1 - 가는선 테두리</td><td>1px 솔리드 <code>{colors.hairline}</code></td><td>마케팅 카드, 가격 등급 카드, 문서 사이드바 항목, 바닥글 열 규칙</td></tr><tr><td>2 - 부드러운 헤어라인</td><td>1px 솔리드 <code>{colors.hairline-soft}</code></td><td>인접한 행 사이의 카드 내 행 구분선</td></tr><tr><td>3 — 반전된 어두운 코드 블록</td><td>_<code>{colors.surface-dark}</code> 채우기</td><td>문서 카드 내부의 코드 샘플 — 시스템의 유일한 "높은" 표면은 그림자가 아닌 색상을 사용합니다</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0 - 플랫</td><td>테두리 없음, 그림자 없음</td><td>캔버스 위 블록, 히어로 텍스트, 본문 섹션의 기본값</td></tr><tr><td>1 - 가는선 테두리</td><td>1px 솔리드 <code>{colors.hairline}</code></td><td>마케팅 카드, 가격 등급 카드, 문서 사이드바 항목, 바닥글 열 규칙</td></tr><tr><td>2 - 부드러운 헤어라인</td><td>1px 솔리드 <code>{colors.hairline-soft}</code></td><td>인접한 행 사이의 카드 내 행 구분선</td></tr><tr><td>3 — 반전된 어두운 코드 블록</td><td><code>{colors.surface-dark}</code> 채우기</td><td>문서 카드 내부의 코드 샘플 — 시스템의 유일한 "높은" 표면은 그림자가 아닌 색상을 사용합니다</td></tr></tbody></table>
 <p>시스템의 마케팅 또는 제품 크롬에는 그림자 높이가 없습니다. 카드는 얇은 올리브색 테두리가 있는 크림색 위에 평평하게 놓여 있습니다. 단일 반전 모멘트는 문서 기사 본문 카드 내부에 사용되는 어두운 코드 블록 표면입니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <p>깊이는 CSS 효과가 아닌 전적으로 일러스트레이션과 파스텔 콜아웃 밴드 시스템에서 나옵니다.</p>
@@ -663,7 +664,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">테두리 반경 배율</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>하위 탐색 스트립, 바닥글, 문서 사이드바, 기본 탐색 — 평평한 구조 표면</td></tr><tr><td>_<code>{rounded.xs}</code></td><td>2픽셀</td><td>인라인 <code>&lt;code&gt;</code> 칩, 마이크로 규칙 하이라이트</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>4픽셀</td><td>인라인 버튼, 양식 입력, 마이크로 칩</td></tr><tr><td>_<code>{rounded.md}</code></td><td>6픽셀</td><td>마케팅 카드, 가격 카드, 문서 카드, 코드 블록, 모든 표준 CTA</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>8픽셀</td><td>탭 상단 모서리(활성 탭의<code>6px 6px 0 0</code>) 및 드물게 큰 컨테이너</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>알약 칩 및 알약 스타일 CTA('시작하기 — 탐색의 무료' 고정 CTA)</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0픽셀</td><td>하위 탐색 스트립, 바닥글, 문서 사이드바, 기본 탐색 — 평평한 구조 표면</td></tr><tr><td><code>{rounded.xs}</code></td><td>2픽셀</td><td>인라인 <code>&lt;code&gt;</code> 칩, 마이크로 규칙 하이라이트</td></tr><tr><td><code>{rounded.sm}</code></td><td>4픽셀</td><td>인라인 버튼, 양식 입력, 마이크로 칩</td></tr><tr><td><code>{rounded.md}</code></td><td>6픽셀</td><td>마케팅 카드, 가격 카드, 문서 카드, 코드 블록, 모든 표준 CTA</td></tr><tr><td><code>{rounded.lg}</code></td><td>8픽셀</td><td>탭 상단 모서리(활성 탭의<code>6px 6px 0 0</code>) 및 드물게 큰 컨테이너</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>알약 칩 및 알약 스타일 CTA('시작하기 — 탐색의 무료' 고정 CTA)</td></tr></tbody></table>
 <p>반경 어휘는 거의 모든 항목에 대해 약 4~6픽셀로 구성됩니다. 유일하게 다재다능한 요소는 알약 스타일의 끈적한 탐색 CTA와 인라인 알약 칩입니다.</p>
 <h4 class="md-h4">사진 기하학</h4>
 <p>사진이 없습니다. 시각적 요소는 다음으로 제한됩니다.</p>
@@ -674,7 +675,7 @@ footer a:hover{color:var(--text)}
 <li><strong>홈 페이지의 섹션 그림</strong> — 각 "제품 사용법 이해" / "끈적끈적한 습관 형성" / "출시 전 테스트" 기능 행과 쌍을 이루는 작은 고슴도치 삽화</li>
 </ul>
 <h3 class="md-h3">구성요소</h3>
-<p>> 시스템 정책에 따라 <strong>호버 상태가 문서화되지 않았습니다</strong>. 각 사양에는 기본 및 활성/누름만 포함됩니다.</p>
+<blockquote class="md-quote">시스템 정책에 따라 <strong>호버 상태가 문서화되지 않았습니다</strong>. 각 사양에는 기본 및 활성/누름만 포함됩니다.</blockquote>
 <h4 class="md-h4">버튼</h4>
 <p><strong><code>button-primary</code></strong> — 범용 PostHog CTA</p>
 <ul>
@@ -724,7 +725,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <p><strong><code>search-input</code></strong> — 유틸리티 검색 필드(문서 사이드바, "PostHog AI에 문의")</p>
 <ul>
-<li>의 왼쪽 가장자리에 돋보기 문자가 있는 <code>text-input</code>과 동일한 크기.</li>
+<li>의 왼쪽 가장자리에 돋보기 문자가 있는 <code>text-input</code> <code>{colors.mute}</code> 과 동일한 크기.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
 <p><strong>, <code>{colors.mute}</code><code>product-card</code></strong> — 마케팅 타일/기능 카드</p>
@@ -798,8 +799,8 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">인라인</h4>
 <p><strong><code>link-inline</code></strong> — 본문-산문 앵커 링크</p>
-<ul>
-기본적으로 밑줄이 없는 본문 산문의 _<li><code>{colors.link-teal}</code> (<code>#1078a3</code>); 초점에 밑줄이 나타납니다. 브랜드의 기본 인라인 링크 색상입니다.</li>
+<ul><li>
+기본적으로 밑줄이 없는 본문 산문의 <code>{colors.link-teal}</code> (<code>#1078a3</code>); 초점에 밑줄이 나타납니다. 브랜드의 기본 인라인 링크 색상입니다.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하라</h4>
@@ -827,7 +828,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">중단점</h4>
 <table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>울트라와이드</td><td>1920px+</td><td>콘텐츠 최대 너비는 1280px로 유지됩니다. 외부 홈통은 ~80px까지 커집니다</td></tr><tr><td>데스크탑 대형</td><td>1440px</td><td>기본값 — 4업 기능 타일 그리드, 240px 고정 문서 사이드바 표시</td></tr><tr><td>데스크탑</td><td>1280px</td><td>외부 홈통이 더 좁은 동일한 레이아웃</td></tr><tr><td>데스크톱 소형 ​​</td><td>1024px</td><td>4개 타일이 3개 타일로 축소됩니다. 문서 사이드바는 계속 표시됩니다</td></tr><tr><td>태블릿</td><td>768px</td><td>3개 타일이 2개 타일로 축소됩니다. 문서 사이드바가 상단 아코디언으로 축소됩니다. 기본 탐색이 햄버거가 됩니다</td></tr><tr><td>모바일</td><td>480px</td><td>단일 열의 모든 것; 영웅 <code>{typography.display-xl}</code> 크기는 36px → ~28px</td></tr><tr><td>모바일 좁은</td><td>320px</td><td>섹션 패딩이 32px로 조여짐</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
-<p>모든 대화형 요소는 WCAG AA(≥ 40×40px)를 충족합니다. _<code>{component.button-primary}</code> 및 <code>{component.button-secondary}</code>은 16px 패딩을 사용하여 높이 40px에 위치합니다. <code>{component.text-input}</code>은 36px(AAA 바로 아래, 이 크기에서는 AA 위)에 위치합니다. <code>{component.pill-tab}</code>은 높이가 ~32~36px이고 인라인 패딩을 통해 탭할 수 있는 14px 패딩이 ~44px까지 확장됩니다. 문서 사이드바 항목은 ~44px 탭 행에 대해 ~32px 줄 높이 + 6px 세로 패딩이 있는 14px 텍스트를 사용합니다.</p>
+<p>모든 대화형 요소는 WCAG AA(≥ 40×40px)를 충족합니다. <code>{component.button-primary}</code> 및 <code>{component.button-secondary}</code>은 16px 패딩을 사용하여 높이 40px에 위치합니다. <code>{component.text-input}</code>은 36px(AAA 바로 아래, 이 크기에서는 AA 위)에 위치합니다. <code>{component.pill-tab}</code>은 높이가 ~32~36px이고 인라인 패딩을 통해 탭할 수 있는 14px 패딩이 ~44px까지 확장됩니다. 문서 사이드바 항목은 ~44px 탭 행에 대해 ~32px 줄 높이 + 6px 세로 패딩이 있는 14px 텍스트를 사용합니다.</p>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
 <li><strong>기본 탐색:</strong> 데스크톱 수평 클러스터 → 768px의 태블릿 햄버거 서랍. 노란색 '시작하기 - 무료' CTA는 모든 중단점에 계속 표시됩니다.</li>
@@ -844,7 +845,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 항목을 가져와서 모든 속성이 확인되는지 확인하세요.</p>
 <p>2. 구성 요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.primary}</code>, <code>{component.button-primary-pressed}</code>, <code>{rounded.md}</code>). 다른 말로 표현하지 마세요.</p>
-<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code> 실행 — <code>broken-ref</code>, <code>contrast-ratio</code> 및 <code>orphaned-tokens</code> 경고 플래그는 자동으로 문제를 표시합니다.</p>
+<p>3. 편집 후 <code>npx @google/design.md lint DESIGN.md</code> 실행 — <code>broken-ref</code>, <code>contrast-ratio</code> 및 <code>orphaned-tokens</code> 경고 플래그는 자동으로 문제를 표시합니다.</p>
 <p>4. 새 변형을 별도의 구성 요소 항목(<code>-pressed</code>, <code>-disabled</code>, <code>-focused</code>)으로 추가합니다. 산문 안에 묻어두지 마세요.</p>
 <p>5. 기본 본문은 <code>{typography.body-md}</code>(16px / 400 / 1.5)입니다. 강조하려면 <code>{typography.body-strong}</code>에 도달하세요. <code>{typography.display-lg}</code>(24px / 800)은 마케팅 표시 순간을 위해 엄격하게 예약되어 있습니다.</p>
 <p>6. 뷰포트당 <code>{colors.primary}</code> 부족함을 유지하세요. 접힌 부분당 최대 하나의 노란색-주황색 알약입니다.</p>
@@ -873,8 +874,8 @@ footer a:hover{color:var(--text)}
 <li>ドキュメント ページに、丸いアウトライン アイコン セクション ナビゲーションと上部に「Ask PostHog AI」CTA を備えたスティッキー 240 ピクセル <code>{component.doc-sidebar}</code> を追加</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> <strong>ソース ページ:</strong> <code>/</code> (ホーム)、<code>/pricing</code> (価格詳細)、<code>/docs/product-analytics</code> (ドキュメント記事)、<code>/workflows</code> (製品機能ページ)。クロム パレットは 4 ページすべてで同一です。ドキュメント固有のアクセント (吹き出しバナー パステル、コードブロックのダーク サーフェス) のみがドキュメント エクスペリエンス内にのみ表示されます。</p>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<blockquote class="md-quote"><strong>ソース ページ:</strong> <code>/</code> (ホーム)、<code>/pricing</code> (価格詳細)、<code>/docs/product-analytics</code> (ドキュメント記事)、<code>/workflows</code> (製品機能ページ)。クロム パレットは 4 ページすべてで同一です。ドキュメント固有のアクセント (吹き出しバナー パステル、コードブロックのダーク サーフェス) のみがドキュメント エクスペリエンス内にのみ表示されます。</blockquote>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>PostHog Yellow</strong> (<code>{colors.primary}</code> — <code>#f7a501</code>): ユニバーサル プライマリ CTA。すべてのナビゲーションの右上にあるスティッキーな「はじめましょう - 無料」の錠剤、ヒーロー CTA、価格帯の購読ボタン、フッターのサインアップ錠剤。 システムの唯一の飽和した色彩モーメント。</li>
 <li><strong>黄色の押下中</strong> (<code>{colors.primary-pressed}</code> — <code>#dd9001</code>): 主要錠剤の押下状態。</li>
@@ -915,9 +916,9 @@ footer a:hover{color:var(--text)}
 <p><strong>IBM Plex Sans Variable</strong> はシステムの主要な面であり、ウェイト 400 (標準)、500 (中)、600 (セミボールド)、700 (ボールド)、および 800 (エクストラボールド) ですべてのページのすべてのテキスト役割にわたって使用されます。 <code>IBM Plex Sans</code> → <code>-apple-system</code> → <code>system-ui</code> → スタックを持たない広範なクロスプラットフォームを通じてフォールバックします。</p>
 <p><strong>ui-monospace</strong> + <strong>Source Code Pro</strong> には、14 ピクセル / 1.43 行の高さのコード サンプルとインライン コード チップが含まれています。 Source Code Pro は明示的な等幅表示です。 ui-monospace はインライン <code>&lt;code&gt;</code> チップを処理します。</p>
 <p>_ブランドの特徴的な選択は、<strong>ミックス ウェイト ラダー</strong> (400 / 500 / 600 / 700 / 800) です。ほとんどのクロムは 400 ～ 700 の範囲にあり、ウェイト 800 は、ホームおよび価格設定の大型ディスプレイの見出し専用に予約されています。これにより、システムに「エンジニアリング ブログ」のような雰囲気が与えられます。階層は、サイズよりもはるかに重さのコントラストから構築されます。</p>
-<h4 class="md-h4">階層_</h4>
+<h4 class="md-h4">階層</h4>
 <table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>36ピクセル</td><td>700</td><td>1.5</td><td>0</td><td>ヒーロー見出し (「製品を構築する新しい方法」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>24ピクセル</td><td>800</td><td>1.33</td><td>-0.6ピクセル</td><td>セクションの見出し、価格帯名</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>21ピクセル</td><td>700</td><td>1.4</td><td>-0.5ピクセル</td><td>サブセクションの見出し、ドキュメント記事 H2</td></tr><tr><td><code>{typography.heading-md}</code></td><td>20ピクセル</td><td>700</td><td>1.4</td><td>0</td><td>カード グループのタイトル、グリッド内の見出し</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>18ピクセル</td><td>700</td><td>1.5</td><td>0 (大文字)</td><td>セクション眉毛 (「製品の使用法を理解する」)</td></tr><tr><td><code>{typography.heading-sm-mixed}</code></td><td>18ピクセル</td><td>600</td><td>1.56</td><td>0</td><td>大文字と小文字が混在したカード タイトル (大文字変換なし)</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>本文コピー、デフォルトの段落</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16ピクセル</td><td>600</td><td>1.5</td><td>0</td><td>インライン強調、プライマリ ナビゲーション リンク、カード内ラベル</td></tr><tr><td><code>{typography.body-sm}</code></td><td>15ピクセル</td><td>400</td><td>1.71</td><td>0</td><td>ドキュメントの記事本文、マーケティング カードの説明</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>15ピクセル</td><td>600</td><td>1.71</td><td>0</td><td>ドキュメント記事内のサブセクションの強調</td></tr><tr><td><code>{typography.body-xs}</code></td><td>14ピクセル</td><td>500</td><td>1.43</td><td>0</td><td>ドキュメントのサイドバー項目、メタデータ、リスト内キャプション</td></tr><tr><td><code>{typography.caption-md}</code></td><td>14ピクセル</td><td>700</td><td>1.71</td><td>0</td><td>カードアイブロウ、リンククラスターヘッダー</td></tr><tr><td><code>{typography.caption-sm}</code></td><td>13ピクセル</td><td>500</td><td>1.5</td><td>0</td><td>コンパクトなメタデータのキャプション</td></tr><tr><td><code>{typography.caption-xs}</code></td><td>12ピクセル</td><td>600</td><td>1.33</td><td>0 (大文字)</td><td>インライン バッジ ラベル</td></tr><tr><td><code>{typography.utility-xs}</code></td><td>12ピクセル</td><td>700</td><td>1.33</td><td>0 (大文字)</td><td>セクション - 眉毛ユーティリティ テキスト、フッター カテゴリ ヘッダー</td></tr><tr><td><code>{typography.link-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>インライン本文アンカー リンク</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>700</td><td>1.5</td><td>0</td><td>標準の主/副ボタン ラベル</td></tr><tr><td><code>{typography.button-sm}</code></td><td>13ピクセル</td><td>500</td><td>1</td><td>0</td><td>ピルチップ / コンパクト CTA</td></tr><tr><td><code>{typography.code-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.43</td><td>0</td><td>コード ブロックのコンテンツ</td></tr><tr><td><code>{typography.code-xs}</code></td><td>14ピクセル</td><td>500</td><td>1.43</td><td>0</td><td>インライン コード チップ</td></tr></tbody></table>
-<h4 class="md-h4">原則_</h4>
+<h4 class="md-h4">原則</h4>
 <p>_階層は、重み + サイズ + 時折の大文字変換から明示的に構築されます。斜体スタイル、装飾的な表示バリアント、独自のフェイスはありません。最大の表示瞬間では、-0.6px トラッキングでウェイト 800 が使用され、ボディは 1.5 行の高さで 400 に落ち着きます。他のすべてはその間の帯域を埋めます。セクションの眉毛 (<code>{typography.heading-sm}</code> および <code>{typography.utility-xs}</code>) は一貫して大文字でレンダリングされ、ドキュメントのレイアウトに教科書の章のような雰囲気を与えます。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>IBM Plex Sans Variable はオープンソースであり、Google Fonts によってホストされています。代わりのものは必要ありません。直接ロードしてください。代替品が本当に必要な場合は、<strong>Inter</strong> が 5 つの重みすべてで最も近い幾何学的一致になります。 Inter のディスプレイ サイズ上の文字間隔 -0.5 ～ -0.6 ピクセルと組み合わせて、Plex のディスプレイ トラッキングを近似します。 等空間の場合、<strong>JetBrains Mono</strong> は、本体サイズの Source Code Pro のほぼ完璧な代替品です。</p>
@@ -941,7 +942,7 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">標高と深さ</h3>
 <table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 — フラット</td><td>境界線も影もありません</td><td>キャンバス オン キャンバス ブロック、ヒーロー テキスト、本文セクションのデフォルト</td></tr><tr><td>1 — ヘアラインの境界線</td><td>1 ピクセルのソリッド <code>{colors.hairline}</code></td><td>マーケティング カード、価格帯カード、ドキュメントのサイドバー項目、フッター列のルール</td></tr><tr><td>2 — ヘアラインソフト</td><td>1px ソリッド <code>{colors.hairline-soft}</code></td><td>隣接する行間のカード内の行区切り</td></tr><tr><td>3 — 反転されたダーク コード ブロック</td><td><code>{colors.surface-dark}</code> 塗りつぶし</td><td>ドキュメント カード内のコード サンプル — システムの唯一の「高層」サーフェスでは、影ではなく色が使用されます</td></tr></tbody></table>
 <p>_このシステムには、マーケティングまたは製品のクロムにドロップシャドウの標高がありません。カードはクリーム色の上に平らに置かれ、薄いオリーブ色の境界線が付いています。単一の反転モーメントは、ドキュメント記事の本文カード内で使用されるダーク コード ブロックの表面です。</p>
-<h4 class="md-h4">装飾の深さ_</h4>
+<h4 class="md-h4">装飾の深さ</h4>
 <p>奥行きは、CSS 効果ではなく、完全にイラストとパステルの吹き出しバンド システムから得られます:</p>
 <ul>
 <li><strong>手描きのハリネズミ マスコット</strong> — さまざまな衣装 (白衣、端末、ラウンジチェア、虫眼鏡、ハンモック、帽子) を着たキャラクターが欄外としてページ全体に散りばめられています。常にフラット カラーのイラストとしてレンダリングされ、写真では表示されません。</li>
@@ -954,15 +955,15 @@ footer a:hover{color:var(--text)}
 <table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>サブナビゲーション ストリップ、フッター、ドキュメント サイドバー、プライマリ ナビゲーション — フラットな構造面</td></tr><tr><td><code>{rounded.xs}</code></td><td>2ピクセル</td><td>インライン <code>&lt;code&gt;</code> チップ、マイクロルールのハイライト</td></tr><tr><td><code>{rounded.sm}</code></td><td>4ピクセル</td><td>インライン ボタン、フォーム入力、マイクロ チップ</td></tr><tr><td><code>{rounded.md}</code></td><td>6ピクセル</td><td>マーケティング カード、価格設定カード、ドキュメント カード、コード ブロック、すべての標準 CTA</td></tr><tr><td><code>{rounded.lg}</code></td><td>8ピクセル</td><td>タブ上部の隅 (アクティブなタブでは<code>6px 6px 0 0</code>) およびまれに大きなコンテナ</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>錠剤チップと錠剤スタイルの CTA (ナビゲーションの「はじめる — 無料」スティッキー CTA)</td></tr></tbody></table>
 <p>半径ボキャブラリーは、ほぼすべての場合、約 4 ～ 6 ピクセルに集中します。完全に丸められた唯一の要素は、錠剤スタイルのスティッキー ナビゲーション CTA とインライン錠剤チップです。</p>
 <h4 class="md-h4">写真の幾何学</h4>
-<p>写真撮影はありません。視覚要素は</p>に制限されます
-<ul>
+<p>写真撮影はありません。視覚要素はに制限されます
+</p><ul>
 <li><strong>ハリネズミのキャラクター イラスト</strong> — 〜 80 ピクセル (カード内のマスコット) から〜 240 ピクセル (ヒーローのイラスト) までのフラット カラーの漫画のハリネズミ。常にネイティブ アスペクトで、フレームに切り取られることはありません。</li>
 <li><strong>ドキュメント サイドバーの製品アイコンの概要</strong> — 20 ～ 24 ピクセルの角丸正方形のイラスト。</li>
 <li><strong>吹き出しバナー内の 14 ～ 16 ピクセルのインライン絵文字</strong> (💡 ✅ ⚠️ 📘) — 装飾ではなく機能的な図像として使用されます。</li>
 <li><strong>ホームページ上のセクションのイラスト</strong> - 「製品の使用方法を理解する」/「習慣を身に付ける」/「発売前にテストする」の各機能行と組み合わせられた小さなハリネズミのビネット。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
-<p>> <strong>システム ポリシーごとにホバー状態が文書化されていません</strong>。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</p>
+<blockquote class="md-quote"><strong>システム ポリシーごとにホバー状態が文書化されていません</strong>。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</blockquote>
 <h4 class="md-h4">ボタン</h4>
 <p><strong><code>button-primary</code></strong> — ユニバーサル PostHog CTA</p>
 <ul>
@@ -1012,7 +1013,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <p><strong><code>search-input</code></strong> — ユーティリティ検索フィールド (ドキュメントのサイドバー、「Ask PostHog AI」)</p>
 <ul>
-<li>_<code>text-input</code> と同じ寸法で、_<code>{colors.mute}</code> の左端に拡大鏡のグリフが付いています。</li>
+<li><code>text-input</code> と同じ寸法で、<code>{colors.mute}</code> の左端に拡大鏡のグリフが付いています。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
 <p><strong><code>product-card</code></strong> — マーケティング タイル/フィーチャー カード</p>
@@ -1037,7 +1038,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <p><strong><code>hedgehog-mascot-card</code></strong> — 余白にアンカーされたハリネズミのフィーチャー カード</p>
 <ul>
-<li>_<code>{component.product-card}</code> と同じクロムですが、手書きのハリネズミのイラストが右余白または右上隅に固定されています。これは、ブランドの署名カードのバリエーションです。</li>
+<li><code>{component.product-card}</code> と同じクロムですが、手書きのハリネズミのイラストが右余白または右上隅に固定されています。これは、ブランドの署名カードのバリエーションです。</li>
 </ul>
 <h4 class="md-h4">コールアウト バナー</h4>
 <p><strong><code>banner-tip-blue</code></strong> + <strong><code>banner-tip-green</code></strong> + <strong><code>banner-tip-red</code></strong> + <strong><code>banner-tip-purple</code></strong></p>
@@ -1108,13 +1109,13 @@ footer a:hover{color:var(--text)}
 <li>クリーム色のキャンバスを純白またはフルブリードのダークヒーロー バンドに置き換えないでください。クリームがブランドです。</li>
 <li>4 色の吹き出しバナー パステル (<code>{colors.accent-blue-soft}</code>、<code>-green</code>、<code>-red</code>、<code>-purple</code>) をマーケティング カードの背景として使用しないでください。これらはインライン ドキュメント コンテンツのみに属します。</li>
 <li>_ハリネズミのイラストを一般的なアイコン セットに置き換えないでください。キャラクター システムがブランドです。</li>
-<li>_<code>{typography.heading-sm}</code>、<code>{typography.utility-xs}</code>、_<code>{typography.caption-xs}</code> 以外では大文字変換を使用しないでください。大文字は眉毛とフッター カテゴリ ヘッダーに予約されています。</li>
+<li><code>{typography.heading-sm}</code>、<code>{typography.utility-xs}</code>、<code>{typography.caption-xs}</code> 以外では大文字変換を使用しないでください。大文字は眉毛とフッター カテゴリ ヘッダーに予約されています。</li>
 <li><code>{component.pricing-tier-card}</code> を除き、カードの四辺を 32 ピクセル以上でパディングしないでください。標準カードは 24 ピクセルの内部パディングに収まります。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
-<h4 class="md-h4">ブレークポイント_</h4>
+<h4 class="md-h4">ブレークポイント</h4>
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ウルトラワイド</td><td>1920px以上</td><td>コンテンツの最大幅は 1280 ピクセルに保たれます。外側の溝は最大 80 ピクセルまで拡大</td></tr><tr><td>デスクトップ-大</td><td>1440ピクセル</td><td>デフォルト — 4 アップ機能タイル グリッド、240 ピクセルのスティッキー ドキュメント サイドバーが表示</td></tr><tr><td>デスクトップ</td><td>1280ピクセル</td><td>外側の側溝を狭くした同じレイアウト</td></tr><tr><td>デスクトップ-小型</td><td>1024ピクセル</td><td>4 アップのタイルは 3 アップに崩壊します。ドキュメントのサイドバーは表示されたままになります</td></tr><tr><td>タブレット</td><td>768ピクセル</td><td>3 アップのタイルは 2 アップに崩壊します。ドキュメントのサイドバーは上部のアコーディオンに折りたたまれます。プライマリ ナビゲーションがハンバーガーになります</td></tr><tr><td>モバイル</td><td>480ピクセル</td><td>すべてを単一列にします。ヒーロー <code>{typography.display-xl}</code> 36 ピクセル → ~28 ピクセル</td></tr><tr><td>モバイルナロー</td><td>320ピクセル</td><td>セクションのパディングが 32 ピクセルに縮小</td></tr></tbody></table>
-<h4 class="md-h4">タッチターゲット_</h4>
+<h4 class="md-h4">タッチターゲット</h4>
 <p>すべてのインタラクティブ要素は WCAG AA (≥ 40×40px) を満たしています。 <code>{component.button-primary}</code> と <code>{component.button-secondary}</code> は、高さ 40 ピクセル、パディング 16 ピクセルに配置されます。 <code>{component.text-input}</code> は 36 ピクセルに位置します (このサイズでは AAA のすぐ下、AA より上)。 <code>{component.pill-tab}</code> は高さ約 32 ～ 36 ピクセルで、14 ピクセルのパディングがインライン パディング経由でタップ可能な最大 44 ピクセルまで拡張されます。ドキュメントサイドバー項目は、行の高さ約 32 ピクセルの 14 ピクセルのテキストと、タップ行約 44 ピクセルの垂直パディング 6 ピクセルを使用します。</p>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>

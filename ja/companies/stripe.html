@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -299,8 +300,8 @@ footer a:hover{color:var(--text)}
 <li>クリームバンドのフィーチャーカード (<code>{colors.canvas-cream}</code>) は、ブランドの半音ロジックを壊すことなく、青と白のセクションの間に温かみのある間奏を導入します。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> <strong>ソース ページ:</strong> ホーム (<code>/</code>)、<code>/payments</code>、<code>/pricing</code>、<code>dashboard.stripe.com/register/payments</code>.</p>
-<h4 class="md-h4">ブランドとアクセント_</h4>
+<blockquote class="md-quote"><strong>ソース ページ:</strong> ホーム (<code>/</code>)、<code>/payments</code>、<code>/pricing</code>、<code>dashboard.stripe.com/register/payments</code>.</blockquote>
+<h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
 <li><strong>インディゴ</strong> (<code>{colors.primary}</code> — <code>#533afd</code>): ブランドの特徴的な CTA カラー。 塗りつぶされたピル ボタン、リンクの強調、グラデーション アンカー。</li>
 <li><strong>インディゴ ディープ</strong> (<code>{colors.primary-deep}</code> — <code>#4434d4</code>): 濃いインディゴで、グラデーションのミッドストップで使用され、プレス状態の暖かい代替品として使用されます。</li>
@@ -346,7 +347,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>Sohne は独自のものです。 <strong>Inter</strong> (Google Fonts 経由のオープンソース) を重み 300 で、<code>letter-spacing: -1.4px</code> および <code>font-feature-settings: &quot;ss01&quot;</code> を表示層に使用します。Inter は最も近いオープンソースの類似物です。ボディサイズについては、<code>font-feature-settings: &quot;tnum&quot;</code> (該当する場合) を備えたウェイト 300 のインテルが正規の代替品となります。 Helvetica やシステム UI のデフォルトは避けてください。これらはブランドが必要とするものよりも重いです。</p>
 <h3 class="md-h3">レイアウト</h3>
-<h4 class="md-h4">間隔システム_</h4>
+<h4 class="md-h4">間隔システム</h4>
 <ul>
 <li><strong>基本単位</strong>: 8 ピクセル (細かい作業用に 2 / 4 / 12 のサブトークン付き)。</li>
 <li><strong>トークン</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 64px.</li>
@@ -363,7 +364,7 @@ footer a:hover{color:var(--text)}
 <p>グラデーション メッシュはページの上 3 分の 1 を占めます。下の白いキャンバスにはたっぷりとパッドが入っています。セクションのギャップは 96 ピクセルに近づく傾向があり、ユーザーが比較して行動するダッシュボード/価格設定ページではコンテンツが 32 ピクセルに狭まります。</p>
 <h3 class="md-h3">標高と深さ</h3>
 <table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0</td><td>フラット</td><td>デフォルトのサーフェス</td></tr><tr><td>1</td><td><code>box-shadow: rgba(0,55,112,0.08) 0 1px 3px</code></td><td>白のカード リフト</td></tr><tr><td>2</td><td><code>box-shadow: rgba(0,55,112,0.08) 0 8px 24px, rgba(0,55,112,0.04) 0 2px 6px</code></td><td>フローティング パネル、ダッシュボード モックアップ クロム</td></tr><tr><td>3</td><td>グラデーションメッシュの背景</td><td>写真ブランドの主要な深さの媒体 — 文字通りの影ではなく大気の色</td></tr></tbody></table>
-<h4 class="md-h4">装飾の深さ_</h4>
+<h4 class="md-h4">装飾の深さ</h4>
 <p>グラデーション メッシュは深度システムです。 CSS グラデーションではなく、レイヤー化された SVG または大きな背景画像として実装されます (実際のメッシュには CSS レンダリングできない有機的なブロブ形状があります)。メッシュはブランドの特徴であるリフト感を提供します。リテラルのシャドウは製品 UI モックアップ用に予約されており、目立たないままです。</p>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
@@ -454,7 +455,7 @@ footer a:hover{color:var(--text)}
 <li>錠剤の形状をボタンの角丸長方形に置き換えないでください。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
-<h4 class="md-h4">ブレークポイント_</h4>
+<h4 class="md-h4">ブレークポイント</h4>
 <table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ワイド</td><td>≥ 1440 ピクセル</td><td>エッジからエッジまでの完全なグラデーション メッシュ。フルスケールのダッシュボード コンポジット</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>デフォルトのコンテンツの最大幅。価格設定 4 アップ</td></tr><tr><td>タブレット</td><td>768–1023ピクセル</td><td>価格は2倍。ダッシュボードの複合が 2 つのパネルに簡素化</td></tr><tr><td>モバイル</td><td>&lt; 768px</td><td>Pricing 1-up; hamburger nav; display drops 56 → 36px</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>

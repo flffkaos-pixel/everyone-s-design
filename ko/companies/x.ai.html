@@ -143,6 +143,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section .md-h3{font-size:15px;font-weight:600;margin:16px 0 7px;color:var(--text)}
 .body-section .md-h4{font-size:12px;font-weight:600;margin:10px 0 5px;color:var(--soft)}
 .body-section p{margin:4px 0;font-size:13px;line-height:1.6;color:var(--soft)}
+.body-section blockquote.md-quote{margin:12px 0;padding:8px 0 8px 12px;border-left:2px solid var(--card-border);color:var(--soft)}
 .body-section ul{margin:4px 0;padding-left:16px}
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
@@ -332,7 +333,7 @@ footer a:hover{color:var(--text)}
 <p>1. <strong>universalSans</strong> — 모든 디스플레이, 본문, 버튼 및 링크 역할에 사용되는 독점 기하학적 산입니다. 마케팅 표면에만 무게 400이 있습니다(브랜드의 자제도 목소리의 일부입니다). 디스플레이 크기의 음수 문자 간격은 시각적 특징입니다.</p>
 <p>2. <strong>GeistMono</strong> — 대문자 섹션 눈썹, 라벨 캡션 및 미터법 카운터에 사용됩니다. 12~14픽셀에서 포지티브 추적(1.2~1.4픽셀).</p>
 <h4 class="md-h4">계층</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xl}</code></td><td>96px</td><td>400</td><td>96px</td><td>-2.4px</td><td>최대 영웅 규모.</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>72px</td><td>400</td><td>72px</td><td>-1.8px</td><td>서브 히어로가 표시됩니다.</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>48px</td><td>400</td><td>48px</td><td>-1.2px</td><td>섹션 헤드라인.</td></tr><tr><td>_<code>{typography.display-sm}</code></td><td>32px</td><td>400</td><td>36px</td><td>-0.6px</td><td>카드 클러스터 제목.</td></tr><tr><td>_<code>{typography.display-xs}</code></td><td>20픽셀</td><td>400</td><td>28px</td><td>0</td><td>인라인 디스플레이.</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>18px</td><td>400</td><td>28px</td><td>0</td><td>단락을 리드합니다.</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>24px</td><td>0</td><td>기본 본체.</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>20픽셀</td><td>0</td><td>보조 본체.</td></tr><tr><td>_<code>{typography.caption-mono}</code></td><td>14px</td><td>400</td><td>20픽셀</td><td>1.4px</td><td>섹션 눈썹(GeistMono 대문자).</td></tr><tr><td>_<code>{typography.caption-mono-sm}</code></td><td>12px</td><td>400</td><td>16px</td><td>1.2px</td><td>작은 모노 라벨.</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>14px</td><td>400</td><td>20픽셀</td><td>0</td><td>버튼 라벨.</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>96px</td><td>400</td><td>96px</td><td>-2.4px</td><td>최대 영웅 규모.</td></tr><tr><td><code>{typography.display-lg}</code></td><td>72px</td><td>400</td><td>72px</td><td>-1.8px</td><td>서브 히어로가 표시됩니다.</td></tr><tr><td><code>{typography.display-md}</code></td><td>48px</td><td>400</td><td>48px</td><td>-1.2px</td><td>섹션 헤드라인.</td></tr><tr><td><code>{typography.display-sm}</code></td><td>32px</td><td>400</td><td>36px</td><td>-0.6px</td><td>카드 클러스터 제목.</td></tr><tr><td><code>{typography.display-xs}</code></td><td>20픽셀</td><td>400</td><td>28px</td><td>0</td><td>인라인 디스플레이.</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18px</td><td>400</td><td>28px</td><td>0</td><td>단락을 리드합니다.</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>24px</td><td>0</td><td>기본 본체.</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>20픽셀</td><td>0</td><td>보조 본체.</td></tr><tr><td><code>{typography.caption-mono}</code></td><td>14px</td><td>400</td><td>20픽셀</td><td>1.4px</td><td>섹션 눈썹(GeistMono 대문자).</td></tr><tr><td><code>{typography.caption-mono-sm}</code></td><td>12px</td><td>400</td><td>16px</td><td>1.2px</td><td>작은 모노 라벨.</td></tr><tr><td><code>{typography.button-md}</code></td><td>14px</td><td>400</td><td>20픽셀</td><td>0</td><td>버튼 라벨.</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li><strong>무게는 모두 400입니다.</strong> 브랜드는 결코 대담하지 않습니다. 음수 추적 + 크기 계층 구조가 강조 작업을 수행합니다.</li>
@@ -360,7 +361,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">반응형 전략</h4>
 <h4 class="md-h4">중단점</h4>
-<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>_&lt; 768px</td><td>Hero scales 96 → 48 px; grids 1-up; hamburger nav.</td></tr><tr><td>데스크탑</td><td>≥ 768px</td><td>전체 영웅 + 2업 그리드.</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>&lt; 768px</td><td>Hero scales 96 → 48 px; grids 1-up; hamburger nav.</td></tr><tr><td>데스크탑</td><td>≥ 768px</td><td>전체 영웅 + 2업 그리드.</td></tr></tbody></table>
 <h4 class="md-h4">터치 타겟</h4>
 <p>버튼은 높이가 ~32 – 40픽셀(8개의 수직 패딩 + 20줄)로 렌더링됩니다. 모바일은 WCAG 44 × 44픽셀을 충족하도록 터치 영역을 확장합니다.</p>
 <h4 class="md-h4">이미지 동작</h4>
@@ -370,7 +371,7 @@ footer a:hover{color:var(--text)}
 <p>브랜드에서는 그림자를 사용하지 않습니다. 가는 선 테두리에는 모든 고도 신호가 표시됩니다.</p>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>풀 블리드 밴드.</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>8픽셀</td><td>카드 크롬(브랜드의 <code>--radius</code> 값).</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>모든 버튼은 브랜드의 보편적인 대화형 모양입니다.</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>원형 아이콘 컨테이너.</td></tr></tbody></table>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0픽셀</td><td>풀 블리드 밴드.</td></tr><tr><td><code>{rounded.sm}</code></td><td>8픽셀</td><td>카드 크롬(브랜드의 <code>--radius</code> 값).</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999px</td><td>모든 버튼은 브랜드의 보편적인 대화형 모양입니다.</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>원형 아이콘 컨테이너.</td></tr></tbody></table>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">버튼</h4>
 <p><strong><code>button-primary</code></strong> — 드물게 흰색으로 채워진 알약(단일 가입 CTA에 사용됨).</p>
@@ -430,7 +431,7 @@ footer a:hover{color:var(--text)}
 <li>1픽셀 단색 <code>{colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">예(예시)</h4>
-<p>> 자동 파생 키트-미러 데모 표면(<code>scripts/derive-examples-block.mjs</code>). 각 <code>ex-*</code> 항목은 브랜드 기본 기본 요소를 참조하므로 다운스트림 소비자(<code>/preview-design</code>, <code>/generate-kit</code>)는 동일한 10개 표면을 일관되게 다시 스킨 처리합니다. <code>TO_FILL</code> 마커는 누락된 기본 요소를 나타냅니다. LLM 판단 단계에서 해결됩니다.</p>
+<blockquote class="md-quote">자동 파생 키트-미러 데모 표면(<code>scripts/derive-examples-block.mjs</code>). 각 <code>ex-*</code> 항목은 브랜드 기본 기본 요소를 참조하므로 다운스트림 소비자(<code>/preview-design</code>, <code>/generate-kit</code>)는 동일한 10개 표면을 일관되게 다시 스킨 처리합니다. <code>TO_FILL</code> 마커는 누락된 기본 요소를 나타냅니다. LLM 판단 단계에서 해결됩니다.</blockquote>
 <p><strong><code>ex-pricing-tier</code></strong> — 기본 가격 등급 카드. 브랜드 캔버스처럼 부드러운 표면에 기능 카드 크롬을 재사용합니다.</p>
 <ul>
 <li>속성: <code>backgroundColor</code>, <code>textColor</code>, <code>borderColor</code>, <code>rounded</code>, <code>padding</code></li>
@@ -474,8 +475,8 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하라</h4>
 <ul>
-<li>, <code>{colors.canvas}</code><code>#0a0a0a</code>(<code>{typography.display-xl}</code>)을 유일한 페이지 표면으로 예약합니다. 이 브랜드는 어두운 캔버스로만 제작됩니다.</li>
-<li><code>-2.4 px</code> 추적을 사용하여  Universal Sans 가중치 400에 영웅 헤드라인을 설정합니다. 정확성은 음성입니다.</li>
+<li>Reserve <code>{colors.canvas}</code> (<code>#0a0a0a</code>) as the only page surface. The brand is dark-canvas only.</li>
+<li><code>{typography.display-xl}</code> <code>-2.4 px</code> 추적을 사용하여  Universal Sans 가중치 400에 영웅 헤드라인을 설정합니다. 정확성은 음성입니다.</li>
 <li>모든 대화형 요소에 <code>{rounded.pill}</code> 9999픽셀을 사용하세요. 알약이 브랜드입니다.</li>
 <li>Universal Sans(대소문자)를 GeistMono 대문자(눈썹, 라벨, 미터법 카운터)와 페어링합니다.</li>
 <li>윤곽선 버튼에 흰색 반투명 테두리를 사용합니다. 브랜드에서는 윤곽선 알약에 흰색 단색 테두리를 절대 사용하지 않습니다.</li>
