@@ -151,6 +151,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -212,8 +217,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">&larr; Back to all designs</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/tesla" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/tesla" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/tesla" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/tesla" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/tesla" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -231,7 +236,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Tesla 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="Tesla&#x27;s website is an exercise in radical subtraction — a digital showroom where the product is everything and the interface is almost nothing. Electric Blue (#3E6AE1) for primary CTAs, Universal Sans typography." data-ko="" data-ja=""></p>
+    <p class="desc-text" data-lang-content data-en="Tesla&#x27;s website is an exercise in radical subtraction — a digital showroom where the product is everything and the interface is almost nothing. Electric Blue (#3E6AE1) for primary CTAs, Universal Sans typography." data-ko="Tesla의 웹사이트는 제품이 전부이고 인터페이스는 거의 아무것도 아닌 디지털 쇼룸입니다." data-ja="">Tesla의 웹사이트는 제품이 전부이고 인터페이스는 거의 아무것도 아닌 디지털 쇼룸입니다.</p>
   </div>
 </header>
 
@@ -304,16 +309,14 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Tesla's color system, anchored by #3E6AE1, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Tesla's color system, anchored by #3E6AE1, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Tesla's color system, anchored by #3E6AE1, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/ferrari">Ferrari Design System</a></li>
     </ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -338,8 +341,8 @@ const L10N = {
   ko: {"back":"&larr; 모든 디자인으로 돌아가기","color_palette":"컬러 팔레트","design_insights":"디자인 인사이트","typography":"타이포그래피","components":"컴포넌트","border_radius":"모서리 반경","design_philosophy":"디자인 철학","homepage_example":"홈페이지 예시","footer":"awesome-design-md 기반 &mdash; {count}개 디자인 시스템","features":"기능","sign_up":"무료 가입","explore":"탐색","learn_more":"자세히 알아보기","get_started":"시작하기","stats_users":"활성 사용자","stats_uptime":"가동률","products":"제품","articles":"기사","read_more":"더 읽기","spotlight":"스포트라이트"},
   ja: {"back":"&larr; すべてのデザインに戻る","color_palette":"カラーパレット","design_insights":"デザインインサイト","typography":"タイポグラフィ","components":"コンポーネント","border_radius":"ボーダー半径","design_philosophy":"デザイン哲学","homepage_example":"ホームページ例","footer":"awesome-design-md ベース &mdash; {count}のデザインシステム","features":"機能","sign_up":"無料登録","explore":"探索","learn_more":"詳細を見る","get_started":"始める","stats_users":"アクティブユーザー","stats_uptime":"稼働時間","products":"製品","articles":"記事","read_more":"続きを読む","spotlight":"スポットライト"}
 };
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -362,8 +365,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Minimax Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="MiniMax presents itself as a premium AI infrastructure brand through a striking duality — bold black-pill CTAs and stark white canvas for marketing, paired with vibrant gradient product cards (orange-red, magenta-pink, purple, blue) that turn each model release into a distinctive visual identity. The system uses DM Sans across all surfaces, employs an oversized 80px hero display, anchors major act" data-ko="MiniMax는 각 모델 출시를 독특한 시각적 아이덴티티로 바꾸는 생생한 그라데이션 제품 카드(주황색-빨간색, 자홍색-분홍색, 보라색, 파란색)와 결합된 마케팅용 대담한 검은 알약 CTA와 순백색 캔버스라는 놀라운 이중성을 통해 프리미엄 AI 인프라 브랜드로 자리매김하고 있습니다. 시스템은 모든 표면에서 DM Sans를 사용하고, 대형 80px 히어로 디스플레이를 사용하고, 검은색에 가까운 알약에 주요 작업을 고정하고, 사이드바 탐색, 산문 본문 및 목차가 포함된 3열 문서 그리드를 통해 콘텐츠 밀도를 계층화합니다. 적용 범위는 마케팅 홈페이지, 모델 쇼케이스 페이지, 개발자 문서 및 플랫폼 가격 책정 표면에 걸쳐 있습니다." data-ja="MiniMax は、印象的な二面性によってプレミアム AI インフラストラクチャ ブランドとしての地位を確立しています。大胆な黒の CTA とマーケティング用の真っ白なキャンバスに、各モデルのリリースを独特のビジュアル アイデンティティに変える鮮やかなグラデーションの製品カード (オレンジ - 赤、マゼンタ - ピンク、紫、青) と組み合わせています。このシステムは、すべての表面にわたって DM Sans を使用し、特大の 80 ピクセルのヒーロー ディスプレイを採用し、主要なアクションを濃い黒に近い錠剤でアンカーし、サイドバー ナビゲーション、散文本文、目次を備えた 3 列のドキュメント グリッドを介してコンテンツの密度を階層化します。対象範囲は、マーケティング ホームページ、モデル ショーケース ページ、開発者ドキュメント、プラットフォームの価格設定面に及びます。">MiniMax presents itself as a premium AI infrastructure brand through a striking duality — bold black-pill CTAs and stark white canvas for marketing, paired with vibrant gradient product cards (orange-red, magenta-pink, purple, blue) that turn each model release into a distinctive visual identity. The system uses DM Sans across all surfaces, employs an oversized 80px hero display, anchors major act</p>
+    <p class="desc-text" data-lang-content data-en="MiniMax presents itself as a premium AI infrastructure brand through a striking duality — bold black-pill CTAs and stark white canvas for marketing, paired with vibrant gradient product cards (orange-red, magenta-pink, purple, blue) that turn each model release into a distinctive visual identity." data-ko="MiniMax는 각 모델 출시를 독특한 시각적 아이덴티티로 바꾸는 생생한 그라데이션 제품 카드(주황색-빨간색, 자홍색-분홍색, 보라색, 파란색)와 결합된 마케팅용 대담한 검은 알약 CTA와 순백색 캔버스라는 놀라운 이중성을 통해 프리미엄 AI 인프라 브랜드로 자리매김하고 있습니다. 시스템은 모든 표면에서 DM Sans를 사용하고, 대형 80px 히어로 디스플레이를 사용하고, 검은색에 가까운 알약에 주요 작업을 고정하고, 사이드바 탐색, 산문 본문 및 목차가 포함된 3열 문서 그리드를 통해 콘텐츠 밀도를 계층화합니다. 적용 범위는 마케팅 홈페이지, 모델 쇼케이스 페이지, 개발자 문서 및 플랫폼 가격 책정 표면에 걸쳐 있습니다." data-ja="MiniMax は、印象的な二面性によってプレミアム AI インフラストラクチャ ブランドとしての地位を確立しています。大胆な黒の CTA とマーケティング用の真っ白なキャンバスに、各モデルのリリースを独特のビジュアル アイデンティティに変える鮮やかなグラデーションの製品カード (オレンジ - 赤、マゼンタ - ピンク、紫、青) と組み合わせています。このシステムは、すべての表面にわたって DM Sans を使用し、特大の 80 ピクセルのヒーロー ディスプレイを採用し、主要なアクションを濃い黒に近い錠剤でアンカーし、サイドバー ナビゲーション、散文本文、目次を備えた 3 列のドキュメント グリッドを介してコンテンツの密度を階層化します。対象範囲は、マーケティング ホームページ、モデル ショーケース ページ、開発者ドキュメント、プラットフォームの価格設定面に及びます。">MiniMax presents itself as a premium AI infrastructure brand through a striking duality — bold black-pill CTAs and stark white canvas for marketing, paired with vibrant gradient product cards (orange-red, magenta-pink, purple, blue) that turn each model release into a distinctive visual identity.</p>
   </div>
 </header>
 
@@ -281,8 +286,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
 <p>MiniMax stages itself as a Chinese AI infrastructure brand with a sophisticated dual identity. Marketing surfaces and platform pages anchor in stark white canvas with deep-black typographic emphasis — the brand voice is confident, technical, almost editorial. But each model release gets its own vibrant gradient identity card: M2.7 in volcanic coral-red, Music 2.6 in magenta-pink, Hailuo in deep blue, Speech 2.8 in saturated orange-purple. Together these vibrant tiles read like album covers laid out on the homepage — each one declaring its own product personality.</p>
-<p>DM Sans anchors every surface from oversized 80px hero displays down to 12px micro labels. The geometric, slightly humanist character of the face suits both the dense documentation surfaces (where 14px body type carries 1.5 line-height for long-form prose) and the high-impact marketing displays (where -2px letter-spacing tightens 80px headlines). Buttons are universally pill-shaped (`rounded-full`) with a sharp two-tier system: black-pill primary (the dominant CTA) and outline-pill secondary. Cards split into two distinct families: vibrant gradient product showcases (32px corner softening) and quiet white documentation cards (16px corner softening).</p>
-<p>**Key Characteristics:**</p>
+<p>DM Sans anchors every surface from oversized 80px hero displays down to 12px micro labels. The geometric, slightly humanist character of the face suits both the dense documentation surfaces (where 14px body type carries 1.5 line-height for long-form prose) and the high-impact marketing displays (where -2px letter-spacing tightens 80px headlines). Buttons are universally pill-shaped (<code>rounded-full</code>) with a sharp two-tier system: black-pill primary (the dominant CTA) and outline-pill secondary. Cards split into two distinct families: vibrant gradient product showcases (32px corner softening) and quiet white documentation cards (16px corner softening).</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
 <li>Stark monochrome palette — black ({colors.primary}) and white ({colors.canvas}) — broken open by saturated brand-color gradient cards</li>
 <li>Distinct product-color encoding: each model line has its own vibrant brand color (coral M2.7, magenta Music 2.6, blue Hailuo, orange Speech 2.8)</li>
@@ -296,75 +301,59 @@ footer a:hover{color:var(--text)}
 <p>&gt; Source pages: minimax.io/ (homepage), /models/text/m27 (product showcase), platform.minimax.io/docs/guides/models-intro (documentation), /subscribe/token-plan (pricing). Token coverage was identical across all four pages.</p>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
-<li>**Brand Coral** ({colors.brand-coral}): Signature high-impact accent. Used on M2.7 product card, &quot;Token Plan&quot; hero band, promo CTA strips, and &quot;NEW&quot; badges. Carries the brand&#x27;s most attention-grabbing energy.</li>
-<li>**Brand Magenta** ({colors.brand-magenta}): Secondary product-card identity (Music 2.6); used for music/audio product encoding.</li>
-<li>**Brand Blue** ({colors.brand-blue}): Hailuo video product identity; primary blue accent across the system.</li>
-<li>**Brand Blue Deep** ({colors.brand-blue-deep}): Form-control activation, link emphasis.</li>
-<li>**Brand Blue 700** ({colors.brand-blue-700}): Documentation tag and reference text color.</li>
-<li>**Brand Cyan** ({colors.brand-cyan}): Atmospheric blue for product gradients and decorative wash.</li>
-<li>**Brand Blue 200** ({colors.brand-blue-200}): Code badges, info-tag backgrounds.</li>
-<li>**Brand Purple** ({colors.brand-purple}): Speech 2.8 and minor purple-product identity; gradient mate for magenta cards.</li>
+<li><strong>Brand Coral</strong> ({colors.brand-coral}): Signature high-impact accent. Used on M2.7 product card, &quot;Token Plan&quot; hero band, promo CTA strips, and &quot;NEW&quot; badges. Carries the brand&#x27;s most attention-grabbing energy.</li>
+<li><strong>Brand Magenta</strong> ({colors.brand-magenta}): Secondary product-card identity (Music 2.6); used for music/audio product encoding.</li>
+<li><strong>Brand Blue</strong> ({colors.brand-blue}): Hailuo video product identity; primary blue accent across the system.</li>
+<li><strong>Brand Blue Deep</strong> ({colors.brand-blue-deep}): Form-control activation, link emphasis.</li>
+<li><strong>Brand Blue 700</strong> ({colors.brand-blue-700}): Documentation tag and reference text color.</li>
+<li><strong>Brand Cyan</strong> ({colors.brand-cyan}): Atmospheric blue for product gradients and decorative wash.</li>
+<li><strong>Brand Blue 200</strong> ({colors.brand-blue-200}): Code badges, info-tag backgrounds.</li>
+<li><strong>Brand Purple</strong> ({colors.brand-purple}): Speech 2.8 and minor purple-product identity; gradient mate for magenta cards.</li>
 </ul>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Canvas White** ({colors.canvas}): Primary page background and card surface.</li>
-<li>**Surface** ({colors.surface}): Subtle section backgrounds, search-pill rest, sidebar-nav active state.</li>
-<li>**Surface Soft** ({colors.surface-soft}): Quieter section divisions.</li>
-<li>**Hairline** ({colors.hairline}): 1px input border and primary divider.</li>
-<li>**Hairline Soft** ({colors.hairline-soft}): Quieter table-row divider and secondary section break.</li>
+<li><strong>Canvas White</strong> ({colors.canvas}): Primary page background and card surface.</li>
+<li><strong>Surface</strong> ({colors.surface}): Subtle section backgrounds, search-pill rest, sidebar-nav active state.</li>
+<li><strong>Surface Soft</strong> ({colors.surface-soft}): Quieter section divisions.</li>
+<li><strong>Hairline</strong> ({colors.hairline}): 1px input border and primary divider.</li>
+<li><strong>Hairline Soft</strong> ({colors.hairline-soft}): Quieter table-row divider and secondary section break.</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**Ink** ({colors.ink}): Primary headline and CTA text — the brand&#x27;s near-black anchor.</li>
-<li>**Ink Strong** ({colors.ink-strong}): Pure black used in promo banners and hero displays for maximum contrast.</li>
-<li>**Charcoal** ({colors.charcoal}): Body text on light surfaces.</li>
-<li>**Slate** ({colors.slate}): Secondary text, metadata.</li>
-<li>**Steel** ({colors.steel}): Tertiary text, table headers, sidebar inactive items.</li>
-<li>**Stone** ({colors.stone}): Muted captions and tab inactive labels.</li>
-<li>**Muted** ({colors.muted}): Footer link text and de-emphasized labels.</li>
+<li><strong>Ink</strong> ({colors.ink}): Primary headline and CTA text — the brand&#x27;s near-black anchor.</li>
+<li><strong>Ink Strong</strong> ({colors.ink-strong}): Pure black used in promo banners and hero displays for maximum contrast.</li>
+<li><strong>Charcoal</strong> ({colors.charcoal}): Body text on light surfaces.</li>
+<li><strong>Slate</strong> ({colors.slate}): Secondary text, metadata.</li>
+<li><strong>Steel</strong> ({colors.steel}): Tertiary text, table headers, sidebar inactive items.</li>
+<li><strong>Stone</strong> ({colors.stone}): Muted captions and tab inactive labels.</li>
+<li><strong>Muted</strong> ({colors.muted}): Footer link text and de-emphasized labels.</li>
 </ul>
 <h4 class="md-h4">Semantic</h4>
 <ul>
-<li>**Success Background** ({colors.success-bg}): Pale-green wash for success badges and confirmations.</li>
-<li>**Success Text** ({colors.success-text}): Deep-green ink for success badge labels.</li>
-<li>Error tones derive from a `#d45656` red used in input border error states (not extracted as a top-level system token).</li>
+<li><strong>Success Background</strong> ({colors.success-bg}): Pale-green wash for success badges and confirmations.</li>
+<li><strong>Success Text</strong> ({colors.success-text}): Deep-green ink for success badge labels.</li>
+<li>Error tones derive from a <code>#d45656</code> red used in input border error states (not extracted as a top-level system token).</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
-<p>**DM Sans** (primary): Geometric variable sans-serif. Used across every surface, every role. Fallbacks: Inter, Helvetica Neue, Helvetica, Arial.</p>
+<p><strong>DM Sans</strong> (primary): Geometric variable sans-serif. Used across every surface, every role. Fallbacks: Inter, Helvetica Neue, Helvetica, Arial.</p>
 <p>DM Sans was chosen for its dual fluency: it scales cleanly from 80px hero displays (where -2px letter-spacing creates magazine-grade tightness) down to 12px micro labels (where the slightly humanist counters maintain legibility). The face has no italic variant in the brand&#x27;s deployment — emphasis comes from weight (500/600/700) instead.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.hero-display}` | 80px | 600 | 1.10 | -2px | Homepage hero (&quot;MiniMax Music 2.6&quot;) |</p>
-<p>| `{typography.display-lg}` | 56px | 600 | 1.10 | -1.5px | Section openers, major page heroes |</p>
-<p>| `{typography.heading-lg}` | 40px | 600 | 1.20 | -1px | Sub-page headlines (&quot;Token Plan&quot;, &quot;Models Overview&quot;) |</p>
-<p>| `{typography.heading-md}` | 32px | 600 | 1.25 | -0.5px | Subsection headers (&quot;Full-Stack Model Matrix&quot;) |</p>
-<p>| `{typography.heading-sm}` | 24px | 600 | 1.30 | 0 | Card titles, feature headers |</p>
-<p>| `{typography.card-title}` | 20px | 600 | 1.40 | 0 | Product-card titles, feature-tile headers |</p>
-<p>| `{typography.subtitle}` | 18px | 500 | 1.50 | 0 | Section subtitles, lead body |</p>
-<p>| `{typography.body-md}` | 16px | 400 | 1.50 | 0 | Primary body text |</p>
-<p>| `{typography.body-md-bold}` | 16px | 700 | 1.50 | 0 | Body emphasis |</p>
-<p>| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | Secondary body, table cells, navigation |</p>
-<p>| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | Active sidebar nav, button labels |</p>
-<p>| `{typography.caption}` | 13px | 400 | 1.70 | 0 | Documentation captions, fine print |</p>
-<p>| `{typography.caption-bold}` | 13px | 600 | 1.50 | 0 | Badge labels, table-header text |</p>
-<p>| `{typography.micro}` | 12px | 400 | 1.50 | 0 | Footer microcopy, chip labels |</p>
-<p>| `{typography.button-md}` | 14px | 600 | 1.40 | 0 | Pill button labels |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.hero-display}</code></td><td>80px</td><td>600</td><td>1.10</td><td>-2px</td><td>Homepage hero (&quot;MiniMax Music 2.6&quot;)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56px</td><td>600</td><td>1.10</td><td>-1.5px</td><td>Section openers, major page heroes</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>40px</td><td>600</td><td>1.20</td><td>-1px</td><td>Sub-page headlines (&quot;Token Plan&quot;, &quot;Models Overview&quot;)</td></tr><tr><td><code>{typography.heading-md}</code></td><td>32px</td><td>600</td><td>1.25</td><td>-0.5px</td><td>Subsection headers (&quot;Full-Stack Model Matrix&quot;)</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>24px</td><td>600</td><td>1.30</td><td>0</td><td>Card titles, feature headers</td></tr><tr><td><code>{typography.card-title}</code></td><td>20px</td><td>600</td><td>1.40</td><td>0</td><td>Product-card titles, feature-tile headers</td></tr><tr><td><code>{typography.subtitle}</code></td><td>18px</td><td>500</td><td>1.50</td><td>0</td><td>Section subtitles, lead body</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.50</td><td>0</td><td>Primary body text</td></tr><tr><td><code>{typography.body-md-bold}</code></td><td>16px</td><td>700</td><td>1.50</td><td>0</td><td>Body emphasis</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>Secondary body, table cells, navigation</td></tr><tr><td><code>{typography.body-sm-medium}</code></td><td>14px</td><td>500</td><td>1.50</td><td>0</td><td>Active sidebar nav, button labels</td></tr><tr><td><code>{typography.caption}</code></td><td>13px</td><td>400</td><td>1.70</td><td>0</td><td>Documentation captions, fine print</td></tr><tr><td><code>{typography.caption-bold}</code></td><td>13px</td><td>600</td><td>1.50</td><td>0</td><td>Badge labels, table-header text</td></tr><tr><td><code>{typography.micro}</code></td><td>12px</td><td>400</td><td>1.50</td><td>0</td><td>Footer microcopy, chip labels</td></tr><tr><td><code>{typography.button-md}</code></td><td>14px</td><td>600</td><td>1.40</td><td>0</td><td>Pill button labels</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
 <ul>
-<li>**Tight hero leading** (1.10) and aggressive negative letter-spacing on display sizes create a magazine-quality typographic display unique to MiniMax.</li>
-<li>**Generous body leading** (1.50) keeps long-form documentation comfortable; captions push to 1.70 for scientific-paper-grade clarity.</li>
-<li>**Weight discipline:** 400 (body), 500 (medium emphasis), 600 (headings/buttons), 700 (strong inline emphasis). Heavier weights are not used.</li>
-<li>**Single typeface** strategy — never mix DM Sans with another sans-serif. Code samples (when shown) use a system monospace fallback, but no second typeface enters the brand canvas.</li>
+<li><strong>Tight hero leading</strong> (1.10) and aggressive negative letter-spacing on display sizes create a magazine-quality typographic display unique to MiniMax.</li>
+<li><strong>Generous body leading</strong> (1.50) keeps long-form documentation comfortable; captions push to 1.70 for scientific-paper-grade clarity.</li>
+<li><strong>Weight discipline:</strong> 400 (body), 500 (medium emphasis), 600 (headings/buttons), 700 (strong inline emphasis). Heavier weights are not used.</li>
+<li><strong>Single typeface</strong> strategy — never mix DM Sans with another sans-serif. Code samples (when shown) use a system monospace fallback, but no second typeface enters the brand canvas.</li>
 </ul>
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit**: 4px (8px primary increment).</li>
-<li>**Tokens**: `{spacing.xxs}` (4px) · `{spacing.xs}` (8px) · `{spacing.sm}` (12px) · `{spacing.md}` (16px) · `{spacing.lg}` (20px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.xxxl}` (40px) · `{spacing.section-sm}` (48px) · `{spacing.section}` (64px) · `{spacing.section-lg}` (80px) · `{spacing.hero}` (96px).</li>
-<li>**Section rhythm**: Marketing pages separate at `{spacing.hero}` (96px) above-fold, then `{spacing.section-lg}` (80px) below; documentation tightens to `{spacing.section}` (64px); table rows compress to `{spacing.md}` (16px).</li>
-<li>**Card internal padding**: Vibrant product cards use `{spacing.xxl}` (32px); documentation cards use `{spacing.lg}–{spacing.xl}` (20–24px); promo strips expand to `{spacing.section}` (64px).</li>
+<li><strong>Base unit</strong>: 4px (8px primary increment).</li>
+<li><strong>Tokens</strong>: <code>{spacing.xxs}</code> (4px) · <code>{spacing.xs}</code> (8px) · <code>{spacing.sm}</code> (12px) · <code>{spacing.md}</code> (16px) · <code>{spacing.lg}</code> (20px) · <code>{spacing.xl}</code> (24px) · <code>{spacing.xxl}</code> (32px) · <code>{spacing.xxxl}</code> (40px) · <code>{spacing.section-sm}</code> (48px) · <code>{spacing.section}</code> (64px) · <code>{spacing.section-lg}</code> (80px) · <code>{spacing.hero}</code> (96px).</li>
+<li><strong>Section rhythm</strong>: Marketing pages separate at <code>{spacing.hero}</code> (96px) above-fold, then <code>{spacing.section-lg}</code> (80px) below; documentation tightens to <code>{spacing.section}</code> (64px); table rows compress to <code>{spacing.md}</code> (16px).</li>
+<li><strong>Card internal padding</strong>: Vibrant product cards use <code>{spacing.xxl}</code> (32px); documentation cards use <code>{spacing.lg}–{spacing.xl}</code> (20–24px); promo strips expand to <code>{spacing.section}</code> (64px).</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
@@ -375,247 +364,231 @@ footer a:hover{color:var(--text)}
 <li>Token Plan / pricing pages use 2-column tabs above a 3-column tier card grid.</li>
 </ul>
 <h4 class="md-h4">Whitespace Philosophy</h4>
-<p>Marketing pages give product photography and color cards generous breathing room — `{spacing.hero}` (96px) above-the-fold creates visual oxygen for the 80px hero display. Inside documentation, whitespace tightens dramatically: section gaps drop to `{spacing.xxl}` (32px), table rows pack down to `{spacing.md}` (16px), and the sidebar nav uses `{spacing.xs}` (8px) vertical rhythm.</p>
+<p>Marketing pages give product photography and color cards generous breathing room — <code>{spacing.hero}</code> (96px) above-the-fold creates visual oxygen for the 80px hero display. Inside documentation, whitespace tightens dramatically: section gaps drop to <code>{spacing.xxl}</code> (32px), table rows pack down to <code>{spacing.md}</code> (16px), and the sidebar nav uses <code>{spacing.xs}</code> (8px) vertical rhythm.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
 <p>The system runs predominantly flat. Elevation is reserved for sticky panels, dropdowns, and the rare floating CTA.</p>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| 0 (flat) | No shadow; `{colors.hairline}` border | Default cards, table rows, form inputs |</p>
-<p>| 1 (subtle) | `rgba(0, 0, 0, 0.04) 0px 1px 2px 0px` | Card-recommendation, hover-elevated tiles |</p>
-<p>| 2 (card) | `rgba(0, 0, 0, 0.08) 0px 4px 6px 0px` | Standard feature cards, dropdowns |</p>
-<p>| 3 (atmospheric) | `rgba(0, 0, 0, 0.08) 0px 0px 22px 0px` | Diffuse glow on featured product cards |</p>
-<p>| 4 (modal) | `rgba(36, 36, 36, 0.08) 0px 12px 16px -4px` | Modals, confirmation dialogs, sticky panels |</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>0 (flat)</td><td>No shadow; <code>{colors.hairline}</code> border</td><td>Default cards, table rows, form inputs</td></tr><tr><td>1 (subtle)</td><td><code>rgba(0, 0, 0, 0.04) 0px 1px 2px 0px</code></td><td>Card-recommendation, hover-elevated tiles</td></tr><tr><td>2 (card)</td><td><code>rgba(0, 0, 0, 0.08) 0px 4px 6px 0px</code></td><td>Standard feature cards, dropdowns</td></tr><tr><td>3 (atmospheric)</td><td><code>rgba(0, 0, 0, 0.08) 0px 0px 22px 0px</code></td><td>Diffuse glow on featured product cards</td></tr><tr><td>4 (modal)</td><td><code>rgba(36, 36, 36, 0.08) 0px 12px 16px -4px</code></td><td>Modals, confirmation dialogs, sticky panels</td></tr></tbody></table>
 <h4 class="md-h4">Decorative Depth</h4>
 <ul>
 <li>The vibrant gradient product cards carry their own atmospheric depth via internal radial gradients and silhouette imagery — no shadow needed; the color does the work.</li>
-<li>Brand-tinted shadows (`rgba(44, 30, 116, 0.16) 0px 0px 15px`) appear under purple-themed cards for subtle ambient lift.</li>
+<li>Brand-tinted shadows (<code>rgba(44, 30, 116, 0.16) 0px 0px 15px</code>) appear under purple-themed cards for subtle ambient lift.</li>
 <li>Dotted/grain textures occasionally appear inside product cards as photographic-content decoration; these are not formalized as system tokens.</li>
 </ul>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.xs}` | 4px | Code chips, micro-controls |</p>
-<p>| `{rounded.sm}` | 6px | Compact controls, table cells |</p>
-<p>| `{rounded.md}` | 8px | Inputs, secondary buttons, search pill |</p>
-<p>| `{rounded.lg}` | 12px | Documentation cards, recommendation tiles |</p>
-<p>| `{rounded.xl}` | 16px | Standard feature cards, AI product tiles |</p>
-<p>| `{rounded.xxl}` | 20px | Larger feature panels |</p>
-<p>| `{rounded.xxxl}` | 24px | AI product tile feature variants |</p>
-<p>| `{rounded.hero}` | 32px | Vibrant gradient product cards, promo CTA strip |</p>
-<p>| `{rounded.full}` | 9999px | All buttons, all pill tabs, badges |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4px</td><td>Code chips, micro-controls</td></tr><tr><td><code>{rounded.sm}</code></td><td>6px</td><td>Compact controls, table cells</td></tr><tr><td><code>{rounded.md}</code></td><td>8px</td><td>Inputs, secondary buttons, search pill</td></tr><tr><td><code>{rounded.lg}</code></td><td>12px</td><td>Documentation cards, recommendation tiles</td></tr><tr><td><code>{rounded.xl}</code></td><td>16px</td><td>Standard feature cards, AI product tiles</td></tr><tr><td><code>{rounded.xxl}</code></td><td>20px</td><td>Larger feature panels</td></tr><tr><td><code>{rounded.xxxl}</code></td><td>24px</td><td>AI product tile feature variants</td></tr><tr><td><code>{rounded.hero}</code></td><td>32px</td><td>Vibrant gradient product cards, promo CTA strip</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>All buttons, all pill tabs, badges</td></tr></tbody></table>
 <h4 class="md-h4">Photography Geometry</h4>
 <ul>
 <li>Vibrant product cards use 32px corner softening — distinct from the 16px used on quiet white cards. The doubled radius is the visual signature of &quot;this is a featured product moment.&quot;</li>
 <li>Product imagery inside cards is treated as photographic content (silhouettes, dark portrait studio lighting) without rounded internal frames.</li>
-<li>Avatar circles (rare, in testimonials) are `{rounded.full}` — perfect circles.</li>
+<li>Avatar circles (rare, in testimonials) are <code>{rounded.full}</code> — perfect circles.</li>
 </ul>
 <h3 class="md-h3">Components</h3>
 <p>&gt; Per the no-hover policy, hover states are NOT documented. Default and pressed/active states only.</p>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-primary`** — Black pill primary CTA, the dominant action across all surfaces.</p>
+<p><strong><code>button-primary</code></strong> — Black pill primary CTA, the dominant action across all surfaces.</p>
 <ul>
-<li>Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.button-md}`, padding `11px 24px`, rounded `{rounded.full}`.</li>
-<li>Pressed state `button-primary-pressed` lifts to `{colors.charcoal}`.</li>
-<li>Disabled state `button-primary-disabled` uses `{colors.hairline}` background and `{colors.muted}` text.</li>
+<li>Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, typography <code>{typography.button-md}</code>, padding <code>11px 24px</code>, rounded <code>{rounded.full}</code>.</li>
+<li>Pressed state <code>button-primary-pressed</code> lifts to <code>{colors.charcoal}</code>.</li>
+<li>Disabled state <code>button-primary-disabled</code> uses <code>{colors.hairline}</code> background and <code>{colors.muted}</code> text.</li>
 </ul>
-<p>**`button-secondary`** — Outlined pill secondary action, paired with primary in dual-CTA hero patterns.</p>
+<p><strong><code>button-secondary</code></strong> — Outlined pill secondary action, paired with primary in dual-CTA hero patterns.</p>
 <ul>
-<li>Background transparent, text `{colors.ink}`, border `1px solid {colors.ink}`, typography `{typography.button-md}`, padding `11px 24px`, rounded `{rounded.full}`.</li>
+<li>Background transparent, text <code>{colors.ink}</code>, border <code>1px solid {colors.ink}</code>, typography <code>{typography.button-md}</code>, padding <code>11px 24px</code>, rounded <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-tertiary`** — White-fill quieter pill, used for tertiary nav and informational CTAs.</p>
+<p><strong><code>button-tertiary</code></strong> — White-fill quieter pill, used for tertiary nav and informational CTAs.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline}`, typography `{typography.button-md}`, padding `11px 24px`, rounded `{rounded.full}`.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, border <code>1px solid {colors.hairline}</code>, typography <code>{typography.button-md}</code>, padding <code>11px 24px</code>, rounded <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-link`** — Inline text link styled as a subtle button.</p>
+<p><strong><code>button-link</code></strong> — Inline text link styled as a subtle button.</p>
 <ul>
-<li>Background transparent, text `{colors.ink}`, typography `{typography.body-sm-medium}`, padding `8px 0`. Underline appears on activation.</li>
+<li>Background transparent, text <code>{colors.ink}</code>, typography <code>{typography.body-sm-medium}</code>, padding <code>8px 0</code>. Underline appears on activation.</li>
 </ul>
-<p>**`button-icon-circular`** — 36×36px circular utility button (carousel arrows, share, copy).</p>
+<p><strong><code>button-icon-circular</code></strong> — 36×36px circular utility button (carousel arrows, share, copy).</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline}`, rounded `{rounded.full}`.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, border <code>1px solid {colors.hairline}</code>, rounded <code>{rounded.full}</code>.</li>
 </ul>
 <h4 class="md-h4">Vibrant Product Cards</h4>
-<p>**`product-card-coral`** — M2.7 / Token Plan signature card.</p>
+<p><strong><code>product-card-coral</code></strong> — M2.7 / Token Plan signature card.</p>
 <ul>
-<li>Background `{colors.brand-coral}`, text `{colors.on-dark}`, rounded `{rounded.hero}` (32px), padding `{spacing.xxl}`.</li>
-<li>Hosts the M2.7 wordmark in massive `{typography.display-lg}` with white tagline.</li>
+<li>Background <code>{colors.brand-coral}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.hero}</code> (32px), padding <code>{spacing.xxl}</code>.</li>
+<li>Hosts the M2.7 wordmark in massive <code>{typography.display-lg}</code> with white tagline.</li>
 </ul>
-<p>**`product-card-magenta`** — Music 2.6 product showcase.</p>
+<p><strong><code>product-card-magenta</code></strong> — Music 2.6 product showcase.</p>
 <ul>
-<li>Background `{colors.brand-magenta}`, text `{colors.on-dark}`, rounded `{rounded.hero}`, padding `{spacing.xxl}`.</li>
+<li>Background <code>{colors.brand-magenta}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.hero}</code>, padding <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`product-card-blue`** — Hailuo Video product showcase.</p>
+<p><strong><code>product-card-blue</code></strong> — Hailuo Video product showcase.</p>
 <ul>
-<li>Background `{colors.brand-blue}`, text `{colors.on-dark}`, rounded `{rounded.hero}`, padding `{spacing.xxl}`.</li>
+<li>Background <code>{colors.brand-blue}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.hero}</code>, padding <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`product-card-purple`** — Speech 2.8 / variant product showcase.</p>
+<p><strong><code>product-card-purple</code></strong> — Speech 2.8 / variant product showcase.</p>
 <ul>
-<li>Background `{colors.brand-purple}`, text `{colors.on-dark}`, rounded `{rounded.hero}`, padding `{spacing.xxl}`.</li>
+<li>Background <code>{colors.brand-purple}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.hero}</code>, padding <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`product-card-photo`** — Dark portrait product card (homepage S2 placement, video-emotion product).</p>
+<p><strong><code>product-card-photo</code></strong> — Dark portrait product card (homepage S2 placement, video-emotion product).</p>
 <ul>
-<li>Background `{colors.primary}` (black with overlaid product photo), text `{colors.on-dark}`, rounded `{rounded.hero}`, padding `{spacing.xxl}`.</li>
+<li>Background <code>{colors.primary}</code> (black with overlaid product photo), text <code>{colors.on-dark}</code>, rounded <code>{rounded.hero}</code>, padding <code>{spacing.xxl}</code>.</li>
 </ul>
 <h4 class="md-h4">Cards &amp; Containers</h4>
-<p>**`card-base`** — Standard documentation/feature card.</p>
+<p><strong><code>card-base</code></strong> — Standard documentation/feature card.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.xl}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.xl}</code>, padding <code>{spacing.xl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — Quieter feature panel on light gray.</p>
+<p><strong><code>card-feature</code></strong> — Quieter feature panel on light gray.</p>
 <ul>
-<li>Background `{colors.surface}`, rounded `{rounded.xl}`, padding `{spacing.xxl}`.</li>
+<li>Background <code>{colors.surface}</code>, rounded <code>{rounded.xl}</code>, padding <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-recommendation`** — &quot;Recommended Reading&quot; tile in documentation footer.</p>
+<p><strong><code>card-recommendation</code></strong> — &quot;Recommended Reading&quot; tile in documentation footer.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.lg}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.lg}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`promo-cta-card`** — Bright orange &quot;Refunds of 10%...&quot; promo strip with embedded CTA pill.</p>
+<p><strong><code>promo-cta-card</code></strong> — Bright orange &quot;Refunds of 10%...&quot; promo strip with embedded CTA pill.</p>
 <ul>
-<li>Background `{colors.brand-coral}`, text `{colors.on-dark}`, rounded `{rounded.hero}`, padding `{spacing.section}`. Embedded button uses `button-tertiary` (white pill on coral) for the &quot;Join Now&quot; action.</li>
+<li>Background <code>{colors.brand-coral}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.hero}</code>, padding <code>{spacing.section}</code>. Embedded button uses <code>button-tertiary</code> (white pill on coral) for the &quot;Join Now&quot; action.</li>
 </ul>
-<p>**`ai-product-tile`** — White card in the AI Product Matrix grid (Agent, Hailuo Video, MiniMax Audio).</p>
+<p><strong><code>ai-product-tile</code></strong> — White card in the AI Product Matrix grid (Agent, Hailuo Video, MiniMax Audio).</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.xxxl}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`. Carries an icon/illustration top, title `{typography.card-title}`, description `{typography.body-sm}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.xxxl}</code>, padding <code>{spacing.xl}</code>, border <code>1px solid {colors.hairline}</code>. Carries an icon/illustration top, title <code>{typography.card-title}</code>, description <code>{typography.body-sm}</code>.</li>
 </ul>
 <h4 class="md-h4">Inputs &amp; Forms</h4>
-<p>**`text-input`** — Standard text field.</p>
+<p><strong><code>text-input</code></strong> — Standard text field.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`, height 40px.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, border <code>1px solid {colors.hairline}</code>, rounded <code>{rounded.md}</code>, padding <code>{spacing.sm} {spacing.md}</code>, height 40px.</li>
 </ul>
-<p>**`text-input-focused`** — Activated state.</p>
+<p><strong><code>text-input-focused</code></strong> — Activated state.</p>
 <ul>
-<li>Border switches to `2px solid {colors.brand-blue-deep}`.</li>
+<li>Border switches to <code>2px solid {colors.brand-blue-deep}</code>.</li>
 </ul>
-<p>**`text-input-error`** — Validation error state.</p>
+<p><strong><code>text-input-error</code></strong> — Validation error state.</p>
 <ul>
-<li>Border switches to `1px solid #d45656`; error label below in matching red `{typography.body-sm}`.</li>
+<li>Border switches to <code>1px solid #d45656</code>; error label below in matching red <code>{typography.body-sm}</code>.</li>
 </ul>
-<p>**`search-pill`** — Documentation top-bar search field.</p>
+<p><strong><code>search-pill</code></strong> — Documentation top-bar search field.</p>
 <ul>
-<li>Background `{colors.surface}`, text `{colors.steel}`, typography `{typography.body-sm}`, rounded `{rounded.md}`, height 36px, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.surface}</code>, text <code>{colors.steel}</code>, typography <code>{typography.body-sm}</code>, rounded <code>{rounded.md}</code>, height 36px, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">Tabs</h4>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — Underline-style tab navigation (Benchmark / Self-Evaluation / Multi-Agent Collaboration on the M2.7 page).</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — Underline-style tab navigation (Benchmark / Self-Evaluation / Multi-Agent Collaboration on the M2.7 page).</p>
 <ul>
-<li>Inactive: text `{colors.steel}`, transparent background, padding `{spacing.md} {spacing.lg}`. Active: text shifts to `{colors.ink}`, 2px bottom border in `{colors.ink}`.</li>
+<li>Inactive: text <code>{colors.steel}</code>, transparent background, padding <code>{spacing.md} {spacing.lg}</code>. Active: text shifts to <code>{colors.ink}</code>, 2px bottom border in <code>{colors.ink}</code>.</li>
 </ul>
-<p>**`pill-tab`** + **`pill-tab-active`** — Pricing-page tab nav (Token Plan / Audio Subscription / Video Package).</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — Pricing-page tab nav (Token Plan / Audio Subscription / Video Package).</p>
 <ul>
-<li>Inactive: background `{colors.canvas}`, text `{colors.steel}`, border `1px solid {colors.hairline}`, padding `{spacing.xs} {spacing.md}`, rounded `{rounded.full}`.</li>
-<li>Active: background `{colors.primary}`, text `{colors.on-primary}`, no border (or matching black border).</li>
+<li>Inactive: background <code>{colors.canvas}</code>, text <code>{colors.steel}</code>, border <code>1px solid {colors.hairline}</code>, padding <code>{spacing.xs} {spacing.md}</code>, rounded <code>{rounded.full}</code>.</li>
+<li>Active: background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, no border (or matching black border).</li>
 </ul>
 <h4 class="md-h4">Badges &amp; Status</h4>
-<p>**`badge-success`** — Pale-green confirmation badge (&quot;Available&quot;, &quot;Active&quot;).</p>
+<p><strong><code>badge-success</code></strong> — Pale-green confirmation badge (&quot;Available&quot;, &quot;Active&quot;).</p>
 <ul>
-<li>Background `{colors.success-bg}`, text `{colors.success-text}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.</li>
+<li>Background <code>{colors.success-bg}</code>, text <code>{colors.success-text}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.full}</code>, padding <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-new`** — Coral &quot;NEW&quot; / &quot;Live&quot; pill for fresh releases.</p>
+<p><strong><code>badge-new</code></strong> — Coral &quot;NEW&quot; / &quot;Live&quot; pill for fresh releases.</p>
 <ul>
-<li>Background `{colors.brand-coral}`, text `{colors.on-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.</li>
+<li>Background <code>{colors.brand-coral}</code>, text <code>{colors.on-dark}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.full}</code>, padding <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-beta`** — Pale-blue &quot;BETA&quot; / informational pill.</p>
+<p><strong><code>badge-beta</code></strong> — Pale-blue &quot;BETA&quot; / informational pill.</p>
 <ul>
-<li>Background `{colors.brand-blue-200}`, text `{colors.brand-blue-deep}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.</li>
+<li>Background <code>{colors.brand-blue-200}</code>, text <code>{colors.brand-blue-deep}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.full}</code>, padding <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-code`** — Inline code-style chip (&quot;Code&quot;, &quot;API&quot;).</p>
+<p><strong><code>badge-code</code></strong> — Inline code-style chip (&quot;Code&quot;, &quot;API&quot;).</p>
 <ul>
-<li>Background `{colors.brand-blue-200}`, text `{colors.brand-blue-deep}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 6px`.</li>
+<li>Background <code>{colors.brand-blue-200}</code>, text <code>{colors.brand-blue-deep}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.sm}</code>, padding <code>2px 6px</code>.</li>
 </ul>
-<p>**`promo-banner`** — Sticky black promotional strip ABOVE the top nav (&quot;Invite &amp; Earn — Rewards for Both!&quot;).</p>
+<p><strong><code>promo-banner</code></strong> — Sticky black promotional strip ABOVE the top nav (&quot;Invite &amp; Earn — Rewards for Both!&quot;).</p>
 <ul>
-<li>Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.body-sm-medium}`, padding `{spacing.sm} {spacing.lg}`. Carries one-line copy with optional inline link.</li>
+<li>Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, typography <code>{typography.body-sm-medium}</code>, padding <code>{spacing.sm} {spacing.lg}</code>. Carries one-line copy with optional inline link.</li>
 </ul>
 <h4 class="md-h4">Data Tables</h4>
-<p>**`data-table`** — Documentation models comparison table.</p>
+<p><strong><code>data-table</code></strong> — Documentation models comparison table.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.body-sm}`, rounded `{rounded.md}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, typography <code>{typography.body-sm}</code>, rounded <code>{rounded.md}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`data-table-header`** — Top header row of the data table.</p>
+<p><strong><code>data-table-header</code></strong> — Top header row of the data table.</p>
 <ul>
-<li>Background `{colors.surface}`, text `{colors.steel}`, typography `{typography.caption-bold}`, padding `{spacing.sm} {spacing.md}`.</li>
+<li>Background <code>{colors.surface}</code>, text <code>{colors.steel}</code>, typography <code>{typography.caption-bold}</code>, padding <code>{spacing.sm} {spacing.md}</code>.</li>
 </ul>
-<p>**`data-table-row`** — Body rows.</p>
+<p><strong><code>data-table-row</code></strong> — Body rows.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.body-sm}`, padding `{spacing.md}`, bottom border `1px solid {colors.hairline-soft}`.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, typography <code>{typography.body-sm}</code>, padding <code>{spacing.md}</code>, bottom border <code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">Navigation</h4>
-<p>**Top Navigation (Marketing)** — Sticky white bar with logo, link list, and right-side CTAs.</p>
+<p><strong>Top Navigation (Marketing)</strong> — Sticky white bar with logo, link list, and right-side CTAs.</p>
 <ul>
-<li>Background `{colors.canvas}`, height ~64px, bottom border `1px solid {colors.hairline-soft}`.</li>
+<li>Background <code>{colors.canvas}</code>, height ~64px, bottom border <code>1px solid {colors.hairline-soft}</code>.</li>
 <li>Left: MiniMax wordmark + horizontal link list (Models, Product, API, Company).</li>
 <li>Right: black-pill &quot;Contact Us&quot; + outlined-pill &quot;Login&quot;.</li>
 </ul>
-<p>**Top Navigation (Documentation/Platform)** — Compressed nav with center search-pill and right-side account/upgrade CTAs.</p>
+<p><strong>Top Navigation (Documentation/Platform)</strong> — Compressed nav with center search-pill and right-side account/upgrade CTAs.</p>
 <ul>
-<li>Background `{colors.canvas}`, height ~56px, with search-pill at center and &quot;Documentation / Account / Subscribe&quot; links + black-pill &quot;Sign Up&quot; right.</li>
+<li>Background <code>{colors.canvas}</code>, height ~56px, with search-pill at center and &quot;Documentation / Account / Subscribe&quot; links + black-pill &quot;Sign Up&quot; right.</li>
 </ul>
-<p>**`sidebar-nav-item`** + **`sidebar-nav-item-active`** — Documentation left rail link entries.</p>
+<p><strong><code>sidebar-nav-item</code></strong> + <strong><code>sidebar-nav-item-active</code></strong> — Documentation left rail link entries.</p>
 <ul>
-<li>Inactive: background transparent, text `{colors.charcoal}`, typography `{typography.body-sm}`, rounded `{rounded.sm}`, padding `{spacing.xs} {spacing.md}`.</li>
-<li>Active: background `{colors.surface}`, text `{colors.ink}`, typography `{typography.body-sm-medium}`.</li>
+<li>Inactive: background transparent, text <code>{colors.charcoal}</code>, typography <code>{typography.body-sm}</code>, rounded <code>{rounded.sm}</code>, padding <code>{spacing.xs} {spacing.md}</code>.</li>
+<li>Active: background <code>{colors.surface}</code>, text <code>{colors.ink}</code>, typography <code>{typography.body-sm-medium}</code>.</li>
 </ul>
-<p>**`doc-toc-item`** — Right-rail table-of-contents links.</p>
+<p><strong><code>doc-toc-item</code></strong> — Right-rail table-of-contents links.</p>
 <ul>
-<li>Background transparent, text `{colors.steel}`, typography `{typography.body-sm}`, padding `{spacing.xs} 0`. Active item color shifts to `{colors.ink}`.</li>
+<li>Background transparent, text <code>{colors.steel}</code>, typography <code>{typography.body-sm}</code>, padding <code>{spacing.xs} 0</code>. Active item color shifts to <code>{colors.ink}</code>.</li>
 </ul>
 <h4 class="md-h4">Signature Components</h4>
-<p>**`hero-band-marketing`** — Centered hero with massive 80px display + dual-CTA pair.</p>
+<p><strong><code>hero-band-marketing</code></strong> — Centered hero with massive 80px display + dual-CTA pair.</p>
 <ul>
-<li>Layout: centered headline in `{typography.hero-display}` ({colors.ink}), centered subtitle in `{typography.subtitle}` ({colors.steel}), centered button row (`button-primary` + `button-secondary`).</li>
+<li>Layout: centered headline in <code>{typography.hero-display}</code> ({colors.ink}), centered subtitle in <code>{typography.subtitle}</code> ({colors.steel}), centered button row (<code>button-primary</code> + <code>button-secondary</code>).</li>
 </ul>
-<p>**`product-matrix-grid`** — 4-column horizontal scroll of vibrant gradient product cards (homepage &quot;Full-Stack Model Matrix&quot;).</p>
+<p><strong><code>product-matrix-grid</code></strong> — 4-column horizontal scroll of vibrant gradient product cards (homepage &quot;Full-Stack Model Matrix&quot;).</p>
 <ul>
-<li>Each tile uses one of the `product-card-*` variants (coral, magenta, blue, purple, photo).</li>
-<li>Card title in `{typography.display-lg}` (M2.7 wordmark) or `{typography.heading-lg}` (Music 2.6).</li>
-<li>Below the wordmark: thin tagline in `{typography.body-sm}` 80% white opacity.</li>
-<li>Optional badge top-right: `badge-new`.</li>
+<li>Each tile uses one of the <code>product-card-*</code> variants (coral, magenta, blue, purple, photo).</li>
+<li>Card title in <code>{typography.display-lg}</code> (M2.7 wordmark) or <code>{typography.heading-lg}</code> (Music 2.6).</li>
+<li>Below the wordmark: thin tagline in <code>{typography.body-sm}</code> 80% white opacity.</li>
+<li>Optional badge top-right: <code>badge-new</code>.</li>
 <li>Card heights are uniform (~360–400px); the row scrolls horizontally on mobile.</li>
 </ul>
-<p>**`ai-product-matrix`** — 4-column grid of white product tiles below the vibrant matrix (Agent / Hailuo Video / Audio / Video).</p>
+<p><strong><code>ai-product-matrix</code></strong> — 4-column grid of white product tiles below the vibrant matrix (Agent / Hailuo Video / Audio / Video).</p>
 <ul>
-<li>Each tile is `ai-product-tile` chrome.</li>
+<li>Each tile is <code>ai-product-tile</code> chrome.</li>
 <li>Top: 100px-tall illustration zone (often line-art icon or 3D mark).</li>
-<li>Below: title in `{typography.card-title}`, description in `{typography.body-sm}` `{colors.steel}`.</li>
+<li>Below: title in <code>{typography.card-title}</code>, description in <code>{typography.body-sm}</code> <code>{colors.steel}</code>.</li>
 </ul>
-<p>**`docs-prose-block`** — Documentation main content area.</p>
+<p><strong><code>docs-prose-block</code></strong> — Documentation main content area.</p>
 <ul>
-<li>Max-width ~720px, centered. Body in `{typography.body-md}` `{colors.charcoal}` line-height 1.6.</li>
-<li>Inline code in `{typography.body-md}` monospace fallback with `{colors.surface}` background and `{rounded.xs}` corners.</li>
+<li>Max-width ~720px, centered. Body in <code>{typography.body-md}</code> <code>{colors.charcoal}</code> line-height 1.6.</li>
+<li>Inline code in <code>{typography.body-md}</code> monospace fallback with <code>{colors.surface}</code> background and <code>{rounded.xs}</code> corners.</li>
 </ul>
-<p>**`models-comparison-table`** — Documentation table comparing model sizes and features.</p>
+<p><strong><code>models-comparison-table</code></strong> — Documentation table comparing model sizes and features.</p>
 <ul>
-<li>Uses `data-table` chrome. Each row carries a model name (linkified, in `{colors.ink}` body-sm-medium), a description column (`{colors.charcoal}`), and a features bullet list column.</li>
+<li>Uses <code>data-table</code> chrome. Each row carries a model name (linkified, in <code>{colors.ink}</code> body-sm-medium), a description column (<code>{colors.charcoal}</code>), and a features bullet list column.</li>
 </ul>
-<p>**`testimonial-stat-row`** — Stats strip (&quot;214,000+ Enterprise Clients &amp; Developers&quot;, &quot;0+ Countries Served&quot;).</p>
+<p><strong><code>testimonial-stat-row</code></strong> — Stats strip (&quot;214,000+ Enterprise Clients &amp; Developers&quot;, &quot;0+ Countries Served&quot;).</p>
 <ul>
-<li>Horizontal row of 4 stat cells, each cell with a large number in `{typography.heading-lg}` `{colors.ink}` and a label below in `{typography.body-sm}` `{colors.steel}`.</li>
+<li>Horizontal row of 4 stat cells, each cell with a large number in <code>{typography.heading-lg}</code> <code>{colors.ink}</code> and a label below in <code>{typography.body-sm}</code> <code>{colors.steel}</code>.</li>
 </ul>
-<p>**`footer-region`** — Dense black-canvas multi-column footer.</p>
+<p><strong><code>footer-region</code></strong> — Dense black-canvas multi-column footer.</p>
 <ul>
-<li>Background `{colors.footer-bg}`, padding `{spacing.section} {spacing.xxl}`.</li>
+<li>Background <code>{colors.footer-bg}</code>, padding <code>{spacing.section} {spacing.xxl}</code>.</li>
 <li>Top row: MiniMax wordmark (&quot;intelligence with everyone&quot; tagline) and social icons (X, Twitter, GitHub, etc.).</li>
 <li>Body: 4-column link grid (Research / Product / API / Company / News).</li>
-<li>Section headers in `{typography.body-sm-medium}` `{colors.on-dark}`.</li>
+<li>Section headers in <code>{typography.body-sm-medium}</code> <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`footer-link`** — Individual link entry inside the footer column.</p>
+<p><strong><code>footer-link</code></strong> — Individual link entry inside the footer column.</p>
 <ul>
-<li>Background transparent, text `{colors.muted}`, typography `{typography.body-sm}`, padding `{spacing.xxs} 0`. Active/visited states do not change color — only opacity shifts on activation.</li>
+<li>Background transparent, text <code>{colors.muted}</code>, typography <code>{typography.body-sm}</code>, padding <code>{spacing.xxs} 0</code>. Active/visited states do not change color — only opacity shifts on activation.</li>
 </ul>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>Use `{colors.primary}` (black) as the dominant CTA — it&#x27;s the brand&#x27;s most recognizable interactive element.</li>
-<li>Reserve product brand colors (`{colors.brand-coral}`, `{colors.brand-magenta}`, `{colors.brand-blue}`, `{colors.brand-purple}`) ONLY for product-identity moments — never for general buttons or text.</li>
-<li>Pair `{rounded.hero}` (32px) gradient cards with `{rounded.xl}` (16px) white cards in the same viewport — the radius contrast is the visual signature.</li>
-<li>Apply `{rounded.full}` to every button, every pill tab, every badge.</li>
-<li>Use `{typography.hero-display}` (80px) with -2px letter-spacing for hero displays — never compromise the leading or letter-spacing.</li>
+<li>Use <code>{colors.primary}</code> (black) as the dominant CTA — it&#x27;s the brand&#x27;s most recognizable interactive element.</li>
+<li>Reserve product brand colors (<code>{colors.brand-coral}</code>, <code>{colors.brand-magenta}</code>, <code>{colors.brand-blue}</code>, <code>{colors.brand-purple}</code>) ONLY for product-identity moments — never for general buttons or text.</li>
+<li>Pair <code>{rounded.hero}</code> (32px) gradient cards with <code>{rounded.xl}</code> (16px) white cards in the same viewport — the radius contrast is the visual signature.</li>
+<li>Apply <code>{rounded.full}</code> to every button, every pill tab, every badge.</li>
+<li>Use <code>{typography.hero-display}</code> (80px) with -2px letter-spacing for hero displays — never compromise the leading or letter-spacing.</li>
 <li>Treat each model/product line as a distinct color identity. M2.7 is coral, Music is magenta, Hailuo is blue. These are brand assignments, not free choices.</li>
 </ul>
 <h4 class="md-h4">Don&#x27;t</h4>
 <ul>
 <li>Don&#x27;t use brand-coral or brand-magenta on body text or large surfaces — they lose meaning when overused.</li>
-<li>Don&#x27;t soften corners on buttons (anything less than `{rounded.full}`); the pill is a brand signature.</li>
+<li>Don&#x27;t soften corners on buttons (anything less than <code>{rounded.full}</code>); the pill is a brand signature.</li>
 <li>Don&#x27;t introduce a second display typeface; DM Sans handles every role.</li>
 <li>Don&#x27;t reduce hero leading below 1.10 — the brand needs that breathing room on the 80px display.</li>
 <li>Don&#x27;t apply heavy shadows on white cards; flat-with-borders is the documentation default.</li>
@@ -623,13 +596,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| Mobile (small) | &lt; 480px | Single column. Hero drops to 40px. Pill nav collapses to hamburger. Product matrix horizontal-scroll. Footer 1-column accordion. |</p>
-<p>| Mobile (large) | 480 – 767px | Same as small but AI product matrix renders 2-up. |</p>
-<p>| Tablet | 768 – 1023px | 2-column AI product matrix. Pill-tab nav returns. Documentation sidebar collapses to drawer. |</p>
-<p>| Desktop | 1024 – 1279px | Full 4-column product matrix; 3-column docs grid (sidebar / body / TOC). |</p>
-<p>| Wide Desktop | ≥ 1280px | Wider hero gutters, larger product photography, fixed 220px sidebar. |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Mobile (small)</td><td>&lt; 480px</td><td>Single column. Hero drops to 40px. Pill nav collapses to hamburger. Product matrix horizontal-scroll. Footer 1-column accordion.</td></tr><tr><td>Mobile (large)</td><td>480 – 767px</td><td>Same as small but AI product matrix renders 2-up.</td></tr><tr><td>Tablet</td><td>768 – 1023px</td><td>2-column AI product matrix. Pill-tab nav returns. Documentation sidebar collapses to drawer.</td></tr><tr><td>Desktop</td><td>1024 – 1279px</td><td>Full 4-column product matrix; 3-column docs grid (sidebar / body / TOC).</td></tr><tr><td>Wide Desktop</td><td>≥ 1280px</td><td>Wider hero gutters, larger product photography, fixed 220px sidebar.</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
 <ul>
 <li>Pill buttons render at 38–40px effective height — bumps to 44px on mobile via padding override.</li>
@@ -639,28 +606,28 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">Collapsing Strategy</h4>
 <ul>
-<li>**Promo banner** stays full-width; collapses to single line at &lt; 480px with truncation.</li>
-<li>**Top nav** below 1024px collapses to hamburger; horizontal links move into drawer.</li>
-<li>**Documentation grid**: 3-column desktop → sidebar-drawer at &lt; 1024px → single-column with collapsible sidebar at &lt; 768px.</li>
-<li>**Product matrix**: 4-column desktop → horizontal-scroll at &lt; 1024px (carousel-style with snap points).</li>
-<li>**AI Product Matrix**: 4-column → 2-column at tablet → 1-column at mobile.</li>
-<li>**Hero typography**: `{typography.hero-display}` (80px) → 56px at &lt; 1024px → 40px at &lt; 768px → 32px at &lt; 480px.</li>
-<li>**Stats strip**: 4-column → 2×2 at &lt; 768px → 1-column at &lt; 480px.</li>
+<li><strong>Promo banner</strong> stays full-width; collapses to single line at &lt; 480px with truncation.</li>
+<li><strong>Top nav</strong> below 1024px collapses to hamburger; horizontal links move into drawer.</li>
+<li><strong>Documentation grid</strong>: 3-column desktop → sidebar-drawer at &lt; 1024px → single-column with collapsible sidebar at &lt; 768px.</li>
+<li><strong>Product matrix</strong>: 4-column desktop → horizontal-scroll at &lt; 1024px (carousel-style with snap points).</li>
+<li><strong>AI Product Matrix</strong>: 4-column → 2-column at tablet → 1-column at mobile.</li>
+<li><strong>Hero typography</strong>: <code>{typography.hero-display}</code> (80px) → 56px at &lt; 1024px → 40px at &lt; 768px → 32px at &lt; 480px.</li>
+<li><strong>Stats strip</strong>: 4-column → 2×2 at &lt; 768px → 1-column at &lt; 480px.</li>
 </ul>
 <h4 class="md-h4">Image Behavior</h4>
 <ul>
 <li>Product card imagery uses photographic content with internal gradient overlays; lazy-loaded below the fold.</li>
 <li>AI product tile illustrations are SVG-based; remain crisp at all breakpoints.</li>
-<li>Avatar imagery in testimonials uses 1:1 aspect ratio with `{rounded.full}` masking.</li>
+<li>Avatar imagery in testimonials uses 1:1 aspect ratio with <code>{rounded.full}</code> masking.</li>
 </ul>
 <h3 class="md-h3">Iteration Guide</h3>
 <p>1. Focus on ONE component at a time. The system has high internal consistency.</p>
-<p>2. Reference component names and tokens directly (`{colors.primary}`, `{component-name}-pressed`, `{rounded.full}`) — do not paraphrase.</p>
-<p>3. Run `npx @google/design.md lint DESIGN.md` after edits to catch broken refs and contrast issues.</p>
-<p>4. Add new variants as separate `components:` entries (`-pressed`, `-disabled`, `-active`).</p>
-<p>5. Default to `{typography.body-md}` for body and `{typography.subtitle}` for emphasis. Headlines step down `hero-display → display-lg → heading-lg → heading-md → heading-sm`.</p>
+<p>2. Reference component names and tokens directly (<code>{colors.primary}</code>, <code>{component-name}-pressed</code>, <code>{rounded.full}</code>) — do not paraphrase.</p>
+<p>3. Run <code>npx @google/design.md lint DESIGN.md</code> after edits to catch broken refs and contrast issues.</p>
+<p>4. Add new variants as separate <code>components:</code> entries (<code>-pressed</code>, <code>-disabled</code>, <code>-active</code>).</p>
+<p>5. Default to <code>{typography.body-md}</code> for body and <code>{typography.subtitle}</code> for emphasis. Headlines step down <code>hero-display → display-lg → heading-lg → heading-md → heading-sm</code>.</p>
 <p>6. Keep brand colors (coral, magenta, blue, purple) confined to product-card identity. If a brand color appears on a standard button or generic surface, ask whether it earned that surface.</p>
-<p>7. Pill-shaped buttons (`{rounded.full}`) always; squared buttons signal &quot;third-party widget&quot; in this language.</p>
+<p>7. Pill-shaped buttons (<code>{rounded.full}</code>) always; squared buttons signal &quot;third-party widget&quot; in this language.</p>
 <h3 class="md-h3">Known Gaps</h3>
 <ul>
 <li>Specific dark-mode token values (canvas, surface, ink, hairline) are not surfaced on these pages; the brand has not yet shipped a published dark-mode palette.</li>
@@ -670,8 +637,8 @@ footer a:hover{color:var(--text)}
 </ul></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
 <p>MiniMax는 정교한 이중 정체성을 지닌 중국 AI 인프라 브랜드로 자리매김하고 있습니다. 마케팅 표면과 플랫폼 페이지는 짙은 검정색 타이포그래피를 강조한 순백색 캔버스에 고정되어 있습니다. 브랜드 목소리는 자신감 있고 기술적이며 거의 편집적입니다. 그러나 각 모델 릴리스에는 화산 산호색의 M2.7, 마젠타 핑크의 Music 2.6, 진한 파란색의 Hailuo, 포화 주황색-보라색의 Speech 2.8 등 고유한 생생한 그라데이션 ID 카드가 있습니다. 이 생동감 넘치는 타일은 홈페이지에 배치된 앨범 표지처럼 읽혀지며 각각 고유한 제품 개성을 선언합니다.</p>
-<p>DM Sans는 대형 80px 히어로 디스플레이부터 12px 마이크로 라벨까지 모든 표면을 고정합니다. 얼굴의 기하학적이고 약간 인본주의적인 성격은 밀도가 높은 문서 표면(14px 본문 유형이 긴 형식의 산문에 대해 1.5 줄 높이를 전달함)과 영향력이 큰 마케팅 디스플레이(-2px 문자 간격이 80px 헤드라인을 좁히는 경우) 모두에 적합합니다. 버튼은 보편적으로 알약 모양(`rounded-full`)으로 날카로운 2계층 시스템, 즉 검은색 알약 기본(주요 CTA)과 윤곽선 알약 보조입니다. 카드는 생생한 그라데이션 제품 쇼케이스(32px 코너 소프트닝)와 조용한 흰색 문서 카드(16px 코너 소프트닝)의 두 가지 제품군으로 나뉩니다.</p>
-<p>**주요 특성:**</p>
+<p>DM Sans는 대형 80px 히어로 디스플레이부터 12px 마이크로 라벨까지 모든 표면을 고정합니다. 얼굴의 기하학적이고 약간 인본주의적인 성격은 밀도가 높은 문서 표면(14px 본문 유형이 긴 형식의 산문에 대해 1.5 줄 높이를 전달함)과 영향력이 큰 마케팅 디스플레이(-2px 문자 간격이 80px 헤드라인을 좁히는 경우) 모두에 적합합니다. 버튼은 보편적으로 알약 모양(<code>rounded-full</code>)으로 날카로운 2계층 시스템, 즉 검은색 알약 기본(주요 CTA)과 윤곽선 알약 보조입니다. 카드는 생생한 그라데이션 제품 쇼케이스(32px 코너 소프트닝)와 조용한 흰색 문서 카드(16px 코너 소프트닝)의 두 가지 제품군으로 나뉩니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
 <li>완벽한 단색 팔레트 — 검정색({colors.primary}) 및 흰색({colors.canvas}) — 포화 브랜드 색상 그라데이션 카드로 분리됨</li>
 <li>고유한 제품 색상 인코딩: 각 모델 라인에는 고유한 생생한 브랜드 색상이 있습니다(산호 M2.7, 마젠타 Music 2.6, 파란색 Hailuo, 주황색 Speech 2.8)</li>
@@ -685,75 +652,59 @@ footer a:hover{color:var(--text)}
 <p>> 소스 페이지: minimax.io/(홈페이지), /models/text/m27(제품 쇼케이스), platform.minimax.io/docs/guides/models-intro(문서), /subscribe/token-plan(가격). 토큰 적용 범위는 4개 페이지 모두에서 동일했습니다.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**브랜드 코랄** ({colors.brand-coral}): 시그니처 강렬한 포인트. M2.7 제품 카드, "토큰 계획" 영웅 밴드, 프로모션 CTA 스트립 및 "NEW" 배지에 사용됩니다. 브랜드의 가장 주목을 끄는 에너지를 전달합니다.</li>
-<li>**브랜드 마젠타**({colors.brand-magenta}): 보조 제품 카드 ID(음악 2.6); 음악/오디오 제품 인코딩에 사용됩니다.</li>
-<li>**브랜드 블루**({colors.brand-blue}): Hailuo 비디오 제품 아이덴티티; 시스템 전체에 걸쳐 기본 파란색 액센트를 줍니다.</li>
-<li>**브랜드 블루 딥**({colors.brand-blue-deep}): 양식 제어 활성화, 링크 강조.</li>
-<li>**브랜드 블루 700**({colors.brand-blue-700}): 문서 태그 및 참조 텍스트 색상.</li>
-<li>**브랜드 청록색**({colors.brand-cyan}): 제품 그라데이션 및 장식 워싱을 위한 분위기 있는 파란색.</li>
-<li>**브랜드 블루 200**({colors.brand-blue-200}): 코드 배지, 정보 태그 배경.</li>
-<li>**브랜드 퍼플**({colors.brand-purple}): 음성 2.8 및 마이너 퍼플 제품 아이덴티티; 마젠타 카드용 그래디언트 메이트.</li>
+<li><strong>브랜드 코랄</strong> ({colors.brand-coral}): 시그니처 강렬한 포인트. M2.7 제품 카드, "토큰 계획" 영웅 밴드, 프로모션 CTA 스트립 및 "NEW" 배지에 사용됩니다. 브랜드의 가장 주목을 끄는 에너지를 전달합니다.</li>
+<li><strong>브랜드 마젠타</strong>({colors.brand-magenta}): 보조 제품 카드 ID(음악 2.6); 음악/오디오 제품 인코딩에 사용됩니다.</li>
+<li><strong>브랜드 블루</strong>({colors.brand-blue}): Hailuo 비디오 제품 아이덴티티; 시스템 전체에 걸쳐 기본 파란색 액센트를 줍니다.</li>
+<li><strong>브랜드 블루 딥</strong>({colors.brand-blue-deep}): 양식 제어 활성화, 링크 강조.</li>
+<li><strong>브랜드 블루 700</strong>({colors.brand-blue-700}): 문서 태그 및 참조 텍스트 색상.</li>
+<li><strong>브랜드 청록색</strong>({colors.brand-cyan}): 제품 그라데이션 및 장식 워싱을 위한 분위기 있는 파란색.</li>
+<li><strong>브랜드 블루 200</strong>({colors.brand-blue-200}): 코드 배지, 정보 태그 배경.</li>
+<li><strong>브랜드 퍼플</strong>({colors.brand-purple}): 음성 2.8 및 마이너 퍼플 제품 아이덴티티; 마젠타 카드용 그래디언트 메이트.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스 화이트**({colors.canvas}): 기본 페이지 배경 및 카드 표면.</li>
-<li>**표면**({colors.surface}): 미묘한 섹션 배경, 검색 알약 나머지, 사이드바 탐색 활성 상태.</li>
-<li>**부드러운 표면**({colors.surface-soft}): 더 조용한 섹션 분할.</li>
-<li>**가는 선** ({colors.hairline}): 1px 입력 테두리 및 기본 구분선.</li>
-<li>**가는 선 소프트**({colors.hairline-soft}): 더 조용한 표 행 구분선 및 보조 섹션 나누기.</li>
+<li><strong>캔버스 화이트</strong>({colors.canvas}): 기본 페이지 배경 및 카드 표면.</li>
+<li><strong>표면</strong>({colors.surface}): 미묘한 섹션 배경, 검색 알약 나머지, 사이드바 탐색 활성 상태.</li>
+<li><strong>부드러운 표면</strong>({colors.surface-soft}): 더 조용한 섹션 분할.</li>
+<li><strong>가는 선</strong> ({colors.hairline}): 1px 입력 테두리 및 기본 구분선.</li>
+<li><strong>가는 선 소프트</strong>({colors.hairline-soft}): 더 조용한 표 행 구분선 및 보조 섹션 나누기.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크** ({colors.ink}): 기본 헤드라인 및 CTA 텍스트 — 브랜드의 검정색에 가까운 기준입니다.</li>
-<li>**잉크 강함**({colors.ink-strong}): 최대 대비를 위해 프로모션 배너 및 히어로 디스플레이에 사용되는 순수 검정색입니다.</li>
-<li>**차콜**({colors.charcoal}): 밝은 표면의 본문 텍스트.</li>
-<li>**슬레이트** ({colors.slate}): 보조 텍스트, 메타데이터.</li>
-<li>**스틸**({colors.steel}): 3차 텍스트, 표 헤더, 사이드바 비활성 항목.</li>
-<li>**스톤** ({colors.stone}): 음소거된 캡션 및 탭 비활성 라벨.</li>
-<li>**음소거**({colors.muted}): 바닥글 링크 텍스트 및 강조되지 않은 라벨.</li>
+<li><strong>잉크</strong> ({colors.ink}): 기본 헤드라인 및 CTA 텍스트 — 브랜드의 검정색에 가까운 기준입니다.</li>
+<li><strong>잉크 강함</strong>({colors.ink-strong}): 최대 대비를 위해 프로모션 배너 및 히어로 디스플레이에 사용되는 순수 검정색입니다.</li>
+<li><strong>차콜</strong>({colors.charcoal}): 밝은 표면의 본문 텍스트.</li>
+<li><strong>슬레이트</strong> ({colors.slate}): 보조 텍스트, 메타데이터.</li>
+<li><strong>스틸</strong>({colors.steel}): 3차 텍스트, 표 헤더, 사이드바 비활성 항목.</li>
+<li><strong>스톤</strong> ({colors.stone}): 음소거된 캡션 및 탭 비활성 라벨.</li>
+<li><strong>음소거</strong>({colors.muted}): 바닥글 링크 텍스트 및 강조되지 않은 라벨.</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**성공 배경**({colors.success-bg}): 성공 배지 및 확인을 위한 연한 녹색 워싱.</li>
-<li>**성공 텍스트**({colors.success-text}): 성공 배지 라벨용 진한 녹색 잉크.</li>
-<li>오류 신호음은 입력 테두리 오류 상태에 사용되는 `` 빨간색에서 파생됩니다(최상위 시스템 토큰으로 추출되지 않음).</li>
+<li><strong>성공 배경</strong>({colors.success-bg}): 성공 배지 및 확인을 위한 연한 녹색 워싱.</li>
+<li><strong>성공 텍스트</strong>({colors.success-text}): 성공 배지 라벨용 진한 녹색 잉크.</li>
+<li>오류 신호음은 입력 테두리 오류 상태에 사용되는 <code>#d45656</code> 빨간색에서 파생됩니다(최상위 시스템 토큰으로 추출되지 않음).</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>**DM Sans**(기본): 기하학적 변수 sans-serif. 모든 표면, 모든 역할에서 사용됩니다. 폴백: Inter, Helvetica Neue, Helvetica, Arial.</p>
+<p><strong>DM Sans</strong>(기본): 기하학적 변수 sans-serif. 모든 표면, 모든 역할에서 사용됩니다. 폴백: Inter, Helvetica Neue, Helvetica, Arial.</p>
 <p>DM Sans는 이중 유창함을 위해 선택되었습니다. 80px 히어로 디스플레이(-2px 문자 간격으로 잡지 수준의 견고함 제공)에서 12px 마이크로 라벨(약간 휴머니스트적인 카운터가 가독성을 유지하는 경우)까지 깔끔하게 확장됩니다. 문자반에는 브랜드 배치에 이탤릭체 변형이 없습니다. 대신 무게(500/600/700)를 강조합니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 80px | 600 | 1.10 | -2px | 홈페이지 히어로("MiniMax Music 2.6") |</p>
-<p>| _`` | 56px | 600 | 1.10 | -1.5px | 섹션 오프너, 주요 페이지 영웅 |</p>
-<p>| _`` | 40px | 600 | 1.20 | -1픽셀 | 하위 페이지 헤드라인("토큰 계획", "모델 개요") |</p>
-<p>| _`` | 32px | 600 | 1.25 | -0.5px | 하위 섹션 헤더("풀 스택 모델 매트릭스") |</p>
-<p>| _`` | 24px | 600 | 1.30 | 0 | 카드 제목, 기능 헤더 |</p>
-<p>| _`` | 20픽셀 | 600 | 1.40 | 0 | 제품 카드 제목, 기능 타일 헤더 |</p>
-<p>| _`` | 18px | 500 | 1.50 | 0 | 섹션 자막, 본문 |</p>
-<p>| _`` | 16px | 400 | 1.50 | 0 | 기본 본문 텍스트 |</p>
-<p>| _`` | 16px | 700 | 1.50 | 0 | 본문 강조 |</p>
-<p>| _`` | 14px | 400 | 1.50 | 0 | 보조 본문, 표 셀, 탐색 |</p>
-<p>| _`` | 14px | 500 | 1.50 | 0 | 활성 사이드바 탐색, 버튼 라벨 |</p>
-<p>| _`` | 13px | 400 | 1.70 | 0 | 문서 캡션, 작은 글씨 |</p>
-<p>| _`` | 13px | 600 | 1.50 | 0 | 배지 라벨, 표 헤더 텍스트 |</p>
-<p>| _`` | 12px | 400 | 1.50 | 0 | 바닥글 마이크로카피, 칩 라벨 |</p>
-<p>| _`` | 14px | 600 | 1.40 | 0 | 알약 버튼 라벨 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.hero-display}</code></td><td>80px</td><td>600</td><td>1.10</td><td>-2px</td><td>홈페이지 히어로("MiniMax Music 2.6")</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>56px</td><td>600</td><td>1.10</td><td>-1.5px</td><td>섹션 오프너, 주요 페이지 영웅</td></tr><tr><td>_<code>{typography.heading-lg}</code></td><td>40px</td><td>600</td><td>1.20</td><td>-1픽셀</td><td>하위 페이지 헤드라인("토큰 계획", "모델 개요")</td></tr><tr><td>_<code>{typography.heading-md}</code></td><td>32px</td><td>600</td><td>1.25</td><td>-0.5px</td><td>하위 섹션 헤더("풀 스택 모델 매트릭스")</td></tr><tr><td>_<code>{typography.heading-sm}</code></td><td>24px</td><td>600</td><td>1.30</td><td>0</td><td>카드 제목, 기능 헤더</td></tr><tr><td>_<code>{typography.card-title}</code></td><td>20픽셀</td><td>600</td><td>1.40</td><td>0</td><td>제품 카드 제목, 기능 타일 헤더</td></tr><tr><td>_<code>{typography.subtitle}</code></td><td>18px</td><td>500</td><td>1.50</td><td>0</td><td>섹션 자막, 본문</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.50</td><td>0</td><td>기본 본문 텍스트</td></tr><tr><td>_<code>{typography.body-md-bold}</code></td><td>16px</td><td>700</td><td>1.50</td><td>0</td><td>본문 강조</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>보조 본문, 표 셀, 탐색</td></tr><tr><td>_<code>{typography.body-sm-medium}</code></td><td>14px</td><td>500</td><td>1.50</td><td>0</td><td>활성 사이드바 탐색, 버튼 라벨</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>400</td><td>1.70</td><td>0</td><td>문서 캡션, 작은 글씨</td></tr><tr><td>_<code>{typography.caption-bold}</code></td><td>13px</td><td>600</td><td>1.50</td><td>0</td><td>배지 라벨, 표 헤더 텍스트</td></tr><tr><td>_<code>{typography.micro}</code></td><td>12px</td><td>400</td><td>1.50</td><td>0</td><td>바닥글 마이크로카피, 칩 라벨</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>14px</td><td>600</td><td>1.40</td><td>0</td><td>알약 버튼 라벨</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**단단한 영웅 행간**(1.10)과 디스플레이 크기의 공격적인 음수 문자 간격은 MiniMax 고유의 잡지 품질 인쇄 디스플레이를 만듭니다.</li>
-<li>**관대한 본문 선도**(1.50)는 긴 형식의 문서를 편안하게 유지합니다. 과학 논문 수준의 명확성을 위해 캡션을 1.70으로 높였습니다.</li>
-<li>**가중치 규칙:** 400(본문), 500(중간 강조), 600(제목/버튼), 700(강한 인라인 강조). 더 무거운 무게는 사용되지 않습니다.</li>
-<li>**단일 서체** 전략 — DM Sans를 다른 산세리프체와 혼합하지 마십시오. 코드 샘플(표시된 경우)은 시스템 고정 폭 대체를 사용하지만 두 번째 서체는 브랜드 캔버스에 입력되지 않습니다.</li>
+<li><strong>단단한 영웅 행간</strong>(1.10)과 디스플레이 크기의 공격적인 음수 문자 간격은 MiniMax 고유의 잡지 품질 인쇄 디스플레이를 만듭니다.</li>
+<li><strong>관대한 본문 선도</strong>(1.50)는 긴 형식의 문서를 편안하게 유지합니다. 과학 논문 수준의 명확성을 위해 캡션을 1.70으로 높였습니다.</li>
+<li><strong>가중치 규칙:</strong> 400(본문), 500(중간 강조), 600(제목/버튼), 700(강한 인라인 강조). 더 무거운 무게는 사용되지 않습니다.</li>
+<li><strong>단일 서체</strong> 전략 — DM Sans를 다른 산세리프체와 혼합하지 마십시오. 코드 샘플(표시된 경우)은 시스템 고정 폭 대체를 사용하지만 두 번째 서체는 브랜드 캔버스에 입력되지 않습니다.</li>
 </ul>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 4px(8px 기본 증분).</li>
-<li>**토큰**: ``(4px) · ``(8px) · ``(12px) · ``(16px) · ``(20px) · `` (24px) · ``(32px) · ``(40px) · ``(48px) · ``(64px) · ``(80px) · `` (96px).</li>
-<li>**섹션 리듬**: 마케팅 페이지는 접힌 부분 위의 ``(96px)과 아래의 ``(80px)으로 구분됩니다. 문서는 ``(64px)로 강화되었습니다. 테이블 행은 ``(16px)으로 압축됩니다.</li>
-<li>**카드 내부 패딩**: 생생한 제품 카드는 ``(32px)을 사용합니다. 문서 카드는 `–`(20-24px)을 사용합니다. 프로모션 스트립은 ``(64px)으로 확장됩니다.</li>
+<li><strong>기본 단위</strong>: 4px(8px 기본 증분).</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code>(4px) · <code>{spacing.xs}</code>(8px) · <code>{spacing.sm}</code>(12px) · <code>{spacing.md}</code>(16px) · <code>{spacing.lg}</code>(20px) · <code>{spacing.xl}</code> (24px) · <code>{spacing.xxl}</code>(32px) · <code>{spacing.xxxl}</code>(40px) · <code>{spacing.section-sm}</code>(48px) · <code>{spacing.section}</code>(64px) · <code>{spacing.section-lg}</code>(80px) · <code>{spacing.hero}</code> (96px).</li>
+<li><strong>섹션 리듬</strong>: 마케팅 페이지는 접힌 부분 위의 <code>{spacing.hero}</code>(96px)과 아래의 <code>{spacing.section-lg}</code>(80px)으로 구분됩니다. 문서는 <code>{spacing.section}</code>(64px)로 강화되었습니다. 테이블 행은 <code>{spacing.md}</code>(16px)으로 압축됩니다.</li>
+<li><strong>카드 내부 패딩</strong>: 생생한 제품 카드는 <code>{spacing.xxl}</code>(32px)을 사용합니다. 문서 카드는 <code>{spacing.lg}–{spacing.xl}</code>(20-24px)을 사용합니다. 프로모션 스트립은 <code>{spacing.section}</code>(64px)으로 확장됩니다.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
@@ -764,247 +715,231 @@ footer a:hover{color:var(--text)}
 <li>토큰 계획/가격 페이지는 3열 계층 카드 그리드 위에 2열 탭을 사용합니다.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
-<p>마케팅 페이지는 제품 사진과 컬러 카드에 넉넉한 호흡 공간을 제공합니다. — ``(96px)은 스크롤 없이 볼 수 있는 부분에 80px 히어로 디스플레이를 위한 시각적 산소를 생성합니다. 문서 내부에서 공백이 극적으로 좁아졌습니다. 섹션 간격은 ``(32px)로 줄어들고, 테이블 행은 ``(16px)로 압축되며, 사이드바 탐색은 ``(8px) 수직 리듬을 사용합니다.</p>
+<p>마케팅 페이지는 제품 사진과 컬러 카드에 넉넉한 호흡 공간을 제공합니다. — <code>{spacing.hero}</code>(96px)은 스크롤 없이 볼 수 있는 부분에 80px 히어로 디스플레이를 위한 시각적 산소를 생성합니다. 문서 내부에서 공백이 극적으로 좁아졌습니다. 섹션 간격은 <code>{spacing.xxl}</code>(32px)로 줄어들고, 테이블 행은 <code>{spacing.md}</code>(16px)로 압축되며, 사이드바 탐색은 <code>{spacing.xs}</code>(8px) 수직 리듬을 사용합니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
 <p>시스템은 대부분 플랫하게 실행됩니다. 고도는 고정 패널, 드롭다운 및 보기 드문 플로팅 CTA용으로 예약되어 있습니다.</p>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0(플랫) | 그림자가 없습니다. _`` 테두리 | 기본 카드, 테이블 행, 양식 입력 |</p>
-<p>| 1(미묘함) | _`rgba(0, 0, 0, 0.04) 0px 1px 2px 0px` | 카드 추천, 마우스 오버 타일 |</p>
-<p>| 2 (카드) | _`rgba(0, 0, 0, 0.08) 0px 4px 6px 0px` | 표준 기능 카드, 드롭다운 |</p>
-<p>| 3(대기) | _`rgba(0, 0, 0, 0.08) 0px 0px 22px 0px` | 추천 제품 카드의 확산 광선 |</p>
-<p>| 4(모달) | _`rgba(36, 36, 36, 0.08) 0px 12px 16px -4px` | 모달, 확인 대화상자, 고정 패널 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자가 없습니다. _<code>{colors.hairline}</code> 테두리</td><td>기본 카드, 테이블 행, 양식 입력</td></tr><tr><td>1(미묘함)</td><td>_<code>rgba(0, 0, 0, 0.04) 0px 1px 2px 0px</code></td><td>카드 추천, 마우스 오버 타일</td></tr><tr><td>2 (카드)</td><td>_<code>rgba(0, 0, 0, 0.08) 0px 4px 6px 0px</code></td><td>표준 기능 카드, 드롭다운</td></tr><tr><td>3(대기)</td><td>_<code>rgba(0, 0, 0, 0.08) 0px 0px 22px 0px</code></td><td>추천 제품 카드의 확산 광선</td></tr><tr><td>4(모달)</td><td>_<code>rgba(36, 36, 36, 0.08) 0px 12px 16px -4px</code></td><td>모달, 확인 대화상자, 고정 패널</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
 <li>생동감 넘치는 그라데이션 제품 카드는 내부 방사형 그라데이션과 실루엣 이미지를 통해 고유한 분위기의 깊이를 전달합니다. 그림자가 필요하지 않습니다. 색상이 효과를 발휘합니다.</li>
-<li>브랜드 색조 그림자(`rgba(44, 30, 116, 0.16) 0px 0px 15px`)가 보라색 테마 카드 아래에 나타나 미묘한 분위기를 연출합니다.</li>
+<li>브랜드 색조 그림자(<code>rgba(44, 30, 116, 0.16) 0px 0px 15px</code>)가 보라색 테마 카드 아래에 나타나 미묘한 분위기를 연출합니다.</li>
 <li>점선/결 텍스처가 사진 콘텐츠 장식으로 제품 카드 내부에 나타나는 경우가 있습니다. 이는 시스템 토큰으로 공식화되지 않습니다.</li>
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">테두리 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 코드 칩, 마이크로컨트롤 |</p>
-<p>| _`` | 6픽셀 | 컴팩트 컨트롤, 표 셀 |</p>
-<p>| _`` | 8픽셀 | 입력, 보조 버튼, 검색 알약 |</p>
-<p>| _`` | 12px | 문서 카드, 추천 타일 |</p>
-<p>| _`` | 16px | 표준 기능 카드, AI 제품 타일 |</p>
-<p>| _`` | 20픽셀 | 더 큰 기능 패널 |</p>
-<p>| _`` | 24px | AI 제품 타일 기능 변형 |</p>
-<p>| _`` | 32px | 생동감 넘치는 그라데이션 제품 카드, 프로모션 CTA 스트립 |</p>
-<p>| _`` | 9999px | 모든 버튼, 모든 알약 탭, 배지 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>코드 칩, 마이크로컨트롤</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>컴팩트 컨트롤, 표 셀</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>입력, 보조 버튼, 검색 알약</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>문서 카드, 추천 타일</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>표준 기능 카드, AI 제품 타일</td></tr><tr><td>_<code>{rounded.xxl}</code></td><td>20픽셀</td><td>더 큰 기능 패널</td></tr><tr><td>_<code>{rounded.xxxl}</code></td><td>24px</td><td>AI 제품 타일 기능 변형</td></tr><tr><td>_<code>{rounded.hero}</code></td><td>32px</td><td>생동감 넘치는 그라데이션 제품 카드, 프로모션 CTA 스트립</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>모든 버튼, 모든 알약 탭, 배지</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
 <ul>
 <li>_활기찬 제품 카드는 조용한 흰색 카드에 사용되는 16픽셀과 달리 32픽셀 모서리 부드럽게 처리를 사용합니다. 두 배로 늘어난 반경은 "이것이 바로 제품 특집 순간입니다"라는 시각적 상징입니다.</li>
 <li>카드 내부의 제품 이미지는 둥근 내부 프레임이 없는 사진 콘텐츠(실루엣, 어두운 인물 사진 스튜디오 조명)로 처리됩니다.</li>
-<li>아바타 서클(드물게 회원 평가에서)은 `` — 완벽한 서클입니다.</li>
+<li>아바타 서클(드물게 회원 평가에서)은 <code>{rounded.full}</code> — 완벽한 서클입니다.</li>
 </ul>
 <h3 class="md-h3">구성요소</h3>
 <p>> 마우스 오버 금지 정책에 따라 마우스 오버 상태는 문서화되지 않습니다. 기본 및 누름/활성 상태만 해당됩니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 검은 알약 기본 CTA, 모든 표면에서 지배적인 작업입니다.</p>
+<p><strong><code>button-primary</code></strong> — 검은 알약 기본 CTA, 모든 표면에서 지배적인 작업입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `11px 24px`, 반올림 ``.</li>
-<li>누른 상태 `button-primary-pressed` 리프트를 ``.</li>
-<li>비활성화 상태 `button-primary-disabled`는 `` 배경과 `` 텍스트를 사용합니다.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>11px 24px</code>, 반올림 <code>{rounded.full}</code>.</li>
+<li>누른 상태 <code>button-primary-pressed</code> 리프트를 <code>{colors.charcoal}</code>.</li>
+<li>비활성화 상태 <code>button-primary-disabled</code>는 <code>{colors.hairline}</code> 배경과 <code>{colors.muted}</code> 텍스트를 사용합니다.</li>
 </ul>
-<p>**`button-secondary`** — 이중 CTA 영웅 패턴의 기본 동작과 쌍을 이루는 윤곽이 있는 알약 보조 동작입니다.</p>
+<p><strong><code>button-secondary</code></strong> — 이중 CTA 영웅 패턴의 기본 동작과 쌍을 이루는 윤곽이 있는 알약 보조 동작입니다.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `11px 24px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.ink}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>11px 24px</code>, 둥근 <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-tertiary`** — 3차 탐색 및 정보 CTA에 사용되는 흰색 채우기의 조용한 알약입니다.</p>
+<p><strong><code>button-tertiary</code></strong> — 3차 탐색 및 정보 CTA에 사용되는 흰색 채우기의 조용한 알약입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `11px 24px`, 반올림 ``.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>11px 24px</code>, 반올림 <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-link`** — 미묘한 버튼 스타일의 인라인 텍스트 링크.</p>
+<p><strong><code>button-link</code></strong> — 미묘한 버튼 스타일의 인라인 텍스트 링크.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `8px 0`. 활성화 시 밑줄이 나타납니다.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>8px 0</code>. 활성화 시 밑줄이 나타납니다.</li>
 </ul>
-<p>**`button-icon-circular`** — 36×36px 원형 유틸리티 버튼(회전식 화살표, 공유, 복사).</p>
+<p><strong><code>button-icon-circular</code></strong> — 36×36px 원형 유틸리티 버튼(회전식 화살표, 공유, 복사).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 테두리 `1px solid `, 반올림 ``.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 반올림 <code>{rounded.full}</code>.</li>
 </ul>
 <h4 class="md-h4">활기찬 제품 카드</h4>
-<p>**`product-card-coral`** — M2.7 / 토큰 계획 서명 카드.</p>
+<p><strong><code>product-card-coral</code></strong> — M2.7 / 토큰 계획 서명 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``(32px), 패딩 ``.</li>
-<li>흰색 태그라인이 포함된 대규모 `` M2.7 워드마크를 호스팅합니다.</li>
+<li>배경 <code>{colors.brand-coral}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.hero}</code>(32px), 패딩 <code>{spacing.xxl}</code>.</li>
+<li>흰색 태그라인이 포함된 대규모 <code>{typography.display-lg}</code> M2.7 워드마크를 호스팅합니다.</li>
 </ul>
-<p>**`product-card-magenta`** — 뮤직 2.6 제품 쇼케이스.</p>
+<p><strong><code>product-card-magenta</code></strong> — 뮤직 2.6 제품 쇼케이스.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.brand-magenta}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.hero}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`product-card-blue`** — Hailuo 비디오 제품 쇼케이스.</p>
+<p><strong><code>product-card-blue</code></strong> — Hailuo 비디오 제품 쇼케이스.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.brand-blue}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.hero}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`product-card-purple`** — 음성 2.8 / 변형 제품 쇼케이스.</p>
+<p><strong><code>product-card-purple</code></strong> — 음성 2.8 / 변형 제품 쇼케이스.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.brand-purple}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.hero}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`product-card-photo`** — 어두운 세로 제품 카드(홈페이지 S2 배치, 비디오 감성 제품).</p>
+<p><strong><code>product-card-photo</code></strong> — 어두운 세로 제품 카드(홈페이지 S2 배치, 비디오 감성 제품).</p>
 <ul>
-<li>배경 ``(검은색 및 오버레이된 제품 사진), 텍스트 ``, 둥근 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.primary}</code>(검은색 및 오버레이된 제품 사진), 텍스트 <code>{colors.on-dark}</code>, 둥근 <code>{rounded.hero}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-base`** — 표준 문서/기능 카드.</p>
+<p><strong><code>card-base</code></strong> — 표준 문서/기능 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.xl}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — 밝은 회색의 조용한 기능 패널.</p>
+<p><strong><code>card-feature</code></strong> — 밝은 회색의 조용한 기능 패널.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.surface}</code>, 둥근 <code>{rounded.xl}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-recommendation`** — 문서 바닥글의 "권장 읽기" 타일.</p>
+<p><strong><code>card-recommendation</code></strong> — 문서 바닥글의 "권장 읽기" 타일.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>_**`promo-cta-card`** — CTA 알약이 포함된 밝은 주황색 "10% 환불..." 프로모션 스트립.</p>
+<p><strong><code>promo-cta-card</code></strong> — CTA 알약이 포함된 밝은 주황색 "10% 환불..." 프로모션 스트립.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``. 삽입된 버튼은 "지금 가입" 작업에 `button-tertiary`(산호에 흰색 알약)을 사용합니다.</li>
+<li>배경 <code>{colors.brand-coral}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.hero}</code>, 패딩 <code>{spacing.section}</code>. 삽입된 버튼은 "지금 가입" 작업에 <code>button-tertiary</code>(산호에 흰색 알약)을 사용합니다.</li>
 </ul>
-<p>**`ai-product-tile`** — AI 제품 매트릭스 그리드의 흰색 카드(에이전트, Hailuo 비디오, MiniMax 오디오).</p>
+<p><strong><code>ai-product-tile</code></strong> — AI 제품 매트릭스 그리드의 흰색 카드(에이전트, Hailuo 비디오, MiniMax 오디오).</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `. 아이콘/그림 상단, 제목 ``, 설명 ``.</li>을 운반합니다.
-</ul>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.xxxl}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>. 아이콘/그림 상단, 제목 <code>{typography.card-title}</code>, 설명 <code>{typography.body-sm}</code>.을 운반합니다.
+</li></ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 텍스트 필드.</p>
+<p><strong><code>text-input</code></strong> — 표준 텍스트 필드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 테두리 `1px solid `, 반올림 ``, 패딩 ` `, 높이 40px.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 반올림 <code>{rounded.md}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>, 높이 40px.</li>
 </ul>
-<p>**`text-input-focused`** — 활성화된 상태.</p>
+<p><strong><code>text-input-focused</code></strong> — 활성화된 상태.</p>
 <ul>
-<li>경계가 `2px solid `.</li>(으)로 전환됩니다.
+<li>경계가 <code>2px solid {colors.brand-blue-deep}</code>.(으)로 전환됩니다.
+</li></ul>
+<p><strong><code>text-input-error</code></strong> — 유효성 검사 오류 상태.</p>
+<ul>
+<li>경계가 <code>1px solid #d45656</code>로 전환됩니다. 빨간색과 일치하는 아래 오류 라벨 <code>{typography.body-sm}</code>.</li>
 </ul>
-<p>**`text-input-error`** — 유효성 검사 오류 상태.</p>
+<p><strong><code>search-pill</code></strong> — 문서 상단 표시줄 검색 필드.</p>
 <ul>
-<li>경계가 `1px solid `로 전환됩니다. 빨간색과 일치하는 아래 오류 라벨 ``.</li>
-</ul>
-<p>**`search-pill`** — 문서 상단 표시줄 검색 필드.</p>
-<ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 높이 36px, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 반올림 <code>{rounded.md}</code>, 높이 36px, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">탭</h4>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — 밑줄 스타일 탭 탐색(M2.7 페이지의 벤치마크/자체 평가/다중 에이전트 공동 작업).</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 밑줄 스타일 탭 탐색(M2.7 페이지의 벤치마크/자체 평가/다중 에이전트 공동 작업).</p>
 <ul>
-<li>비활성: 텍스트 ``, 투명한 배경, 패딩 ` `. 활성: 텍스트가 ``, ``.</li>의 2px 하단 테두리로 이동합니다.
-</ul>
-<p>**`pill-tab`** + **`pill-tab-active`** — 가격 페이지 탭 탐색(토큰 플랜/오디오 구독/비디오 패키지).</p>
+<li>비활성: 텍스트 <code>{colors.steel}</code>, 투명한 배경, 패딩 <code>{spacing.md} {spacing.lg}</code>. 활성: 텍스트가 <code>{colors.ink}</code>, <code>{colors.ink}</code>.의 2px 하단 테두리로 이동합니다.
+</li></ul>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — 가격 페이지 탭 탐색(토큰 플랜/오디오 구독/비디오 패키지).</p>
 <ul>
-<li>비활성: 배경 ``, 텍스트 ``, 테두리 `1px solid `, 패딩 ` `, 반올림 ``.</li>
-<li>활성: 배경 ``, 텍스트 ``, 테두리 없음(또는 일치하는 검은색 테두리).</li>
+<li>비활성: 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.steel}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 패딩 <code>{spacing.xs} {spacing.md}</code>, 반올림 <code>{rounded.full}</code>.</li>
+<li>활성: 배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 테두리 없음(또는 일치하는 검은색 테두리).</li>
 </ul>
 <h4 class="md-h4">배지 및 상태</h4>
-<p>**`badge-success`** — 연한 녹색 확인 배지("사용 가능", "활성").</p>
+<p><strong><code>badge-success</code></strong> — 연한 녹색 확인 배지("사용 가능", "활성").</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.success-bg}</code>, 텍스트 <code>{colors.success-text}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-new`** — 최신 출시를 위한 산호 "NEW" / "라이브" 알약.</p>
+<p><strong><code>badge-new</code></strong> — 최신 출시를 위한 산호 "NEW" / "라이브" 알약.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.brand-coral}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-beta`** — 연한 파란색 "베타"/정보 알약.</p>
+<p><strong><code>badge-beta</code></strong> — 연한 파란색 "베타"/정보 알약.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.brand-blue-200}</code>, 텍스트 <code>{colors.brand-blue-deep}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-code`** — 인라인 코드 스타일 칩("코드", "API").</p>
+<p><strong><code>badge-code</code></strong> — 인라인 코드 스타일 칩("코드", "API").</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 6px`.</li>
+<li>배경 <code>{colors.brand-blue-200}</code>, 텍스트 <code>{colors.brand-blue-deep}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 6px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 상단 탐색 메뉴 위의 끈적끈적한 검정색 프로모션 스트립("초대 및 적립 — 둘 다에 대한 보상!").</p>
+<p><strong><code>promo-banner</code></strong> — 상단 탐색 메뉴 위의 끈적끈적한 검정색 프로모션 스트립("초대 및 적립 — 둘 다에 대한 보상!").</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 ` `. 선택적 인라인 링크가 포함된 한 줄 사본을 전달합니다.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>{spacing.sm} {spacing.lg}</code>. 선택적 인라인 링크가 포함된 한 줄 사본을 전달합니다.</li>
 </ul>
 <h4 class="md-h4">데이터 테이블</h4>
-<p>**`data-table`** — 문서 모델 비교 테이블.</p>
+<p><strong><code>data-table</code></strong> — 문서 모델 비교 테이블.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 반올림 <code>{rounded.md}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`data-table-header`** — 데이터 테이블의 상단 헤더 행.</p>
+<p><strong><code>data-table-header</code></strong> — 데이터 테이블의 상단 헤더 행.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 ` `.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>.</li>
 </ul>
-<p>**`data-table-row`** — 본문 행.</p>
+<p><strong><code>data-table-row</code></strong> — 본문 행.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 ``, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 패딩 <code>{spacing.md}</code>, 하단 테두리 <code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**상단 탐색(마케팅)** — 로고, 링크 목록 및 오른쪽 CTA가 포함된 고정 흰색 막대.</p>
+<p><strong>상단 탐색(마케팅)</strong> — 로고, 링크 목록 및 오른쪽 CTA가 포함된 고정 흰색 막대.</p>
 <ul>
-<li>배경 ``, 높이 ~64px, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 높이 ~64px, 하단 테두리 <code>1px solid {colors.hairline-soft}</code>.</li>
 <li>왼쪽: MiniMax 워드마크 + 가로 링크 목록(모델, 제품, API, 회사).</li>
 <li>오른쪽: 검은색 알약 "연락처" + 윤곽선 알약 "로그인".</li>
 </ul>
-<p>**상단 탐색(문서/플랫폼)** — 중앙 검색 알약과 오른쪽 계정/업그레이드 CTA가 포함된 압축 탐색.</p>
+<p><strong>상단 탐색(문서/플랫폼)</strong> — 중앙 검색 알약과 오른쪽 계정/업그레이드 CTA가 포함된 압축 탐색.</p>
 <ul>
-<li>배경 ``, 높이 ~56px, 중앙에 검색 알약 및 "문서/계정/구독" 링크 + 검은 알약 "가입" 오른쪽이 있습니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 높이 ~56px, 중앙에 검색 알약 및 "문서/계정/구독" 링크 + 검은 알약 "가입" 오른쪽이 있습니다.</li>
 </ul>
-<p>**`sidebar-nav-item`** + **`sidebar-nav-item-active`** — 문서 왼쪽 레일 링크 항목.</p>
+<p><strong><code>sidebar-nav-item</code></strong> + <strong><code>sidebar-nav-item-active</code></strong> — 문서 왼쪽 레일 링크 항목.</p>
 <ul>
-<li>비활성: 배경 투명, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 ` `.</li>
-<li>활성: 배경 ``, 텍스트 ``, 타이포그래피 ``.</li>
+<li>비활성: 배경 투명, 텍스트 <code>{colors.charcoal}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>{spacing.xs} {spacing.md}</code>.</li>
+<li>활성: 배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>.</li>
 </ul>
-<p>**`doc-toc-item`** — 오른쪽 목차 링크.</p>
+<p><strong><code>doc-toc-item</code></strong> — 오른쪽 목차 링크.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ` 0`. 활성 항목 색상이 ``.</li>로 변경됩니다.
-</ul>
+<li>배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 패딩 <code>{spacing.xs} 0</code>. 활성 항목 색상이 <code>{colors.ink}</code>.로 변경됩니다.
+</li></ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>**`hero-band-marketing`** — 대규모 80px 디스플레이와 듀얼 CTA 쌍을 갖춘 중앙 영웅.</p>
+<p><strong><code>hero-band-marketing</code></strong> — 대규모 80px 디스플레이와 듀얼 CTA 쌍을 갖춘 중앙 영웅.</p>
 <ul>
-<li>레이아웃: ``({colors.ink})의 중앙 정렬 헤드라인, ``({colors.steel})의 중앙 정렬 자막, 중앙 정렬 버튼 행(`button-primary` + `button-secondary`).</li>
+<li>레이아웃: <code>{typography.hero-display}</code>({colors.ink})의 중앙 정렬 헤드라인, <code>{typography.subtitle}</code>({colors.steel})의 중앙 정렬 자막, 중앙 정렬 버튼 행(<code>button-primary</code> + <code>button-secondary</code>).</li>
 </ul>
-<p>**`product-matrix-grid`** — 생생한 그라데이션 제품 카드의 4열 가로 스크롤(홈페이지 "풀 스택 모델 매트릭스").</p>
+<p><strong><code>product-matrix-grid</code></strong> — 생생한 그라데이션 제품 카드의 4열 가로 스크롤(홈페이지 "풀 스택 모델 매트릭스").</p>
 <ul>
-<li>각 타일은 `product-card-*` 변형(산호색, 자홍색, 파란색, 보라색, 사진) 중 하나를 사용합니다.</li>
-<li>``(M2.7 워드마크) 또는 ``(음악 2.6)의 카드 제목.</li>
-<li>워드마크 아래: `` 80% 흰색 불투명도의 얇은 태그라인.</li>
-<li>오른쪽 상단 옵션 배지: `badge-new`.</li>
+<li>각 타일은 <code>product-card-*</code> 변형(산호색, 자홍색, 파란색, 보라색, 사진) 중 하나를 사용합니다.</li>
+<li><code>{typography.display-lg}</code>(M2.7 워드마크) 또는 <code>{typography.heading-lg}</code>(음악 2.6)의 카드 제목.</li>
+<li>워드마크 아래: <code>{typography.body-sm}</code> 80% 흰색 불투명도의 얇은 태그라인.</li>
+<li>오른쪽 상단 옵션 배지: <code>badge-new</code>.</li>
 <li>카드 높이는 균일합니다(~360~400px). 모바일에서는 행이 가로로 스크롤됩니다.</li>
 </ul>
-<p>**`ai-product-matrix`** — 생생한 매트릭스(에이전트/Hailuo 비디오/오디오/비디오) 아래 흰색 제품 타일의 4열 그리드입니다.</p>
+<p><strong><code>ai-product-matrix</code></strong> — 생생한 매트릭스(에이전트/Hailuo 비디오/오디오/비디오) 아래 흰색 제품 타일의 4열 그리드입니다.</p>
 <ul>
-<li>각 타일은 `ai-product-tile` 크롬입니다.</li>
+<li>각 타일은 <code>ai-product-tile</code> 크롬입니다.</li>
 <li>상단: 100px 높이의 일러스트레이션 영역(종종 라인아트 아이콘 또는 3D 마크).</li>
-<li>아래: ``의 제목, `` ``.</li>의 설명
+<li>아래: <code>{typography.card-title}</code>의 제목, <code>{typography.body-sm}</code> <code>{colors.steel}</code>.</li>의 설명
 </ul>
-<p>**`docs-prose-block`** — 문서 기본 콘텐츠 영역.</p>
+<p><strong><code>docs-prose-block</code></strong> — 문서 기본 콘텐츠 영역.</p>
 <ul>
-<li>최대 너비 ~720픽셀, 중앙. `` `` 줄 높이 1.6.</li>의 본문
-<li>`` 배경 및 `` 모서리가 있는 `` 고정 폭 대체의 인라인 코드.</li>
+<li>최대 너비 ~720픽셀, 중앙. <code>{typography.body-md}</code> <code>{colors.charcoal}</code> 줄 높이 1.6.</li>의 본문
+<li><code>{typography.body-md}</code> 배경 및 <code>{colors.surface}</code> 모서리가 있는 <code>{rounded.xs}</code> 고정 폭 대체의 인라인 코드.</li>
 </ul>
-<p>**`models-comparison-table`** — 모델 크기와 기능을 비교하는 문서 표입니다.</p>
+<p><strong><code>models-comparison-table</code></strong> — 모델 크기와 기능을 비교하는 문서 표입니다.</p>
 <ul>
-<li> `data-table` 크롬을 사용합니다. 각 행에는 모델 이름(`` body-sm-medium에 링크됨), 설명 열(``) 및 기능 글머리 기호 목록 열이 포함됩니다.</li>
+<li> <code>data-table</code> 크롬을 사용합니다. 각 행에는 모델 이름(<code>{colors.ink}</code> body-sm-medium에 링크됨), 설명 열(<code>{colors.charcoal}</code>) 및 기능 글머리 기호 목록 열이 포함됩니다.</li>
 </ul>
-<p>**`testimonial-stat-row`** — 통계 스트립("214,000개 이상의 기업 클라이언트 및 개발자", "0개 이상의 국가 제공").</p>
+<p><strong><code>testimonial-stat-row</code></strong> — 통계 스트립("214,000개 이상의 기업 클라이언트 및 개발자", "0개 이상의 국가 제공").</p>
 <ul>
-<li>4개 통계 셀의 가로 행, 각 셀은 `` ``에 큰 숫자가 있고 `` ``에 아래 레이블이 있습니다.</li>
+<li>4개 통계 셀의 가로 행, 각 셀은 <code>{typography.heading-lg}</code> <code>{colors.ink}</code>에 큰 숫자가 있고 <code>{typography.body-sm}</code> <code>{colors.steel}</code>에 아래 레이블이 있습니다.</li>
 </ul>
-<p>**`footer-region`** — 조밀한 검정색 캔버스 다중 열 바닥글.</p>
+<p><strong><code>footer-region</code></strong> — 조밀한 검정색 캔버스 다중 열 바닥글.</p>
 <ul>
-<li>배경 ``, 패딩 ` `.</li>
+<li>배경 <code>{colors.footer-bg}</code>, 패딩 <code>{spacing.section} {spacing.xxl}</code>.</li>
 <li>윗줄: MiniMax 워드마크("모두와 함께하는 지능" 태그라인) 및 소셜 아이콘(X, Twitter, GitHub 등).</li>
 <li>본문: 4열 링크 그리드(연구/제품/API/회사/뉴스).</li>
-<li>`` ``.</li>의 섹션 헤더
+<li><code>{typography.body-sm-medium}</code> <code>{colors.on-dark}</code>.</li>의 섹션 헤더
 </ul>
-<p>**`footer-link`** — 바닥글 열 내부의 개별 링크 항목.</p>
+<p><strong><code>footer-link</code></strong> — 바닥글 열 내부의 개별 링크 항목.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ` 0`. 활성/방문 상태는 색상을 변경하지 않으며 활성화 시 불투명도만 변경됩니다.</li>
+<li>배경 투명, 텍스트 <code>{colors.muted}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 패딩 <code>{spacing.xxs} 0</code>. 활성/방문 상태는 색상을 변경하지 않으며 활성화 시 불투명도만 변경됩니다.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하라</h4>
 <ul>
-<li>``(검은색)을 주요 CTA로 사용하세요. 이는 브랜드에서 가장 눈에 띄는 대화형 요소입니다.</li>
-<li>제품 브랜드 색상(``, ``, ``, ``)은 제품을 식별하는 순간에만 예약하세요. 일반 버튼이나 텍스트에는 예약하지 마세요.</li>
-<li>동일한 뷰포트에서 ``(32px) 그라디언트 카드를 ``(16px) 흰색 카드와 쌍으로 만듭니다. 반경 대비가 시각적 특징입니다.</li>
-<li>모든 버튼, 모든 알약 탭, 모든 배지에 ``을 적용합니다.</li>
-<li>히어로 디스플레이에는 문자 간격이 -2px인 ``(80px)을 사용하세요. 행간이나 문자 간격을 절대로 타협하지 마세요.</li>
+<li><code>{colors.primary}</code>(검은색)을 주요 CTA로 사용하세요. 이는 브랜드에서 가장 눈에 띄는 대화형 요소입니다.</li>
+<li>제품 브랜드 색상(<code>{colors.brand-coral}</code>, <code>{colors.brand-magenta}</code>, <code>{colors.brand-blue}</code>, <code>{colors.brand-purple}</code>)은 제품을 식별하는 순간에만 예약하세요. 일반 버튼이나 텍스트에는 예약하지 마세요.</li>
+<li>동일한 뷰포트에서 <code>{rounded.hero}</code>(32px) 그라디언트 카드를 <code>{rounded.xl}</code>(16px) 흰색 카드와 쌍으로 만듭니다. 반경 대비가 시각적 특징입니다.</li>
+<li>모든 버튼, 모든 알약 탭, 모든 배지에 <code>{rounded.full}</code>을 적용합니다.</li>
+<li>히어로 디스플레이에는 문자 간격이 -2px인 <code>{typography.hero-display}</code>(80px)을 사용하세요. 행간이나 문자 간격을 절대로 타협하지 마세요.</li>
 <li>각 모델/제품 라인을 고유한 색상 정체성으로 취급하십시오. M2.7은 산호, 음악은 마젠타, Hailuo는 파란색입니다. 이는 자유로운 선택이 아닌 브랜드 할당입니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
 <li>본문 텍스트나 넓은 표면에 브랜드 산호색 또는 브랜드-마젠타색을 사용하지 마십시오. 과도하게 사용하면 의미가 사라집니다.</li>
-<li>버튼의 모서리를 부드럽게 하지 마십시오(`` 미만). 알약은 브랜드 시그니처입니다.</li>
+<li>버튼의 모서리를 부드럽게 하지 마십시오(<code>{rounded.full}</code> 미만). 알약은 브랜드 시그니처입니다.</li>
 <li>두 번째 디스플레이 서체를 도입하지 마세요. DM Sans가 모든 역할을 처리합니다.</li>
 <li>영웅을 1.10 이하로 줄이지 마십시오. 브랜드는 80px 디스플레이에 여유 공간이 필요합니다.</li>
 <li>흰색 카드에 무거운 그림자를 적용하지 마세요. flat-with-borders는 문서 기본값입니다.</li>
@@ -1012,13 +947,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일(소형) | _< 480px | Single column. Hero drops to 40px. Pill nav collapses to hamburger. Product matrix horizontal-scroll. Footer 1-column accordion. |</p>
-<p>| 모바일(대형) | 480 – 767px | 소규모와 동일하지만 AI 제품 매트릭스가 2-up을 렌더링합니다. |</p>
-<p>| 태블릿 | 768 – 1023px | 2열 AI 제품 매트릭스. 알약 탭 탐색이 반환됩니다. 문서 사이드바가 서랍으로 축소됩니다. |</p>
-<p>| 데스크탑 | 1024 – 1279px | 전체 4열 제품 매트릭스; 3열 문서 그리드(사이드바/본문/목차). |</p>
-<p>| 와이드 데스크탑 | ≥ 1280px | 더 넓은 영웅 홈통, 더 큰 제품 사진, 220px 사이드바 고정. |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일(소형)</td><td>_&lt; 480px</td><td>Single column. Hero drops to 40px. Pill nav collapses to hamburger. Product matrix horizontal-scroll. Footer 1-column accordion.</td></tr><tr><td>모바일(대형)</td><td>480 – 767px</td><td>소규모와 동일하지만 AI 제품 매트릭스가 2-up을 렌더링합니다.</td></tr><tr><td>태블릿</td><td>768 – 1023px</td><td>2열 AI 제품 매트릭스. 알약 탭 탐색이 반환됩니다. 문서 사이드바가 서랍으로 축소됩니다.</td></tr><tr><td>데스크탑</td><td>1024 – 1279px</td><td>전체 4열 제품 매트릭스; 3열 문서 그리드(사이드바/본문/목차).</td></tr><tr><td>와이드 데스크탑</td><td>≥ 1280px</td><td>더 넓은 영웅 홈통, 더 큰 제품 사진, 220px 사이드바 고정.</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>알약 버튼은 38~40픽셀의 유효 높이로 렌더링됩니다. 모바일에서는 패딩 재정의를 통해 44픽셀로 늘어납니다.</li>
@@ -1028,28 +957,28 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**프로모션 배너**는 전체 너비로 유지됩니다. < 480px with truncation.</li>에서 한 줄로 축소됩니다.
-<li>**1024px 미만의 상단 탐색**은 햄버거로 축소됩니다. 수평 링크가 서랍으로 이동됩니다.</li>
-<li>**문서 그리드**: 3열 데스크톱 → 사이드바 서랍(< 1024px → single-column with collapsible sidebar at < 768px.</li>)
-<li>**제품 매트릭스**: 4열 데스크톱 → < 1024px (carousel-style with snap points).</li>에서 가로 스크롤
-<li>**AI 제품 매트릭스**: 4열 → 태블릿의 2열 → 모바일의 1열.</li>
-<li>**히어로 타이포그래피**: ``(80px) → < 1024px → 40px at < 768px → 32px at < 480px.</li>에서 56px
-<li>**통계 스트립**: 4열 → < 768px → 1-column at < 480px.</li>의 2×2
+<li><strong>프로모션 배너</strong>는 전체 너비로 유지됩니다. &lt; 480px with truncation.</li>에서 한 줄로 축소됩니다.
+<li><strong>1024px 미만의 상단 탐색</strong>은 햄버거로 축소됩니다. 수평 링크가 서랍으로 이동됩니다.</li>
+<li><strong>문서 그리드</strong>: 3열 데스크톱 → 사이드바 서랍(&lt; 1024px → single-column with collapsible sidebar at &lt; 768px.</li>)
+<li><strong>제품 매트릭스</strong>: 4열 데스크톱 → &lt; 1024px (carousel-style with snap points).</li>에서 가로 스크롤
+<li><strong>AI 제품 매트릭스</strong>: 4열 → 태블릿의 2열 → 모바일의 1열.</li>
+<li><strong>히어로 타이포그래피</strong>: <code>{typography.hero-display}</code>(80px) → &lt; 1024px → 40px at &lt; 768px → 32px at &lt; 480px.</li>에서 56px
+<li><strong>통계 스트립</strong>: 4열 → &lt; 768px → 1-column at &lt; 480px.</li>의 2×2
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
 <li>제품 카드 이미지는 내부 그라데이션 오버레이가 있는 사진 콘텐츠를 사용합니다. 스크롤 없이 볼 수 있는 부분 아래에 지연 로드됨</li>
 <li>AI 제품 타일 일러스트레이션은 SVG 기반입니다. 모든 중단점에서 선명한 상태를 유지합니다.</li>
-<li>평가의 아바타 이미지는 `` 마스킹과 함께 1:1 가로세로 비율을 사용합니다.</li>
+<li>평가의 아바타 이미지는 <code>{rounded.full}</code> 마스킹과 함께 1:1 가로세로 비율을 사용합니다.</li>
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성 요소에만 집중하세요. 시스템의 내부 일관성이 높습니다.</p>
-<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(``, `-pressed`, ``). 다른 말로 표현하지 마세요.</p>
-<p>3. 깨진 참조 및 대비 문제를 파악하려면 편집 후 _`npx @google/design.md lint DESIGN.md`을 실행하세요.</p>
-<p>4. 새 변형을 별도의 `components:` 항목(`-pressed`, `-disabled`, `-active`)으로 추가합니다.</p>
-<p>5. 기본값은 본문의 경우 ``이고 강조의 경우 ``입니다. 헤드라인이 `hero-display → display-lg → heading-lg → heading-md → heading-sm`.</p> 감소했습니다.
+<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.primary}</code>, <code>{component-name}-pressed</code>, <code>{rounded.full}</code>). 다른 말로 표현하지 마세요.</p>
+<p>3. 깨진 참조 및 대비 문제를 파악하려면 편집 후 _<code>npx @google/design.md lint DESIGN.md</code>을 실행하세요.</p>
+<p>4. 새 변형을 별도의 <code>components:</code> 항목(<code>-pressed</code>, <code>-disabled</code>, <code>-active</code>)으로 추가합니다.</p>
+<p>5. 기본값은 본문의 경우 <code>{typography.body-md}</code>이고 강조의 경우 <code>{typography.subtitle}</code>입니다. 헤드라인이 <code>hero-display → display-lg → heading-lg → heading-md → heading-sm</code>.</p> 감소했습니다.
 <p>6. 브랜드 색상(산호색, 자홍색, 파란색, 보라색)을 제품 카드 아이덴티티에만 국한하세요. 브랜드 색상이 표준 버튼이나 일반 표면에 나타나는 경우 해당 표면을 획득했는지 물어보세요.</p>
-<p>7. 알약 모양의 버튼(``)은 항상; 사각형 버튼은 이 언어에서 '타사 위젯'을 나타냅니다.</p>
+<p>7. 알약 모양의 버튼(<code>{rounded.full}</code>)은 항상; 사각형 버튼은 이 언어에서 '타사 위젯'을 나타냅니다.</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
 <li>특정 다크 모드 토큰 값(캔버스, 표면, 잉크, 가는선)은 이 페이지에 표시되지 않습니다. 해당 브랜드는 아직 게시된 다크 모드 팔레트를 출시하지 않았습니다.</li>
@@ -1059,8 +988,8 @@ footer a:hover{color:var(--text)}
 </ul></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
 <p>MiniMax は、洗練された二重のアイデンティティを持つ中国の AI インフラストラクチャ ブランドとしての地位を確立しています。マーケティング面とプラットフォームのページは、真っ白なキャンバスに濃い黒のタイポグラフィーを強調して配置されています。ブランドの声は自信に満ち、技術的で、ほとんど編集的です。ただし、各モデルのリリースには、独自の鮮やかなグラデーション ID カードが付いています。M2.7 は火山のようなコーラルレッド、Music 2.6 はマゼンタピンク、Hailuo はディープブルー、Speech 2.8 は飽和したオレンジパープルです。これらの鮮やかなタイルを組み合わせると、ホームページにレイアウトされたアルバムのカバーのように見えます。それぞれが独自の製品の個性を宣言しています。</p>
-<p>DM Sans は、特大の 80 ピクセルのヒーロー ディスプレイから 12 ピクセルのマイクロ ラベルまで、あらゆるサーフェスを固定します。幾何学的でやや人間味のある顔の特徴は、密度の高いドキュメントの表面 (14 ピクセルのボディ タイプで長文の散文の行高が 1.5 行になる) と、インパクトのあるマーケティング ディスプレイ (-2 ピクセルの文字間隔で 80 ピクセルの見出しが狭まる) の両方に適しています。ボタンは一般的に錠剤の形 (`rounded-full`) で、黒の錠剤のプライマリ (主要な CTA) と輪郭の錠剤のセカンダリというシャープな 2 層システムを備えています。カードは、鮮やかなグラデーションの製品ショーケース (32 ピクセルのコーナー ソフト化) と静かな白いドキュメント カード (16 ピクセルのコーナー ソフト化) の 2 つの異なるファミリーに分かれています。</p>
-<p>_**主な特徴:**</p>
+<p>DM Sans は、特大の 80 ピクセルのヒーロー ディスプレイから 12 ピクセルのマイクロ ラベルまで、あらゆるサーフェスを固定します。幾何学的でやや人間味のある顔の特徴は、密度の高いドキュメントの表面 (14 ピクセルのボディ タイプで長文の散文の行高が 1.5 行になる) と、インパクトのあるマーケティング ディスプレイ (-2 ピクセルの文字間隔で 80 ピクセルの見出しが狭まる) の両方に適しています。ボタンは一般的に錠剤の形 (<code>rounded-full</code>) で、黒の錠剤のプライマリ (主要な CTA) と輪郭の錠剤のセカンダリというシャープな 2 層システムを備えています。カードは、鮮やかなグラデーションの製品ショーケース (32 ピクセルのコーナー ソフト化) と静かな白いドキュメント カード (16 ピクセルのコーナー ソフト化) の 2 つの異なるファミリーに分かれています。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
 <li>鮮明なモノクロ パレット — 黒 ({colors.primary}) と白 ({colors.canvas}) — 飽和したブランド カラーのグラデーション カードによってこじ開けられます</li>
 <li>独特の製品カラーエンコーディング: 各モデルラインには、独自の鮮やかなブランドカラーがあります (コーラル M2.7、マゼンタ Music 2.6、ブルー Hailuo、オレンジ Speech 2.8)</li>
@@ -1074,76 +1003,60 @@ footer a:hover{color:var(--text)}
 <p>> ソース ページ: minimax.io/ (ホームページ)、/models/text/m27 (製品ショーケース)、platform.minimax.io/docs/guides/models-intro (ドキュメント)、/subscribe/token-plan (価格設定)。トークンの適用範囲は 4 ページすべてで同一でした。</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**ブランドコーラル** ({colors.brand-coral}): 特徴的なインパクトのあるアクセント。 M2.7 製品カード、「トークン プラン」ヒーロー バンド、プロモーション CTA ストリップ、および「NEW」バッジで使用されます。 ブランドの最も注目を集めるエネルギーを伝えます。</li>
-<li>**ブランド マゼンタ** ({colors.brand-magenta}): 二次製品カード ID (音楽 2.6)。音楽/オーディオ製品のエンコードに使用されます。</li>
-<li>**Brand Blue** ({colors.brand-blue}): Hailuo ビデオ製品アイデンティティ。システム全体にメインのブルーのアクセント。</li>
-<li>**Brand Blue Deep** ({colors.brand-blue-deep}): フォーム コントロールのアクティブ化、リンクの強調。</li>
-<li>**ブランド ブルー 700** ({colors.brand-blue-700}): ドキュメント タグと参照テキストの色。</li>
-<li>**ブランド シアン** ({colors.brand-cyan}): 製品のグラデーションと装飾ウォッシュ用の大気青。</li>
-<li>**ブランド ブルー 200** ({colors.brand-blue-200}): コード バッジ、情報タグの背景。</li>
-<li>**ブランド パープル** ({colors.brand-purple}): Speech 2.8 およびマイナーなパープル製品アイデンティティ。マゼンタ カードのグラデーション メイト。</li>
+<li><strong>ブランドコーラル</strong> ({colors.brand-coral}): 特徴的なインパクトのあるアクセント。 M2.7 製品カード、「トークン プラン」ヒーロー バンド、プロモーション CTA ストリップ、および「NEW」バッジで使用されます。 ブランドの最も注目を集めるエネルギーを伝えます。</li>
+<li><strong>ブランド マゼンタ</strong> ({colors.brand-magenta}): 二次製品カード ID (音楽 2.6)。音楽/オーディオ製品のエンコードに使用されます。</li>
+<li><strong>Brand Blue</strong> ({colors.brand-blue}): Hailuo ビデオ製品アイデンティティ。システム全体にメインのブルーのアクセント。</li>
+<li><strong>Brand Blue Deep</strong> ({colors.brand-blue-deep}): フォーム コントロールのアクティブ化、リンクの強調。</li>
+<li><strong>ブランド ブルー 700</strong> ({colors.brand-blue-700}): ドキュメント タグと参照テキストの色。</li>
+<li><strong>ブランド シアン</strong> ({colors.brand-cyan}): 製品のグラデーションと装飾ウォッシュ用の大気青。</li>
+<li><strong>ブランド ブルー 200</strong> ({colors.brand-blue-200}): コード バッジ、情報タグの背景。</li>
+<li><strong>ブランド パープル</strong> ({colors.brand-purple}): Speech 2.8 およびマイナーなパープル製品アイデンティティ。マゼンタ カードのグラデーション メイト。</li>
 </ul>
 <h4 class="md-h4">表面</h4>
 <ul>
-<li>**キャンバス ホワイト** ({colors.canvas}): 主要なページの背景とカードの表面。</li>
-<li>**表面** ({colors.surface}): 微妙なセクションの背景、検索ピルレスト、サイドバーナビゲーションのアクティブ状態。</li>
-<li>**Surface Soft** ({colors.surface-soft}): より静かなセクション分割。</li>
-<li>**ヘアライン** ({colors.hairline}): 1 ピクセルの入力境界線と主分割線。</li>
-<li>**ヘアライン ソフト** ({colors.hairline-soft}): より静かな表行分割線と 2 番目のセクション区切り。</li>
+<li><strong>キャンバス ホワイト</strong> ({colors.canvas}): 主要なページの背景とカードの表面。</li>
+<li><strong>表面</strong> ({colors.surface}): 微妙なセクションの背景、検索ピルレスト、サイドバーナビゲーションのアクティブ状態。</li>
+<li><strong>Surface Soft</strong> ({colors.surface-soft}): より静かなセクション分割。</li>
+<li><strong>ヘアライン</strong> ({colors.hairline}): 1 ピクセルの入力境界線と主分割線。</li>
+<li><strong>ヘアライン ソフト</strong> ({colors.hairline-soft}): より静かな表行分割線と 2 番目のセクション区切り。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** ({colors.ink}): 主要な見出しと CTA テキスト — ブランドのほぼ黒のアンカー。</li>
-<li>**インクが強い** ({colors.ink-strong}): コントラストを最大限に高めるためにプロモーション バナーやヒーロー ディスプレイに使用される純粋な黒。</li>
-<li>**チャコール** ({colors.charcoal}): 明るい表面上の本文テキスト。</li>
-<li>**スレート** ({colors.slate}): 二次テキスト、メタデータ。</li>
-<li>**スチール** ({colors.steel}): 三次テキスト、表ヘッダー、サイドバーの非アクティブな項目。</li>
-<li>**ストーン** ({colors.stone}): ミュートされたキャプションとタブの非アクティブなラベル。</li>
-<li>**ミュート** ({colors.muted}): フッター リンク テキストと強調解除されたラベル。</li>
+<li><strong>インク</strong> ({colors.ink}): 主要な見出しと CTA テキスト — ブランドのほぼ黒のアンカー。</li>
+<li><strong>インクが強い</strong> ({colors.ink-strong}): コントラストを最大限に高めるためにプロモーション バナーやヒーロー ディスプレイに使用される純粋な黒。</li>
+<li><strong>チャコール</strong> ({colors.charcoal}): 明るい表面上の本文テキスト。</li>
+<li><strong>スレート</strong> ({colors.slate}): 二次テキスト、メタデータ。</li>
+<li><strong>スチール</strong> ({colors.steel}): 三次テキスト、表ヘッダー、サイドバーの非アクティブな項目。</li>
+<li><strong>ストーン</strong> ({colors.stone}): ミュートされたキャプションとタブの非アクティブなラベル。</li>
+<li><strong>ミュート</strong> ({colors.muted}): フッター リンク テキストと強調解除されたラベル。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**成功の背景** ({colors.success-bg}): 成功バッジと確認用の淡い緑色のウォッシュ。</li>
-<li>**成功テキスト** ({colors.success-text}): 成功バッジ ラベル用の深緑色のインク。</li>
-<li>エラー トーンは、入力境界エラー状態で使用される `` 赤から派生します (トップレベル システム トークンとして抽出されません)。</li>
+<li><strong>成功の背景</strong> ({colors.success-bg}): 成功バッジと確認用の淡い緑色のウォッシュ。</li>
+<li><strong>成功テキスト</strong> ({colors.success-text}): 成功バッジ ラベル用の深緑色のインク。</li>
+<li>エラー トーンは、入力境界エラー状態で使用される <code>#d45656</code> 赤から派生します (トップレベル システム トークンとして抽出されません)。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>**DM Sans** (プライマリ): 幾何学的変数サンセリフ。あらゆる表面、あらゆる役割にわたって使用されます。フォールバック: Inter、Helvetica Neue、Helvetica、Arial。</p>
+<p><strong>DM Sans</strong> (プライマリ): 幾何学的変数サンセリフ。あらゆる表面、あらゆる役割にわたって使用されます。フォールバック: Inter、Helvetica Neue、Helvetica、Arial。</p>
 <p>DM Sans は、その二重の流暢さによって選ばれました。80 ピクセルのヒーロー ディスプレイ (-2 ピクセルの文字間隔が雑誌グレードの狭さを生み出す) から 12 ピクセルのマイクロ ラベル (わずかに人間味のあるカウンターが読みやすさを維持する) まで、きれいにスケールアップされます。 ブランドの展開では文字盤にイタリック体はありません。代わりに重量 (500/600/700) が強調されています。</p>
 <h4 class="md-h4">階層_</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 80ピクセル | 600 | 1.10 | -2ピクセル |ホームページのヒーロー (「MiniMax Music 2.6」) |</p>
-<p>| `` | 56ピクセル | 600 | 1.10 | -1.5ピクセル |セクション オープナー、主要ページのヒーロー |</p>
-<p>| `` | 40ピクセル | 600 | 1.20 | -1ピクセル |サブページの見出し (「トークン プラン」、「モデルの概要」) |</p>
-<p>| `` | 32ピクセル | 600 | 1.25 | -0.5ピクセル |サブセクションのヘッダー (「フルスタック モデル マトリックス」) |</p>
-<p>| `` | 24ピクセル | 600 | 1.30 | 0 |カード タイトル、機能ヘッダー |</p>
-<p>| `` | 20ピクセル | 600 | 1.40 | 0 |製品カードのタイトル、機能タイルのヘッダー |</p>
-<p>| `` | 18ピクセル | 500 | 1.50 | 0 |セクションのサブタイトル、リード本文 |</p>
-<p>| `` | 16ピクセル | 400 | 1.50 | 0 |主要な本文テキスト |</p>
-<p>| `` | 16ピクセル | 700 | 1.50 | 0 |体の強調 |</p>
-<p>| `` | 14ピクセル | 400 | 1.50 | 0 |二次本文、表のセル、ナビゲーション |</p>
-<p>| `` | 14ピクセル | 500 | 1.50 | 0 |アクティブなサイドバー ナビゲーション、ボタン ラベル |</p>
-<p>| `` | 13ピクセル | 400 | 1.70 | 0 |ドキュメントのキャプション、細字 |</p>
-<p>| `` | 13ピクセル | 600 | 1.50 | 0 |バッジ ラベル、テーブル ヘッダー テキスト |</p>
-<p>| `` | 12ピクセル | 400 | 1.50 | 0 |フッターのマイクロコピー、チップのラベル |</p>
-<p>| `` | 14ピクセル | 600 | 1.40 | 0 |ピル ボタンのラベル |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.hero-display}</code></td><td>80ピクセル</td><td>600</td><td>1.10</td><td>-2ピクセル</td><td>ホームページのヒーロー (「MiniMax Music 2.6」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>600</td><td>1.10</td><td>-1.5ピクセル</td><td>セクション オープナー、主要ページのヒーロー</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>40ピクセル</td><td>600</td><td>1.20</td><td>-1ピクセル</td><td>サブページの見出し (「トークン プラン」、「モデルの概要」)</td></tr><tr><td><code>{typography.heading-md}</code></td><td>32ピクセル</td><td>600</td><td>1.25</td><td>-0.5ピクセル</td><td>サブセクションのヘッダー (「フルスタック モデル マトリックス」)</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>24ピクセル</td><td>600</td><td>1.30</td><td>0</td><td>カード タイトル、機能ヘッダー</td></tr><tr><td><code>{typography.card-title}</code></td><td>20ピクセル</td><td>600</td><td>1.40</td><td>0</td><td>製品カードのタイトル、機能タイルのヘッダー</td></tr><tr><td><code>{typography.subtitle}</code></td><td>18ピクセル</td><td>500</td><td>1.50</td><td>0</td><td>セクションのサブタイトル、リード本文</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>主要な本文テキスト</td></tr><tr><td><code>{typography.body-md-bold}</code></td><td>16ピクセル</td><td>700</td><td>1.50</td><td>0</td><td>体の強調</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>二次本文、表のセル、ナビゲーション</td></tr><tr><td><code>{typography.body-sm-medium}</code></td><td>14ピクセル</td><td>500</td><td>1.50</td><td>0</td><td>アクティブなサイドバー ナビゲーション、ボタン ラベル</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>400</td><td>1.70</td><td>0</td><td>ドキュメントのキャプション、細字</td></tr><tr><td><code>{typography.caption-bold}</code></td><td>13ピクセル</td><td>600</td><td>1.50</td><td>0</td><td>バッジ ラベル、テーブル ヘッダー テキスト</td></tr><tr><td><code>{typography.micro}</code></td><td>12ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>フッターのマイクロコピー、チップのラベル</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>600</td><td>1.40</td><td>0</td><td>ピル ボタンのラベル</td></tr></tbody></table>
 <h4 class="md-h4">原則_</h4>
 <ul>
-<li>**タイトなヒーロー リーディング** (1.10) と表示サイズでの積極的な負の文字間隔により、MiniMax に特有の雑誌品質のタイポグラフィック表示が作成されます。</li>
-<li>**豊富な本文先頭** (1.50) は、長い形式のドキュメントを快適に保ちます。キャプションは科学論文レベルの明瞭さのために 1.70 にプッシュされました。</li>
-<li>_**重みの規律:** 400 (本文)、500 (中程度の強調)、600 (見出し/ボタン)、700 (強いインライン強調)。より重いウェイトは使用されません。</li>
-<li>**単一書体** 戦略 — DM Sans と別の Sans Serif を決して混合しないでください。 コード サンプル (表示されている場合) はシステム等幅フォールバックを使用していますが、2 番目の書体はブランド キャンバスに入りません。</li>
+<li><strong>タイトなヒーロー リーディング</strong> (1.10) と表示サイズでの積極的な負の文字間隔により、MiniMax に特有の雑誌品質のタイポグラフィック表示が作成されます。</li>
+<li><strong>豊富な本文先頭</strong> (1.50) は、長い形式のドキュメントを快適に保ちます。キャプションは科学論文レベルの明瞭さのために 1.70 にプッシュされました。</li>
+<li><strong>重みの規律:</strong> 400 (本文)、500 (中程度の強調)、600 (見出し/ボタン)、700 (強いインライン強調)。より重いウェイトは使用されません。</li>
+<li><strong>単一書体</strong> 戦略 — DM Sans と別の Sans Serif を決して混合しないでください。 コード サンプル (表示されている場合) はシステム等幅フォールバックを使用していますが、2 番目の書体はブランド キャンバスに入りません。</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位**: 4 ピクセル (主増分 8 ピクセル)。</li>
-<li>**トークン**: `` (4px) · `` (8px) · `` (12px) · `` (16px) · `` (20px) · `` (24px) · `` (32px) · `` (40px) · `` (48px) · `` (64px) · `` (80px) · `` (96px).</li>
-<li>**セクションのリズム**: マーケティング ページは、スクロールせずに見える部分の上の `` (96 ピクセル)、次に下の `` (80 ピクセル) で区切られます。ドキュメントは `` (64px) に制限されます。テーブルの行は__CODEBCK_963___ (16px).</li> に圧縮されます。
-<li>**カード内部パディング**: 鮮やかな製品カードは `` (32 ピクセル) を使用します。ドキュメント カードは `–` (20 ～ 24 ピクセル) を使用します。プロモーション ストリップは `` (64 ピクセル).</li> まで展開されます。
-</ul>
+<li><strong>基本単位</strong>: 4 ピクセル (主増分 8 ピクセル)。</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> (4px) · <code>{spacing.xs}</code> (8px) · <code>{spacing.sm}</code> (12px) · <code>{spacing.md}</code> (16px) · <code>{spacing.lg}</code> (20px) · <code>{spacing.xl}</code> (24px) · <code>{spacing.xxl}</code> (32px) · <code>{spacing.xxxl}</code> (40px) · <code>{spacing.section-sm}</code> (48px) · <code>{spacing.section}</code> (64px) · <code>{spacing.section-lg}</code> (80px) · <code>{spacing.hero}</code> (96px).</li>
+<li><strong>セクションのリズム</strong>: マーケティング ページは、スクロールせずに見える部分の上の <code>{spacing.hero}</code> (96 ピクセル)、次に下の <code>{spacing.section-lg}</code> (80 ピクセル) で区切られます。ドキュメントは <code>{spacing.section}</code> (64px) に制限されます。テーブルの行は<code>{spacing.md}</code> (16px). に圧縮されます。
+</li><li><strong>カード内部パディング</strong>: 鮮やかな製品カードは <code>{spacing.xxl}</code> (32 ピクセル) を使用します。ドキュメント カードは <code>{spacing.lg}–{spacing.xl}</code> (20 ～ 24 ピクセル) を使用します。プロモーション ストリップは <code>{spacing.section}</code> (64 ピクセル). まで展開されます。
+</li></ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
 <li>マーケティング ページでは、最大幅 1280 ピクセルと 32 ピクセルの余白が使用されます。</li>
@@ -1153,247 +1066,231 @@ footer a:hover{color:var(--text)}
 <li>トークン プラン/価格ページでは、3 列の層カード グリッドの上に 2 列のタブが使用されます。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>マーケティング ページには、製品の写真とカラー カードに十分なスペースが与えられます。_`` (96 ピクセル) のスクロールせずに見える範囲が、80 ピクセルのヒーロー ディスプレイに視覚的な酸素を生み出します。ドキュメント内の空白は劇的に減少します。セクションのギャップは `` (32 ピクセル) に減少し、表の行は `` (16 ピクセル) に詰め込まれ、サイドバーのナビゲーションは `` (8 ピクセル) の垂直リズムを使用します。</p>
+<p>マーケティング ページには、製品の写真とカラー カードに十分なスペースが与えられます。_<code>{spacing.hero}</code> (96 ピクセル) のスクロールせずに見える範囲が、80 ピクセルのヒーロー ディスプレイに視覚的な酸素を生み出します。ドキュメント内の空白は劇的に減少します。セクションのギャップは <code>{spacing.xxl}</code> (32 ピクセル) に減少し、表の行は <code>{spacing.md}</code> (16 ピクセル) に詰め込まれ、サイドバーのナビゲーションは <code>{spacing.xs}</code> (8 ピクセル) の垂直リズムを使用します。</p>
 <h3 class="md-h3">標高と深さ</h3>
 <p>システムはほぼフラットに動作します。 エレベーションは、スティッキー パネル、ドロップダウン、およびまれに使用されるフローティング CTA 用に予約されています。</p>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 (フラット) |影はありません。 `` 境界線 |デフォルトのカード、テーブル行、フォーム入力 |</p>
-<p>| 1 (微妙) | `rgba(0, 0, 0, 0.04) 0px 1px 2px 0px` |カードの推奨、ホバー表示タイル |</p>
-<p>| 2 (カード) | `rgba(0, 0, 0, 0.08) 0px 4px 6px 0px` |標準機能カード、ドロップダウン |</p>
-<p>| 3 (大気) | `rgba(0, 0, 0, 0.08) 0px 0px 22px 0px` |注目の商品カードの拡散光 |</p>
-<p>| 4 (モーダル) | `rgba(36, 36, 36, 0.08) 0px 12px 16px -4px` |モーダル、確認ダイアログ、スティッキー パネル |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影はありません。 <code>{colors.hairline}</code> 境界線</td><td>デフォルトのカード、テーブル行、フォーム入力</td></tr><tr><td>1 (微妙)</td><td><code>rgba(0, 0, 0, 0.04) 0px 1px 2px 0px</code></td><td>カードの推奨、ホバー表示タイル</td></tr><tr><td>2 (カード)</td><td><code>rgba(0, 0, 0, 0.08) 0px 4px 6px 0px</code></td><td>標準機能カード、ドロップダウン</td></tr><tr><td>3 (大気)</td><td><code>rgba(0, 0, 0, 0.08) 0px 0px 22px 0px</code></td><td>注目の商品カードの拡散光</td></tr><tr><td>4 (モーダル)</td><td><code>rgba(36, 36, 36, 0.08) 0px 12px 16px -4px</code></td><td>モーダル、確認ダイアログ、スティッキー パネル</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
 <li>_鮮やかなグラデーションのプロダクト カードは、内部の放射状グラデーションとシルエット画像によって独自の雰囲気の深さを伝えます。影は必要ありません。色が機能します。</li>
-<li>ブランドの色合いの影 (`rgba(44, 30, 116, 0.16) 0px 0px 15px`) が紫をテーマにしたカードの下に表示され、微妙な雰囲気を高めます。</li>
+<li>ブランドの色合いの影 (<code>rgba(44, 30, 116, 0.16) 0px 0px 15px</code>) が紫をテーマにしたカードの下に表示され、微妙な雰囲気を高めます。</li>
 <li>点線/粒状のテクスチャが写真コンテンツの装飾として製品カード内に表示されることがあります。これらはシステム トークンとして形式化されていません。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |コードチップ、マイクロコントロール |</p>
-<p>| `` | 6ピクセル |コンパクトなコントロール、表のセル |</p>
-<p>| `` | 8ピクセル |入力、二次ボタン、検索ピル |</p>
-<p>| `` | 12ピクセル |ドキュメント カード、推奨タイル |</p>
-<p>| `` | 16ピクセル |標準機能カード、AI 製品タイル |</p>
-<p>| `` | 20ピクセル |大きな機能パネル |</p>
-<p>| `` | 24ピクセル | AI 製品タイル機能のバリエーション |</p>
-<p>| `` | 32ピクセル |鮮やかなグラデーションの商品カード、プロモーション CTA ストリップ |</p>
-<p>| `` | 9999ピクセル |すべてのボタン、すべての薬タブ、バッジ |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>コードチップ、マイクロコントロール</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>コンパクトなコントロール、表のセル</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>入力、二次ボタン、検索ピル</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>ドキュメント カード、推奨タイル</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>標準機能カード、AI 製品タイル</td></tr><tr><td><code>{rounded.xxl}</code></td><td>20ピクセル</td><td>大きな機能パネル</td></tr><tr><td><code>{rounded.xxxl}</code></td><td>24ピクセル</td><td>AI 製品タイル機能のバリエーション</td></tr><tr><td><code>{rounded.hero}</code></td><td>32ピクセル</td><td>鮮やかなグラデーションの商品カード、プロモーション CTA ストリップ</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>すべてのボタン、すべての薬タブ、バッジ</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
 <ul>
 <li>鮮やかな製品カードは 32 ピクセルのコーナー ソフトニングを使用します。これは、静かな白いカードで使用される 16 ピクセルとは異なります。 2 倍の半径は、「これが注目の製品の瞬間です」という視覚的な特徴です。</li>
 <li>カード内の商品画像は、丸い内部フレームなしで写真コンテンツ (シルエット、スタジオの暗いポートレート照明) として扱われます。</li>
-<li>アバターの円 (紹介文ではまれに) は `` — 完全な円です。</li>
+<li>アバターの円 (紹介文ではまれに) は <code>{rounded.full}</code> — 完全な円です。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <p>> ホバー禁止ポリシーに従って、ホバー状態は文書化されません。 デフォルトおよび押下/アクティブ状態のみ。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 黒丸薬のプライマリ CTA、すべてのサーフェイスにわたる主要なアクション。</p>
+<p><strong><code>button-primary</code></strong> — 黒丸薬のプライマリ CTA、すべてのサーフェイスにわたる主要なアクション。</p>
 <ul>
-<li>背景__CODEBCK_988___、テキスト__CODEBCK_989___、タイポグラフィ__CODEBCK_990___、パディング__CODEBCK_991___、丸め__CODEBCK_992___.</li>
-<li>押された状態__CODEBCK_993___は__CODEBCK_994___に上昇します。</li>
-<li>無効状態__CODEBCK_995___は__CODEBCK_996___背景と__CODEBCK_997___テキストを使用します。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>11px 24px</code>、丸め<code>{rounded.full}</code>.</li>
+<li>押された状態<code>button-primary-pressed</code>は<code>{colors.charcoal}</code>に上昇します。</li>
+<li>無効状態<code>button-primary-disabled</code>は<code>{colors.hairline}</code>背景と<code>{colors.muted}</code>テキストを使用します。</li>
 </ul>
-<p>**`button-secondary`** — デュアル CTA ヒーロー パターンのプライマリ アクションとペアになったピルのセカンダリ アクションの概要を示します。</p>
+<p><strong><code>button-secondary</code></strong> — デュアル CTA ヒーロー パターンのプライマリ アクションとペアになったピルのセカンダリ アクションの概要を示します。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_999___、境界線__CODEBCK_1000___、タイポグラフィ__CODEBCK_1001___、パディング__CODEBCK_1002___、丸め__CODEBCK_1003___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.ink}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>11px 24px</code>、丸め<code>{rounded.full}</code>.</li>
 </ul>
-<p>_**`button-tertiary`** — 白色の塗りつぶしの静かな錠剤。第 3 のナビゲーションおよび情報 CTA に使用されます。</p>
+<p><strong><code>button-tertiary</code></strong> — 白色の塗りつぶしの静かな錠剤。第 3 のナビゲーションおよび情報 CTA に使用されます。</p>
 <ul>
-<li>背景__CODEBCK_1005___、テキスト__CODEBCK_1006___、境界線__CODEBCK_1007___、タイポグラフィ__CODEBCK_1008___、パディング__CODEBCK_1009___、丸め__CODEBCK_1010___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>11px 24px</code>、丸め<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-link`** — 微妙なボタンとしてスタイル設定されたインライン テキスト リンク。</p>
+<p><strong><code>button-link</code></strong> — 微妙なボタンとしてスタイル設定されたインライン テキスト リンク。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1012___、タイポグラフィ__CODEBCK_1013___、パディング__CODEBCK_1014___。 アクティブ化すると下線が表示されます。</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、パディング<code>8px 0</code>。 アクティブ化すると下線が表示されます。</li>
 </ul>
-<p>**`button-icon-circular`** — 36×36 ピクセルの円形ユーティリティ ボタン (カルーセル矢印、共有、コピー)。</p>
+<p><strong><code>button-icon-circular</code></strong> — 36×36 ピクセルの円形ユーティリティ ボタン (カルーセル矢印、共有、コピー)。</p>
 <ul>
-<li>背景__CODEBCK_1016___、テキスト__CODEBCK_1017___、境界線__CODEBCK_1018___、角丸__CODEBCK_1019___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline}</code>、角丸<code>{rounded.full}</code>.</li>
 </ul>
 <h4 class="md-h4">鮮やかな商品カード</h4>
-<p>**`product-card-coral`** — M2.7 / トークン プラン署名カード。</p>
+<p><strong><code>product-card-coral</code></strong> — M2.7 / トークン プラン署名カード。</p>
 <ul>
-<li>背景__CODEBCK_1021___、テキスト__CODEBCK_1022___、丸め__CODEBCK_1023___ (32ピクセル)、パディング__CODEBCK_1024___.</li>
-<li>M2.7 ワードマークを大規模な `` に白いキャッチフレーズでホストします。</li>
+<li>背景<code>{colors.brand-coral}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.hero}</code> (32ピクセル)、パディング<code>{spacing.xxl}</code>.</li>
+<li>M2.7 ワードマークを大規模な <code>{typography.display-lg}</code> に白いキャッチフレーズでホストします。</li>
 </ul>
-<p>**`product-card-magenta`** — Music 2.6 製品ショーケース。</p>
+<p><strong><code>product-card-magenta</code></strong> — Music 2.6 製品ショーケース。</p>
 <ul>
-<li>背景__CODEBCK_1027___、テキスト__CODEBCK_1028___、丸め__CODEBCK_1029___、パディング__CODEBCK_1030___.</li>
+<li>背景<code>{colors.brand-magenta}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.hero}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`product-card-blue`** — Hailuo ビデオ製品ショーケース。</p>
+<p><strong><code>product-card-blue</code></strong> — Hailuo ビデオ製品ショーケース。</p>
 <ul>
-<li>背景__CODEBCK_1032___、テキスト__CODEBCK_1033___、丸め__CODEBCK_1034___、パディング__CODEBCK_1035___.</li>
+<li>背景<code>{colors.brand-blue}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.hero}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`product-card-purple`** — Speech 2.8 / バリアント製品ショーケース。</p>
+<p><strong><code>product-card-purple</code></strong> — Speech 2.8 / バリアント製品ショーケース。</p>
 <ul>
-<li>背景__CODEBCK_1037___、テキスト__CODEBCK_1038___、丸め__CODEBCK_1039___、パディング__CODEBCK_1040___.</li>
+<li>背景<code>{colors.brand-purple}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.hero}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`product-card-photo`** — ダークポートレートの製品カード (ホームページ S2 プレースメント、ビデオ感情製品)。</p>
+<p><strong><code>product-card-photo</code></strong> — ダークポートレートの製品カード (ホームページ S2 プレースメント、ビデオ感情製品)。</p>
 <ul>
-<li>背景__CODEBCK_1042___ (黒に製品写真が重ねられています)、テキスト__CODEBCK_1043___、角丸__CODEBCK_1044___、パディング__CODEBCK_1045___.</li>
+<li>背景<code>{colors.primary}</code> (黒に製品写真が重ねられています)、テキスト<code>{colors.on-dark}</code>、角丸<code>{rounded.hero}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`card-base`** — 標準ドキュメント/機能カード。</p>
+<p><strong><code>card-base</code></strong> — 標準ドキュメント/機能カード。</p>
 <ul>
-<li>背景__CODEBCK_1047___、角丸__CODEBCK_1048___、パディング__CODEBCK_1049___、境界線__CODEBCK_1050___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.xl}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — ライトグレーの静かな機能パネル。</p>
+<p><strong><code>card-feature</code></strong> — ライトグレーの静かな機能パネル。</p>
 <ul>
-<li>背景__CODEBCK_1052___、丸め__CODEBCK_1053___、パディング__CODEBCK_1054___.</li>
+<li>背景<code>{colors.surface}</code>、丸め<code>{rounded.xl}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-recommendation`** — ドキュメント フッターの「推奨読書」タイル。</p>
+<p><strong><code>card-recommendation</code></strong> — ドキュメント フッターの「推奨読書」タイル。</p>
 <ul>
-<li>背景__CODEBCK_1056___、角丸__CODEBCK_1057___、パディング__CODEBCK_1058___、境界線__CODEBCK_1059___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>_**`promo-cta-card`** — CTA ピルが埋め込まれた明るいオレンジ色の「10% 返金...」プロモーション ストリップ。</p>
+<p><strong><code>promo-cta-card</code></strong> — CTA ピルが埋め込まれた明るいオレンジ色の「10% 返金...」プロモーション ストリップ。</p>
 <ul>
-<li>背景__CODEBCK_1061___、テキスト__CODEBCK_1062___、丸め__CODEBCK_1063___、パディング__CODEBCK_1064___。埋め込みボタンは、「今すぐ参加」アクションに `button-tertiary` (サンゴ上の白い錠剤) を使用します。</li>
+<li>背景<code>{colors.brand-coral}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.hero}</code>、パディング<code>{spacing.section}</code>。埋め込みボタンは、「今すぐ参加」アクションに <code>button-tertiary</code> (サンゴ上の白い錠剤) を使用します。</li>
 </ul>
-<p>**`ai-product-tile`** — AI 製品マトリックス グリッドの白いカード (エージェント、Hailuo ビデオ、MiniMax オーディオ)。</p>
+<p><strong><code>ai-product-tile</code></strong> — AI 製品マトリックス グリッドの白いカード (エージェント、Hailuo ビデオ、MiniMax オーディオ)。</p>
 <ul>
-<li>背景__CODEBCK_1067___、角丸__CODEBCK_1068___、パディング__CODEBCK_1069___、境界線__CODEBCK_1070___。 アイコン/イラストのトップ、タイトル ``、説明 ``.</li> が表示されます。
-</ul>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.xxxl}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>。 アイコン/イラストのトップ、タイトル <code>{typography.card-title}</code>、説明 <code>{typography.body-sm}</code>. が表示されます。
+</li></ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** — 標準のテキスト フィールド。</p>
+<p><strong><code>text-input</code></strong> — 標準のテキスト フィールド。</p>
 <ul>
-<li>背景__CODEBCK_1074___、テキスト__CODEBCK_1075___、境界線__CODEBCK_1076___、角丸__CODEBCK_1077___、パディング__CODEBCK_1078___、高さ40ピクセル</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.sm} {spacing.md}</code>、高さ40ピクセル</li>
 </ul>
-<p>**`text-input-focused`** — アクティブ化された状態。</p>
+<p><strong><code>text-input-focused</code></strong> — アクティブ化された状態。</p>
 <ul>
-<li>境界線が__CODEBCK_1080___に切り替わります。</li>
+<li>境界線が<code>2px solid {colors.brand-blue-deep}</code>に切り替わります。</li>
 </ul>
-<p>**`text-input-error`** — 検証エラー状態。</p>
+<p><strong><code>text-input-error</code></strong> — 検証エラー状態。</p>
 <ul>
-<li>境界線が__CODEBCK_1082___に切り替わります。以下の一致する赤色のエラー ラベル ``.</li>
+<li>境界線が<code>1px solid #d45656</code>に切り替わります。以下の一致する赤色のエラー ラベル <code>{typography.body-sm}</code>.</li>
 </ul>
-<p>**`search-pill`** — ドキュメントの上部バーの検索フィールド。</p>
+<p><strong><code>search-pill</code></strong> — ドキュメントの上部バーの検索フィールド。</p>
 <ul>
-<li>背景__CODEBCK_1085___、テキスト__CODEBCK_1086___、タイポグラフィ__CODEBCK_1087___、角丸__CODEBCK_1088___、高さ36ピクセル、境界線__CODEBCK_1089___.</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-sm}</code>、角丸<code>{rounded.md}</code>、高さ36ピクセル、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">タブ</h4>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — 下線スタイルのタブ ナビゲーション (M2.7 ページのベンチマーク / 自己評価 / マルチエージェント コラボレーション)。</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 下線スタイルのタブ ナビゲーション (M2.7 ページのベンチマーク / 自己評価 / マルチエージェント コラボレーション)。</p>
 <ul>
-<li>非アクティブ: テキスト__CODEBCK_1092___、透明な背景、パディング__CODEBCK_1093___。アクティブ: テキストが `` に移動し、__CODEBCK_1095___ の下の境界線が 2 ピクセルになります。</li>
+<li>非アクティブ: テキスト<code>{colors.steel}</code>、透明な背景、パディング<code>{spacing.md} {spacing.lg}</code>。アクティブ: テキストが <code>{colors.ink}</code> に移動し、<code>{colors.ink}</code> の下の境界線が 2 ピクセルになります。</li>
 </ul>
-<p>_**`pill-tab`** + **`pill-tab-active`** — 価格ページのタブ ナビゲーション (トークン プラン / オーディオ サブスクリプション / ビデオ パッケージ)。</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — 価格ページのタブ ナビゲーション (トークン プラン / オーディオ サブスクリプション / ビデオ パッケージ)。</p>
 <ul>
-<li>非アクティブ: 背景__CODEBCK_1098___、テキスト__CODEBCK_1099___、境界線__CODEBCK_1100___、パディング__CODEBCK_1101___、丸め__CODEBCK_1102___.</li>
-<li>アクティブ: 背景__CODEBCK_1103___、テキスト__CODEBCK_1104___、枠線なし(またはそれに対応する黒枠)。</li>
+<li>非アクティブ: 背景<code>{colors.canvas}</code>、テキスト<code>{colors.steel}</code>、境界線<code>1px solid {colors.hairline}</code>、パディング<code>{spacing.xs} {spacing.md}</code>、丸め<code>{rounded.full}</code>.</li>
+<li>アクティブ: 背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、枠線なし(またはそれに対応する黒枠)。</li>
 </ul>
 <h4 class="md-h4">バッジとステータス</h4>
-<p>**`badge-success`** — 淡い緑色の確認バッジ (「利用可能」、「アクティブ」)。</p>
+<p><strong><code>badge-success</code></strong> — 淡い緑色の確認バッジ (「利用可能」、「アクティブ」)。</p>
 <ul>
-<li>背景__CODEBCK_1106___、テキスト__CODEBCK_1107___、タイポグラフィ__CODEBCK_1108___、角丸__CODEBCK_1109___、パディング__CODEBCK_1110___.</li>
+<li>背景<code>{colors.success-bg}</code>、テキスト<code>{colors.success-text}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-new`** — 新規リリース用の Coral の「新規」/「ライブ」錠剤。</p>
+<p><strong><code>badge-new</code></strong> — 新規リリース用の Coral の「新規」/「ライブ」錠剤。</p>
 <ul>
-<li>背景__CODEBCK_1112___、テキスト__CODEBCK_1113___、タイポグラフィ__CODEBCK_1114___、角丸__CODEBCK_1115___、パディング__CODEBCK_1116___.</li>
+<li>背景<code>{colors.brand-coral}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-beta`** — 淡い青色の「ベータ」/情報薬。</p>
+<p><strong><code>badge-beta</code></strong> — 淡い青色の「ベータ」/情報薬。</p>
 <ul>
-<li>背景__CODEBCK_1118___、テキスト__CODEBCK_1119___、タイポグラフィ__CODEBCK_1120___、角丸__CODEBCK_1121___、パディング__CODEBCK_1122___.</li>
+<li>背景<code>{colors.brand-blue-200}</code>、テキスト<code>{colors.brand-blue-deep}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-code`** — インライン コード スタイル チップ (「コード」、「API」)。</p>
+<p><strong><code>badge-code</code></strong> — インライン コード スタイル チップ (「コード」、「API」)。</p>
 <ul>
-<li>背景__CODEBCK_1124___、テキスト__CODEBCK_1125___、タイポグラフィ__CODEBCK_1126___、角丸__CODEBCK_1127___、パディング__CODEBCK_1128___.</li>
+<li>背景<code>{colors.brand-blue-200}</code>、テキスト<code>{colors.brand-blue-deep}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 6px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 上部ナビゲーションの上にある粘着性のある黒いプロモーション ストリップ (「招待して獲得 — 両方に報酬を獲得!」)。</p>
+<p><strong><code>promo-banner</code></strong> — 上部ナビゲーションの上にある粘着性のある黒いプロモーション ストリップ (「招待して獲得 — 両方に報酬を獲得!」)。</p>
 <ul>
-<li>背景__CODEBCK_1130___、テキスト__CODEBCK_1131___、タイポグラフィ__CODEBCK_1132___、パディング__CODEBCK_1133___。 オプションのインライン リンクを使用して 1 行のコピーを送信します。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、パディング<code>{spacing.sm} {spacing.lg}</code>。 オプションのインライン リンクを使用して 1 行のコピーを送信します。</li>
 </ul>
 <h4 class="md-h4">データ テーブル</h4>
-<p>**`data-table`** — ドキュメント モデルの比較表。</p>
+<p><strong><code>data-table</code></strong> — ドキュメント モデルの比較表。</p>
 <ul>
-<li>背景__CODEBCK_1135___、テキスト__CODEBCK_1136___、タイポグラフィ__CODEBCK_1137___、角丸__CODEBCK_1138___、境界線__CODEBCK_1139___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm}</code>、角丸<code>{rounded.md}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`data-table-header`** — データ テーブルの一番上のヘッダー行。</p>
+<p><strong><code>data-table-header</code></strong> — データ テーブルの一番上のヘッダー行。</p>
 <ul>
-<li>背景__CODEBCK_1141___、テキスト__CODEBCK_1142___、タイポグラフィ__CODEBCK_1143___、パディング__CODEBCK_1144___.</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、パディング<code>{spacing.sm} {spacing.md}</code>.</li>
 </ul>
-<p>**`data-table-row`** — 本文行。</p>
+<p><strong><code>data-table-row</code></strong> — 本文行。</p>
 <ul>
-<li>背景__CODEBCK_1146___、テキスト__CODEBCK_1147___、タイポグラフィ__CODEBCK_1148___、パディング__CODEBCK_1149___、下枠__CODEBCK_1150___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm}</code>、パディング<code>{spacing.md}</code>、下枠<code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**トップ ナビゲーション (マーケティング)** — ロゴ、リンク リスト、右側の CTA を含む白いバー。</p>
+<p><strong>トップ ナビゲーション (マーケティング)</strong> — ロゴ、リンク リスト、右側の CTA を含む白いバー。</p>
 <ul>
-<li>背景__CODEBCK_1151___、高さ~64ピクセル、下枠__CODEBCK_1152___.</li>
+<li>背景<code>{colors.canvas}</code>、高さ~64ピクセル、下枠<code>1px solid {colors.hairline-soft}</code>.</li>
 <li>左: MiniMax ワードマーク + 水平リンク リスト (モデル、製品、API、会社)。</li>
 <li>右: 黒丸の「お問い合わせ」+白抜き丸の「ログイン」。</li>
 </ul>
-<p>**トップ ナビゲーション (ドキュメント/プラットフォーム)** — 中央の検索ピルと右側のアカウント/アップグレード CTA を備えた圧縮ナビゲーション。</p>
+<p><strong>トップ ナビゲーション (ドキュメント/プラットフォーム)</strong> — 中央の検索ピルと右側のアカウント/アップグレード CTA を備えた圧縮ナビゲーション。</p>
 <ul>
-<li>背景__CODEBCK_1153___、高さ約56ピクセル、中央に検索ピル、右側に「ドキュメント/アカウント/購読」リンクと黒いピル「サインアップ」があります。</li>
+<li>背景<code>{colors.canvas}</code>、高さ約56ピクセル、中央に検索ピル、右側に「ドキュメント/アカウント/購読」リンクと黒いピル「サインアップ」があります。</li>
 </ul>
-<p>**`sidebar-nav-item`** + **`sidebar-nav-item-active`** — ドキュメントの左側のレール リンク エントリ。</p>
+<p><strong><code>sidebar-nav-item</code></strong> + <strong><code>sidebar-nav-item-active</code></strong> — ドキュメントの左側のレール リンク エントリ。</p>
 <ul>
-<li>非アクティブ: 背景透明、テキスト__CODEBCK_1156___、タイポグラフィ__CODEBCK_1157___、角丸__CODEBCK_1158___、パディング__CODEBCK_1159___.</li>
-<li>アクティブ: 背景__CODEBCK_1160___、テキスト__CODEBCK_1161___、タイポグラフィ__CODEBCK_1162___.</li>
+<li>非アクティブ: 背景透明、テキスト<code>{colors.charcoal}</code>、タイポグラフィ<code>{typography.body-sm}</code>、角丸<code>{rounded.sm}</code>、パディング<code>{spacing.xs} {spacing.md}</code>.</li>
+<li>アクティブ: 背景<code>{colors.surface}</code>、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>.</li>
 </ul>
-<p>**`doc-toc-item`** — 右レールの目次リンク。</p>
+<p><strong><code>doc-toc-item</code></strong> — 右レールの目次リンク。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1164___、タイポグラフィ__CODEBCK_1165___、パディング__CODEBCK_1166___。 アクティブなアイテムの色は ``.</li> に変化します
-</ul>
+<li>背景透明、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-sm}</code>、パディング<code>{spacing.xs} 0</code>。 アクティブなアイテムの色は <code>{colors.ink}</code>. に変化します
+</li></ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**`hero-band-marketing`** — 巨大な 80 ピクセルのディスプレイ + デュアル CTA ペアを備えた中央のヒーロー。</p>
+<p><strong><code>hero-band-marketing</code></strong> — 巨大な 80 ピクセルのディスプレイ + デュアル CTA ペアを備えた中央のヒーロー。</p>
 <ul>
-<li>レイアウト: 見出しは__CODEBCK_1169___ ({colors.ink})の中央に、サブタイトルは__CODEBCK_1170___ ({colors.steel})、ボタンの行は中央に配置されます(`button-primary` + `button-secondary`)。</li>
+<li>レイアウト: 見出しは<code>{typography.hero-display}</code> ({colors.ink})の中央に、サブタイトルは<code>{typography.subtitle}</code> ({colors.steel})、ボタンの行は中央に配置されます(<code>button-primary</code> + <code>button-secondary</code>)。</li>
 </ul>
-<p>_**`product-matrix-grid`** — 鮮やかなグラデーションの製品カードの 4 列水平スクロール (ホームページ「フルスタック モデル マトリックス」)。</p>
+<p><strong><code>product-matrix-grid</code></strong> — 鮮やかなグラデーションの製品カードの 4 列水平スクロール (ホームページ「フルスタック モデル マトリックス」)。</p>
 <ul>
-<li>各タイルは、__CODEBCK_1174___ バリアント (コーラル、マゼンタ、ブルー、パープル、写真) の 1 つを使用します。</li>
-<li>__CODEBCK_1175___ (M2.7 ワードマーク) または `` (音楽 2.6) のカード タイトル。</li>
-<li>ワードマークの下: `` 80% の白い不透明度の薄いキャッチフレーズ。</li>
-<li>右上のオプションのバッジ: `badge-new`.</li>
+<li>各タイルは、<code>product-card-*</code> バリアント (コーラル、マゼンタ、ブルー、パープル、写真) の 1 つを使用します。</li>
+<li><code>{typography.display-lg}</code> (M2.7 ワードマーク) または <code>{typography.heading-lg}</code> (音楽 2.6) のカード タイトル。</li>
+<li>ワードマークの下: <code>{typography.body-sm}</code> 80% の白い不透明度の薄いキャッチフレーズ。</li>
+<li>右上のオプションのバッジ: <code>badge-new</code>.</li>
 <li>カードの高さは均一です (~360 ～ 400px)。モバイルでは行が水平方向にスクロールします。</li>
 </ul>
-<p>_**`ai-product-matrix`** — 鮮やかなマトリックス (エージェント / Hailuo ビデオ / オーディオ / ビデオ) の下にある白い製品タイルの 4 列グリッド。</p>
+<p><strong><code>ai-product-matrix</code></strong> — 鮮やかなマトリックス (エージェント / Hailuo ビデオ / オーディオ / ビデオ) の下にある白い製品タイルの 4 列グリッド。</p>
 <ul>
-<li>各タイルは__CODEBCK_1180___ クロムです。</li>
+<li>各タイルは<code>ai-product-tile</code> クロムです。</li>
 <li>上部: 高さ 100 ピクセルのイラスト ゾーン (多くの場合、線画アイコンまたは 3D マーク)。</li>
-<li>以下: タイトルは__CODEBCK_1181___、説明は__CODEBCK_1182___ ``.</li>
+<li>以下: タイトルは<code>{typography.card-title}</code>、説明は<code>{typography.body-sm}</code> <code>{colors.steel}</code>.</li>
 </ul>
-<p>**`docs-prose-block`** — ドキュメントのメイン コンテンツ領域。</p>
+<p><strong><code>docs-prose-block</code></strong> — ドキュメントのメイン コンテンツ領域。</p>
 <ul>
-<li>最大幅 ~720 ピクセル、中央揃え。 `` `` 行の高さ 1.6.</li> の本文
-<li>__CODEBCK_1188___ 背景と__CODEBCK_1189___ コーナーを備えた_`` 等幅フォールバックのインライン コード。</li>
+<li>最大幅 ~720 ピクセル、中央揃え。 , <code>{typography.body-md}</code><code>{colors.charcoal}</code> <code>{typography.body-md}</code> 行の高さ 1.6.</li> の本文
+<li><code>{colors.surface}</code> 背景と<code>{rounded.xs}</code> コーナーを備えた_ 等幅フォールバックのインライン コード。</li>
 </ul>
-<p>**`models-comparison-table`** — モデルのサイズと機能を比較したドキュメント表。</p>
+<p><strong><code>models-comparison-table</code></strong> — モデルのサイズと機能を比較したドキュメント表。</p>
 <ul>
-<li>__CODEBCK_1191___ クロムを使用します。各行には、モデル名 (__CODEBCK_1192___ body-sm-medium にリンクされています)、説明列 (``)、および機能の箇条書きリスト列が含まれています。</li>
+<li><code>data-table</code> クロムを使用します。各行には、モデル名 (<code>{colors.ink}</code> body-sm-medium にリンクされています)、説明列 (<code>{colors.charcoal}</code>)、および機能の箇条書きリスト列が含まれています。</li>
 </ul>
-<p>_**`testimonial-stat-row`** — 統計ストリップ (「214,000+ エンタープライズ クライアントと開発者」、「0+ サービス対象国」)。</p>
+<p><strong><code>testimonial-stat-row</code></strong> — 統計ストリップ (「214,000+ エンタープライズ クライアントと開発者」、「0+ サービス対象国」)。</p>
 <ul>
-<li>4 つの統計セルの水平行。各セルには `` `` に大きな数字があり、その下のラベルが `` ``.</li>
+<li>4 つの統計セルの水平行。各セルには <code>{typography.heading-lg}</code> <code>{colors.ink}</code> に大きな数字があり、その下のラベルが <code>{typography.body-sm}</code> <code>{colors.steel}</code>.</li>
 </ul>
-<p>**`footer-region`** — 高密度の黒キャンバスの複数列フッター。</p>
+<p><strong><code>footer-region</code></strong> — 高密度の黒キャンバスの複数列フッター。</p>
 <ul>
-<li>背景__CODEBCK_1200___、パディング__CODEBCK_1201___.</li>
+<li>背景<code>{colors.footer-bg}</code>、パディング<code>{spacing.section} {spacing.xxl}</code>.</li>
 <li>上の行: MiniMax ワードマーク (「インテリジェンスをみんなに」というキャッチフレーズ) とソーシャル アイコン (X、Twitter、GitHub など)。</li>
 <li>本文: 4 列のリンク グリッド (リサーチ / 製品 / API / 会社 / ニュース)。</li>
-<li>__CODEBCK_1202___ のセクション ヘッダー ``.</li>
+<li><code>{typography.body-sm-medium}</code> のセクション ヘッダー <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`footer-link`** — フッター列内の個別のリンク エントリ。</p>
+<p><strong><code>footer-link</code></strong> — フッター列内の個別のリンク エントリ。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1205___、タイポグラフィ__CODEBCK_1206___、パディング__CODEBCK_1207___。 アクティブ/訪問済みの状態は色を変更しません。アクティブ化すると不透明度のみが変化します。</li>
+<li>背景透明、テキスト<code>{colors.muted}</code>、タイポグラフィ<code>{typography.body-sm}</code>、パディング<code>{spacing.xxs} 0</code>。 アクティブ/訪問済みの状態は色を変更しません。アクティブ化すると不透明度のみが変化します。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_1208___ (黒) を主要な CTA として使用します。これは、ブランドで最も認識されやすいインタラクティブな要素です。</li>
-<li>製品のブランド カラー (``、__CODEBCK_1210___、__CODEBCK_1211___、__CODEBCK_1212___) は、製品のアイデンティティを示す瞬間にのみ予約してください。一般的なボタンやテキストには決して使用しないでください。</li>
-<li>同じビューポート内で `` (32 ピクセル) のグラデーション カードと `` (16 ピクセル) の白いカードをペアにします。半径のコントラストが視覚的な特徴です。</li>
-<li>__CODEBCK_1215___ をすべてのボタン、すべての錠剤タブ、すべてのバッジに適用します。</li>
-<li>ヒーロー表示には `` (80px) を -2px の文字間隔で使用します。先頭や文字間隔を決して妥協しないでください。</li>
+<li><code>{colors.primary}</code> (黒) を主要な CTA として使用します。これは、ブランドで最も認識されやすいインタラクティブな要素です。</li>
+<li>製品のブランド カラー (<code>{colors.brand-coral}</code>、<code>{colors.brand-magenta}</code>、<code>{colors.brand-blue}</code>、<code>{colors.brand-purple}</code>) は、製品のアイデンティティを示す瞬間にのみ予約してください。一般的なボタンやテキストには決して使用しないでください。</li>
+<li>同じビューポート内で <code>{rounded.hero}</code> (32 ピクセル) のグラデーション カードと <code>{rounded.xl}</code> (16 ピクセル) の白いカードをペアにします。半径のコントラストが視覚的な特徴です。</li>
+<li><code>{rounded.full}</code> をすべてのボタン、すべての錠剤タブ、すべてのバッジに適用します。</li>
+<li>ヒーロー表示には <code>{typography.hero-display}</code> (80px) を -2px の文字間隔で使用します。先頭や文字間隔を決して妥協しないでください。</li>
 <li>各モデル/製品ラインを個別の色のアイデンティティとして扱います。 M2.7はサンゴ、音楽はマゼンタ、海洛は青です。これらはブランドの割り当てであり、自由な選択ではありません。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
 <li>本文テキストや大きな表面にはブランド コーラルまたはブランド マゼンタを使用しないでください。使いすぎると意味が失われます。</li>
-<li>ボタンの角をソフトにしないでください (_`` 未満のもの)。この錠剤はブランドの特徴です。</li>
+<li>ボタンの角をソフトにしないでください (_<code>{rounded.full}</code> 未満のもの)。この錠剤はブランドの特徴です。</li>
 <li>2 番目の表示書体を導入しないでください。 DM Sans はあらゆる役割を担当します。</li>
 <li>ヒーロー リードを 1.10 未満にしないでください。ブランドには、80 ピクセルのディスプレイに余裕が必要です。</li>
 <li>白いカードには濃い影を適用しないでください。 flat-with-borders はドキュメントのデフォルトです。</li>
@@ -1401,13 +1298,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル（小） | < 480px | Single column. Hero drops to 40px. Pill nav collapses to hamburger. Product matrix horizontal-scroll. Footer 1-column accordion. |</p>
-<p>|モバイル（大） | 480 – 767ピクセル |小さいものと同じですが、AI 製品マトリックスは 2 アップでレンダリングされます。 |</p>
-<p>|タブレット | 768 – 1023ピクセル | 2 列の AI 製品マトリックス。ピルタブナビが戻ります。ドキュメントのサイドバーは引き出しに折りたたまれます。 |</p>
-<p>|デスクトップ | 1024 – 1279ピクセル |完全な 4 列の製品マトリックス。 3 列のドキュメント グリッド (サイドバー / 本文 / 目次)。 |</p>
-<p>|ワイドデスクトップ | ≥ 1280 ピクセル |より広いヒーローガター、より大きな製品写真、220ピクセルの固定サイドバー。 |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル（小）</td><td>&lt; 480px</td><td>Single column. Hero drops to 40px. Pill nav collapses to hamburger. Product matrix horizontal-scroll. Footer 1-column accordion.</td></tr><tr><td>モバイル（大）</td><td>480 – 767ピクセル</td><td>小さいものと同じですが、AI 製品マトリックスは 2 アップでレンダリングされます。</td></tr><tr><td>タブレット</td><td>768 – 1023ピクセル</td><td>2 列の AI 製品マトリックス。ピルタブナビが戻ります。ドキュメントのサイドバーは引き出しに折りたたまれます。</td></tr><tr><td>デスクトップ</td><td>1024 – 1279ピクセル</td><td>完全な 4 列の製品マトリックス。 3 列のドキュメント グリッド (サイドバー / 本文 / 目次)。</td></tr><tr><td>ワイドデスクトップ</td><td>≥ 1280 ピクセル</td><td>より広いヒーローガター、より大きな製品写真、220ピクセルの固定サイドバー。</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>ピル ボタンは 38 ～ 40 ピクセルの有効高さでレンダリングされます。モバイルではパディング オーバーライドにより 44 ピクセルに増加します。</li>
@@ -1417,28 +1308,28 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**プロモーション バナー** は全幅のままです。 < 480px with truncation.</li> で単一行に折りたたまれます
-<li>**1024 ピクセル未満のトップ ナビゲーション** はハンバーガーに折りたたまれます。水平リンクがドロワーに移動します。</li>
-<li>**ドキュメント グリッド**: 3 列デスクトップ → < 1024px → single-column with collapsible sidebar at < 768px.</li> のサイドバードロワー
-<li>**製品マトリックス**: 4 列デスクトップ → < 1024px (carousel-style with snap points).</li> で水平スクロール
-<li>**AI 製品マトリックス**: 4 列 → タブレットで 2 列 → モバイルで 1 列。</li>
-<li>**ヒーロー タイポグラフィ**: `` (80 ピクセル) → < 1024px → 40px at < 768px → 32px at < 480px.</li> で 56 ピクセル
-<li>**統計ストリップ**: 4 列 → < 768px → 1-column at < 480px.</li> で 2×2
+<li><strong>プロモーション バナー</strong> は全幅のままです。 &lt; 480px with truncation.</li> で単一行に折りたたまれます
+<li><strong>1024 ピクセル未満のトップ ナビゲーション</strong> はハンバーガーに折りたたまれます。水平リンクがドロワーに移動します。</li>
+<li><strong>ドキュメント グリッド</strong>: 3 列デスクトップ → &lt; 1024px → single-column with collapsible sidebar at &lt; 768px.</li> のサイドバードロワー
+<li><strong>製品マトリックス</strong>: 4 列デスクトップ → &lt; 1024px (carousel-style with snap points).</li> で水平スクロール
+<li><strong>AI 製品マトリックス</strong>: 4 列 → タブレットで 2 列 → モバイルで 1 列。</li>
+<li><strong>ヒーロー タイポグラフィ</strong>: <code>{typography.hero-display}</code> (80 ピクセル) → &lt; 1024px → 40px at &lt; 768px → 32px at &lt; 480px.</li> で 56 ピクセル
+<li><strong>統計ストリップ</strong>: 4 列 → &lt; 768px → 1-column at &lt; 480px.</li> で 2×2
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
 <li>_商品カードの画像では、内部グラデーション オーバーレイを備えた写真コンテンツが使用されています。 </li> スクロールしないと見えない部分の下に遅延読み込みされます。
 <li>AI 製品タイルのイラストは SVG ベースです。すべてのブレークポイントで鮮明なままになります。</li>
-<li>お客様の声のアバター画像は、__CODEBCK_1219___ マスキングを使用して 1:1 のアスペクト比を使用しています。</li>
+<li>お客様の声のアバター画像は、<code>{rounded.full}</code> マスキングを使用して 1:1 のアスペクト比を使用しています。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに焦点を当てます。システムには高い内部一貫性があります。</p>
-<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_1221___、__CODEBCK_1222___) - 言い換えはしないでください。</p>
-<p>3.編集後に__CODEBCK_1223___を実行して、破損した参照とコントラストの問題を検出します。</p>
-<p>4.新しいバリアントを個別の `components:` エントリ (`-pressed`、__CODEBCK_1226___、__CODEBCK_1227___) として追加します。</p>
-<p>5.デフォルトは本文の場合は__CODEBCK_1228___、強調の場合は__CODEBCK_1229___です。見出しが下がります `hero-display → display-lg → heading-lg → heading-md → heading-sm`.</p>
+<p>2.コンポーネント名とトークンを直接参照します (<code>{colors.primary}</code>、<code>{component-name}-pressed</code>、<code>{rounded.full}</code>) - 言い換えはしないでください。</p>
+<p>3.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行して、破損した参照とコントラストの問題を検出します。</p>
+<p>4.新しいバリアントを個別の <code>components:</code> エントリ (<code>-pressed</code>、<code>-disabled</code>、<code>-active</code>) として追加します。</p>
+<p>5.デフォルトは本文の場合は<code>{typography.body-md}</code>、強調の場合は<code>{typography.subtitle}</code>です。見出しが下がります <code>hero-display → display-lg → heading-lg → heading-md → heading-sm</code>.</p>
 <p>6.ブランドカラー (コーラル、マゼンタ、ブルー、パープル) を製品カードのアイデンティティに限定してください。ブランドカラーが標準ボタンまたは一般的な表面に表示されている場合は、その表面を獲得したかどうかを尋ねてください。</p>
-<p>7。錠剤型ボタン (``) は常に;四角いボタンは、この言語では「サードパーティ ウィジェット」であることを示します。</p>
+<p>7。錠剤型ボタン (<code>{rounded.full}</code>) は常に;四角いボタンは、この言語では「サードパーティ ウィジェット」であることを示します。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
 <li>特定のダークモード トークン値 (キャンバス、サーフェス、インク、ヘアライン) は、これらのページには表示されません。このブランドはまだ公開されたダークモード パレットを出荷していません。</li>
@@ -1454,10 +1345,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Visual Identity & Brand Recognition</h3>
     <p>What makes Minimax's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
-    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
-    <p>What makes Minimax's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
-    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
-    <p>What makes Minimax's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="lovable">Lovable Design System</a></li>
@@ -1465,7 +1354,7 @@ footer a:hover{color:var(--text)}
     <li><a href="elevenlabs">Elevenlabs Design System</a></li>
     <li><a href="voltagent">Voltagent Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -1488,8 +1377,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Minimax", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Minimax에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Minimaxへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -1518,8 +1407,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

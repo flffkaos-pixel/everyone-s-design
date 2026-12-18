@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/shopify" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/shopify" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/shopify" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/shopify" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/shopify" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Shopify デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Shopifi&#x27;s design language — a cinematic commerce platform that runs two parallel design tracks. The marketing-hero and product-narrative pages live on near-black canvases with full-bleed photography of merchants, giant Neue Haas Grotesk display type at thin weights, and a single black-pill CTA stroked in white. The transactional pages (pricing, signup, dashboards) fli" data-ko="두 개의 병렬 디자인 트랙을 실행하는 영화 상거래 플랫폼인 Shopifi의 디자인 언어에 대한 영감을 받은 해석입니다. 마케팅 영웅과 제품 설명 페이지는 판매자의 전체 사진, 얇은 무게의 거대한 Neue Haas Grotesk 디스플레이 유형, 흰색으로 스트로크된 단일 검은색 알약 CTA가 포함된 거의 검은색 캔버스에 표시됩니다. 거래 페이지(가격, 가입, 대시보드)는 파스텔 알로에와 피스타치오 그린, 동일한 알약 버튼 어휘 및 UI 본문용 Inter가 포함된 크림 민트 캔버스로 전환됩니다. 두 트랙은 타이포그래피 DNA를 공유하지만 캔버스 극성이 급격히 다르며 그 선택은 브랜드입니다." data-ja="Shopifi のデザイン言語をインスピレーションを得て解釈したもので、2 つの並行したデザイン トラックを実行する映画のようなコマース プラットフォームです。マーケティングのヒーローと製品のナラティブなページは、ほぼ黒のキャンバス上にあり、販売者のフルブリード写真、薄いウェイトの巨大な Neue Haas Grotesk ディスプレイ タイプ、および白でストロークされた単一の黒い錠剤 CTA が表示されます。トランザクション ページ (価格設定、サインアップ、ダッシュボード) は、パステル アロエとピスタチオ グリーン、同じピル ボタンの語彙、および UI ボディの Inter を含むクリーム ミント キャンバスに切り替わります。 2 つのトラックはタイポグラフィーの DNA を共有していますが、キャンバスの極性においては大きく異なります。そして、その選択がブランドです。">Shopifi のデザイン言語をインスピレーションを得て解釈したもので、2 つの並行したデザイン トラックを実行する映画のようなコマース プラットフォームです。マーケティングのヒーローと製品のナラティブなページは、ほぼ黒のキャンバス上にあり、販売者のフルブリード写真、薄いウェイトの巨大な Neue Haas Grotesk ディスプレイ タイプ、および白でストロークされた単一の黒い錠剤 CTA が表示されます。トランザクション ページ (価格設定、サインアップ、ダッシュボード) は、パステル アロエとピスタチオ グリーン、同じピル ボタンの語彙、および UI ボディの Inter を含むクリーム ミント キャンバスに切り替わります。 2 つのトラックはタイポグラフィーの DNA を共有していますが、キャンバスの極性においては大きく異なります。そして、その選択がブランドです。</p>
+    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Shopifi&#x27;s design language — a cinematic commerce platform that runs two parallel design tracks. The marketing-hero and product-narrative pages live on near-black canvases with full-bleed photography of merchants, giant Neue Haas Grotesk display type at thin weights, and a single black-pill CTA stroked in white." data-ko="두 개의 병렬 디자인 트랙을 실행하는 영화 상거래 플랫폼인 Shopifi의 디자인 언어에 대한 영감을 받은 해석입니다. 마케팅 영웅과 제품 설명 페이지는 판매자의 전체 사진, 얇은 무게의 거대한 Neue Haas Grotesk 디스플레이 유형, 흰색으로 스트로크된 단일 검은색 알약 CTA가 포함된 거의 검은색 캔버스에 표시됩니다. 거래 페이지(가격, 가입, 대시보드)는 파스텔 알로에와 피스타치오 그린, 동일한 알약 버튼 어휘 및 UI 본문용 Inter가 포함된 크림 민트 캔버스로 전환됩니다. 두 트랙은 타이포그래피 DNA를 공유하지만 캔버스 극성이 급격히 다르며 그 선택은 브랜드입니다." data-ja="Shopifi のデザイン言語をインスピレーションを得て解釈したもので、2 つの並行したデザイン トラックを実行する映画のようなコマース プラットフォームです。マーケティングのヒーローと製品のナラティブなページは、ほぼ黒のキャンバス上にあり、販売者のフルブリード写真、薄いウェイトの巨大な Neue Haas Grotesk ディスプレイ タイプ、および白でストロークされた単一の黒い錠剤 CTA が表示されます。トランザクション ページ (価格設定、サインアップ、ダッシュボード) は、パステル アロエとピスタチオ グリーン、同じピル ボタンの語彙、および UI ボディの Inter を含むクリーム ミント キャンバスに切り替わります。 2 つのトラックはタイポグラフィーの DNA を共有していますが、キャンバスの極性においては大きく異なります。そして、その選択がブランドです。">Shopifi のデザイン言語をインスピレーションを得て解釈したもので、2 つの並行したデザイン トラックを実行する映画のようなコマース プラットフォームです。マーケティングのヒーローと製品のナラティブなページは、ほぼ黒のキャンバス上にあり、販売者のフルブリード写真、薄いウェイトの巨大な Neue Haas Grotesk ディスプレイ タイプ、および白でストロークされた単一の黒い錠剤 CTA が表示されます。トランザクション ページ (価格設定、サインアップ、ダッシュボード) は、パステル アロエとピスタチオ グリーン、同じピル ボタンの語彙、および UI ボディの Inter を含むクリーム ミント キャンバスに切り替わります。 2 つのトラックはタイポグラフィーの DNA を共有していますが、キャンバスの極性においては大きく異なります。そして、その選択がブランドです。</p>
   </div>
 </header>
 
@@ -283,89 +288,73 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>Shopifi は、タイポグラフィック DNA と 1 つのボタン語彙を共有する 2 つの並行したデザイン トラックを実行しますが、キャンバスの極性は異なります。マーケティング トラックは、__CODEBCK_587___ (``) にあります。商人のフルブリードの映画のような写真、ウェイト 330 に設定された Neue Haas Grotesk Display の巨大な `` 見出し (薄い、ほぼ編集用のカット)、および単一の CTA (__CODEBCK_590___ の形式の白いストロークの黒い錠剤) です。ページは高級印刷雑誌の見開きのように読めます。黒が多く、ネガティブスペースが多く、テキストと競合しない写真が使用され、バンドごとにアクションが 1 つだけあります。</p>
-<p>トランザクション トラックは `` および `` (純白よりかろうじて暖かいオフホワイト) に切り替わります。価格階層、比較表、およびサインアップ フローは、同じピル ボタン システムを使用して、この明るいキャンバス上に配置されますが、極性が逆になっています (白地に黒の錠剤、または注目/「無料トライアルを開始」階層の `` ミント錠剤)。アクセント — `` ミントと `` ピスタチオ — はライト トラックにのみ表示され、映画のダーク ヒーロー ページには決して表示されません。</p>
-<p>タイポグラフィは 3 つのファミリーに分かれています。 **Neue Haas Grotesk Display** は薄型 (330 ～ 500) で、あらゆるディスプレイ、見出し、編集の瞬間に対応します。ブランドのアイデンティティはその薄型ディスプレイ カットです。重み 420 ～ 550 の **Inter Variable** は、すべての UI 本体、ボタン ラベル、キャプション、フォーム フィールド (表示と競合しないユーティリティ テキスト) を処理します。 **ui-monospace** は、コード ブロックとまれな技術的な眉毛にのみ表示されます。 3 つのファミリーすべてで、OpenType `ss03` スタイル セットが有効になっています。これは、ブランドのキャラクター レベルの署名であり、普遍的に適用されます。</p>
-<p>**主な特徴:**</p>
+<p>Shopifi は、タイポグラフィック DNA と 1 つのボタン語彙を共有する 2 つの並行したデザイン トラックを実行しますが、キャンバスの極性は異なります。マーケティング トラックは、<code>{colors.canvas-night}</code> (<code>#000000</code>) にあります。商人のフルブリードの映画のような写真、ウェイト 330 に設定された Neue Haas Grotesk Display の巨大な <code>{typography.display-xxl}</code> 見出し (薄い、ほぼ編集用のカット)、および単一の CTA (<code>button-outline-on-dark</code> の形式の白いストロークの黒い錠剤) です。ページは高級印刷雑誌の見開きのように読めます。黒が多く、ネガティブスペースが多く、テキストと競合しない写真が使用され、バンドごとにアクションが 1 つだけあります。</p>
+<p>トランザクション トラックは <code>{colors.canvas-light}</code> および <code>{colors.canvas-cream}</code> (純白よりかろうじて暖かいオフホワイト) に切り替わります。価格階層、比較表、およびサインアップ フローは、同じピル ボタン システムを使用して、この明るいキャンバス上に配置されますが、極性が逆になっています (白地に黒の錠剤、または注目/「無料トライアルを開始」階層の <code>{colors.aloe-10}</code> ミント錠剤)。アクセント — <code>{colors.aloe-10}</code> ミントと <code>{colors.pistachio-10}</code> ピスタチオ — はライト トラックにのみ表示され、映画のダーク ヒーロー ページには決して表示されません。</p>
+<p>タイポグラフィは 3 つのファミリーに分かれています。 <strong>Neue Haas Grotesk Display</strong> は薄型 (330 ～ 500) で、あらゆるディスプレイ、見出し、編集の瞬間に対応します。ブランドのアイデンティティはその薄型ディスプレイ カットです。重み 420 ～ 550 の <strong>Inter Variable</strong> は、すべての UI 本体、ボタン ラベル、キャプション、フォーム フィールド (表示と競合しないユーティリティ テキスト) を処理します。 <strong>ui-monospace</strong> は、コード ブロックとまれな技術的な眉毛にのみ表示されます。 3 つのファミリーすべてで、OpenType <code>ss03</code> スタイル セットが有効になっています。これは、ブランドのキャラクター レベルの署名であり、普遍的に適用されます。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>2 キャンバス システム: 映画のようなマーケティング用 ``、トランザクション サーフェス用 `` / `` — 決してブレンドされません。</li>
-<li>ピル型 (``) は、両方のトラックにわたる唯一のボタン形状です。ボタンには角丸長方形は存在しません。</li>
-<li>_薄型 (330) のディスプレイ タイポグラフィーが特徴です。 `` (96 ピクセル / ウェイト 330) は、ブランドの最も派手なビジュアルです。</li>
-<li>アロエとピスタチオのグリーン (``、__CODEBCK_603___) はライトトラック用に予約されています。これらは商業、成長、取引の成功を示します。</li>
+<li>2 キャンバス システム: 映画のようなマーケティング用 <code>{colors.canvas-night}</code>、トランザクション サーフェス用 <code>{colors.canvas-light}</code> / <code>{colors.canvas-cream}</code> — 決してブレンドされません。</li>
+<li>ピル型 (<code>{rounded.pill}</code>) は、両方のトラックにわたる唯一のボタン形状です。ボタンには角丸長方形は存在しません。</li>
+<li>_薄型 (330) のディスプレイ タイポグラフィーが特徴です。 <code>{typography.display-xxl}</code> (96 ピクセル / ウェイト 330) は、ブランドの最も派手なビジュアルです。</li>
+<li>アロエとピスタチオのグリーン (<code>{colors.aloe-10}</code>、<code>{colors.pistachio-10}</code>) はライトトラック用に予約されています。これらは商業、成長、取引の成功を示します。</li>
 <li>写真はフルブリードで端から端まで使用され、映画のトラック上のカードにはめ込まれることはありません。販売者や店頭の画像は、グラデーションやイラストが他の場所で行うような視覚的な重要な作業を行います。</li>
-<li>OpenType `ss03` スタイル セットは、すべてのテキスト ロールにわたって有効です。これは、両方のトラックにわたって追跡する文字レベルの統合です。</li>
+<li>OpenType <code>ss03</code> スタイル セットは、すべてのテキスト ロールにわたって有効です。これは、両方のトラックにわたって追跡する文字レベルの統合です。</li>
 <li>ディスプレイ サイズ上の狭い文字間隔 (96 ピクセルのディスプレイで 2.4 ピクセルのポジティブ トラッキング) により、薄い重量にさらなる光学的雰囲気が与えられます。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> **ソース ページ:** ホーム (`/`)、__CODEBCK_606___、__CODEBCK_607___、__CODEBCK_608___.</p>
+<p>> <strong>ソース ページ:</strong> ホーム (<code>/</code>)、<code>/start</code>、<code>/website/builder</code>、<code>/pricing</code>.</p>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>**アロエ** (`` — ``): 注目の層と「成長」のアクセント。 明るい表面上のピル ボタンの背景として、また価格比較バンド内のフィーチャー カードの塗りつぶしとして使用されます。</li>
-<li>_**ピスタチオ** (`` — ``): アロエより柔らかい。緑のファミリから離れることなく、別のカテゴリのフィーチャを通知するために、ライト トラック上のワイド セクション バンド フィルとして使用されます。</li>
-<li>**クールなリンク トーン** (`` ``、__CODEBCK_615___ ``、__CODEBCK_617___ ``、__CODEBCK_619___ ``): ミュートされたフッター/ プライマリの白タイプの下に静かな階層を作成するために暗い表面で使用される 3 番目のリンク カラー。</li>
+<li><strong>アロエ</strong> (<code>{colors.aloe-10}</code> — <code>#c1fbd4</code>): 注目の層と「成長」のアクセント。 明るい表面上のピル ボタンの背景として、また価格比較バンド内のフィーチャー カードの塗りつぶしとして使用されます。</li>
+<li><strong>ピスタチオ</strong> (<code>{colors.pistachio-10}</code> — <code>#d4f9e0</code>): アロエより柔らかい。緑のファミリから離れることなく、別のカテゴリのフィーチャを通知するために、ライト トラック上のワイド セクション バンド フィルとして使用されます。</li>
+<li><strong>クールなリンク トーン</strong> (<code>{colors.link-cool-1}</code> <code>#9dabad</code>、<code>{colors.link-cool-2}</code> <code>#9797a2</code>、<code>{colors.link-cool-3}</code> <code>#bdbdca</code>、<code>{colors.link-mint}</code> <code>#99b3ad</code>): ミュートされたフッター/ プライマリの白タイプの下に静かな階層を作成するために暗い表面で使用される 3 番目のリンク カラー。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス ナイト** (`` — ``): 純粋な黒人のヒーロー、映画のような特集ページ、フッター。</li>
-<li>**キャンバス ナイト エレベーテッド** (`` — ``): 映画のような表面、ビデオ フレーム上のカード。</li>
-<li>**サーフェス エレベーテッド ダーク** (`` — ``): 黒を壊さずに微妙な深さを導入するために、ダーク カードの小さなサブセットで使用されるダーク ティールシフトのサーフェス。</li>
-<li>**キャンバス ライト** (`` — ``): 価格、サインアップ、比較表。</li>
-<li>_**キャンバス クリーム** (`` — ``): 価格設定ページの背景キャンバスで使用されるわずかに温かみのあるオフホワイト — `` とは目に見えて異なりますが、編集上の温かみが加わります。</li>
-<li>**ヘアライン ライト** (`` — ``): ライト カードの 1 ピクセルの境界線、テーブルの仕切り。</li>
-<li>**ヘアライン ダーク** (`` — ``): クロムが表示されるレアなダーク カードの境界線が 1 ピクセルです。</li>
+<li><strong>キャンバス ナイト</strong> (<code>{colors.canvas-night}</code> — <code>#000000</code>): 純粋な黒人のヒーロー、映画のような特集ページ、フッター。</li>
+<li><strong>キャンバス ナイト エレベーテッド</strong> (<code>{colors.canvas-night-elevated}</code> — <code>#0a0a0a</code>): 映画のような表面、ビデオ フレーム上のカード。</li>
+<li><strong>サーフェス エレベーテッド ダーク</strong> (<code>{colors.surface-elevated-dark}</code> — <code>#1e2c31</code>): 黒を壊さずに微妙な深さを導入するために、ダーク カードの小さなサブセットで使用されるダーク ティールシフトのサーフェス。</li>
+<li><strong>キャンバス ライト</strong> (<code>{colors.canvas-light}</code> — <code>#ffffff</code>): 価格、サインアップ、比較表。</li>
+<li><strong>キャンバス クリーム</strong> (<code>{colors.canvas-cream}</code> — <code>#fbfbf5</code>): 価格設定ページの背景キャンバスで使用されるわずかに温かみのあるオフホワイト — <code>#ffffff</code> とは目に見えて異なりますが、編集上の温かみが加わります。</li>
+<li><strong>ヘアライン ライト</strong> (<code>{colors.hairline-light}</code> — <code>#e4e4e7</code>): ライト カードの 1 ピクセルの境界線、テーブルの仕切り。</li>
+<li><strong>ヘアライン ダーク</strong> (<code>{colors.hairline-dark}</code> — <code>#1e2c31</code>): クロムが表示されるレアなダーク カードの境界線が 1 ピクセルです。</li>
 </ul>
 <h4 class="md-h4">シェードラダー</h4>
 <ul>
-<li>**Shade-30** (`` — ``): タグ/チップの背景が明るい、フッターのヘアラインが暗い。</li>
-<li>**Shade-40** (`` — ``): 明るい部分に 3 番目のテキスト、暗い部分に 2 番目のテキスト。</li>
-<li>**Shade-50** (`` — ``): ライト上の二次テキスト。</li>
-<li>**Shade-60** (`` — ``): 明るい部分には三次テキスト、暗い部分には深いテキスト。</li>
-<li>**Shade-70** (`` — ``): プライマリ ピル ボタンが押された状態。深く暗い表面のアクセント。</li>
+<li><strong>Shade-30</strong> (<code>{colors.shade-30}</code> — <code>#d4d4d8</code>): タグ/チップの背景が明るい、フッターのヘアラインが暗い。</li>
+<li><strong>Shade-40</strong> (<code>{colors.shade-40}</code> — <code>#a1a1aa</code>): 明るい部分に 3 番目のテキスト、暗い部分に 2 番目のテキスト。</li>
+<li><strong>Shade-50</strong> (<code>{colors.shade-50}</code> — <code>#71717a</code>): ライト上の二次テキスト。</li>
+<li><strong>Shade-60</strong> (<code>{colors.shade-60}</code> — <code>#52525b</code>): 明るい部分には三次テキスト、暗い部分には深いテキスト。</li>
+<li><strong>Shade-70</strong> (<code>{colors.shade-70}</code> — <code>#3f3f46</code>): プライマリ ピル ボタンが押された状態。深く暗い表面のアクセント。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — ``): ライト キャンバス上のすべてのテキスト。</li>
-<li>**プライマリ** (`` — ``): 暗いキャンバス上のすべてのテキスト + 塗りつぶされた丸薬のラベル。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#000000</code>): ライト キャンバス上のすべてのテキスト。</li>
+<li><strong>プライマリ</strong> (<code>{colors.on-primary}</code> — <code>#ffffff</code>): 暗いキャンバス上のすべてのテキスト + 塗りつぶされた丸薬のラベル。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>_ディスプレイ階層は、薄いウェイト (330 ～ 500) の **Neue Haas Grotesk Display** です。使用できない場合は、軽量の **Helvetica** に戻り、次に Arial に戻ります。薄い重量のカットがブランドです。代替品のデフォルトの重量が 400 以上であるべきではありません。</p>
-<p>_UI 層は 420 ～ 550 の **Inter Variable** です。これは、より重い層にジャンプすることなく、システムが本文 (420)、強力 (550)、およびキャプション (500) にまたがることを可能にするサブウェイト精度の可変フォントです。 Inter は、Google Fonts を介したオープンソースです。</p>
-<p>コード層は **ui-monospace**、システム モノラルです。不必要なダウンロードを避けるため、Web フォント モノラルよりも優先されます。</p>
-<p>OpenType `ss03` スタイル セットは、すべての役割にわたって有効です。 特定のグリフ形式 (小文字の `a`、__CODEBCK_652___、単層数字) を、もう少し幾何学的な文字に変更します。 body 要素またはルートの `font-feature-settings: "ss03"` 経由で適用します。</p>
+<p>_ディスプレイ階層は、薄いウェイト (330 ～ 500) の <strong>Neue Haas Grotesk Display</strong> です。使用できない場合は、軽量の <strong>Helvetica</strong> に戻り、次に Arial に戻ります。薄い重量のカットがブランドです。代替品のデフォルトの重量が 400 以上であるべきではありません。</p>
+<p>UI 層は 420 ～ 550 の <strong>Inter Variable</strong> です。これは、より重い層にジャンプすることなく、システムが本文 (420)、強力 (550)、およびキャプション (500) にまたがることを可能にするサブウェイト精度の可変フォントです。 Inter は、Google Fonts を介したオープンソースです。</p>
+<p>コード層は <strong>ui-monospace</strong>、システム モノラルです。不必要なダウンロードを避けるため、Web フォント モノラルよりも優先されます。</p>
+<p>OpenType <code>ss03</code> スタイル セットは、すべての役割にわたって有効です。 特定のグリフ形式 (小文字の <code>a</code>、<code>g</code>、単層数字) を、もう少し幾何学的な文字に変更します。 body 要素またはルートの <code>font-feature-settings: &quot;ss03&quot;</code> 経由で適用します。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 96ピクセル | 330 | 1.0 | 2.4ピクセル |映画のヒーローの見出し |</p>
-<p>| `` | 70ピクセル | 330 | 1.0 | 0 |映画ページのセクション オープナー |</p>
-<p>| `` | 55ピクセル | 330 | 1.16 | 0 |価格設定ページのページ タイトル |</p>
-<p>| `` | 48ピクセル | 330 | 1.14 | 0 |ライトトラックのサブセクションの見出し |</p>
-<p>| `` | 28ピクセル | 500 | 1.28 | 0.42ピクセル |カード タイトル / 価格帯名 |</p>
-<p>| `` | 24ピクセル | 400 | 1.14 | 0.36ピクセル |コンパクトなカードのタイトル |</p>
-<p>| `` | 20ピクセル | 500 | 1.4 | 0.3ピクセル |セクションの小見出し |</p>
-<p>| `` | 18ピクセル | 500 | 1.25 | 0.72ピクセル |アイブロウ / ミニセクション ラベル |</p>
-<p>| `` | 18ピクセル | 550 | 1.56 | 0 |マーケティング団体のリーダー、大規模団体 |</p>
-<p>| `` | 16ピクセル | 420 | 1.5 | 0 |デフォルトの UI 本体、ピルボタンのラベル |</p>
-<p>| `` | 16ピクセル | 550 | 1.5 | 0 |強調されたボディラン |</p>
-<p>| `` | 14ピクセル | 500 | 1.49 | 0.28ピクセル |ヘルパー コピー、脚注 |</p>
-<p>| `` | 13ピクセル | 500 | 1.5 | -0.13ピクセル |価格の詳細 |</p>
-<p>| `` | 12ピクセル | 400 | 1.2 | 0.72ピクセル |大きな見出しの上にすべて大文字の眉 |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0 |コード ブロック |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>96ピクセル</td><td>330</td><td>1.0</td><td>2.4ピクセル</td><td>映画のヒーローの見出し</td></tr><tr><td><code>{typography.display-xl}</code></td><td>70ピクセル</td><td>330</td><td>1.0</td><td>0</td><td>映画ページのセクション オープナー</td></tr><tr><td><code>{typography.display-lg}</code></td><td>55ピクセル</td><td>330</td><td>1.16</td><td>0</td><td>価格設定ページのページ タイトル</td></tr><tr><td><code>{typography.display-md}</code></td><td>48ピクセル</td><td>330</td><td>1.14</td><td>0</td><td>ライトトラックのサブセクションの見出し</td></tr><tr><td><code>{typography.heading-xl}</code></td><td>28ピクセル</td><td>500</td><td>1.28</td><td>0.42ピクセル</td><td>カード タイトル / 価格帯名</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>24ピクセル</td><td>400</td><td>1.14</td><td>0.36ピクセル</td><td>コンパクトなカードのタイトル</td></tr><tr><td><code>{typography.heading-md}</code></td><td>20ピクセル</td><td>500</td><td>1.4</td><td>0.3ピクセル</td><td>セクションの小見出し</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>18ピクセル</td><td>500</td><td>1.25</td><td>0.72ピクセル</td><td>アイブロウ / ミニセクション ラベル</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>550</td><td>1.56</td><td>0</td><td>マーケティング団体のリーダー、大規模団体</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>420</td><td>1.5</td><td>0</td><td>デフォルトの UI 本体、ピルボタンのラベル</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16ピクセル</td><td>550</td><td>1.5</td><td>0</td><td>強調されたボディラン</td></tr><tr><td><code>{typography.caption}</code></td><td>14ピクセル</td><td>500</td><td>1.49</td><td>0.28ピクセル</td><td>ヘルパー コピー、脚注</td></tr><tr><td><code>{typography.micro}</code></td><td>13ピクセル</td><td>500</td><td>1.5</td><td>-0.13ピクセル</td><td>価格の詳細</td></tr><tr><td><code>{typography.eyebrow-cap}</code></td><td>12ピクセル</td><td>400</td><td>1.2</td><td>0.72ピクセル</td><td>大きな見出しの上にすべて大文字の眉</td></tr><tr><td><code>{typography.code}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>コード ブロック</td></tr></tbody></table>
 <h4 class="md-h4">原則_</h4>
 <ul>
-<li>_**ディスプレイの薄さがブランドです。** ディスプレイ サイズは常にウェイト 330 でレンダリングされます。決して 400 以上にしないでください。この薄さは、巨大なサイズを静かに感じさせる、編集上の意図的な選択です。</li>
-<li>**NHGD で表示、Inter で本文。** 本文の役割を NHGD まで押し上げないでください。表示ロールを Inter にプッシュしないでください。</li>
-<li>**表示上のトラッキング リフト。** 96 ピクセルのヒーローは +2.4 ピクセルのポジティブ トラッキングを取得します。細いグリフには空気が必要です。 70 ピクセル以下では、トラッキングは 0.</li> に戻ります。
-</ul>
+<li><strong>ディスプレイの薄さがブランドです。</strong> ディスプレイ サイズは常にウェイト 330 でレンダリングされます。決して 400 以上にしないでください。この薄さは、巨大なサイズを静かに感じさせる、編集上の意図的な選択です。</li>
+<li><strong>NHGD で表示、Inter で本文。</strong> 本文の役割を NHGD まで押し上げないでください。表示ロールを Inter にプッシュしないでください。</li>
+<li><strong>表示上のトラッキング リフト。</strong> 96 ピクセルのヒーローは +2.4 ピクセルのポジティブ トラッキングを取得します。細いグリフには空気が必要です。 70 ピクセル以下では、トラッキングは 0. に戻ります。
+</li></ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>_Neue Haas Grotesk Display のオープンな代替品: **Helvetica Now Display** (独自仕様) または軽量の **Inter Display** (オープンソース) が最も近いものです。 Helvetica Neue のデフォルトの重量は避けてください。このブランドの薄い層には重すぎます。 **Inter Variable** は Google Fonts 経由でオープンソースであり、正規のボディフェイスです。代替品は必要ありません。</p>
+<p>Neue Haas Grotesk Display のオープンな代替品: <strong>Helvetica Now Display</strong> (独自仕様) または軽量の <strong>Inter Display</strong> (オープンソース) が最も近いものです。 Helvetica Neue のデフォルトの重量は避けてください。このブランドの薄い層には重すぎます。 <strong>Inter Variable</strong> は Google Fonts 経由でオープンソースであり、正規のボディフェイスです。代替品は必要ありません。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位**: 8 ピクセル (細かい作業用に、より密なサブ単位 1、2、3、4 を使用)。</li>
-<li>**トークン**: `` 2px · `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 64px.</li>
-<li>**セクション パディング**: `` 映画のようなマーケティング ページでは 64 ～ 128 ピクセル (極端なネガティブ スペースがポイントです)。密度が優先されるトランザクション ページでは、最大 48 ピクセルに折りたたまれます。</li>
-<li>**カード内部パディング**: 価格カードでは `` 32 ピクセル。 `` コンパクト タグ行では 24 ピクセル。</li>
+<li><strong>基本単位</strong>: 8 ピクセル (細かい作業用に、より密なサブ単位 1、2、3、4 を使用)。</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 64px.</li>
+<li><strong>セクション パディング</strong>: <code>{spacing.huge}</code> 映画のようなマーケティング ページでは 64 ～ 128 ピクセル (極端なネガティブ スペースがポイントです)。密度が優先されるトランザクション ページでは、最大 48 ピクセルに折りたたまれます。</li>
+<li><strong>カード内部パディング</strong>: 価格カードでは <code>{spacing.xxl}</code> 32 ピクセル。 <code>{spacing.xl}</code> コンパクト タグ行では 24 ピクセル。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
@@ -376,131 +365,113 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>映画のようなトラックでは、空白をブランドの最も貴重な資産として扱います。セクションにはコンテンツ ブロック間に 128 ～ 192 ピクセルの垂直方向の空間があり、残りは写真で埋められていることがよくあります。ユーザーがスキャン、比較、および行動するため、トランザクション トラックはバンド間で最大 48 ～ 64 ピクセルに狭まります。 2 つのホワイトスペースの哲学の対比は、ブランド ボイスの一部です。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 |フラット、影なし |デフォルトのサーフェス |</p>
-<p>| 1 | `0 1px 2px rgba(255,255,255,0.05), inset 0 1px 0 rgba(255,255,255,0.04)` |ダークカードの微妙な差し込みハイライト (上端の光沢) |</p>
-<p>| 2 | `0 0 0 1px rgba(255,255,255,0.08), 0 1px 3px rgba(0,0,0,0.3), 0 5px 10px rgba(0,0,0,0.2)` |ヘアライン + ドロップ シャドウ スタックを備えたダーク エレベート カード |</p>
-<p>| 3 | `0 8px 8px rgba(0,0,0,0.1), 0 4px 4px rgba(0,0,0,0.1), 0 2px 2px rgba(0,0,0,0.1), 0 0 0 1px rgba(0,0,0,0.1)` |明るい表面に重ねられたシャドウ カード。小さな影を重ねると柔らかい後光が生まれます |</p>
-<p>| 4 | `0 25px 50px -12px rgba(0,0,0,0.25)` |ライト上のモーダル/フローティング パネル |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0</td><td>フラット、影なし</td><td>デフォルトのサーフェス</td></tr><tr><td>1</td><td><code>0 1px 2px rgba(255,255,255,0.05), inset 0 1px 0 rgba(255,255,255,0.04)</code></td><td>ダークカードの微妙な差し込みハイライト (上端の光沢)</td></tr><tr><td>2</td><td><code>0 0 0 1px rgba(255,255,255,0.08), 0 1px 3px rgba(0,0,0,0.3), 0 5px 10px rgba(0,0,0,0.2)</code></td><td>ヘアライン + ドロップ シャドウ スタックを備えたダーク エレベート カード</td></tr><tr><td>3</td><td><code>0 8px 8px rgba(0,0,0,0.1), 0 4px 4px rgba(0,0,0,0.1), 0 2px 2px rgba(0,0,0,0.1), 0 0 0 1px rgba(0,0,0,0.1)</code></td><td>明るい表面に重ねられたシャドウ カード。小さな影を重ねると柔らかい後光が生まれます</td></tr><tr><td>4</td><td><code>0 25px 50px -12px rgba(0,0,0,0.25)</code></td><td>ライト上のモーダル/フローティング パネル</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ_</h4>
 <p>映画のようなトラックでは、写真から深みが生まれます。カードの後ろに重ねられたフルブリードの商店の画像と、上端のハイライトが微妙に差し込まれ、光がガラスの表面に当たっているような錯覚を生み出します。ライト トラックでは、層状の小さなシャドウ スタック (レベル 3) が、価格カードの周りに柔らかい紙のような後光を生成します。これは、きつさのない深さです。</p>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |入力、ヘアライン タグ |</p>
-<p>| `` | 5ピクセル |画像コンテナ (小) |</p>
-<p>| `` | 8ピクセル |フォーム入力、ビデオ フレーム、小さいカード |</p>
-<p>| `` | 12ピクセル |価格カード、機能カード |</p>
-<p>| `` | 20px (一部の非対称カードでは上部のみ) |ヒーロー フォト フレーム、シネマティック カード クロム |</p>
-<p>| `` | 9999ピクセル |すべてのボタン、錠剤タグ、ミントチップ |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>入力、ヘアライン タグ</td></tr><tr><td><code>{rounded.sm}</code></td><td>5ピクセル</td><td>画像コンテナ (小)</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>フォーム入力、ビデオ フレーム、小さいカード</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>価格カード、機能カード</td></tr><tr><td><code>{rounded.xl}</code></td><td>20px (一部の非対称カードでは上部のみ)</td><td>ヒーロー フォト フレーム、シネマティック カード クロム</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>すべてのボタン、錠剤タグ、ミントチップ</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
-<p>写真は枠線のないフルブリードです。 映画のページでは、コンテナから完全にエスケープされます。トランザクション ページでは、__CODEBCK_690___ コンテナ内にシャドウなしで配置されます。顧客ロゴ ストリップのアバター処理は、均一な高さ (約 24 ～ 32 ピクセル) のシンプルなグレースケール ワードマークで、単一の水平ストリップに配置されます。</p>
+<p>写真は枠線のないフルブリードです。 映画のページでは、コンテナから完全にエスケープされます。トランザクション ページでは、<code>{rounded.lg}</code> コンテナ内にシャドウなしで配置されます。顧客ロゴ ストリップのアバター処理は、均一な高さ (約 24 ～ 32 ピクセル) のシンプルなグレースケール ワードマークで、単一の水平ストリップに配置されます。</p>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary-pill`** — システム全体の主要な CTA。</p>
+<p><strong><code>button-primary-pill</code></strong> — システム全体の主要な CTA。</p>
 <ul>
-<li>背景__CODEBCK_692___ (黒)、テキスト__CODEBCK_693___、タイプ__CODEBCK_694___、パディング__CODEBCK_695___ (12px 24px)、丸め__CODEBCK_696___ 9999px.</li>
-<li>押された状態__CODEBCK_697___: バックグラウンドが__CODEBCK_698___に上がります。</li>
+<li>背景<code>{colors.primary}</code> (黒)、テキスト<code>{colors.on-primary}</code>、タイプ<code>{typography.body-md}</code>、パディング<code>{spacing.md} {spacing.xl}</code> (12px 24px)、丸め<code>{rounded.pill}</code> 9999px.</li>
+<li>押された状態<code>button-primary-pill-pressed</code>: バックグラウンドが<code>{colors.shade-70}</code>に上がります。</li>
 </ul>
-<p>**`button-outline-on-dark`** — 映画のヒーロー CTA。</p>
+<p><strong><code>button-outline-on-dark</code></strong> — 映画のヒーロー CTA。</p>
 <ul>
-<li>背景__CODEBCK_700___ (キャンバス上で透明)、2ピクセルのソリッド__CODEBCK_701___の境界線、テキスト__CODEBCK_702___、同じ錠剤のジオメトリ。</li>
+<li>背景<code>{colors.canvas-night}</code> (キャンバス上で透明)、2ピクセルのソリッド<code>{colors.on-primary}</code>の境界線、テキスト<code>{colors.on-primary}</code>、同じ錠剤のジオメトリ。</li>
 </ul>
-<p>**`button-outline-on-light`** — ライトトラックに相当するもの。</p>
+<p><strong><code>button-outline-on-light</code></strong> — ライトトラックに相当するもの。</p>
 <ul>
-<li>背景__CODEBCK_704___、1ピクセルのソリッド__CODEBCK_705___境界線、テキスト__CODEBCK_706___、同じ錠剤のジオメトリ。</li>
+<li>背景<code>{colors.canvas-light}</code>、1ピクセルのソリッド<code>{colors.ink}</code>境界線、テキスト<code>{colors.ink}</code>、同じ錠剤のジオメトリ。</li>
 </ul>
-<p>**`button-aloe-pill`** — 価格設定ページの注目の CTA。</p>
+<p><strong><code>button-aloe-pill</code></strong> — 価格設定ページの注目の CTA。</p>
 <ul>
-<li>背景__CODEBCK_708___、テキスト__CODEBCK_709___、同じ錠剤のジオメトリ。 「無料トライアルを開始」層に使用されます。</li>
+<li>背景<code>{colors.aloe-10}</code>、テキスト<code>{colors.ink}</code>、同じ錠剤のジオメトリ。 「無料トライアルを開始」層に使用されます。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`card-pricing`** — 価格ページの標準レベルのカード。</p>
+<p><strong><code>card-pricing</code></strong> — 価格ページの標準レベルのカード。</p>
 <ul>
-<li>背景__CODEBCK_711___、パディング__CODEBCK_712___、角丸__CODEBCK_713___ 12ピクセル、1ピクセル__CODEBCK_714___の境界線。タイトルは__CODEBCK_715___、価格は__CODEBCK_716___、本文は__CODEBCK_717___、CTAは__CODEBCK_718___として下部に固定されています。</li>
+<li>背景<code>{colors.canvas-light}</code>、パディング<code>{spacing.xxl}</code>、角丸<code>{rounded.lg}</code> 12ピクセル、1ピクセル<code>{colors.hairline-light}</code>の境界線。タイトルは<code>{typography.heading-xl}</code>、価格は<code>{typography.display-md}</code>、本文は<code>{typography.body-md}</code>、CTAは<code>button-primary-pill</code>として下部に固定されています。</li>
 </ul>
-<p>**`card-pricing-featured`** — 強調表示された価格帯。</p>
+<p><strong><code>card-pricing-featured</code></strong> — 強調表示された価格帯。</p>
 <ul>
-<li>背景__CODEBCK_720___、それ以外は__CODEBCK_721___と同じです。 (ブランドカラーのボーダーではなく) ミントの塗りつぶしは、ブランドの特徴的な注目層の選択です。</li>
+<li>背景<code>{colors.aloe-10}</code>、それ以外は<code>card-pricing</code>と同じです。 (ブランドカラーのボーダーではなく) ミントの塗りつぶしは、ブランドの特徴的な注目層の選択です。</li>
 </ul>
-<p>**`card-feature-cinematic`** — 映画トラックのフィーチャー カード。</p>
+<p><strong><code>card-feature-cinematic</code></strong> — 映画トラックのフィーチャー カード。</p>
 <ul>
-<li>背景__CODEBCK_723___、テキスト__CODEBCK_724___、丸みを帯びた__CODEBCK_725___、多くの場合、上端の差し込みハイライトが付いています(レベル1の立面図)。フルブリードの写真や 1 つの大きなステートメントを保持します。</li>
+<li>背景<code>{colors.canvas-night-elevated}</code>、テキスト<code>{colors.on-primary}</code>、丸みを帯びた<code>{rounded.lg}</code>、多くの場合、上端の差し込みハイライトが付いています(レベル1の立面図)。フルブリードの写真や 1 つの大きなステートメントを保持します。</li>
 </ul>
-<p>**`card-pistachio-band`** — ライト トラック上のフィーチャのカテゴリを強調表示するために使用される幅広の水平バンド カード。</p>
+<p><strong><code>card-pistachio-band</code></strong> — ライト トラック上のフィーチャのカテゴリを強調表示するために使用される幅広の水平バンド カード。</p>
 <ul>
-<li>背景__CODEBCK_727___、テキスト__CODEBCK_728___、丸め__CODEBCK_729___ 12ピクセル、パディング__CODEBCK_730___.</li>
+<li>背景<code>{colors.pistachio-10}</code>、テキスト<code>{colors.ink}</code>、丸め<code>{rounded.lg}</code> 12ピクセル、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-photo-frame`** — 映画のページ上のフルブリード写真コンテナ。</p>
+<p><strong><code>card-photo-frame</code></strong> — 映画のページ上のフルブリード写真コンテナ。</p>
 <ul>
-<li>背景__CODEBCK_732___、パディング0、四捨五入__CODEBCK_733___ 20ピクセル(多くの場合、上部のみ)。 写真は内容です。カード内に内側のパディングやオーバーレイ テキストはありません。</li>
+<li>背景<code>{colors.canvas-night}</code>、パディング0、四捨五入<code>{rounded.xl}</code> 20ピクセル(多くの場合、上部のみ)。 写真は内容です。カード内に内側のパディングやオーバーレイ テキストはありません。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** — ライト サーフェス上の標準テキスト入力。</p>
+<p><strong><code>text-input</code></strong> — ライト サーフェス上の標準テキスト入力。</p>
 <ul>
-<li>背景__CODEBCK_735___、テキスト__CODEBCK_736___、入力__CODEBCK_737___、パディング__CODEBCK_738___ (10px 12px)、丸め__CODEBCK_739___ 8px、1px ``の境界線。</li>
+<li>背景<code>{colors.canvas-light}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-md}</code>、パディング<code>{spacing.sm}+ {spacing.md}</code> (10px 12px)、丸め<code>{rounded.md}</code> 8px、1px <code>{colors.hairline-light}</code>の境界線。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`nav-bar-light`** — ライト ページのトップ ナビゲーション。</p>
+<p><strong><code>nav-bar-light</code></strong> — ライト ページのトップ ナビゲーション。</p>
 <ul>
-<li>背景__CODEBCK_742___、テキスト__CODEBCK_743___、パディング__CODEBCK_744___。左側にロゴのワードマーク、ナビゲーション項目が中央、右側に 2 つのピル ボタン (「ログイン」の場合は`button-outline-on-light`、「無料トライアルの開始」の場合は`button-primary-pill`)。</li>
+<li>背景<code>{colors.canvas-light}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.lg} {spacing.xl}</code>。左側にロゴのワードマーク、ナビゲーション項目が中央、右側に 2 つのピル ボタン (「ログイン」の場合は<code>button-outline-on-light</code>、「無料トライアルの開始」の場合は<code>button-primary-pill</code>)。</li>
 </ul>
-<p>**`nav-bar-dark`** — 映画ページのトップ ナビゲーション。</p>
+<p><strong><code>nav-bar-dark</code></strong> — 映画ページのトップ ナビゲーション。</p>
 <ul>
-<li>背景__CODEBCK_748___、テキスト__CODEBCK_749___、それ以外は同一の構造。右側に 2 つの錠剤ボタン (両方とも`button-outline-on-dark`、右端はタイプの重みによって微妙に目立ちます)。</li>
+<li>背景<code>{colors.canvas-night}</code>、テキスト<code>{colors.on-primary}</code>、それ以外は同一の構造。右側に 2 つの錠剤ボタン (両方とも<code>button-outline-on-dark</code>、右端はタイプの重みによって微妙に目立ちます)。</li>
 </ul>
 <h4 class="md-h4">錠剤、タグ、チップ</h4>
-<p>**`pill-tag-mint`** — ライト サーフェス上の小さなタグ。フィーチャ カテゴリを示します。</p>
+<p><strong><code>pill-tag-mint</code></strong> — ライト サーフェス上の小さなタグ。フィーチャ カテゴリを示します。</p>
 <ul>
-<li>背景__CODEBCK_752___、テキスト__CODEBCK_753___、入力__CODEBCK_754___、パディング__CODEBCK_755___、丸め__CODEBCK_756___.</li>
+<li>背景<code>{colors.aloe-10}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.eyebrow-cap}</code>、パディング<code>{spacing.xs} {spacing.md}</code>、丸め<code>{rounded.pill}</code>.</li>
 </ul>
-<p>_**`pill-tag-shade`** — ライト サーフェス上のニュートラル タグ。</p>
+<p><strong><code>pill-tag-shade</code></strong> — ライト サーフェス上のニュートラル タグ。</p>
 <ul>
-<li>背景__CODEBCK_758___、テキスト__CODEBCK_759___、それ以外は__CODEBCK_760___と同じ形状。</li>
+<li>背景<code>{colors.shade-30}</code>、テキスト<code>{colors.ink}</code>、それ以外は<code>pill-tag-mint</code>と同じ形状。</li>
 </ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**映画写真レイヤー** — ヒーローの全面的な商人の写真。オーバーレイスクリムや画像上のテキストはありません。代わりに、活字は写真の上または下のきれいなネガティブスペースに配置されます。このブランドは、写真を装飾としてではなく、編集上のスプレッドとして扱います。</p>
-<p>**積み重ねられた小さなシャドウ (レベル 3 標高)** — ライト トラックの価格設定カードは、4 つの積み重ねられた小さなドロップ シャドウ (それぞれ 1 ～ 8 ピクセル Y オフセット、10% 黒) を使用して、柔らかい層状の紙のハローを生成します。これは、ブランド特有の光に対する深みです。</p>
-<p>**`link-on-dark`** — 映画ページのインライン リンク。</p>
+<p><strong>映画写真レイヤー</strong> — ヒーローの全面的な商人の写真。オーバーレイスクリムや画像上のテキストはありません。代わりに、活字は写真の上または下のきれいなネガティブスペースに配置されます。このブランドは、写真を装飾としてではなく、編集上のスプレッドとして扱います。</p>
+<p><strong>積み重ねられた小さなシャドウ (レベル 3 標高)</strong> — ライト トラックの価格設定カードは、4 つの積み重ねられた小さなドロップ シャドウ (それぞれ 1 ～ 8 ピクセル Y オフセット、10% 黒) を使用して、柔らかい層状の紙のハローを生成します。これは、ブランド特有の光に対する深みです。</p>
+<p><strong><code>link-on-dark</code></strong> — 映画ページのインライン リンク。</p>
 <ul>
-<li>色 ``、デフォルトでは下線なし (リンクはコンテキストに依存します)。 3 番目のフッター リンクの場合、色はクールなミュート トーン (`` など) の 1 つに変わり、下線が付きます。</li>
+<li>色 <code>{colors.on-primary}</code>、デフォルトでは下線なし (リンクはコンテキストに依存します)。 3 番目のフッター リンクの場合、色はクールなミュート トーン (<code>{colors.link-cool-1}</code> など) の 1 つに変わり、下線が付きます。</li>
 </ul>
-<p>**`footer-dark`** — 映画トラック上の全ページ幅のフッター。</p>
+<p><strong><code>footer-dark</code></strong> — 映画トラック上の全ページ幅のフッター。</p>
 <ul>
-<li>背景__CODEBCK_765___、テキスト__CODEBCK_766___、入力__CODEBCK_767___、パディング__CODEBCK_768___。 4 ～ 5 列のミュートトーンのリンク グループ、ソーシャル アイコン、および小さな法的行が含まれます。</li>
+<li>背景<code>{colors.canvas-night}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.caption}</code>、パディング<code>{spacing.huge} {spacing.xl}</code>。 4 ～ 5 列のミュートトーンのリンク グループ、ソーシャル アイコン、および小さな法的行が含まれます。</li>
 </ul>
-<p>**`footer-light`** — トランザクション トラック上で同等です。</p>
+<p><strong><code>footer-light</code></strong> — トランザクション トラック上で同等です。</p>
 <ul>
-<li>背景__CODEBCK_770___、テキスト__CODEBCK_771___、それ以外は同じ構造。</li>
+<li>背景<code>{colors.canvas-light}</code>、テキスト<code>{colors.ink}</code>、それ以外は同じ構造。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_772___ と `` はライト トラック専用として予約してください。これらは映画のような黒いページには表示されません。</li>
-<li>ボタンには常に__CODEBCK_774___を使用してください。 `` または ``.</li> は使用しないでください。
-<li>_表示層を重み 330 でレンダリングします。 400 や 500 に上がると、ブランドの薄型ディスプレイの特徴が損なわれてしまいます。</li>
+<li><code>{colors.aloe-10}</code> と <code>{colors.pistachio-10}</code> はライト トラック専用として予約してください。これらは映画のような黒いページには表示されません。</li>
+<li>ボタンには常に<code>{rounded.pill}</code>を使用してください。 <code>{rounded.md}</code> または <code>{rounded.lg}</code>. は使用しないでください。
+</li><li>_表示層を重み 330 でレンダリングします。 400 や 500 に上がると、ブランドの薄型ディスプレイの特徴が損なわれてしまいます。</li>
 <li>映画のようなページでフルブリード写真を使用します。コンテナから外に出してください。</li>
-<li>__CODEBCK_777___ をグローバルに適用します。文体セットはブランドのタイポグラフィーの特徴です。</li>
+<li><code>font-feature-settings: &quot;ss03&quot;</code> をグローバルに適用します。文体セットはブランドのタイポグラフィーの特徴です。</li>
 <li>_黒いキャンバスに白い活字と白いストロークのアウトライン錠剤を組み合わせます。ライト キャンバスと黒のタイプ、塗りつぶされた黒の錠剤を組み合わせます。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
 <li>3 番目のキャンバスの色を導入しないでください。黒またはライト/クリーム色に固執してください。グレー、ベージュ、ブルーはシステムにありません。</li>
 <li>映画のような暗いカードに、微妙なインセットのトップハイライトを超えてドロップ シャドウを追加しないでください。映画のようなトラックでは、フラットな黒さが必要です。</li>
-<li>ヒーロー サーフェス上の表示層を `` (48 ピクセル) より下に縮小しないでください。それより下では、表示ではなくセクションの見出しとして読み取られます。</li>
+<li>ヒーロー サーフェス上の表示層を <code>{typography.display-md}</code> (48 ピクセル) より下に縮小しないでください。それより下では、表示ではなくセクションの見出しとして読み取られます。</li>
 <li>アロエやピスタチオの緑を文字の後ろに置かないでください。これらは表面の塗りつぶしであり、文字の色ではありません。</li>
 <li>錠剤の形状を角丸長方形のボタンに置き換えないでください。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|ワイド | ≥ 1440 ピクセル |端から端までの写真を使用した完全な映画のようなヒーロー。価格設定 4 アップ |</p>
-<p>|デスクトップ | 1024–1440ピクセル |デフォルトのコンテンツの最大幅。 4 アップの価格設定が厳しくなります |</p>
-<p>|タブレット | 768–1023ピクセル |価格は2倍。映画のようなヒーロー写真のクロップ |</p>
-<p>|モバイル | < 768px | Pricing 1-up; hamburger nav; display-xxl drops to ~56–64px |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ワイド</td><td>≥ 1440 ピクセル</td><td>端から端までの写真を使用した完全な映画のようなヒーロー。価格設定 4 アップ</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>デフォルトのコンテンツの最大幅。 4 アップの価格設定が厳しくなります</td></tr><tr><td>タブレット</td><td>768–1023ピクセル</td><td>価格は2倍。映画のようなヒーロー写真のクロップ</td></tr><tr><td>モバイル</td><td>&lt; 768px</td><td>Pricing 1-up; hamburger nav; display-xxl drops to ~56–64px</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>モバイルでは、ピル ボタンは 12 ピクセルの垂直パディング × 16 ピクセルの行の高さにより 44 × 44 ピクセル以上にヒットします。 WCAG AAA 準拠。</li>
@@ -514,13 +485,13 @@ footer a:hover{color:var(--text)}
 <li>_トップナビゲーションは 768 ピクセル以下でハンバーガーに折りたたまれます。メニューはキャンバスの極性を継承します。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
-<p>写真では、主要なブレークポイントでアート ディレクション クロップを備えたレスポンシブ `srcset` を使用しています。移動作物は近くの被写体を好みます。広い作物は環境や店頭の状況に有利です。</p>
+<p>写真では、主要なブレークポイントでアート ディレクション クロップを備えたレスポンシブ <code>srcset</code> を使用しています。移動作物は近くの被写体を好みます。広い作物は環境や店頭の状況に有利です。</p>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1. 一度に 1 つのコンポーネントに集中します。</p>
-<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_781___、__CODEBCK_782___)。</p>
-<p>3.編集後に__CODEBCK_783___を実行します。</p>
+<p>2.コンポーネント名とトークンを直接参照します (<code>{colors.aloe-10}</code>、<code>{button-primary-pill}-pressed</code>、<code>{rounded.pill}</code>)。</p>
+<p>3.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行します。</p>
 <p>4.新しいバリアントを別のエントリとして追加します。</p>
-<p>5.デフォルトの本文は `` です。 `` はマーケティング リード用に予約してください。</p>
+<p>5.デフォルトの本文は <code>{typography.body-md}</code> です。 <code>{typography.body-lg}</code> はマーケティング リード用に予約してください。</p>
 <p>6. 2 つのキャンバス トラックを分離しておきます。新しいページをデザインするときは、両方ではなく、シネマティックまたはトランザクションを選択してください。</p>
 <p>7.錠剤の形状は交渉の余地がありません。新しいボタンのバリエーションは塗りつぶし/境界線/キャンバスで異なり、形状は決して異なりません。</p></div>
   </div>
@@ -531,10 +502,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Design Approach</h3>
     <p>Shopify's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Shopify from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Shopify's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Shopify from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Shopify's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Shopify from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/uber">Uber Design System</a></li>
@@ -542,7 +511,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/vodafone">Vodafone Design System</a></li>
     <li><a href="/ja/companies/spacex">Spacex Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -565,8 +534,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Shopify", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Shopify에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Shopifyへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -595,8 +564,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

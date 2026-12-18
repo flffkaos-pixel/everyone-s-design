@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>NVIDIA Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An engineering-grade marketing system organized around two surface modes — a deep black canvas for hero and footer chapters and a flat paper-white canvas for body content — connected by a single, almost violently saturated NVIDIA Green accent that carries every CTA, every active tab, and the small decorative corner squares that mark out cards. The system is unapologetically angular: 2px radius acr" data-ko="두 가지 표면 모드(주로 및 바닥글 장을 위한 짙은 검정색 캔버스와 본문 내용을 위한 평평한 종이 흰색 캔버스)로 구성된 엔지니어링 수준의 마케팅 시스템은 모든 CTA, 모든 활성 탭, 카드를 표시하는 작은 장식 모서리 사각형을 전달하는 거의 강렬한 채도의 단일 NVIDIA Green 액센트로 연결됩니다. 시스템은 당연히 각진 형태입니다. 모든 표면에 걸쳐 2px 반경, NVIDIA 독점 EMEA 컷의 촘촘하고 굵은 산세리프 타이포그래피, 조밀한 다중 열 기술 콘텐츠를 구분하는 가는선 회색 규칙입니다. 장식적인 그라디언트, 대기 메시, 부드러운 그림자가 없습니다. 규칙을 바꾸지 않고 제품 카드부터 대규모 산업 랜딩 페이지까지 확장되는 구조화된 편집 그리드에 검은색, 흰색, 회색 및 녹색이 쌓여 있을 뿐입니다" data-ja="エンジニアリング グレードのマーケティング システムは、2 つの表面モード (ヒーローとフッターの章用の深い黒のキャンバスと、本文コンテンツ用の平らな紙のように白いキャンバス) を中心に構成されており、すべての CTA、すべてのアクティブなタブ、およびカードをマークする小さな装飾的な角の四角形を運ぶ、ほぼ激しく飽和した単一の NVIDIA グリーン アクセントによって接続されています。このシステムは、悪びれることなく角度があり、すべての表面の半径 2 ピクセル、NVIDIA 独自の EMEA カットのタイトで大胆なサンセリフ タイポグラフィ、および高密度の複数列の技術コンテンツを分離するヘアライン グレーのルールです。装飾的なグラデーションも、雰囲気のあるメッシュも、ソフト ドロップ シャドウもありません。ルールを曲げることなく、製品カードから大規模な業界のランディング ページに至るまで、">An engineering-grade marketing system organized around two surface modes — a deep black canvas for hero and footer chapters and a flat paper-white canvas for body content — connected by a single, almost violently saturated NVIDIA Green accent that carries every CTA, every active tab, and the small decorative corner squares that mark out cards. The system is unapologetically angular: 2px radius acr</p>
+    <p class="desc-text" data-lang-content data-en="An engineering-grade marketing system organized around two surface modes — a deep black canvas for hero and footer chapters and a flat paper-white canvas for body content — connected by a single, almost violently saturated NVIDIA Green accent that carries every CTA, every active tab, and the small decorative corner squares that mark out cards." data-ko="두 가지 표면 모드(주로 및 바닥글 장을 위한 짙은 검정색 캔버스와 본문 내용을 위한 평평한 종이 흰색 캔버스)로 구성된 엔지니어링 수준의 마케팅 시스템은 모든 CTA, 모든 활성 탭, 카드를 표시하는 작은 장식 모서리 사각형을 전달하는 거의 강렬한 채도의 단일 NVIDIA Green 액센트로 연결됩니다. 시스템은 당연히 각진 형태입니다. 모든 표면에 걸쳐 2px 반경, NVIDIA 독점 EMEA 컷의 촘촘하고 굵은 산세리프 타이포그래피, 조밀한 다중 열 기술 콘텐츠를 구분하는 가는선 회색 규칙입니다. 장식적인 그라디언트, 대기 메시, 부드러운 그림자가 없습니다." data-ja="エンジニアリング グレードのマーケティング システムは、2 つの表面モード (ヒーローとフッターの章用の深い黒のキャンバスと、本文コンテンツ用の平らな紙のように白いキャンバス) を中心に構成されており、すべての CTA、すべてのアクティブなタブ、およびカードをマークする小さな装飾的な角の四角形を運ぶ、ほぼ激しく飽和した単一の NVIDIA グリーン アクセントによって接続されています。このシステムは、悪びれることなく角度があり、すべての表面の半径 2 ピクセル、NVIDIA 独自の EMEA カットのタイトで大胆なサンセリフ タイポグラフィ、および高密度の複数列の技術コンテンツを分離するヘアライン グレーのルールです。装飾的なグラデーションも、雰囲気のあるメッシュも、ソフト ドロップ シャドウもありません。">An engineering-grade marketing system organized around two surface modes — a deep black canvas for hero and footer chapters and a flat paper-white canvas for body content — connected by a single, almost violently saturated NVIDIA Green accent that carries every CTA, every active tab, and the small decorative corner squares that mark out cards.</p>
   </div>
 </header>
 
@@ -277,316 +282,279 @@ footer a:hover{color:var(--text)}
   <h2 data-lang="design_philosophy">Design Philosophy</h2>
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
-<p>NVIDIA&#x27;s marketing system is built like a piece of engineering documentation that learned graphic design — every page is a structured cascade of dense, factual information arranged on a paper-white grid, framed top and bottom by deep black hero/footer chapters. There is exactly one accent color in the entire system, and it is doing all the work: NVIDIA Green (`{colors.primary}` — `#76b900`), used for every primary CTA, every active tab, every link affordance on dark surfaces, and the small decorative corner squares that mark out card containers. Nothing else competes for attention.</p>
-<p>The system&#x27;s character comes from extreme typographic restraint and an almost punishingly angular geometry. Every container, button, and image uses `{rounded.sm}` (2px) — a token that&#x27;s barely-there but never zero, giving the system the precise, technical feel of CAD output rather than warm consumer software. Cards sit on plain `{colors.canvas}` with a hairline `{colors.hairline}` border (no shadow, no elevation), separated by tight 8px-base spacing rhythm. Long-form pages stack 6–10 of these cards into multi-column technical grids without ever introducing decorative breaks.</p>
-<p>The black-canvas hero and footer chapters are the system&#x27;s &quot;headline moments&quot; — a single full-bleed photographic or 3D-rendered image with `{typography.display-xl}` headline copy laid in white, a single green CTA button, and a small green corner square as the only ornamentation. Everything else is subordinate.</p>
-<p>**Key Characteristics:**</p>
+<p>NVIDIA&#x27;s marketing system is built like a piece of engineering documentation that learned graphic design — every page is a structured cascade of dense, factual information arranged on a paper-white grid, framed top and bottom by deep black hero/footer chapters. There is exactly one accent color in the entire system, and it is doing all the work: NVIDIA Green (<code>{colors.primary}</code> — <code>#76b900</code>), used for every primary CTA, every active tab, every link affordance on dark surfaces, and the small decorative corner squares that mark out card containers. Nothing else competes for attention.</p>
+<p>The system&#x27;s character comes from extreme typographic restraint and an almost punishingly angular geometry. Every container, button, and image uses <code>{rounded.sm}</code> (2px) — a token that&#x27;s barely-there but never zero, giving the system the precise, technical feel of CAD output rather than warm consumer software. Cards sit on plain <code>{colors.canvas}</code> with a hairline <code>{colors.hairline}</code> border (no shadow, no elevation), separated by tight 8px-base spacing rhythm. Long-form pages stack 6–10 of these cards into multi-column technical grids without ever introducing decorative breaks.</p>
+<p>The black-canvas hero and footer chapters are the system&#x27;s &quot;headline moments&quot; — a single full-bleed photographic or 3D-rendered image with <code>{typography.display-xl}</code> headline copy laid in white, a single green CTA button, and a small green corner square as the only ornamentation. Everything else is subordinate.</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
-<li>Single-accent system: `{colors.primary}` carries every CTA, active state, and decorative motif. The rest is monochrome black/white/gray.</li>
-<li>Two-mode surface architecture: `{colors.surface-dark}` for hero/footer chapters; `{colors.canvas}` for body — alternating in a predictable rhythm down the page</li>
-<li>Hyper-angular geometry: `{rounded.sm}` (2px) on every interactive element. There are no pill buttons, no rounded cards, no soft chrome.</li>
-<li>NVIDIA-EMEA proprietary sans-serif at weights 400 and 700, scaled across a 12-tier hierarchy from `{typography.utility-xs}` (10px) up to `{typography.display-xl}` (48px)</li>
-<li>Card library leans on hairline `{colors.hairline}` borders and `{colors.surface-soft}` backgrounds rather than shadows for separation</li>
-<li>Signature decorative element: the small `{component.corner-square}` (~12px green square) anchored to one corner of resource and feature cards</li>
-<li>Dense multi-column footer with 4–6 link columns on `{colors.surface-dark}` — every page closes with the same structured global navigation</li>
+<li>Single-accent system: <code>{colors.primary}</code> carries every CTA, active state, and decorative motif. The rest is monochrome black/white/gray.</li>
+<li>Two-mode surface architecture: <code>{colors.surface-dark}</code> for hero/footer chapters; <code>{colors.canvas}</code> for body — alternating in a predictable rhythm down the page</li>
+<li>Hyper-angular geometry: <code>{rounded.sm}</code> (2px) on every interactive element. There are no pill buttons, no rounded cards, no soft chrome.</li>
+<li>NVIDIA-EMEA proprietary sans-serif at weights 400 and 700, scaled across a 12-tier hierarchy from <code>{typography.utility-xs}</code> (10px) up to <code>{typography.display-xl}</code> (48px)</li>
+<li>Card library leans on hairline <code>{colors.hairline}</code> borders and <code>{colors.surface-soft}</code> backgrounds rather than shadows for separation</li>
+<li>Signature decorative element: the small <code>{component.corner-square}</code> (~12px green square) anchored to one corner of resource and feature cards</li>
+<li>Dense multi-column footer with 4–6 link columns on <code>{colors.surface-dark}</code> — every page closes with the same structured global navigation</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
-<p>&gt; **Source pages:** `/tr-tr/` (primary homepage), `/en-eu/industries/healthcare-life-sciences/`, `/en-eu/solutions/ai/`, `/en-eu/ai/foundry/`. The chrome palette is identical across all four — only photography and copy vary.</p>
+<p>&gt; <strong>Source pages:</strong> <code>/tr-tr/</code> (primary homepage), <code>/en-eu/industries/healthcare-life-sciences/</code>, <code>/en-eu/solutions/ai/</code>, <code>/en-eu/ai/foundry/</code>. The chrome palette is identical across all four — only photography and copy vary.</p>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
-<li>**NVIDIA Green** (`{colors.primary}` — `#76b900`): the brand. Every primary CTA, every active state, every link affordance on dark surfaces, every corner square, and the brand wordmark itself.</li>
-<li>**NVIDIA Green Dark** (`{colors.primary-dark}` — `#5a8d00`): pressed state for the primary button — a single notch deeper than the brand green.</li>
-<li>**Accent Green Pale** (`{colors.accent-green-pale}` — `#bff230`): rare highlight tint used in editorial callouts and decorative micro-blocks; never on chrome.</li>
+<li><strong>NVIDIA Green</strong> (<code>{colors.primary}</code> — <code>#76b900</code>): the brand. Every primary CTA, every active state, every link affordance on dark surfaces, every corner square, and the brand wordmark itself.</li>
+<li><strong>NVIDIA Green Dark</strong> (<code>{colors.primary-dark}</code> — <code>#5a8d00</code>): pressed state for the primary button — a single notch deeper than the brand green.</li>
+<li><strong>Accent Green Pale</strong> (<code>{colors.accent-green-pale}</code> — <code>#bff230</code>): rare highlight tint used in editorial callouts and decorative micro-blocks; never on chrome.</li>
 </ul>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Page Canvas** (`{colors.canvas}` — `#ffffff`): the body of every page. Cards sit directly on it with hairline rules.</li>
-<li>**Soft Surface** (`{colors.surface-soft}` — `#f7f7f7`): breadcrumb strip, sub-nav, side-by-side comparison panels, alternating row backgrounds.</li>
-<li>**Black Canvas** (`{colors.surface-dark}` — `#000000`): hero chapter, dark CTA strips, footer, primary nav. The system&#x27;s &quot;frame&quot; color.</li>
-<li>**Surface Elevated** (`{colors.surface-elevated}` — `#1a1a1a`): nested dark panels inside the footer (column dividers, fine-print bar).</li>
-<li>**Hairline** (`{colors.hairline}` — `#cccccc`): 1px card border, table rule, divider between footer link sections.</li>
-<li>**Hairline Strong** (`{colors.hairline-strong}` — `#5e5e5e`): 1px divider on dark surfaces (footer column rules, dark-mode card edges).</li>
+<li><strong>Page Canvas</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): the body of every page. Cards sit directly on it with hairline rules.</li>
+<li><strong>Soft Surface</strong> (<code>{colors.surface-soft}</code> — <code>#f7f7f7</code>): breadcrumb strip, sub-nav, side-by-side comparison panels, alternating row backgrounds.</li>
+<li><strong>Black Canvas</strong> (<code>{colors.surface-dark}</code> — <code>#000000</code>): hero chapter, dark CTA strips, footer, primary nav. The system&#x27;s &quot;frame&quot; color.</li>
+<li><strong>Surface Elevated</strong> (<code>{colors.surface-elevated}</code> — <code>#1a1a1a</code>): nested dark panels inside the footer (column dividers, fine-print bar).</li>
+<li><strong>Hairline</strong> (<code>{colors.hairline}</code> — <code>#cccccc</code>): 1px card border, table rule, divider between footer link sections.</li>
+<li><strong>Hairline Strong</strong> (<code>{colors.hairline-strong}</code> — <code>#5e5e5e</code>): 1px divider on dark surfaces (footer column rules, dark-mode card edges).</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**Ink** (`{colors.ink}` — `#000000`): headlines and body text on `{colors.canvas}`.</li>
-<li>**Body** (`{colors.body}` — `#1a1a1a`): long-form paragraph text where pure black is too heavy.</li>
-<li>**Mute** (`{colors.mute}` — `#757575`): metadata, breadcrumb separators, footer copyright.</li>
-<li>**Stone** (`{colors.stone}` — `#898989`): least-emphasis text and disabled state.</li>
-<li>**Ash** (`{colors.ash}` — `#a7a7a7`): disabled icon color and faint utility text.</li>
-<li>**On Dark** (`{colors.on-dark}` — `#ffffff`): primary text on `{colors.surface-dark}`.</li>
-<li>**On Dark Mute** (`{colors.on-dark-mute}` — `rgba(255,255,255,0.7)`): secondary footer link text and dark-canvas body copy.</li>
+<li><strong>Ink</strong> (<code>{colors.ink}</code> — <code>#000000</code>): headlines and body text on <code>{colors.canvas}</code>.</li>
+<li><strong>Body</strong> (<code>{colors.body}</code> — <code>#1a1a1a</code>): long-form paragraph text where pure black is too heavy.</li>
+<li><strong>Mute</strong> (<code>{colors.mute}</code> — <code>#757575</code>): metadata, breadcrumb separators, footer copyright.</li>
+<li><strong>Stone</strong> (<code>{colors.stone}</code> — <code>#898989</code>): least-emphasis text and disabled state.</li>
+<li><strong>Ash</strong> (<code>{colors.ash}</code> — <code>#a7a7a7</code>): disabled icon color and faint utility text.</li>
+<li><strong>On Dark</strong> (<code>{colors.on-dark}</code> — <code>#ffffff</code>): primary text on <code>{colors.surface-dark}</code>.</li>
+<li><strong>On Dark Mute</strong> (<code>{colors.on-dark-mute}</code> — <code>rgba(255,255,255,0.7)</code>): secondary footer link text and dark-canvas body copy.</li>
 </ul>
 <h4 class="md-h4">Semantic</h4>
 <ul>
-<li>**Error** (`{colors.error}` — `#e52020`): validation messages, destructive confirmation.</li>
-<li>**Error Deep** (`{colors.error-deep}` — `#650b0b`): pressed state for error buttons; hover-pressed validation icons.</li>
-<li>**Warning** (`{colors.warning}` — `#df6500`): caution callouts, deprecated documentation banners.</li>
-<li>**Warning Bright** (`{colors.warning-bright}` — `#ef9100`): inverse warning on dark canvas.</li>
-<li>**Success Deep** (`{colors.success-deep}` — `#3f8500`): positive confirmation where NVIDIA Green&#x27;s saturation would clash.</li>
-<li>**Link Blue** (`{colors.link-blue}` — `#0046a4`): inline anchor link color on light canvas — the only blue in the system, reserved for prose-embedded hyperlinks.</li>
+<li><strong>Error</strong> (<code>{colors.error}</code> — <code>#e52020</code>): validation messages, destructive confirmation.</li>
+<li><strong>Error Deep</strong> (<code>{colors.error-deep}</code> — <code>#650b0b</code>): pressed state for error buttons; hover-pressed validation icons.</li>
+<li><strong>Warning</strong> (<code>{colors.warning}</code> — <code>#df6500</code>): caution callouts, deprecated documentation banners.</li>
+<li><strong>Warning Bright</strong> (<code>{colors.warning-bright}</code> — <code>#ef9100</code>): inverse warning on dark canvas.</li>
+<li><strong>Success Deep</strong> (<code>{colors.success-deep}</code> — <code>#3f8500</code>): positive confirmation where NVIDIA Green&#x27;s saturation would clash.</li>
+<li><strong>Link Blue</strong> (<code>{colors.link-blue}</code> — <code>#0046a4</code>): inline anchor link color on light canvas — the only blue in the system, reserved for prose-embedded hyperlinks.</li>
 </ul>
 <h4 class="md-h4">Editorial Accents (used sparingly inside long-form content)</h4>
 <ul>
-<li>**Accent Purple** (`{colors.accent-purple}` — `#952fc6`): research / scientific computing editorial accent.</li>
-<li>**Accent Purple Deep** (`{colors.accent-purple-deep}` — `#4d1368`): paired dark for purple lockups.</li>
-<li>**Accent Purple Pale** (`{colors.accent-purple-pale}` — `#f9d4ff`): wash background for editorial callouts.</li>
-<li>**Accent Yellow Pale** (`{colors.accent-yellow-pale}` — `#feeeb2`): documentation tip / soft callout fill.</li>
+<li><strong>Accent Purple</strong> (<code>{colors.accent-purple}</code> — <code>#952fc6</code>): research / scientific computing editorial accent.</li>
+<li><strong>Accent Purple Deep</strong> (<code>{colors.accent-purple-deep}</code> — <code>#4d1368</code>): paired dark for purple lockups.</li>
+<li><strong>Accent Purple Pale</strong> (<code>{colors.accent-purple-pale}</code> — <code>#f9d4ff</code>): wash background for editorial callouts.</li>
+<li><strong>Accent Yellow Pale</strong> (<code>{colors.accent-yellow-pale}</code> — <code>#feeeb2</code>): documentation tip / soft callout fill.</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
 <ul>
-<li>**NVIDIA-EMEA** is the proprietary brand sans-serif used across every text role on the site. It carries weights 400 (regular) and 700 (bold) and falls back to Arial → Helvetica.</li>
-<li>**Font Awesome 6 Pro** and **Font Awesome 6 Sharp** are used exclusively for iconography (chevrons, social glyphs, breadcrumb separators, search/menu icons) at sizes 14–22px.</li>
+<li><strong>NVIDIA-EMEA</strong> is the proprietary brand sans-serif used across every text role on the site. It carries weights 400 (regular) and 700 (bold) and falls back to Arial → Helvetica.</li>
+<li><strong>Font Awesome 6 Pro</strong> and <strong>Font Awesome 6 Sharp</strong> are used exclusively for iconography (chevrons, social glyphs, breadcrumb separators, search/menu icons) at sizes 14–22px.</li>
 </ul>
 <p>NVIDIA&#x27;s type system is unusually flat: most chrome and body roles render at the same line-height (1.25–1.5) with the only meaningful variation coming from weight (400 vs 700) and size. The system relies on weight contrast — not size jumps and not color tinting — to establish hierarchy, which gives marketing copy and technical documentation an editorial newspaper feel.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.display-xl}` | 48px | 700 | 1.25 | 0 | Hero headline on `{component.hero-card-dark}` |</p>
-<p>| `{typography.display-lg}` | 36px | 700 | 1.25 | 0 | Section headline (&quot;Explore Our AI Solutions&quot;), large stat callouts |</p>
-<p>| `{typography.heading-xl}` | 24px | 700 | 1.25 | 0 | Sub-section title, dark CTA-strip headline |</p>
-<p>| `{typography.heading-lg}` | 22px | 400 | 1.75 | 0 | Long-form intro paragraph that doubles as a heading |</p>
-<p>| `{typography.heading-md}` | 20px | 700 | 1.25 | 0 | Card group title, sub-nav anchor heading |</p>
-<p>| `{typography.heading-sm}` | 18px | 700 | 1.4 | 0 | Side-rail filter group, small section label |</p>
-<p>| `{typography.card-title}` | 17px | 700 | 1.47 | 0 | Resource card title, product card title |</p>
-<p>| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Body copy, default paragraph |</p>
-<p>| `{typography.body-strong}` | 16px | 700 | 1.5 | 0 | Inline emphasis, primary nav link, label |</p>
-<p>| `{typography.body-sm}` | 15px | 400 | 1.67 | 0 | Card description, secondary copy |</p>
-<p>| `{typography.button-lg}` | 18px | 700 | 1.25 | 0 | Hero primary CTA |</p>
-<p>| `{typography.button-md}` | 16px | 700 | 1.25 | 0 | Standard primary/secondary buttons |</p>
-<p>| `{typography.button-sm}` | 14.4px | 700 | 1 | 0.144px | Compact pill tab, in-card secondary CTA |</p>
-<p>| `{typography.link-md}` | 15px | 400 | 1.5 | 0 | Inline anchor link in body prose |</p>
-<p>| `{typography.caption-md}` | 14px | 700 | 1.43 | 0 | Eyebrow over section heading, breadcrumb (uppercase) |</p>
-<p>| `{typography.caption-sm}` | 12px | 400 | 1.25 | 0 | Footnote copy, metadata, table caption |</p>
-<p>| `{typography.caption-xs}` | 11px | 700 | 1 | 0 | Pill chip label, utility-bar text |</p>
-<p>| `{typography.utility-xs}` | 10px | 700 | 1.5 | 0 | Legal fine-print bar at the very bottom (uppercase) |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>48px</td><td>700</td><td>1.25</td><td>0</td><td>Hero headline on <code>{component.hero-card-dark}</code></td></tr><tr><td><code>{typography.display-lg}</code></td><td>36px</td><td>700</td><td>1.25</td><td>0</td><td>Section headline (&quot;Explore Our AI Solutions&quot;), large stat callouts</td></tr><tr><td><code>{typography.heading-xl}</code></td><td>24px</td><td>700</td><td>1.25</td><td>0</td><td>Sub-section title, dark CTA-strip headline</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>22px</td><td>400</td><td>1.75</td><td>0</td><td>Long-form intro paragraph that doubles as a heading</td></tr><tr><td><code>{typography.heading-md}</code></td><td>20px</td><td>700</td><td>1.25</td><td>0</td><td>Card group title, sub-nav anchor heading</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>18px</td><td>700</td><td>1.4</td><td>0</td><td>Side-rail filter group, small section label</td></tr><tr><td><code>{typography.card-title}</code></td><td>17px</td><td>700</td><td>1.47</td><td>0</td><td>Resource card title, product card title</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>Body copy, default paragraph</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16px</td><td>700</td><td>1.5</td><td>0</td><td>Inline emphasis, primary nav link, label</td></tr><tr><td><code>{typography.body-sm}</code></td><td>15px</td><td>400</td><td>1.67</td><td>0</td><td>Card description, secondary copy</td></tr><tr><td><code>{typography.button-lg}</code></td><td>18px</td><td>700</td><td>1.25</td><td>0</td><td>Hero primary CTA</td></tr><tr><td><code>{typography.button-md}</code></td><td>16px</td><td>700</td><td>1.25</td><td>0</td><td>Standard primary/secondary buttons</td></tr><tr><td><code>{typography.button-sm}</code></td><td>14.4px</td><td>700</td><td>1</td><td>0.144px</td><td>Compact pill tab, in-card secondary CTA</td></tr><tr><td><code>{typography.link-md}</code></td><td>15px</td><td>400</td><td>1.5</td><td>0</td><td>Inline anchor link in body prose</td></tr><tr><td><code>{typography.caption-md}</code></td><td>14px</td><td>700</td><td>1.43</td><td>0</td><td>Eyebrow over section heading, breadcrumb (uppercase)</td></tr><tr><td><code>{typography.caption-sm}</code></td><td>12px</td><td>400</td><td>1.25</td><td>0</td><td>Footnote copy, metadata, table caption</td></tr><tr><td><code>{typography.caption-xs}</code></td><td>11px</td><td>700</td><td>1</td><td>0</td><td>Pill chip label, utility-bar text</td></tr><tr><td><code>{typography.utility-xs}</code></td><td>10px</td><td>700</td><td>1.5</td><td>0</td><td>Legal fine-print bar at the very bottom (uppercase)</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
-<p>The typography is brand-locked: NVIDIA-EMEA is used at every level, no serif, no display variant, no monospace, no italic. Hierarchy is built almost entirely from size and weight — color is reserved for emphasis (`{colors.primary}` on links over dark, `{colors.link-blue}` on light) and never used to separate type tiers.</p>
+<p>The typography is brand-locked: NVIDIA-EMEA is used at every level, no serif, no display variant, no monospace, no italic. Hierarchy is built almost entirely from size and weight — color is reserved for emphasis (<code>{colors.primary}</code> on links over dark, <code>{colors.link-blue}</code> on light) and never used to separate type tiers.</p>
 <h4 class="md-h4">Note on Font Substitutes</h4>
-<p>NVIDIA-EMEA is proprietary. The closest open-source pairing is **Inter** (weights 400/700) — its x-height and stroke contrast match NVIDIA-EMEA&#x27;s optical metrics within ~2% at body sizes. **Arial** is the official documented fallback and is acceptable for any system where Inter is unavailable. Avoid Helvetica Now or Helvetica Neue substitutes; their slightly tighter cap heights drift away from the brand&#x27;s geometry.</p>
+<p>NVIDIA-EMEA is proprietary. The closest open-source pairing is <strong>Inter</strong> (weights 400/700) — its x-height and stroke contrast match NVIDIA-EMEA&#x27;s optical metrics within ~2% at body sizes. <strong>Arial</strong> is the official documented fallback and is acceptable for any system where Inter is unavailable. Avoid Helvetica Now or Helvetica Neue substitutes; their slightly tighter cap heights drift away from the brand&#x27;s geometry.</p>
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit:** 8px</li>
-<li>**Tokens (front matter):** `{spacing.xxs}` (2px) · `{spacing.xs}` (4px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (16px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.section}` (64px)</li>
-<li>**Universal section rhythm:** every page in the set uses `{spacing.section}` (64px) as the vertical gap between major content blocks. Card grids use `{spacing.xl}` (24px) gutters; in-card padding sits at `{spacing.xl}` to `{spacing.xxl}` depending on density.</li>
-<li>**Hero chapter padding:** 80px vertical / 48px horizontal — the largest spacing in the system, reserved for `{component.hero-card-dark}`.</li>
+<li><strong>Base unit:</strong> 8px</li>
+<li><strong>Tokens (front matter):</strong> <code>{spacing.xxs}</code> (2px) · <code>{spacing.xs}</code> (4px) · <code>{spacing.sm}</code> (8px) · <code>{spacing.md}</code> (12px) · <code>{spacing.lg}</code> (16px) · <code>{spacing.xl}</code> (24px) · <code>{spacing.xxl}</code> (32px) · <code>{spacing.section}</code> (64px)</li>
+<li><strong>Universal section rhythm:</strong> every page in the set uses <code>{spacing.section}</code> (64px) as the vertical gap between major content blocks. Card grids use <code>{spacing.xl}</code> (24px) gutters; in-card padding sits at <code>{spacing.xl}</code> to <code>{spacing.xxl}</code> depending on density.</li>
+<li><strong>Hero chapter padding:</strong> 80px vertical / 48px horizontal — the largest spacing in the system, reserved for <code>{component.hero-card-dark}</code>.</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
-<li>**Max width:** ~1280px content area at desktop, with 24px gutters that grow to ~48px at ultrawide.</li>
-<li>**Column patterns:**</li>
+<li><strong>Max width:</strong> ~1280px content area at desktop, with 24px gutters that grow to ~48px at ultrawide.</li>
+<li><strong>Column patterns:</strong></li>
 <li>Card grids: 4-up at desktop, 3-up at 1024px, 2-up at 768px, 1-up at 480px.</li>
 <li>Long-form text: 2-column 60/40 split (body + sidebar) at desktop, single-column at &lt; 960px.</li>
 <li>Footer: 6-up link columns at desktop, collapsing to 2-up on tablet, full accordion on mobile.</li>
-<li>**Card aspect:** product cards lean to 1:1 or 4:3 with 16:9 imagery on top + 1–2 lines of metadata below. Resource cards are 3:2 imagery with a longer description block.</li>
+<li><strong>Card aspect:</strong> product cards lean to 1:1 or 4:3 with 16:9 imagery on top + 1–2 lines of metadata below. Resource cards are 3:2 imagery with a longer description block.</li>
 </ul>
 <h4 class="md-h4">Whitespace Philosophy</h4>
-<p>Whitespace is structural, not atmospheric. Sections butt against each other with `{spacing.section}` rhythm — there are no decorative dividers, no empty &quot;breathing room&quot; bands, no gradient transitions between sections. The sense of air comes from `{colors.canvas}` body sections sandwiched between `{colors.surface-dark}` chapter blocks, not from generous padding inside any one component.</p>
+<p>Whitespace is structural, not atmospheric. Sections butt against each other with <code>{spacing.section}</code> rhythm — there are no decorative dividers, no empty &quot;breathing room&quot; bands, no gradient transitions between sections. The sense of air comes from <code>{colors.canvas}</code> body sections sandwiched between <code>{colors.surface-dark}</code> chapter blocks, not from generous padding inside any one component.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| 0 — Flat | No border, no shadow | Canvas-on-canvas blocks, hero chapter content, footer column body |</p>
-<p>| 1 — Hairline border | 1px solid `{colors.hairline}` | All cards on `{colors.canvas}`, table cells, comparison panels |</p>
-<p>| 2 — Hairline strong | 1px solid `{colors.hairline-strong}` | Dividers on `{colors.surface-dark}` (footer column rules, dark-card edges) |</p>
-<p>| 3 — Soft shadow | `0 0 5px 0 rgba(0,0,0,0.3)` | Sticky nav bottom edge when scrolled, sticky CTA bar — used very sparingly |</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>0 — Flat</td><td>No border, no shadow</td><td>Canvas-on-canvas blocks, hero chapter content, footer column body</td></tr><tr><td>1 — Hairline border</td><td>1px solid <code>{colors.hairline}</code></td><td>All cards on <code>{colors.canvas}</code>, table cells, comparison panels</td></tr><tr><td>2 — Hairline strong</td><td>1px solid <code>{colors.hairline-strong}</code></td><td>Dividers on <code>{colors.surface-dark}</code> (footer column rules, dark-card edges)</td></tr><tr><td>3 — Soft shadow</td><td><code>0 0 5px 0 rgba(0,0,0,0.3)</code></td><td>Sticky nav bottom edge when scrolled, sticky CTA bar — used very sparingly</td></tr></tbody></table>
 <p>NVIDIA&#x27;s system has effectively no drop-shadow elevation in card or content surfaces. The only &quot;shadow&quot; in the extracted tokens is a subtle 5px ambient on sticky chrome bars. Cards do not lift; cards are flat rectangles with hairline borders.</p>
 <h4 class="md-h4">Decorative Depth</h4>
 <p>Depth in NVIDIA&#x27;s system comes from photography and 3D-rendered hero imagery rather than from CSS effects:</p>
 <ul>
-<li>**Hero imagery:** full-bleed photographic or rendered scenes (data-center hardware, neural-net visualizations, life-sciences microscopy) sit behind hero copy with a dark gradient overlay for legibility.</li>
-<li>**Decorative corner squares:** the small `{component.corner-square}` (~12px solid `{colors.primary}` square) anchored to the top-left or bottom-right corner of resource and feature cards — the system&#x27;s only consistent ornamental device.</li>
-<li>**Editorial 3D accents:** isometric or wireframe 3D renderings appear as illustration-style fills inside long-form articles, never as chrome.</li>
+<li><strong>Hero imagery:</strong> full-bleed photographic or rendered scenes (data-center hardware, neural-net visualizations, life-sciences microscopy) sit behind hero copy with a dark gradient overlay for legibility.</li>
+<li><strong>Decorative corner squares:</strong> the small <code>{component.corner-square}</code> (~12px solid <code>{colors.primary}</code> square) anchored to the top-left or bottom-right corner of resource and feature cards — the system&#x27;s only consistent ornamental device.</li>
+<li><strong>Editorial 3D accents:</strong> isometric or wireframe 3D renderings appear as illustration-style fills inside long-form articles, never as chrome.</li>
 </ul>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.none}` | 0px | Hero chapter, footer, dark CTA strips, primary nav |</p>
-<p>| `{rounded.xs}` | 1px | Decorative micro-rules and inset accent strips |</p>
-<p>| `{rounded.sm}` | 2px | Every interactive element — buttons, cards, inputs, pill tabs, badges |</p>
-<p>| `{rounded.full}` | 9999px / 50% | Avatar circles, social-icon dots, brand wordmark icon |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0px</td><td>Hero chapter, footer, dark CTA strips, primary nav</td></tr><tr><td><code>{rounded.xs}</code></td><td>1px</td><td>Decorative micro-rules and inset accent strips</td></tr><tr><td><code>{rounded.sm}</code></td><td>2px</td><td>Every interactive element — buttons, cards, inputs, pill tabs, badges</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px / 50%</td><td>Avatar circles, social-icon dots, brand wordmark icon</td></tr></tbody></table>
 <p>The system is aggressively angular. Outside of avatar/icon circles, no element exceeds 2px radius. The 2px is enough to soften the optical aliasing on a sharp edge but small enough that the system reads as engineering-grade rather than consumer-friendly.</p>
 <h4 class="md-h4">Photography Geometry</h4>
 <ul>
-<li>**Hero imagery:** full-bleed 16:9 (desktop) cropping to 4:5 portrait on mobile.</li>
-<li>**Card imagery:** 16:9 thumbnail at the top of resource cards; 1:1 square for product/SKU cards; 3:2 for editorial article cards.</li>
-<li>**Decorative corner squares:** 12×12px on standard cards, scaled to 16×16 on hero callouts.</li>
-<li>**Avatar/social icons:** 32–40px circles with 1px hairline.</li>
+<li><strong>Hero imagery:</strong> full-bleed 16:9 (desktop) cropping to 4:5 portrait on mobile.</li>
+<li><strong>Card imagery:</strong> 16:9 thumbnail at the top of resource cards; 1:1 square for product/SKU cards; 3:2 for editorial article cards.</li>
+<li><strong>Decorative corner squares:</strong> 12×12px on standard cards, scaled to 16×16 on hero callouts.</li>
+<li><strong>Avatar/social icons:</strong> 32–40px circles with 1px hairline.</li>
 </ul>
 <h3 class="md-h3">Components</h3>
-<p>&gt; **No hover states documented** per system policy. Each spec covers Default and Active/Pressed only; variants live as separate `components:` entries in the front matter.</p>
+<p>&gt; <strong>No hover states documented</strong> per system policy. Each spec covers Default and Active/Pressed only; variants live as separate <code>components:</code> entries in the front matter.</p>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-primary`** — the universal NVIDIA CTA</p>
+<p><strong><code>button-primary</code></strong> — the universal NVIDIA CTA</p>
 <ul>
-<li>Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button-md}`, padding `11px 24px`, height `44px`, rounded `{rounded.sm}`.</li>
+<li>Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.button-md}</code>, padding <code>11px 24px</code>, height <code>44px</code>, rounded <code>{rounded.sm}</code>.</li>
 <li>The single most-repeated component in the system: hero CTA, dark CTA strip, &quot;Learn More&quot; on every card group, &quot;Sign Up&quot; / &quot;Get Started&quot; on every long-form page bottom.</li>
-<li>Pressed state lives in `button-primary-active` — background drops to `{colors.primary-dark}` (`#5a8d00`) with the same text color.</li>
+<li>Pressed state lives in <code>button-primary-active</code> — background drops to <code>{colors.primary-dark}</code> (<code>#5a8d00</code>) with the same text color.</li>
 </ul>
-<p>**`button-outline`** — secondary on light canvas</p>
+<p><strong><code>button-outline</code></strong> — secondary on light canvas</p>
 <ul>
-<li>Background transparent, text `{colors.ink}`, 2px solid `{colors.primary}` border, type `{typography.button-md}`, padding `11px 13px`, rounded `{rounded.sm}`.</li>
+<li>Background transparent, text <code>{colors.ink}</code>, 2px solid <code>{colors.primary}</code> border, type <code>{typography.button-md}</code>, padding <code>11px 13px</code>, rounded <code>{rounded.sm}</code>.</li>
 <li>The system&#x27;s most distinctive secondary CTA: a clear pane bordered in NVIDIA Green. Used for &quot;Read the Documentation&quot;, &quot;Watch the Video&quot;, &quot;Compare Products&quot; — second-tier actions that still earn the brand color.</li>
 </ul>
-<p>**`button-outline-on-dark`** — outline on `{colors.surface-dark}`</p>
+<p><strong><code>button-outline-on-dark</code></strong> — outline on <code>{colors.surface-dark}</code></p>
 <ul>
-<li>Background transparent, text `{colors.on-dark}`, 1px solid `{colors.on-dark}`, type `{typography.button-md}`, rounded `{rounded.sm}`.</li>
+<li>Background transparent, text <code>{colors.on-dark}</code>, 1px solid <code>{colors.on-dark}</code>, type <code>{typography.button-md}</code>, rounded <code>{rounded.sm}</code>.</li>
 <li>White-on-black variant used in dark hero/footer CTA strips paired with a primary green button.</li>
 </ul>
-<p>**`button-ghost-link`** — inline arrow link</p>
+<p><strong><code>button-ghost-link</code></strong> — inline arrow link</p>
 <ul>
-<li>Text `{colors.primary}` with a small right-arrow icon, type `{typography.button-md}`, no background, no border, rounded `{rounded.none}`.</li>
-<li>&quot;Learn More →&quot; affordance sitting at the bottom of resource cards and long-form section blocks. The arrow is uppercase and bold per `{typography.caption-md}`-equivalent treatment.</li>
+<li>Text <code>{colors.primary}</code> with a small right-arrow icon, type <code>{typography.button-md}</code>, no background, no border, rounded <code>{rounded.none}</code>.</li>
+<li>&quot;Learn More →&quot; affordance sitting at the bottom of resource cards and long-form section blocks. The arrow is uppercase and bold per <code>{typography.caption-md}</code>-equivalent treatment.</li>
 </ul>
-<p>**`button-disabled`**</p>
+<p><strong><code>button-disabled</code></strong></p>
 <ul>
-<li>Background `{colors.surface-soft}`, text `{colors.ash}`, rounded `{rounded.sm}` — flat gray.</li>
+<li>Background <code>{colors.surface-soft}</code>, text <code>{colors.ash}</code>, rounded <code>{rounded.sm}</code> — flat gray.</li>
 </ul>
 <h4 class="md-h4">Tabs &amp; Chips</h4>
-<p>**`pill-tab`** + **`pill-tab-active`**</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong></p>
 <ul>
-<li>Default: transparent background, text `{colors.ink}`, type `{typography.button-sm}`, padding `10px 18px`, rounded `{rounded.sm}`.</li>
-<li>Active: background `{colors.ink}`, text `{colors.on-dark}` — the tab flips inverted on selection. Used in the &quot;Latest in AI Resources&quot; filter strip and similar segmented controls.</li>
+<li>Default: transparent background, text <code>{colors.ink}</code>, type <code>{typography.button-sm}</code>, padding <code>10px 18px</code>, rounded <code>{rounded.sm}</code>.</li>
+<li>Active: background <code>{colors.ink}</code>, text <code>{colors.on-dark}</code> — the tab flips inverted on selection. Used in the &quot;Latest in AI Resources&quot; filter strip and similar segmented controls.</li>
 </ul>
-<p>**`badge-tag`**</p>
+<p><strong><code>badge-tag</code></strong></p>
 <ul>
-<li>Background `{colors.surface-soft}`, text `{colors.body}`, type `{typography.caption-md}`, padding `4px 10px`, rounded `{rounded.sm}` (uppercase).</li>
+<li>Background <code>{colors.surface-soft}</code>, text <code>{colors.body}</code>, type <code>{typography.caption-md}</code>, padding <code>4px 10px</code>, rounded <code>{rounded.sm}</code> (uppercase).</li>
 <li>Document type / category labels at the top of resource cards (&quot;WHITE PAPER&quot;, &quot;WEBINAR&quot;, &quot;BLOG&quot;).</li>
 </ul>
 <h4 class="md-h4">Inputs &amp; Forms</h4>
-<p>**`text-input`** + **`text-input-focused`**</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong></p>
 <ul>
-<li>Default: background `{colors.canvas}`, text `{colors.ink}`, 1px solid `{colors.hairline}`, type `{typography.body-md}`, padding `12px 16px`, height `44px`, rounded `{rounded.sm}`.</li>
-<li>Focused: same surface, border becomes 2px solid `{colors.primary}` — the green border is the only focus signal in the system.</li>
+<li>Default: background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, 1px solid <code>{colors.hairline}</code>, type <code>{typography.body-md}</code>, padding <code>12px 16px</code>, height <code>44px</code>, rounded <code>{rounded.sm}</code>.</li>
+<li>Focused: same surface, border becomes 2px solid <code>{colors.primary}</code> — the green border is the only focus signal in the system.</li>
 </ul>
-<p>**`search-input`**</p>
+<p><strong><code>search-input</code></strong></p>
 <ul>
-<li>Used in the global search overlay — same treatment as `text-input` but at 40px height with a magnifier glyph at left.</li>
+<li>Used in the global search overlay — same treatment as <code>text-input</code> but at 40px height with a magnifier glyph at left.</li>
 </ul>
 <h4 class="md-h4">Cards</h4>
-<p>**`product-card`**</p>
+<p><strong><code>product-card</code></strong></p>
 <ul>
-<li>Container: background `{colors.canvas}`, 1px solid `{colors.hairline}`, padding `{spacing.xl}` (24px), rounded `{rounded.sm}`.</li>
-<li>Layout: 16:9 product image at top, `{typography.card-title}` title, `{typography.body-sm}` description, `{component.button-ghost-link}` &quot;Learn More →&quot; affordance at bottom.</li>
-<li>The `{component.corner-square}` sits at the top-left corner.</li>
+<li>Container: background <code>{colors.canvas}</code>, 1px solid <code>{colors.hairline}</code>, padding <code>{spacing.xl}</code> (24px), rounded <code>{rounded.sm}</code>.</li>
+<li>Layout: 16:9 product image at top, <code>{typography.card-title}</code> title, <code>{typography.body-sm}</code> description, <code>{component.button-ghost-link}</code> &quot;Learn More →&quot; affordance at bottom.</li>
+<li>The <code>{component.corner-square}</code> sits at the top-left corner.</li>
 </ul>
-<p>**`feature-card`**</p>
+<p><strong><code>feature-card</code></strong></p>
 <ul>
-<li>Container: background `{colors.canvas}`, 1px solid `{colors.hairline}`, padding `{spacing.xxl}` (32px), rounded `{rounded.sm}`.</li>
-<li>Layout: icon (Font Awesome at 22–24px) at top in `{colors.primary}` followed by `{typography.heading-md}` title and `{typography.body-md}` body.</li>
+<li>Container: background <code>{colors.canvas}</code>, 1px solid <code>{colors.hairline}</code>, padding <code>{spacing.xxl}</code> (32px), rounded <code>{rounded.sm}</code>.</li>
+<li>Layout: icon (Font Awesome at 22–24px) at top in <code>{colors.primary}</code> followed by <code>{typography.heading-md}</code> title and <code>{typography.body-md}</code> body.</li>
 <li>Used in 3-up or 4-up grids that explain product capabilities (&quot;Agentic AI&quot;, &quot;Data Science&quot;, &quot;Inference&quot;, &quot;Conversational AI&quot;).</li>
 </ul>
-<p>**`resource-card`**</p>
+<p><strong><code>resource-card</code></strong></p>
 <ul>
-<li>Container: background `{colors.canvas}`, 1px solid `{colors.hairline}`, padding `{spacing.xl}`, rounded `{rounded.sm}`.</li>
-<li>Header strip: `{component.badge-tag}` document-type label.</li>
-<li>Body: 3:2 thumbnail, `{typography.card-title}` title, `{typography.body-sm}` description.</li>
-<li>Footer: ghost-link &quot;Read More →&quot; with right-pointing chevron in `{colors.primary}`.</li>
+<li>Container: background <code>{colors.canvas}</code>, 1px solid <code>{colors.hairline}</code>, padding <code>{spacing.xl}</code>, rounded <code>{rounded.sm}</code>.</li>
+<li>Header strip: <code>{component.badge-tag}</code> document-type label.</li>
+<li>Body: 3:2 thumbnail, <code>{typography.card-title}</code> title, <code>{typography.body-sm}</code> description.</li>
+<li>Footer: ghost-link &quot;Read More →&quot; with right-pointing chevron in <code>{colors.primary}</code>.</li>
 </ul>
-<p>**`callout-stat`**</p>
+<p><strong><code>callout-stat</code></strong></p>
 <ul>
-<li>Background `{colors.canvas}` with 1px hairline `{colors.hairline}`, padding `{spacing.xxl}`, rounded `{rounded.sm}`.</li>
-<li>Massive `{typography.display-lg}` (36px) numeric in `{colors.primary}` followed by `{typography.body-md}` caption underneath (&quot;4× faster training&quot;, &quot;60% lower cost&quot;, etc.). Used inside long-form industry pages.</li>
+<li>Background <code>{colors.canvas}</code> with 1px hairline <code>{colors.hairline}</code>, padding <code>{spacing.xxl}</code>, rounded <code>{rounded.sm}</code>.</li>
+<li>Massive <code>{typography.display-lg}</code> (36px) numeric in <code>{colors.primary}</code> followed by <code>{typography.body-md}</code> caption underneath (&quot;4× faster training&quot;, &quot;60% lower cost&quot;, etc.). Used inside long-form industry pages.</li>
 </ul>
 <h4 class="md-h4">Hero &amp; CTA Strips</h4>
-<p>**`hero-card-dark`**</p>
+<p><strong><code>hero-card-dark</code></strong></p>
 <ul>
-<li>Background `{colors.surface-dark}` with full-bleed 16:9 photographic/3D image and dark gradient overlay; copy slot at left.</li>
-<li>`{typography.display-xl}` headline `{colors.on-dark}`, `{typography.heading-lg}` subhead, single `{component.button-primary}` CTA (sometimes paired with `{component.button-outline-on-dark}`).</li>
+<li>Background <code>{colors.surface-dark}</code> with full-bleed 16:9 photographic/3D image and dark gradient overlay; copy slot at left.</li>
+<li><code>{typography.display-xl}</code> headline <code>{colors.on-dark}</code>, <code>{typography.heading-lg}</code> subhead, single <code>{component.button-primary}</code> CTA (sometimes paired with <code>{component.button-outline-on-dark}</code>).</li>
 <li>Anchors the top of every primary landing page.</li>
 </ul>
-<p>**`cta-strip-dark`**</p>
+<p><strong><code>cta-strip-dark</code></strong></p>
 <ul>
-<li>Same surface as hero but compressed to a 1-row band with `{typography.heading-xl}` headline + single CTA.</li>
+<li>Same surface as hero but compressed to a 1-row band with <code>{typography.heading-xl}</code> headline + single CTA.</li>
 <li>Sits between content sections as a &quot;Ready to get started?&quot; bridge.</li>
 </ul>
 <h4 class="md-h4">Decorative</h4>
-<p>**`corner-square`**</p>
+<p><strong><code>corner-square</code></strong></p>
 <ul>
-<li>12×12px solid `{colors.primary}` square anchored to a card corner. The brand&#x27;s signature ornamental motif.</li>
+<li>12×12px solid <code>{colors.primary}</code> square anchored to a card corner. The brand&#x27;s signature ornamental motif.</li>
 <li>Used on resource cards, feature cards, and editorial callouts. Position varies (top-left, bottom-right) but the size and color are constant.</li>
 </ul>
 <h4 class="md-h4">Navigation</h4>
-<p>**`utility-bar`**</p>
+<p><strong><code>utility-bar</code></strong></p>
 <ul>
-<li>Background `{colors.surface-dark}`, text `{colors.on-dark}`, height 32px, type `{typography.caption-sm}`, rounded `{rounded.none}`.</li>
+<li>Background <code>{colors.surface-dark}</code>, text <code>{colors.on-dark}</code>, height 32px, type <code>{typography.caption-sm}</code>, rounded <code>{rounded.none}</code>.</li>
 <li>Right-aligned cluster: locale selector / &quot;Login&quot; / &quot;Account&quot;. Always present at the very top of the page.</li>
 </ul>
-<p>**`primary-nav`**</p>
+<p><strong><code>primary-nav</code></strong></p>
 <ul>
-<li>Background `{colors.surface-dark}`, text `{colors.on-dark}`, height 64px, type `{typography.body-strong}`, rounded `{rounded.none}`.</li>
+<li>Background <code>{colors.surface-dark}</code>, text <code>{colors.on-dark}</code>, height 64px, type <code>{typography.body-strong}</code>, rounded <code>{rounded.none}</code>.</li>
 <li>Layout: NVIDIA wordmark at left, centered nav row (&quot;Products / Solutions / Industries / Resources / Support / Company&quot;), right cluster (search-glyph + &quot;Login&quot; button + green CTA &quot;Get Started&quot;).</li>
 </ul>
-<p>**`breadcrumb-bar`**</p>
+<p><strong><code>breadcrumb-bar</code></strong></p>
 <ul>
-<li>Background `{colors.surface-soft}`, text `{colors.body}`, height 48px, type `{typography.caption-md}` (uppercase).</li>
-<li>Sits directly under the primary nav on every interior page; chevron separators in `{colors.mute}`.</li>
+<li>Background <code>{colors.surface-soft}</code>, text <code>{colors.body}</code>, height 48px, type <code>{typography.caption-md}</code> (uppercase).</li>
+<li>Sits directly under the primary nav on every interior page; chevron separators in <code>{colors.mute}</code>.</li>
 </ul>
-<p>**`sub-nav-strip`**</p>
+<p><strong><code>sub-nav-strip</code></strong></p>
 <ul>
-<li>Background `{colors.surface-soft}`, text `{colors.ink}`, height 56px, type `{typography.button-md}`, rounded `{rounded.none}`.</li>
+<li>Background <code>{colors.surface-soft}</code>, text <code>{colors.ink}</code>, height 56px, type <code>{typography.button-md}</code>, rounded <code>{rounded.none}</code>.</li>
 <li>Section-specific nav anchored above content (e.g., &quot;Healthcare → Drug Discovery / Medical Imaging / Genomics / Patient Care&quot;).</li>
 </ul>
-<p>**Top Nav (Mobile)**</p>
+<p><strong>Top Nav (Mobile)</strong></p>
 <ul>
 <li>Hamburger menu icon (left), NVIDIA wordmark (center), search + locale icons (right). Primary nav collapses into a full-screen drawer that slides in from the right.</li>
 </ul>
 <h4 class="md-h4">Footer</h4>
-<p>**`footer-section`**</p>
+<p><strong><code>footer-section</code></strong></p>
 <ul>
-<li>Background `{colors.surface-dark}`, text `{colors.on-dark-mute}`, padding `{spacing.section}` (64px) vertical / 48px horizontal, rounded `{rounded.none}`.</li>
-<li>Layout: 6-column link grid (Products / Software / Resources / Company Info / Solutions / Support) with column headers in `{typography.body-strong}` `{colors.on-dark}` and link lists in `{typography.body-sm}` `{colors.on-dark-mute}`.</li>
-<li>Below the columns: social-icon strip + locale selector + legal/privacy fine-print row in `{typography.utility-xs}` (uppercase) `{colors.mute}`.</li>
+<li>Background <code>{colors.surface-dark}</code>, text <code>{colors.on-dark-mute}</code>, padding <code>{spacing.section}</code> (64px) vertical / 48px horizontal, rounded <code>{rounded.none}</code>.</li>
+<li>Layout: 6-column link grid (Products / Software / Resources / Company Info / Solutions / Support) with column headers in <code>{typography.body-strong}</code> <code>{colors.on-dark}</code> and link lists in <code>{typography.body-sm}</code> <code>{colors.on-dark-mute}</code>.</li>
+<li>Below the columns: social-icon strip + locale selector + legal/privacy fine-print row in <code>{typography.utility-xs}</code> (uppercase) <code>{colors.mute}</code>.</li>
 </ul>
 <h4 class="md-h4">Inline</h4>
-<p>**`link-inline`**</p>
+<p><strong><code>link-inline</code></strong></p>
 <ul>
-<li>Body-prose anchor link: `{colors.link-blue}` text with underline. The ONLY blue in the system — appears nowhere except inline links inside `{typography.body-md}` paragraphs.</li>
+<li>Body-prose anchor link: <code>{colors.link-blue}</code> text with underline. The ONLY blue in the system — appears nowhere except inline links inside <code>{typography.body-md}</code> paragraphs.</li>
 </ul>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>Reserve `{colors.primary}` for primary CTAs, active states, decorative corner squares, and the NVIDIA wordmark itself. Treat it as a precious resource.</li>
-<li>Stack hero/footer chapters in `{colors.surface-dark}` and body sections in `{colors.canvas}` — alternate them in a predictable rhythm down the page.</li>
-<li>Anchor a `{component.corner-square}` to one corner of every reusable card. It is the system&#x27;s identity tag.</li>
-<li>Use `{rounded.sm}` (2px) on every interactive element. Never go to 0, never go past 4.</li>
-<li>Build hierarchy from font weight (400 vs 700) and size, not from color tinting. Body text stays `{colors.ink}` or `{colors.body}` regardless of context.</li>
-<li>Stack content sections at `{spacing.section}` (64px) rhythm with no decorative dividers between them.</li>
-<li>Pair `{component.button-primary}` (green fill) with `{component.button-outline}` (green border) for primary + secondary action pairs.</li>
+<li>Reserve <code>{colors.primary}</code> for primary CTAs, active states, decorative corner squares, and the NVIDIA wordmark itself. Treat it as a precious resource.</li>
+<li>Stack hero/footer chapters in <code>{colors.surface-dark}</code> and body sections in <code>{colors.canvas}</code> — alternate them in a predictable rhythm down the page.</li>
+<li>Anchor a <code>{component.corner-square}</code> to one corner of every reusable card. It is the system&#x27;s identity tag.</li>
+<li>Use <code>{rounded.sm}</code> (2px) on every interactive element. Never go to 0, never go past 4.</li>
+<li>Build hierarchy from font weight (400 vs 700) and size, not from color tinting. Body text stays <code>{colors.ink}</code> or <code>{colors.body}</code> regardless of context.</li>
+<li>Stack content sections at <code>{spacing.section}</code> (64px) rhythm with no decorative dividers between them.</li>
+<li>Pair <code>{component.button-primary}</code> (green fill) with <code>{component.button-outline}</code> (green border) for primary + secondary action pairs.</li>
 </ul>
 <h4 class="md-h4">Don&#x27;t</h4>
 <ul>
 <li>Don&#x27;t introduce drop shadows on cards or content surfaces. The only allowed shadow is the 5px ambient on sticky chrome.</li>
-<li>Don&#x27;t substitute `{colors.success-deep}`, `{colors.accent-green-pale}`, or any other green for `{colors.primary}` in CTAs. The brand green is precise.</li>
-<li>Don&#x27;t use `{colors.link-blue}` outside of inline body-prose links. It is not a button color, not a chrome color.</li>
-<li>Don&#x27;t soften the geometry. No pill buttons, no rounded cards, no `{rounded.lg}` or higher anywhere except avatars and social icons.</li>
-<li>Don&#x27;t pad the hero `{component.hero-card-dark}` symmetrically. Copy hugs the left third; imagery fills the right.</li>
+<li>Don&#x27;t substitute <code>{colors.success-deep}</code>, <code>{colors.accent-green-pale}</code>, or any other green for <code>{colors.primary}</code> in CTAs. The brand green is precise.</li>
+<li>Don&#x27;t use <code>{colors.link-blue}</code> outside of inline body-prose links. It is not a button color, not a chrome color.</li>
+<li>Don&#x27;t soften the geometry. No pill buttons, no rounded cards, no <code>{rounded.lg}</code> or higher anywhere except avatars and social icons.</li>
+<li>Don&#x27;t pad the hero <code>{component.hero-card-dark}</code> symmetrically. Copy hugs the left third; imagery fills the right.</li>
 <li>Don&#x27;t add a second accent color for variety. The system is intentionally one-color.</li>
-<li>Don&#x27;t put `{component.button-primary}` on a `{colors.canvas}` background where green-on-white would clash with photo content — use `{component.button-outline}` instead and reserve fill for dark surfaces.</li>
+<li>Don&#x27;t put <code>{component.button-primary}</code> on a <code>{colors.canvas}</code> background where green-on-white would clash with photo content — use <code>{component.button-outline}</code> instead and reserve fill for dark surfaces.</li>
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| ultrawide | 1920px+ | Content max-width holds at 1280px; outer gutters grow to ~80px |</p>
-<p>| desktop-large | 1440px | Default desktop layout — 4-up card grid, 6-col footer |</p>
-<p>| desktop | 1280px | Same as large with slightly narrower outer gutters |</p>
-<p>| desktop-small | 1024px | 4-up cards collapse to 3-up; sub-nav remains horizontal |</p>
-<p>| tablet | 768px | 3-up cards collapse to 2-up; primary nav becomes hamburger drawer |</p>
-<p>| mobile | 480px | Single-column everything; footer columns collapse to accordion |</p>
-<p>| mobile-narrow | 320px | Hero `{typography.display-xl}` scales from 48px → 32px |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>ultrawide</td><td>1920px+</td><td>Content max-width holds at 1280px; outer gutters grow to ~80px</td></tr><tr><td>desktop-large</td><td>1440px</td><td>Default desktop layout — 4-up card grid, 6-col footer</td></tr><tr><td>desktop</td><td>1280px</td><td>Same as large with slightly narrower outer gutters</td></tr><tr><td>desktop-small</td><td>1024px</td><td>4-up cards collapse to 3-up; sub-nav remains horizontal</td></tr><tr><td>tablet</td><td>768px</td><td>3-up cards collapse to 2-up; primary nav becomes hamburger drawer</td></tr><tr><td>mobile</td><td>480px</td><td>Single-column everything; footer columns collapse to accordion</td></tr><tr><td>mobile-narrow</td><td>320px</td><td>Hero <code>{typography.display-xl}</code> scales from 48px → 32px</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
-<p>All interactive elements meet WCAG AA (≥ 44×44px). `{component.button-primary}` sits at 44px height with 24px horizontal padding. `{component.text-input}` sits at 44px. `{component.pill-tab}` sits at ~40px height with extended hit-target padding to 44px. `{component.button-outline}` matches the 44px standard. Footer links are 18–20px line-height with 8–12px vertical padding to keep tap targets at ~36–44px depending on link length.</p>
+<p>All interactive elements meet WCAG AA (≥ 44×44px). <code>{component.button-primary}</code> sits at 44px height with 24px horizontal padding. <code>{component.text-input}</code> sits at 44px. <code>{component.pill-tab}</code> sits at ~40px height with extended hit-target padding to 44px. <code>{component.button-outline}</code> matches the 44px standard. Footer links are 18–20px line-height with 8–12px vertical padding to keep tap targets at ~36–44px depending on link length.</p>
 <h4 class="md-h4">Collapsing Strategy</h4>
 <ul>
-<li>**Primary nav:** desktop center cluster → tablet hamburger drawer at 768px.</li>
-<li>**Card grid:** 4-up → 3-up → 2-up → 1-up at 1024, 768, and 480px; gutters drop from 24px to 16px on mobile.</li>
-<li>**Footer:** 6-up link columns → 2-up at tablet → full accordion at mobile (each column header becomes a tap-to-expand row).</li>
-<li>**Hero copy:** desktop `{typography.display-xl}` (48px) → tablet 36px → mobile 32px; line-height holds at 1.25.</li>
-<li>**Sub-nav strip:** desktop horizontal anchor row → tablet horizontal scroll → mobile collapses into a select dropdown.</li>
-<li>**Section padding:** `{spacing.section}` (64px) desktop → 48px tablet → 32px mobile.</li>
-<li>**Long-form text:** desktop 60/40 body+sidebar → tablet/mobile single-column with sidebar pushed to the bottom.</li>
+<li><strong>Primary nav:</strong> desktop center cluster → tablet hamburger drawer at 768px.</li>
+<li><strong>Card grid:</strong> 4-up → 3-up → 2-up → 1-up at 1024, 768, and 480px; gutters drop from 24px to 16px on mobile.</li>
+<li><strong>Footer:</strong> 6-up link columns → 2-up at tablet → full accordion at mobile (each column header becomes a tap-to-expand row).</li>
+<li><strong>Hero copy:</strong> desktop <code>{typography.display-xl}</code> (48px) → tablet 36px → mobile 32px; line-height holds at 1.25.</li>
+<li><strong>Sub-nav strip:</strong> desktop horizontal anchor row → tablet horizontal scroll → mobile collapses into a select dropdown.</li>
+<li><strong>Section padding:</strong> <code>{spacing.section}</code> (64px) desktop → 48px tablet → 32px mobile.</li>
+<li><strong>Long-form text:</strong> desktop 60/40 body+sidebar → tablet/mobile single-column with sidebar pushed to the bottom.</li>
 </ul>
 <h4 class="md-h4">Image Behavior</h4>
 <ul>
@@ -596,331 +564,294 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Iteration Guide</h3>
 <p>1. Focus on ONE component at a time. Pull its YAML entry from the front matter and verify every property resolves.</p>
-<p>2. Reference component names and tokens directly (`{colors.primary}`, `{component.button-primary-active}`, `{rounded.sm}`) — do not paraphrase.</p>
-<p>3. Run `npx @google/design.md lint DESIGN.md` after edits — `broken-ref`, `contrast-ratio`, and `orphaned-tokens` warnings flag issues automatically.</p>
-<p>4. Add new variants as separate component entries (`-active`, `-disabled`, `-focused`) — do not bury them inside prose.</p>
-<p>5. Default body to `{typography.body-md}`; reach for `{typography.body-strong}` for emphasis; reserve `{typography.display-xl}` strictly for hero chapter headlines.</p>
-<p>6. Keep `{colors.primary}` scarce per viewport — if more than one solid-green CTA appears in the same fold, neutralize one to `{component.button-outline}`.</p>
+<p>2. Reference component names and tokens directly (<code>{colors.primary}</code>, <code>{component.button-primary-active}</code>, <code>{rounded.sm}</code>) — do not paraphrase.</p>
+<p>3. Run <code>npx @google/design.md lint DESIGN.md</code> after edits — <code>broken-ref</code>, <code>contrast-ratio</code>, and <code>orphaned-tokens</code> warnings flag issues automatically.</p>
+<p>4. Add new variants as separate component entries (<code>-active</code>, <code>-disabled</code>, <code>-focused</code>) — do not bury them inside prose.</p>
+<p>5. Default body to <code>{typography.body-md}</code>; reach for <code>{typography.body-strong}</code> for emphasis; reserve <code>{typography.display-xl}</code> strictly for hero chapter headlines.</p>
+<p>6. Keep <code>{colors.primary}</code> scarce per viewport — if more than one solid-green CTA appears in the same fold, neutralize one to <code>{component.button-outline}</code>.</p>
 <p>7. When introducing a new component, ask whether it can be expressed with the existing card + 2px-radius + corner-square + green-CTA vocabulary before adding new tokens. The system&#x27;s strength is that it almost never needs new ones.</p>
 <h3 class="md-h3">Known Gaps</h3>
 <ul>
-<li>**Mobile screenshots not captured** — responsive behavior synthesizes NVIDIA&#x27;s known mobile pattern (hamburger drawer, accordion footer, 1-up card grid, hero downscale) from desktop evidence and the documented breakpoint stack.</li>
-<li>**Hover states not documented** by system policy.</li>
-<li>**Dialog / modal styling** beyond the locale-selector overlay not visible in the captured surfaces.</li>
-<li>**Form field styling** for full sign-up / contact forms is not present in the captured surfaces — only inline search and basic text inputs are documented.</li>
-<li>**Login / authenticated chrome** not in the captured pages.</li>
+<li><strong>Mobile screenshots not captured</strong> — responsive behavior synthesizes NVIDIA&#x27;s known mobile pattern (hamburger drawer, accordion footer, 1-up card grid, hero downscale) from desktop evidence and the documented breakpoint stack.</li>
+<li><strong>Hover states not documented</strong> by system policy.</li>
+<li><strong>Dialog / modal styling</strong> beyond the locale-selector overlay not visible in the captured surfaces.</li>
+<li><strong>Form field styling</strong> for full sign-up / contact forms is not present in the captured surfaces — only inline search and basic text inputs are documented.</li>
+<li><strong>Login / authenticated chrome</strong> not in the captured pages.</li>
 </ul></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
-<p>NVIDIA의 마케팅 시스템은 그래픽 디자인을 배운 엔지니어링 문서처럼 구축되었습니다. 모든 페이지는 짙은 검정색 영웅/바닥글 장으로 구성된 상단과 하단 프레임에 흰색 종이 그리드에 배열된 조밀하고 사실에 기반한 정보의 구조화된 폭포입니다. 전체 시스템에는 정확히 하나의 강조 색상이 있으며 모든 작업을 수행합니다. 모든 기본 CTA, 모든 활성 탭, 어두운 표면의 모든 링크 어포던스 및 카드 컨테이너를 표시하는 작은 장식 모서리 사각형에 사용되는 NVIDIA Green(`` — ``)입니다. 다른 어떤 것도 관심을 끌기 위해 경쟁하지 않습니다.</p>
-<p>시스템의 특성은 극도의 인쇄상의 제한과 거의 가혹할 정도로 각진 기하학에서 비롯됩니다. 모든 컨테이너, 버튼 및 이미지는 ``(2px)을 사용합니다. 이 토큰은 거의 존재하지 않지만 결코 0이 되지 않는 토큰으로 시스템에 따뜻한 소비자 소프트웨어가 아닌 CAD 출력의 정밀하고 기술적인 느낌을 제공합니다. 카드는 가는선 `` 테두리(그림자 없음, 고도 없음)가 있는 일반 ``에 위치하며 8px 기본 간격의 리듬으로 구분됩니다. 긴 형식의 페이지는 장식적인 구분 없이 이러한 카드 중 6~10장을 다중 열 기술 그리드에 쌓습니다.</p>
-<p>검은색 캔버스 영웅 및 바닥글 장은 시스템의 "헤드라인 순간"입니다. 즉, `` 헤드라인 사본이 흰색으로 배치된 단일 풀 블리드 사진 또는 3D 렌더링 이미지, 단일 녹색 CTA 버튼 및 작은 녹색 모서리 사각형이 유일한 장식입니다. 다른 모든 것은 종속적입니다.</p>
-<p>**주요 특성:**</p>
+<p>NVIDIA의 마케팅 시스템은 그래픽 디자인을 배운 엔지니어링 문서처럼 구축되었습니다. 모든 페이지는 짙은 검정색 영웅/바닥글 장으로 구성된 상단과 하단 프레임에 흰색 종이 그리드에 배열된 조밀하고 사실에 기반한 정보의 구조화된 폭포입니다. 전체 시스템에는 정확히 하나의 강조 색상이 있으며 모든 작업을 수행합니다. 모든 기본 CTA, 모든 활성 탭, 어두운 표면의 모든 링크 어포던스 및 카드 컨테이너를 표시하는 작은 장식 모서리 사각형에 사용되는 NVIDIA Green(<code>{colors.primary}</code> — <code>#76b900</code>)입니다. 다른 어떤 것도 관심을 끌기 위해 경쟁하지 않습니다.</p>
+<p>시스템의 특성은 극도의 인쇄상의 제한과 거의 가혹할 정도로 각진 기하학에서 비롯됩니다. 모든 컨테이너, 버튼 및 이미지는 <code>{rounded.sm}</code>(2px)을 사용합니다. 이 토큰은 거의 존재하지 않지만 결코 0이 되지 않는 토큰으로 시스템에 따뜻한 소비자 소프트웨어가 아닌 CAD 출력의 정밀하고 기술적인 느낌을 제공합니다. 카드는 가는선 <code>{colors.canvas}</code> 테두리(그림자 없음, 고도 없음)가 있는 일반 <code>{colors.hairline}</code>에 위치하며 8px 기본 간격의 리듬으로 구분됩니다. 긴 형식의 페이지는 장식적인 구분 없이 이러한 카드 중 6~10장을 다중 열 기술 그리드에 쌓습니다.</p>
+<p>검은색 캔버스 영웅 및 바닥글 장은 시스템의 "헤드라인 순간"입니다. 즉, <code>{typography.display-xl}</code> 헤드라인 사본이 흰색으로 배치된 단일 풀 블리드 사진 또는 3D 렌더링 이미지, 단일 녹색 CTA 버튼 및 작은 녹색 모서리 사각형이 유일한 장식입니다. 다른 모든 것은 종속적입니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>단일 액센트 시스템: ``은 모든 CTA, 활성 상태 및 장식 모티브를 전달합니다. 나머지는 단색 검정/흰색/회색입니다.</li>
-<li>2-모드 표면 아키텍처: `` 영웅/바닥글 장용; `` 본문 — 페이지 아래에서 예측 가능한 리듬으로 번갈아 가며 </li>
-<li>초각 기하학: 모든 대화형 요소에 ``(2px). 알약 버튼도 없고, 둥근 카드도 없고, 부드러운 크롬도 없습니다.</li>
-<li>가중 400 및 700의 NVIDIA-EMEA 독점 산세리프체, ``(10px)에서 최대 ``(48px)까지 12계층 계층으로 확장됨</li>
-<li>카드 라이브러리는 분리를 위해 그림자 대신 가는 선 `` 테두리와 `` 배경을 사용합니다</li>
-<li>서명 장식 요소: 리소스 및 기능 카드의 한쪽 모서리에 고정된 작은 ``(~12px 녹색 사각형)</li>
-<li>__CODEBCK_859___에 4~6개의 링크 열이 있는 빽빽한 다중 열 바닥글 — 모든 페이지는 동일한 구조의 전역 탐색으로 닫힙니다</li>
+<li>단일 액센트 시스템: <code>{colors.primary}</code>은 모든 CTA, 활성 상태 및 장식 모티브를 전달합니다. 나머지는 단색 검정/흰색/회색입니다.</li>
+<li>2-모드 표면 아키텍처: <code>{colors.surface-dark}</code> 영웅/바닥글 장용; <code>{colors.canvas}</code> 본문 — 페이지 아래에서 예측 가능한 리듬으로 번갈아 가며 </li>
+<li>초각 기하학: 모든 대화형 요소에 <code>{rounded.sm}</code>(2px). 알약 버튼도 없고, 둥근 카드도 없고, 부드러운 크롬도 없습니다.</li>
+<li>가중 400 및 700의 NVIDIA-EMEA 독점 산세리프체, <code>{typography.utility-xs}</code>(10px)에서 최대 <code>{typography.display-xl}</code>(48px)까지 12계층 계층으로 확장됨</li>
+<li>카드 라이브러리는 분리를 위해 그림자 대신 가는 선 <code>{colors.hairline}</code> 테두리와 <code>{colors.surface-soft}</code> 배경을 사용합니다</li>
+<li>서명 장식 요소: 리소스 및 기능 카드의 한쪽 모서리에 고정된 작은 <code>{component.corner-square}</code>(~12px 녹색 사각형)</li>
+<li><code>{colors.surface-dark}</code>에 4~6개의 링크 열이 있는 빽빽한 다중 열 바닥글 — 모든 페이지는 동일한 구조의 전역 탐색으로 닫힙니다</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> **소스 페이지:** `/tr-tr/`(기본 홈페이지), `/en-eu/industries/healthcare-life-sciences/`, `/en-eu/solutions/ai/`, `/en-eu/ai/foundry/`. 크롬 팔레트는 네 가지 모두 동일하며 사진과 문구만 다릅니다.</p>
+<p>> <strong>소스 페이지:</strong> <code>/tr-tr/</code>(기본 홈페이지), <code>/en-eu/industries/healthcare-life-sciences/</code>, <code>/en-eu/solutions/ai/</code>, <code>/en-eu/ai/foundry/</code>. 크롬 팔레트는 네 가지 모두 동일하며 사진과 문구만 다릅니다.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**NVIDIA Green** (`` — ``): 브랜드. 모든 기본 CTA, 모든 활성 상태, 어두운 표면의 모든 링크 어포던스, 모든 모서리 사각형 및 브랜드 워드마크 자체.</li>
-<li>**NVIDIA Green Dark** (`` — ``): 기본 버튼이 눌린 상태 — 브랜드 녹색보다 한 단계 더 깊습니다.</li>
-<li>**액센트 그린 페일**(`` — ``): 편집 설명선 및 장식용 마이크로 블록에 사용되는 드문 하이라이트 색조입니다. 크롬에서는 절대 사용하지 마세요.</li>
+<li><strong>NVIDIA Green</strong> (<code>{colors.primary}</code> — <code>#76b900</code>): 브랜드. 모든 기본 CTA, 모든 활성 상태, 어두운 표면의 모든 링크 어포던스, 모든 모서리 사각형 및 브랜드 워드마크 자체.</li>
+<li><strong>NVIDIA Green Dark</strong> (<code>{colors.primary-dark}</code> — <code>#5a8d00</code>): 기본 버튼이 눌린 상태 — 브랜드 녹색보다 한 단계 더 깊습니다.</li>
+<li><strong>액센트 그린 페일</strong>(<code>{colors.accent-green-pale}</code> — <code>#bff230</code>): 편집 설명선 및 장식용 마이크로 블록에 사용되는 드문 하이라이트 색조입니다. 크롬에서는 절대 사용하지 마세요.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**페이지 캔버스** (`` — ``): 모든 페이지의 본문입니다. 카드는 헤어라인 규칙에 따라 바로 위에 놓입니다.</li>
-<li>**부드러운 표면** (`` — ``): 탐색경로 스트립, 하위 탐색, 병렬 비교 패널, 행 배경 교대.</li>
-<li>**검은색 캔버스** (`` — ``): 주요 장, 어두운 CTA 스트립, 바닥글, 기본 탐색. 시스템의 "프레임" 색상입니다.</li>
-<li>**높은 표면** (`` — ``): 바닥글 내부에 중첩된 어두운 패널(열 구분선, 미세 인쇄 막대).</li>
-<li>**가는 선** (`` — ``): 1px 카드 테두리, 표 규칙, 바닥글 링크 섹션 사이 구분선.</li>
-<li>**가는 선 강함** (`` — ``): 어두운 표면의 1px 구분선(바닥글 열 규칙, 어두운 모드 카드 가장자리).</li>
+<li><strong>페이지 캔버스</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): 모든 페이지의 본문입니다. 카드는 헤어라인 규칙에 따라 바로 위에 놓입니다.</li>
+<li><strong>부드러운 표면</strong> (<code>{colors.surface-soft}</code> — <code>#f7f7f7</code>): 탐색경로 스트립, 하위 탐색, 병렬 비교 패널, 행 배경 교대.</li>
+<li><strong>검은색 캔버스</strong> (<code>{colors.surface-dark}</code> — <code>#000000</code>): 주요 장, 어두운 CTA 스트립, 바닥글, 기본 탐색. 시스템의 "프레임" 색상입니다.</li>
+<li><strong>높은 표면</strong> (<code>{colors.surface-elevated}</code> — <code>#1a1a1a</code>): 바닥글 내부에 중첩된 어두운 패널(열 구분선, 미세 인쇄 막대).</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — <code>#cccccc</code>): 1px 카드 테두리, 표 규칙, 바닥글 링크 섹션 사이 구분선.</li>
+<li><strong>가는 선 강함</strong> (<code>{colors.hairline-strong}</code> — <code>#5e5e5e</code>): 어두운 표면의 1px 구분선(바닥글 열 규칙, 어두운 모드 카드 가장자리).</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크** (`` — ``): ``.</li>의 헤드라인 및 본문 텍스트
-<li>**본문**(`` — ``): 순수한 검정색이 너무 무거운 긴 형식의 단락 텍스트입니다.</li>
-<li>**음소거**(`` — ``): 메타데이터, 이동 경로 구분 기호, 바닥글 저작권.</li>
-<li>**스톤** (`` — ``): 최소 강조 텍스트 및 비활성화 상태.</li>
-<li>**Ash** (`` — ``): 아이콘 색상이 비활성화되고 유틸리티 텍스트가 희미해졌습니다.</li>
-<li>**어두움**(`` — ``): ``.</li>의 기본 텍스트
-<li>**어두운 음소거 설정**(`` — `rgba(255,255,255,0.7)`): 보조 바닥글 링크 텍스트 및 어두운 캔버스 본문 문구.</li>
+<li><strong>잉크</strong> (<code>{colors.ink}</code> — <code>#000000</code>): <code>{colors.canvas}</code>.의 헤드라인 및 본문 텍스트
+</li><li><strong>본문</strong>(<code>{colors.body}</code> — <code>#1a1a1a</code>): 순수한 검정색이 너무 무거운 긴 형식의 단락 텍스트입니다.</li>
+<li><strong>음소거</strong>(<code>{colors.mute}</code> — <code>#757575</code>): 메타데이터, 이동 경로 구분 기호, 바닥글 저작권.</li>
+<li><strong>스톤</strong> (<code>{colors.stone}</code> — <code>#898989</code>): 최소 강조 텍스트 및 비활성화 상태.</li>
+<li><strong>Ash</strong> (<code>{colors.ash}</code> — <code>#a7a7a7</code>): 아이콘 색상이 비활성화되고 유틸리티 텍스트가 희미해졌습니다.</li>
+<li><strong>어두움</strong>(<code>{colors.on-dark}</code> — <code>#ffffff</code>): <code>{colors.surface-dark}</code>.의 기본 텍스트
+</li><li><strong>어두운 음소거 설정</strong>(<code>{colors.on-dark-mute}</code> — <code>rgba(255,255,255,0.7)</code>): 보조 바닥글 링크 텍스트 및 어두운 캔버스 본문 문구.</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**오류**(`` — ``): 유효성 검사 메시지, 파괴적인 확인.</li>
-<li>**오류 깊이**(`` — ``): 오류 버튼이 눌린 상태; 마우스 오버를 누르면 확인 아이콘이 표시됩니다.</li>
-<li>**경고** (`` — ``): 주의 설명선, 더 이상 사용되지 않는 문서 배너.</li>
-<li>**밝은 경고**(`` — ``): 어두운 캔버스에 대한 역경고.</li>
-<li>**성공 깊이**(`` — ``): NVIDIA Green의 채도가 충돌하는 긍정적인 확인입니다.</li>
-<li>**링크 파란색** (`` — ``): 밝은 캔버스의 인라인 앵커 링크 색상 — 시스템에서 유일한 파란색이며 산문이 포함된 하이퍼링크용으로 예약되어 있습니다.</li>
+<li><strong>오류</strong>(<code>{colors.error}</code> — <code>#e52020</code>): 유효성 검사 메시지, 파괴적인 확인.</li>
+<li><strong>오류 깊이</strong>(<code>{colors.error-deep}</code> — <code>#650b0b</code>): 오류 버튼이 눌린 상태; 마우스 오버를 누르면 확인 아이콘이 표시됩니다.</li>
+<li><strong>경고</strong> (<code>{colors.warning}</code> — <code>#df6500</code>): 주의 설명선, 더 이상 사용되지 않는 문서 배너.</li>
+<li><strong>밝은 경고</strong>(<code>{colors.warning-bright}</code> — <code>#ef9100</code>): 어두운 캔버스에 대한 역경고.</li>
+<li><strong>성공 깊이</strong>(<code>{colors.success-deep}</code> — <code>#3f8500</code>): NVIDIA Green의 채도가 충돌하는 긍정적인 확인입니다.</li>
+<li><strong>링크 파란색</strong> (<code>{colors.link-blue}</code> — <code>#0046a4</code>): 밝은 캔버스의 인라인 앵커 링크 색상 — 시스템에서 유일한 파란색이며 산문이 포함된 하이퍼링크용으로 예약되어 있습니다.</li>
 </ul>
 <h4 class="md-h4">편집 악센트(장문 콘텐츠 내에서는 드물게 사용됨)</h4>
 <ul>
-<li>**액센트 퍼플**(`` — ``): 연구/과학 컴퓨팅 편집 액센트.</li>
-<li>**액센트 퍼플 딥**(`` — ``): 보라색 락업을 위해 어둡게 쌍을 이룹니다.</li>
-<li>**액센트 퍼플 페일**(`` — ``): 편집 설명선을 위한 배경 세척.</li>
-<li>**액센트 노란색 옅음** (`` — ``): 문서 팁/소프트 콜아웃 채우기.</li>
+<li><strong>액센트 퍼플</strong>(<code>{colors.accent-purple}</code> — <code>#952fc6</code>): 연구/과학 컴퓨팅 편집 액센트.</li>
+<li><strong>액센트 퍼플 딥</strong>(<code>{colors.accent-purple-deep}</code> — <code>#4d1368</code>): 보라색 락업을 위해 어둡게 쌍을 이룹니다.</li>
+<li><strong>액센트 퍼플 페일</strong>(<code>{colors.accent-purple-pale}</code> — <code>#f9d4ff</code>): 편집 설명선을 위한 배경 세척.</li>
+<li><strong>액센트 노란색 옅음</strong> (<code>{colors.accent-yellow-pale}</code> — <code>#feeeb2</code>): 문서 팁/소프트 콜아웃 채우기.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
 <ul>
-<li>**NVIDIA-EMEA**는 사이트의 모든 텍스트 역할에 사용되는 독점 브랜드 산세리프체입니다. 가중치 400(일반)과 700(굵게)을 전달하며 Arial → Helvetica로 대체됩니다.</li>
-<li>**Font Awesome 6 Pro** 및 **Font Awesome 6 Sharp**는 14~22픽셀 크기의 아이콘(갈매기 모양 문자, 소셜 글리프, 이동 경로 구분 기호, 검색/메뉴 아이콘)에만 사용됩니다.</li>
+<li><strong>NVIDIA-EMEA</strong>는 사이트의 모든 텍스트 역할에 사용되는 독점 브랜드 산세리프체입니다. 가중치 400(일반)과 700(굵게)을 전달하며 Arial → Helvetica로 대체됩니다.</li>
+<li><strong>Font Awesome 6 Pro</strong> 및 <strong>Font Awesome 6 Sharp</strong>는 14~22픽셀 크기의 아이콘(갈매기 모양 문자, 소셜 글리프, 이동 경로 구분 기호, 검색/메뉴 아이콘)에만 사용됩니다.</li>
 </ul>
 <p>NVIDIA의 유형 시스템은 유난히 단조롭습니다. 대부분의 크롬 및 본체 역할은 동일한 줄 높이(1.25~1.5)에서 렌더링되며 유일한 의미 있는 변화는 무게(400 대 700)와 크기에서 발생합니다. 시스템은 크기 증가나 색상 색조가 아닌 무게 대비에 의존하여 계층 구조를 설정하여 마케팅 카피와 기술 문서에 사설 신문 느낌을 줍니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 48px | 700 | 1.25 | 0 | `` |</p>의 영웅 헤드라인
-<p>| _`` | 36px | 700 | 1.25 | 0 | 섹션 헤드라인("AI 솔루션 살펴보기"), 큰 통계 설명선 |</p>
-<p>| _`` | 24px | 700 | 1.25 | 0 | 하위 섹션 제목, 어두운 CTA 스트립 헤드라인 |</p>
-<p>| _`` | 22px | 400 | 1.75 | 0 | 제목으로도 사용되는 긴 형식의 소개 단락 |</p>
-<p>| _`` | 20픽셀 | 700 | 1.25 | 0 | 카드 그룹 제목, 하위 탐색 앵커 제목 |</p>
-<p>| _`` | 18px | 700 | 1.4 | 0 | 측면 레일 필터 그룹, 작은 섹션 라벨 |</p>
-<p>| _`` | 17px | 700 | 1.47 | 0 | 리소스 카드 제목, 제품 카드 제목 |</p>
-<p>| _`` | 16px | 400 | 1.5 | 0 | 본문 문구, 기본 단락 |</p>
-<p>| _`` | 16px | 700 | 1.5 | 0 | 인라인 강조, 기본 탐색 링크, 라벨 |</p>
-<p>| _`` | 15px | 400 | 1.67 | 0 | 카드 설명, 보조 사본 |</p>
-<p>| _`` | 18px | 700 | 1.25 | 0 | 영웅 기본 CTA |</p>
-<p>| _`` | 16px | 700 | 1.25 | 0 | 표준 기본/보조 버튼 |</p>
-<p>| _`` | 14.4px | 700 | 1 | 0.144px | 소형 알약 탭, 카드 내 보조 CTA |</p>
-<p>| _`` | 15px | 400 | 1.5 | 0 | 본문 산문의 인라인 앵커 링크 |</p>
-<p>| _`` | 14px | 700 | 1.43 | 0 | 섹션 제목 위의 눈썹, 이동 경로(대문자) |</p>
-<p>| _`` | 12px | 400 | 1.25 | 0 | 각주 사본, 메타데이터, 표 캡션 |</p>
-<p>| _`` | 11px | 700 | 1 | 0 | 알약 칩 라벨, 유틸리티 바 텍스트 |</p>
-<p>| _`` | 10픽셀 | 700 | 1.5 | 0 | 맨 아래 법적 세부 인쇄 표시줄(대문자) |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xl}</code></td><td>48px</td><td>700</td><td>1.25</td><td>0</td><td><code>{component.hero-card-dark}</code></td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>36px</td><td>700</td><td>1.25</td><td>0</td><td>섹션 헤드라인("AI 솔루션 살펴보기"), 큰 통계 설명선</td></tr><tr><td>_<code>{typography.heading-xl}</code></td><td>24px</td><td>700</td><td>1.25</td><td>0</td><td>하위 섹션 제목, 어두운 CTA 스트립 헤드라인</td></tr><tr><td>_<code>{typography.heading-lg}</code></td><td>22px</td><td>400</td><td>1.75</td><td>0</td><td>제목으로도 사용되는 긴 형식의 소개 단락</td></tr><tr><td>_<code>{typography.heading-md}</code></td><td>20픽셀</td><td>700</td><td>1.25</td><td>0</td><td>카드 그룹 제목, 하위 탐색 앵커 제목</td></tr><tr><td>_<code>{typography.heading-sm}</code></td><td>18px</td><td>700</td><td>1.4</td><td>0</td><td>측면 레일 필터 그룹, 작은 섹션 라벨</td></tr><tr><td>_<code>{typography.card-title}</code></td><td>17px</td><td>700</td><td>1.47</td><td>0</td><td>리소스 카드 제목, 제품 카드 제목</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>본문 문구, 기본 단락</td></tr><tr><td>_<code>{typography.body-strong}</code></td><td>16px</td><td>700</td><td>1.5</td><td>0</td><td>인라인 강조, 기본 탐색 링크, 라벨</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>15px</td><td>400</td><td>1.67</td><td>0</td><td>카드 설명, 보조 사본</td></tr><tr><td>_<code>{typography.button-lg}</code></td><td>18px</td><td>700</td><td>1.25</td><td>0</td><td>영웅 기본 CTA</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>16px</td><td>700</td><td>1.25</td><td>0</td><td>표준 기본/보조 버튼</td></tr><tr><td>_<code>{typography.button-sm}</code></td><td>14.4px</td><td>700</td><td>1</td><td>0.144px</td><td>소형 알약 탭, 카드 내 보조 CTA</td></tr><tr><td>_<code>{typography.link-md}</code></td><td>15px</td><td>400</td><td>1.5</td><td>0</td><td>본문 산문의 인라인 앵커 링크</td></tr><tr><td>_<code>{typography.caption-md}</code></td><td>14px</td><td>700</td><td>1.43</td><td>0</td><td>섹션 제목 위의 눈썹, 이동 경로(대문자)</td></tr><tr><td>_<code>{typography.caption-sm}</code></td><td>12px</td><td>400</td><td>1.25</td><td>0</td><td>각주 사본, 메타데이터, 표 캡션</td></tr><tr><td>_<code>{typography.caption-xs}</code></td><td>11px</td><td>700</td><td>1</td><td>0</td><td>알약 칩 라벨, 유틸리티 바 텍스트</td></tr><tr><td>_<code>{typography.utility-xs}</code></td><td>10픽셀</td><td>700</td><td>1.5</td><td>0</td><td>맨 아래 법적 세부 인쇄 표시줄(대문자)</td></tr></tbody></table><p>의 영웅 헤드라인</p>
 <h4 class="md-h4">원칙</h4>
-<p>글꼴은 브랜드 고정입니다. NVIDIA-EMEA는 모든 수준에서 사용되며 세리프, 디스플레이 변형, 고정 폭, 기울임꼴이 없습니다. 계층 구조는 거의 전적으로 크기와 무게로 구성됩니다. 색상은 강조를 위해 예약되어 있으며(어두운 링크의 경우 ``, 밝은 링크의 경우 ``) 유형 계층을 구분하는 데 사용되지 않습니다.</p>
+<p>글꼴은 브랜드 고정입니다. NVIDIA-EMEA는 모든 수준에서 사용되며 세리프, 디스플레이 변형, 고정 폭, 기울임꼴이 없습니다. 계층 구조는 거의 전적으로 크기와 무게로 구성됩니다. 색상은 강조를 위해 예약되어 있으며(어두운 링크의 경우 <code>{colors.primary}</code>, 밝은 링크의 경우 <code>{colors.link-blue}</code>) 유형 계층을 구분하는 데 사용되지 않습니다.</p>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>NVIDIA-EMEA는 독점적입니다. 가장 가까운 오픈 소스 쌍은 **Inter**(가중치 400/700)입니다. x 높이와 스트로크 대비는 신체 크기에서 최대 2% 내에서 NVIDIA-EMEA의 광학 측정 항목과 일치합니다. **Arial**은 공식적으로 문서화된 폴백이며 Inter를 사용할 수 없는 모든 시스템에서 허용됩니다. Helvetica Now 또는 Helvetica Neue 대체품을 피하세요. 약간 더 타이트한 캡 높이는 브랜드의 기하학적 구조에서 멀어집니다.</p>
+<p>NVIDIA-EMEA는 독점적입니다. 가장 가까운 오픈 소스 쌍은 <strong>Inter</strong>(가중치 400/700)입니다. x 높이와 스트로크 대비는 신체 크기에서 최대 2% 내에서 NVIDIA-EMEA의 광학 측정 항목과 일치합니다. <strong>Arial</strong>은 공식적으로 문서화된 폴백이며 Inter를 사용할 수 없는 모든 시스템에서 허용됩니다. Helvetica Now 또는 Helvetica Neue 대체품을 피하세요. 약간 더 타이트한 캡 높이는 브랜드의 기하학적 구조에서 멀어집니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위:** 8px</li>
-<li>**토큰(머리말):** ``(2px) · ``(4px) · ``(8px) · ``(12px) · ``(16px) · ``(24px) · ``(32px) · ``(64px)</li>
-<li>**범용 섹션 리듬:** 세트의 모든 페이지는 주요 콘텐츠 블록 사이의 수직 간격으로 ``(64px)을 사용합니다. 카드 그리드는 ``(24px) 거터를 사용합니다. 카드 내 패딩은 밀도에 따라 ``에서 `` 사이에 위치합니다.</li>
-<li>**히어로 장 패딩:** 세로 80px / 가로 48px — 시스템에서 가장 큰 간격으로 ``용으로 예약되어 있습니다.</li>
+<li><strong>기본 단위:</strong> 8px</li>
+<li><strong>토큰(머리말):</strong> <code>{spacing.xxs}</code>(2px) · <code>{spacing.xs}</code>(4px) · <code>{spacing.sm}</code>(8px) · <code>{spacing.md}</code>(12px) · <code>{spacing.lg}</code>(16px) · <code>{spacing.xl}</code>(24px) · <code>{spacing.xxl}</code>(32px) · <code>{spacing.section}</code>(64px)</li>
+<li><strong>범용 섹션 리듬:</strong> 세트의 모든 페이지는 주요 콘텐츠 블록 사이의 수직 간격으로 <code>{spacing.section}</code>(64px)을 사용합니다. 카드 그리드는 <code>{spacing.xl}</code>(24px) 거터를 사용합니다. 카드 내 패딩은 밀도에 따라 <code>{spacing.xl}</code>에서 <code>{spacing.xxl}</code> 사이에 위치합니다.</li>
+<li><strong>히어로 장 패딩:</strong> 세로 80px / 가로 48px — 시스템에서 가장 큰 간격으로 <code>{component.hero-card-dark}</code>용으로 예약되어 있습니다.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
-<li>**최대 너비:** 데스크톱에서 최대 1280px 콘텐츠 영역, 울트라와이드에서는 ~48px까지 늘어나는 24px 여백 포함.</li>
-<li>**열 패턴:**</li>
+<li><strong>최대 너비:</strong> 데스크톱에서 최대 1280px 콘텐츠 영역, 울트라와이드에서는 ~48px까지 늘어나는 24px 여백 포함.</li>
+<li><strong>열 패턴:</strong></li>
 <li>카드 그리드: 데스크톱에서 4등분, 1024px에서 3등분, 768px에서 2등분, 480px에서 1등분.</li>
-<li>긴 형식 텍스트: 데스크탑에서는 2열 60/40 분할(본문 + 사이드바), < 960px.</li>에서는 단일 열
-<li>바닥글: 데스크탑의 6업 링크 열, 태블릿에서는 2업으로 축소, 모바일에서는 전체 아코디언.</li>
-<li>**카드 측면:** 제품 카드는 1:1 또는 4:3 비율로 상단에 16:9 이미지가 있고 하단에 1~2줄의 메타데이터가 있습니다. 리소스 카드는 더 긴 설명 블록이 포함된 3:2 이미지입니다.</li>
+<li>긴 형식 텍스트: 데스크탑에서는 2열 60/40 분할(본문 + 사이드바), &lt; 960px.에서는 단일 열
+</li><li>바닥글: 데스크탑의 6업 링크 열, 태블릿에서는 2업으로 축소, 모바일에서는 전체 아코디언.</li>
+<li><strong>카드 측면:</strong> 제품 카드는 1:1 또는 4:3 비율로 상단에 16:9 이미지가 있고 하단에 1~2줄의 메타데이터가 있습니다. 리소스 카드는 더 긴 설명 블록이 포함된 3:2 이미지입니다.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
-<p>공백은 대기가 아닌 구조적입니다. 섹션은 `` 리듬으로 서로 맞대어 있습니다. 장식용 칸막이도 없고, 빈 "호흡실" 밴드도 없으며, 섹션 간 그라데이션 전환도 없습니다. 공기감은 하나의 구성 요소 내부에 넉넉한 패딩이 아니라 `` 챕터 블록 사이에 끼워진 `` 본문 섹션에서 나옵니다.</p>
+<p>공백은 대기가 아닌 구조적입니다. 섹션은 <code>{spacing.section}</code> 리듬으로 서로 맞대어 있습니다. 장식용 칸막이도 없고, 빈 "호흡실" 밴드도 없으며, 섹션 간 그라데이션 전환도 없습니다. 공기감은 하나의 구성 요소 내부에 넉넉한 패딩이 아니라 <code>{colors.canvas}</code> 챕터 블록 사이에 끼워진 <code>{colors.surface-dark}</code> 본문 섹션에서 나옵니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0 - 플랫 | 테두리 없음, 그림자 없음 | 캔버스 위의 블록, 히어로 장 콘텐츠, 바닥글 열 본문 |</p>
-<p>| 1 - 가는선 테두리 | 1px 솔리드 `` | ``, 표 셀, 비교 패널의 모든 카드 |</p>
-<p>| 2 - 헤어라인이 강함 | 1px 솔리드 `` | ``의 구분선(바닥글 열 규칙, 어두운 카드 가장자리) |</p>
-<p>| 3 - 부드러운 그림자 | _`0 0 5px 0 rgba(0,0,0,0.3)` | 스크롤할 때 고정된 탐색 하단 가장자리, 고정된 CTA 막대 — 매우 드물게 사용됨 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0 - 플랫</td><td>테두리 없음, 그림자 없음</td><td>캔버스 위의 블록, 히어로 장 콘텐츠, 바닥글 열 본문</td></tr><tr><td>1 - 가는선 테두리</td><td>1px 솔리드 <code>{colors.hairline}</code></td><td><code>{colors.canvas}</code>, 표 셀, 비교 패널의 모든 카드</td></tr><tr><td>2 - 헤어라인이 강함</td><td>1px 솔리드 <code>{colors.hairline-strong}</code></td><td><code>{colors.surface-dark}</code>의 구분선(바닥글 열 규칙, 어두운 카드 가장자리)</td></tr><tr><td>3 - 부드러운 그림자</td><td>_<code>0 0 5px 0 rgba(0,0,0,0.3)</code></td><td>스크롤할 때 고정된 탐색 하단 가장자리, 고정된 CTA 막대 — 매우 드물게 사용됨</td></tr></tbody></table>
 <p>NVIDIA 시스템에는 카드나 콘텐츠 표면에 그림자 높이가 사실상 없습니다. 추출된 토큰의 유일한 "그림자"는 끈끈한 크롬 막대의 미묘한 5px 주변입니다. 카드가 들어 올려지지 않습니다. 카드는 가는 테두리가 있는 평평한 직사각형입니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <p>NVIDIA 시스템의 깊이는 CSS 효과가 아닌 사진과 3D 렌더링 영웅 이미지에서 비롯됩니다.</p>
 <ul>
-<li>**히어로 이미지:** 풀 블리드 사진 또는 렌더링된 장면(데이터 센터 하드웨어, 신경망 시각화, 생명 과학 현미경)은 가독성을 위해 어두운 그라데이션 오버레이를 사용하여 히어로 카피 뒤에 있습니다.</li>
-<li>**장식용 모서리 사각형:** 리소스 및 기능 카드의 왼쪽 상단 또는 오른쪽 하단 모서리에 고정된 작은 ``(~12px 단색 `` 정사각형) — 시스템의 유일한 일관된 장식 장치입니다.</li>
-<li>**편집 3D 강조:** 등각투영 또는 와이어프레임 3D 렌더링은 긴 형식의 기사 내부에 일러스트레이션 스타일 채우기로 표시되며 크롬으로 표시되지 않습니다.</li>
+<li><strong>히어로 이미지:</strong> 풀 블리드 사진 또는 렌더링된 장면(데이터 센터 하드웨어, 신경망 시각화, 생명 과학 현미경)은 가독성을 위해 어두운 그라데이션 오버레이를 사용하여 히어로 카피 뒤에 있습니다.</li>
+<li><strong>장식용 모서리 사각형:</strong> 리소스 및 기능 카드의 왼쪽 상단 또는 오른쪽 하단 모서리에 고정된 작은 <code>{component.corner-square}</code>(~12px 단색 <code>{colors.primary}</code> 정사각형) — 시스템의 유일한 일관된 장식 장치입니다.</li>
+<li><strong>편집 3D 강조:</strong> 등각투영 또는 와이어프레임 3D 렌더링은 긴 형식의 기사 내부에 일러스트레이션 스타일 채우기로 표시되며 크롬으로 표시되지 않습니다.</li>
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 0픽셀 | 히어로 장, 바닥글, 어두운 CTA 스트립, 기본 탐색 |</p>
-<p>| _`` | 1픽셀 | 장식용 미세 규칙 및 삽입된 액센트 스트립 |</p>
-<p>| _`` | 2픽셀 | 모든 대화형 요소 — 버튼, 카드, 입력, 알약 탭, 배지 |</p>
-<p>| _`` | 9999px / 50% | 아바타 서클, 소셜 아이콘 도트, 브랜드 워드마크 아이콘 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>히어로 장, 바닥글, 어두운 CTA 스트립, 기본 탐색</td></tr><tr><td>_<code>{rounded.xs}</code></td><td>1픽셀</td><td>장식용 미세 규칙 및 삽입된 액센트 스트립</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>2픽셀</td><td>모든 대화형 요소 — 버튼, 카드, 입력, 알약 탭, 배지</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px / 50%</td><td>아바타 서클, 소셜 아이콘 도트, 브랜드 워드마크 아이콘</td></tr></tbody></table>
 <p>시스템이 공격적으로 각도를 이루고 있습니다. 아바타/아이콘 원 외부에는 2px 반경을 초과하는 요소가 없습니다. 2px는 날카로운 가장자리의 광학적 앨리어싱을 완화하는 데 충분하지만 시스템이 소비자 친화적이 아닌 엔지니어링 등급으로 읽을 수 있을 만큼 작습니다.</p>
 <h4 class="md-h4">사진 기하학</h4>
 <ul>
-<li>**히어로 이미지:** 모바일에서 풀 블리드 16:9(데스크톱)를 4:5 세로로 자르기.</li>
-<li>**카드 이미지:** 리소스 카드 상단의 16:9 썸네일; 제품/SKU 카드용 1:1 정사각형; 사설 카드용 3:2.</li>
-<li>**장식용 모서리 사각형:** 표준 카드의 경우 12×12픽셀, 영웅 설명선에서는 16×16으로 크기가 조정됩니다.</li>
-<li>**아바타/소셜 아이콘:** 1px 가는선이 있는 32~40px 원.</li>
+<li><strong>히어로 이미지:</strong> 모바일에서 풀 블리드 16:9(데스크톱)를 4:5 세로로 자르기.</li>
+<li><strong>카드 이미지:</strong> 리소스 카드 상단의 16:9 썸네일; 제품/SKU 카드용 1:1 정사각형; 사설 카드용 3:2.</li>
+<li><strong>장식용 모서리 사각형:</strong> 표준 카드의 경우 12×12픽셀, 영웅 설명선에서는 16×16으로 크기가 조정됩니다.</li>
+<li><strong>아바타/소셜 아이콘:</strong> 1px 가는선이 있는 32~40px 원.</li>
 </ul>
 <h3 class="md-h3">구성요소</h3>
-<p>> 시스템 정책에 따라 **호버 상태가 문서화되지 않았습니다**. 각 사양은 기본 및 활성/누름에만 적용됩니다. 변형은 머리말에 별도의 `components:` 항목으로 표시됩니다.</p>
+<p>> 시스템 정책에 따라 <strong>호버 상태가 문서화되지 않았습니다</strong>. 각 사양은 기본 및 활성/누름에만 적용됩니다. 변형은 머리말에 별도의 <code>components:</code> 항목으로 표시됩니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 범용 NVIDIA CTA</p>
+<p><strong><code>button-primary</code></strong> — 범용 NVIDIA CTA</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `11px 24px`, 높이 `44px`, 반올림 ``.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button-md}</code>, 패딩 <code>11px 24px</code>, 높이 <code>44px</code>, 반올림 <code>{rounded.sm}</code>.</li>
 <li>시스템에서 가장 많이 반복되는 단일 구성 요소: 히어로 CTA, 어두운 CTA 스트립, 모든 카드 그룹의 "자세히 알아보기", 모든 긴 형식 페이지 하단의 "가입"/"시작하기".</li>
-<li>누른 상태는 `button-primary-active`에 있습니다. 배경은 동일한 텍스트 색상을 사용하여 ``(``)으로 떨어집니다.</li>
+<li>누른 상태는 <code>button-primary-active</code>에 있습니다. 배경은 동일한 텍스트 색상을 사용하여 <code>{colors.primary-dark}</code>(<code>#5a8d00</code>)으로 떨어집니다.</li>
 </ul>
-<p>**`button-outline`** — 밝은 캔버스의 보조</p>
+<p><strong><code>button-outline</code></strong> — 밝은 캔버스의 보조</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 2px 실선 `` 테두리, 유형 ``, 패딩 `11px 13px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 2px 실선 <code>{colors.primary}</code> 테두리, 유형 <code>{typography.button-md}</code>, 패딩 <code>11px 13px</code>, 둥근 <code>{rounded.sm}</code>.</li>
 <li>시스템의 가장 독특한 보조 CTA: NVIDIA 녹색 테두리로 둘러싸인 투명한 창입니다. "문서 읽기", "동영상 보기", "제품 비교"에 사용됩니다. 여전히 브랜드 색상을 얻는 2단계 작업입니다.</li>
 </ul>
-<p>_**`button-outline-on-dark`** — ``</p>에 대한 개요
+<p><strong><code>button-outline-on-dark</code></strong> — <code>{colors.surface-dark}</code></p>에 대한 개요
 <ul>
-<li>배경 투명, 텍스트 ``, 1px 단색 ``, 유형 ``, 반올림 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.on-dark}</code>, 1px 단색 <code>{colors.on-dark}</code>, 유형 <code>{typography.button-md}</code>, 반올림 <code>{rounded.sm}</code>.</li>
 <li>기본 녹색 버튼과 쌍을 이루는 어두운 영웅/바닥글 CTA 스트립에 사용되는 검정색 바탕에 흰색 변형입니다.</li>
 </ul>
-<p>_**`button-ghost-link`** — 인라인 화살표 링크</p>
+<p><strong><code>button-ghost-link</code></strong> — 인라인 화살표 링크</p>
 <ul>
-<li>텍스트 `` 작은 오른쪽 화살표 아이콘이 있는 경우 ``, 배경 없음, 테두리 없음, 둥근 ``을 입력하세요.</li>
-<li> "자세히 알아보기 →" 리소스 카드 및 긴 형식 섹션 블록의 하단에 있는 여유성. 화살표는 ``에 해당하는 처리에 따라 대문자이고 굵게 표시됩니다.</li>
+<li>텍스트 <code>{colors.primary}</code> 작은 오른쪽 화살표 아이콘이 있는 경우 <code>{typography.button-md}</code>, 배경 없음, 테두리 없음, 둥근 <code>{rounded.none}</code>을 입력하세요.</li>
+<li> "자세히 알아보기 →" 리소스 카드 및 긴 형식 섹션 블록의 하단에 있는 여유성. 화살표는 <code>{typography.caption-md}</code>에 해당하는 처리에 따라 대문자이고 굵게 표시됩니다.</li>
 </ul>
-<p>**`button-disabled`**</p>
+<p><strong><code>button-disabled</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 ``, 둥근 `` — 평면 회색.</li>
+<li>배경 <code>{colors.surface-soft}</code>, 텍스트 <code>{colors.ash}</code>, 둥근 <code>{rounded.sm}</code> — 평면 회색.</li>
 </ul>
 <h4 class="md-h4">탭 및 칩</h4>
-<p>**`pill-tab`** + **`pill-tab-active`**</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong></p>
 <ul>
-<li>기본값: 투명한 배경, 텍스트 ``, 유형 ``, 패딩 `10px 18px`, 반올림 ``.</li>
-<li>활성: 배경 ``, 텍스트 `` — 선택 시 탭이 반전됩니다. "최신 AI 리소스" 필터 스트립 및 유사한 세그먼트 컨트롤에 사용됩니다.</li>
+<li>기본값: 투명한 배경, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.button-sm}</code>, 패딩 <code>10px 18px</code>, 반올림 <code>{rounded.sm}</code>.</li>
+<li>활성: 배경 <code>{colors.ink}</code>, 텍스트 <code>{colors.on-dark}</code> — 선택 시 탭이 반전됩니다. "최신 AI 리소스" 필터 스트립 및 유사한 세그먼트 컨트롤에 사용됩니다.</li>
 </ul>
-<p>**`badge-tag`**</p>
+<p><strong><code>badge-tag</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `4px 10px`, 반올림 ``(대문자).</li>
+<li>배경 <code>{colors.surface-soft}</code>, 텍스트 <code>{colors.body}</code>, 유형 <code>{typography.caption-md}</code>, 패딩 <code>4px 10px</code>, 반올림 <code>{rounded.sm}</code>(대문자).</li>
 <li>리소스 카드 상단의 문서 유형/카테고리 라벨("WHITE PAPER", "WEBINAR", "BLOG").</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** + **`text-input-focused`**</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong></p>
 <ul>
-<li>기본값: 배경 ``, 텍스트 ``, 1px 단색 ``, 유형 ``, 패딩 `12px 16px`, 높이 `44px`, 반올림 ``.</li>
-<li>초점: 동일한 표면, 테두리가 2px 실선으로 됨 `` — 녹색 테두리는 시스템의 유일한 초점 신호입니다.</li>
+<li>기본값: 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 1px 단색 <code>{colors.hairline}</code>, 유형 <code>{typography.body-md}</code>, 패딩 <code>12px 16px</code>, 높이 <code>44px</code>, 반올림 <code>{rounded.sm}</code>.</li>
+<li>초점: 동일한 표면, 테두리가 2px 실선으로 됨 <code>{colors.primary}</code> — 녹색 테두리는 시스템의 유일한 초점 신호입니다.</li>
 </ul>
-<p>**`search-input`**</p>
+<p><strong><code>search-input</code></strong></p>
 <ul>
-<li>전역 검색 오버레이에 사용됩니다. `text-input`과 동일하게 처리되지만 높이가 40픽셀이고 왼쪽에 돋보기 문자가 있습니다.</li>
+<li>전역 검색 오버레이에 사용됩니다. <code>text-input</code>과 동일하게 처리되지만 높이가 40픽셀이고 왼쪽에 돋보기 문자가 있습니다.</li>
 </ul>
 <h4 class="md-h4">카드</h4>
-<p>**`product-card`**</p>
+<p><strong><code>product-card</code></strong></p>
 <ul>
-<li>컨테이너: 배경 ``, 1px 단색 ``, 패딩 ``(24px), 반올림 ``.</li>
-<li>레이아웃: 상단의 16:9 제품 이미지, `` 제목, `` 설명, `` 하단의 "자세히 알아보기 →" 어포던스.</li>
-<li>``은 왼쪽 상단에 있습니다.</li>
+<li>컨테이너: 배경 <code>{colors.canvas}</code>, 1px 단색 <code>{colors.hairline}</code>, 패딩 <code>{spacing.xl}</code>(24px), 반올림 <code>{rounded.sm}</code>.</li>
+<li>레이아웃: 상단의 16:9 제품 이미지, <code>{typography.card-title}</code> 제목, <code>{typography.body-sm}</code> 설명, <code>{component.button-ghost-link}</code> 하단의 "자세히 알아보기 →" 어포던스.</li>
+<li><code>{component.corner-square}</code>은 왼쪽 상단에 있습니다.</li>
 </ul>
-<p>**`feature-card`**</p>
+<p><strong><code>feature-card</code></strong></p>
 <ul>
-<li>컨테이너: 배경 ``, 1px 단색 ``, 패딩 ``(32px), 반올림 ``.</li>
-<li>레이아웃: `` 상단에 아이콘(22~24픽셀의 멋진 글꼴), 그 뒤에 `` 제목 및 `` 본문이 옵니다.</li>
+<li>컨테이너: 배경 <code>{colors.canvas}</code>, 1px 단색 <code>{colors.hairline}</code>, 패딩 <code>{spacing.xxl}</code>(32px), 반올림 <code>{rounded.sm}</code>.</li>
+<li>레이아웃: <code>{colors.primary}</code> 상단에 아이콘(22~24픽셀의 멋진 글꼴), 그 뒤에 <code>{typography.heading-md}</code> 제목 및 <code>{typography.body-md}</code> 본문이 옵니다.</li>
 <li>제품 기능("에이전트 AI", "데이터 과학", "추론", "대화형 AI")을 설명하는 3-up 또는 4-up 그리드에 사용됩니다.</li>
 </ul>
-<p>**`resource-card`**</p>
+<p><strong><code>resource-card</code></strong></p>
 <ul>
-<li>컨테이너: 배경 ``, 1px 단색 ``, 패딩 ``, 반올림 ``.</li>
-<li>헤더 스트립: `` 문서 유형 라벨.</li>
-<li>본문: 3:2 미리보기 이미지, `` 제목, `` 설명.</li>
-<li>바닥글: ``.</li>에 오른쪽을 가리키는 갈매기형이 있는 고스트 링크 "자세히 알아보기 →"
-</ul>
-<p>**`callout-stat`**</p>
+<li>컨테이너: 배경 <code>{colors.canvas}</code>, 1px 단색 <code>{colors.hairline}</code>, 패딩 <code>{spacing.xl}</code>, 반올림 <code>{rounded.sm}</code>.</li>
+<li>헤더 스트립: <code>{component.badge-tag}</code> 문서 유형 라벨.</li>
+<li>본문: 3:2 미리보기 이미지, <code>{typography.card-title}</code> 제목, <code>{typography.body-sm}</code> 설명.</li>
+<li>바닥글: <code>{colors.primary}</code>.에 오른쪽을 가리키는 갈매기형이 있는 고스트 링크 "자세히 알아보기 →"
+</li></ul>
+<p><strong><code>callout-stat</code></strong></p>
 <ul>
-<li>배경 `` 1픽셀 헤어라인 ``, 패딩 ``, 반올림 ``.</li>
-<li>대규모 ``(36px) 숫자 `` 뒤에 `` 캡션("4배 더 빠른 교육", "60% 더 낮은 비용" 등)이 표시됩니다. 긴 형식의 업계 페이지 내에서 사용됩니다.</li>
+<li>배경 <code>{colors.canvas}</code> 1픽셀 헤어라인 <code>{colors.hairline}</code>, 패딩 <code>{spacing.xxl}</code>, 반올림 <code>{rounded.sm}</code>.</li>
+<li>대규모 <code>{typography.display-lg}</code>(36px) 숫자 <code>{colors.primary}</code> 뒤에 <code>{typography.body-md}</code> 캡션("4배 더 빠른 교육", "60% 더 낮은 비용" 등)이 표시됩니다. 긴 형식의 업계 페이지 내에서 사용됩니다.</li>
 </ul>
 <h4 class="md-h4">영웅 및 CTA 스트립</h4>
-<p>**`hero-card-dark`**</p>
+<p><strong><code>hero-card-dark</code></strong></p>
 <ul>
-<li>배경 `` 풀 블리드 16:9 사진/3D 이미지 및 어두운 그라데이션 오버레이 포함; 왼쪽에 슬롯을 복사하세요.</li>
-<li>`` 헤드라인 ``, `` 하위 헤드, 단일 `` CTA(경우에 따라 ``와 쌍을 이룸).</li>
+<li>배경 <code>{colors.surface-dark}</code> 풀 블리드 16:9 사진/3D 이미지 및 어두운 그라데이션 오버레이 포함; 왼쪽에 슬롯을 복사하세요.</li>
+<li><code>{typography.display-xl}</code> 헤드라인 <code>{colors.on-dark}</code>, <code>{typography.heading-lg}</code> 하위 헤드, 단일 <code>{component.button-primary}</code> CTA(경우에 따라 <code>{component.button-outline-on-dark}</code>와 쌍을 이룸).</li>
 <li>모든 기본 방문 페이지의 상단을 고정합니다.</li>
 </ul>
-<p>**`cta-strip-dark`**</p>
+<p><strong><code>cta-strip-dark</code></strong></p>
 <ul>
-<li>히어로와 표면은 동일하지만 `` 헤드라인 + 단일 CTA를 사용하여 1행 밴드로 압축되었습니다.</li>
+<li>히어로와 표면은 동일하지만 <code>{typography.heading-xl}</code> 헤드라인 + 단일 CTA를 사용하여 1행 밴드로 압축되었습니다.</li>
 <li>콘텐츠 섹션 사이에 '시작할 준비가 되셨나요?' 브리지.</li>
 </ul>
 <h4 class="md-h4">장식</h4>
-<p>**`corner-square`**</p>
+<p><strong><code>corner-square</code></strong></p>
 <ul>
-<li>12×12px 단색 `` 정사각형이 카드 모서리에 고정되어 있습니다. 브랜드의 시그니처 장식 모티브입니다.</li>
+<li>12×12px 단색 <code>{colors.primary}</code> 정사각형이 카드 모서리에 고정되어 있습니다. 브랜드의 시그니처 장식 모티브입니다.</li>
 <li>리소스 카드, 기능 카드 및 편집 설명선에 사용됩니다. 위치는 다양하지만(왼쪽 위, 오른쪽 아래) 크기와 색상은 동일합니다.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**`utility-bar`**</p>
+<p><strong><code>utility-bar</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 ``, 높이 32px, 유형 ``, 반올림 ``.</li>
+<li>배경 <code>{colors.surface-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 높이 32px, 유형 <code>{typography.caption-sm}</code>, 반올림 <code>{rounded.none}</code>.</li>
 <li>오른쪽 정렬 클러스터: 로케일 선택기 / "로그인" / "계정". 항상 페이지 맨 위에 표시됩니다.</li>
 </ul>
-<p>**`primary-nav`**</p>
+<p><strong><code>primary-nav</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 ``, 높이 64px, 유형 ``, 반올림 ``.</li>
+<li>배경 <code>{colors.surface-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 높이 64px, 유형 <code>{typography.body-strong}</code>, 반올림 <code>{rounded.none}</code>.</li>
 <li>레이아웃: 왼쪽의 NVIDIA 워드마크, 중앙 탐색 행("제품/솔루션/산업/자원/지원/회사"), 오른쪽 클러스터(검색 문자 + "로그인" 버튼 + 녹색 CTA "시작하기").</li>
 </ul>
-<p>**`breadcrumb-bar`**</p>
+<p><strong><code>breadcrumb-bar</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 ``, 높이 48px, 유형 ``(대문자).</li>
-<li>모든 내부 페이지의 기본 탐색 메뉴 바로 아래에 위치합니다. ``.</li>의 갈매기형 구분 기호
+<li>배경 <code>{colors.surface-soft}</code>, 텍스트 <code>{colors.body}</code>, 높이 48px, 유형 <code>{typography.caption-md}</code>(대문자).</li>
+<li>모든 내부 페이지의 기본 탐색 메뉴 바로 아래에 위치합니다. <code>{colors.mute}</code>.</li>의 갈매기형 구분 기호
 </ul>
-<p>**`sub-nav-strip`**</p>
+<p><strong><code>sub-nav-strip</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 ``, 높이 56px, 유형 ``, 반올림 ``.</li>
+<li>배경 <code>{colors.surface-soft}</code>, 텍스트 <code>{colors.ink}</code>, 높이 56px, 유형 <code>{typography.button-md}</code>, 반올림 <code>{rounded.none}</code>.</li>
 <li>콘텐츠 위에 고정된 섹션별 탐색(예: "헬스케어 → 약물 발견/의료 영상/유전체학/환자 치료").</li>
 </ul>
-<p>**상단 탐색(모바일)**</p>
+<p><strong>상단 탐색(모바일)</strong></p>
 <ul>
 <li>햄버거 메뉴 아이콘(왼쪽), NVIDIA 워드마크(가운데), 검색 + 로케일 아이콘(오른쪽). 기본 탐색은 오른쪽에서 미끄러지는 전체 화면 창으로 축소됩니다.</li>
 </ul>
 <h4 class="md-h4">바닥글</h4>
-<p>**`footer-section`**</p>
+<p><strong><code>footer-section</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ``(64px) 세로/48px 가로, 반올림 ``.</li>
-<li>레이아웃: `` ``의 열 헤더와 `` ``.</li>의 링크 목록이 있는 6열 링크 그리드(제품/소프트웨어/리소스/회사 정보/솔루션/지원)
-<li>열 아래: 소셜 아이콘 스트립 + 로캘 선택기 + ``(대문자) ``.</li>의 법률/개인 정보 보호 세부 항목 행
+<li>배경 <code>{colors.surface-dark}</code>, 텍스트 <code>{colors.on-dark-mute}</code>, 패딩 <code>{spacing.section}</code>(64px) 세로/48px 가로, 반올림 <code>{rounded.none}</code>.</li>
+<li>레이아웃: <code>{typography.body-strong}</code> <code>{colors.on-dark}</code>의 열 헤더와 <code>{typography.body-sm}</code> <code>{colors.on-dark-mute}</code>.</li>의 링크 목록이 있는 6열 링크 그리드(제품/소프트웨어/리소스/회사 정보/솔루션/지원)
+<li>열 아래: 소셜 아이콘 스트립 + 로캘 선택기 + <code>{typography.utility-xs}</code>(대문자) <code>{colors.mute}</code>.</li>의 법률/개인 정보 보호 세부 항목 행
 </ul>
 <h4 class="md-h4">인라인</h4>
-<p>**`link-inline`**</p>
+<p><strong><code>link-inline</code></strong></p>
 <ul>
-<li>본문 앵커 링크: `` 밑줄이 있는 텍스트. 시스템의 유일한 파란색 — `` 단락 내부의 인라인 링크를 제외하고는 어디에도 나타나지 않습니다.</li>
+<li>본문 앵커 링크: <code>{colors.link-blue}</code> 밑줄이 있는 텍스트. 시스템의 유일한 파란색 — <code>{typography.body-md}</code> 단락 내부의 인라인 링크를 제외하고는 어디에도 나타나지 않습니다.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하라</h4>
 <ul>
-<li>기본 CTA, 활성 상태, 장식적인 모서리 사각형 및 NVIDIA 워드마크 자체를 위해 ``을 예약하세요. 소중한 자원으로 여기십시오.</li>
-<li>``의 영웅/바닥글 장과 ``의 본문 섹션 — 페이지 아래에서 예측 가능한 리듬으로 번갈아 표시됩니다.</li>
-<li>재사용 가능한 모든 카드의 한쪽 모서리에 ``을 고정하세요. 시스템의 식별 태그입니다.</li>
-<li>모든 대화형 요소에 ``(2px)을 사용하세요. 0으로 가지 말고, 4를 넘지 마십시오.</li>
-<li>색상 색조가 아닌 글꼴 두께(400 대 700)와 크기로 계층 구조를 구축합니다. 본문 텍스트는 문맥에 관계없이 `` 또는 ``로 유지됩니다.</li>
-<li>콘텐츠 섹션을 사이에 장식 구분선 없이 ``(64px) 리듬으로 쌓으세요.</li>
-<li>기본 + 보조 작업 쌍에 대해 ``(녹색 채우기)을 ``(녹색 테두리)와 쌍으로 만듭니다.</li>
+<li>기본 CTA, 활성 상태, 장식적인 모서리 사각형 및 NVIDIA 워드마크 자체를 위해 <code>{colors.primary}</code>을 예약하세요. 소중한 자원으로 여기십시오.</li>
+<li><code>{colors.surface-dark}</code>의 영웅/바닥글 장과 <code>{colors.canvas}</code>의 본문 섹션 — 페이지 아래에서 예측 가능한 리듬으로 번갈아 표시됩니다.</li>
+<li>재사용 가능한 모든 카드의 한쪽 모서리에 <code>{component.corner-square}</code>을 고정하세요. 시스템의 식별 태그입니다.</li>
+<li>모든 대화형 요소에 <code>{rounded.sm}</code>(2px)을 사용하세요. 0으로 가지 말고, 4를 넘지 마십시오.</li>
+<li>색상 색조가 아닌 글꼴 두께(400 대 700)와 크기로 계층 구조를 구축합니다. 본문 텍스트는 문맥에 관계없이 <code>{colors.ink}</code> 또는 <code>{colors.body}</code>로 유지됩니다.</li>
+<li>콘텐츠 섹션을 사이에 장식 구분선 없이 <code>{spacing.section}</code>(64px) 리듬으로 쌓으세요.</li>
+<li>기본 + 보조 작업 쌍에 대해 <code>{component.button-primary}</code>(녹색 채우기)을 <code>{component.button-outline}</code>(녹색 테두리)와 쌍으로 만듭니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
 <li>카드나 콘텐츠 표면에 그림자를 추가하지 마세요. 유일하게 허용되는 그림자는 고정 크롬의 5px 주변 그림자입니다.</li>
-<li>CTA에서 ``을 ``, `` 또는 다른 녹색으로 대체하지 마세요. 브랜드 그린이 정확합니다.</li>
-<li>인라인 본문-산문 링크 외부에서 ``을 사용하지 마세요. 버튼색상도 아니고 크롬색상도 아닙니다.</li>
-<li>형상을 부드럽게 하지 마세요. 아바타와 소셜 아이콘을 제외하고 알약 버튼, 둥근 카드, `` 이상은 없습니다.</li>
-<li>영웅 ``을 대칭적으로 채우지 마세요. 복사는 왼쪽 1/3을 포옹합니다. 이미지가 오른쪽을 채웁니다.</li>
+<li>CTA에서 <code>{colors.success-deep}</code>을 <code>{colors.accent-green-pale}</code>, <code>{colors.primary}</code> 또는 다른 녹색으로 대체하지 마세요. 브랜드 그린이 정확합니다.</li>
+<li>인라인 본문-산문 링크 외부에서 <code>{colors.link-blue}</code>을 사용하지 마세요. 버튼색상도 아니고 크롬색상도 아닙니다.</li>
+<li>형상을 부드럽게 하지 마세요. 아바타와 소셜 아이콘을 제외하고 알약 버튼, 둥근 카드, <code>{rounded.lg}</code> 이상은 없습니다.</li>
+<li>영웅 <code>{component.hero-card-dark}</code>을 대칭적으로 채우지 마세요. 복사는 왼쪽 1/3을 포옹합니다. 이미지가 오른쪽을 채웁니다.</li>
 <li>다양성을 위해 두 번째 강조 색상을 추가하지 마세요. 시스템은 의도적으로 단색입니다.</li>
-<li>녹색 바탕의 흰색이 사진 내용과 충돌하는 `` 배경에 ``을(를) 넣지 마십시오. 대신 ``을(를) 사용하고 어두운 표면을 위해 채우기를 남겨 두십시오.</li>
+<li>녹색 바탕의 흰색이 사진 내용과 충돌하는 <code>{component.button-primary}</code> 배경에 <code>{colors.canvas}</code>을(를) 넣지 마십시오. 대신 <code>{component.button-outline}</code>을(를) 사용하고 어두운 표면을 위해 채우기를 남겨 두십시오.</li>
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 울트라와이드 | 1920px+ | 콘텐츠 최대 너비는 1280px로 유지됩니다. 외부 홈통은 ~80px까지 커집니다 |</p>
-<p>| 데스크탑 대형 | 1440px | 기본 데스크탑 레이아웃 — 4업 카드 그리드, 6열 바닥글 |</p>
-<p>| 데스크탑 | 1280px | 외부 홈통이 약간 더 좁고 대형과 동일함 |</p>
-<p>| 데스크톱 소형 ​​| 1024px | 4장 카드는 3장으로 축소됩니다. 하위 탐색은 수평으로 유지됩니다 |</p>
-<p>| 태블릿 | 768px | 3개짜리 카드는 2개짜리 카드로 축소됩니다. 기본 탐색이 햄버거 서랍이 됩니다 |</p>
-<p>| 모바일 | 480px | 단일 열의 모든 것; 바닥글 열이 아코디언으로 축소됨 |</p>
-<p>| 모바일 좁은 | 320px | 영웅 `` 크기는 48px → 32px |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>울트라와이드</td><td>1920px+</td><td>콘텐츠 최대 너비는 1280px로 유지됩니다. 외부 홈통은 ~80px까지 커집니다</td></tr><tr><td>데스크탑 대형</td><td>1440px</td><td>기본 데스크탑 레이아웃 — 4업 카드 그리드, 6열 바닥글</td></tr><tr><td>데스크탑</td><td>1280px</td><td>외부 홈통이 약간 더 좁고 대형과 동일함</td></tr><tr><td>데스크톱 소형 ​​</td><td>1024px</td><td>4장 카드는 3장으로 축소됩니다. 하위 탐색은 수평으로 유지됩니다</td></tr><tr><td>태블릿</td><td>768px</td><td>3개짜리 카드는 2개짜리 카드로 축소됩니다. 기본 탐색이 햄버거 서랍이 됩니다</td></tr><tr><td>모바일</td><td>480px</td><td>단일 열의 모든 것; 바닥글 열이 아코디언으로 축소됨</td></tr><tr><td>모바일 좁은</td><td>320px</td><td>영웅 <code>{typography.display-xl}</code> 크기는 48px → 32px</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
-<p>모든 대화형 요소는 WCAG AA(≥ 44×44px)를 충족합니다. ``은 24px 가로 패딩으로 높이 44px에 위치합니다. ``는 44px에 위치합니다. ``는 높이가 ~40픽셀이고 적중 대상 패딩이 44픽셀로 확장되었습니다. ``은 44px 표준과 일치합니다. 바닥글 링크는 링크 길이에 따라 탭 타겟을 ~36~44픽셀로 유지하기 위해 8~12픽셀의 세로 패딩이 포함된 줄 높이 18~20픽셀입니다.</p>
+<p>모든 대화형 요소는 WCAG AA(≥ 44×44px)를 충족합니다. <code>{component.button-primary}</code>은 24px 가로 패딩으로 높이 44px에 위치합니다. <code>{component.text-input}</code>는 44px에 위치합니다. <code>{component.pill-tab}</code>는 높이가 ~40픽셀이고 적중 대상 패딩이 44픽셀로 확장되었습니다. <code>{component.button-outline}</code>은 44px 표준과 일치합니다. 바닥글 링크는 링크 길이에 따라 탭 타겟을 ~36~44픽셀로 유지하기 위해 8~12픽셀의 세로 패딩이 포함된 줄 높이 18~20픽셀입니다.</p>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**기본 탐색:** 데스크탑 중앙 클러스터 → 768px의 태블릿 햄버거 서랍.</li>
-<li>**카드 그리드:** 4등분 → 3등분 → 2등분 → 1등분(1024, 768 및 480px); 모바일에서는 여백이 24픽셀에서 16픽셀로 줄어듭니다.</li>
-<li>**바닥글:** 6업 링크 열 → 태블릿에서 2업 → 모바일에서 전체 아코디언(각 열 헤더는 탭하여 펼치는 행이 됨).</li>
-<li>**히어로 문구:** 데스크톱 ``(48px) → 태블릿 36px → 모바일 32px; 줄 높이가 1.25.</li>로 유지됩니다.
-<li>**하위 탐색 스트립:** 데스크톱 가로 앵커 행 → 태블릿 가로 스크롤 → 모바일이 선택 드롭다운으로 축소됩니다.</li>
-<li>**섹션 패딩:** ``(64px) 데스크톱 → 48px 태블릿 → 32px 모바일.</li>
-<li>**긴 형식의 텍스트:** 데스크톱 60/40 본문+사이드바 → 사이드바가 하단으로 푸시된 태블릿/모바일 단일 열.</li>
+<li><strong>기본 탐색:</strong> 데스크탑 중앙 클러스터 → 768px의 태블릿 햄버거 서랍.</li>
+<li><strong>카드 그리드:</strong> 4등분 → 3등분 → 2등분 → 1등분(1024, 768 및 480px); 모바일에서는 여백이 24픽셀에서 16픽셀로 줄어듭니다.</li>
+<li><strong>바닥글:</strong> 6업 링크 열 → 태블릿에서 2업 → 모바일에서 전체 아코디언(각 열 헤더는 탭하여 펼치는 행이 됨).</li>
+<li><strong>히어로 문구:</strong> 데스크톱 <code>{typography.display-xl}</code>(48px) → 태블릿 36px → 모바일 32px; 줄 높이가 1.25.</li>로 유지됩니다.
+<li><strong>하위 탐색 스트립:</strong> 데스크톱 가로 앵커 행 → 태블릿 가로 스크롤 → 모바일이 선택 드롭다운으로 축소됩니다.</li>
+<li><strong>섹션 패딩:</strong> <code>{spacing.section}</code>(64px) 데스크톱 → 48px 태블릿 → 32px 모바일.</li>
+<li><strong>긴 형식의 텍스트:</strong> 데스크톱 60/40 본문+사이드바 → 사이드바가 하단으로 푸시된 태블릿/모바일 단일 열.</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
@@ -930,331 +861,294 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성 요소에만 집중하세요. 머리말에서 YAML 항목을 가져와서 모든 속성이 해결되는지 확인하세요.</p>
-<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(``, ``, ``). 다른 말로 표현하지 마세요.</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md` 실행 — `broken-ref`, `contrast-ratio` 및 `orphaned-tokens` 경고 플래그는 자동으로 문제를 표시합니다.</p>
-<p>4. 새 변형을 별도의 구성 요소 항목(`-active`, `-disabled`, `-focused`)으로 추가합니다. 산문 안에 묻어두지 마세요.</p>
-<p>5. 기본 본문은 ``입니다. 강조하려면 ``에 도달하세요. ``은 영웅 장 헤드라인용으로만 예약하세요.</p>
-<p>6. 뷰포트당 _``을 부족하게 유지합니다. 동일한 접힌 부분에 두 개 이상의 녹색 CTA가 나타나면 하나를 ``으로 무력화합니다.</p>
+<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.primary}</code>, <code>{component.button-primary-active}</code>, <code>{rounded.sm}</code>). 다른 말로 표현하지 마세요.</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code> 실행 — <code>broken-ref</code>, <code>contrast-ratio</code> 및 <code>orphaned-tokens</code> 경고 플래그는 자동으로 문제를 표시합니다.</p>
+<p>4. 새 변형을 별도의 구성 요소 항목(<code>-active</code>, <code>-disabled</code>, <code>-focused</code>)으로 추가합니다. 산문 안에 묻어두지 마세요.</p>
+<p>5. 기본 본문은 <code>{typography.body-md}</code>입니다. 강조하려면 <code>{typography.body-strong}</code>에 도달하세요. <code>{typography.display-xl}</code>은 영웅 장 헤드라인용으로만 예약하세요.</p>
+<p>6. 뷰포트당 _<code>{colors.primary}</code>을 부족하게 유지합니다. 동일한 접힌 부분에 두 개 이상의 녹색 CTA가 나타나면 하나를 <code>{component.button-outline}</code>으로 무력화합니다.</p>
 <p>7. 새로운 컴포넌트를 도입할 때, 새로운 토큰을 추가하기 전에 기존 카드 + 2px 반경 + 모서리 사각형 + 녹색 CTA 어휘로 표현할 수 있는지 물어보세요. 시스템의 장점은 새로운 시스템이 거의 필요하지 않다는 것입니다.</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
-<li>**캡처되지 않은 모바일 스크린샷** — 반응형 동작은 데스크톱 증거와 문서화된 중단점 스택에서 NVIDIA의 알려진 모바일 패턴(햄버거 서랍, 아코디언 바닥글, 1업 카드 그리드, 히어로 다운스케일)을 합성합니다.</li>
-<li>**호버 상태는 시스템 정책에 의해 문서화되지 않았습니다**.</li>
-<li>**로케일 선택기 오버레이 이외의 대화상자/모달 스타일**은 캡처된 표면에 표시되지 않습니다.</li>
-<li>**전체 가입/연락처 양식을 위한 양식 필드 스타일**은 캡처된 표면에 존재하지 않습니다. 인라인 검색 및 기본 텍스트 입력만 문서화되어 있습니다.</li>
-<li>**로그인/인증된 크롬** 캡처된 페이지에 없습니다.</li>
+<li><strong>캡처되지 않은 모바일 스크린샷</strong> — 반응형 동작은 데스크톱 증거와 문서화된 중단점 스택에서 NVIDIA의 알려진 모바일 패턴(햄버거 서랍, 아코디언 바닥글, 1업 카드 그리드, 히어로 다운스케일)을 합성합니다.</li>
+<li><strong>호버 상태는 시스템 정책에 의해 문서화되지 않았습니다</strong>.</li>
+<li><strong>로케일 선택기 오버레이 이외의 대화상자/모달 스타일</strong>은 캡처된 표면에 표시되지 않습니다.</li>
+<li><strong>전체 가입/연락처 양식을 위한 양식 필드 스타일</strong>은 캡처된 표면에 존재하지 않습니다. 인라인 검색 및 기본 텍스트 입력만 문서화되어 있습니다.</li>
+<li><strong>로그인/인증된 크롬</strong> 캡처된 페이지에 없습니다.</li>
 </ul></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
-<p>NVIDIA のマーケティング システムは、グラフィック デザインを学んだエンジニアリング ドキュメントのように構築されています。各ページは、紙のように白いグリッド上に配置された、濃密な事実情報の構造化されたカスケードであり、濃い黒のヒーロー/フッター チャプターによって上下が囲まれています。システム全体にはアクセント カラーが 1 つだけあり、それがすべての仕事を行っています。NVIDIA グリーン (`` — ``) は、すべてのプライマリ CTA、すべてのアクティブなタブ、暗い表面上のすべてのリンク アフォーダンス、およびカード コンテナをマークする小さな装飾的な角の四角形に使用されます。他に注目を集めるものはありません。</p>
-<p>_このシステムの特徴は、極端なタイポグラフィーの抑制と、ほとんど懲罰的なほど角張ったジオメトリから来ています。すべてのコンテナー、ボタン、および画像は `` (2px) を使用します。これは、かろうじて存在するもののゼロにはならないトークンであり、温かみのある消費者向けソフトウェアではなく、CAD 出力の正確で技術的な雰囲気をシステムに与えます。カードは、プレーン `` 上にヘアライン `` の境界線 (影なし、高さなし) があり、8 ピクセルベースの狭い間隔のリズムで区切られています。長い形式のページでは、装飾的な区切りをまったく導入することなく、これらのカードを 6 ～ 10 枚重ねて複数列のテクニカル グリッドを作成します。</p>
-<p>黒いキャンバスのヒーローとフッターのチャプターは、システムの「見出しの瞬間」です。__CODEBCK_849___の見出しコピーが白で配置され、単一の緑色のCTAボタン、および唯一の装飾として小さな緑色の角の四角形が配置された単一のフルブリード写真または3Dレンダリング画像です。それ以外はすべて従属です。</p>
-<p>**主な特徴:**</p>
+<p>NVIDIA のマーケティング システムは、グラフィック デザインを学んだエンジニアリング ドキュメントのように構築されています。各ページは、紙のように白いグリッド上に配置された、濃密な事実情報の構造化されたカスケードであり、濃い黒のヒーロー/フッター チャプターによって上下が囲まれています。システム全体にはアクセント カラーが 1 つだけあり、それがすべての仕事を行っています。NVIDIA グリーン (<code>{colors.primary}</code> — <code>#76b900</code>) は、すべてのプライマリ CTA、すべてのアクティブなタブ、暗い表面上のすべてのリンク アフォーダンス、およびカード コンテナをマークする小さな装飾的な角の四角形に使用されます。他に注目を集めるものはありません。</p>
+<p>_このシステムの特徴は、極端なタイポグラフィーの抑制と、ほとんど懲罰的なほど角張ったジオメトリから来ています。すべてのコンテナー、ボタン、および画像は <code>{rounded.sm}</code> (2px) を使用します。これは、かろうじて存在するもののゼロにはならないトークンであり、温かみのある消費者向けソフトウェアではなく、CAD 出力の正確で技術的な雰囲気をシステムに与えます。カードは、プレーン <code>{colors.canvas}</code> 上にヘアライン <code>{colors.hairline}</code> の境界線 (影なし、高さなし) があり、8 ピクセルベースの狭い間隔のリズムで区切られています。長い形式のページでは、装飾的な区切りをまったく導入することなく、これらのカードを 6 ～ 10 枚重ねて複数列のテクニカル グリッドを作成します。</p>
+<p>黒いキャンバスのヒーローとフッターのチャプターは、システムの「見出しの瞬間」です。<code>{typography.display-xl}</code>の見出しコピーが白で配置され、単一の緑色のCTAボタン、および唯一の装飾として小さな緑色の角の四角形が配置された単一のフルブリード写真または3Dレンダリング画像です。それ以外はすべて従属です。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>単一アクセント システム: `` には、すべての CTA、アクティブな状態、装飾モチーフが含まれます。残りはモノクロ黒/白/グレーです。</li>
-<li>2 モード サーフェス アーキテクチャ: ヒーロー/フッター チャプター用 ``。 `` 本文 — ページの下に予測可能なリズムで交互に表示</li>
-<li>超角度ジオメトリ: すべてのインタラクティブ要素の `` (2px)。ピルボタン、丸いカード、ソフトクロムはありません。</li>
-<li>NVIDIA-EMEA 独自のサンセリフ (ウェイト 400 および 700)、__CODEBCK_854___ (10 ピクセル) から `` (48 ピクセル)</li> までの 12 層階層にわたってスケーリング
-<li>カード ライブラリは、分離のための影ではなく、ヘアライン__CODEBCK_856___の境界線と__CODEBCK_857___背景に重点を置いています</li>
-<li>特徴的な装飾要素: リソース カードと機能カードの 1 隅に固定された小さな `` (約 12 ピクセルの緑色の四角形)</li>
-<li>__CODEBCK_859___ に 4 ～ 6 個のリンク列を備えた高密度の複数列フッター — すべてのページは同じ構造化グローバル ナビゲーションで閉じられます</li>
+<li>単一アクセント システム: <code>{colors.primary}</code> には、すべての CTA、アクティブな状態、装飾モチーフが含まれます。残りはモノクロ黒/白/グレーです。</li>
+<li>2 モード サーフェス アーキテクチャ: ヒーロー/フッター チャプター用 <code>{colors.surface-dark}</code>。 <code>{colors.canvas}</code> 本文 — ページの下に予測可能なリズムで交互に表示</li>
+<li>超角度ジオメトリ: すべてのインタラクティブ要素の <code>{rounded.sm}</code> (2px)。ピルボタン、丸いカード、ソフトクロムはありません。</li>
+<li>NVIDIA-EMEA 独自のサンセリフ (ウェイト 400 および 700)、<code>{typography.utility-xs}</code> (10 ピクセル) から <code>{typography.display-xl}</code> (48 ピクセル) までの 12 層階層にわたってスケーリング
+</li><li>カード ライブラリは、分離のための影ではなく、ヘアライン<code>{colors.hairline}</code>の境界線と<code>{colors.surface-soft}</code>背景に重点を置いています</li>
+<li>特徴的な装飾要素: リソース カードと機能カードの 1 隅に固定された小さな <code>{component.corner-square}</code> (約 12 ピクセルの緑色の四角形)</li>
+<li><code>{colors.surface-dark}</code> に 4 ～ 6 個のリンク列を備えた高密度の複数列フッター — すべてのページは同じ構造化グローバル ナビゲーションで閉じられます</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> **ソース ページ:** `/tr-tr/` (プライマリ ホームページ)、__CODEBCK_861___、__CODEBCK_862___、__CODEBCK_863___。クロム パレットは 4 つすべてで同じです。写真とコピーのみが異なります。</p>
+<p>> <strong>ソース ページ:</strong> <code>/tr-tr/</code> (プライマリ ホームページ)、<code>/en-eu/industries/healthcare-life-sciences/</code>、<code>/en-eu/solutions/ai/</code>、<code>/en-eu/ai/foundry/</code>。クロム パレットは 4 つすべてで同じです。写真とコピーのみが異なります。</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>_**NVIDIA グリーン** (`` — ``): ブランド。 すべてのプライマリ CTA、すべてのアクティブ状態、暗い表面上のすべてのリンク アフォーダンス、すべてのコーナー スクエア、およびブランド ワードマーク自体。</li>
-<li>_**NVIDIA グリーン ダーク** (`` — ``): 主ボタンが押された状態 — ブランド グリーンより 1 ノッチ深い。</li>
-<li>**アクセント グリーン ペール** (`` — ``): 編集上の吹き出しや装飾的なマイクロ ブロックで使用される珍しいハイライトの色合い。 Chrome では決して使用しないでください。</li>
+<li><strong>NVIDIA グリーン</strong> (<code>{colors.primary}</code> — <code>#76b900</code>): ブランド。 すべてのプライマリ CTA、すべてのアクティブ状態、暗い表面上のすべてのリンク アフォーダンス、すべてのコーナー スクエア、およびブランド ワードマーク自体。</li>
+<li><strong>NVIDIA グリーン ダーク</strong> (<code>{colors.primary-dark}</code> — <code>#5a8d00</code>): 主ボタンが押された状態 — ブランド グリーンより 1 ノッチ深い。</li>
+<li><strong>アクセント グリーン ペール</strong> (<code>{colors.accent-green-pale}</code> — <code>#bff230</code>): 編集上の吹き出しや装飾的なマイクロ ブロックで使用される珍しいハイライトの色合い。 Chrome では決して使用しないでください。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**ページ キャンバス** (`` — ``): 各ページの本文。カードはヘアライン ルールでその上に直接配置されます。</li>
-<li>**ソフト サーフェス** (`` — ``): ブレッドクラム ストリップ、サブナビゲーション、並列比較パネル、交互行の背景。</li>
-<li>**ブラック キャンバス** (`` — ``): ヒーロー チャプター、ダーク CTA ストリップ、フッター、プライマリ ナビゲーション。 システムの「フレーム」色。</li>
-<li>**サーフェス エレベーテッド** (`` — ``): フッター内のネストされた暗いパネル (列分割線、細字バー)。</li>
-<li>**ヘアライン** (`` — ``): 1 ピクセルのカード境界線、テーブル ルール、フッター リンク セクション間の区切り線。</li>
-<li>**ヘアライン強** (`` — ``): 暗い表面上の 1 ピクセルの区切り線 (フッター列ルール、ダークモード カードの端)。</li>
+<li><strong>ページ キャンバス</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): 各ページの本文。カードはヘアライン ルールでその上に直接配置されます。</li>
+<li><strong>ソフト サーフェス</strong> (<code>{colors.surface-soft}</code> — <code>#f7f7f7</code>): ブレッドクラム ストリップ、サブナビゲーション、並列比較パネル、交互行の背景。</li>
+<li><strong>ブラック キャンバス</strong> (<code>{colors.surface-dark}</code> — <code>#000000</code>): ヒーロー チャプター、ダーク CTA ストリップ、フッター、プライマリ ナビゲーション。 システムの「フレーム」色。</li>
+<li><strong>サーフェス エレベーテッド</strong> (<code>{colors.surface-elevated}</code> — <code>#1a1a1a</code>): フッター内のネストされた暗いパネル (列分割線、細字バー)。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — <code>#cccccc</code>): 1 ピクセルのカード境界線、テーブル ルール、フッター リンク セクション間の区切り線。</li>
+<li><strong>ヘアライン強</strong> (<code>{colors.hairline-strong}</code> — <code>#5e5e5e</code>): 暗い表面上の 1 ピクセルの区切り線 (フッター列ルール、ダークモード カードの端)。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — ``): ``の見出しと本文。</li>
-<li>**本文** (`` — ``): 純粋な黒では重すぎる長い形式の段落テキスト。</li>
-<li>**ミュート** (`` — ``): メタデータ、ブレッドクラム区切り文字、フッターの著作権。</li>
-<li>**ストーン** (`` — ``): 最も強調されていないテキストと無効な状態。</li>
-<li>**アッシュ** (`` — ``): アイコンの色と薄いユーティリティ テキストが無効になりました。</li>
-<li>**オンダーク** (`` — ``): ``.</li> のプライマリ テキスト
-<li>**ダークミュート時** (`` — `rgba(255,255,255,0.7)`): セカンダリ フッター リンク テキストとダーク キャンバスのボディ コピー。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#000000</code>): <code>{colors.canvas}</code>の見出しと本文。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — <code>#1a1a1a</code>): 純粋な黒では重すぎる長い形式の段落テキスト。</li>
+<li><strong>ミュート</strong> (<code>{colors.mute}</code> — <code>#757575</code>): メタデータ、ブレッドクラム区切り文字、フッターの著作権。</li>
+<li><strong>ストーン</strong> (<code>{colors.stone}</code> — <code>#898989</code>): 最も強調されていないテキストと無効な状態。</li>
+<li><strong>アッシュ</strong> (<code>{colors.ash}</code> — <code>#a7a7a7</code>): アイコンの色と薄いユーティリティ テキストが無効になりました。</li>
+<li><strong>オンダーク</strong> (<code>{colors.on-dark}</code> — <code>#ffffff</code>): <code>{colors.surface-dark}</code>. のプライマリ テキスト
+</li><li><strong>ダークミュート時</strong> (<code>{colors.on-dark-mute}</code> — <code>rgba(255,255,255,0.7)</code>): セカンダリ フッター リンク テキストとダーク キャンバスのボディ コピー。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**エラー** (`` — ``): 検証メッセージ、破壊的な確認。</li>
-<li>_**深いエラー** (`` — ``): エラー ボタンが押された状態。マウスをホバーして押した検証アイコン。</li>
-<li>**警告** (`` — ``): 注意喚起、非推奨のドキュメント バナー。</li>
-<li>**明るい警告** (`` — ``): 暗いキャンバス上の逆警告。</li>
-<li>**Success Deep** (`` — ``): NVIDIA グリーンの彩度が衝突する肯定的な確認。</li>
-<li>**リンク青** (`` — ``): ライト キャンバス上のインライン アンカー リンクの色 — システム内で唯一の青で、散文が埋め込まれたハイパーリンク用に予約されています。</li>
+<li><strong>エラー</strong> (<code>{colors.error}</code> — <code>#e52020</code>): 検証メッセージ、破壊的な確認。</li>
+<li><strong>深いエラー</strong> (<code>{colors.error-deep}</code> — <code>#650b0b</code>): エラー ボタンが押された状態。マウスをホバーして押した検証アイコン。</li>
+<li><strong>警告</strong> (<code>{colors.warning}</code> — <code>#df6500</code>): 注意喚起、非推奨のドキュメント バナー。</li>
+<li><strong>明るい警告</strong> (<code>{colors.warning-bright}</code> — <code>#ef9100</code>): 暗いキャンバス上の逆警告。</li>
+<li><strong>Success Deep</strong> (<code>{colors.success-deep}</code> — <code>#3f8500</code>): NVIDIA グリーンの彩度が衝突する肯定的な確認。</li>
+<li><strong>リンク青</strong> (<code>{colors.link-blue}</code> — <code>#0046a4</code>): ライト キャンバス上のインライン アンカー リンクの色 — システム内で唯一の青で、散文が埋め込まれたハイパーリンク用に予約されています。</li>
 </ul>
 <h4 class="md-h4">編集上のアクセント (長い形式のコンテンツ内では控えめに使用)</h4>
 <ul>
-<li>**アクセントパープル** (`` — ``): 研究/科学技術コンピューティングの編集アクセント。</li>
-<li>**アクセント パープル ディープ** (`` — ``): パープルのロックアップ用にダークを組み合わせました。</li>
-<li>**アクセント パープル ペール** (`` — ``): 編集上のコールアウトの背景を淡色にします。</li>
-<li>**淡いアクセントイエロー** (`` — ``): ドキュメントのヒント / ソフト吹き出しの塗りつぶし。</li>
+<li><strong>アクセントパープル</strong> (<code>{colors.accent-purple}</code> — <code>#952fc6</code>): 研究/科学技術コンピューティングの編集アクセント。</li>
+<li><strong>アクセント パープル ディープ</strong> (<code>{colors.accent-purple-deep}</code> — <code>#4d1368</code>): パープルのロックアップ用にダークを組み合わせました。</li>
+<li><strong>アクセント パープル ペール</strong> (<code>{colors.accent-purple-pale}</code> — <code>#f9d4ff</code>): 編集上のコールアウトの背景を淡色にします。</li>
+<li><strong>淡いアクセントイエロー</strong> (<code>{colors.accent-yellow-pale}</code> — <code>#feeeb2</code>): ドキュメントのヒント / ソフト吹き出しの塗りつぶし。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
 <ul>
-<li>**NVIDIA-EMEA** は、サイト上のすべてのテキストの役割で使用される独自のサンセリフ ブランドです。ウェイトは 400 (通常) と 700 (太字) で、Arial → Helvetica にフォールバックします。</li>
-<li>**Font Awesome 6 Pro** および **Font Awesome 6 Sharp** は、サイズ 14 ～ 22 ピクセルのアイコン (シェブロン、ソーシャル グリフ、パンくずリストの区切り記号、検索/メニュー アイコン) にのみ使用されます。</li>
+<li><strong>NVIDIA-EMEA</strong> は、サイト上のすべてのテキストの役割で使用される独自のサンセリフ ブランドです。ウェイトは 400 (通常) と 700 (太字) で、Arial → Helvetica にフォールバックします。</li>
+<li><strong>Font Awesome 6 Pro</strong> および <strong>Font Awesome 6 Sharp</strong> は、サイズ 14 ～ 22 ピクセルのアイコン (シェブロン、ソーシャル グリフ、パンくずリストの区切り記号、検索/メニュー アイコン) にのみ使用されます。</li>
 </ul>
-<p>_NVIDIA の型システムは異常にフラットです。ほとんどの chrome ロールと body ロールは同じ行の高さ (1.25 ～ 1.5) でレンダリングされ、意味のある変化は重さ (400 対 700) とサイズだけです。 このシステムは、サイズのジャンプや色の濃淡ではなく、ウェイト コントラストに基づいて階層を確立し、マーケティング コピーや技術文書に社説新聞のような雰囲気を与えます。</p>
+<p>NVIDIA の型システムは異常にフラットです。ほとんどの chrome ロールと body ロールは同じ行の高さ (1.25 ～ 1.5) でレンダリングされ、意味のある変化は重さ (400 対 700) とサイズだけです。 このシステムは、サイズのジャンプや色の濃淡ではなく、ウェイト コントラストに基づいて階層を確立し、マーケティング コピーや技術文書に社説新聞のような雰囲気を与えます。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 48ピクセル | 700 | 1.25 | 0 | `` |</p> のヒーロー見出し
-<p>| `` | 36ピクセル | 700 | 1.25 | 0 |セクション見出し (「当社の AI ソリューションを探索する」)、大きな統計コールアウト |</p>
-<p>| `` | 24ピクセル | 700 | 1.25 | 0 |サブセクションのタイトル、暗い CTA ストリップの見出し |</p>
-<p>| `` | 22ピクセル | 400 | 1.75 | 0 |見出しを兼ねた長い形式の導入段落 |</p>
-<p>| `` | 20ピクセル | 700 | 1.25 | 0 |カード グループ タイトル、サブナビゲーション アンカー見出し |</p>
-<p>| `` | 18ピクセル | 700 | 1.4 | 0 |サイドレール フィルター グループ、小さなセクション ラベル |</p>
-<p>| `` | 17ピクセル | 700 | 1.47 | 0 |リソース カードのタイトル、製品カードのタイトル |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0 |本文コピー、デフォルトの段落 |</p>
-<p>| `` | 16ピクセル | 700 | 1.5 | 0 |インライン強調、プライマリ ナビゲーション リンク、ラベル |</p>
-<p>| `` | 15ピクセル | 400 | 1.67 | 0 |カードの説明、二次コピー |</p>
-<p>| `` | 18ピクセル | 700 | 1.25 | 0 |ヒーローのメイン CTA |</p>
-<p>| `` | 16ピクセル | 700 | 1.25 | 0 |標準の主/副ボタン |</p>
-<p>| `` | 14.4ピクセル | 700 | 1 | 0.144ピクセル |コンパクトなピルタブ、カード内のセカンダリ CTA |</p>
-<p>| `` | 15ピクセル | 400 | 1.5 | 0 |本文の散文内のインライン アンカー リンク |</p>
-<p>| `` | 14ピクセル | 700 | 1.43 | 0 |セクション見出しの上の眉毛、パンくずリスト (大文字) |</p>
-<p>| `` | 12ピクセル | 400 | 1.25 | 0 |脚注のコピー、メタデータ、表のキャプション |</p>
-<p>| `` | 11ピクセル | 700 | 1 | 0 |ピルチップのラベル、ユーティリティバーのテキスト |</p>
-<p>| `` | 10ピクセル | 700 | 1.5 | 0 |最下部の法的細字バー (大文字) |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>48ピクセル</td><td>700</td><td>1.25</td><td>0</td><td><code>{component.hero-card-dark}</code></td></tr><tr><td><code>{typography.display-lg}</code></td><td>36ピクセル</td><td>700</td><td>1.25</td><td>0</td><td>セクション見出し (「当社の AI ソリューションを探索する」)、大きな統計コールアウト</td></tr><tr><td><code>{typography.heading-xl}</code></td><td>24ピクセル</td><td>700</td><td>1.25</td><td>0</td><td>サブセクションのタイトル、暗い CTA ストリップの見出し</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>22ピクセル</td><td>400</td><td>1.75</td><td>0</td><td>見出しを兼ねた長い形式の導入段落</td></tr><tr><td><code>{typography.heading-md}</code></td><td>20ピクセル</td><td>700</td><td>1.25</td><td>0</td><td>カード グループ タイトル、サブナビゲーション アンカー見出し</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>18ピクセル</td><td>700</td><td>1.4</td><td>0</td><td>サイドレール フィルター グループ、小さなセクション ラベル</td></tr><tr><td><code>{typography.card-title}</code></td><td>17ピクセル</td><td>700</td><td>1.47</td><td>0</td><td>リソース カードのタイトル、製品カードのタイトル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>本文コピー、デフォルトの段落</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16ピクセル</td><td>700</td><td>1.5</td><td>0</td><td>インライン強調、プライマリ ナビゲーション リンク、ラベル</td></tr><tr><td><code>{typography.body-sm}</code></td><td>15ピクセル</td><td>400</td><td>1.67</td><td>0</td><td>カードの説明、二次コピー</td></tr><tr><td><code>{typography.button-lg}</code></td><td>18ピクセル</td><td>700</td><td>1.25</td><td>0</td><td>ヒーローのメイン CTA</td></tr><tr><td><code>{typography.button-md}</code></td><td>16ピクセル</td><td>700</td><td>1.25</td><td>0</td><td>標準の主/副ボタン</td></tr><tr><td><code>{typography.button-sm}</code></td><td>14.4ピクセル</td><td>700</td><td>1</td><td>0.144ピクセル</td><td>コンパクトなピルタブ、カード内のセカンダリ CTA</td></tr><tr><td><code>{typography.link-md}</code></td><td>15ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>本文の散文内のインライン アンカー リンク</td></tr><tr><td><code>{typography.caption-md}</code></td><td>14ピクセル</td><td>700</td><td>1.43</td><td>0</td><td>セクション見出しの上の眉毛、パンくずリスト (大文字)</td></tr><tr><td><code>{typography.caption-sm}</code></td><td>12ピクセル</td><td>400</td><td>1.25</td><td>0</td><td>脚注のコピー、メタデータ、表のキャプション</td></tr><tr><td><code>{typography.caption-xs}</code></td><td>11ピクセル</td><td>700</td><td>1</td><td>0</td><td>ピルチップのラベル、ユーティリティバーのテキスト</td></tr><tr><td><code>{typography.utility-xs}</code></td><td>10ピクセル</td><td>700</td><td>1.5</td><td>0</td><td>最下部の法的細字バー (大文字)</td></tr></tbody></table><p>のヒーロー見出し</p>
 <h4 class="md-h4">原則</h4>
-<p>タイポグラフィはブランドに固定されています。NVIDIA-EMEA があらゆるレベルで使用され、セリフ、表示バリアント、等幅、斜体は使用されません。階層は、ほぼ完全にサイズと重みから構築されます。色は強調するために予約されており (暗いリンクでは``、明るいリンクでは``)、タイプ層を分離するためには決して使用されません。</p>
+<p>タイポグラフィはブランドに固定されています。NVIDIA-EMEA があらゆるレベルで使用され、セリフ、表示バリアント、等幅、斜体は使用されません。階層は、ほぼ完全にサイズと重みから構築されます。色は強調するために予約されており (暗いリンクでは<code>{colors.primary}</code>、明るいリンクでは<code>{colors.link-blue}</code>)、タイプ層を分離するためには決して使用されません。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>_NVIDIA-EMEA は独自のものです。最も近いオープンソースの組み合わせは **Inter** (ウェイト 400/700) です。その X 高さとストローク コントラストは、本体サイズで最大 2% 以内の NVIDIA-EMEA の光学指標と一致します。 **Arial** は公式に文書化されたフォールバックであり、Inter が利用できないシステムで使用できます。 Helvetica Now や Helvetica Neue の代替品は避けてください。ややタイトなキャップの高さは、ブランドのジオメトリから離れています。</p>
+<p>NVIDIA-EMEA は独自のものです。最も近いオープンソースの組み合わせは <strong>Inter</strong> (ウェイト 400/700) です。その X 高さとストローク コントラストは、本体サイズで最大 2% 以内の NVIDIA-EMEA の光学指標と一致します。 <strong>Arial</strong> は公式に文書化されたフォールバックであり、Inter が利用できないシステムで使用できます。 Helvetica Now や Helvetica Neue の代替品は避けてください。ややタイトなキャップの高さは、ブランドのジオメトリから離れています。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**ベースユニット:** 8px</li>
-<li>**トークン (前付):** `` (2px) · `` (4px) · `` (8px) · `` (12px) · `` (16px) · `` (24 ピクセル) · `` (32 ピクセル) · `` (64 ピクセル)</li>
-<li>**ユニバーサル セクション リズム:** セット内のすべてのページは、主要なコンテンツ ブロック間の垂直方向のギャップとして `` (64 ピクセル) を使用します。カード グリッドは `` (24 ピクセル) の余白を使用します。カード内のパディングは、密度に応じて `` から `` になります。</li>
-<li>**ヒーロー チャプタのパディング:** 縦 80 ピクセル / 横 48 ピクセル — システム内で最大のスペース、__CODEBCK_951___.</li> 用に予約されています。
-</ul>
+<li><strong>ベースユニット:</strong> 8px</li>
+<li><strong>トークン (前付):</strong> <code>{spacing.xxs}</code> (2px) · <code>{spacing.xs}</code> (4px) · <code>{spacing.sm}</code> (8px) · <code>{spacing.md}</code> (12px) · <code>{spacing.lg}</code> (16px) · <code>{spacing.xl}</code> (24 ピクセル) · <code>{spacing.xxl}</code> (32 ピクセル) · <code>{spacing.section}</code> (64 ピクセル)</li>
+<li><strong>ユニバーサル セクション リズム:</strong> セット内のすべてのページは、主要なコンテンツ ブロック間の垂直方向のギャップとして <code>{spacing.section}</code> (64 ピクセル) を使用します。カード グリッドは <code>{spacing.xl}</code> (24 ピクセル) の余白を使用します。カード内のパディングは、密度に応じて <code>{spacing.xl}</code> から <code>{spacing.xxl}</code> になります。</li>
+<li><strong>ヒーロー チャプタのパディング:</strong> 縦 80 ピクセル / 横 48 ピクセル — システム内で最大のスペース、<code>{component.hero-card-dark}</code>. 用に予約されています。
+</li></ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**最大幅:** デスクトップでは最大 1280 ピクセルのコンテンツ領域、ウルトラワイドでは最大 48 ピクセルまで拡大する 24 ピクセルの余白があります。</li>
-<li>**列パターン:**</li>
+<li><strong>最大幅:</strong> デスクトップでは最大 1280 ピクセルのコンテンツ領域、ウルトラワイドでは最大 48 ピクセルまで拡大する 24 ピクセルの余白があります。</li>
+<li><strong>列パターン:</strong></li>
 <li>カード グリッド: デスクトップで 4 アップ、1024 ピクセルで 3 アップ、768 ピクセルで 2 アップ、480 ピクセルで 1 アップ。</li>
-<li>長文テキスト: デスクトップでは 2 列 60/40 分割 (本文 + サイドバー)、__HTMLTAG_442___ では 1 列
-<li>フッター: デスクトップでは 6 アップのリンク列、タブレットでは 2 アップに折りたたまれます、モバイルでは完全なアコーディオンです。</li>
-<li>**カードのアスペクト:** 製品カードは 1:1 または 4:3 に近く、上部に 16:9 の画像と、下部に 1 ～ 2 行のメタデータが配置されます。リソース カードは、より長い説明ブロックを含む 3:2 の画像です。</li>
+<li>長文テキスト: デスクトップでは 2 列 60/40 分割 (本文 + サイドバー)、&lt; 960px. では 1 列
+</li><li>フッター: デスクトップでは 6 アップのリンク列、タブレットでは 2 アップに折りたたまれます、モバイルでは完全なアコーディオンです。</li>
+<li><strong>カードのアスペクト:</strong> 製品カードは 1:1 または 4:3 に近く、上部に 16:9 の画像と、下部に 1 ～ 2 行のメタデータが配置されます。リソース カードは、より長い説明ブロックを含む 3:2 の画像です。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>ホワイトスペースは構造的なものであり、雰囲気的なものではありません。セクションは__CODEBCK_952___のリズムで互いに隣接しています。装飾的な仕切りも、空の「呼吸室」バンドも、セクション間のグラデーションの移行もありません。空気感は、__CODEBCK_954___ 章ブロックの間に挟まれた__CODEBCK_953___ 本文セクションから来ており、1 つのコンポーネント内のたっぷりとしたパディングからではありません。</p>
+<p>ホワイトスペースは構造的なものであり、雰囲気的なものではありません。セクションは<code>{spacing.section}</code>のリズムで互いに隣接しています。装飾的な仕切りも、空の「呼吸室」バンドも、セクション間のグラデーションの移行もありません。空気感は、<code>{colors.canvas}</code> 章ブロックの間に挟まれた<code>{colors.surface-dark}</code> 本文セクションから来ており、1 つのコンポーネント内のたっぷりとしたパディングからではありません。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 — フラット |境界線も影もありません |キャンバス オン キャンバス ブロック、ヒーロー チャプター コンテンツ、フッター列本文 |</p>
-<p>| 1 — ヘアラインの境界線 | 1 ピクセルのソリッド `` | ``、表のセル、比較パネル |</p> のすべてのカード
-<p>| 2 — ヘアラインが強い | 1px ソリッド `` | `` の区切り線 (フッター列のルール、ダークカードの端) |</p>
-<p>| 3 — ソフトシャドウ | `0 0 5px 0 rgba(0,0,0,0.3)` |スクロール時にナビゲーションの下端が固定される、CTA バーが固定される - 使用頻度は非常に控えめ |</p>
-<p>_NVIDIA のシステムでは、カードまたはコンテンツの表面にドロップ シャドウの隆起が事実上ありません。抽出されたトークンの唯一の「影」は、粘着性のあるクロム バー上のわずかな 5 ピクセルのアンビエントです。 カードが持ち上がらない。カードは、ヘアラインの境界線を持つ平らな長方形です。</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 — フラット</td><td>境界線も影もありません</td><td>キャンバス オン キャンバス ブロック、ヒーロー チャプター コンテンツ、フッター列本文</td></tr><tr><td>1 — ヘアラインの境界線</td><td>1 ピクセルのソリッド <code>{colors.hairline}</code></td><td><code>{colors.canvas}</code>、表のセル、比較パネル</td></tr><tr><td>2 — ヘアラインが強い</td><td>1px ソリッド <code>{colors.hairline-strong}</code></td><td><code>{colors.surface-dark}</code> の区切り線 (フッター列のルール、ダークカードの端)</td></tr><tr><td>3 — ソフトシャドウ</td><td><code>0 0 5px 0 rgba(0,0,0,0.3)</code></td><td>スクロール時にナビゲーションの下端が固定される、CTA バーが固定される - 使用頻度は非常に控えめ</td></tr></tbody></table><p>のすべてのカード</p>
+<p>NVIDIA のシステムでは、カードまたはコンテンツの表面にドロップ シャドウの隆起が事実上ありません。抽出されたトークンの唯一の「影」は、粘着性のあるクロム バー上のわずかな 5 ピクセルのアンビエントです。 カードが持ち上がらない。カードは、ヘアラインの境界線を持つ平らな長方形です。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <p>NVIDIA システムの奥深さは、CSS 効果ではなく、写真と 3D レンダリングされたヒーロー画像によってもたらされます:</p>
 <ul>
-<li>**ヒーロー画像:** フルブリードの写真またはレンダリングされたシーン (データセンター ハードウェア、ニューラル ネットの視覚化、ライフ サイエンスの顕微鏡) は、読みやすくするために暗いグラデーションのオーバーレイでヒーロー コピーの後ろに配置されます。</li>
-<li>**装飾コーナーの正方形:** リソース カードとフィーチャー カードの左上または右下隅に固定された小さな `` (約 12 ピクセルのソリッド `` 正方形) — システムの唯一の一貫した装飾デバイス。</li>
-<li>**編集用 3D アクセント:** アイソメトリックまたはワイヤーフレームの 3D レンダリングは、クロムとしてではなく、長文記事内のイラスト スタイルの塗りつぶしとして表示されます。</li>
+<li><strong>ヒーロー画像:</strong> フルブリードの写真またはレンダリングされたシーン (データセンター ハードウェア、ニューラル ネットの視覚化、ライフ サイエンスの顕微鏡) は、読みやすくするために暗いグラデーションのオーバーレイでヒーロー コピーの後ろに配置されます。</li>
+<li><strong>装飾コーナーの正方形:</strong> リソース カードとフィーチャー カードの左上または右下隅に固定された小さな <code>{component.corner-square}</code> (約 12 ピクセルのソリッド <code>{colors.primary}</code> 正方形) — システムの唯一の一貫した装飾デバイス。</li>
+<li><strong>編集用 3D アクセント:</strong> アイソメトリックまたはワイヤーフレームの 3D レンダリングは、クロムとしてではなく、長文記事内のイラスト スタイルの塗りつぶしとして表示されます。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 0ピクセル |ヒーロー チャプター、フッター、ダーク CTA ストリップ、プライマリ ナビゲーション |</p>
-<p>| `` | 1ピクセル |装飾的なマイクロルールと差し込みアクセントストリップ |</p>
-<p>| `` | 2ピクセル |すべてのインタラクティブな要素 — ボタン、カード、入力、ピルタブ、バッジ |</p>
-<p>| `` | 9999ピクセル / 50% |アバター サークル、ソーシャル アイコン ドット、ブランド ワードマーク アイコン |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>ヒーロー チャプター、フッター、ダーク CTA ストリップ、プライマリ ナビゲーション</td></tr><tr><td><code>{rounded.xs}</code></td><td>1ピクセル</td><td>装飾的なマイクロルールと差し込みアクセントストリップ</td></tr><tr><td><code>{rounded.sm}</code></td><td>2ピクセル</td><td>すべてのインタラクティブな要素 — ボタン、カード、入力、ピルタブ、バッジ</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル / 50%</td><td>アバター サークル、ソーシャル アイコン ドット、ブランド ワードマーク アイコン</td></tr></tbody></table>
 <p>_このシステムは非常に角張っています。アバター/アイコンの円の外側には、半径 2 ピクセルを超える要素はありません。 2 ピクセルは、鋭いエッジでの光学的エイリアシングを和らげるのに十分ですが、システムが消費者向けではなくエンジニアリング グレードとして認識されるほど十分に小さいです。</p>
 <h4 class="md-h4">写真の幾何学</h4>
 <ul>
-<li>**ヒーロー画像:** フルブリード 16:9 (デスクトップ) をモバイルでは 4:5 のポートレートにトリミングします。</li>
-<li>**カード画像:** リソース カードの上部にある 16:9 のサムネイル。製品/SKU カードの場合は 1:1 の正方形。編集記事カードの場合は 3:2。</li>
-<li>**装飾的な角の正方形:** 標準カードでは 12×12 ピクセル、ヒーロー コールアウトでは 16×16 に拡大縮小されます。</li>
-<li>**アバター/ソーシャル アイコン:** 1 ピクセルのヘアラインが付いた 32 ～ 40 ピクセルの円。</li>
+<li><strong>ヒーロー画像:</strong> フルブリード 16:9 (デスクトップ) をモバイルでは 4:5 のポートレートにトリミングします。</li>
+<li><strong>カード画像:</strong> リソース カードの上部にある 16:9 のサムネイル。製品/SKU カードの場合は 1:1 の正方形。編集記事カードの場合は 3:2。</li>
+<li><strong>装飾的な角の正方形:</strong> 標準カードでは 12×12 ピクセル、ヒーロー コールアウトでは 16×16 に拡大縮小されます。</li>
+<li><strong>アバター/ソーシャル アイコン:</strong> 1 ピクセルのヘアラインが付いた 32 ～ 40 ピクセルの円。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
-<p>> **システム ポリシーごとにホバー状態は文書化されていません**。各仕様はデフォルトとアクティブ/押下のみを対象としています。バリアントは、前付の個別の `components:` エントリとして存在します。</p>
+<p>> <strong>システム ポリシーごとにホバー状態は文書化されていません</strong>。各仕様はデフォルトとアクティブ/押下のみを対象としています。バリアントは、前付の個別の <code>components:</code> エントリとして存在します。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — ユニバーサル NVIDIA CTA</p>
+<p><strong><code>button-primary</code></strong> — ユニバーサル NVIDIA CTA</p>
 <ul>
-<li>背景__CODEBCK_968___、テキスト__CODEBCK_969___、入力__CODEBCK_970___、パディング__CODEBCK_971___、高さ__CODEBCK_972___、丸め__CODEBCK_973___.</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button-md}</code>、パディング<code>11px 24px</code>、高さ<code>44px</code>、丸め<code>{rounded.sm}</code>.</li>
 <li>システム内で最も頻繁に繰り返される単一のコンポーネント: ヒーロー CTA、ダーク CTA ストリップ、すべてのカード グループの「詳細」、すべての長い形式のページ下部の「サインアップ」/「開始」。</li>
-<li>押された状態は__CODEBCK_974___にあります — 背景は同じテキスト色で`` (``)に下がります。</li>
+<li>押された状態は<code>button-primary-active</code>にあります — 背景は同じテキスト色で<code>{colors.primary-dark}</code> (<code>#5a8d00</code>)に下がります。</li>
 </ul>
-<p>**`button-outline`** — ライト キャンバスのセカンダリ</p>
+<p><strong><code>button-outline</code></strong> — ライト キャンバスのセカンダリ</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_978___、2ピクセルの実線__CODEBCK_979___境界線、タイプ__CODEBCK_980___、パディング__CODEBCK_981___、丸め__CODEBCK_982___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、2ピクセルの実線<code>{colors.primary}</code>境界線、タイプ<code>{typography.button-md}</code>、パディング<code>11px 13px</code>、丸め<code>{rounded.sm}</code>.</li>
 <li>_システムの最も特徴的なセカンダリ CTA: NVIDIA グリーンで縁取られた透明なペイン。 「ドキュメントを読む」、「ビデオを見る」、「製品を比較する」、つまりブランドカラーを獲得する第 2 段階のアクションに使用されます。</li>
 </ul>
-<p>**`button-outline-on-dark`** — ``</p> の概要
+<p><strong><code>button-outline-on-dark</code></strong> — <code>{colors.surface-dark}</code></p> の概要
 <ul>
-<li>背景透明、テキスト__CODEBCK_985___、1ピクセル単色__CODEBCK_986___、タイプ__CODEBCK_987___、丸め__CODEBCK_988___.</li>
+<li>背景透明、テキスト<code>{colors.on-dark}</code>、1ピクセル単色<code>{colors.on-dark}</code>、タイプ<code>{typography.button-md}</code>、丸め<code>{rounded.sm}</code>.</li>
 <li>黒地に白のバリアントは、プライマリの緑色のボタンと組み合わせたダーク ヒーロー/フッター CTA ストリップで使用されます。</li>
 </ul>
-<p>**`button-ghost-link`** — インライン矢印リンク</p>
+<p><strong><code>button-ghost-link</code></strong> — インライン矢印リンク</p>
 <ul>
-<li>テキスト__CODEBCK_990___と小さな右矢印アイコン、__CODEBCK_991___と入力、背景なし、境界線なし、角丸__CODEBCK_992___.</li>
-<li>「詳細はこちら→」アフォーダンスは、リソース カードと長い形式のセクション ブロックの下部にあります。 `` と同等の扱いに従って、矢印は大文字で太字になっています。</li>
+<li>テキスト<code>{colors.primary}</code>と小さな右矢印アイコン、<code>{typography.button-md}</code>と入力、背景なし、境界線なし、角丸<code>{rounded.none}</code>.</li>
+<li>「詳細はこちら→」アフォーダンスは、リソース カードと長い形式のセクション ブロックの下部にあります。 <code>{typography.caption-md}</code> と同等の扱いに従って、矢印は大文字で太字になっています。</li>
 </ul>
-<p>**`button-disabled`**</p>
+<p><strong><code>button-disabled</code></strong></p>
 <ul>
-<li>背景__CODEBCK_995___、テキスト__CODEBCK_996___、角丸__CODEBCK_997___ — フラットグレー。</li>
+<li>背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.ash}</code>、角丸<code>{rounded.sm}</code> — フラットグレー。</li>
 </ul>
 <h4 class="md-h4">タブとチップ</h4>
-<p>_**`pill-tab`** + **`pill-tab-active`**</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong></p>
 <ul>
-<li>デフォルト: 透明な背景、テキスト__CODEBCK_1000___、タイプ__CODEBCK_1001___、パディング__CODEBCK_1002___、丸め__CODEBCK_1003___.</li>
-<li>アクティブ: 背景__CODEBCK_1004___、テキスト__CODEBCK_1005___ — 選択するとタブが反転します。 「AI リソースの最新」フィルター ストリップおよび同様のセグメント化されたコントロールで使用されます。</li>
+<li>デフォルト: 透明な背景、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.button-sm}</code>、パディング<code>10px 18px</code>、丸め<code>{rounded.sm}</code>.</li>
+<li>アクティブ: 背景<code>{colors.ink}</code>、テキスト<code>{colors.on-dark}</code> — 選択するとタブが反転します。 「AI リソースの最新」フィルター ストリップおよび同様のセグメント化されたコントロールで使用されます。</li>
 </ul>
-<p>**`badge-tag`**</p>
+<p><strong><code>badge-tag</code></strong></p>
 <ul>
-<li>背景__CODEBCK_1007___、テキスト__CODEBCK_1008___、入力__CODEBCK_1009___、パディング__CODEBCK_1010___、丸め__CODEBCK_1011___ (大文字)。</li>
+<li>背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.body}</code>、入力<code>{typography.caption-md}</code>、パディング<code>4px 10px</code>、丸め<code>{rounded.sm}</code> (大文字)。</li>
 <li>リソース カードの上部にあるドキュメント タイプ / カテゴリ ラベル (「ホワイト ペーパー」、「ウェビナー」、「ブログ」)。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** + **`text-input-focused`**</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong></p>
 <ul>
-<li>デフォルト: 背景__CODEBCK_1014___、テキスト__CODEBCK_1015___、1ピクセル単色__CODEBCK_1016___、タイプ__CODEBCK_1017___、パディング__CODEBCK_1018___、高さ__CODEBCK_1019___、四捨五入``.</li>
-<li>フォーカス: 同じサーフェス、境界線が 2 ピクセルの実線になります `` — 緑色の境界線がシステム内の唯一のフォーカス信号です。</li>
+<li>デフォルト: 背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセル単色<code>{colors.hairline}</code>、タイプ<code>{typography.body-md}</code>、パディング<code>12px 16px</code>、高さ<code>44px</code>、四捨五入<code>{rounded.sm}</code>.</li>
+<li>フォーカス: 同じサーフェス、境界線が 2 ピクセルの実線になります <code>{colors.primary}</code> — 緑色の境界線がシステム内の唯一のフォーカス信号です。</li>
 </ul>
-<p>**`search-input`**</p>
+<p><strong><code>search-input</code></strong></p>
 <ul>
-<li>グローバル検索オーバーレイで使用されます — `text-input` と同じ処理ですが、高さは 40 ピクセルで、左側に拡大鏡のグリフが表示されます。</li>
+<li>グローバル検索オーバーレイで使用されます — <code>text-input</code> と同じ処理ですが、高さは 40 ピクセルで、左側に拡大鏡のグリフが表示されます。</li>
 </ul>
 <h4 class="md-h4">カード</h4>
-<p>**`product-card`**</p>
+<p><strong><code>product-card</code></strong></p>
 <ul>
-<li>コンテナ: 背景__CODEBCK_1025___、1ピクセルのソリッド__CODEBCK_1026___、パディング__CODEBCK_1027___ (24ピクセル)、丸め__CODEBCK_1028___.</li>
-<li>レイアウト: 上部に 16:9 の製品画像、__CODEBCK_1029___ タイトル、__CODEBCK_1030___ 説明、__CODEBCK_1031___ 下部に「詳細はこちら→」アフォーダンス。</li>
-<li>__CODEBCK_1032___ は左上隅にあります。</li>
+<li>コンテナ: 背景<code>{colors.canvas}</code>、1ピクセルのソリッド<code>{colors.hairline}</code>、パディング<code>{spacing.xl}</code> (24ピクセル)、丸め<code>{rounded.sm}</code>.</li>
+<li>レイアウト: 上部に 16:9 の製品画像、<code>{typography.card-title}</code> タイトル、<code>{typography.body-sm}</code> 説明、<code>{component.button-ghost-link}</code> 下部に「詳細はこちら→」アフォーダンス。</li>
+<li><code>{component.corner-square}</code> は左上隅にあります。</li>
 </ul>
-<p>**`feature-card`**</p>
+<p><strong><code>feature-card</code></strong></p>
 <ul>
-<li>コンテナ: 背景__CODEBCK_1034___、1ピクセルのソリッド__CODEBCK_1035___、パディング__CODEBCK_1036___ (32ピクセル)、丸め__CODEBCK_1037___.</li>
-<li>レイアウト:__CODEBCK_1038___ の上部にアイコン (22 ～ 24 ピクセルの Font Awesome)、その後に__CODEBCK_1039___ タイトルと__CODEBCK_1040___ 本文が続きます。</li>
+<li>コンテナ: 背景<code>{colors.canvas}</code>、1ピクセルのソリッド<code>{colors.hairline}</code>、パディング<code>{spacing.xxl}</code> (32ピクセル)、丸め<code>{rounded.sm}</code>.</li>
+<li>レイアウト:<code>{colors.primary}</code> の上部にアイコン (22 ～ 24 ピクセルの Font Awesome)、その後に<code>{typography.heading-md}</code> タイトルと<code>{typography.body-md}</code> 本文が続きます。</li>
 <li>製品の機能 (「エージェント AI」、「データ サイエンス」、「推論」、「会話型 AI」) を説明する 3 アップまたは 4 アップのグリッドで使用されます。</li>
 </ul>
-<p>**`resource-card`**</p>
+<p><strong><code>resource-card</code></strong></p>
 <ul>
-<li>コンテナ: 背景__CODEBCK_1042___、1ピクセルソリッド__CODEBCK_1043___、パディング__CODEBCK_1044___、丸め__CODEBCK_1045___.</li>
-<li>ヘッダー ストリップ: `` ドキュメント タイプ ラベル。</li>
-<li>本文: 3:2 サムネイル、__CODEBCK_1047___ タイトル、__CODEBCK_1048___ 説明。</li>
-<li>フッター: ``.</li> に右向きの山形が付いたゴースト リンク「続きを読む →」
-</ul>
-<p>_**`callout-stat`**</p>
+<li>コンテナ: 背景<code>{colors.canvas}</code>、1ピクセルソリッド<code>{colors.hairline}</code>、パディング<code>{spacing.xl}</code>、丸め<code>{rounded.sm}</code>.</li>
+<li>ヘッダー ストリップ: <code>{component.badge-tag}</code> ドキュメント タイプ ラベル。</li>
+<li>本文: 3:2 サムネイル、<code>{typography.card-title}</code> タイトル、<code>{typography.body-sm}</code> 説明。</li>
+<li>フッター: <code>{colors.primary}</code>. に右向きの山形が付いたゴースト リンク「続きを読む →」
+</li></ul>
+<p><strong><code>callout-stat</code></strong></p>
 <ul>
-<li>背景__CODEBCK_1051___、1ピクセルのヘアライン__CODEBCK_1052___、パディング__CODEBCK_1053___、角丸__CODEBCK_1054___.</li>
-<li>__CODEBCK_1056___ に大規模な `` (36 ピクセル) の数値が表示され、その下に__CODEBCK_1057___ のキャプションが続きます (「4 倍高速なトレーニング」、「60% 低いコスト」など)。 長い形式の業界ページ内で使用されます。</li>
+<li>背景<code>{colors.canvas}</code>、1ピクセルのヘアライン<code>{colors.hairline}</code>、パディング<code>{spacing.xxl}</code>、角丸<code>{rounded.sm}</code>.</li>
+<li><code>{typography.display-lg}</code> に大規模な <code>{colors.primary}</code> (36 ピクセル) の数値が表示され、その下に<code>{typography.body-md}</code> のキャプションが続きます (「4 倍高速なトレーニング」、「60% 低いコスト」など)。 長い形式の業界ページ内で使用されます。</li>
 </ul>
 <h4 class="md-h4">ヒーローと CTA ストリップ</h4>
-<p>**`hero-card-dark`**</p>
+<p><strong><code>hero-card-dark</code></strong></p>
 <ul>
-<li>背景 `` フルブリード 16:9 写真/3D 画像と暗いグラデーション オーバーレイ。左側のスロットをコピーします。</li>
-<li>`` 見出し ``、__CODEBCK_1062___ 小見出し、単一 `` CTA (__CODEBCK_1064___ とペアになる場合もあります)。</li>
+<li>背景 <code>{colors.surface-dark}</code> フルブリード 16:9 写真/3D 画像と暗いグラデーション オーバーレイ。左側のスロットをコピーします。</li>
+<li><code>{typography.display-xl}</code> 見出し <code>{colors.on-dark}</code>、<code>{typography.heading-lg}</code> 小見出し、単一 <code>{component.button-primary}</code> CTA (<code>{component.button-outline-on-dark}</code> とペアになる場合もあります)。</li>
 <li>すべてのプライマリ ランディング ページの上部にアンカーします。</li>
 </ul>
-<p>**`cta-strip-dark`**</p>
+<p><strong><code>cta-strip-dark</code></strong></p>
 <ul>
-<li>ヒーローと同じサーフェスですが、__CODEBCK_1066___ 見出しと 1 つの CTA を含む 1 行のバンドに圧縮されています。</li>
+<li>ヒーローと同じサーフェスですが、<code>{typography.heading-xl}</code> 見出しと 1 つの CTA を含む 1 行のバンドに圧縮されています。</li>
 <li>_コンテンツ セクションの間に「始める準備はできましたか?」として表示されます。ブリッジ。</li>
 </ul>
 <h4 class="md-h4">装飾</h4>
-<p>_**`corner-square`**</p>
+<p><strong><code>corner-square</code></strong></p>
 <ul>
-<li>12×12ピクセルのソリッド__CODEBCK_1068___の正方形がカードの隅に固定されています。ブランドの特徴的な装飾モチーフ。</li>
+<li>12×12ピクセルのソリッド<code>{colors.primary}</code>の正方形がカードの隅に固定されています。ブランドの特徴的な装飾モチーフ。</li>
 <li>リソース カード、特集カード、編集上のコールアウトで使用されます。位置は変わります (左上、右下) が、サイズと色は一定です。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>_**`utility-bar`**</p>
+<p><strong><code>utility-bar</code></strong></p>
 <ul>
-<li>背景__CODEBCK_1070___、テキスト__CODEBCK_1071___、高さ32ピクセル、タイプ__CODEBCK_1072___、丸め__CODEBCK_1073___.</li>
+<li>背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>、高さ32ピクセル、タイプ<code>{typography.caption-sm}</code>、丸め<code>{rounded.none}</code>.</li>
 <li>右揃えクラスター: ロケール セレクター / "ログイン" / "アカウント"。常にページの最上部に表示されます。</li>
 </ul>
-<p>**`primary-nav`**</p>
+<p><strong><code>primary-nav</code></strong></p>
 <ul>
-<li>背景__CODEBCK_1075___、テキスト__CODEBCK_1076___、高さ64ピクセル、タイプ__CODEBCK_1077___、丸め__CODEBCK_1078___.</li>
+<li>背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>、高さ64ピクセル、タイプ<code>{typography.body-strong}</code>、丸め<code>{rounded.none}</code>.</li>
 <li>レイアウト: 左側に NVIDIA ワードマーク、中央にナビゲーション行 (「製品 / ソリューション / 業界 / リソース / サポート / 会社」)、右側のクラスター (検索グリフ + 「ログイン」ボタン + 緑色の CTA 「始める」)。</li>
 </ul>
-<p>**`breadcrumb-bar`**</p>
+<p><strong><code>breadcrumb-bar</code></strong></p>
 <ul>
-<li>背景__CODEBCK_1080___、テキスト__CODEBCK_1081___、高さ48ピクセル、入力__CODEBCK_1082___ (大文字)。</li>
-<li>すべての内部ページのプライマリ ナビゲーションの直下に配置されます。 ``.</li> のシェブロン区切り文字
+<li>背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.body}</code>、高さ48ピクセル、入力<code>{typography.caption-md}</code> (大文字)。</li>
+<li>すべての内部ページのプライマリ ナビゲーションの直下に配置されます。 <code>{colors.mute}</code>.</li> のシェブロン区切り文字
 </ul>
-<p>**`sub-nav-strip`**</p>
+<p><strong><code>sub-nav-strip</code></strong></p>
 <ul>
-<li>背景__CODEBCK_1085___、テキスト__CODEBCK_1086___、高さ56ピクセル、タイプ__CODEBCK_1087___、丸め__CODEBCK_1088___.</li>
+<li>背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.ink}</code>、高さ56ピクセル、タイプ<code>{typography.button-md}</code>、丸め<code>{rounded.none}</code>.</li>
 <li>コンテンツの上にアンカーされたセクション固有のナビゲーション (例: 「ヘルスケア → 創薬 / 医療画像処理 / ゲノミクス / 患者ケア」)。</li>
 </ul>
-<p>**トップナビゲーション (モバイル)**</p>
+<p><strong>トップナビゲーション (モバイル)</strong></p>
 <ul>
 <li>ハンバーガー メニュー アイコン (左)、NVIDIA ワードマーク (中央)、検索 + ロケール アイコン (右)。 プライマリ ナビゲーションは折りたたまれて、右側からスライドインする全画面ドロワーになります。</li>
 </ul>
 <h4 class="md-h4">フッター</h4>
-<p>_**`footer-section`**</p>
+<p><strong><code>footer-section</code></strong></p>
 <ul>
-<li>背景__CODEBCK_1090___、テキスト__CODEBCK_1091___、パディング__CODEBCK_1092___ (縦64ピクセル/横48ピクセル)、角丸__CODEBCK_1093___.</li>
-<li>レイアウト: 6 列のリンク グリッド (製品 / ソフトウェア / リソース / 会社情報 / ソリューション / サポート)、__CODEBCK_1094___ `` の列ヘッダーと `` ``.</li> のリンク リスト
-<li>列の下: ソーシャル アイコン ストリップ + ロケール セレクター + `` (大文字) の法的/プライバシー細字行 ``.</li>
+<li>背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark-mute}</code>、パディング<code>{spacing.section}</code> (縦64ピクセル/横48ピクセル)、角丸<code>{rounded.none}</code>.</li>
+<li>レイアウト: 6 列のリンク グリッド (製品 / ソフトウェア / リソース / 会社情報 / ソリューション / サポート)、<code>{typography.body-strong}</code> <code>{colors.on-dark}</code> の列ヘッダーと <code>{typography.body-sm}</code> <code>{colors.on-dark-mute}</code>.</li> のリンク リスト
+<li>列の下: ソーシャル アイコン ストリップ + ロケール セレクター + <code>{typography.utility-xs}</code> (大文字) の法的/プライバシー細字行 <code>{colors.mute}</code>.</li>
 </ul>
 <h4 class="md-h4">インライン</h4>
-<p>**`link-inline`**</p>
+<p><strong><code>link-inline</code></strong></p>
 <ul>
-<li>本文散文アンカー リンク: `` 下線付きのテキスト。システム内で唯一の青色 — `` 段落内のインライン リンクを除いてどこにも表示されません。</li>
+<li>本文散文アンカー リンク: <code>{colors.link-blue}</code> 下線付きのテキスト。システム内で唯一の青色 — <code>{typography.body-md}</code> 段落内のインライン リンクを除いてどこにも表示されません。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">_実行</h4>
 <ul>
-<li>__CODEBCK_1103___ は、プライマリ CTA、アクティブな状態、装飾的な角の四角形、および NVIDIA ワードマーク自体用に予約してください。貴重なリソースとして扱ってください。</li>
-<li>ヒーロー/フッターの章を__CODEBCK_1104___に、本文セクションを__CODEBCK_1105___に積み重ねます。ページの下に予測可能なリズムで交互に配置します。</li>
-<li>__CODEBCK_1106___ を再利用可能なカードの隅に固定します。これはシステムの ID タグです。</li>
-<li>すべてのインタラクティブ要素で `` (2px) を使用します。 0 を超えたり、4 を超えたりすることはありません。</li>
-<li>色の濃淡ではなく、フォントの太さ (400 対 700) とサイズから階層を構築します。本文テキストは、コンテキストに関係なく、__CODEBCK_1108___ または `` のままになります。</li>
-<li>コンテンツ セクションを__CODEBCK_1110___ (64 ピクセル) のリズムで積み重ね、間に装飾的な仕切りを付けません。</li>
-<li>主アクションと副アクションのペアとして、__CODEBCK_1111___ (緑の塗りつぶし) と `` (緑の境界線) をペアにします。</li>
+<li><code>{colors.primary}</code> は、プライマリ CTA、アクティブな状態、装飾的な角の四角形、および NVIDIA ワードマーク自体用に予約してください。貴重なリソースとして扱ってください。</li>
+<li>ヒーロー/フッターの章を<code>{colors.surface-dark}</code>に、本文セクションを<code>{colors.canvas}</code>に積み重ねます。ページの下に予測可能なリズムで交互に配置します。</li>
+<li><code>{component.corner-square}</code> を再利用可能なカードの隅に固定します。これはシステムの ID タグです。</li>
+<li>すべてのインタラクティブ要素で <code>{rounded.sm}</code> (2px) を使用します。 0 を超えたり、4 を超えたりすることはありません。</li>
+<li>色の濃淡ではなく、フォントの太さ (400 対 700) とサイズから階層を構築します。本文テキストは、コンテキストに関係なく、<code>{colors.ink}</code> または <code>{colors.body}</code> のままになります。</li>
+<li>コンテンツ セクションを<code>{spacing.section}</code> (64 ピクセル) のリズムで積み重ね、間に装飾的な仕切りを付けません。</li>
+<li>主アクションと副アクションのペアとして、<code>{component.button-primary}</code> (緑の塗りつぶし) と <code>{component.button-outline}</code> (緑の境界線) をペアにします。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
 <li>カードやコンテンツの表面にドロップ シャドウを導入しないでください。許可される唯一のシャドウは、スティッキー クロム上の 5 ピクセルのアンビエントです。</li>
-<li>CTA の `` を ``、__CODEBCK_1114___、またはその他の緑色に置き換えないでください。ブランドグリーンは正確です。</li>
-<li>__CODEBCK_1116___ をインライン本文リンクの外で使用しないでください。これはボタンの色でもクロムの色でもありません。</li>
-<li>ジオメトリをソフト化しないでください。アバターとソーシャル アイコンを除き、錠剤ボタン、丸いカード、__CODEBCK_1117___ 以上は使用できません。</li>
-<li>ヒーロー__CODEBCK_1118___を対称的にパディングしないでください。コピーは左3分の1を抱きます。画像が右側に表示されます。</li>
+<li>CTA の <code>{colors.success-deep}</code> を <code>{colors.accent-green-pale}</code>、<code>{colors.primary}</code>、またはその他の緑色に置き換えないでください。ブランドグリーンは正確です。</li>
+<li><code>{colors.link-blue}</code> をインライン本文リンクの外で使用しないでください。これはボタンの色でもクロムの色でもありません。</li>
+<li>ジオメトリをソフト化しないでください。アバターとソーシャル アイコンを除き、錠剤ボタン、丸いカード、<code>{rounded.lg}</code> 以上は使用できません。</li>
+<li>ヒーロー<code>{component.hero-card-dark}</code>を対称的にパディングしないでください。コピーは左3分の1を抱きます。画像が右側に表示されます。</li>
 <li>多様性を持たせるために 2 番目のアクセント カラーを追加しないでください。 システムは意図的に 1 色です。</li>
-<li>__CODEBCK_1119___ を__CODEBCK_1120___ の背景に配置しないでください。白地に緑が写真コンテンツと衝突するためです。代わりに `` を使用し、暗い表面の塗りつぶしを確保してください。</li>
+<li><code>{component.button-primary}</code> を<code>{colors.canvas}</code> の背景に配置しないでください。白地に緑が写真コンテンツと衝突するためです。代わりに <code>{component.button-outline}</code> を使用し、暗い表面の塗りつぶしを確保してください。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|ウルトラワイド | 1920px以上 |コンテンツの最大幅は 1280 ピクセルに保たれます。外側の溝は最大 80 ピクセルまで拡大 |</p>
-<p>|デスクトップ-大 | 1440ピクセル |デフォルトのデスクトップ レイアウト - 4 行のカード グリッド、6 列のフッター |</p>
-<p>|デスクトップ | 1280ピクセル |大型と同じですが、外側の溝がわずかに狭い |</p>
-<p>|デスクトップ-小型 | 1024ピクセル | 4 アップのカードは 3 アップに崩壊します。サブナビゲーションは水平のまま |</p>
-<p>|タブレット | 768ピクセル | 3 アップのカードは 2 アップに崩壊します。プライマリ ナビゲーションがハンバーガー ドロワーになる |</p>
-<p>|モバイル | 480ピクセル |すべてを単一列にします。フッター列がアコーディオンに折りたたまれます |</p>
-<p>|モバイルナロー | 320ピクセル |ヒーロー `` 48 ピクセルから 32 ピクセルにスケール |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ウルトラワイド</td><td>1920px以上</td><td>コンテンツの最大幅は 1280 ピクセルに保たれます。外側の溝は最大 80 ピクセルまで拡大</td></tr><tr><td>デスクトップ-大</td><td>1440ピクセル</td><td>デフォルトのデスクトップ レイアウト - 4 行のカード グリッド、6 列のフッター</td></tr><tr><td>デスクトップ</td><td>1280ピクセル</td><td>大型と同じですが、外側の溝がわずかに狭い</td></tr><tr><td>デスクトップ-小型</td><td>1024ピクセル</td><td>4 アップのカードは 3 アップに崩壊します。サブナビゲーションは水平のまま</td></tr><tr><td>タブレット</td><td>768ピクセル</td><td>3 アップのカードは 2 アップに崩壊します。プライマリ ナビゲーションがハンバーガー ドロワーになる</td></tr><tr><td>モバイル</td><td>480ピクセル</td><td>すべてを単一列にします。フッター列がアコーディオンに折りたたまれます</td></tr><tr><td>モバイルナロー</td><td>320ピクセル</td><td>ヒーロー <code>{typography.display-xl}</code> 48 ピクセルから 32 ピクセルにスケール</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
-<p>すべてのインタラクティブ要素は WCAG AA (≥ 44×44px) を満たしています。 `` は、高さ 44 ピクセル、水平方向のパディング 24 ピクセルに配置されます。 `` は 44 ピクセルにあります。 `` は高さ約 40 ピクセルで、ヒット ターゲット パディングは 44 ピクセルに拡張されています。 `` は 44 ピクセル標準に一致します。フッター リンクは、リンクの長さに応じて、タップ ターゲットを約 36 ～ 44 ピクセルに保つため、行の高さは 18 ～ 20 ピクセル、垂直方向のパディングは 8 ～ 12 ピクセルです。</p>
+<p>すべてのインタラクティブ要素は WCAG AA (≥ 44×44px) を満たしています。 <code>{component.button-primary}</code> は、高さ 44 ピクセル、水平方向のパディング 24 ピクセルに配置されます。 <code>{component.text-input}</code> は 44 ピクセルにあります。 <code>{component.pill-tab}</code> は高さ約 40 ピクセルで、ヒット ターゲット パディングは 44 ピクセルに拡張されています。 <code>{component.button-outline}</code> は 44 ピクセル標準に一致します。フッター リンクは、リンクの長さに応じて、タップ ターゲットを約 36 ～ 44 ピクセルに保つため、行の高さは 18 ～ 20 ピクセル、垂直方向のパディングは 8 ～ 12 ピクセルです。</p>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**プライマリ ナビゲーション:** デスクトップ センター クラスター → 768 ピクセルのタブレット ハンバーガー ドロワー。</li>
-<li>**カード グリッド:** 1024、768、および 480 ピクセルで 4-up → 3-up → 2-up → 1-up;モバイルでは余白が 24 ピクセルから 16 ピクセルに減少します。</li>
-<li>_**フッター:** 6 アップのリンク列 → タブレットでは 2 アップ → モバイルでは完全なアコーディオン (各列ヘッダーはタップして展開する行になります)。</li>
-<li>**ヒーロー コピー:** デスクトップ `` (48 ピクセル) → タブレット 36 ピクセル → モバイル 32 ピクセル;行の高さは 1.25 に保持されます。</li>
-<li>**サブナビゲーション ストリップ:** デスクトップの水平アンカー行 → タブレットの水平スクロール → モバイルは選択ドロップダウンに折りたたまれます。</li>
-<li>**セクション パディング:** `` (64 ピクセル) デスクトップ → 48 ピクセル タブレット → 32 ピクセル モバイル。</li>
-<li>**長文テキスト:** デスクトップ 60/40 本体 + サイドバー → タブレット/モバイルの 1 列でサイドバーが下部に押し込まれます。</li>
+<li><strong>プライマリ ナビゲーション:</strong> デスクトップ センター クラスター → 768 ピクセルのタブレット ハンバーガー ドロワー。</li>
+<li><strong>カード グリッド:</strong> 1024、768、および 480 ピクセルで 4-up → 3-up → 2-up → 1-up;モバイルでは余白が 24 ピクセルから 16 ピクセルに減少します。</li>
+<li><strong>フッター:</strong> 6 アップのリンク列 → タブレットでは 2 アップ → モバイルでは完全なアコーディオン (各列ヘッダーはタップして展開する行になります)。</li>
+<li><strong>ヒーロー コピー:</strong> デスクトップ <code>{typography.display-xl}</code> (48 ピクセル) → タブレット 36 ピクセル → モバイル 32 ピクセル;行の高さは 1.25 に保持されます。</li>
+<li><strong>サブナビゲーション ストリップ:</strong> デスクトップの水平アンカー行 → タブレットの水平スクロール → モバイルは選択ドロップダウンに折りたたまれます。</li>
+<li><strong>セクション パディング:</strong> <code>{spacing.section}</code> (64 ピクセル) デスクトップ → 48 ピクセル タブレット → 32 ピクセル モバイル。</li>
+<li><strong>長文テキスト:</strong> デスクトップ 60/40 本体 + サイドバー → タブレット/モバイルの 1 列でサイドバーが下部に押し込まれます。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -1264,19 +1158,19 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに焦点を当てます。前付から YAML エントリを取得し、すべてのプロパティが解決されることを確認します。</p>
-<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_1130___、__CODEBCK_1131___) - 言い換えはしないでください。</p>
-<p>3.編集後に__CODEBCK_1132___を実行します — `broken-ref`、__CODEBCK_1134___、__CODEBCK_1135___の警告フラグが自動的に発行されます。</p>
-<p>4. 新しいバリアントを個別のコンポーネント エントリとして追加します (`-active`、__CODEBCK_1137___、__CODEBCK_1138___)。散文の中に埋め込まないでください。</p>
-<p>5.デフォルトの本文は `` です。強調したい場合は、__CODEBCK_1140___ に手を伸ばしてください。 `` はヒーローの章の見出し専用に予約してください。</p>
-<p>6.ビューポートごとに `` を少なくします。同じフォールド内に複数の緑色の実線 CTA が表示される場合は、そのうちの 1 つを ``.</p> にします。
+<p>2.コンポーネント名とトークンを直接参照します (<code>{colors.primary}</code>、<code>{component.button-primary-active}</code>、<code>{rounded.sm}</code>) - 言い換えはしないでください。</p>
+<p>3.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行します — <code>broken-ref</code>、<code>contrast-ratio</code>、<code>orphaned-tokens</code>の警告フラグが自動的に発行されます。</p>
+<p>4. 新しいバリアントを個別のコンポーネント エントリとして追加します (<code>-active</code>、<code>-disabled</code>、<code>-focused</code>)。散文の中に埋め込まないでください。</p>
+<p>5.デフォルトの本文は <code>{typography.body-md}</code> です。強調したい場合は、<code>{typography.body-strong}</code> に手を伸ばしてください。 <code>{typography.display-xl}</code> はヒーローの章の見出し専用に予約してください。</p>
+<p>6.ビューポートごとに <code>{colors.primary}</code> を少なくします。同じフォールド内に複数の緑色の実線 CTA が表示される場合は、そのうちの 1 つを <code>{component.button-outline}</code>.</p> にします。
 <p>7.新しいコンポーネントを導入するときは、新しいトークンを追加する前に、既存のカード + 2px-radius + Corner-square + green-CTA ボキャブラリーで表現できるかどうかを検討してください。このシステムの強みは、新しいシステムがほとんど必要ないことです。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
-<li>**モバイルのスクリーンショットはキャプチャされません** — 応答動作は、デスクトップの証拠と文書化されたブレークポイント スタックから NVIDIA の既知のモバイル パターン (ハンバーガー ドロワー、アコーディオン フッター、1 アップ カード グリッド、ヒーロー ダウンスケール) を合成します。</li>
-<li>**ホバー状態はシステム ポリシーによって文書化されていません**。</li>
-<li>**ロケール セレクター オーバーレイを超えるダイアログ/モーダル スタイル**は、キャプチャされたサーフェスには表示されません。</li>
-<li>**完全なサインアップ/問い合わせフォームのフォーム フィールド スタイル**は、キャプチャされたサーフェスには存在しません。インライン検索と基本的なテキスト入力のみが文書化されています。</li>
-<li>**ログイン/認証済みクロム**はキャプチャされたページにありません。</li>
+<li><strong>モバイルのスクリーンショットはキャプチャされません</strong> — 応答動作は、デスクトップの証拠と文書化されたブレークポイント スタックから NVIDIA の既知のモバイル パターン (ハンバーガー ドロワー、アコーディオン フッター、1 アップ カード グリッド、ヒーロー ダウンスケール) を合成します。</li>
+<li><strong>ホバー状態はシステム ポリシーによって文書化されていません</strong>。</li>
+<li><strong>ロケール セレクター オーバーレイを超えるダイアログ/モーダル スタイル</strong>は、キャプチャされたサーフェスには表示されません。</li>
+<li><strong>完全なサインアップ/問い合わせフォームのフォーム フィールド スタイル</strong>は、キャプチャされたサーフェスには存在しません。インライン検索と基本的なテキスト入力のみが文書化されています。</li>
+<li><strong>ログイン/認証済みクロム</strong>はキャプチャされたページにありません。</li>
 </ul></div>
   </div>
 </section>
@@ -1286,16 +1180,14 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Nvidia's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Nvidia's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Nvidia's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="expo">Expo Design System</a></li>
     <li><a href="stripe">Stripe Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -1318,8 +1210,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to NVIDIA", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "NVIDIA에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "NVIDIAへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -1348,8 +1240,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

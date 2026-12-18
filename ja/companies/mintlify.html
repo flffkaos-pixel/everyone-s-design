@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/mintlify" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/mintlify" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/mintlify" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/mintlify" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/mintlify" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Mintlify デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="Mintlify presents documentation infrastructure with a dual-mode aesthetic — atmospheric sky-gradient marketing heroes (cloud illustration backdrops, soft cream-to-blue washes) paired with dense developer-grade documentation surfaces. The system uses Inter for UI prose, Geist Mono for code, and a signature Mintlify green ({colors.brand-green}) reserved for accent CTAs and active states. Black-pill " data-ko="Mintlify는 밀도가 높은 개발자급 문서 표면과 결합된 대기 하늘 그라데이션 마케팅 영웅(구름 그림 배경, 부드러운 크림색에서 파란색으로의 세척)이라는 이중 모드 미학을 갖춘 문서 인프라를 제공합니다. 시스템은 UI 구문에 Inter를, 코드에 Geist Mono를 사용하고 악센트 CTA 및 활성 상태를 위해 예약된 서명 Mintlify 녹색({colors.brand-green})을 사용합니다. 검은색 알약 기본 버튼이 마케팅을 지배하고, 흰색 바탕에 어두운 반전이 어두운 영웅 밴드에 나타나며, 3열 문서 레이아웃(사이드바/문문/TOC)이 개발자 경험을 고정합니다. 적용 범위는 홈페이지, 스타트업 프로그램, 가격 비교 및 ​​라이브 탭 문서 페이지에 걸쳐 있습니다." data-ja="Mintlify は、デュアルモードの美学を備えたドキュメント インフラストラクチャを提供します。つまり、大気の空のグラデーションのマーケティング ヒーロー (雲のイラストの背景、ソフトなクリーム色から青色のウォッシュ) と、高密度の開発者グレードのドキュメント サーフェスを組み合わせたものです。このシステムは、UI 散文には Inter、コードには Geist Mono、アクセント CTA とアクティブ ステート用に予約されたシグネチャ Mintlify グリーン ({colors.brand-green}) を使用します。黒の錠剤のプライマリ ボタンがマーケティングを支配し、ダーク ヒーローのバンドには白と黒の反転が表示され、3 列のドキュメント レイアウト (サイドバー/散文/目次) が開発者のエクスペリエンスを固定します。対象範囲は、ホームページ、スタートアップ プログラム、価格比">Mintlify は、デュアルモードの美学を備えたドキュメント インフラストラクチャを提供します。つまり、大気の空のグラデーションのマーケティング ヒーロー (雲のイラストの背景、ソフトなクリーム色から青色のウォッシュ) と、高密度の開発者グレードのドキュメント サーフェスを組み合わせたものです。このシステムは、UI 散文には Inter、コードには Geist Mono、アクセント CTA とアクティブ ステート用に予約されたシグネチャ Mintlify グリーン ({colors.brand-green}) を使用します。黒の錠剤のプライマリ ボタンがマーケティングを支配し、ダーク ヒーローのバンドには白と黒の反転が表示され、3 列のドキュメント レイアウト (サイドバー/散文/目次) が開発者のエクスペリエンスを固定します。対象範囲は、ホームページ、スタートアップ プログラム、価格比</p>
+    <p class="desc-text" data-lang-content data-en="Mintlify presents documentation infrastructure with a dual-mode aesthetic — atmospheric sky-gradient marketing heroes (cloud illustration backdrops, soft cream-to-blue washes) paired with dense developer-grade documentation surfaces. The system uses Inter for UI prose, Geist Mono for code, and a signature Mintlify green ({colors.brand-green}) reserved for accent CTAs and active states." data-ko="Mintlify는 밀도가 높은 개발자급 문서 표면과 결합된 대기 하늘 그라데이션 마케팅 영웅(구름 그림 배경, 부드러운 크림색에서 파란색으로의 세척)이라는 이중 모드 미학을 갖춘 문서 인프라를 제공합니다. 시스템은 UI 구문에 Inter를, 코드에 Geist Mono를 사용하고 악센트 CTA 및 활성 상태를 위해 예약된 서명 Mintlify 녹색({colors.brand-green})을 사용합니다. 검은색 알약 기본 버튼이 마케팅을 지배하고, 흰색 바탕에 어두운 반전이 어두운 영웅 밴드에 나타나며, 3열 문서 레이아웃(사이드바/문문/TOC)이 개발자 경험을 고정합니다. 적용 범위는 홈페이지, 스타트업 프로그램, 가격 비교 및 ​​라이브 탭 문서 페이지에 걸쳐 있습니다." data-ja="Mintlify は、デュアルモードの美学を備えたドキュメント インフラストラクチャを提供します。つまり、大気の空のグラデーションのマーケティング ヒーロー (雲のイラストの背景、ソフトなクリーム色から青色のウォッシュ) と、高密度の開発者グレードのドキュメント サーフェスを組み合わせたものです。このシステムは、UI 散文には Inter、コードには Geist Mono、アクセント CTA とアクティブ ステート用に予約されたシグネチャ Mintlify グリーン ({colors.brand-green}) を使用します。黒の錠剤のプライマリ ボタンがマーケティングを支配し、ダーク ヒーローのバンドには白と黒の反転が表示され、3 列のドキュメント レイアウト (サイドバー/散文/目次) が開発者のエクスペリエンスを固定します。">Mintlify は、デュアルモードの美学を備えたドキュメント インフラストラクチャを提供します。つまり、大気の空のグラデーションのマーケティング ヒーロー (雲のイラストの背景、ソフトなクリーム色から青色のウォッシュ) と、高密度の開発者グレードのドキュメント サーフェスを組み合わせたものです。このシステムは、UI 散文には Inter、コードには Geist Mono、アクセント CTA とアクティブ ステート用に予約されたシグネチャ Mintlify グリーン ({colors.brand-green}) を使用します。黒の錠剤のプライマリ ボタンがマーケティングを支配し、ダーク ヒーローのバンドには白と黒の反転が表示され、3 列のドキュメント レイアウト (サイドバー/散文/目次) が開発者のエクスペリエンスを固定します。</p>
   </div>
 </header>
 
@@ -282,104 +287,83 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>_Mintlify は、洗練されたマーケティング プレゼンテーションと開発者レベルのドキュメント密度の交差点に位置しています。ホーム ページとスタートアップ ページは、映画のような雰囲気のヒーローで開きます。ホームページでは柔らかい空のグラデーションの背景に雲のイラストが表示され、スタートアップ ページでは暗い青緑からミントのグラデーションでロケットが打ち上げられています。これは、開発者ツールというよりも、SaaS の着陸の美学のように感じられます。次に、より深い部分 (価格比較、ライブ ドキュメント ページ) は、Inter ボディ タイプが長文の散文、構文で強調表示されたコード ブロック、および 3 列のドキュメント グリッド全体にわたって 14 ～ 16 ピクセルのコピーを保持する、高密度で情報量の多いレイアウトに折りたたまれます。</p>
+<p>Mintlify は、洗練されたマーケティング プレゼンテーションと開発者レベルのドキュメント密度の交差点に位置しています。ホーム ページとスタートアップ ページは、映画のような雰囲気のヒーローで開きます。ホームページでは柔らかい空のグラデーションの背景に雲のイラストが表示され、スタートアップ ページでは暗い青緑からミントのグラデーションでロケットが打ち上げられています。これは、開発者ツールというよりも、SaaS の着陸の美学のように感じられます。次に、より深い部分 (価格比較、ライブ ドキュメント ページ) は、Inter ボディ タイプが長文の散文、構文で強調表示されたコード ブロック、および 3 列のドキュメント グリッド全体にわたって 14 ～ 16 ピクセルのコピーを保持する、高密度で情報量の多いレイアウトに折りたたまれます。</p>
 <p>ブランドの特徴であるミント グリーン ({colors.brand-green}) は、ヒーローの「はじめる」ピル ボタン、機能リスト内の緑色のチェックマーク アイコン、「注目」の価格帯の境界線、ドキュメント UI 内のアクティブ状態インジケーターなどに、控えめながらもはっきりと表示されています。黒丸の主ボタンがマーケティング フローを支配します。ダーク ヒーローのバンドには、白と黒の反転が表示されます。 Inter (本文、見出し) と Geist Mono (コード ブロック、インライン参照、型署名) の署名の組み合わせにより、3 番目の書体を必要とせずに開発者ツールの DNA が強化されます。</p>
-<p>_**主な特徴:**</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
 <li>雰囲気のあるグラデーションのヒーロー バンド (ホームページではスカイブルーからクリーム色、スタートアップではティールからミント) が映画のようなマーケティング プレゼンテーションを提供</li>
 <li>署名 Mintlify ミント グリーン ({colors.brand-green}) アクセント CTA、アクティブな状態、機能の確認用に予約</li>
-<li>マーケティング CTA 用のブラックピル プライマリ ボタン ({colors.primary} + ``)</li>
+<li>マーケティング CTA 用のブラックピル プライマリ ボタン ({colors.primary} + <code>{rounded.full}</code>)</li>
 <li>すべての UI 散文については Inter。コード ブロック、インライン コード、型/プロパティ署名用の Geist Mono</li>
 <li>3 列のドキュメント レイアウト (サイドバー / 散文 / 目次)、開発者が長文を読むための高密度の 14 ピクセルの本文タイプ</li>
-<li>厳密に制御された半径スケール: マーケティングでは `` (12 ピクセル)、ピル ボタンは `` を使用 — 中間コーナーのソフト化はなし</li>
-<li>鮮やかなお客様の声カード (``) は、感情的な影響を与えるために意図的に色のリズムを崩しています</li>
+<li>厳密に制御された半径スケール: マーケティングでは <code>{rounded.lg}</code> (12 ピクセル)、ピル ボタンは <code>{rounded.full}</code> を使用 — 中間コーナーのソフト化はなし</li>
+<li>鮮やかなお客様の声カード (<code>{colors.testimonial-orange}</code>) は、感情的な影響を与えるために意図的に色のリズムを崩しています</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <p>> ソース ページ: mintlify.com/ (ホームページ)、/startups (プログラム ページ)、/pricing (比較)、/docs/components/tabs (ライブ ドキュメント)。 トークンの適用範囲は 4 ページすべてで同一でした。</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**Mintlify Mint** ({colors.brand-green}): 署名アクセント — ヒーローの「はじめる」ピル ボタン、機能リストの緑色のチェックマーク、注目の価格帯の境界線のアクセント、サイドバーのアクティブ インジケーター ドットで使用されます。</li>
-<li>**ディープ ミント** ({colors.brand-green-deep}): ミント アクセントのプレス/アクティブ バージョン。</li>
-<li>**ソフト ミント** ({colors.brand-green-soft}): 成功状態と確認面の微妙な背景の色合い。</li>
-<li>**ブランド タグ** ({colors.brand-tag}): ドキュメント タグと参照色 (__CODEBCK_1068___ JSX スタイルの注釈とコードタグ チップで使用されます)。</li>
-<li>**ブランド注釈** ({colors.brand-annotate}): インライン コード注釈 緑色 (ツースラッシュ コード注釈システムで使用)。</li>
-<li>**ブランド警告** ({colors.brand-warn}): コード警告のハイライト (非推奨、注意)。</li>
-<li>**ブランド エラー** ({colors.brand-error}): 必須フィールドのラベルとエラーのハイライトに赤が使用されます。</li>
-<li>**お客様の声のオレンジ** ({colors.testimonial-orange}): 「カーソル」のお客様の声カードと温かみのあるコールアウトの表面に使用されている温かみのあるコーラル オレンジ。</li>
+<li><strong>Mintlify Mint</strong> ({colors.brand-green}): 署名アクセント — ヒーローの「はじめる」ピル ボタン、機能リストの緑色のチェックマーク、注目の価格帯の境界線のアクセント、サイドバーのアクティブ インジケーター ドットで使用されます。</li>
+<li><strong>ディープ ミント</strong> ({colors.brand-green-deep}): ミント アクセントのプレス/アクティブ バージョン。</li>
+<li><strong>ソフト ミント</strong> ({colors.brand-green-soft}): 成功状態と確認面の微妙な背景の色合い。</li>
+<li><strong>ブランド タグ</strong> ({colors.brand-tag}): ドキュメント タグと参照色 (<code>&lt;Tabs&gt;</code> JSX スタイルの注釈とコードタグ チップで使用されます)。</li>
+<li><strong>ブランド注釈</strong> ({colors.brand-annotate}): インライン コード注釈 緑色 (ツースラッシュ コード注釈システムで使用)。</li>
+<li><strong>ブランド警告</strong> ({colors.brand-warn}): コード警告のハイライト (非推奨、注意)。</li>
+<li><strong>ブランド エラー</strong> ({colors.brand-error}): 必須フィールドのラベルとエラーのハイライトに赤が使用されます。</li>
+<li><strong>お客様の声のオレンジ</strong> ({colors.testimonial-orange}): 「カーソル」のお客様の声カードと温かみのあるコールアウトの表面に使用されている温かみのあるコーラル オレンジ。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス ホワイト** ({colors.canvas}): プライマリ ページとカードの背景。</li>
-<li>**キャンバス ダーク** ({colors.canvas-dark}): プロモーション バナー、ダーク反転サーフェス、コード エディター ラッパー。</li>
-<li>**表面** ({colors.surface}): 微妙なセクションの背景、検索ピルの残り、コードインラインの背景、サイドバーのアクティブ状態。</li>
-<li>**Surface Soft** ({colors.surface-soft}): より静かなセクションの背景と FAQ アコーディオン。</li>
-<li>**サーフェス コード** ({colors.surface-code}): ダーク コード ブロック ラッパー背景。</li>
-<li>**ヘアライン** ({colors.hairline}): 1 ピクセルの境界線と主分割線。</li>
-<li>**ヘアライン ソフト** ({colors.hairline-soft}): 表と行の区切り線とセカンダリ セクションの区切りが静かになりました。</li>
+<li><strong>キャンバス ホワイト</strong> ({colors.canvas}): プライマリ ページとカードの背景。</li>
+<li><strong>キャンバス ダーク</strong> ({colors.canvas-dark}): プロモーション バナー、ダーク反転サーフェス、コード エディター ラッパー。</li>
+<li><strong>表面</strong> ({colors.surface}): 微妙なセクションの背景、検索ピルの残り、コードインラインの背景、サイドバーのアクティブ状態。</li>
+<li><strong>Surface Soft</strong> ({colors.surface-soft}): より静かなセクションの背景と FAQ アコーディオン。</li>
+<li><strong>サーフェス コード</strong> ({colors.surface-code}): ダーク コード ブロック ラッパー背景。</li>
+<li><strong>ヘアライン</strong> ({colors.hairline}): 1 ピクセルの境界線と主分割線。</li>
+<li><strong>ヘアライン ソフト</strong> ({colors.hairline-soft}): 表と行の区切り線とセカンダリ セクションの区切りが静かになりました。</li>
 </ul>
 <h4 class="md-h4">ヒーローの雰囲気</h4>
 <ul>
-<li>**ヒーロー スカイ フロム / トゥ** ({colors.hero-sky-from}、{colors.hero-sky-to}): ホームページ ヒーロー上の雰囲気のあるスカイブルーからソフト クリームのグラデーション。</li>
-<li>**ヒーロー ダーク From / To** ({colors.hero-dark-from}、__TMPLVAR_26___): スタートアップ ヒーローのダーク ティールからミントのグラデーション。</li>
+<li><strong>ヒーロー スカイ フロム / トゥ</strong> ({colors.hero-sky-from}、{colors.hero-sky-to}): ホームページ ヒーロー上の雰囲気のあるスカイブルーからソフト クリームのグラデーション。</li>
+<li><strong>ヒーロー ダーク From / To</strong> ({colors.hero-dark-from}、{colors.hero-dark-to}): スタートアップ ヒーローのダーク ティールからミントのグラデーション。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** ({colors.ink}): 主要な見出しと CTA テキスト。</li>
-<li>**Charcoal** ({colors.charcoal}): 本文、コードインライン前景。</li>
-<li>**スレート** ({colors.slate}): 二次テキストとメタデータ。</li>
-<li>**スチール** ({colors.steel}): 三次テキスト、テーブル ヘッダー、サイドバーの非アクティブな項目、フッター リンク。</li>
-<li>**ストーン** ({colors.stone}): キャプション、2 つのスラッシュ カーソルの色、ミュートされたラベル。</li>
-<li>**ミュート** ({colors.muted}): ラベルの強調が解除され、テキストが無効になりました。</li>
-<li>**ダーク上** ({colors.on-dark}): 暗い表面に白いテキスト (ヒーロー バンド、コード ブロック、プロモーション バナー)。</li>
-<li>**ダークでミュート** ({colors.on-dark-muted}): ダークでコードブロックヘッダーとメタデータの不透明度を下げた白。</li>
+<li><strong>インク</strong> ({colors.ink}): 主要な見出しと CTA テキスト。</li>
+<li><strong>Charcoal</strong> ({colors.charcoal}): 本文、コードインライン前景。</li>
+<li><strong>スレート</strong> ({colors.slate}): 二次テキストとメタデータ。</li>
+<li><strong>スチール</strong> ({colors.steel}): 三次テキスト、テーブル ヘッダー、サイドバーの非アクティブな項目、フッター リンク。</li>
+<li><strong>ストーン</strong> ({colors.stone}): キャプション、2 つのスラッシュ カーソルの色、ミュートされたラベル。</li>
+<li><strong>ミュート</strong> ({colors.muted}): ラベルの強調が解除され、テキストが無効になりました。</li>
+<li><strong>ダーク上</strong> ({colors.on-dark}): 暗い表面に白いテキスト (ヒーロー バンド、コード ブロック、プロモーション バナー)。</li>
+<li><strong>ダークでミュート</strong> ({colors.on-dark-muted}): ダークでコードブロックヘッダーとメタデータの不透明度を下げた白。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>エラー トーンは、入力枠、必須フィールドのラベル、および検証メッセージの `` から派生します。</li>
+<li>エラー トーンは、入力枠、必須フィールドのラベル、および検証メッセージの <code>{colors.brand-error}</code> から派生します。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>**Inter** (プライマリ): UI の読みやすさのために最適化された可変書体。本文、見出し、ナビゲーション、ボタンのラベル、キャプションなど、あらゆる UI サーフェスにわたって使用されます。フォールバック: -apple-system、BlinkMacSystemFont、'Segoe UI'、sans-serif。</p>
-<p>**Geist Mono** (コード): API ドキュメント内のコード ブロック、インライン コード参照、型署名 (例: `string`、`number`、__CODEBCK_1072___)、およびプロパティ名内で使用される等幅書体。 フォールバック: 「SF Mono」、Menlo、Consolas、「Geist Mono Fallback」、モノスペース。</p>
+<p><strong>Inter</strong> (プライマリ): UI の読みやすさのために最適化された可変書体。本文、見出し、ナビゲーション、ボタンのラベル、キャプションなど、あらゆる UI サーフェスにわたって使用されます。フォールバック: -apple-system、BlinkMacSystemFont、'Segoe UI'、sans-serif。</p>
+<p><strong>Geist Mono</strong> (コード): API ドキュメント内のコード ブロック、インライン コード参照、型署名 (例: <code>string</code>、<code>number</code>、<code>boolean</code>)、およびプロパティ名内で使用される等幅書体。 フォールバック: 「SF Mono」、Menlo、Consolas、「Geist Mono Fallback」、モノスペース。</p>
 <p>このブランドでは、どちらの文字の斜体も使用していません。強調は、重さ (500/600)、カラー シフト、または背景のハイライト (コード参照内) から来ています。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 72ピクセル | 600 | 1.05 | -2ピクセル |マーケティング ヒーローの表示 (「インテリジェントなナレッジ プラットフォーム」) |</p>
-<p>| `` | 56ピクセル | 600 | 1.10 | -1.5ピクセル |主要セクションのオープナー (「インテリジェンス時代に向けて構築された」) |</p>
-<p>| `` | 48ピクセル | 600 | 1.10 | -1ピクセル |ページレベルの見出し (「ご希望の価格設定」) |</p>
-<p>| `` | 36ピクセル | 600 | 1.20 | -0.5ピクセル |セクション見出し (「Mintlify スタートアップ プログラムへの適用」) |</p>
-<p>| `` | 28ピクセル | 600 | 1.25 | 0 |サブセクション ヘッダー、「タブ」ドキュメント ページ タイトル |</p>
-<p>| `` | 22ピクセル | 600 | 1.30 | 0 |カード タイトル、大きな機能ヘッダー |</p>
-<p>| `` | 18ピクセル | 600 | 1.40 | 0 |小さな機能ヘッダー、FAQ 質問のタイトル |</p>
-<p>| `` | 18ピクセル | 400 | 1.50 | 0 |ヒーローのサブタイトル、本文 |</p>
-<p>| `` | 16ピクセル | 400 | 1.50 | 0 |主要な本文テキスト |</p>
-<p>| `` | 16ピクセル | 500 | 1.50 | 0 |体の強調 |</p>
-<p>| `` | 14ピクセル | 400 | 1.50 | 0 |二次本文、表のセル、ナビゲーション |</p>
-<p>| `` | 14ピクセル | 500 | 1.50 | 0 |アクティブなサイドバー ナビゲーション、ボタン ラベル、タブ ラベル |</p>
-<p>| `` | 13ピクセル | 400 | 1.40 | 0 |ヘルパー テキスト、細字、コード ブロック ヘッダー |</p>
-<p>| `` | 13ピクセル | 600 | 1.40 | 0 |バッジのラベル |</p>
-<p>| `` | 12ピクセル | 500 | 1.40 | 0 |フッターのマイクロコピー、ラベル チップ |</p>
-<p>| `` | 11ピクセル | 600 | 1.40 | 0.5ピクセル |サイドバー セクションのヘッダー、「必須」ラベル |</p>
-<p>| `` | 14ピクセル | 500 | 1.30 | 0 |ピル ボタンのラベル |</p>
-<p>| `` | 14ピクセル | 400 | 1.50 | 0 |コード ブロックのコンテンツ |</p>
-<p>| `` | 13ピクセル | 400 | 1.40 | 0 |より小さなコード、型署名 |</p>
-<p>| `` | 13ピクセル | 500 | 1.30 | 0 |本文内のインライン `` 参照 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.hero-display}</code></td><td>72ピクセル</td><td>600</td><td>1.05</td><td>-2ピクセル</td><td>マーケティング ヒーローの表示 (「インテリジェントなナレッジ プラットフォーム」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>600</td><td>1.10</td><td>-1.5ピクセル</td><td>主要セクションのオープナー (「インテリジェンス時代に向けて構築された」)</td></tr><tr><td><code>{typography.heading-1}</code></td><td>48ピクセル</td><td>600</td><td>1.10</td><td>-1ピクセル</td><td>ページレベルの見出し (「ご希望の価格設定」)</td></tr><tr><td><code>{typography.heading-2}</code></td><td>36ピクセル</td><td>600</td><td>1.20</td><td>-0.5ピクセル</td><td>セクション見出し (「Mintlify スタートアップ プログラムへの適用」)</td></tr><tr><td><code>{typography.heading-3}</code></td><td>28ピクセル</td><td>600</td><td>1.25</td><td>0</td><td>サブセクション ヘッダー、「タブ」ドキュメント ページ タイトル</td></tr><tr><td><code>{typography.heading-4}</code></td><td>22ピクセル</td><td>600</td><td>1.30</td><td>0</td><td>カード タイトル、大きな機能ヘッダー</td></tr><tr><td><code>{typography.heading-5}</code></td><td>18ピクセル</td><td>600</td><td>1.40</td><td>0</td><td>小さな機能ヘッダー、FAQ 質問のタイトル</td></tr><tr><td><code>{typography.subtitle}</code></td><td>18ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>ヒーローのサブタイトル、本文</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>主要な本文テキスト</td></tr><tr><td><code>{typography.body-md-medium}</code></td><td>16ピクセル</td><td>500</td><td>1.50</td><td>0</td><td>体の強調</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>二次本文、表のセル、ナビゲーション</td></tr><tr><td><code>{typography.body-sm-medium}</code></td><td>14ピクセル</td><td>500</td><td>1.50</td><td>0</td><td>アクティブなサイドバー ナビゲーション、ボタン ラベル、タブ ラベル</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>400</td><td>1.40</td><td>0</td><td>ヘルパー テキスト、細字、コード ブロック ヘッダー</td></tr><tr><td><code>{typography.caption-bold}</code></td><td>13ピクセル</td><td>600</td><td>1.40</td><td>0</td><td>バッジのラベル</td></tr><tr><td><code>{typography.micro}</code></td><td>12ピクセル</td><td>500</td><td>1.40</td><td>0</td><td>フッターのマイクロコピー、ラベル チップ</td></tr><tr><td><code>{typography.micro-uppercase}</code></td><td>11ピクセル</td><td>600</td><td>1.40</td><td>0.5ピクセル</td><td>サイドバー セクションのヘッダー、「必須」ラベル</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>500</td><td>1.30</td><td>0</td><td>ピル ボタンのラベル</td></tr><tr><td><code>{typography.code-md}</code></td><td>14ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>コード ブロックのコンテンツ</td></tr><tr><td><code>{typography.code-sm}</code></td><td>13ピクセル</td><td>400</td><td>1.40</td><td>0</td><td>より小さなコード、型署名</td></tr><tr><td><code>{typography.code-inline}</code></td><td>13ピクセル</td><td>500</td><td>1.30</td><td>0</td><td>本文内のインライン <code>&lt;Tabs&gt;</code> 参照</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>**タイトなヒーロー リーディング** (1.05) は、72 ピクセルのヒーローに雑誌グレードの表示見出しを作成します</li>
-<li>**負の文字間隔**はサイズに反比例して進みます。表示サイズは -2px から -1.5px を使用します。小さい見出しは 0</li> に緩和されます
-<li>**ドキュメント グレードの本文** (14 ～ 16 ピクセルで行の高さ 1.50) により、高密度のドキュメント サーフェスで快適に長文を読むことができます</li>
-<li>**Inter / Geist Mono の組み合わせ** — その他すべてに Inter、コード参照には Geist Mono を使用します。この 2 つのコントラストは、ブランドの開発者尊重のシグナル</li>
-<li>**文字間隔 +0.5 ピクセルの大文字のマイクロ ラベル**には、サイドバー セクションのヘッダーと「必須」の注釈タグが含まれます</li>
+<li><strong>タイトなヒーロー リーディング</strong> (1.05) は、72 ピクセルのヒーローに雑誌グレードの表示見出しを作成します</li>
+<li><strong>負の文字間隔</strong>はサイズに反比例して進みます。表示サイズは -2px から -1.5px を使用します。小さい見出しは 0 に緩和されます
+</li><li><strong>ドキュメント グレードの本文</strong> (14 ～ 16 ピクセルで行の高さ 1.50) により、高密度のドキュメント サーフェスで快適に長文を読むことができます</li>
+<li><strong>Inter / Geist Mono の組み合わせ</strong> — その他すべてに Inter、コード参照には Geist Mono を使用します。この 2 つのコントラストは、ブランドの開発者尊重のシグナル</li>
+<li><strong>文字間隔 +0.5 ピクセルの大文字のマイクロ ラベル</strong>には、サイドバー セクションのヘッダーと「必須」の注釈タグが含まれます</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位**: 4px (主増分 8px)</li>
-<li>**トークン**: `` (4px) · `` (8px) · `` (12px) · `` (16px) · `` (20px) · `` (24 ピクセル) · `` (32 ピクセル) · `` (40 ピクセル) · `` (48 ピクセル) · `` (64 ピクセル) · `` (96 ピクセル) · `` (120px)</li>
-<li>**セクションのリズム**: マーケティング ページでは、メジャー バンド間で `` (96 ピクセル) を使用します。価格比較は__CODEBCK_1107___ (64ピクセル)にまで厳しくなります。ドキュメントの表面では、サブセクション</li> 間で `` (32px) が使用されます。
-<li>**カード内部パディング**: コンパクト カードの標準 `` (24 ピクセル)。 `` (32 ピクセル) 価格カードと機能パネル用。英雄の証言カードが `` (64px) にプッシュされます- カードの存在</li>
+<li><strong>基本単位</strong>: 4px (主増分 8px)</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> (4px) · <code>{spacing.xs}</code> (8px) · <code>{spacing.sm}</code> (12px) · <code>{spacing.md}</code> (16px) · <code>{spacing.lg}</code> (20px) · <code>{spacing.xl}</code> (24 ピクセル) · <code>{spacing.xxl}</code> (32 ピクセル) · <code>{spacing.xxxl}</code> (40 ピクセル) · <code>{spacing.section-sm}</code> (48 ピクセル) · <code>{spacing.section}</code> (64 ピクセル) · <code>{spacing.section-lg}</code> (96 ピクセル) · <code>{spacing.hero}</code> (120px)</li>
+<li><strong>セクションのリズム</strong>: マーケティング ページでは、メジャー バンド間で <code>{spacing.section-lg}</code> (96 ピクセル) を使用します。価格比較は<code>{spacing.section}</code> (64ピクセル)にまで厳しくなります。ドキュメントの表面では、サブセクション 間で <code>{spacing.xxl}</code> (32px) が使用されます。
+</li><li><strong>カード内部パディング</strong>: コンパクト カードの標準 <code>{spacing.xl}</code> (24 ピクセル)。 <code>{spacing.xxl}</code> (32 ピクセル) 価格カードと機能パネル用。英雄の証言カードが <code>{spacing.section}</code> (64px) にプッシュされます- カードの存在</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
@@ -390,16 +374,10 @@ footer a:hover{color:var(--text)}
 <li>ロゴ ウォールでは、高さ 80 ～ 100 ピクセルの顧客ロゴを 6 行まで使用します</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>マーケティング サーフェスはコンテンツに十分なスペースを与えます — `` (120 ピクセル) のスクロールせずに見える範囲に、大気のグラデーションの背景がはっきりと読めるスペースが作成されます。 ドキュメントは劇的に強化されます。セクションのギャップは `` (32 ピクセル) に減少し、テーブルの行は `` (16 ピクセル) に詰め込まれ、サイドバーのナビゲーションは垂直方向のリズムが `` (8 ピクセル) に圧縮されます。</p>
+<p>マーケティング サーフェスはコンテンツに十分なスペースを与えます — <code>{spacing.hero}</code> (120 ピクセル) のスクロールせずに見える範囲に、大気のグラデーションの背景がはっきりと読めるスペースが作成されます。 ドキュメントは劇的に強化されます。セクションのギャップは <code>{spacing.xxl}</code> (32 ピクセル) に減少し、テーブルの行は <code>{spacing.md}</code> (16 ピクセル) に詰め込まれ、サイドバーのナビゲーションは垂直方向のリズムが <code>{spacing.xs}</code> (8 ピクセル) に圧縮されます。</p>
 <h3 class="md-h3">標高と深さ</h3>
 <p>システムは戦略的な大気深度で主に平坦に動作します。</p>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 (フラット) |影はありません。 `` 境界線 |デフォルトのカード、テーブル行、フォーム入力 |</p>
-<p>| 1 (微妙) | `rgba(0, 0, 0, 0.04) 0px 1px 2px 0px` |ホバーで高くしたタイル、微妙なハイライト |</p>
-<p>| 2 (カード) | `rgba(0, 0, 0, 0.08) 0px 4px 12px 0px` |標準機能カード |</p>
-<p>| 3 (モックアップ) | `rgba(0, 0, 0, 0.12) 0px 24px 48px -8px` |ヒーロー製品のモックアップ フレーム — ホームページのヒーロー ドキュメント プレビューのディープ ディフューズ ドロップ |</p>
-<p>| 4 (ブランド色) | `rgba(0, 212, 164, 0.08) 0px 8px 24px` |注目の価格帯のグロー |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影はありません。 <code>{colors.hairline}</code> 境界線</td><td>デフォルトのカード、テーブル行、フォーム入力</td></tr><tr><td>1 (微妙)</td><td><code>rgba(0, 0, 0, 0.04) 0px 1px 2px 0px</code></td><td>ホバーで高くしたタイル、微妙なハイライト</td></tr><tr><td>2 (カード)</td><td><code>rgba(0, 0, 0, 0.08) 0px 4px 12px 0px</code></td><td>標準機能カード</td></tr><tr><td>3 (モックアップ)</td><td><code>rgba(0, 0, 0, 0.12) 0px 24px 48px -8px</code></td><td>ヒーロー製品のモックアップ フレーム — ホームページのヒーロー ドキュメント プレビューのディープ ディフューズ ドロップ</td></tr><tr><td>4 (ブランド色)</td><td><code>rgba(0, 212, 164, 0.08) 0px 8px 24px</code></td><td>注目の価格帯のグロー</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ_</h4>
 <ul>
 <li>ホームページのヒーローは、奥行き感を出すために雰囲気のある写真の背景 (空のグラデーションに雲のイラスト) を使用しています。影は必要ありません。画像が役に立ちます</li>
@@ -408,252 +386,244 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |インライン コード チップ、マイクロ タグ |</p>
-<p>| `` | 6ピクセル |サイドバーのナビゲーション項目、タイプバッジ |</p>
-<p>| `` | 8ピクセル |入力、検索ピル、コード ブロック、セカンダリ カード |</p>
-<p>| `` | 12ピクセル |標準カード、価格帯、ヒーローのモックアップ、FAQ 項目 |</p>
-<p>| `` | 16ピクセル |大きな機能パネル |</p>
-<p>| `` | 24ピクセル |注目の製品ショーケース タイル |</p>
-<p>| `` | 9999ピクセル |すべてのボタン、薬タブ、バッジ |</p>
-<p>半径スケールは厳しく管理されています。このブランドは、同じコンポーネント ファミリに対して `` (8px) と `` (12px) の間のコーナー ソフトニングを決して使用しません。ピル ボタン (``) は広く使用されています。長方形のカードは__CODEBCK_1131___ (12px) を一貫して使用します。</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>インライン コード チップ、マイクロ タグ</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>サイドバーのナビゲーション項目、タイプバッジ</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>入力、検索ピル、コード ブロック、セカンダリ カード</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>標準カード、価格帯、ヒーローのモックアップ、FAQ 項目</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>大きな機能パネル</td></tr><tr><td><code>{rounded.xxl}</code></td><td>24ピクセル</td><td>注目の製品ショーケース タイル</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>すべてのボタン、薬タブ、バッジ</td></tr></tbody></table>
+<p>半径スケールは厳しく管理されています。このブランドは、同じコンポーネント ファミリに対して <code>{rounded.md}</code> (8px) と <code>{rounded.lg}</code> (12px) の間のコーナー ソフトニングを決して使用しません。ピル ボタン (<code>{rounded.full}</code>) は広く使用されています。長方形のカードは<code>{rounded.lg}</code> (12px) を一貫して使用します。</p>
 <h4 class="md-h4">写真の幾何学</h4>
 <ul>
 <li>ヒーローのイラスト (雲、ロケット) は、内部フレームなしのフルブリード グラデーション背景に配置されます</li>
 <li>顧客のロゴ ウォールでは、四捨五入せずに 1:1 の比率のセルを使用します (ロゴはワードマークとしてインラインで表示されます)</li>
-<li>証言写真は__CODEBCK_1132___ (8px) ソフト化</li> を使用した 1:1 アスペクトを使用しています
-<li>コード エディターのモックアップ ヒーロー画像は、ヘアラインで縁取られたカードの__CODEBCK_1133___ (12 ピクセル) コーナーを使用し、深い拡散ドロップ シャドウが付いています</li>
+<li>証言写真は<code>{rounded.md}</code> (8px) ソフト化 を使用した 1:1 アスペクトを使用しています
+</li><li>コード エディターのモックアップ ヒーロー画像は、ヘアラインで縁取られたカードの<code>{rounded.lg}</code> (12 ピクセル) コーナーを使用し、深い拡散ドロップ シャドウが付いています</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <p>> ホバー禁止ポリシーに従って、ホバー状態は文書化されません。 デフォルトおよび押下/アクティブ状態のみ。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 黒丸薬のプライマリ CTA、すべてのサーフェイスにわたる主要なアクション。</p>
+<p><strong><code>button-primary</code></strong> — 黒丸薬のプライマリ CTA、すべてのサーフェイスにわたる主要なアクション。</p>
 <ul>
-<li>背景__CODEBCK_1135___、テキスト__CODEBCK_1136___、タイポグラフィ__CODEBCK_1137___、パディング__CODEBCK_1138___、丸め__CODEBCK_1139___.</li>
-<li>押された状態__CODEBCK_1140___は__CODEBCK_1141___に上昇します。</li>
-<li>無効状態__CODEBCK_1142___は__CODEBCK_1143___背景と__CODEBCK_1144___テキストを使用します。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 20px</code>、丸め<code>{rounded.full}</code>.</li>
+<li>押された状態<code>button-primary-pressed</code>は<code>{colors.charcoal}</code>に上昇します。</li>
+<li>無効状態<code>button-primary-disabled</code>は<code>{colors.hairline}</code>背景と<code>{colors.muted}</code>テキストを使用します。</li>
 </ul>
-<p>**`button-accent-green`** — ブランドを重視した CTA 用のミント グリーンの錠剤 (ヒーロー「はじめましょう」、注目の価格設定 CTA)。</p>
+<p><strong><code>button-accent-green</code></strong> — ブランドを重視した CTA 用のミント グリーンの錠剤 (ヒーロー「はじめましょう」、注目の価格設定 CTA)。</p>
 <ul>
-<li>背景__CODEBCK_1146___、テキスト__CODEBCK_1147___、タイポグラフィ__CODEBCK_1148___、パディング__CODEBCK_1149___、丸め__CODEBCK_1150___.</li>
+<li>背景<code>{colors.brand-green}</code>、テキスト<code>{colors.primary}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 20px</code>、丸め<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-on-dark`** — ダーク ヒーロー バンドで使用するための白い錠剤 (スタートアップ ページ「はじめに」)。</p>
+<p><strong><code>button-on-dark</code></strong> — ダーク ヒーロー バンドで使用するための白い錠剤 (スタートアップ ページ「はじめに」)。</p>
 <ul>
-<li>背景__CODEBCK_1152___、テキスト__CODEBCK_1153___、タイポグラフィ__CODEBCK_1154___、パディング__CODEBCK_1155___、丸め__CODEBCK_1156___.</li>
+<li>背景<code>{colors.on-dark}</code>、テキスト<code>{colors.primary}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 20px</code>、丸め<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-secondary`** — 二次アクションの概要を示したピル。</p>
+<p><strong><code>button-secondary</code></strong> — 二次アクションの概要を示したピル。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1158___、境界線__CODEBCK_1159___、タイポグラフィ__CODEBCK_1160___、パディング__CODEBCK_1161___、丸め__CODEBCK_1162___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 20px</code>、丸め<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-ghost`** — 静かな長方形のゴースト ボタン (サイドバー アクション、第 3 のナビゲーション)。</p>
+<p><strong><code>button-ghost</code></strong> — 静かな長方形のゴースト ボタン (サイドバー アクション、第 3 のナビゲーション)。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1164___、タイポグラフィ__CODEBCK_1165___、パディング__CODEBCK_1166___、丸め__CODEBCK_1167___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>8px 12px</code>、丸め<code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-link`** — 微妙なボタンとしてスタイル設定されたインライン テキスト リンク。</p>
+<p><strong><code>button-link</code></strong> — 微妙なボタンとしてスタイル設定されたインライン テキスト リンク。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1169___、タイポグラフィ__CODEBCK_1170___、パディング__CODEBCK_1171___。アクティブ化すると下線が表示されます。</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、パディング<code>0</code>。アクティブ化すると下線が表示されます。</li>
 </ul>
-<p>_**`button-icon-circular`** — 32×32 ピクセルの円形ユーティリティ ボタン (閉じる、コピー、矢印)。</p>
+<p><strong><code>button-icon-circular</code></strong> — 32×32 ピクセルの円形ユーティリティ ボタン (閉じる、コピー、矢印)。</p>
 <ul>
-<li>背景__CODEBCK_1173___、テキスト__CODEBCK_1174___、境界線__CODEBCK_1175___、角丸__CODEBCK_1176___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline}</code>、角丸<code>{rounded.full}</code>.</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`card-base`** — 標準ドキュメント/機能カード。</p>
+<p><strong><code>card-base</code></strong> — 標準ドキュメント/機能カード。</p>
 <ul>
-<li>背景__CODEBCK_1178___、角丸__CODEBCK_1179___、パディング__CODEBCK_1180___、境界線__CODEBCK_1181___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — ライトグレーの表面の機能パネル。</p>
+<p><strong><code>card-feature</code></strong> — ライトグレーの表面の機能パネル。</p>
 <ul>
-<li>背景__CODEBCK_1183___、丸め__CODEBCK_1184___、パディング__CODEBCK_1185___.</li>
+<li>背景<code>{colors.surface}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-help`** — 「助けが必要ですか?」価格比較の下の CTA カード (「クイックスタート ガイド」、「テクニカル ライティング ガイド」、「創設者」、「セールス」)。</p>
+<p><strong><code>card-help</code></strong> — 「助けが必要ですか?」価格比較の下の CTA カード (「クイックスタート ガイド」、「テクニカル ライティング ガイド」、「創設者」、「セールス」)。</p>
 <ul>
-<li>背景__CODEBCK_1187___、角丸__CODEBCK_1188___、パディング__CODEBCK_1189___、境界線__CODEBCK_1190___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-startup-perk`** — スタートアップ プログラム特典グリッド項目 (「割引とクレジット」、「優先サポート」、「スタートアップ パック」、「創設者コミュニティ」)。</p>
+<p><strong><code>card-startup-perk</code></strong> — スタートアップ プログラム特典グリッド項目 (「割引とクレジット」、「優先サポート」、「スタートアップ パック」、「創設者コミュニティ」)。</p>
 <ul>
-<li>背景__CODEBCK_1192___、角丸__CODEBCK_1193___、パディング__CODEBCK_1194___、境界線__CODEBCK_1195___。 上部にアイコンがあり、見出し ``、説明 `` ``.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>。 上部にアイコンがあり、見出し <code>{typography.heading-5}</code>、説明 <code>{typography.body-sm}</code> <code>{colors.steel}</code>.</li>
 </ul>
-<p>_**`pricing-card`** — 標準価格帯カード。</p>
+<p><strong><code>pricing-card</code></strong> — 標準価格帯カード。</p>
 <ul>
-<li>背景__CODEBCK_1200___、角丸__CODEBCK_1201___、パディング__CODEBCK_1202___、境界線__CODEBCK_1203___.</li>
-<li>タイトル__CODEBCK_1204___、価格__CODEBCK_1205___、機能リスト__CODEBCK_1206___、緑色のチェックマークアイコン付き。</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
+<li>タイトル<code>{typography.heading-3}</code>、価格<code>{typography.display-lg}</code>、機能リスト<code>{typography.body-sm}</code>、緑色のチェックマークアイコン付き。</li>
 </ul>
-<p>_**`pricing-card-featured`** — 強調表示された価格帯 (リフトオフ / 目玉プラン)。</p>
+<p><strong><code>pricing-card-featured</code></strong> — 強調表示された価格帯 (リフトオフ / 目玉プラン)。</p>
 <ul>
-<li>背景__CODEBCK_1208___、角丸__CODEBCK_1209___、パディング__CODEBCK_1210___、境界線__CODEBCK_1211___、ブランド色がかったソフトシャドウ__CODEBCK_1212___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>2px solid {colors.brand-green}</code>、ブランド色がかったソフトシャドウ<code>rgba(0, 212, 164, 0.08) 0px 8px 24px</code>.</li>
 </ul>
-<p>**`testimonial-card-feature`** — 写真と引用が記載された明るいオレンジ色の大きな紹介カード (「カーソル — すべての YC バッチで、常にトップパフォーマンスのスタートアップが Mintlify を使用してドキュメントを構築していることがわかります。」)。</p>
+<p><strong><code>testimonial-card-feature</code></strong> — 写真と引用が記載された明るいオレンジ色の大きな紹介カード (「カーソル — すべての YC バッチで、常にトップパフォーマンスのスタートアップが Mintlify を使用してドキュメントを構築していることがわかります。」)。</p>
 <ul>
-<li>背景__CODEBCK_1214___、テキスト__CODEBCK_1215___、丸め__CODEBCK_1216___、パディング__CODEBCK_1217___。右に写真、左に大きな引用文が__CODEBCK_1218___、出典が以下に__CODEBCK_1219___.</li>
+<li>背景<code>{colors.testimonial-orange}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.section}</code>。右に写真、左に大きな引用文が<code>{typography.heading-3}</code>、出典が以下に<code>{typography.body-sm-medium}</code>.</li>
 </ul>
-<p>_**`testimonial-card-quote`** — スタートアップ ページの小さな白い紹介カード。</p>
+<p><strong><code>testimonial-card-quote</code></strong> — スタートアップ ページの小さな白い紹介カード。</p>
 <ul>
-<li>背景__CODEBCK_1221___、角丸__CODEBCK_1222___、パディング__CODEBCK_1223___、境界線__CODEBCK_1224___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>_**`founder-quote-card`** — オレンジ色の表面にあるカーソル創設者の証言カードのバリエーション。</p>
+<p><strong><code>founder-quote-card</code></strong> — オレンジ色の表面にあるカーソル創設者の証言カードのバリエーション。</p>
 <ul>
-<li>背景__CODEBCK_1226___、テキスト__CODEBCK_1227___、丸め__CODEBCK_1228___、パディング__CODEBCK_1229___。特定の創設者の肖像画と引用の扱いを掲載します。</li>
+<li>背景<code>{colors.testimonial-orange}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>。特定の創設者の肖像画と引用の扱いを掲載します。</li>
 </ul>
-<p>**`startup-program-card`** — 特典グリッドを含む大きなアプリケーション/プログラム カード + CTA の適用。</p>
+<p><strong><code>startup-program-card</code></strong> — 特典グリッドを含む大きなアプリケーション/プログラム カード + CTA の適用。</p>
 <ul>
-<li>背景__CODEBCK_1231___、角丸__CODEBCK_1232___、パディング__CODEBCK_1233___、境界線__CODEBCK_1234___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** — 標準のテキスト フィールド。</p>
+<p><strong><code>text-input</code></strong> — 標準のテキスト フィールド。</p>
 <ul>
-<li>背景__CODEBCK_1236___、テキスト__CODEBCK_1237___、境界線__CODEBCK_1238___、角丸__CODEBCK_1239___、パディング__CODEBCK_1240___、高さ40ピクセル</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.sm} {spacing.md}</code>、高さ40ピクセル</li>
 </ul>
-<p>**`text-input-focused`** — アクティブ化された状態。</p>
+<p><strong><code>text-input-focused</code></strong> — アクティブ化された状態。</p>
 <ul>
-<li>境界線が__CODEBCK_1242___に切り替わります — フォーカスはブランドミントをアクティブ化シグナルとして使用します。</li>
+<li>境界線が<code>2px solid {colors.brand-green}</code>に切り替わります — フォーカスはブランドミントをアクティブ化シグナルとして使用します。</li>
 </ul>
-<p>**`search-pill`** — ドキュメントのトップバー検索。</p>
+<p><strong><code>search-pill</code></strong> — ドキュメントのトップバー検索。</p>
 <ul>
-<li>背景__CODEBCK_1244___、テキスト__CODEBCK_1245___、タイポグラフィ__CODEBCK_1246___、角丸__CODEBCK_1247___、高さ36ピクセル、境界線__CODEBCK_1248___.</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-sm}</code>、角丸<code>{rounded.md}</code>、高さ36ピクセル、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">タブ</h4>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — 下線スタイルのタブ ナビゲーション (「最初のタブ / 2 番目のタブ / 3 番目のタブ」の docs Tabs コンポーネント内で使用されます)。</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 下線スタイルのタブ ナビゲーション (「最初のタブ / 2 番目のタブ / 3 番目のタブ」の docs Tabs コンポーネント内で使用されます)。</p>
 <ul>
-<li>非アクティブ: テキスト__CODEBCK_1251___、透明な背景、パディング__CODEBCK_1252___。アクティブ: テキスト ``、__CODEBCK_1254___ の 2 ピクセルの下枠。</li>
+<li>非アクティブ: テキスト<code>{colors.steel}</code>、透明な背景、パディング<code>{spacing.sm} {spacing.md}</code>。アクティブ: テキスト <code>{colors.ink}</code>、<code>{colors.ink}</code> の 2 ピクセルの下枠。</li>
 </ul>
-<p>**`pill-tab`** + **`pill-tab-active`** — ピル スタイルのタブ ナビゲーション (価格設定ページの上部: 「価格設定 / ロードマップ」)。</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — ピル スタイルのタブ ナビゲーション (価格設定ページの上部: 「価格設定 / ロードマップ」)。</p>
 <ul>
-<li>非アクティブ: 背景__CODEBCK_1257___、テキスト__CODEBCK_1258___、境界線__CODEBCK_1259___、パディング__CODEBCK_1260___、丸め__CODEBCK_1261___.</li>
-<li>アクティブ: 背景__CODEBCK_1262___、テキスト__CODEBCK_1263___、境界線なし。</li>
+<li>非アクティブ: 背景<code>{colors.canvas}</code>、テキスト<code>{colors.steel}</code>、境界線<code>1px solid {colors.hairline}</code>、パディング<code>8px 16px</code>、丸め<code>{rounded.full}</code>.</li>
+<li>アクティブ: 背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、境界線なし。</li>
 </ul>
-<p>**`toggle-monthly-yearly`** — 2 つの状態のピルの切り替え (価格設定ページの月次/年次)。</p>
+<p><strong><code>toggle-monthly-yearly</code></strong> — 2 つの状態のピルの切り替え (価格設定ページの月次/年次)。</p>
 <ul>
-<li>背景__CODEBCK_1265___、丸め__CODEBCK_1266___、パディング__CODEBCK_1267___。 アクティブな状態では、白い錠剤のつまみが選択した位置に移動します。</li>
+<li>背景<code>{colors.surface}</code>、丸め<code>{rounded.full}</code>、パディング<code>4px</code>。 アクティブな状態では、白い錠剤のつまみが選択した位置に移動します。</li>
 </ul>
 <h4 class="md-h4">バッジとステータス</h4>
-<p>**`badge-discount`** — 年次切り替えに付いている小さな緑色の「20% 節約」バッジ。</p>
+<p><strong><code>badge-discount</code></strong> — 年次切り替えに付いている小さな緑色の「20% 節約」バッジ。</p>
 <ul>
-<li>背景__CODEBCK_1269___、テキスト__CODEBCK_1270___、タイポグラフィ__CODEBCK_1271___、角丸__CODEBCK_1272___、パディング__CODEBCK_1273___.</li>
+<li>背景<code>{colors.brand-green}</code>、テキスト<code>{colors.primary}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-required`** — ドキュメントのプロパティ行に赤い「必須」ラベルが表示されます。</p>
+<p><strong><code>badge-required</code></strong> — ドキュメントのプロパティ行に赤い「必須」ラベルが表示されます。</p>
 <ul>
-<li>背景__CODEBCK_1275___、テキスト__CODEBCK_1276___、タイポグラフィ__CODEBCK_1277___、角丸__CODEBCK_1278___、パディング__CODEBCK_1279___.</li>
+<li>背景<code>{colors.brand-error}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.micro-uppercase}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 6px</code>.</li>
 </ul>
-<p>**`badge-type`** — ドキュメントに署名チップを入力します (例: `string`、__CODEBCK_1282___、__CODEBCK_1283___)。</p>
+<p><strong><code>badge-type</code></strong> — ドキュメントに署名チップを入力します (例: <code>string</code>、<code>number</code>、<code>boolean</code>)。</p>
 <ul>
-<li>背景__CODEBCK_1284___、テキスト__CODEBCK_1285___、タイポグラフィ__CODEBCK_1286___、角丸__CODEBCK_1287___、パディング__CODEBCK_1288___.</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.code-sm}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 6px</code>.</li>
 </ul>
-<p>_**`badge-tag`** — ドキュメント タグ チップ (例: 本文で強調表示されている `` 参照)。</p>
+<p><strong><code>badge-tag</code></strong> — ドキュメント タグ チップ (例: 本文で強調表示されている <code>&lt;Tabs&gt;</code> 参照)。</p>
 <ul>
-<li>背景__CODEBCK_1291___、テキスト__CODEBCK_1292___、タイポグラフィ__CODEBCK_1293___、角丸__CODEBCK_1294___、パディング__CODEBCK_1295___.</li>
+<li>背景<code>rgba(55, 114, 207, 0.15)</code>、テキスト<code>{colors.brand-tag}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 上部ナビゲーションの上にある粘着性のある黒いプロモーション ストリップ (存在する場合)。</p>
+<p><strong><code>promo-banner</code></strong> — 上部ナビゲーションの上にある粘着性のある黒いプロモーション ストリップ (存在する場合)。</p>
 <ul>
-<li>背景__CODEBCK_1297___、テキスト__CODEBCK_1298___、タイポグラフィ__CODEBCK_1299___、パディング__CODEBCK_1300___.</li>
+<li>背景<code>{colors.canvas-dark}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、パディング<code>{spacing.sm} {spacing.md}</code>.</li>
 </ul>
 <h4 class="md-h4">コード</h4>
-<p>_**`code-block`** — 構文が強調表示されたコード コンテナー。</p>
+<p><strong><code>code-block</code></strong> — 構文が強調表示されたコード コンテナー。</p>
 <ul>
-<li>背景__CODEBCK_1302___、テキスト__CODEBCK_1303___、タイポグラフィ__CODEBCK_1304___、角丸__CODEBCK_1305___、パディング__CODEBCK_1306___.</li>
+<li>背景<code>{colors.surface-code}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.code-md}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.md}</code>.</li>
 </ul>
-<p>**`code-block-header`** — コードの上に言語ラベルとコピー ボタンが付いたヘッダー バー。</p>
+<p><strong><code>code-block-header</code></strong> — コードの上に言語ラベルとコピー ボタンが付いたヘッダー バー。</p>
 <ul>
-<li>背景__CODEBCK_1308___、テキスト__CODEBCK_1309___、タイポグラフィ__CODEBCK_1310___、パディング__CODEBCK_1311___、下枠__CODEBCK_1312___.</li>
+<li>背景<code>{colors.surface-code}</code>、テキスト<code>{colors.on-dark-muted}</code>、タイポグラフィ<code>{typography.caption}</code>、パディング<code>{spacing.xs} {spacing.md}</code>、下枠<code>1px solid {colors.hairline-dark}</code>.</li>
 </ul>
-<p>**`code-inline`** — 本文の散文内のインライン `` 参照。</p>
+<p><strong><code>code-inline</code></strong> — 本文の散文内のインライン <code>&lt;Tabs&gt;</code> 参照。</p>
 <ul>
-<li>背景__CODEBCK_1315___、テキスト__CODEBCK_1316___、タイポグラフィ__CODEBCK_1317___、角丸__CODEBCK_1318___、パディング__CODEBCK_1319___、境界線__CODEBCK_1320___.</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.charcoal}</code>、タイポグラフィ<code>{typography.code-inline}</code>、角丸<code>{rounded.xs}</code>、パディング<code>2px 6px</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`copy-code-button`** — コード ブロック ヘッダーの [コードをコピー] ボタン。</p>
+<p><strong><code>copy-code-button</code></strong> — コード ブロック ヘッダーの [コードをコピー] ボタン。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1322___、タイポグラフィ__CODEBCK_1323___、角丸__CODEBCK_1324___、パディング__CODEBCK_1325___、境界線__CODEBCK_1326___.</li>
+<li>背景透明、テキスト<code>{colors.on-dark-muted}</code>、タイポグラフィ<code>{typography.caption}</code>、角丸<code>{rounded.sm}</code>、パディング<code>{spacing.xxs} {spacing.xs}</code>、境界線<code>1px solid {colors.hairline-dark}</code>.</li>
 </ul>
 <h4 class="md-h4">ドキュメント コンポーネント</h4>
-<p>**`property-row`** — API プロパティのドキュメント行 (例: タブ ページの `defaultIndex`)。</p>
+<p><strong><code>property-row</code></strong> — API プロパティのドキュメント行 (例: タブ ページの <code>defaultIndex</code>)。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1329___、タイポグラフィ__CODEBCK_1330___、パディング__CODEBCK_1331___、下枠__CODEBCK_1332___.</li>
-<li>レイアウト: `` のプロパティ名 + タイプ バッジ + オプションの REQUIRED バッジ + 以下の `` ``.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm}</code>、パディング<code>{spacing.md} 0</code>、下枠<code>1px solid {colors.hairline-soft}</code>.</li>
+<li>レイアウト: <code>{typography.code-inline}</code> のプロパティ名 + タイプ バッジ + オプションの REQUIRED バッジ + 以下の <code>{typography.body-sm}</code> <code>{colors.steel}</code>.</li>
 </ul>
-<p>_**`feature-comparison-table`** — 詳細な価格ページの機能比較表。</p>
+<p><strong><code>feature-comparison-table</code></strong> — 詳細な価格ページの機能比較表。</p>
 <ul>
-<li>背景__CODEBCK_1337___、テキスト__CODEBCK_1338___、タイポグラフィ__CODEBCK_1339___、角丸__CODEBCK_1340___、境界線__CODEBCK_1341___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm}</code>、角丸<code>{rounded.md}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`feature-comparison-row`** — 比較テーブル内の個々の行。</p>
+<p><strong><code>feature-comparison-row</code></strong> — 比較テーブル内の個々の行。</p>
 <ul>
-<li>背景__CODEBCK_1343___、テキスト__CODEBCK_1344___、パディング__CODEBCK_1345___、下枠__CODEBCK_1346___。 `` ``.</li> のセクション区切り
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.md} {spacing.lg}</code>、下枠<code>1px solid {colors.hairline-soft}</code>。 <code>{typography.micro-uppercase}</code> <code>{colors.steel}</code>. のセクション区切り
+</li></ul>
+<p><strong><code>sidebar-nav-item</code></strong> + <strong><code>sidebar-nav-item-active</code></strong> — ドキュメントの左側のレール リンク エントリ。</p>
+<ul>
+<li>非アクティブ: 背景透明、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-sm}</code>、丸め<code>{rounded.sm}</code>、パディング<code>{spacing.xs} {spacing.md}</code>.</li>
+<li>アクティブ: 背景<code>{colors.surface}</code>、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>.</li>
 </ul>
-<p>**`sidebar-nav-item`** + **`sidebar-nav-item-active`** — ドキュメントの左側のレール リンク エントリ。</p>
+<p><strong><code>sidebar-section-header</code></strong> — サイドバー内の大文字のセクション ヘッダー (例: "COMPONENTS"、"PRIMITIVES")。</p>
 <ul>
-<li>非アクティブ: 背景透明、テキスト__CODEBCK_1351___、タイポグラフィ__CODEBCK_1352___、丸め__CODEBCK_1353___、パディング__CODEBCK_1354___.</li>
-<li>アクティブ: 背景__CODEBCK_1355___、テキスト__CODEBCK_1356___、タイポグラフィ__CODEBCK_1357___.</li>
+<li>背景透明、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.micro-uppercase}</code>、パディング<code>{spacing.md} {spacing.md} {spacing.xs}</code>.</li>
 </ul>
-<p>_**`sidebar-section-header`** — サイドバー内の大文字のセクション ヘッダー (例: "COMPONENTS"、"PRIMITIVES")。</p>
+<p><strong><code>doc-toc-item</code></strong> + <strong><code>doc-toc-item-active</code></strong> — 右レールの目次リンク。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1359___、タイポグラフィ__CODEBCK_1360___、パディング__CODEBCK_1361___.</li>
-</ul>
-<p>_**`doc-toc-item`** + **`doc-toc-item-active`** — 右レールの目次リンク。</p>
-<ul>
-<li>非アクティブ: 背景透明、テキスト__CODEBCK_1364___、タイポグラフィ__CODEBCK_1365___、パディング__CODEBCK_1366___.</li>
-<li>アクティブ: テキスト__CODEBCK_1367___、タイポグラフィ__CODEBCK_1368___、__CODEBCK_1369___のオプションの左枠アクセント。</li>
+<li>非アクティブ: 背景透明、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-sm}</code>、パディング<code>{spacing.xxs} 0</code>.</li>
+<li>アクティブ: テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、<code>{colors.brand-green}</code>のオプションの左枠アクセント。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**トップ ナビゲーション (マーケティング)** — ロゴ、リンク リスト、右側の CTA を含む白いバー。</p>
+<p><strong>トップ ナビゲーション (マーケティング)</strong> — ロゴ、リンク リスト、右側の CTA を含む白いバー。</p>
 <ul>
-<li>背景__CODEBCK_1370___、高さ~64ピクセル、下枠__CODEBCK_1371___.</li>
+<li>背景<code>{colors.canvas}</code>、高さ~64ピクセル、下枠<code>1px solid {colors.hairline-soft}</code>.</li>
 <li>左: Mintlify ワードマーク + 水平リンク リスト (ソリューション、価格、顧客、ドキュメント、変更ログ)。</li>
 <li>右: 2 番目の「営業担当者と話す」 + 黒い錠剤「始めましょう」。</li>
 </ul>
-<p>**トップ ナビゲーション (ドキュメント)** — 中央の検索ピルと右側のアカウント/アップグレード CTA を備えた圧縮ナビゲーション。</p>
+<p><strong>トップ ナビゲーション (ドキュメント)</strong> — 中央の検索ピルと右側のアカウント/アップグレード CTA を備えた圧縮ナビゲーション。</p>
 <ul>
-<li>背景 ``、高さ ~56 ピクセル。 検索ピルが中央にあり、「ドキュメント / ガイド / API リファレンス / 変更ログ」リンク + 「お問い合わせ」+ 緑色の「開始」右。</li>
+<li>背景 <code>{colors.canvas}</code>、高さ ~56 ピクセル。 検索ピルが中央にあり、「ドキュメント / ガイド / API リファレンス / 変更ログ」リンク + 「お問い合わせ」+ 緑色の「開始」右。</li>
 </ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**`hero-band-sky`** — 雰囲気のある空色からクリーム色のグラデーションと雲のイラストが入ったホームページのヒーロー。</p>
+<p><strong><code>hero-band-sky</code></strong> — 雰囲気のある空色からクリーム色のグラデーションと雲のイラストが入ったホームページのヒーロー。</p>
 <ul>
-<li>背景グラデーション__CODEBCK_1374___、テキスト__CODEBCK_1375___（グラデーションの前半部分）がさらに下の__CODEBCK_1376___にシフトし、パディング__CODEBCK_1377___.</li>
-<li>レイアウト: ヒーローの見出しが__CODEBCK_1378___の中央に、サブタイトルが__CODEBCK_1379___の中央に、ボタンの行が中央に配置されます(`button-accent-green`「はじめましょう」 + `button-secondary`「話してください」)、ボタンの下に製品モックアップが表示されます。</li>
+<li>背景グラデーション<code>linear-gradient(180deg, {colors.hero-sky-from} 0%, {colors.hero-sky-to} 100%)</code>、テキスト<code>{colors.on-dark}</code>（グラデーションの前半部分）がさらに下の<code>{colors.ink}</code>にシフトし、パディング<code>{spacing.hero}</code>.</li>
+<li>レイアウト: ヒーローの見出しが<code>{typography.hero-display}</code>の中央に、サブタイトルが<code>{typography.subtitle}</code>の中央に、ボタンの行が中央に配置されます(<code>button-accent-green</code>「はじめましょう」 + <code>button-secondary</code>「話してください」)、ボタンの下に製品モックアップが表示されます。</li>
 </ul>
-<p>**`hero-band-dark`** — ダークティールからミントのグラデーションとロケット打ち上げのイラストを使用したスタートアップのヒーロー。</p>
+<p><strong><code>hero-band-dark</code></strong> — ダークティールからミントのグラデーションとロケット打ち上げのイラストを使用したスタートアップのヒーロー。</p>
 <ul>
-<li>背景グラデーション__CODEBCK_1383___、テキスト__CODEBCK_1384___、パディング__CODEBCK_1385___.</li>
-<li>レイアウト: `` `` のヒーロー見出し左、図右 (グラデーションを横切るロケット)、ボタン行は `button-on-dark` (白い丸薬) + ゴースト リンクを使用します。</li>
+<li>背景グラデーション<code>linear-gradient(135deg, {colors.hero-dark-from} 0%, {colors.hero-dark-to} 100%)</code>、テキスト<code>{colors.on-dark}</code>、パディング<code>{spacing.hero}</code>.</li>
+<li>レイアウト: <code>{typography.hero-display}</code> <code>{colors.on-dark}</code> のヒーロー見出し左、図右 (グラデーションを横切るロケット)、ボタン行は <code>button-on-dark</code> (白い丸薬) + ゴースト リンクを使用します。</li>
 </ul>
-<p>**`hero-product-mockup`** — ホームページのヒーロー内にフレーム化されたコードエディターのモックアップ。</p>
+<p><strong><code>hero-product-mockup</code></strong> — ホームページのヒーロー内にフレーム化されたコードエディターのモックアップ。</p>
 <ul>
-<li>背景__CODEBCK_1390___、角丸__CODEBCK_1391___、境界線__CODEBCK_1392___、濃い影__CODEBCK_1393___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、境界線<code>1px solid {colors.hairline-soft}</code>、濃い影<code>rgba(0, 0, 0, 0.12) 0px 24px 48px -8px</code>.</li>
 <li>内部にドキュメント ページのプレビューが含まれます (左側のサイドバー、散文本文、模擬 UI コントロール)。</li>
 </ul>
-<p>**`logo-wall-item`** — 6 アップの信頼行グリッドの顧客ロゴ セル (「Anthropic / Cognition / Mintlify / Vercel / React / Lovable」、「Stripe / Block / PayPal / Compound / Auth」)。</p>
+<p><strong><code>logo-wall-item</code></strong> — 6 アップの信頼行グリッドの顧客ロゴ セル (「Anthropic / Cognition / Mintlify / Vercel / React / Lovable」、「Stripe / Block / PayPal / Compound / Auth」)。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1395___、タイポグラフィ__CODEBCK_1396___、パディング__CODEBCK_1397___.</li>
+<li>背景透明、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-md-medium}</code>、パディング<code>{spacing.lg}</code>.</li>
 <li>ロゴは一貫した垂直方向の中央揃えでワードマークとしてレンダリングされます。</li>
 </ul>
-<p>_**`faq-accordion-item`** — よくある質問のパネル項目 (価格設定ページに表示されます)。</p>
+<p><strong><code>faq-accordion-item</code></strong> — よくある質問のパネル項目 (価格設定ページに表示されます)。</p>
 <ul>
-<li>背景__CODEBCK_1399___、角丸__CODEBCK_1400___、パディング__CODEBCK_1401___、境界線__CODEBCK_1402___.</li>
-<li>_`` の質問、__CODEBCK_1404___ の拡張回答 ``、__CODEBCK_1406___ の山形アイコン 16px.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline-soft}</code>.</li>
+<li>_<code>{typography.heading-5}</code> の質問、<code>{typography.body-md}</code> の拡張回答 <code>{colors.steel}</code>、<code>{colors.steel}</code> の山形アイコン 16px.</li>
 </ul>
-<p>**`footer-region`** — 複数列のサイト フッター。</p>
+<p><strong><code>footer-region</code></strong> — 複数列のサイト フッター。</p>
 <ul>
-<li>背景__CODEBCK_1408___、上枠__CODEBCK_1409___、パディング__CODEBCK_1410___.</li>
+<li>背景<code>{colors.canvas}</code>、上枠<code>1px solid {colors.hairline}</code>、パディング<code>{spacing.section} {spacing.xxl}</code>.</li>
 <li>5 つの列グループ (探索 / リソース / 会社 / 法務 + ブランド マーク列)。</li>
-<li>__CODEBCK_1411___ `` のセクション ヘッダー、__CODEBCK_1413___ のリンク項目 ``.</li>
+<li><code>{typography.body-sm-medium}</code> <code>{colors.ink}</code> のセクション ヘッダー、<code>{typography.body-sm}</code> のリンク項目 <code>{colors.steel}</code>.</li>
 </ul>
-<p>**`footer-link`** — フッター内の個別のリンク エントリ。</p>
+<p><strong><code>footer-link</code></strong> — フッター内の個別のリンク エントリ。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1416___、タイポグラフィ__CODEBCK_1417___、パディング__CODEBCK_1418___.</li>
+<li>背景透明、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-sm}</code>、パディング<code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_1419___ (Mintlify mint) はアクセント CTA とアクティブ ステート インジケーターのみに予約してください — ビューポートごとに 1 つのアクセント ボタンでも重みがかかります</li>
-<li>明るい背景の主要な CTA として `` (黒) を使用します。ダーク ヒーロー バンド</li> の `button-on-dark` (白い錠剤) に切り替えます
-<li>__CODEBCK_1422___ をすべてのボタンと錠剤に適用します。錠剤の角を決して柔らかくしないでください</li>
+<li><code>{colors.brand-green}</code> (Mintlify mint) はアクセント CTA とアクティブ ステート インジケーターのみに予約してください — ビューポートごとに 1 つのアクセント ボタンでも重みがかかります</li>
+<li>明るい背景の主要な CTA として <code>{colors.primary}</code> (黒) を使用します。ダーク ヒーロー バンド</li> の <code>button-on-dark</code> (白い錠剤) に切り替えます
+<li><code>{rounded.full}</code> をすべてのボタンと錠剤に適用します。錠剤の角を決して柔らかくしないでください</li>
 <li>Inter (UI 散文) と Geist Mono (コード) をペアにする — 3 番目の書体を導入しない</li>
 <li>大気のグラデーションのヒーロー バンドは控えめに使用してください (ホームページとスタートアップ ページのみ)。より深い表面を平坦かつ緻密に保つ</li>
-<li>__CODEBCK_1423___ (12 ピクセル) をカードに一貫して適用します。 `` (8px) は、検索ピルやコード ブロックなどのコンパクト UI でのみ使用してください</li>
-<li>ドキュメントの散文を__CODEBCK_1425___ (16ピクセル)、行高1.50に保ちます — 決して圧縮しないでください</li>
+<li><code>{rounded.lg}</code> (12 ピクセル) をカードに一貫して適用します。 <code>{rounded.md}</code> (8px) は、検索ピルやコード ブロックなどのコンパクト UI でのみ使用してください</li>
+<li>ドキュメントの散文を<code>{typography.body-md}</code> (16ピクセル)、行高1.50に保ちます — 決して圧縮しないでください</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
-<li>本文またはラで__CODEBCK_1426___を使用しないでください サーフェスが変化します — 信号が失われます</li>
+<li>本文またはラで<code>{colors.brand-green}</code>を使用しないでください サーフェスが変化します — 信号が失われます</li>
 <li>ミント、タグブルー、エラーレッド、および推薦のオレンジ以外の追加のアクセントカラーを導入しないでください</li>
 <li>平らなドキュメント カードには濃い影を適用しないでください。ヒーロー製品モックアップの標高を予約</li>
 <li>ドキュメントの行の高さを 1.50 未満にしないでください — 長い形式の読みやすさが損なわれます</li>
@@ -662,13 +632,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル（小） | < 480px | Single column. Hero scales to 36px. Pill nav collapses to hamburger. Pricing tiers stack 1-up. Footer 1-column accordion. |</p>
-<p>|モバイル（大） | 480 – 767ピクセル |小さいものと同じですが、フィーチャー タイルは 2 アップでレンダリングされます。 ヒーローは 44 ピクセルにスケールします。 |</p>
-<p>|タブレット | 768 – 1023ピクセル | 2 列のフィーチャ グリッド。ピルタブナビが戻ります。ドキュメントのサイドバーは引き出しに折りたたまれます。ヒーローは 56 ピクセルにスケールします。 |</p>
-<p>|デスクトップ | 1024 – 1279ピクセル |完全な 3 列のドキュメント グリッド (サイドバー / 本文 / 目次)。 3 層の価格カードの行。 72pxのヒーロー。 |</p>
-<p>|ワイドデスクトップ | ≥ 1280 ピクセル |より広いヒーローガター、より大きな製品モックアップ、240ピクセルの固定サイドバー。 |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル（小）</td><td>&lt; 480px</td><td>Single column. Hero scales to 36px. Pill nav collapses to hamburger. Pricing tiers stack 1-up. Footer 1-column accordion.</td></tr><tr><td>モバイル（大）</td><td>480 – 767ピクセル</td><td>小さいものと同じですが、フィーチャー タイルは 2 アップでレンダリングされます。 ヒーローは 44 ピクセルにスケールします。</td></tr><tr><td>タブレット</td><td>768 – 1023ピクセル</td><td>2 列のフィーチャ グリッド。ピルタブナビが戻ります。ドキュメントのサイドバーは引き出しに折りたたまれます。ヒーローは 56 ピクセルにスケールします。</td></tr><tr><td>デスクトップ</td><td>1024 – 1279ピクセル</td><td>完全な 3 列のドキュメント グリッド (サイドバー / 本文 / 目次)。 3 層の価格カードの行。 72pxのヒーロー。</td></tr><tr><td>ワイドデスクトップ</td><td>≥ 1280 ピクセル</td><td>より広いヒーローガター、より大きな製品モックアップ、240ピクセルの固定サイドバー。</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>ピル ボタンは有効高さ 36 ～ 40 ピクセルで表示されます — モバイルではパディング オーバーライドにより 44 ピクセルに増加します</li>
@@ -678,14 +642,14 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**プロモーション バナー** は全幅のままです。 < 480px</li> で切り捨てられます
-<li>**1024 ピクセル未満のトップ ナビゲーション** はハンバーガーに折りたたまれます。水平リンクがドロワー</li> に移動します
-<li>**ヒーロー バンド**: 2 列のヒーロー (テキスト + モックアップ) が折りたたまれて < 1024px; mockup rendered below text on mobile</li> に積み重ねられます
-<li>**ドキュメント グリッド**: 3 列のデスクトップ → < 1024px → single-column at < 768px</li> のサイドバー ドロワー
-<li>**価格比較**: < 768px; comparison table becomes horizontal-scroll</li> で 3 列階層 → 1 列スタック
-<li>**ヒーローのタイポグラフィ**: `` (72 ピクセル) → 56 ピクセルのタブレット → 44 ピクセルのモバイル (大) → 36 ピクセルのモバイル (小)</li>
-<li>**顧客ロゴ ウォール**: 6 アップ → タブレットで 3 アップ → モバイルで 2 アップ</li>
-<li>**フッター**: デスクトップ 5 列 → タブレット 2 列 → モバイルのアコーディオン</li>
+<li><strong>プロモーション バナー</strong> は全幅のままです。 &lt; 480px</li> で切り捨てられます
+<li><strong>1024 ピクセル未満のトップ ナビゲーション</strong> はハンバーガーに折りたたまれます。水平リンクがドロワー</li> に移動します
+<li><strong>ヒーロー バンド</strong>: 2 列のヒーロー (テキスト + モックアップ) が折りたたまれて &lt; 1024px; mockup rendered below text on mobile</li> に積み重ねられます
+<li><strong>ドキュメント グリッド</strong>: 3 列のデスクトップ → &lt; 1024px → single-column at &lt; 768px</li> のサイドバー ドロワー
+<li><strong>価格比較</strong>: &lt; 768px; comparison table becomes horizontal-scroll</li> で 3 列階層 → 1 列スタック
+<li><strong>ヒーローのタイポグラフィ</strong>: <code>{typography.hero-display}</code> (72 ピクセル) → 56 ピクセルのタブレット → 44 ピクセルのモバイル (大) → 36 ピクセルのモバイル (小)</li>
+<li><strong>顧客ロゴ ウォール</strong>: 6 アップ → タブレットで 3 アップ → モバイルで 2 アップ</li>
+<li><strong>フッター</strong>: デスクトップ 5 列 → タブレット 2 列 → モバイルのアコーディオン</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -695,19 +659,19 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに焦点を当てます。システムの内部一貫性は高くなります。</p>
-<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_1429___、__CODEBCK_1430___) - 言い換えはしないでください。</p>
-<p>3.編集後に__CODEBCK_1431___を実行して、破損した参照とコントラストの問題を検出します。</p>
-<p>4.新しいバリアントを個別の `components:` エントリとして追加します (`-pressed`、__CODEBCK_1434___、__CODEBCK_1435___、__CODEBCK_1436___)。</p>
-<p>5.デフォルトは本文の場合は__CODEBCK_1437___、強調の場合は__CODEBCK_1438___です。見出しが下がります `hero-display → display-lg → heading-1 → heading-2 → heading-3 → heading-4 → heading-5`.</p>
-<p>6. `` はアクセントとなる瞬間に限定してください。一般的な表面に表示されている場合は、その役割を獲得したかどうかを尋ねてください。</p>
-<p>7。錠剤型ボタン (``) は常に;四角いボタンは、この言語では「サードパーティ ウィジェット」であることを示します。</p>
-<p>8.ドキュメントの散文は、__CODEBCK_1442___ 16 ピクセル、行高 1.50 に属します。これ以上密度が高いと、読書体験が損なわれます。</p>
+<p>2.コンポーネント名とトークンを直接参照します (<code>{colors.primary}</code>、<code>{component-name}-pressed</code>、<code>{rounded.full}</code>) - 言い換えはしないでください。</p>
+<p>3.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行して、破損した参照とコントラストの問題を検出します。</p>
+<p>4.新しいバリアントを個別の <code>components:</code> エントリとして追加します (<code>-pressed</code>、<code>-disabled</code>、<code>-focused</code>、<code>-active</code>)。</p>
+<p>5.デフォルトは本文の場合は<code>{typography.body-md}</code>、強調の場合は<code>{typography.subtitle}</code>です。見出しが下がります <code>hero-display → display-lg → heading-1 → heading-2 → heading-3 → heading-4 → heading-5</code>.</p>
+<p>6. <code>{colors.brand-green}</code> はアクセントとなる瞬間に限定してください。一般的な表面に表示されている場合は、その役割を獲得したかどうかを尋ねてください。</p>
+<p>7。錠剤型ボタン (<code>{rounded.full}</code>) は常に;四角いボタンは、この言語では「サードパーティ ウィジェット」であることを示します。</p>
+<p>8.ドキュメントの散文は、<code>{typography.body-md}</code> 16 ピクセル、行高 1.50 に属します。これ以上密度が高いと、読書体験が損なわれます。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
 <li>キャンバス、サーフェス、インク、ヘアラインの特定のダークモード トークン値は、これらのページには表示されません。ブランドは公開されたダークモード パレットをまだ出荷していません</li>
 <li>アニメーション/遷移のタイミングは抽出されません。ホバー/フォーカス状態遷移には 150 ～ 200 ミリ秒の容易さを推奨</li>
 <li>フォーム検証の成功状態は、デフォルトを超えると明示的に取得されません — 以下の標準的な緑色の枠線 + 成功バッジ パターンを実装します</li>
-<li>ドキュメント内のコード構文強調表示パレットは形式化されていません。ドキュメントのサンプルには、独自の 2 つのスラッシュ スタイルの注釈システム トークン (例: ``、__CODEBCK_1444___、__CODEBCK_1445___) が含まれていますが、完全なハイライト スキームは列挙されていません</li>
+<li>ドキュメント内のコード構文強調表示パレットは形式化されていません。ドキュメントのサンプルには、独自の 2 つのスラッシュ スタイルの注釈システム トークン (例: <code>{colors.brand-tag}</code>、<code>{colors.brand-annotate}</code>、<code>{colors.brand-warn}</code>) が含まれていますが、完全なハイライト スキームは列挙されていません</li>
 </ul></div>
   </div>
 </section>
@@ -717,10 +681,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Color Strategy Analysis</h3>
     <p>With <strong>236</strong> documented color tokens, Mintlify balances brand consistency with functional hierarchy. The primary palette (#0a0a0a) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Mintlify avoids through careful saturation management and deliberate negative space.</p>
-    <h3 class="md-h3">Color Strategy Analysis</h3>
-    <p>With <strong>236</strong> documented color tokens, Mintlify balances brand consistency with functional hierarchy. The primary palette (#0a0a0a) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Mintlify avoids through careful saturation management and deliberate negative space.</p>
-    <h3 class="md-h3">Color Strategy Analysis</h3>
-    <p>With <strong>236</strong> documented color tokens, Mintlify balances brand consistency with functional hierarchy. The primary palette (#0a0a0a) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Mintlify avoids through careful saturation management and deliberate negative space.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/clay">Clay Design System</a></li>
@@ -728,7 +690,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/replicate">Replicate Design System</a></li>
     <li><a href="/ja/companies/sanity">Sanity Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -751,8 +713,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Mintlify", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Mintlify에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Mintlifyへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -781,8 +743,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

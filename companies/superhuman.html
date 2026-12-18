@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Superhuman Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Superhumon&#x27;s design language — a fast-email productivity brand split between an editorial dark hero (deep indigo navy with violet-sky atmospheric backdrop and a portrait subject) and a quiet white content body with off-warm-grey ink. The system uses a single proprietary variable display sans, heavy weight 460–540 with tight tracking, and a deep-teal closing CTA band t" data-ko="Superhuman의 디자인 언어에 대한 영감을 받은 해석 — 편집용 어두운 영웅(보랏빛 하늘 분위기의 배경과 인물 피사체가 있는 짙은 남색 남색)과 따뜻한 회색 잉크가 있는 조용한 흰색 콘텐츠 본체로 분할된 빠른 이메일 생산성 브랜드입니다. 이 시스템은 독점적인 단일 가변 디스플레이 산세, 타이트한 트래킹 기능을 갖춘 무거운 무게의 460-540, 따뜻하고 어두운 막간으로 남색/흰색 리듬을 깨는 청록색 클로징 CTA 밴드를 사용합니다. 버튼은 촘촘하고 둥근 직사각형이며 가격은 냉정하고 밀도가 높으며 브랜드는 SaaS 앱이라기보다는 고급 뉴스레터에 더 가깝습니다." data-ja="スーパーヒューモンのデザイン言語をインスピレーションを得て解釈したものです。このブランドは、編集用のダーク ヒーロー (紫色の空の雰囲気を背景にした深いインディゴ ネイビーとポートレートの被写体) と、オフウォーム グレーのインクを使用した静かな白のコンテンツ本体に分かれています。このシステムは、単一の独自の可変ディスプレイを使用しており、タイトなトラッキングを備えた重量級 460 ～ 540 と、温かみのある暗い間奏でインディゴ/白のリズムを打ち破る深い青緑のクローズ CTA バンドを使用しています。ボタンは丸みを帯びたタイトな長方形で、価格設定は地味で緻密で、このブランドは SaaS アプリというよりもハイエンドのニュースレターに似ています。">An inspired interpretation of Superhumon&#x27;s design language — a fast-email productivity brand split between an editorial dark hero (deep indigo navy with violet-sky atmospheric backdrop and a portrait subject) and a quiet white content body with off-warm-grey ink. The system uses a single proprietary variable display sans, heavy weight 460–540 with tight tracking, and a deep-teal closing CTA band t</p>
+    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Superhumon&#x27;s design language — a fast-email productivity brand split between an editorial dark hero (deep indigo navy with violet-sky atmospheric backdrop and a portrait subject) and a quiet white content body with off-warm-grey ink." data-ko="Superhuman의 디자인 언어에 대한 영감을 받은 해석 — 편집용 어두운 영웅(보랏빛 하늘 분위기의 배경과 인물 피사체가 있는 짙은 남색 남색)과 따뜻한 회색 잉크가 있는 조용한 흰색 콘텐츠 본체로 분할된 빠른 이메일 생산성 브랜드입니다. 이 시스템은 독점적인 단일 가변 디스플레이 산세, 타이트한 트래킹 기능을 갖춘 무거운 무게의 460-540, 따뜻하고 어두운 막간으로 남색/흰색 리듬을 깨는 청록색 클로징 CTA 밴드를 사용합니다. 버튼은 촘촘하고 둥근 직사각형이며 가격은 냉정하고 밀도가 높으며 브랜드는 SaaS 앱이라기보다는 고급 뉴스레터에 더 가깝습니다." data-ja="スーパーヒューモンのデザイン言語をインスピレーションを得て解釈したものです。このブランドは、編集用のダーク ヒーロー (紫色の空の雰囲気を背景にした深いインディゴ ネイビーとポートレートの被写体) と、オフウォーム グレーのインクを使用した静かな白のコンテンツ本体に分かれています。このシステムは、単一の独自の可変ディスプレイを使用しており、タイトなトラッキングを備えた重量級 460 ～ 540 と、温かみのある暗い間奏でインディゴ/白のリズムを打ち破る深い青緑のクローズ CTA バンドを使用しています。ボタンは丸みを帯びたタイトな長方形で、価格設定は地味で緻密で、このブランドは SaaS アプリというよりもハイエンドのニュースレターに似ています。">An inspired interpretation of Superhumon's design language — a fast-email productivity brand split between an editorial dark hero (deep indigo navy with violet-sky atmospheric backdrop and a portrait subject) and a quiet white content body with off-warm-grey ink.</p>
   </div>
 </header>
 
@@ -278,80 +283,67 @@ footer a:hover{color:var(--text)}
   <h2 data-lang="design_philosophy">Design Philosophy</h2>
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
-<p>Superhumon&#x27;s marketing pages open in an editorial dark register: a deep indigo navy `{colors.primary}` (`#1b1938`) canvas overlaid with a soft violet-and-sky atmospheric backdrop and a half-bleed portrait subject (often a person looking off-frame, photographed at twilight). Headlines render in `{typography.display-xxl}` (Super Sans VF at 64px / weight 540) with negative tracking, set in white over the indigo. A single rounded-rectangle CTA button anchors each band — never two, never three.</p>
-<p>The body of every page flips to white. `{colors.canvas}` (`#ffffff`) takes over below the hero, with body type in `{colors.ink}` (`#292827` — a slightly warm dark grey, never pure black) and feature rows alternating between white and `{colors.canvas-soft}` (a barely-tinted off-white). Pricing tiers sit on this white surface; the featured tier inverts to the indigo navy, completing the brand&#x27;s binary polarity.</p>
-<p>Every page closes with a **deep-teal CTA band** (`{colors.surface-teal-deep}` — `#0e3030`). The teal is a single chromatic interlude: rich, almost-black green-blue, that breaks up what would otherwise be an indigo/white-only page. The teal band always contains the closing CTA in `{typography.display-lg}` paired with a single white-pill button.</p>
-<p>Typography runs **Super Sans VF** — a proprietary variable display sans — at unusual mid-weights (460, 540, 600). The variable axes let the brand pick precise sub-default weights that read as warmer and more human than typical 400/500/700 SaaS scales. Display sizes use negative letter-spacing of -1.32px to -0.315px depending on size; line-heights are unusually tight (0.96 on 48px display).</p>
-<p>**Key Characteristics:**</p>
+<p>Superhumon&#x27;s marketing pages open in an editorial dark register: a deep indigo navy <code>{colors.primary}</code> (<code>#1b1938</code>) canvas overlaid with a soft violet-and-sky atmospheric backdrop and a half-bleed portrait subject (often a person looking off-frame, photographed at twilight). Headlines render in <code>{typography.display-xxl}</code> (Super Sans VF at 64px / weight 540) with negative tracking, set in white over the indigo. A single rounded-rectangle CTA button anchors each band — never two, never three.</p>
+<p>The body of every page flips to white. <code>{colors.canvas}</code> (<code>#ffffff</code>) takes over below the hero, with body type in <code>{colors.ink}</code> (<code>#292827</code> — a slightly warm dark grey, never pure black) and feature rows alternating between white and <code>{colors.canvas-soft}</code> (a barely-tinted off-white). Pricing tiers sit on this white surface; the featured tier inverts to the indigo navy, completing the brand&#x27;s binary polarity.</p>
+<p>Every page closes with a <strong>deep-teal CTA band</strong> (<code>{colors.surface-teal-deep}</code> — <code>#0e3030</code>). The teal is a single chromatic interlude: rich, almost-black green-blue, that breaks up what would otherwise be an indigo/white-only page. The teal band always contains the closing CTA in <code>{typography.display-lg}</code> paired with a single white-pill button.</p>
+<p>Typography runs <strong>Super Sans VF</strong> — a proprietary variable display sans — at unusual mid-weights (460, 540, 600). The variable axes let the brand pick precise sub-default weights that read as warmer and more human than typical 400/500/700 SaaS scales. Display sizes use negative letter-spacing of -1.32px to -0.315px depending on size; line-heights are unusually tight (0.96 on 48px display).</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
-<li>Three-canvas system: indigo navy (`{colors.primary}`) for hero, white (`{colors.canvas}`) for body, deep teal (`{colors.surface-teal-deep}`) for closing CTA.</li>
+<li>Three-canvas system: indigo navy (<code>{colors.primary}</code>) for hero, white (<code>{colors.canvas}</code>) for body, deep teal (<code>{colors.surface-teal-deep}</code>) for closing CTA.</li>
 <li>Half-bleed portrait subject in the hero with violet-sky atmospheric backdrop — the brand uses a person looking off-frame as a recurring visual.</li>
 <li>Single CTA per band; the marketing pages never crowd actions.</li>
 <li>Super Sans VF at sub-default weights (460, 540, 600) — the brand&#x27;s typographic warmth signature.</li>
 <li>Tight line-heights (0.96) on display sizes — vertical compression as editorial density.</li>
-<li>Off-warm-grey body ink (`#292827`) — never pure black; the brand&#x27;s quiet warmth.</li>
-<li>Pill-shaped on-hero CTA in pale violet (`{colors.surface-violet-soft}`); rounded-rectangle CTAs everywhere else.</li>
+<li>Off-warm-grey body ink (<code>#292827</code>) — never pure black; the brand&#x27;s quiet warmth.</li>
+<li>Pill-shaped on-hero CTA in pale violet (<code>{colors.surface-violet-soft}</code>); rounded-rectangle CTAs everywhere else.</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
-<p>&gt; **Source pages:** home (`/`), `/products/go-ai-assistant`, `/contact-sales`, `/plans`.</p>
+<p>&gt; <strong>Source pages:</strong> home (<code>/</code>), <code>/products/go-ai-assistant</code>, <code>/contact-sales</code>, <code>/plans</code>.</p>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
-<li>**Primary Indigo Navy** (`{colors.primary}` — `#1b1938`): The brand&#x27;s primary surface and CTA color. Hero canvas, filled rounded-rectangle button, featured pricing tier.</li>
-<li>**Indigo Deep** (`{colors.primary-deep}` — `#0e0c1f`): Pressed-state lift / deeper navy used in hero gradient stops.</li>
-<li>**Surface Violet Soft** (`{colors.surface-violet-soft}` — `#c9b4fa`): The hero pill-button fill — pale violet over the indigo canvas. Also appears in atmospheric backdrops.</li>
-<li>**Surface Teal Deep** (`{colors.surface-teal-deep}` — `#0e3030`): The signature closing-CTA band color. Rich green-blue, almost black.</li>
-<li>**Surface Teal Mid** (`{colors.surface-teal-mid}` — `#155555`): Slightly lifted teal for nested chrome inside the band.</li>
+<li><strong>Primary Indigo Navy</strong> (<code>{colors.primary}</code> — <code>#1b1938</code>): The brand&#x27;s primary surface and CTA color. Hero canvas, filled rounded-rectangle button, featured pricing tier.</li>
+<li><strong>Indigo Deep</strong> (<code>{colors.primary-deep}</code> — <code>#0e0c1f</code>): Pressed-state lift / deeper navy used in hero gradient stops.</li>
+<li><strong>Surface Violet Soft</strong> (<code>{colors.surface-violet-soft}</code> — <code>#c9b4fa</code>): The hero pill-button fill — pale violet over the indigo canvas. Also appears in atmospheric backdrops.</li>
+<li><strong>Surface Teal Deep</strong> (<code>{colors.surface-teal-deep}</code> — <code>#0e3030</code>): The signature closing-CTA band color. Rich green-blue, almost black.</li>
+<li><strong>Surface Teal Mid</strong> (<code>{colors.surface-teal-mid}</code> — <code>#155555</code>): Slightly lifted teal for nested chrome inside the band.</li>
 </ul>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Canvas** (`{colors.canvas}` — `#ffffff`): Default body background.</li>
-<li>**Canvas Soft** (`{colors.canvas-soft}` — `#fafaf8`): Barely-warm off-white for alternating feature-row bands.</li>
-<li>**Hairline** (`{colors.hairline}` — `#e8e4dd`): 1px borders, slightly warm grey.</li>
-<li>**Hairline Dark** (`{colors.hairline-dark}` — `#3f3a52`): 1px borders on dark surfaces.</li>
+<li><strong>Canvas</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): Default body background.</li>
+<li><strong>Canvas Soft</strong> (<code>{colors.canvas-soft}</code> — <code>#fafaf8</code>): Barely-warm off-white for alternating feature-row bands.</li>
+<li><strong>Hairline</strong> (<code>{colors.hairline}</code> — <code>#e8e4dd</code>): 1px borders, slightly warm grey.</li>
+<li><strong>Hairline Dark</strong> (<code>{colors.hairline-dark}</code> — <code>#3f3a52</code>): 1px borders on dark surfaces.</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**Ink** (`{colors.ink}` — `#292827`): Default body text. Warm dark grey, never pure black.</li>
-<li>**Ink Mute** (`{colors.ink-mute}` — `#73706d`): Secondary text, captions.</li>
-<li>**Ink Faint** (`{colors.ink-faint}` — `#9a9794`): Tertiary / disabled text.</li>
-<li>**On Primary** (`{colors.on-primary}` — `#ffffff`): Text on dark navy / teal surfaces.</li>
-<li>**On Dark Mute** (`{colors.on-dark-mute}` — translucent white): Secondary text on dark.</li>
-<li>**On Dark Faint** (`{colors.on-dark-faint}` — translucent white): Tertiary text on dark.</li>
+<li><strong>Ink</strong> (<code>{colors.ink}</code> — <code>#292827</code>): Default body text. Warm dark grey, never pure black.</li>
+<li><strong>Ink Mute</strong> (<code>{colors.ink-mute}</code> — <code>#73706d</code>): Secondary text, captions.</li>
+<li><strong>Ink Faint</strong> (<code>{colors.ink-faint}</code> — <code>#9a9794</code>): Tertiary / disabled text.</li>
+<li><strong>On Primary</strong> (<code>{colors.on-primary}</code> — <code>#ffffff</code>): Text on dark navy / teal surfaces.</li>
+<li><strong>On Dark Mute</strong> (<code>{colors.on-dark-mute}</code> — translucent white): Secondary text on dark.</li>
+<li><strong>On Dark Faint</strong> (<code>{colors.on-dark-faint}</code> — translucent white): Tertiary text on dark.</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
-<p>The display and UI tier is **Super Sans VF** — a proprietary variable sans (variable axes for weight, with the brand using sub-default 460 / 540 / 600 weights). Fallback chain is the system font stack.</p>
-<p>For substitution use **Inter Variable** (open-source) at weight 460 / 540 / 600 — Inter&#x27;s variable axes match Super Sans VF&#x27;s behavior closely. Avoid fixed-weight Inter at 400 / 500 / 600 — the brand specifically picks the in-between weights.</p>
+<p>The display and UI tier is <strong>Super Sans VF</strong> — a proprietary variable sans (variable axes for weight, with the brand using sub-default 460 / 540 / 600 weights). Fallback chain is the system font stack.</p>
+<p>For substitution use <strong>Inter Variable</strong> (open-source) at weight 460 / 540 / 600 — Inter&#x27;s variable axes match Super Sans VF&#x27;s behavior closely. Avoid fixed-weight Inter at 400 / 500 / 600 — the brand specifically picks the in-between weights.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.display-xxl}` | 64px | 540 | 0.96 | 0 | Hero headline |</p>
-<p>| `{typography.display-xl}` | 48px | 460 | 0.96 | -1.32px | Section opener on light surfaces |</p>
-<p>| `{typography.display-lg}` | 28px | 540 | 1.14 | -0.63px | Sub-section / feature title |</p>
-<p>| `{typography.display-md}` | 22px | 460 | 1.1 | -0.315px | Card title |</p>
-<p>| `{typography.heading-lg}` | 20px | 460 | 1.2 | -0.4px | Compact card title |</p>
-<p>| `{typography.body-lg}` | 18px | 540 | 1.5 | -0.135px | Marketing body lead |</p>
-<p>| `{typography.body-md}` | 16px | 460 | 1.5 | 0 | Default UI body |</p>
-<p>| `{typography.body-strong}` | 18.72px | 700 | 1.5 | 0 | Emphasized body |</p>
-<p>| `{typography.button-md}` | 16px | 700 | 1.0 | 0 | Rounded-rectangle button label |</p>
-<p>| `{typography.button-cap}` | 14px | 600 | 1.0 | 0 | Compact button label |</p>
-<p>| `{typography.caption}` | 14px | 460 | 1.4 | 0 | Helper, footnote |</p>
-<p>| `{typography.micro}` | 12px | 540 | 1.4 | 0 | Pill label, fine print |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>64px</td><td>540</td><td>0.96</td><td>0</td><td>Hero headline</td></tr><tr><td><code>{typography.display-xl}</code></td><td>48px</td><td>460</td><td>0.96</td><td>-1.32px</td><td>Section opener on light surfaces</td></tr><tr><td><code>{typography.display-lg}</code></td><td>28px</td><td>540</td><td>1.14</td><td>-0.63px</td><td>Sub-section / feature title</td></tr><tr><td><code>{typography.display-md}</code></td><td>22px</td><td>460</td><td>1.1</td><td>-0.315px</td><td>Card title</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>20px</td><td>460</td><td>1.2</td><td>-0.4px</td><td>Compact card title</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18px</td><td>540</td><td>1.5</td><td>-0.135px</td><td>Marketing body lead</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>460</td><td>1.5</td><td>0</td><td>Default UI body</td></tr><tr><td><code>{typography.body-strong}</code></td><td>18.72px</td><td>700</td><td>1.5</td><td>0</td><td>Emphasized body</td></tr><tr><td><code>{typography.button-md}</code></td><td>16px</td><td>700</td><td>1.0</td><td>0</td><td>Rounded-rectangle button label</td></tr><tr><td><code>{typography.button-cap}</code></td><td>14px</td><td>600</td><td>1.0</td><td>0</td><td>Compact button label</td></tr><tr><td><code>{typography.caption}</code></td><td>14px</td><td>460</td><td>1.4</td><td>0</td><td>Helper, footnote</td></tr><tr><td><code>{typography.micro}</code></td><td>12px</td><td>540</td><td>1.4</td><td>0</td><td>Pill label, fine print</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
 <ul>
-<li>**Sub-default weights.** The brand picks 460 / 540 / 600 instead of 400 / 500 / 700 — a quiet warmth in the typography that distinguishes it from default SaaS systems.</li>
-<li>**Tight display leading.** 0.96 on 48–64px display — the type stacks unusually compact.</li>
-<li>**Negative tracking on display sizes.** -1.32px at 48px scaling proportionally — tightens the variable letterforms into editorial density.</li>
+<li><strong>Sub-default weights.</strong> The brand picks 460 / 540 / 600 instead of 400 / 500 / 700 — a quiet warmth in the typography that distinguishes it from default SaaS systems.</li>
+<li><strong>Tight display leading.</strong> 0.96 on 48–64px display — the type stacks unusually compact.</li>
+<li><strong>Negative tracking on display sizes.</strong> -1.32px at 48px scaling proportionally — tightens the variable letterforms into editorial density.</li>
 </ul>
 <h4 class="md-h4">Note on Font Substitutes</h4>
-<p>**Inter Variable** (open-source via Google Fonts) is the recommended substitute. Set `font-variation-settings: &quot;wght&quot; 540` for display, 460 for body — Inter&#x27;s variable axes match. Avoid fixed-weight Inter; the in-between weights are the brand&#x27;s signature.</p>
+<p><strong>Inter Variable</strong> (open-source via Google Fonts) is the recommended substitute. Set <code>font-variation-settings: &quot;wght&quot; 540</code> for display, 460 for body — Inter&#x27;s variable axes match. Avoid fixed-weight Inter; the in-between weights are the brand&#x27;s signature.</p>
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit**: 8px (with 2 / 4 / 12 sub-tokens for fine work).</li>
-<li>**Tokens**: `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 64px.</li>
-<li>**Section padding**: 64–96px on most sections; closing teal band uses 96–128px for editorial weight.</li>
-<li>**Card internal padding**: 32px on pricing cards; 24px on alternating feature rows.</li>
+<li><strong>Base unit</strong>: 8px (with 2 / 4 / 12 sub-tokens for fine work).</li>
+<li><strong>Tokens</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 64px.</li>
+<li><strong>Section padding</strong>: 64–96px on most sections; closing teal band uses 96–128px for editorial weight.</li>
+<li><strong>Card internal padding</strong>: 32px on pricing cards; 24px on alternating feature rows.</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
@@ -362,95 +354,83 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">Whitespace Philosophy</h4>
 <p>The brand uses generous editorial whitespace on both polarities — dark hero and white body. Section gaps tend toward 96px; the teal closing band gets up to 128px of vertical air. The whitespace itself is part of the brand&#x27;s &quot;considered, slow-tempo&quot; feel.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| 0 | Flat | Default surface |</p>
-<p>| 1 | `box-shadow: 0 1px 3px rgba(0,0,0,0.08)` | Subtle card lift |</p>
-<p>| 2 | `box-shadow: 0 8px 24px rgba(0,0,0,0.12)` | Floating panels, modals |</p>
-<p>| 3 | Atmospheric backdrop (violet-sky over indigo) | The hero&#x27;s depth medium |</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>0</td><td>Flat</td><td>Default surface</td></tr><tr><td>1</td><td><code>box-shadow: 0 1px 3px rgba(0,0,0,0.08)</code></td><td>Subtle card lift</td></tr><tr><td>2</td><td><code>box-shadow: 0 8px 24px rgba(0,0,0,0.12)</code></td><td>Floating panels, modals</td></tr><tr><td>3</td><td>Atmospheric backdrop (violet-sky over indigo)</td><td>The hero&#x27;s depth medium</td></tr></tbody></table>
 <h4 class="md-h4">Decorative Depth</h4>
-<p>The hero&#x27;s depth is the **violet-sky atmospheric backdrop** — a soft indigo-to-violet-to-sky-blue radial wash that sits behind the portrait subject. Implemented as a CSS radial gradient or large background image. Below the hero, depth is minimal — the white canvas is flat.</p>
+<p>The hero&#x27;s depth is the <strong>violet-sky atmospheric backdrop</strong> — a soft indigo-to-violet-to-sky-blue radial wash that sits behind the portrait subject. Implemented as a CSS radial gradient or large background image. Below the hero, depth is minimal — the white canvas is flat.</p>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.xs}` | 4px | Hairline tags |</p>
-<p>| `{rounded.sm}` | 6px | Form inputs |</p>
-<p>| `{rounded.md}` | 8px | Buttons (the brand&#x27;s signature button shape — rounded rectangle, never pill) |</p>
-<p>| `{rounded.lg}` | 12px | Pricing cards, feature cards |</p>
-<p>| `{rounded.xl}` | 16px | Modal dialogs, large feature cards |</p>
-<p>| `{rounded.full}` | 9999px | Pill tabs in feature row, hero CTA |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4px</td><td>Hairline tags</td></tr><tr><td><code>{rounded.sm}</code></td><td>6px</td><td>Form inputs</td></tr><tr><td><code>{rounded.md}</code></td><td>8px</td><td>Buttons (the brand&#x27;s signature button shape — rounded rectangle, never pill)</td></tr><tr><td><code>{rounded.lg}</code></td><td>12px</td><td>Pricing cards, feature cards</td></tr><tr><td><code>{rounded.xl}</code></td><td>16px</td><td>Modal dialogs, large feature cards</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>Pill tabs in feature row, hero CTA</td></tr></tbody></table>
 <h4 class="md-h4">Photography Geometry</h4>
-<p>The hero uses **half-bleed portrait subjects** — a person photographed at twilight, looking off-frame, occupying the right half of the hero. The portrait extends edge-to-edge vertically and stops mid-canvas horizontally; type sits on the left side. Other photography is rare; product UI mockups handle most other illustrative needs.</p>
+<p>The hero uses <strong>half-bleed portrait subjects</strong> — a person photographed at twilight, looking off-frame, occupying the right half of the hero. The portrait extends edge-to-edge vertically and stops mid-canvas horizontally; type sits on the left side. Other photography is rare; product UI mockups handle most other illustrative needs.</p>
 <h3 class="md-h3">Components</h3>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-primary-dark`** — the dominant rounded-rectangle CTA on white surfaces.</p>
+<p><strong><code>button-primary-dark</code></strong> — the dominant rounded-rectangle CTA on white surfaces.</p>
 <ul>
-<li>Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button-md}`, padding `{spacing.md} {spacing.xl}` (12px 20px), rounded `{rounded.md}` 8px.</li>
-<li>Pressed state `button-primary-dark-pressed` shifts to `{colors.primary-deep}`.</li>
+<li>Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.button-md}</code>, padding <code>{spacing.md} {spacing.xl}</code> (12px 20px), rounded <code>{rounded.md}</code> 8px.</li>
+<li>Pressed state <code>button-primary-dark-pressed</code> shifts to <code>{colors.primary-deep}</code>.</li>
 </ul>
-<p>**`button-on-dark-pill`** — the hero CTA in pale violet pill shape.</p>
+<p><strong><code>button-on-dark-pill</code></strong> — the hero CTA in pale violet pill shape.</p>
 <ul>
-<li>Background `{colors.surface-violet-soft}`, text `{colors.primary}`, same typography, padding 12px 20px, rounded `{rounded.full}`. The pill shape only appears on the hero — body CTAs use the rounded rectangle.</li>
+<li>Background <code>{colors.surface-violet-soft}</code>, text <code>{colors.primary}</code>, same typography, padding 12px 20px, rounded <code>{rounded.full}</code>. The pill shape only appears on the hero — body CTAs use the rounded rectangle.</li>
 </ul>
-<p>**`button-secondary-outline`** — outline alternative on white.</p>
+<p><strong><code>button-secondary-outline</code></strong> — outline alternative on white.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, 1px solid `{colors.hairline-dark}` border, same shape as `button-primary-dark`.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, 1px solid <code>{colors.hairline-dark}</code> border, same shape as <code>button-primary-dark</code>.</li>
 </ul>
-<p>**`button-on-teal`** — CTA inside the closing teal band.</p>
+<p><strong><code>button-on-teal</code></strong> — CTA inside the closing teal band.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.surface-teal-deep}`, rounded-rectangle, same typography.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.surface-teal-deep}</code>, rounded-rectangle, same typography.</li>
 </ul>
 <h4 class="md-h4">Cards &amp; Containers</h4>
-<p>**`card-feature-light`** — feature card on white.</p>
+<p><strong><code>card-feature-light</code></strong> — feature card on white.</p>
 <ul>
-<li>Background `{colors.canvas}`, padding `{spacing.xxl}`, rounded `{rounded.lg}`, 1px `{colors.hairline}` border.</li>
+<li>Background <code>{colors.canvas}</code>, padding <code>{spacing.xxl}</code>, rounded <code>{rounded.lg}</code>, 1px <code>{colors.hairline}</code> border.</li>
 </ul>
-<p>**`card-pricing`** — standard pricing tier card.</p>
+<p><strong><code>card-pricing</code></strong> — standard pricing tier card.</p>
 <ul>
-<li>Background `{colors.canvas}`, padding `{spacing.xxl}`, rounded `{rounded.lg}`, 1px `{colors.hairline}` border.</li>
+<li>Background <code>{colors.canvas}</code>, padding <code>{spacing.xxl}</code>, rounded <code>{rounded.lg}</code>, 1px <code>{colors.hairline}</code> border.</li>
 </ul>
-<p>**`card-pricing-featured`** — inverted indigo featured tier.</p>
+<p><strong><code>card-pricing-featured</code></strong> — inverted indigo featured tier.</p>
 <ul>
-<li>Background `{colors.primary}`, text `{colors.on-primary}`, otherwise identical to `card-pricing`.</li>
+<li>Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, otherwise identical to <code>card-pricing</code>.</li>
 </ul>
-<p>**`card-teal-band`** — the closing CTA band on every page.</p>
+<p><strong><code>card-teal-band</code></strong> — the closing CTA band on every page.</p>
 <ul>
-<li>Background `{colors.surface-teal-deep}`, text `{colors.on-primary}`, padding `{spacing.huge}` 64px, rounded `{rounded.lg}` 12px (often radius-less in practice when full-bleed). Holds a single closing headline in `{typography.display-lg}` and a `button-on-teal`.</li>
+<li>Background <code>{colors.surface-teal-deep}</code>, text <code>{colors.on-primary}</code>, padding <code>{spacing.huge}</code> 64px, rounded <code>{rounded.lg}</code> 12px (often radius-less in practice when full-bleed). Holds a single closing headline in <code>{typography.display-lg}</code> and a <code>button-on-teal</code>.</li>
 </ul>
-<p>**`card-feature-row`** — alternating feature-row card on the body.</p>
+<p><strong><code>card-feature-row</code></strong> — alternating feature-row card on the body.</p>
 <ul>
-<li>Background `{colors.canvas-soft}`, text `{colors.ink}`, padding `{spacing.xl}` 24px, rounded `{rounded.md}` 8px. Used in pairs/triplets to explain features below the hero.</li>
+<li>Background <code>{colors.canvas-soft}</code>, text <code>{colors.ink}</code>, padding <code>{spacing.xl}</code> 24px, rounded <code>{rounded.md}</code> 8px. Used in pairs/triplets to explain features below the hero.</li>
 </ul>
 <h4 class="md-h4">Inputs &amp; Forms</h4>
-<p>**`text-input`** — standard form input.</p>
+<p><strong><code>text-input</code></strong> — standard form input.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-md}`, padding `{spacing.sm}+ {spacing.md}` (10px 12px), rounded `{rounded.sm}` 6px, 1px `{colors.hairline}` border.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, type <code>{typography.body-md}</code>, padding <code>{spacing.sm}+ {spacing.md}</code> (10px 12px), rounded <code>{rounded.sm}</code> 6px, 1px <code>{colors.hairline}</code> border.</li>
 </ul>
 <h4 class="md-h4">Navigation</h4>
-<p>**`nav-bar-dark`** — top nav over the indigo hero.</p>
+<p><strong><code>nav-bar-dark</code></strong> — top nav over the indigo hero.</p>
 <ul>
-<li>Background `{colors.primary}`, text `{colors.on-primary}`, padding `{spacing.lg} {spacing.xl}`. Logo on the left, nav center, &quot;Get Started&quot; `button-on-dark-pill` on the right.</li>
+<li>Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, padding <code>{spacing.lg} {spacing.xl}</code>. Logo on the left, nav center, &quot;Get Started&quot; <code>button-on-dark-pill</code> on the right.</li>
 </ul>
-<p>**`nav-bar-light`** — top nav on body / pricing pages.</p>
+<p><strong><code>nav-bar-light</code></strong> — top nav on body / pricing pages.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, otherwise same structure with `button-primary-dark` on the right.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, otherwise same structure with <code>button-primary-dark</code> on the right.</li>
 </ul>
 <h4 class="md-h4">Pills, Tags, and Chips</h4>
-<p>**`pill-tab-light`** — feature-row tab selector.</p>
+<p><strong><code>pill-tab-light</code></strong> — feature-row tab selector.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.button-cap}`, padding `{spacing.sm} {spacing.lg}`, rounded `{rounded.full}`. Used in the feature category picker (Mail / Channels / Code / AI / Calendar etc.) below the hero.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, type <code>{typography.button-cap}</code>, padding <code>{spacing.sm} {spacing.lg}</code>, rounded <code>{rounded.full}</code>. Used in the feature category picker (Mail / Channels / Code / AI / Calendar etc.) below the hero.</li>
 </ul>
 <h4 class="md-h4">Signature Components</h4>
-<p>**Half-Bleed Portrait Hero** — a person photographed at twilight, occupying the right half of the indigo hero with violet-sky atmospheric backdrop behind. Type and CTA sit on the left side. The portrait is the brand&#x27;s recurring visual signature.</p>
-<p>**Closing Teal Band** — every page closes with a `card-teal-band` containing a `{typography.display-lg}` closing headline and a single `button-on-teal`. The teal is the page&#x27;s resolving chord.</p>
-<p>**`link-on-light`** — inline links on body.</p>
+<p><strong>Half-Bleed Portrait Hero</strong> — a person photographed at twilight, occupying the right half of the indigo hero with violet-sky atmospheric backdrop behind. Type and CTA sit on the left side. The portrait is the brand&#x27;s recurring visual signature.</p>
+<p><strong>Closing Teal Band</strong> — every page closes with a <code>card-teal-band</code> containing a <code>{typography.display-lg}</code> closing headline and a single <code>button-on-teal</code>. The teal is the page&#x27;s resolving chord.</p>
+<p><strong><code>link-on-light</code></strong> — inline links on body.</p>
 <ul>
-<li>Text `{colors.ink}` rendered in `{typography.body-md}` with persistent underline.</li>
+<li>Text <code>{colors.ink}</code> rendered in <code>{typography.body-md}</code> with persistent underline.</li>
 </ul>
-<p>**`footer-light`** — site-wide footer.</p>
+<p><strong><code>footer-light</code></strong> — site-wide footer.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink-mute}`, type `{typography.caption}`, padding `{spacing.huge} {spacing.xl}` (64px 24px). Holds 4 columns of link groups, social icons, and a small legal/copyright row.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink-mute}</code>, type <code>{typography.caption}</code>, padding <code>{spacing.huge} {spacing.xl}</code> (64px 24px). Holds 4 columns of link groups, social icons, and a small legal/copyright row.</li>
 </ul>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
@@ -459,25 +439,20 @@ footer a:hover{color:var(--text)}
 <li>Render display tiers at sub-default weights (460 / 540) — the warmth is the typographic signature.</li>
 <li>Use rounded-rectangle CTAs at 8px radius everywhere except the hero (where pill-shaped is the rule).</li>
 <li>Close every marketing page with a deep-teal CTA band.</li>
-<li>Use warm dark grey `{colors.ink}` for body text — never pure black.</li>
+<li>Use warm dark grey <code>{colors.ink}</code> for body text — never pure black.</li>
 <li>Apply tight 0.96 line-height on display sizes; the editorial compression is the brand.</li>
 </ul>
 <h4 class="md-h4">Don&#x27;t</h4>
 <ul>
 <li>Don&#x27;t use pill-shaped buttons in the body of the page; the pill is hero-only.</li>
-<li>Don&#x27;t bump display weight above 540 unless using `body-strong` (700) for emphasized inline body.</li>
-<li>Don&#x27;t render body text in pure black — the warm grey `#292827` is part of the brand.</li>
+<li>Don&#x27;t bump display weight above 540 unless using <code>body-strong</code> (700) for emphasized inline body.</li>
+<li>Don&#x27;t render body text in pure black — the warm grey <code>#292827</code> is part of the brand.</li>
 <li>Don&#x27;t omit the closing teal band — every marketing page closes with it.</li>
 <li>Don&#x27;t introduce additional accent colors beyond indigo, violet-soft, teal, and the off-warm-greys.</li>
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| Wide | ≥ 1440px | Half-bleed portrait at full scale; teal band 128px tall |</p>
-<p>| Desktop | 1024–1440px | Default content max-width; pricing 3-up |</p>
-<p>| Tablet | 768–1023px | Pricing 2-up; portrait crops tighter |</p>
-<p>| Mobile | &lt; 768px | Pricing 1-up; hamburger nav; display drops 64 → 36px |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Wide</td><td>≥ 1440px</td><td>Half-bleed portrait at full scale; teal band 128px tall</td></tr><tr><td>Desktop</td><td>1024–1440px</td><td>Default content max-width; pricing 3-up</td></tr><tr><td>Tablet</td><td>768–1023px</td><td>Pricing 2-up; portrait crops tighter</td></tr><tr><td>Mobile</td><td>&lt; 768px</td><td>Pricing 1-up; hamburger nav; display drops 64 → 36px</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
 <ul>
 <li>Buttons hit ≥ 44×44px on mobile via 12px vertical padding × 16px line-height. WCAG AAA.</li>
@@ -492,89 +467,76 @@ footer a:hover{color:var(--text)}
 <li>Closing teal band reduces vertical padding from 128 → 64px on mobile.</li>
 </ul>
 <h4 class="md-h4">Image Behavior</h4>
-<p>Hero portrait uses `srcset` with desktop / mobile crops — desktop favors the full half-bleed composition; mobile crops to head-and-shoulders.</p>
+<p>Hero portrait uses <code>srcset</code> with desktop / mobile crops — desktop favors the full half-bleed composition; mobile crops to head-and-shoulders.</p>
 <h3 class="md-h3">Iteration Guide</h3>
 <p>1. Focus on ONE component at a time.</p>
 <p>2. Reference component names and tokens directly.</p>
-<p>3. Run `npx @google/design.md lint DESIGN.md` after edits.</p>
-<p>4. Default body to `{typography.body-md}`; reserve `{typography.body-lg}` for marketing leads.</p>
+<p>3. Run <code>npx @google/design.md lint DESIGN.md</code> after edits.</p>
+<p>4. Default body to <code>{typography.body-md}</code>; reserve <code>{typography.body-lg}</code> for marketing leads.</p>
 <p>5. Keep the three-canvas rhythm (indigo / white / teal) — adding a fourth canvas color breaks the system.</p>
 <p>6. The closing teal band is non-negotiable — every marketing page resolves there.</p></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
-<p>Superhumon의 마케팅 페이지는 편집의 어두운 영역에서 열립니다. 짙은 남색 ``(``) 캔버스에 부드러운 보라색과 하늘의 분위기를 배경으로 반쯤 흐릿한 인물 피사체(흔히 프레임에서 벗어난 모습을 보고 황혼에 사진을 찍는 사람)가 덧씌워져 있습니다. 헤드라인은 네거티브 추적을 사용하여 ``(64px/가중치 540의 Super Sans VF)로 렌더링되며 남색 위에 흰색으로 설정됩니다. 하나의 둥근 직사각형 CTA 버튼이 각 밴드를 고정합니다. 절대로 두 개가 아니고 세 개가 아닙니다.</p>
-<p>모든 페이지의 본문이 흰색으로 전환됩니다. ``(``)이 영웅 아래를 차지하며 체형은 ``(`` — 약간 따뜻한 짙은 회색, 절대 순수한 검정색이 아님)이며 특징 행은 흰색과 ``(거의 색조가 없는 황백색)을 번갈아 가며 나타납니다. 가격 책정 계층은 이 흰색 표면에 있습니다. 추천 계층은 인디고 네이비로 전환되어 브랜드의 이진 극성을 완성합니다.</p>
-<p>모든 페이지는 **짙은 청록색 CTA 밴드**(`` — ``)로 닫힙니다. 청록색은 단일 유채색 막간입니다. 풍부하고 거의 검은색에 가까운 녹색-파랑으로, 남색/흰색 전용 페이지를 분리합니다. 청록색 띠에는 항상 단일 흰색 알약 버튼과 쌍을 이루는 ``의 닫는 CTA가 포함됩니다.</p>
-<p>Typography는 독점적인 가변 디스플레이 산세인 **Super Sans VF**를 특이한 중간 가중치(460, 540, 600)로 실행합니다. 가변 축을 통해 브랜드는 일반적인 400/500/700 SaaS 저울보다 더 따뜻하고 인간적인 것으로 읽히는 정확한 하위 기본 가중치를 선택할 수 있습니다. 디스플레이 크기는 크기에 따라 -1.32px ~ -0.315px의 음수 문자 간격을 사용합니다. 줄 높이가 비정상적으로 빡빡합니다(48px 디스플레이에서 0.96).</p>
-<p>**주요 특성:**</p>
+<p>Superhumon의 마케팅 페이지는 편집의 어두운 영역에서 열립니다. 짙은 남색 <code>{colors.primary}</code>(<code>#1b1938</code>) 캔버스에 부드러운 보라색과 하늘의 분위기를 배경으로 반쯤 흐릿한 인물 피사체(흔히 프레임에서 벗어난 모습을 보고 황혼에 사진을 찍는 사람)가 덧씌워져 있습니다. 헤드라인은 네거티브 추적을 사용하여 <code>{typography.display-xxl}</code>(64px/가중치 540의 Super Sans VF)로 렌더링되며 남색 위에 흰색으로 설정됩니다. 하나의 둥근 직사각형 CTA 버튼이 각 밴드를 고정합니다. 절대로 두 개가 아니고 세 개가 아닙니다.</p>
+<p>모든 페이지의 본문이 흰색으로 전환됩니다. <code>{colors.canvas}</code>(<code>#ffffff</code>)이 영웅 아래를 차지하며 체형은 <code>{colors.ink}</code>(<code>#292827</code> — 약간 따뜻한 짙은 회색, 절대 순수한 검정색이 아님)이며 특징 행은 흰색과 <code>{colors.canvas-soft}</code>(거의 색조가 없는 황백색)을 번갈아 가며 나타납니다. 가격 책정 계층은 이 흰색 표면에 있습니다. 추천 계층은 인디고 네이비로 전환되어 브랜드의 이진 극성을 완성합니다.</p>
+<p>모든 페이지는 <strong>짙은 청록색 CTA 밴드</strong>(<code>{colors.surface-teal-deep}</code> — <code>#0e3030</code>)로 닫힙니다. 청록색은 단일 유채색 막간입니다. 풍부하고 거의 검은색에 가까운 녹색-파랑으로, 남색/흰색 전용 페이지를 분리합니다. 청록색 띠에는 항상 단일 흰색 알약 버튼과 쌍을 이루는 <code>{typography.display-lg}</code>의 닫는 CTA가 포함됩니다.</p>
+<p>Typography는 독점적인 가변 디스플레이 산세인 <strong>Super Sans VF</strong>를 특이한 중간 가중치(460, 540, 600)로 실행합니다. 가변 축을 통해 브랜드는 일반적인 400/500/700 SaaS 저울보다 더 따뜻하고 인간적인 것으로 읽히는 정확한 하위 기본 가중치를 선택할 수 있습니다. 디스플레이 크기는 크기에 따라 -1.32px ~ -0.315px의 음수 문자 간격을 사용합니다. 줄 높이가 비정상적으로 빡빡합니다(48px 디스플레이에서 0.96).</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>3-캔버스 시스템: 히어로를 위한 인디고 네이비(``), 바디를 위한 흰색(``), 클로징 CTA를 위한 딥 청록색(``).</li>
+<li>3-캔버스 시스템: 히어로를 위한 인디고 네이비(<code>{colors.primary}</code>), 바디를 위한 흰색(<code>{colors.canvas}</code>), 클로징 CTA를 위한 딥 청록색(<code>{colors.surface-teal-deep}</code>).</li>
 <li>보랏빛 하늘을 배경으로 한 주인공의 반 출혈 인물 피사체 - 브랜드는 프레임을 벗어난 사람을 반복적인 시각적 요소로 사용합니다.</li>
 <li>밴드당 단일 CTA; 마케팅 페이지는 결코 활동을 붐비지 않습니다.</li>
 <li>기본 이하 가중치(460, 540, 600)의 Super Sans VF — 브랜드의 따뜻함을 상징하는 타이포그래피입니다.</li>
 <li>디스플레이 크기에 대한 엄격한 줄 높이(0.96) - 편집 밀도로 수직 압축.</li>
-<li>따뜻한 회색 바디 잉크(``) - 절대 순수한 검정색이 아닙니다. 브랜드의 조용한 따뜻함.</li>
-<li>연한 보라색의 알약 모양의 영웅 CTA(``); 둥근 직사각형 CTA는 다른 모든 곳에서 사용됩니다.</li>
+<li>따뜻한 회색 바디 잉크(<code>#292827</code>) - 절대 순수한 검정색이 아닙니다. 브랜드의 조용한 따뜻함.</li>
+<li>연한 보라색의 알약 모양의 영웅 CTA(<code>{colors.surface-violet-soft}</code>); 둥근 직사각형 CTA는 다른 모든 곳에서 사용됩니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> **소스 페이지:** 홈(`/`), `/products/go-ai-assistant`, `/contact-sales`, `/plans`.</p>
+<p>> <strong>소스 페이지:</strong> 홈(<code>/</code>), <code>/products/go-ai-assistant</code>, <code>/contact-sales</code>, <code>/plans</code>.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**기본 인디고 네이비** (`` — ``): 브랜드의 기본 표면 및 CTA 색상입니다. 히어로 캔버스, 채워진 둥근 직사각형 버튼, 추천 가격 등급.</li>
-<li>**인디고 딥**(`` — ``): 프레스 상태 리프트/히어로 그래디언트 스톱에 사용되는 더 깊은 네이비.</li>
-<li>**소프트 표면 바이올렛**(`` — ``): 인디고 캔버스 위의 히어로 알약 버튼 채우기 - 옅은 보라색. 분위기 있는 배경에도 나타납니다.</li>
-<li>**깊은 청록색 표면**(`` — ``): 시그니처 클로징-CTA 밴드 색상입니다. 진한 녹색-파랑, 거의 검은색.</li>
-<li>**표면 청록색 미드**(`` — ``): 밴드 내부에 중첩된 크롬을 위해 약간 들어 올려진 청록색.</li>
+<li><strong>기본 인디고 네이비</strong> (<code>{colors.primary}</code> — <code>#1b1938</code>): 브랜드의 기본 표면 및 CTA 색상입니다. 히어로 캔버스, 채워진 둥근 직사각형 버튼, 추천 가격 등급.</li>
+<li><strong>인디고 딥</strong>(<code>{colors.primary-deep}</code> — <code>#0e0c1f</code>): 프레스 상태 리프트/히어로 그래디언트 스톱에 사용되는 더 깊은 네이비.</li>
+<li><strong>소프트 표면 바이올렛</strong>(<code>{colors.surface-violet-soft}</code> — <code>#c9b4fa</code>): 인디고 캔버스 위의 히어로 알약 버튼 채우기 - 옅은 보라색. 분위기 있는 배경에도 나타납니다.</li>
+<li><strong>깊은 청록색 표면</strong>(<code>{colors.surface-teal-deep}</code> — <code>#0e3030</code>): 시그니처 클로징-CTA 밴드 색상입니다. 진한 녹색-파랑, 거의 검은색.</li>
+<li><strong>표면 청록색 미드</strong>(<code>{colors.surface-teal-mid}</code> — <code>#155555</code>): 밴드 내부에 중첩된 크롬을 위해 약간 들어 올려진 청록색.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스** (`` — ``): 기본 본문 배경.</li>
-<li>**캔버스 소프트**(`` — ``): 교대 기능 행 밴드에 적합한 거의 따뜻한 황백색입니다.</li>
-<li>**가는 선** (`` — ``): 1px 테두리, 약간 따뜻한 회색.</li>
-<li>**어두운 헤어라인**(`` — ``): 어두운 표면에 1px 테두리.</li>
+<li><strong>캔버스</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): 기본 본문 배경.</li>
+<li><strong>캔버스 소프트</strong>(<code>{colors.canvas-soft}</code> — <code>#fafaf8</code>): 교대 기능 행 밴드에 적합한 거의 따뜻한 황백색입니다.</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — <code>#e8e4dd</code>): 1px 테두리, 약간 따뜻한 회색.</li>
+<li><strong>어두운 헤어라인</strong>(<code>{colors.hairline-dark}</code> — <code>#3f3a52</code>): 어두운 표면에 1px 테두리.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크** (`` — ``): 기본 본문 텍스트입니다. 따뜻한 짙은 회색, 결코 순수한 검정색이 아닙니다.</li>
-<li>**잉크 음소거**(`` — ``): 보조 텍스트, 캡션.</li>
-<li>**잉크 희미함**(`` — ``): 3차/비활성화된 텍스트.</li>
-<li>**기본**(`` — ``): 진한 남색/청록색 표면의 텍스트.</li>
-<li>**어두운 음소거 시**(`` — 반투명 흰색): 어두운 곳의 보조 텍스트.</li>
-<li>**어둡고 희미한 부분**(`` — 반투명 흰색): 어두운 부분의 3차 텍스트.</li>
+<li><strong>잉크</strong> (<code>{colors.ink}</code> — <code>#292827</code>): 기본 본문 텍스트입니다. 따뜻한 짙은 회색, 결코 순수한 검정색이 아닙니다.</li>
+<li><strong>잉크 음소거</strong>(<code>{colors.ink-mute}</code> — <code>#73706d</code>): 보조 텍스트, 캡션.</li>
+<li><strong>잉크 희미함</strong>(<code>{colors.ink-faint}</code> — <code>#9a9794</code>): 3차/비활성화된 텍스트.</li>
+<li><strong>기본</strong>(<code>{colors.on-primary}</code> — <code>#ffffff</code>): 진한 남색/청록색 표면의 텍스트.</li>
+<li><strong>어두운 음소거 시</strong>(<code>{colors.on-dark-mute}</code> — 반투명 흰색): 어두운 곳의 보조 텍스트.</li>
+<li><strong>어둡고 희미한 부분</strong>(<code>{colors.on-dark-faint}</code> — 반투명 흰색): 어두운 부분의 3차 텍스트.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>디스플레이 및 UI 계층은 독점 변수 sans인 **Super Sans VF**입니다(브랜드에서는 하위 기본값 460/540/600 가중치를 사용함). 대체 체인은 시스템 글꼴 스택입니다.</p>
-<p>대체를 위해서는 가중치 460/540/600의 **Inter Variable**(오픈 소스)을 사용하세요. Inter의 변수 축은 Super Sans VF의 동작과 거의 일치합니다. 400/500/600의 고정 가중치 Inter를 피하세요. 브랜드는 특별히 중간 가중치를 선택합니다.</p>
+<p>디스플레이 및 UI 계층은 독점 변수 sans인 <strong>Super Sans VF</strong>입니다(브랜드에서는 하위 기본값 460/540/600 가중치를 사용함). 대체 체인은 시스템 글꼴 스택입니다.</p>
+<p>대체를 위해서는 가중치 460/540/600의 <strong>Inter Variable</strong>(오픈 소스)을 사용하세요. Inter의 변수 축은 Super Sans VF의 동작과 거의 일치합니다. 400/500/600의 고정 가중치 Inter를 피하세요. 브랜드는 특별히 중간 가중치를 선택합니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 64px | 540 | 0.96 | 0 | 영웅 헤드라인 |</p>
-<p>| _`` | 48px | 460 | 0.96 | -1.32px | 밝은 표면의 섹션 오프너 |</p>
-<p>| _`` | 28px | 540 | 1.14 | -0.63px | 하위 섹션/특집 제목 |</p>
-<p>| _`` | 22px | 460 | 1.1 | -0.315px | 카드 제목 |</p>
-<p>| _`` | 20픽셀 | 460 | 1.2 | -0.4px | 콤팩트 카드 제목 |</p>
-<p>| _`` | 18px | 540 | 1.5 | -0.135px | 마케팅 담당자 |</p>
-<p>| _`` | 16px | 460 | 1.5 | 0 | 기본 UI 본문 |</p>
-<p>| _`` | 18.72px | 700 | 1.5 | 0 | 강조된 본문 |</p>
-<p>| _`` | 16px | 700 | 1.0 | 0 | 둥근 직사각형 버튼 라벨 |</p>
-<p>| _`` | 14px | 600 | 1.0 | 0 | 컴팩트 버튼 라벨 |</p>
-<p>| _`` | 14px | 460 | 1.4 | 0 | 도우미, 각주 |</p>
-<p>| _`` | 12px | 540 | 1.4 | 0 | 알약 라벨, 작은 글씨 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xxl}</code></td><td>64px</td><td>540</td><td>0.96</td><td>0</td><td>영웅 헤드라인</td></tr><tr><td>_<code>{typography.display-xl}</code></td><td>48px</td><td>460</td><td>0.96</td><td>-1.32px</td><td>밝은 표면의 섹션 오프너</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>28px</td><td>540</td><td>1.14</td><td>-0.63px</td><td>하위 섹션/특집 제목</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>22px</td><td>460</td><td>1.1</td><td>-0.315px</td><td>카드 제목</td></tr><tr><td>_<code>{typography.heading-lg}</code></td><td>20픽셀</td><td>460</td><td>1.2</td><td>-0.4px</td><td>콤팩트 카드 제목</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>18px</td><td>540</td><td>1.5</td><td>-0.135px</td><td>마케팅 담당자</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>460</td><td>1.5</td><td>0</td><td>기본 UI 본문</td></tr><tr><td>_<code>{typography.body-strong}</code></td><td>18.72px</td><td>700</td><td>1.5</td><td>0</td><td>강조된 본문</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>16px</td><td>700</td><td>1.0</td><td>0</td><td>둥근 직사각형 버튼 라벨</td></tr><tr><td>_<code>{typography.button-cap}</code></td><td>14px</td><td>600</td><td>1.0</td><td>0</td><td>컴팩트 버튼 라벨</td></tr><tr><td>_<code>{typography.caption}</code></td><td>14px</td><td>460</td><td>1.4</td><td>0</td><td>도우미, 각주</td></tr><tr><td>_<code>{typography.micro}</code></td><td>12px</td><td>540</td><td>1.4</td><td>0</td><td>알약 라벨, 작은 글씨</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**하위 기본 가중치.** 브랜드는 400/500/700 대신 460/540/600을 선택합니다. 이는 기본 SaaS 시스템과 구별되는 서체의 조용한 따뜻함입니다.</li>
-<li>**디스플레이 행간이 빡빡합니다.** 48~64px 디스플레이에서 0.96 - 유형 스택이 비정상적으로 컴팩트합니다.</li>
-<li>**디스플레이 크기에 대한 음수 추적.** 비례적으로 48px 배율에서 -1.32px — 가변 문자 형식을 편집 밀도에 맞게 조입니다.</li>
+<li><strong>하위 기본 가중치.</strong> 브랜드는 400/500/700 대신 460/540/600을 선택합니다. 이는 기본 SaaS 시스템과 구별되는 서체의 조용한 따뜻함입니다.</li>
+<li><strong>디스플레이 행간이 빡빡합니다.</strong> 48~64px 디스플레이에서 0.96 - 유형 스택이 비정상적으로 컴팩트합니다.</li>
+<li><strong>디스플레이 크기에 대한 음수 추적.</strong> 비례적으로 48px 배율에서 -1.32px — 가변 문자 형식을 편집 밀도에 맞게 조입니다.</li>
 </ul>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>**Inter Variable**(Google Fonts를 통한 오픈 소스)이 권장되는 대체품입니다. 디스플레이에는 `font-variation-settings: "wght" 540`, 본문에는 460을 설정합니다. Inter의 가변 축이 일치합니다. 고정 가중치 Inter를 피하세요. 그 사이의 무게는 브랜드의 시그니처입니다.</p>
+<p><strong>Inter Variable</strong>(Google Fonts를 통한 오픈 소스)이 권장되는 대체품입니다. 디스플레이에는 <code>font-variation-settings: &quot;wght&quot; 540</code>, 본문에는 460을 설정합니다. Inter의 가변 축이 일치합니다. 고정 가중치 Inter를 피하세요. 그 사이의 무게는 브랜드의 시그니처입니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 8px(세밀한 작업을 위한 2/4/12 하위 토큰 포함).</li>
-<li>**토큰**: `` 2px · `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 64px.</li>
-<li>**섹션 패딩**: 대부분의 섹션에서 64~96픽셀; 닫는 청록색 밴드는 편집 가중치로 96~128px를 사용합니다.</li>
-<li>**카드 내부 패딩**: 가격 카드의 경우 32px; 교대 기능 행의 24px.</li>
+<li><strong>기본 단위</strong>: 8px(세밀한 작업을 위한 2/4/12 하위 토큰 포함).</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 64px.</li>
+<li><strong>섹션 패딩</strong>: 대부분의 섹션에서 64~96픽셀; 닫는 청록색 밴드는 편집 가중치로 96~128px를 사용합니다.</li>
+<li><strong>카드 내부 패딩</strong>: 가격 카드의 경우 32px; 교대 기능 행의 24px.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
@@ -585,95 +547,83 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>이 브랜드는 어두운 영웅과 흰색 본문이라는 두 극성 모두에 넉넉한 편집 공백을 사용합니다. 섹션 간격은 96px에 가까워지는 경향이 있습니다. 청록색 마감 밴드는 최대 128px의 수직 공기를 흡수합니다. 공백 자체는 브랜드의 "고려된 느린 템포" 느낌의 일부입니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0 | 플랫 | 기본 표면 |</p>
-<p>| 1 | _`box-shadow: 0 1px 3px rgba(0,0,0,0.08)` | 미묘한 카드 리프트 |</p>
-<p>| 2 | _`box-shadow: 0 8px 24px rgba(0,0,0,0.12)` | 부동 패널, 모달 |</p>
-<p>| 3 | 분위기 있는 배경(남색 위에 보라색 하늘) | 영웅의 깊이 중간 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0</td><td>플랫</td><td>기본 표면</td></tr><tr><td>1</td><td>_<code>box-shadow: 0 1px 3px rgba(0,0,0,0.08)</code></td><td>미묘한 카드 리프트</td></tr><tr><td>2</td><td>_<code>box-shadow: 0 8px 24px rgba(0,0,0,0.12)</code></td><td>부동 패널, 모달</td></tr><tr><td>3</td><td>분위기 있는 배경(남색 위에 보라색 하늘)</td><td>영웅의 깊이 중간</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
-<p>영웅의 깊이는 **보라색 하늘 분위기 있는 배경**입니다. 즉, 인물 피사체 뒤에 있는 부드러운 남색에서 보라색에서 하늘색까지의 방사형 워시입니다. CSS 방사형 그래디언트 또는 큰 배경 이미지로 구현됩니다. 영웅 아래에는 깊이가 최소화됩니다. 흰색 캔버스는 평평합니다.</p>
+<p>영웅의 깊이는 <strong>보라색 하늘 분위기 있는 배경</strong>입니다. 즉, 인물 피사체 뒤에 있는 부드러운 남색에서 보라색에서 하늘색까지의 방사형 워시입니다. CSS 방사형 그래디언트 또는 큰 배경 이미지로 구현됩니다. 영웅 아래에는 깊이가 최소화됩니다. 흰색 캔버스는 평평합니다.</p>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 헤어라인 태그 |</p>
-<p>| _`` | 6픽셀 | 양식 입력 |</p>
-<p>| _`` | 8픽셀 | 버튼(브랜드의 시그니처 버튼 모양 — 둥근 직사각형, 알약 없음) |</p>
-<p>| _`` | 12px | 가격 카드, 기능 카드 |</p>
-<p>| _`` | 16px | 모달 대화상자, 대형 기능 카드 |</p>
-<p>| _`` | 9999px | 기능 행의 알약 탭, 히어로 CTA |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>헤어라인 태그</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>양식 입력</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>버튼(브랜드의 시그니처 버튼 모양 — 둥근 직사각형, 알약 없음)</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>가격 카드, 기능 카드</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>모달 대화상자, 대형 기능 카드</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>기능 행의 알약 탭, 히어로 CTA</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
-<p>영웅은 **반혈 인물 피사체**를 사용합니다. 즉, 황혼 무렵에 사진을 찍고 프레임을 벗어난 사람이 영웅의 오른쪽 절반을 차지하고 있습니다. 초상화는 수직으로 가장자리에서 가장자리까지 확장되고 수평으로 캔버스 중간에서 멈춥니다. 유형은 왼쪽에 있습니다. 다른 사진은 드뭅니다. 제품 UI 모형은 대부분의 다른 설명 요구 사항을 처리합니다.</p>
+<p>영웅은 <strong>반혈 인물 피사체</strong>를 사용합니다. 즉, 황혼 무렵에 사진을 찍고 프레임을 벗어난 사람이 영웅의 오른쪽 절반을 차지하고 있습니다. 초상화는 수직으로 가장자리에서 가장자리까지 확장되고 수평으로 캔버스 중간에서 멈춥니다. 유형은 왼쪽에 있습니다. 다른 사진은 드뭅니다. 제품 UI 모형은 대부분의 다른 설명 요구 사항을 처리합니다.</p>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary-dark`** — 흰색 표면의 주요 둥근 직사각형 CTA.</p>
+<p><strong><code>button-primary-dark</code></strong> — 흰색 표면의 주요 둥근 직사각형 CTA.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(12px 20px), 반올림 `` 8px.</li>
-<li>누른 상태 `button-primary-dark-pressed`는 ``로 전환됩니다.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button-md}</code>, 패딩 <code>{spacing.md} {spacing.xl}</code>(12px 20px), 반올림 <code>{rounded.md}</code> 8px.</li>
+<li>누른 상태 <code>button-primary-dark-pressed</code>는 <code>{colors.primary-deep}</code>로 전환됩니다.</li>
 </ul>
-<p>**`button-on-dark-pill`** — 옅은 보라색 알약 모양의 히어로 CTA.</p>
+<p><strong><code>button-on-dark-pill</code></strong> — 옅은 보라색 알약 모양의 히어로 CTA.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 동일한 타이포그래피, 패딩 12px 20px, 둥근 ``. 알약 모양은 영웅에게만 나타납니다. 본문 CTA는 둥근 직사각형을 사용합니다.</li>
+<li>배경 <code>{colors.surface-violet-soft}</code>, 텍스트 <code>{colors.primary}</code>, 동일한 타이포그래피, 패딩 12px 20px, 둥근 <code>{rounded.full}</code>. 알약 모양은 영웅에게만 나타납니다. 본문 CTA는 둥근 직사각형을 사용합니다.</li>
 </ul>
-<p>**`button-secondary-outline`** — 흰색의 윤곽선 대체.</p>
+<p><strong><code>button-secondary-outline</code></strong> — 흰색의 윤곽선 대체.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 1px 실선 `` 테두리, `button-primary-dark`과 동일한 모양.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 1px 실선 <code>{colors.hairline-dark}</code> 테두리, <code>button-primary-dark</code>과 동일한 모양.</li>
 </ul>
-<p>**`button-on-teal`** — 닫는 청록색 밴드 내부의 CTA.</p>
+<p><strong><code>button-on-teal</code></strong> — 닫는 청록색 밴드 내부의 CTA.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 둥근 직사각형, 동일한 타이포그래피.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.surface-teal-deep}</code>, 둥근 직사각형, 동일한 타이포그래피.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-feature-light`** — 흰색 기능 카드.</p>
+<p><strong><code>card-feature-light</code></strong> — 흰색 기능 카드.</p>
 <ul>
-<li>배경 ``, 패딩 ``, 둥근 ``, 1px `` 테두리.</li>
+<li>배경 <code>{colors.canvas}</code>, 패딩 <code>{spacing.xxl}</code>, 둥근 <code>{rounded.lg}</code>, 1px <code>{colors.hairline}</code> 테두리.</li>
 </ul>
-<p>**`card-pricing`** — 표준 가격 등급 카드.</p>
+<p><strong><code>card-pricing</code></strong> — 표준 가격 등급 카드.</p>
 <ul>
-<li>배경 ``, 패딩 ``, 둥근 ``, 1px `` 테두리.</li>
+<li>배경 <code>{colors.canvas}</code>, 패딩 <code>{spacing.xxl}</code>, 둥근 <code>{rounded.lg}</code>, 1px <code>{colors.hairline}</code> 테두리.</li>
 </ul>
-<p>**`card-pricing-featured`** — 반전된 인디고 기능 계층.</p>
+<p><strong><code>card-pricing-featured</code></strong> — 반전된 인디고 기능 계층.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 그 외에는 `card-pricing`.</li>과 동일
-</ul>
-<p>**`card-teal-band`** — 모든 페이지의 닫는 CTA 밴드.</p>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 그 외에는 <code>card-pricing</code>.과 동일
+</li></ul>
+<p><strong><code>card-teal-band</code></strong> — 모든 페이지의 닫는 CTA 밴드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 `` 64px, 반올림 `` 12px(풀 블리드에서는 실제로 반경이 없는 경우가 많습니다). `` 및 `button-on-teal`.</li>에 단일 마감 헤드라인을 포함합니다.
-</ul>
-<p>**`card-feature-row`** — 본문의 교대 기능 행 카드.</p>
+<li>배경 <code>{colors.surface-teal-deep}</code>, 텍스트 <code>{colors.on-primary}</code>, 패딩 <code>{spacing.huge}</code> 64px, 반올림 <code>{rounded.lg}</code> 12px(풀 블리드에서는 실제로 반경이 없는 경우가 많습니다). <code>{typography.display-lg}</code> 및 <code>button-on-teal</code>.에 단일 마감 헤드라인을 포함합니다.
+</li></ul>
+<p><strong><code>card-feature-row</code></strong> — 본문의 교대 기능 행 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 `` 24px, 반올림 `` 8px. 영웅 아래의 기능을 설명하기 위해 쌍/삼중으로 사용됩니다.</li>
+<li>배경 <code>{colors.canvas-soft}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.xl}</code> 24px, 반올림 <code>{rounded.md}</code> 8px. 영웅 아래의 기능을 설명하기 위해 쌍/삼중으로 사용됩니다.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 양식 입력.</p>
+<p><strong><code>text-input</code></strong> — 표준 양식 입력.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `+ `(10px 12px), 반올림 `` 6px, 1px `` 테두리.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.body-md}</code>, 패딩 <code>{spacing.sm}+ {spacing.md}</code>(10px 12px), 반올림 <code>{rounded.sm}</code> 6px, 1px <code>{colors.hairline}</code> 테두리.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>_**`nav-bar-dark`** — 인디고 히어로의 상단 탐색.</p>
+<p><strong><code>nav-bar-dark</code></strong> — 인디고 히어로의 상단 탐색.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `. 왼쪽에 로고, 탐색 센터, 오른쪽에 "시작하기" `button-on-dark-pill`.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 패딩 <code>{spacing.lg} {spacing.xl}</code>. 왼쪽에 로고, 탐색 센터, 오른쪽에 "시작하기" <code>button-on-dark-pill</code>.</li>
 </ul>
-<p>**`nav-bar-light`** — 본문/가격 페이지의 상단 탐색</p>
+<p><strong><code>nav-bar-light</code></strong> — 본문/가격 페이지의 상단 탐색</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 그렇지 않으면 오른쪽의 `button-primary-dark`과 동일한 구조입니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 그렇지 않으면 오른쪽의 <code>button-primary-dark</code>과 동일한 구조입니다.</li>
 </ul>
 <h4 class="md-h4">알약, 태그 및 칩</h4>
-<p>**`pill-tab-light`** — 기능 행 탭 선택기.</p>
+<p><strong><code>pill-tab-light</code></strong> — 기능 행 탭 선택기.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `, 반올림 ``. 영웅 아래의 기능 카테고리 선택기(메일/채널/코드/AI/캘린더 등)에서 사용됩니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.button-cap}</code>, 패딩 <code>{spacing.sm} {spacing.lg}</code>, 반올림 <code>{rounded.full}</code>. 영웅 아래의 기능 카테고리 선택기(메일/채널/코드/AI/캘린더 등)에서 사용됩니다.</li>
 </ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>**반 출혈 인물 영웅** — 황혼에 촬영된 인물로, 보라색 하늘 분위기를 배경으로 남색 영웅의 오른쪽 절반을 차지하고 있습니다. Type과 CTA는 왼쪽에 위치합니다. 초상화는 브랜드의 반복되는 시각적 시그니처입니다.</p>
-<p>**닫는 청록색 띠** — 모든 페이지는 `` 닫는 헤드라인과 단일 `button-on-teal`을 포함하는 `card-teal-band`로 닫힙니다. 청록색은 페이지의 해결 코드입니다.</p>
-<p>**`link-on-light`** — 본문의 인라인 링크.</p>
+<p><strong>반 출혈 인물 영웅</strong> — 황혼에 촬영된 인물로, 보라색 하늘 분위기를 배경으로 남색 영웅의 오른쪽 절반을 차지하고 있습니다. Type과 CTA는 왼쪽에 위치합니다. 초상화는 브랜드의 반복되는 시각적 시그니처입니다.</p>
+<p><strong>닫는 청록색 띠</strong> — 모든 페이지는 , <code>card-teal-band</code><code>{typography.display-lg}</code> 닫는 헤드라인과 단일 <code>button-on-teal</code>을 포함하는 <code>card-teal-band</code>로 닫힙니다. 청록색은 페이지의 해결 코드입니다.</p>
+<p><strong><code>link-on-light</code></strong> — 본문의 인라인 링크.</p>
 <ul>
-<li>텍스트 ``는 지속적인 밑줄이 있는 ``에서 렌더링됩니다.</li>
+<li>텍스트 <code>{colors.ink}</code>는 지속적인 밑줄이 있는 <code>{typography.body-md}</code>에서 렌더링됩니다.</li>
 </ul>
-<p>**`footer-light`** — 사이트 전체 바닥글.</p>
+<p><strong><code>footer-light</code></strong> — 사이트 전체 바닥글.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(64px 24px). 링크 그룹, 소셜 아이콘, 작은 법적/저작권 행으로 구성된 4개의 열이 있습니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink-mute}</code>, 유형 <code>{typography.caption}</code>, 패딩 <code>{spacing.huge} {spacing.xl}</code>(64px 24px). 링크 그룹, 소셜 아이콘, 작은 법적/저작권 행으로 구성된 4개의 열이 있습니다.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하세요</h4>
@@ -682,25 +632,20 @@ footer a:hover{color:var(--text)}
 <li>기본 이하 가중치(460/540)로 디스플레이 계층을 렌더링합니다. 따뜻함은 인쇄상의 특징입니다.</li>
 <li>주인공을 제외한 모든 곳에서 반경 8픽셀의 둥근 직사각형 CTA를 사용하세요(알약 모양이 규칙인 경우).</li>
 <li>짙은 청록색 CTA 밴드로 모든 마케팅 페이지를 닫으세요.</li>
-<li>본문 텍스트에는 따뜻한 짙은 회색 ``을 사용하세요. 순수한 검정색은 사용하지 마세요.</li>
+<li>본문 텍스트에는 따뜻한 짙은 회색 <code>{colors.ink}</code>을 사용하세요. 순수한 검정색은 사용하지 마세요.</li>
 <li>디스플레이 크기에 0.96 줄 높이를 엄격하게 적용합니다. 편집 압축은 브랜드입니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
 <li>페이지 본문에 알약 모양의 버튼을 사용하지 마세요. 알약은 영웅 전용입니다.</li>
-<li>강조된 인라인 본문에 `body-strong`(700)을 사용하지 않는 한 디스플레이 무게를 540 이상으로 올리지 마세요.</li>
-<li>본문 텍스트를 순수한 검정색으로 렌더링하지 마십시오. 따뜻한 회색 ``은 브랜드의 일부입니다.</li>
+<li>강조된 인라인 본문에 <code>body-strong</code>(700)을 사용하지 않는 한 디스플레이 무게를 540 이상으로 올리지 마세요.</li>
+<li>본문 텍스트를 순수한 검정색으로 렌더링하지 마십시오. 따뜻한 회색 <code>#292827</code>은 브랜드의 일부입니다.</li>
 <li>닫는 청록색 띠를 생략하지 마십시오. 모든 마케팅 페이지가 이 띠와 함께 닫힙니다.</li>
 <li>남색, 부드러운 보라색, 청록색, 따뜻한 회색 이외의 강조 색상을 추가하지 마세요.</li>
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 와이드 | ≥ 1440px | 실물 크기의 반블리드 초상화; 청록색 밴드 높이 128px |</p>
-<p>| 데스크탑 | 1024~1440px | 기본 콘텐츠 최대 너비; 3업 가격 |</p>
-<p>| 태블릿 | 768~1023px | 2인용 가격; 세로 자르기 |</p>
-<p>| 모바일 | _< 768px | Pricing 1-up; hamburger nav; display drops 64 → 36px |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>와이드</td><td>≥ 1440px</td><td>실물 크기의 반블리드 초상화; 청록색 밴드 높이 128px</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>기본 콘텐츠 최대 너비; 3업 가격</td></tr><tr><td>태블릿</td><td>768~1023px</td><td>2인용 가격; 세로 자르기</td></tr><tr><td>모바일</td><td>_&lt; 768px</td><td>Pricing 1-up; hamburger nav; display drops 64 → 36px</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>12px 세로 패딩 × 16px 줄 높이를 통해 모바일에서 버튼 적중률이 ≥ 44×44px입니다. WCAG AAA.</li>
@@ -715,89 +660,76 @@ footer a:hover{color:var(--text)}
 <li>닫는 청록색 밴드는 모바일에서 수직 패딩을 128에서 64px로 줄입니다.</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
-<p>영웅 초상화는 데스크탑/모바일 자르기와 함께 `srcset`을 사용합니다. 데스크탑은 완전한 하프 블리드 구성을 선호합니다. 모바일은 머리와 어깨까지 자릅니다.</p>
+<p>영웅 초상화는 데스크탑/모바일 자르기와 함께 <code>srcset</code>을 사용합니다. 데스크탑은 완전한 하프 블리드 구성을 선호합니다. 모바일은 머리와 어깨까지 자릅니다.</p>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요.</p>
 <p>2. 구성 요소 이름과 토큰을 직접 참조하세요.</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md`을 실행합니다.</p>
-<p>4. 기본 본문은 ``입니다. 마케팅 리드용으로 ``을 예약하세요.</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
+<p>4. 기본 본문은 <code>{typography.body-md}</code>입니다. 마케팅 리드용으로 <code>{typography.body-lg}</code>을 예약하세요.</p>
 <p>5. 3개의 캔버스 리듬(남색/흰색/청록색)을 유지하세요. 네 번째 캔버스 색상을 추가하면 시스템이 중단됩니다.</p>
 <p>6. 닫는 청록색 띠는 협상할 수 없습니다. 모든 마케팅 페이지가 거기에서 해결됩니다.</p></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
-<p>スーパーヒューモンのマーケティング ページは、編集用の暗いレジスターで開きます。深いインディゴ ネイビーの__CODEBCK_530___ (``) キャンバスに、柔らかな紫と空の雰囲気の背景と、半分にじみ出るポートレートの被写体 (多くの場合、夕暮れ時に撮影され、フレームから外を見ている人物) が重ねられています。見出しは、__CODEBCK_532___ (Super Sans VF、64 ピクセル / ウェイト 540) でネガティブ トラッキングを使用してレンダリングされ、インディゴの上に白で設定されます。 1 つの角丸長方形の CTA ボタンが各バンドを固定します。2 つも 3 つもありません。</p>
-<p>各ページの本文が白に切り替わります。 `` (``) は主人公の下を引き継ぎ、__CODEBCK_535___ (`` — わずかに温かみのあるダークグレーで、決して純粋な黒ではありません) のボディタイプを持ち、白と `` (わずかに着色されたオフホワイト) が交互に並ぶ行が特徴です。価格階層はこの白い表面に表示されます。注目の層はインディゴ ネイビーに反転し、ブランドの二極性が完成します。</p>
-<p>すべてのページは **濃い青緑色の CTA バンド** (`` — ``) で閉じられます。ティールは単一の有彩色の間奏であり、豊かでほぼ黒に近い緑と青で、通常はインディゴ/白のみのページを分割します。青緑色のバンドには常に、__CODEBCK_540___ の終了 CTA が 1 つの白い錠剤ボタンと組み合わせて含まれています。</p>
-<p>タイポグラフィーは、**Super Sans VF** (独自の変数表示なし) を異常な中程度のウェイト (460、540、600) で実行します。可変軸により、ブランドは、一般的な 400/500/700 SaaS スケールよりも温かみがあり、より人間的と読み取れる正確なサブデフォルトの重みを選択できます。表示サイズでは、サイズに応じて -1.32px ～ -0.315px の負の文字間隔が使用されます。行の高さが異常に狭い (48 ピクセルのディスプレイで 0.96)。</p>
-<p>_**主な特徴:**</p>
+<p>スーパーヒューモンのマーケティング ページは、編集用の暗いレジスターで開きます。深いインディゴ ネイビーの<code>{colors.primary}</code> (<code>#1b1938</code>) キャンバスに、柔らかな紫と空の雰囲気の背景と、半分にじみ出るポートレートの被写体 (多くの場合、夕暮れ時に撮影され、フレームから外を見ている人物) が重ねられています。見出しは、<code>{typography.display-xxl}</code> (Super Sans VF、64 ピクセル / ウェイト 540) でネガティブ トラッキングを使用してレンダリングされ、インディゴの上に白で設定されます。 1 つの角丸長方形の CTA ボタンが各バンドを固定します。2 つも 3 つもありません。</p>
+<p>各ページの本文が白に切り替わります。 <code>{colors.canvas}</code> (<code>#ffffff</code>) は主人公の下を引き継ぎ、<code>{colors.ink}</code> (<code>#292827</code> — わずかに温かみのあるダークグレーで、決して純粋な黒ではありません) のボディタイプを持ち、白と <code>{colors.canvas-soft}</code> (わずかに着色されたオフホワイト) が交互に並ぶ行が特徴です。価格階層はこの白い表面に表示されます。注目の層はインディゴ ネイビーに反転し、ブランドの二極性が完成します。</p>
+<p>すべてのページは <strong>濃い青緑色の CTA バンド</strong> (<code>{colors.surface-teal-deep}</code> — <code>#0e3030</code>) で閉じられます。ティールは単一の有彩色の間奏であり、豊かでほぼ黒に近い緑と青で、通常はインディゴ/白のみのページを分割します。青緑色のバンドには常に、<code>{typography.display-lg}</code> の終了 CTA が 1 つの白い錠剤ボタンと組み合わせて含まれています。</p>
+<p>タイポグラフィーは、<strong>Super Sans VF</strong> (独自の変数表示なし) を異常な中程度のウェイト (460、540、600) で実行します。可変軸により、ブランドは、一般的な 400/500/700 SaaS スケールよりも温かみがあり、より人間的と読み取れる正確なサブデフォルトの重みを選択できます。表示サイズでは、サイズに応じて -1.32px ～ -0.315px の負の文字間隔が使用されます。行の高さが異常に狭い (48 ピクセルのディスプレイで 0.96)。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>3 キャンバス システム: ヒーロー用のインディゴ ネイビー (``)、ボディ用の白 (``)、CTA を閉じるためのディープ ティール (``)。</li>
+<li>3 キャンバス システム: ヒーロー用のインディゴ ネイビー (<code>{colors.primary}</code>)、ボディ用の白 (<code>{colors.canvas}</code>)、CTA を閉じるためのディープ ティール (<code>{colors.surface-teal-deep}</code>)。</li>
 <li>紫色の空の雰囲気を背景にしたヒーローの半分にじみ出るポートレートの被写体 — ブランドは、フレームから外れて見ている人物を繰り返しのビジュアルとして使用しています。</li>
 <li>_バンドごとに 1 つの CTA。マーケティング ページがアクションを混雑させることはありません。</li>
 <li>デフォルト未満のウェイト (460、540、600) での Super Sans VF — ブランドのタイポグラフィーの暖かみの特徴。</li>
 <li>ディスプレイ サイズでのタイトな行の高さ (0.96) — 編集密度としての垂直方向の圧縮。</li>
-<li>オフウォームグレーのボディインク (``) — 決して純粋な黒ではありません。ブランドの静かな温もり。</li>
-<li>淡い紫色の錠剤型のオンヒーロー CTA (``);他の場所では角丸長方形の CTA が使用されます。</li>
+<li>オフウォームグレーのボディインク (<code>#292827</code>) — 決して純粋な黒ではありません。ブランドの静かな温もり。</li>
+<li>淡い紫色の錠剤型のオンヒーロー CTA (<code>{colors.surface-violet-soft}</code>);他の場所では角丸長方形の CTA が使用されます。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> **ソース ページ:** ホーム (`/`)、__CODEBCK_547___、__CODEBCK_548___、__CODEBCK_549___.</p>
+<p>> <strong>ソース ページ:</strong> ホーム (<code>/</code>)、<code>/products/go-ai-assistant</code>、<code>/contact-sales</code>、<code>/plans</code>.</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**プライマリ インディゴ ネイビー** (`` — ``): ブランドのプライマリ サーフェスと CTA カラー。ヒーロー キャンバス、塗りつぶされた角丸長方形のボタン、注目の価格帯。</li>
-<li>**インディゴ ディープ** (`` — ``): プレス状態のリフト/ヒーロー グラデーション ストップで使用される濃いネイビー。</li>
-<li>**Surface Violet Soft** (`` — ``): ヒーローのピルボタンの塗りつぶし — インディゴ キャンバス上の淡い紫色。雰囲気のある背景にも表示されます。</li>
-<li>**サーフェイス ティール ディープ** (`` — ``): CTA の終了バンドの特徴的な色。 濃い緑がかった青、ほぼ黒。</li>
-<li>**サーフェス ティール ミッド** (`` — ``): バンド内部のネストされたクロムのためにわずかに持ち上げられたティール。</li>
+<li><strong>プライマリ インディゴ ネイビー</strong> (<code>{colors.primary}</code> — <code>#1b1938</code>): ブランドのプライマリ サーフェスと CTA カラー。ヒーロー キャンバス、塗りつぶされた角丸長方形のボタン、注目の価格帯。</li>
+<li><strong>インディゴ ディープ</strong> (<code>{colors.primary-deep}</code> — <code>#0e0c1f</code>): プレス状態のリフト/ヒーロー グラデーション ストップで使用される濃いネイビー。</li>
+<li><strong>Surface Violet Soft</strong> (<code>{colors.surface-violet-soft}</code> — <code>#c9b4fa</code>): ヒーローのピルボタンの塗りつぶし — インディゴ キャンバス上の淡い紫色。雰囲気のある背景にも表示されます。</li>
+<li><strong>サーフェイス ティール ディープ</strong> (<code>{colors.surface-teal-deep}</code> — <code>#0e3030</code>): CTA の終了バンドの特徴的な色。 濃い緑がかった青、ほぼ黒。</li>
+<li><strong>サーフェス ティール ミッド</strong> (<code>{colors.surface-teal-mid}</code> — <code>#155555</code>): バンド内部のネストされたクロムのためにわずかに持ち上げられたティール。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — ``): デフォルトの本文の背景。</li>
-<li>**キャンバス ソフト** (`` — ``): 交互のフィーチャー行バンド用のほんのり暖かいオフホワイト。</li>
-<li>**ヘアライン** (`` — ``): 1 ピクセルの境界線、わずかに暖かいグレー。</li>
-<li>**ヘアライン ダーク** (`` — ``): 暗い表面上の 1 ピクセルの境界線。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): デフォルトの本文の背景。</li>
+<li><strong>キャンバス ソフト</strong> (<code>{colors.canvas-soft}</code> — <code>#fafaf8</code>): 交互のフィーチャー行バンド用のほんのり暖かいオフホワイト。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — <code>#e8e4dd</code>): 1 ピクセルの境界線、わずかに暖かいグレー。</li>
+<li><strong>ヘアライン ダーク</strong> (<code>{colors.hairline-dark}</code> — <code>#3f3a52</code>): 暗い表面上の 1 ピクセルの境界線。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — ``): デフォルトの本文テキスト。温かみのあるダークグレー、決して純粋な黒ではありません。</li>
-<li>**インクミュート** (`` — ``): 二次テキスト、キャプション。</li>
-<li>**インクかすれ** (`` — ``): 三次/無効テキスト。</li>
-<li>**プライマリ** (`` — ``): ダークネイビー/ティールの表面上のテキスト。</li>
-<li>**暗いミュート時** (`` — 半透明の白): 暗い色の二次テキスト。</li>
-<li>**暗いかすかな色** (`` — 半透明の白): 暗い色の第 3 テキスト。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#292827</code>): デフォルトの本文テキスト。温かみのあるダークグレー、決して純粋な黒ではありません。</li>
+<li><strong>インクミュート</strong> (<code>{colors.ink-mute}</code> — <code>#73706d</code>): 二次テキスト、キャプション。</li>
+<li><strong>インクかすれ</strong> (<code>{colors.ink-faint}</code> — <code>#9a9794</code>): 三次/無効テキスト。</li>
+<li><strong>プライマリ</strong> (<code>{colors.on-primary}</code> — <code>#ffffff</code>): ダークネイビー/ティールの表面上のテキスト。</li>
+<li><strong>暗いミュート時</strong> (<code>{colors.on-dark-mute}</code> — 半透明の白): 暗い色の二次テキスト。</li>
+<li><strong>暗いかすかな色</strong> (<code>{colors.on-dark-faint}</code> — 半透明の白): 暗い色の第 3 テキスト。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>_ディスプレイと UI 層は **Super Sans VF** です。これは独自の変数サン (ウェイトの変数軸。ブランドはサブデフォルトの 460 / 540 / 600 ウェイトを使用します)。フォールバック チェーンはシステム フォント スタックです。</p>
-<p>置換には **Inter Variable** (オープンソース) を重み 460 / 540 / 600 で使用します。Inter の変数軸は Super Sans VF の動作とよく一致します。 400 / 500 / 600 の固定ウェイト インターは避けてください。ブランドは特に中間のウェイトを選択します。</p>
+<p>_ディスプレイと UI 層は <strong>Super Sans VF</strong> です。これは独自の変数サン (ウェイトの変数軸。ブランドはサブデフォルトの 460 / 540 / 600 ウェイトを使用します)。フォールバック チェーンはシステム フォント スタックです。</p>
+<p>置換には <strong>Inter Variable</strong> (オープンソース) を重み 460 / 540 / 600 で使用します。Inter の変数軸は Super Sans VF の動作とよく一致します。 400 / 500 / 600 の固定ウェイト インターは避けてください。ブランドは特に中間のウェイトを選択します。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 64ピクセル | 540 | 0.96 | 0 |ヒーローの見出し |</p>
-<p>| `` | 48ピクセル | 460 | 0.96 | -1.32ピクセル |ライト サーフェス上のセクション オープナー |</p>
-<p>| `` | 28ピクセル | 540 | 1.14 | -0.63ピクセル |サブセクション / 機能のタイトル |</p>
-<p>| `` | 22ピクセル | 460 | 1.1 | -0.315ピクセル |カードのタイトル |</p>
-<p>| `` | 20ピクセル | 460 | 1.2 | -0.4ピクセル |コンパクトなカードのタイトル |</p>
-<p>| `` | 18ピクセル | 540 | 1.5 | -0.135ピクセル |マーケティング団体のリーダー |</p>
-<p>| `` | 16ピクセル | 460 | 1.5 | 0 |デフォルトの UI 本文 |</p>
-<p>| `` | 18.72ピクセル | 700 | 1.5 | 0 |強調された本文 |</p>
-<p>| `` | 16ピクセル | 700 | 1.0 | 0 |角丸長方形のボタン ラベル |</p>
-<p>| `` | 14ピクセル | 600 | 1.0 | 0 |コンパクトなボタン ラベル |</p>
-<p>| `` | 14ピクセル | 460 | 1.4 | 0 |ヘルパー、脚注 |</p>
-<p>| `` | 12ピクセル | 540 | 1.4 | 0 |錠剤のラベル、細字 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>64ピクセル</td><td>540</td><td>0.96</td><td>0</td><td>ヒーローの見出し</td></tr><tr><td><code>{typography.display-xl}</code></td><td>48ピクセル</td><td>460</td><td>0.96</td><td>-1.32ピクセル</td><td>ライト サーフェス上のセクション オープナー</td></tr><tr><td><code>{typography.display-lg}</code></td><td>28ピクセル</td><td>540</td><td>1.14</td><td>-0.63ピクセル</td><td>サブセクション / 機能のタイトル</td></tr><tr><td><code>{typography.display-md}</code></td><td>22ピクセル</td><td>460</td><td>1.1</td><td>-0.315ピクセル</td><td>カードのタイトル</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>20ピクセル</td><td>460</td><td>1.2</td><td>-0.4ピクセル</td><td>コンパクトなカードのタイトル</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>540</td><td>1.5</td><td>-0.135ピクセル</td><td>マーケティング団体のリーダー</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>460</td><td>1.5</td><td>0</td><td>デフォルトの UI 本文</td></tr><tr><td><code>{typography.body-strong}</code></td><td>18.72ピクセル</td><td>700</td><td>1.5</td><td>0</td><td>強調された本文</td></tr><tr><td><code>{typography.button-md}</code></td><td>16ピクセル</td><td>700</td><td>1.0</td><td>0</td><td>角丸長方形のボタン ラベル</td></tr><tr><td><code>{typography.button-cap}</code></td><td>14ピクセル</td><td>600</td><td>1.0</td><td>0</td><td>コンパクトなボタン ラベル</td></tr><tr><td><code>{typography.caption}</code></td><td>14ピクセル</td><td>460</td><td>1.4</td><td>0</td><td>ヘルパー、脚注</td></tr><tr><td><code>{typography.micro}</code></td><td>12ピクセル</td><td>540</td><td>1.4</td><td>0</td><td>錠剤のラベル、細字</td></tr></tbody></table>
 <h4 class="md-h4">原則_</h4>
 <ul>
-<li>**サブデフォルトのウェイト。** ブランドは 400 / 500 / 700 ではなく 460 / 540 / 600 を選択しています。これは、デフォルトの SaaS システムと区別するタイポグラフィーの静かな暖かさです。</li>
-<li>**タイトなディスプレイ リード。** 48 ～ 64 ピクセルのディスプレイで 0.96 — タイプは非常にコンパクトにスタックされます。</li>
-<li>**表示サイズのネガティブ トラッキング** 48 ピクセルの比例スケーリングで -1.32 ピクセル — 可変文字形式を編集上の密度に引き締めます。</li>
+<li><strong>サブデフォルトのウェイト。</strong> ブランドは 400 / 500 / 700 ではなく 460 / 540 / 600 を選択しています。これは、デフォルトの SaaS システムと区別するタイポグラフィーの静かな暖かさです。</li>
+<li><strong>タイトなディスプレイ リード。</strong> 48 ～ 64 ピクセルのディスプレイで 0.96 — タイプは非常にコンパクトにスタックされます。</li>
+<li><strong>表示サイズのネガティブ トラッキング</strong> 48 ピクセルの比例スケーリングで -1.32 ピクセル — 可変文字形式を編集上の密度に引き締めます。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>**Inter Variable** (Google Fonts 経由のオープンソース) が推奨される代替手段です。表示に `font-variation-settings: "wght" 540` 、本体に 460 を設定します — Inter の変数軸が一致します。固定体重のインターは避けてください。中間のウェイトはブランドの特徴です。</p>
+<p><strong>Inter Variable</strong> (Google Fonts 経由のオープンソース) が推奨される代替手段です。表示に <code>font-variation-settings: &quot;wght&quot; 540</code> 、本体に 460 を設定します — Inter の変数軸が一致します。固定体重のインターは避けてください。中間のウェイトはブランドの特徴です。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">_間隔システム_</h4>
 <ul>
-<li>**基本単位**: 8 ピクセル (細かい作業用に 2 / 4 / 12 のサブトークン付き)。</li>
-<li>**トークン**: `` 2px · `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 64px.</li>
-<li>**セクションのパディング**: ほとんどのセクションで 64 ～ 96 ピクセル。青緑の最後のバンドは、編集上のウェイトとして 96 ～ 128 ピクセルを使用します。</li>
-<li>**カードの内部パディング**: 価格カードでは 32 ピクセル。交互のフィーチャ行で 24 ピクセル。</li>
+<li><strong>基本単位</strong>: 8 ピクセル (細かい作業用に 2 / 4 / 12 のサブトークン付き)。</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 64px.</li>
+<li><strong>セクションのパディング</strong>: ほとんどのセクションで 64 ～ 96 ピクセル。青緑の最後のバンドは、編集上のウェイトとして 96 ～ 128 ピクセルを使用します。</li>
+<li><strong>カードの内部パディング</strong>: 価格カードでは 32 ピクセル。交互のフィーチャ行で 24 ピクセル。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
@@ -808,95 +740,83 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>このブランドは、ダーク ヒーローと白人ボディの両方の極性について、編集上の余白をたっぷりと使用しています。セクションのギャップは 96px に近づく傾向があります。青緑色の閉鎖バンドは最大 128 ピクセルの垂直空気を取り込みます。 ホワイトスペース自体は、ブランドの「考慮されたスローテンポ」の雰囲気の一部です。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 |フラット |デフォルトのサーフェス |</p>
-<p>| 1 | `box-shadow: 0 1px 3px rgba(0,0,0,0.08)` |微妙なカードリフト |</p>
-<p>| 2 | `box-shadow: 0 8px 24px rgba(0,0,0,0.12)` |フローティング パネル、モーダル |</p>
-<p>| 3 |大気の背景 (藍の上の紫色の空) |主人公の深さの媒体 |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0</td><td>フラット</td><td>デフォルトのサーフェス</td></tr><tr><td>1</td><td><code>box-shadow: 0 1px 3px rgba(0,0,0,0.08)</code></td><td>微妙なカードリフト</td></tr><tr><td>2</td><td><code>box-shadow: 0 8px 24px rgba(0,0,0,0.12)</code></td><td>フローティング パネル、モーダル</td></tr><tr><td>3</td><td>大気の背景 (藍の上の紫色の空)</td><td>主人公の深さの媒体</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ_</h4>
-<p>主人公の深みは、**紫空の大気背景**です。ポートレートの被写体の後ろにある、柔らかい藍色から紫、そして空色への放射状の淡い色合いです。 CSS 放射状グラデーションまたは大きな背景画像として実装されます。ヒーローの下では、奥行きは最小限です。白いキャンバスは平らです。</p>
+<p>主人公の深みは、<strong>紫空の大気背景</strong>です。ポートレートの被写体の後ろにある、柔らかい藍色から紫、そして空色への放射状の淡い色合いです。 CSS 放射状グラデーションまたは大きな背景画像として実装されます。ヒーローの下では、奥行きは最小限です。白いキャンバスは平らです。</p>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |ヘアライン タグ |</p>
-<p>| `` | 6ピクセル |フォーム入力 |</p>
-<p>| `` | 8ピクセル |ボタン (ブランドの特徴的なボタン形状 - 角丸長方形、毛玉になりません) |</p>
-<p>| `` | 12ピクセル |価格カード、機能カード |</p>
-<p>| `` | 16ピクセル |モーダル ダイアログ、大きな機能カード |</p>
-<p>| `` | 9999ピクセル |機能行のピルタブ、ヒーロー CTA |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>ヘアライン タグ</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>フォーム入力</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>ボタン (ブランドの特徴的なボタン形状 - 角丸長方形、毛玉になりません)</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>価格カード、機能カード</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>モーダル ダイアログ、大きな機能カード</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>機能行のピルタブ、ヒーロー CTA</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
-<p>主人公は **ハーフブリード ポートレートの被写体**を使用しています。つまり、夕暮れ時に撮影された、フレームから外れている人物が主人公の右半分を占めています。ポートレートは垂直方向に端から端まで伸び、水平方向にはキャンバスの中央で止まります。タイプは左側にあります。他の写真はまれです。製品 UI モックアップは、その他のほとんどの説明上のニーズに対応します。</p>
+<p>主人公は <strong>ハーフブリード ポートレートの被写体</strong>を使用しています。つまり、夕暮れ時に撮影された、フレームから外れている人物が主人公の右半分を占めています。ポートレートは垂直方向に端から端まで伸び、水平方向にはキャンバスの中央で止まります。タイプは左側にあります。他の写真はまれです。製品 UI モックアップは、その他のほとんどの説明上のニーズに対応します。</p>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary-dark`** — 白い表面上の主要な角丸長方形 CTA。</p>
+<p><strong><code>button-primary-dark</code></strong> — 白い表面上の主要な角丸長方形 CTA。</p>
 <ul>
-<li>背景__CODEBCK_608___、テキスト__CODEBCK_609___、入力__CODEBCK_610___、パディング__CODEBCK_611___ (12px 20px)、丸め__CODEBCK_612___ 8px.</li>
-<li>押された状態__CODEBCK_613___は__CODEBCK_614___に移行します。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button-md}</code>、パディング<code>{spacing.md} {spacing.xl}</code> (12px 20px)、丸め<code>{rounded.md}</code> 8px.</li>
+<li>押された状態<code>button-primary-dark-pressed</code>は<code>{colors.primary-deep}</code>に移行します。</li>
 </ul>
-<p>_**`button-on-dark-pill`** — 淡い紫色の錠剤の形をしたヒーロー CTA。</p>
+<p><strong><code>button-on-dark-pill</code></strong> — 淡い紫色の錠剤の形をしたヒーロー CTA。</p>
 <ul>
-<li>背景__CODEBCK_616___、テキスト__CODEBCK_617___、同じタイポグラフィ、パディング12ピクセル20ピクセル、丸め__CODEBCK_618___。 錠剤の形状はヒーローにのみ表示されます。本文 CTA では角丸長方形が使用されます。</li>
+<li>背景<code>{colors.surface-violet-soft}</code>、テキスト<code>{colors.primary}</code>、同じタイポグラフィ、パディング12ピクセル20ピクセル、丸め<code>{rounded.full}</code>。 錠剤の形状はヒーローにのみ表示されます。本文 CTA では角丸長方形が使用されます。</li>
 </ul>
-<p>**`button-secondary-outline`** — 白の代替アウトライン。</p>
+<p><strong><code>button-secondary-outline</code></strong> — 白の代替アウトライン。</p>
 <ul>
-<li>背景__CODEBCK_620___、テキスト__CODEBCK_621___、1ピクセルの実線__CODEBCK_622___枠線、__CODEBCK_623___と同じ形状。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルの実線<code>{colors.hairline-dark}</code>枠線、<code>button-primary-dark</code>と同じ形状。</li>
 </ul>
-<p>**`button-on-teal`** — 青緑の終わりのバンド内の CTA。</p>
+<p><strong><code>button-on-teal</code></strong> — 青緑の終わりのバンド内の CTA。</p>
 <ul>
-<li>背景__CODEBCK_625___、テキスト__CODEBCK_626___、角丸長方形、同じタイポグラフィ。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.surface-teal-deep}</code>、角丸長方形、同じタイポグラフィ。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`card-feature-light`** — 白地にフィーチャー カード。</p>
+<p><strong><code>card-feature-light</code></strong> — 白地にフィーチャー カード。</p>
 <ul>
-<li>背景__CODEBCK_628___、パディング__CODEBCK_629___、角丸__CODEBCK_630___、1ピクセル__CODEBCK_631___境界線。</li>
+<li>背景<code>{colors.canvas}</code>、パディング<code>{spacing.xxl}</code>、角丸<code>{rounded.lg}</code>、1ピクセル<code>{colors.hairline}</code>境界線。</li>
 </ul>
-<p>**`card-pricing`** — 標準価格帯カード。</p>
+<p><strong><code>card-pricing</code></strong> — 標準価格帯カード。</p>
 <ul>
-<li>背景__CODEBCK_633___、パディング__CODEBCK_634___、角丸__CODEBCK_635___、1ピクセル__CODEBCK_636___境界線。</li>
+<li>背景<code>{colors.canvas}</code>、パディング<code>{spacing.xxl}</code>、角丸<code>{rounded.lg}</code>、1ピクセル<code>{colors.hairline}</code>境界線。</li>
 </ul>
-<p>_**`card-pricing-featured`** — 反転インディゴの注目層。</p>
+<p><strong><code>card-pricing-featured</code></strong> — 反転インディゴの注目層。</p>
 <ul>
-<li>背景__CODEBCK_638___、テキスト__CODEBCK_639___、それ以外は__CODEBCK_640___.</li>と同一
-</ul>
-<p>**`card-teal-band`** — 各ページの終了 CTA バンド。</p>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、それ以外は<code>card-pricing</code>.と同一
+</li></ul>
+<p><strong><code>card-teal-band</code></strong> — 各ページの終了 CTA バンド。</p>
 <ul>
-<li>背景__CODEBCK_642___、テキスト__CODEBCK_643___、パディング__CODEBCK_644___ 64ピクセル、丸め__CODEBCK_645___ 12ピクセル(フルブリードの場合、実際には半径がなくなることがよくあります)。 `` と `button-on-teal`.</li> で 1 つの終了見出しを保持します。
-</ul>
-<p>_**`card-feature-row`** — 本体の交互の機能行カード。</p>
+<li>背景<code>{colors.surface-teal-deep}</code>、テキスト<code>{colors.on-primary}</code>、パディング<code>{spacing.huge}</code> 64ピクセル、丸め<code>{rounded.lg}</code> 12ピクセル(フルブリードの場合、実際には半径がなくなることがよくあります)。 <code>{typography.display-lg}</code> と <code>button-on-teal</code>. で 1 つの終了見出しを保持します。
+</li></ul>
+<p><strong><code>card-feature-row</code></strong> — 本体の交互の機能行カード。</p>
 <ul>
-<li>背景__CODEBCK_649___、テキスト__CODEBCK_650___、パディング__CODEBCK_651___ 24ピクセル、丸め__CODEBCK_652___ 8ピクセル。主人公の下の機能を説明するためにペア/トリプレットで使用されます。</li>
+<li>背景<code>{colors.canvas-soft}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.xl}</code> 24ピクセル、丸め<code>{rounded.md}</code> 8ピクセル。主人公の下の機能を説明するためにペア/トリプレットで使用されます。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>_**`text-input`** — 標準フォーム入力。</p>
+<p><strong><code>text-input</code></strong> — 標準フォーム入力。</p>
 <ul>
-<li>背景__CODEBCK_654___、テキスト__CODEBCK_655___、入力__CODEBCK_656___、パディング__CODEBCK_657___ (10px 12px)、丸め__CODEBCK_658___ 6px、1px `` 境界線。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-md}</code>、パディング<code>{spacing.sm}+ {spacing.md}</code> (10px 12px)、丸め<code>{rounded.sm}</code> 6px、1px <code>{colors.hairline}</code> 境界線。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`nav-bar-dark`** — インディゴヒーローの上の上部ナビゲーション。</p>
+<p><strong><code>nav-bar-dark</code></strong> — インディゴヒーローの上の上部ナビゲーション。</p>
 <ul>
-<li>背景__CODEBCK_661___、テキスト__CODEBCK_662___、パディング__CODEBCK_663___。左側にロゴ、ナビゲーション中央、右側に「はじめに」__CODEBCK_664___。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、パディング<code>{spacing.lg} {spacing.xl}</code>。左側にロゴ、ナビゲーション中央、右側に「はじめに」<code>button-on-dark-pill</code>。</li>
 </ul>
-<p>**`nav-bar-light`** — 本文/価格ページの上部ナビゲーション。</p>
+<p><strong><code>nav-bar-light</code></strong> — 本文/価格ページの上部ナビゲーション。</p>
 <ul>
-<li>背景__CODEBCK_666___、テキスト__CODEBCK_667___、それ以外は右側の__CODEBCK_668___と同じ構造です。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、それ以外は右側の<code>button-primary-dark</code>と同じ構造です。</li>
 </ul>
 <h4 class="md-h4">錠剤、タグ、チップ</h4>
-<p>**`pill-tab-light`** — 特徴行タブセレクター。</p>
+<p><strong><code>pill-tab-light</code></strong> — 特徴行タブセレクター。</p>
 <ul>
-<li>背景__CODEBCK_670___、テキスト__CODEBCK_671___、入力__CODEBCK_672___、パディング__CODEBCK_673___、丸め__CODEBCK_674___。ヒーローの下にある機能カテゴリ ピッカー (メール / チャネル / コード / AI / カレンダーなど) で使用されます。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.button-cap}</code>、パディング<code>{spacing.sm} {spacing.lg}</code>、丸め<code>{rounded.full}</code>。ヒーローの下にある機能カテゴリ ピッカー (メール / チャネル / コード / AI / カレンダーなど) で使用されます。</li>
 </ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**ハーフブリード ポートレート ヒーロー** — 夕暮れ時に撮影された人物で、紫色の空の大気を背景にした藍色のヒーローの右半分を占めています。入力とCTAは左側にあります。 ポートレートはブランドの繰り返しの視覚的特徴です。</p>
-<p>_**クロージング ティール バンド** — すべてのページは、__CODEBCK_676___ の終わりの見出しと単一の `button-on-teal` を含む__CODEBCK_675___ で終わります。ティールはページの解決コードです。</p>
-<p>**`link-on-light`** — 本文のインライン リンク。</p>
+<p><strong>ハーフブリード ポートレート ヒーロー</strong> — 夕暮れ時に撮影された人物で、紫色の空の大気を背景にした藍色のヒーローの右半分を占めています。入力とCTAは左側にあります。 ポートレートはブランドの繰り返しの視覚的特徴です。</p>
+<p><strong>クロージング ティール バンド</strong> — すべてのページは、, <code>card-teal-band</code><code>{typography.display-lg}</code> の終わりの見出しと単一の <code>button-on-teal</code> を含む<code>card-teal-band</code> で終わります。ティールはページの解決コードです。</p>
+<p><strong><code>link-on-light</code></strong> — 本文のインライン リンク。</p>
 <ul>
-<li>テキスト__CODEBCK_679___は__CODEBCK_680___でレンダリングされ、継続的な下線が付けられます。</li>
+<li>テキスト<code>{colors.ink}</code>は<code>{typography.body-md}</code>でレンダリングされ、継続的な下線が付けられます。</li>
 </ul>
-<p>**`footer-light`** — サイト全体のフッター。</p>
+<p><strong><code>footer-light</code></strong> — サイト全体のフッター。</p>
 <ul>
-<li>背景__CODEBCK_682___、テキスト__CODEBCK_683___、入力__CODEBCK_684___、パディング__CODEBCK_685___ (64px 24px)。リンク グループ、ソーシャル アイコン、および小さな法的/著作権行の 4 列が含まれます。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink-mute}</code>、入力<code>{typography.caption}</code>、パディング<code>{spacing.huge} {spacing.xl}</code> (64px 24px)。リンク グループ、ソーシャル アイコン、および小さな法的/著作権行の 4 列が含まれます。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">_実行</h4>
@@ -905,25 +825,20 @@ footer a:hover{color:var(--text)}
 <li>デフォルト未満のウェイト (460 / 540) で表示層をレンダリングします — 暖かみがタイポグラフィーの特徴です。</li>
 <li>ヒーローを除くすべての場所で半径 8 ピクセルの角丸長方形の CTA を使用します (錠剤の形がルールです)。</li>
 <li>すべてのマーケティング ページを濃い青緑色の CTA バンドで閉じます。</li>
-<li>本文には温かみのあるダークグレー__CODEBCK_686___を使用します。決して真っ黒にはしないでください。</li>
+<li>本文には温かみのあるダークグレー<code>{colors.ink}</code>を使用します。決して真っ黒にはしないでください。</li>
 <li>表示サイズに厳密な 0.96 行の高さを適用します。編集圧縮がブランドです。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
 <li>ページの本文では錠剤の形のボタンを使用しないでください。この薬はヒーロー専用です。</li>
-<li>インライン本文の強調に `body-strong` (700) を使用しない限り、表示ウェイトを 540 より大きくしないでください。</li>
-<li>本文テキストを真っ黒で表示しないでください。ウォームグレーの__CODEBCK_688___はブランドの一部です。</li>
+<li>インライン本文の強調に <code>body-strong</code> (700) を使用しない限り、表示ウェイトを 540 より大きくしないでください。</li>
+<li>本文テキストを真っ黒で表示しないでください。ウォームグレーの<code>#292827</code>はブランドの一部です。</li>
 <li>最後の青緑色の帯を省略しないでください。すべてのマーケティング ページはこれで終わります。</li>
 <li>インディゴ、バイオレットソフト、ティール、オフウォームグレー以外の追加のアクセントカラーを導入しないでください。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|ワイド | ≥ 1440 ピクセル |実物大のハーフブリードポートレート。ティール バンド 高さ 128 ピクセル |</p>
-<p>|デスクトップ | 1024–1440ピクセル |デフォルトのコンテンツの最大幅。価格設定 3 アップ |</p>
-<p>|タブレット | 768–1023ピクセル |価格は2倍。ポートレートをよりタイトにトリミング |</p>
-<p>|モバイル | < 768px | Pricing 1-up; hamburger nav; display drops 64 → 36px |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ワイド</td><td>≥ 1440 ピクセル</td><td>実物大のハーフブリードポートレート。ティール バンド 高さ 128 ピクセル</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>デフォルトのコンテンツの最大幅。価格設定 3 アップ</td></tr><tr><td>タブレット</td><td>768–1023ピクセル</td><td>価格は2倍。ポートレートをよりタイトにトリミング</td></tr><tr><td>モバイル</td><td>&lt; 768px</td><td>Pricing 1-up; hamburger nav; display drops 64 → 36px</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>ボタンはモバイルでは 12 ピクセルの垂直パディング × 16 ピクセルの行の高さにより 44 × 44 ピクセル以上にヒットします。 WCAG AAA.</li>
@@ -938,12 +853,12 @@ footer a:hover{color:var(--text)}
 <li>ティール バンドを閉じると、モバイルでの垂直パディングが 128 ピクセルから 64 ピクセルに減少します。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
-<p>ヒーローのポートレートは、デスクトップ/モバイルのクロップで__CODEBCK_689___を使用します。デスクトップでは、完全なハーフブリード構成が優先されます。頭から肩までモバイルクロップ。</p>
+<p>ヒーローのポートレートは、デスクトップ/モバイルのクロップで<code>srcset</code>を使用します。デスクトップでは、完全なハーフブリード構成が優先されます。頭から肩までモバイルクロップ。</p>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに集中します。</p>
 <p>2.コンポーネント名とトークンを直接参照します。</p>
-<p>3.編集後に__CODEBCK_690___を実行します。</p>
-<p>4.デフォルトの本文は `` です。 `` をマーケティング リード用に予約します。</p>
+<p>3.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行します。</p>
+<p>4.デフォルトの本文は <code>{typography.body-md}</code> です。 <code>{typography.body-lg}</code> をマーケティング リード用に予約します。</p>
 <p>5. 3 つのキャンバスのリズム (インディゴ / ホワイト / ティール) を維持します。4 番目のキャンバスの色を追加すると、システムが壊れます。</p>
 <p>6.最後の青緑色のバンドは交渉の余地がありません。すべてのマーケティング ページはそこで解決されます。</p></div>
   </div>
@@ -954,10 +869,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Practical Takeaways for Designers</h3>
     <p>Studying Superhuman's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Superhuman applies its tokens at <a href="https://superhuman.com" target="_blank" rel="noopener noreferrer">superhuman.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Superhuman's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Superhuman applies its tokens at <a href="https://superhuman.com" target="_blank" rel="noopener noreferrer">superhuman.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Superhuman's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Superhuman applies its tokens at <a href="https://superhuman.com" target="_blank" rel="noopener noreferrer">superhuman.com</a>.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="figma">Figma Design System</a></li>
@@ -965,7 +878,7 @@ footer a:hover{color:var(--text)}
     <li><a href="cal">Cal Design System</a></li>
     <li><a href="notion">Notion Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -988,8 +901,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Superhuman", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Superhuman에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Superhumanへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -1018,8 +931,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

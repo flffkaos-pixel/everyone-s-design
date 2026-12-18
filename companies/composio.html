@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Composio Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A developer-tools brand for AI-agent tool integration whose marketing surfaces lean into a dark, technical aesthetic with a single deep-electric-blue voltage (`#0007cd`). The page floor is near-black (`#0f0f0f`); cards float above on subtle gray-tinted surfaces. abcDiatype carries display and body in a single sans family with weights 400-600. The brand&#x27;s strongest visual signature is a four-pane t" data-ko="단일 짙은 청색 전압(`#0007cd`)을 사용하여 마케팅 표면이 어둡고 기술적 미학에 기댄 AI 에이전트 도구 통합을 위한 개발자 도구 브랜드입니다. 페이지 바닥이 거의 검은색입니다(`#0f0f0f`). 카드는 은은한 회색빛 표면 위에 떠 있습니다. abcDiatype은 가중치가 400-600인 단일 산세 제품군으로 디스플레이와 본체를 전달합니다. 브랜드의 가장 강력한 시각적 특징은 홈페이지 히어로 앵커로 사용되는 중앙 파란색 스포트라이트 광선이 있는 4창 터미널 스타일 모형(어두운 코드/출력 패널의 2×2 그리드)입니다." data-ja="AI とエージェント ツールを統合するための開発者ツール ブランド。そのマーケティング面は、単一の深いエレクトリック ブルーの電圧 (「#0007cd」) を備えたダークで技術的な美学に傾いています。ページのフロアはほぼ黒 (`#0f0f0f`) です。カードは微妙な灰色がかった表面の上に浮かんでいます。 abcDiatype は、重量 400 ～ 600 のディスプレイと本体を 1 つのファミリーなしで搭載しています。このブランドの最も強力な視覚的特徴は、中央に青色のスポットライトが光る 4 ペインの端末スタイルのモックアップ (ダーク コード/出力パネルの 2×2 グリッド) で、ホームページのヒーロー アンカーとして使用されます。">A developer-tools brand for AI-agent tool integration whose marketing surfaces lean into a dark, technical aesthetic with a single deep-electric-blue voltage (`#0007cd`). The page floor is near-black (`#0f0f0f`); cards float above on subtle gray-tinted surfaces. abcDiatype carries display and body in a single sans family with weights 400-600. The brand&#x27;s strongest visual signature is a four-pane t</p>
+    <p class="desc-text" data-lang-content data-en="A developer-tools brand for AI-agent tool integration whose marketing surfaces lean into a dark, technical aesthetic with a single deep-electric-blue voltage (#0007cd). The page floor is near-black (#0f0f0f); cards float above on subtle gray-tinted surfaces. abcDiatype carries display and body in a single sans family with weights 400-600." data-ko="단일 짙은 청색 전압(#0007cd)을 사용하여 마케팅 표면이 어둡고 기술적 미학에 기댄 AI 에이전트 도구 통합을 위한 개발자 도구 브랜드입니다. 페이지 바닥이 거의 검은색입니다(#0f0f0f). 카드는 은은한 회색빛 표면 위에 떠 있습니다. abcDiatype은 가중치가 400-600인 단일 산세 제품군으로 디스플레이와 본체를 전달합니다. 브랜드의 가장 강력한 시각적 특징은 홈페이지 히어로 앵커로 사용되는 중앙 파란색 스포트라이트 광선이 있는 4창 터미널 스타일 모형(어두운 코드/출력 패널의 2×2 그리드)입니다." data-ja="AI とエージェント ツールを統合するための開発者ツール ブランド。そのマーケティング面は、単一の深いエレクトリック ブルーの電圧 (「#0007cd」) を備えたダークで技術的な美学に傾いています。ページのフロアはほぼ黒 (#0f0f0f) です。カードは微妙な灰色がかった表面の上に浮かんでいます。 abcDiatype は、重量 400 ～ 600 のディスプレイと本体を 1 つのファミリーなしで搭載しています。このブランドの最も強力な視覚的特徴は、中央に青色のスポットライトが光る 4 ペインの端末スタイルのモックアップ (ダーク コード/出力パネルの 2×2 グリッド) で、ホームページのヒーロー アンカーとして使用されます。">A developer-tools brand for AI-agent tool integration whose marketing surfaces lean into a dark, technical aesthetic with a single deep-electric-blue voltage (#0007cd). The page floor is near-black (#0f0f0f); cards float above on subtle gray-tinted surfaces. abcDiatype carries display and body in a single sans family with weights 400-600.</p>
   </div>
 </header>
 
@@ -278,90 +283,75 @@ footer a:hover{color:var(--text)}
   <h2 data-lang="design_philosophy">Design Philosophy</h2>
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
-<p>Composio&#x27;s marketing site reads like a serious developer-infrastructure brand — closer to Vercel or Stripe Docs in atmosphere than to a typical AI-tools startup. The base canvas is a near-black `{colors.canvas}` (#0f0f0f) holding white type and a single voltage of **deep electric blue** (`{colors.primary}` — #0007cd) carrying every primary CTA, brand wordmark, and atmospheric spotlight glow that backs the homepage hero.</p>
-<p>Type runs **abcDiatype** as the single sans family across display, body, navigation, and captions. Display sits at weight 500 — confident but not bombastic. Code blocks and terminal mockups switch to JetBrains Mono.</p>
-<p>The page rhythm is monolithic: dark canvas top to bottom with subtle elevation steps via card surfaces. The brand&#x27;s strongest visual signature is a **four-pane terminal-style mockup** — a 2×2 grid of dark code/output panels with a central blue spotlight glow behind them.</p>
-<p>**Key Characteristics:**</p>
+<p>Composio&#x27;s marketing site reads like a serious developer-infrastructure brand — closer to Vercel or Stripe Docs in atmosphere than to a typical AI-tools startup. The base canvas is a near-black <code>{colors.canvas}</code> (#0f0f0f) holding white type and a single voltage of <strong>deep electric blue</strong> (<code>{colors.primary}</code> — #0007cd) carrying every primary CTA, brand wordmark, and atmospheric spotlight glow that backs the homepage hero.</p>
+<p>Type runs <strong>abcDiatype</strong> as the single sans family across display, body, navigation, and captions. Display sits at weight 500 — confident but not bombastic. Code blocks and terminal mockups switch to JetBrains Mono.</p>
+<p>The page rhythm is monolithic: dark canvas top to bottom with subtle elevation steps via card surfaces. The brand&#x27;s strongest visual signature is a <strong>four-pane terminal-style mockup</strong> — a 2×2 grid of dark code/output panels with a central blue spotlight glow behind them.</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
-<li>Single accent: `{colors.primary}` (#0007cd) for primary CTAs, wordmark, spotlight glows.</li>
+<li>Single accent: <code>{colors.primary}</code> (#0007cd) for primary CTAs, wordmark, spotlight glows.</li>
 <li>Single sans family: abcDiatype carries everything except code (JetBrains Mono).</li>
-<li>Dark monolithic canvas: `{colors.canvas}` runs top to bottom; depth from `{colors.surface-card}` and `{colors.surface-card-elevated}` brightness steps.</li>
+<li>Dark monolithic canvas: <code>{colors.canvas}</code> runs top to bottom; depth from <code>{colors.surface-card}</code> and <code>{colors.surface-card-elevated}</code> brightness steps.</li>
 <li>Terminal-mockup hero: 2×2 grid of code/output panes is the brand signature.</li>
-<li>Compact pill geometry: CTAs sit at `{rounded.md}` (8px), not full pills — developer-tool dialect.</li>
+<li>Compact pill geometry: CTAs sit at <code>{rounded.md}</code> (8px), not full pills — developer-tool dialect.</li>
 <li>Spotlight-glow atmospheric backdrop: a radial blue glow centered behind hero content.</li>
 <li>96px section rhythm.</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
-<li>**Composio Blue** (`{colors.primary}` — #0007cd): Primary CTAs, wordmark, spotlight glow center.</li>
-<li>**Composio Blue Active** (`{colors.primary-active}` — #0005a3): Press state.</li>
-<li>**Spotlight Glow Tone** (`{colors.primary-glow}` — #1a26ff): Brighter blue used inside radial atmospheric glows.</li>
-<li>**Accent Cyan** (`{colors.accent-cyan}` — #00d4ff): Sparingly on data-flow visualizations.</li>
-<li>**Accent Violet** (`{colors.accent-violet}` — #7b3aed): Inside specific product illustrations only.</li>
+<li><strong>Composio Blue</strong> (<code>{colors.primary}</code> — #0007cd): Primary CTAs, wordmark, spotlight glow center.</li>
+<li><strong>Composio Blue Active</strong> (<code>{colors.primary-active}</code> — #0005a3): Press state.</li>
+<li><strong>Spotlight Glow Tone</strong> (<code>{colors.primary-glow}</code> — #1a26ff): Brighter blue used inside radial atmospheric glows.</li>
+<li><strong>Accent Cyan</strong> (<code>{colors.accent-cyan}</code> — #00d4ff): Sparingly on data-flow visualizations.</li>
+<li><strong>Accent Violet</strong> (<code>{colors.accent-violet}</code> — #7b3aed): Inside specific product illustrations only.</li>
 </ul>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Canvas** (`{colors.canvas}` — #0f0f0f): Page floor — near-black.</li>
-<li>**Canvas Deep** (`{colors.canvas-deep}` — #000000): Pure black for terminal mockup grids and code blocks.</li>
-<li>**Surface Card** (`{colors.surface-card}` — #181818): Default content card.</li>
-<li>**Surface Card Elevated** (`{colors.surface-card-elevated}` — #222222): Terminal panes, secondary buttons.</li>
-<li>**Surface Strong** (`{colors.surface-strong}` — #2a2a2a): Dropdown menus.</li>
+<li><strong>Canvas</strong> (<code>{colors.canvas}</code> — #0f0f0f): Page floor — near-black.</li>
+<li><strong>Canvas Deep</strong> (<code>{colors.canvas-deep}</code> — #000000): Pure black for terminal mockup grids and code blocks.</li>
+<li><strong>Surface Card</strong> (<code>{colors.surface-card}</code> — #181818): Default content card.</li>
+<li><strong>Surface Card Elevated</strong> (<code>{colors.surface-card-elevated}</code> — #222222): Terminal panes, secondary buttons.</li>
+<li><strong>Surface Strong</strong> (<code>{colors.surface-strong}</code> — #2a2a2a): Dropdown menus.</li>
 </ul>
 <h4 class="md-h4">Hairlines</h4>
 <ul>
-<li>**Hairline** (`{colors.hairline}` — #222222): Default 1px divider.</li>
-<li>**Hairline Soft** (`{colors.hairline-soft}` — #1a1a1a): Lighter divider.</li>
-<li>**Hairline Strong** (`{colors.hairline-strong}` — #333333): Stronger panel outline.</li>
+<li><strong>Hairline</strong> (<code>{colors.hairline}</code> — #222222): Default 1px divider.</li>
+<li><strong>Hairline Soft</strong> (<code>{colors.hairline-soft}</code> — #1a1a1a): Lighter divider.</li>
+<li><strong>Hairline Strong</strong> (<code>{colors.hairline-strong}</code> — #333333): Stronger panel outline.</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**Ink** (`{colors.ink}` — #ffffff): Display headlines.</li>
-<li>**Body** (`{colors.body}` — #a8a8a8): Default running-text — soft gray.</li>
-<li>**Body Strong** (`{colors.body-strong}` — #ffffff): Same as ink.</li>
-<li>**Muted** (`{colors.muted}` — #888888): Sub-titles, breadcrumbs.</li>
-<li>**Muted Soft** (`{colors.muted-soft}` — #666666): Disabled text.</li>
-<li>**On Primary** (`{colors.on-primary}` — #ffffff): White text on blue CTAs.</li>
+<li><strong>Ink</strong> (<code>{colors.ink}</code> — #ffffff): Display headlines.</li>
+<li><strong>Body</strong> (<code>{colors.body}</code> — #a8a8a8): Default running-text — soft gray.</li>
+<li><strong>Body Strong</strong> (<code>{colors.body-strong}</code> — #ffffff): Same as ink.</li>
+<li><strong>Muted</strong> (<code>{colors.muted}</code> — #888888): Sub-titles, breadcrumbs.</li>
+<li><strong>Muted Soft</strong> (<code>{colors.muted-soft}</code> — #666666): Disabled text.</li>
+<li><strong>On Primary</strong> (<code>{colors.on-primary}</code> — #ffffff): White text on blue CTAs.</li>
 </ul>
 <h4 class="md-h4">Semantic</h4>
 <ul>
-<li>**Success** (`{colors.semantic-success}` — #33d17a): &quot;Online&quot;, &quot;active&quot; indicators.</li>
-<li>**Error** (`{colors.semantic-error}` — #ff4d4d): Validation errors.</li>
+<li><strong>Success</strong> (<code>{colors.semantic-success}</code> — #33d17a): &quot;Online&quot;, &quot;active&quot; indicators.</li>
+<li><strong>Error</strong> (<code>{colors.semantic-error}</code> — #ff4d4d): Validation errors.</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
-<p>The system runs **abcDiatype** (Lineto) across every text role. Code blocks switch to **JetBrains Mono**. Fallback: `ui-sans-serif, system-ui, sans-serif`.</p>
+<p>The system runs <strong>abcDiatype</strong> (Lineto) across every text role. Code blocks switch to <strong>JetBrains Mono</strong>. Fallback: <code>ui-sans-serif, system-ui, sans-serif</code>.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.display-mega}` | 72px | 500 | 1.05 | -2.16px | Homepage hero h1 |</p>
-<p>| `{typography.display-xl}` | 56px | 500 | 1.05 | -1.68px | Subsidiary heroes |</p>
-<p>| `{typography.display-lg}` | 44px | 500 | 1.1 | -1.32px | Section heads |</p>
-<p>| `{typography.display-md}` | 32px | 500 | 1.15 | -0.96px | Sub-section heads |</p>
-<p>| `{typography.display-sm}` | 24px | 500 | 1.25 | -0.5px | Card group titles |</p>
-<p>| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | Component titles |</p>
-<p>| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | Toolkit card titles |</p>
-<p>| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Default body |</p>
-<p>| `{typography.body-sm}` | 14px | 400 | 1.5 | 0 | Footer body |</p>
-<p>| `{typography.caption}` | 13px | 400 | 1.4 | 0 | Photo captions |</p>
-<p>| `{typography.caption-uppercase}` | 11px | 600 | 1.4 | 0.88px | Section labels, badge pills |</p>
-<p>| `{typography.code}` | 13px | 400 | 1.5 | 0 | Code blocks — JetBrains Mono |</p>
-<p>| `{typography.button}` | 14px | 500 | 1.0 | 0 | CTA pill labels |</p>
-<p>| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | Top-nav menu |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.display-mega}</code></td><td>72px</td><td>500</td><td>1.05</td><td>-2.16px</td><td>Homepage hero h1</td></tr><tr><td><code>{typography.display-xl}</code></td><td>56px</td><td>500</td><td>1.05</td><td>-1.68px</td><td>Subsidiary heroes</td></tr><tr><td><code>{typography.display-lg}</code></td><td>44px</td><td>500</td><td>1.1</td><td>-1.32px</td><td>Section heads</td></tr><tr><td><code>{typography.display-md}</code></td><td>32px</td><td>500</td><td>1.15</td><td>-0.96px</td><td>Sub-section heads</td></tr><tr><td><code>{typography.display-sm}</code></td><td>24px</td><td>500</td><td>1.25</td><td>-0.5px</td><td>Card group titles</td></tr><tr><td><code>{typography.title-md}</code></td><td>18px</td><td>600</td><td>1.4</td><td>0</td><td>Component titles</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16px</td><td>600</td><td>1.4</td><td>0</td><td>Toolkit card titles</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>Default body</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.5</td><td>0</td><td>Footer body</td></tr><tr><td><code>{typography.caption}</code></td><td>13px</td><td>400</td><td>1.4</td><td>0</td><td>Photo captions</td></tr><tr><td><code>{typography.caption-uppercase}</code></td><td>11px</td><td>600</td><td>1.4</td><td>0.88px</td><td>Section labels, badge pills</td></tr><tr><td><code>{typography.code}</code></td><td>13px</td><td>400</td><td>1.5</td><td>0</td><td>Code blocks — JetBrains Mono</td></tr><tr><td><code>{typography.button}</code></td><td>14px</td><td>500</td><td>1.0</td><td>0</td><td>CTA pill labels</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14px</td><td>500</td><td>1.4</td><td>0</td><td>Top-nav menu</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
 <ul>
-<li>**Display weight stays at 500.** Confident but not display-bold.</li>
-<li>**abcDiatype across every role.** No display/body family split.</li>
-<li>**JetBrains Mono on every code surface.**</li>
+<li><strong>Display weight stays at 500.</strong> Confident but not display-bold.</li>
+<li><strong>abcDiatype across every role.</strong> No display/body family split.</li>
+<li><strong>JetBrains Mono on every code surface.</strong></li>
 </ul>
 <h4 class="md-h4">Note on Font Substitutes</h4>
-<p>abcDiatype is a Lineto licensed typeface. Open-source substitute: **Inter** at weight 500 with letter-spacing -1.5%.</p>
+<p>abcDiatype is a Lineto licensed typeface. Open-source substitute: <strong>Inter</strong> at weight 500 with letter-spacing -1.5%.</p>
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit:** 4px.</li>
-<li>**Tokens:** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.base}` 16px · `{spacing.md}` 20px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.</li>
-<li>**Section padding:** `{spacing.section}` (96px) for major bands.</li>
+<li><strong>Base unit:</strong> 4px.</li>
+<li><strong>Tokens:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.base}</code> 16px · <code>{spacing.md}</code> 20px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>Section padding:</strong> <code>{spacing.section}</code> (96px) for major bands.</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
@@ -374,70 +364,55 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">Whitespace Philosophy</h4>
 <p>The dark canvas creates its own depth — whitespace can stay tight without feeling crowded. 96px between bands; 24px between cards inside a band.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
-<p>The system uses **brightness-step elevation**: surfaces step up in brightness instead of casting drop shadows. Combined with subtle radial blue glows, this creates a focused dark-mode atmosphere.</p>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| Flat (canvas) | `{colors.canvas}` (#0f0f0f) | Body bands, footer |</p>
-<p>| Recessed | `{colors.canvas-deep}` (#000000) | Terminal mockup grid background, code blocks |</p>
-<p>| Card | `{colors.surface-card}` (#181818) | Default content cards |</p>
-<p>| Card elevated | `{colors.surface-card-elevated}` (#222222) | Terminal panes, secondary buttons |</p>
-<p>| Atmospheric glow | Radial gradient using `{colors.primary-glow}` | Hero spotlight backdrop |</p>
+<p>The system uses <strong>brightness-step elevation</strong>: surfaces step up in brightness instead of casting drop shadows. Combined with subtle radial blue glows, this creates a focused dark-mode atmosphere.</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>Flat (canvas)</td><td><code>{colors.canvas}</code> (#0f0f0f)</td><td>Body bands, footer</td></tr><tr><td>Recessed</td><td><code>{colors.canvas-deep}</code> (#000000)</td><td>Terminal mockup grid background, code blocks</td></tr><tr><td>Card</td><td><code>{colors.surface-card}</code> (#181818)</td><td>Default content cards</td></tr><tr><td>Card elevated</td><td><code>{colors.surface-card-elevated}</code> (#222222)</td><td>Terminal panes, secondary buttons</td></tr><tr><td>Atmospheric glow</td><td>Radial gradient using <code>{colors.primary-glow}</code></td><td>Hero spotlight backdrop</td></tr></tbody></table>
 <h4 class="md-h4">Decorative Depth</h4>
 <ul>
-<li>**Spotlight glow backdrops** — radial blue gradient centered behind hero content.</li>
-<li>**Terminal-pane brightness ladder** — 2×2 mockup uses canvas-deep outer + surface-card-elevated panes.</li>
+<li><strong>Spotlight glow backdrops</strong> — radial blue gradient centered behind hero content.</li>
+<li><strong>Terminal-pane brightness ladder</strong> — 2×2 mockup uses canvas-deep outer + surface-card-elevated panes.</li>
 </ul>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.none}` | 0px | Reserved |</p>
-<p>| `{rounded.xs}` | 4px | Inline tags |</p>
-<p>| `{rounded.sm}` | 6px | Compact rows |</p>
-<p>| `{rounded.md}` | 8px | CTA buttons, form inputs |</p>
-<p>| `{rounded.lg}` | 12px | Toolkit cards, code blocks, terminal panes |</p>
-<p>| `{rounded.xl}` | 16px | Feature cards, terminal mockup grids |</p>
-<p>| `{rounded.pill}` | 9999px | Section-label badges |</p>
-<p>| `{rounded.full}` | 9999px | Avatar plates (rare) |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0px</td><td>Reserved</td></tr><tr><td><code>{rounded.xs}</code></td><td>4px</td><td>Inline tags</td></tr><tr><td><code>{rounded.sm}</code></td><td>6px</td><td>Compact rows</td></tr><tr><td><code>{rounded.md}</code></td><td>8px</td><td>CTA buttons, form inputs</td></tr><tr><td><code>{rounded.lg}</code></td><td>12px</td><td>Toolkit cards, code blocks, terminal panes</td></tr><tr><td><code>{rounded.xl}</code></td><td>16px</td><td>Feature cards, terminal mockup grids</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999px</td><td>Section-label badges</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>Avatar plates (rare)</td></tr></tbody></table>
 <p>Compact developer-ergonomic radii — 8px CTAs, 12-16px cards. Signals &quot;developer tool&quot; rather than &quot;consumer brand.&quot;</p>
 <h3 class="md-h3">Components</h3>
 <h4 class="md-h4">Top Navigation</h4>
-<p>**`top-nav-dark`** — Default top nav. Background `{colors.canvas}`, text `{colors.body-strong}`, height 64px. Layout: Composio wordmark left, primary horizontal menu (Product / Toolkits / Docs / Pricing / Customers / Blog), GitHub stars + Sign In + &quot;Get started&quot; right.</p>
+<p><strong><code>top-nav-dark</code></strong> — Default top nav. Background <code>{colors.canvas}</code>, text <code>{colors.body-strong}</code>, height 64px. Layout: Composio wordmark left, primary horizontal menu (Product / Toolkits / Docs / Pricing / Customers / Blog), GitHub stars + Sign In + &quot;Get started&quot; right.</p>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-primary`** — The signature Composio Blue CTA. Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button}` (14px / 500), padding 10px × 18px, height 40px, rounded `{rounded.md}` (8px).</p>
-<p>**`button-primary-active`** — Press state. Background `{colors.primary-active}`.</p>
-<p>**`button-secondary-dark`** — Surface-elevated secondary. Background `{colors.surface-card-elevated}`, text `{colors.body-strong}`.</p>
-<p>**`button-outline`** — Transparent with 1px hairline-strong border.</p>
-<p>**`button-tertiary-text`** — Inline text link.</p>
+<p><strong><code>button-primary</code></strong> — The signature Composio Blue CTA. Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.button}</code> (14px / 500), padding 10px × 18px, height 40px, rounded <code>{rounded.md}</code> (8px).</p>
+<p><strong><code>button-primary-active</code></strong> — Press state. Background <code>{colors.primary-active}</code>.</p>
+<p><strong><code>button-secondary-dark</code></strong> — Surface-elevated secondary. Background <code>{colors.surface-card-elevated}</code>, text <code>{colors.body-strong}</code>.</p>
+<p><strong><code>button-outline</code></strong> — Transparent with 1px hairline-strong border.</p>
+<p><strong><code>button-tertiary-text</code></strong> — Inline text link.</p>
 <h4 class="md-h4">Hero &amp; Atmospheric</h4>
-<p>**`hero-band`** — Homepage hero. Background `{colors.canvas}`, full-width display headline in `{typography.display-mega}` (72px / 500), subhead, two CTAs, and a spotlight-glow backdrop emanating from behind the centered terminal-mockup grid.</p>
-<p>**`terminal-mockup-grid`** — The brand&#x27;s strongest visual signature. 2×2 grid of dark code/output panels inside a `{rounded.xl}` (16px) container. Background `{colors.canvas-deep}`, padding 32px, gap 16px.</p>
-<p>**`terminal-pane`** — Individual code/output panel inside the mockup grid. Background `{colors.surface-card}`, text `{colors.body}` in `{typography.code}`, rounded `{rounded.lg}` (12px), padding 20px.</p>
-<p>**`spotlight-glow-card`** — Large feature card with centered display headline and a radial blue glow behind it. Background `{colors.surface-card}`, text `{colors.body-strong}` in `{typography.display-md}`, rounded `{rounded.xl}`, padding 48px.</p>
+<p><strong><code>hero-band</code></strong> — Homepage hero. Background <code>{colors.canvas}</code>, full-width display headline in <code>{typography.display-mega}</code> (72px / 500), subhead, two CTAs, and a spotlight-glow backdrop emanating from behind the centered terminal-mockup grid.</p>
+<p><strong><code>terminal-mockup-grid</code></strong> — The brand&#x27;s strongest visual signature. 2×2 grid of dark code/output panels inside a <code>{rounded.xl}</code> (16px) container. Background <code>{colors.canvas-deep}</code>, padding 32px, gap 16px.</p>
+<p><strong><code>terminal-pane</code></strong> — Individual code/output panel inside the mockup grid. Background <code>{colors.surface-card}</code>, text <code>{colors.body}</code> in <code>{typography.code}</code>, rounded <code>{rounded.lg}</code> (12px), padding 20px.</p>
+<p><strong><code>spotlight-glow-card</code></strong> — Large feature card with centered display headline and a radial blue glow behind it. Background <code>{colors.surface-card}</code>, text <code>{colors.body-strong}</code> in <code>{typography.display-md}</code>, rounded <code>{rounded.xl}</code>, padding 48px.</p>
 <h4 class="md-h4">Cards</h4>
-<p>**`feature-card`** — 3-up benefit grid. Background `{colors.surface-card}`, text `{colors.body}`, type `{typography.title-md}`, rounded `{rounded.xl}`, padding 28px.</p>
-<p>**`toolkit-card`** — 4-up toolkit grid (Slack, GitHub, Stripe, Notion, Linear, etc.). Background `{colors.surface-card}`, text `{colors.body-strong}`, type `{typography.title-sm}`, rounded `{rounded.lg}`, padding 20px. 40px square `{component.toolkit-icon}` top, toolkit name, one-line description.</p>
-<p>**`toolkit-icon`** — Square icon plate. Background `{colors.surface-card-elevated}`, rounded `{rounded.md}`, 40px size.</p>
-<p>**`testimonial-card`** — Quote card. Background `{colors.surface-card}`, text `{colors.body}`, rounded `{rounded.lg}`, padding 24px.</p>
+<p><strong><code>feature-card</code></strong> — 3-up benefit grid. Background <code>{colors.surface-card}</code>, text <code>{colors.body}</code>, type <code>{typography.title-md}</code>, rounded <code>{rounded.xl}</code>, padding 28px.</p>
+<p><strong><code>toolkit-card</code></strong> — 4-up toolkit grid (Slack, GitHub, Stripe, Notion, Linear, etc.). Background <code>{colors.surface-card}</code>, text <code>{colors.body-strong}</code>, type <code>{typography.title-sm}</code>, rounded <code>{rounded.lg}</code>, padding 20px. 40px square <code>{component.toolkit-icon}</code> top, toolkit name, one-line description.</p>
+<p><strong><code>toolkit-icon</code></strong> — Square icon plate. Background <code>{colors.surface-card-elevated}</code>, rounded <code>{rounded.md}</code>, 40px size.</p>
+<p><strong><code>testimonial-card</code></strong> — Quote card. Background <code>{colors.surface-card}</code>, text <code>{colors.body}</code>, rounded <code>{rounded.lg}</code>, padding 24px.</p>
 <h4 class="md-h4">Code</h4>
-<p>**`code-block`** — Inline code/terminal block. Background `{colors.canvas-deep}`, text `{colors.body}` in `{typography.code}`, rounded `{rounded.lg}`, padding 20px.</p>
+<p><strong><code>code-block</code></strong> — Inline code/terminal block. Background <code>{colors.canvas-deep}</code>, text <code>{colors.body}</code> in <code>{typography.code}</code>, rounded <code>{rounded.lg}</code>, padding 20px.</p>
 <h4 class="md-h4">Forms</h4>
-<p>**`text-input`** — Background `{colors.surface-card}`, text `{colors.body-strong}`, rounded `{rounded.md}` (8px), padding 12px × 16px, height 44px.</p>
-<p>**`search-input`** — Compact search field. Same surface and radius, smaller padding, 40px height.</p>
+<p><strong><code>text-input</code></strong> — Background <code>{colors.surface-card}</code>, text <code>{colors.body-strong}</code>, rounded <code>{rounded.md}</code> (8px), padding 12px × 16px, height 44px.</p>
+<p><strong><code>search-input</code></strong> — Compact search field. Same surface and radius, smaller padding, 40px height.</p>
 <h4 class="md-h4">Tags &amp; Badges</h4>
-<p>**`badge-pill`** — Small uppercase pill. Background `{colors.surface-card-elevated}`, text `{colors.body-strong}`, type `{typography.caption-uppercase}`, rounded `{rounded.pill}`, padding 4px × 10px.</p>
+<p><strong><code>badge-pill</code></strong> — Small uppercase pill. Background <code>{colors.surface-card-elevated}</code>, text <code>{colors.body-strong}</code>, type <code>{typography.caption-uppercase}</code>, rounded <code>{rounded.pill}</code>, padding 4px × 10px.</p>
 <h4 class="md-h4">CTA / Footer</h4>
-<p>**`cta-band-spotlight`** — Pre-footer band. Background `{colors.canvas}` with centered radial spotlight glow. Display headline + single primary CTA pill. 96px padding.</p>
-<p>**`footer-dark`** — Closing footer. Background `{colors.canvas}`, text `{colors.body}`. 5-column link list. 64×48px padding.</p>
-<p>**`footer-link`** — Background transparent, text `{colors.body}`, type `{typography.body-sm}`.</p>
+<p><strong><code>cta-band-spotlight</code></strong> — Pre-footer band. Background <code>{colors.canvas}</code> with centered radial spotlight glow. Display headline + single primary CTA pill. 96px padding.</p>
+<p><strong><code>footer-dark</code></strong> — Closing footer. Background <code>{colors.canvas}</code>, text <code>{colors.body}</code>. 5-column link list. 64×48px padding.</p>
+<p><strong><code>footer-link</code></strong> — Background transparent, text <code>{colors.body}</code>, type <code>{typography.body-sm}</code>.</p>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>Reserve `{colors.primary}` for primary CTAs, wordmark, and spotlight glows.</li>
-<li>Use `{rounded.md}` (8px) for every CTA — not full pills.</li>
+<li>Reserve <code>{colors.primary}</code> for primary CTAs, wordmark, and spotlight glows.</li>
+<li>Use <code>{rounded.md}</code> (8px) for every CTA — not full pills.</li>
 <li>Use brightness-step ladder for elevation; avoid drop shadows.</li>
 <li>Pair every hero with a centered radial blue spotlight glow.</li>
-<li>Render code, CLI commands in JetBrains Mono via `{typography.code}`.</li>
+<li>Render code, CLI commands in JetBrains Mono via <code>{typography.code}</code>.</li>
 <li>Use the 2×2 terminal-mockup grid as the homepage hero anchor.</li>
 </ul>
 <h4 class="md-h4">Don&#x27;t</h4>
@@ -451,12 +426,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| Mobile | &lt; 640px | Hero h1 72→36px; terminal mockup grid collapses to single pane; toolkit grid 1-up; nav hamburger. |</p>
-<p>| Tablet | 640–1024px | Hero h1 56px; terminal mockup grid stays 2×2; toolkit grid 2-up. |</p>
-<p>| Desktop | 1024–1280px | Full hero h1 72px; full 2×2 terminal mockup; toolkit grid 4-up. |</p>
-<p>| Wide | &gt; 1280px | Content caps at 1200px. |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Mobile</td><td>&lt; 640px</td><td>Hero h1 72→36px; terminal mockup grid collapses to single pane; toolkit grid 1-up; nav hamburger.</td></tr><tr><td>Tablet</td><td>640–1024px</td><td>Hero h1 56px; terminal mockup grid stays 2×2; toolkit grid 2-up.</td></tr><tr><td>Desktop</td><td>1024–1280px</td><td>Full hero h1 72px; full 2×2 terminal mockup; toolkit grid 4-up.</td></tr><tr><td>Wide</td><td>&gt; 1280px</td><td>Content caps at 1200px.</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
 <ul>
 <li>Primary CTA at 40px height — at WCAG AA, padded for AAA.</li>
@@ -471,9 +441,9 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Iteration Guide</h3>
 <p>1. Focus on a single component at a time.</p>
-<p>2. CTAs default to `{rounded.md}` (8px). Cards use `{rounded.lg}` or `{rounded.xl}`.</p>
-<p>3. Variants live as separate entries inside `components:`.</p>
-<p>4. Use `{token.refs}` everywhere — never inline hex.</p>
+<p>2. CTAs default to <code>{rounded.md}</code> (8px). Cards use <code>{rounded.lg}</code> or <code>{rounded.xl}</code>.</p>
+<p>3. Variants live as separate entries inside <code>components:</code>.</p>
+<p>4. Use <code>{token.refs}</code> everywhere — never inline hex.</p>
 <p>5. Hover state never documented.</p>
 <p>6. abcDiatype 500 for display, 400/600 for body. JetBrains Mono on every code surface.</p>
 <p>7. Composio Blue stays scarce.</p>
@@ -485,90 +455,75 @@ footer a:hover{color:var(--text)}
 <li>Form validation states beyond focus not visible on captured surfaces.</li>
 </ul></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
-<p>Composio의 마케팅 사이트는 심각한 개발자 인프라 브랜드처럼 읽혀집니다. 일반적인 AI 도구 스타트업보다는 분위기 면에서 Vercel 또는 Stripe Docs에 더 가깝습니다. 기본 캔버스는 흰색 문자와 **짙은 일렉트릭 블루**(`` — #0007cd)의 단일 전압을 포함하는 검정색에 가까운 ``(#0f0f0f)으로 모든 기본 CTA, 브랜드 워드마크 및 홈페이지 영웅을 뒷받침하는 대기 스포트라이트 글로우를 담고 있습니다.</p>
-<p>Type은 디스플레이, 본문, 탐색 및 캡션 전반에 걸쳐 단일 산세 계열로 **abcDiatype**을 실행합니다. 디스플레이의 무게는 500입니다. 자신감은 있지만 과격하지는 않습니다. 코드 블록 및 터미널 모형이 JetBrains Mono로 전환됩니다.</p>
-<p>페이지 리듬은 단일체입니다. 위에서 아래로 어두운 캔버스가 있고 카드 표면을 통해 미묘한 상승 단계가 있습니다. 브랜드의 가장 강력한 시각적 특징은 **4창 터미널 스타일 모형**입니다. 2×2 그리드의 어두운 코드/출력 패널과 그 뒤에 중앙 파란색 스포트라이트가 빛납니다.</p>
-<p>**주요 특성:**</p>
+<p>Composio의 마케팅 사이트는 심각한 개발자 인프라 브랜드처럼 읽혀집니다. 일반적인 AI 도구 스타트업보다는 분위기 면에서 Vercel 또는 Stripe Docs에 더 가깝습니다. 기본 캔버스는 흰색 문자와 <strong>짙은 일렉트릭 블루</strong>(<code>{colors.canvas}</code> — #0007cd)의 단일 전압을 포함하는 검정색에 가까운 <code>{colors.primary}</code>(#0f0f0f)으로 모든 기본 CTA, 브랜드 워드마크 및 홈페이지 영웅을 뒷받침하는 대기 스포트라이트 글로우를 담고 있습니다.</p>
+<p>Type은 디스플레이, 본문, 탐색 및 캡션 전반에 걸쳐 단일 산세 계열로 <strong>abcDiatype</strong>을 실행합니다. 디스플레이의 무게는 500입니다. 자신감은 있지만 과격하지는 않습니다. 코드 블록 및 터미널 모형이 JetBrains Mono로 전환됩니다.</p>
+<p>페이지 리듬은 단일체입니다. 위에서 아래로 어두운 캔버스가 있고 카드 표면을 통해 미묘한 상승 단계가 있습니다. 브랜드의 가장 강력한 시각적 특징은 <strong>4창 터미널 스타일 모형</strong>입니다. 2×2 그리드의 어두운 코드/출력 패널과 그 뒤에 중앙 파란색 스포트라이트가 빛납니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>단일 악센트: 기본 CTA, 워드마크, 스포트라이트 글로우의 경우 ``(#0007cd).</li>
+<li>단일 악센트: 기본 CTA, 워드마크, 스포트라이트 글로우의 경우 <code>{colors.primary}</code>(#0007cd).</li>
 <li>단일 산세 제품군: abcDiatype은 코드(JetBrains Mono)를 제외한 모든 것을 전달합니다.</li>
-<li>어두운 모놀리식 캔버스: ``는 위에서 아래로 실행됩니다. `` 및 `` 밝기 단계의 깊이.</li>
+<li>어두운 모놀리식 캔버스: <code>{colors.canvas}</code>는 위에서 아래로 실행됩니다. <code>{colors.surface-card}</code> 및 <code>{colors.surface-card-elevated}</code> 밝기 단계의 깊이.</li>
 <li>터미널 모형 영웅: 2×2 코드/출력 창 그리드가 브랜드 시그니처입니다.</li>
-<li>컴팩트한 알약 형상: CTA는 전체 알약이 아닌 ``(8px)에 위치합니다. — 개발자 도구 방식입니다.</li>
+<li>컴팩트한 알약 형상: CTA는 전체 알약이 아닌 <code>{rounded.md}</code>(8px)에 위치합니다. — 개발자 도구 방식입니다.</li>
 <li>스포트라이트 글로우 대기 배경: 히어로 콘텐츠 뒤 중앙에 방사형 파란색 글로우가 있습니다.</li>
 <li>96px 섹션 리듬.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**컴포지오 블루**(`` — #0007cd): 기본 CTA, 워드마크, 스포트라이트 글로우 센터.</li>
-<li>**Composio Blue Active** (`` — #0005a3): 프레스 상태.</li>
-<li>**스포트라이트 발광 톤**(`` — #1a26ff): 방사형 대기 광선 내부에 사용되는 더 밝은 파란색.</li>
-<li>**액센트 청록색**(`` — #00d4ff): 데이터 흐름 시각화에 드물게 사용됩니다.</li>
-<li>**액센트 바이올렛** (`` — #7b3aed): 특정 제품 그림 내부에만 해당.</li>
+<li><strong>컴포지오 블루</strong>(<code>{colors.primary}</code> — #0007cd): 기본 CTA, 워드마크, 스포트라이트 글로우 센터.</li>
+<li><strong>Composio Blue Active</strong> (<code>{colors.primary-active}</code> — #0005a3): 프레스 상태.</li>
+<li><strong>스포트라이트 발광 톤</strong>(<code>{colors.primary-glow}</code> — #1a26ff): 방사형 대기 광선 내부에 사용되는 더 밝은 파란색.</li>
+<li><strong>액센트 청록색</strong>(<code>{colors.accent-cyan}</code> — #00d4ff): 데이터 흐름 시각화에 드물게 사용됩니다.</li>
+<li><strong>액센트 바이올렛</strong> (<code>{colors.accent-violet}</code> — #7b3aed): 특정 제품 그림 내부에만 해당.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스** (`` — #0f0f0f): 페이지 바닥 — 검정색에 가깝습니다.</li>
-<li>**캔버스 딥**(`` — #000000): 터미널 모형 그리드 및 코드 블록을 위한 순수한 검정색.</li>
-<li>**표면 카드**(`` — #181818): 기본 콘텐츠 카드.</li>
-<li>**Surface Card Elevated** (`` — #222222): 터미널 창, 보조 버튼.</li>
-<li>**표면 강화**(`` — #2a2a2a): 드롭다운 메뉴.</li>
+<li><strong>캔버스</strong> (<code>{colors.canvas}</code> — #0f0f0f): 페이지 바닥 — 검정색에 가깝습니다.</li>
+<li><strong>캔버스 딥</strong>(<code>{colors.canvas-deep}</code> — #000000): 터미널 모형 그리드 및 코드 블록을 위한 순수한 검정색.</li>
+<li><strong>표면 카드</strong>(<code>{colors.surface-card}</code> — #181818): 기본 콘텐츠 카드.</li>
+<li><strong>Surface Card Elevated</strong> (<code>{colors.surface-card-elevated}</code> — #222222): 터미널 창, 보조 버튼.</li>
+<li><strong>표면 강화</strong>(<code>{colors.surface-strong}</code> — #2a2a2a): 드롭다운 메뉴.</li>
 </ul>
 <h4 class="md-h4">헤어라인</h4>
 <ul>
-<li>**가는 선** (`` — #222222): 기본 1px 구분선.</li>
-<li>**헤어라인 소프트**(`` — #1a1a1a): 더 가벼운 칸막이.</li>
-<li>**가는 선 강함** (`` — #333333): 패널 윤곽선이 더 강해졌습니다.</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — #222222): 기본 1px 구분선.</li>
+<li><strong>헤어라인 소프트</strong>(<code>{colors.hairline-soft}</code> — #1a1a1a): 더 가벼운 칸막이.</li>
+<li><strong>가는 선 강함</strong> (<code>{colors.hairline-strong}</code> — #333333): 패널 윤곽선이 더 강해졌습니다.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크** (`` — #ffffff): 헤드라인을 표시합니다.</li>
-<li>**본문**(`` — #a8a8a8): 기본 실행 텍스트 — 부드러운 회색.</li>
-<li>**바디 스트롱**(`` — #ffffff): 잉크와 동일합니다.</li>
-<li>**음소거됨**(`` — #888888): 부제목, 탐색경로.</li>
-<li>**음소거 소프트**(`` — #666666): 비활성화된 텍스트.</li>
-<li>**기본**(`` — #ffffff): 파란색 CTA에 흰색 텍스트.</li>
+<li><strong>잉크</strong> (<code>{colors.ink}</code> — #ffffff): 헤드라인을 표시합니다.</li>
+<li><strong>본문</strong>(<code>{colors.body}</code> — #a8a8a8): 기본 실행 텍스트 — 부드러운 회색.</li>
+<li><strong>바디 스트롱</strong>(<code>{colors.body-strong}</code> — #ffffff): 잉크와 동일합니다.</li>
+<li><strong>음소거됨</strong>(<code>{colors.muted}</code> — #888888): 부제목, 탐색경로.</li>
+<li><strong>음소거 소프트</strong>(<code>{colors.muted-soft}</code> — #666666): 비활성화된 텍스트.</li>
+<li><strong>기본</strong>(<code>{colors.on-primary}</code> — #ffffff): 파란색 CTA에 흰색 텍스트.</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**성공** (`` — #33d17a): "온라인", "활성" 표시기.</li>
-<li>**오류**(`` — #ff4d4d): 유효성 검사 오류.</li>
+<li><strong>성공</strong> (<code>{colors.semantic-success}</code> — #33d17a): "온라인", "활성" 표시기.</li>
+<li><strong>오류</strong>(<code>{colors.semantic-error}</code> — #ff4d4d): 유효성 검사 오류.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>시스템은 모든 텍스트 역할에서 **abcDiatype**(Lineto)을 실행합니다. 코드 블록은 **JetBrains Mono**로 전환됩니다. 대체: `ui-sans-serif, system-ui, sans-serif`.</p>
+<p>시스템은 모든 텍스트 역할에서 <strong>abcDiatype</strong>(Lineto)을 실행합니다. 코드 블록은 <strong>JetBrains Mono</strong>로 전환됩니다. 대체: <code>ui-sans-serif, system-ui, sans-serif</code>.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 72px | 500 | 1.05 | -2.16px | 홈페이지 히어로 h1 |</p>
-<p>| _`` | 56px | 500 | 1.05 | -1.68px | 자회사 영웅 |</p>
-<p>| _`` | 44px | 500 | 1.1 | -1.32px | 섹션 헤드 |</p>
-<p>| _`` | 32px | 500 | 1.15 | -0.96px | 하위 섹션 머리 |</p>
-<p>| _`` | 24px | 500 | 1.25 | -0.5px | 카드 그룹 제목 |</p>
-<p>| _`` | 18px | 600 | 1.4 | 0 | 구성요소 제목 |</p>
-<p>| _`` | 16px | 600 | 1.4 | 0 | 툴킷 카드 제목 |</p>
-<p>| _`` | 16px | 400 | 1.5 | 0 | 기본 본문 |</p>
-<p>| _`` | 14px | 400 | 1.5 | 0 | 바닥글 본문 |</p>
-<p>| _`` | 13px | 400 | 1.4 | 0 | 사진 캡션 |</p>
-<p>| _`` | 11px | 600 | 1.4 | 0.88px | 섹션 라벨, 배지 알약 |</p>
-<p>| _`` | 13px | 400 | 1.5 | 0 | 코드 블록 — JetBrains Mono |</p>
-<p>| _`` | 14px | 500 | 1.0 | 0 | CTA 알약 라벨 |</p>
-<p>| _`` | 14px | 500 | 1.4 | 0 | 상단 탐색 메뉴 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-mega}</code></td><td>72px</td><td>500</td><td>1.05</td><td>-2.16px</td><td>홈페이지 히어로 h1</td></tr><tr><td>_<code>{typography.display-xl}</code></td><td>56px</td><td>500</td><td>1.05</td><td>-1.68px</td><td>자회사 영웅</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>44px</td><td>500</td><td>1.1</td><td>-1.32px</td><td>섹션 헤드</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>32px</td><td>500</td><td>1.15</td><td>-0.96px</td><td>하위 섹션 머리</td></tr><tr><td>_<code>{typography.display-sm}</code></td><td>24px</td><td>500</td><td>1.25</td><td>-0.5px</td><td>카드 그룹 제목</td></tr><tr><td>_<code>{typography.title-md}</code></td><td>18px</td><td>600</td><td>1.4</td><td>0</td><td>구성요소 제목</td></tr><tr><td>_<code>{typography.title-sm}</code></td><td>16px</td><td>600</td><td>1.4</td><td>0</td><td>툴킷 카드 제목</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>기본 본문</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.5</td><td>0</td><td>바닥글 본문</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>400</td><td>1.4</td><td>0</td><td>사진 캡션</td></tr><tr><td>_<code>{typography.caption-uppercase}</code></td><td>11px</td><td>600</td><td>1.4</td><td>0.88px</td><td>섹션 라벨, 배지 알약</td></tr><tr><td>_<code>{typography.code}</code></td><td>13px</td><td>400</td><td>1.5</td><td>0</td><td>코드 블록 — JetBrains Mono</td></tr><tr><td>_<code>{typography.button}</code></td><td>14px</td><td>500</td><td>1.0</td><td>0</td><td>CTA 알약 라벨</td></tr><tr><td>_<code>{typography.nav-link}</code></td><td>14px</td><td>500</td><td>1.4</td><td>0</td><td>상단 탐색 메뉴</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**디스플레이 가중치는 500으로 유지됩니다.** 자신감이 있지만 굵게 표시되지는 않습니다.</li>
-<li>_**모든 역할에 걸쳐 abcDiatype이 적용됩니다.** 디스플레이/본체 계열이 분할되지 않습니다.</li>
-<li>**모든 코드 표면에 JetBrains Mono가 있습니다.**</li>
+<li><strong>디스플레이 가중치는 500으로 유지됩니다.</strong> 자신감이 있지만 굵게 표시되지는 않습니다.</li>
+<li><strong>모든 역할에 걸쳐 abcDiatype이 적용됩니다.</strong> 디스플레이/본체 계열이 분할되지 않습니다.</li>
+<li><strong>모든 코드 표면에 JetBrains Mono가 있습니다.</strong></li>
 </ul>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>abcDiatype은 Lineto 라이선스 서체입니다. 오픈 소스 대체: **Inter** 가중치 500, 문자 간격 -1.5%.</p>
+<p>abcDiatype은 Lineto 라이선스 서체입니다. 오픈 소스 대체: <strong>Inter</strong> 가중치 500, 문자 간격 -1.5%.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위:** 4px.</li>
-<li>**토큰:** `` 4px · `` 8px · `` 12px · `` 16px · `` 20px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**섹션 패딩:** 주요 밴드의 경우 ``(96px).</li>
+<li><strong>기본 단위:</strong> 4px.</li>
+<li><strong>토큰:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.base}</code> 16px · <code>{spacing.md}</code> 20px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>섹션 패딩:</strong> 주요 밴드의 경우 <code>{spacing.section}</code>(96px).</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
@@ -581,70 +536,55 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>어두운 캔버스는 고유한 깊이를 만들어냅니다. 공백은 혼잡한 느낌 없이 촘촘하게 유지될 수 있습니다. 밴드 간 96px; 밴드 내부 카드 간 24px.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>시스템은 **밝기 단계 상승**을 사용합니다. 즉, 그림자를 드리우는 대신 표면의 밝기가 한 단계 높아집니다. 은은한 방사형 파란색 광선과 결합되어 집중된 다크 모드 분위기를 연출합니다.</p>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 플랫(캔버스) | `` (#0f0f0f) | 바디 밴드, 바닥글 |</p>
-<p>| 최근 | `` (#000000) | 터미널 모형 그리드 배경, 코드 블록 |</p>
-<p>| 카드 | `` (#181818) | 기본 콘텐츠 카드 |</p>
-<p>| 카드 승격 | _`` (#222222) | 터미널 창, 보조 버튼 |</p>
-<p>| 대기의 빛 | ``을 사용한 방사형 그래디언트 | 영웅 스포트라이트 배경 |</p>
+<p>시스템은 <strong>밝기 단계 상승</strong>을 사용합니다. 즉, 그림자를 드리우는 대신 표면의 밝기가 한 단계 높아집니다. 은은한 방사형 파란색 광선과 결합되어 집중된 다크 모드 분위기를 연출합니다.</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>플랫(캔버스)</td><td><code>{colors.canvas}</code> (#0f0f0f)</td><td>바디 밴드, 바닥글</td></tr><tr><td>최근</td><td><code>{colors.canvas-deep}</code> (#000000)</td><td>터미널 모형 그리드 배경, 코드 블록</td></tr><tr><td>카드</td><td><code>{colors.surface-card}</code> (#181818)</td><td>기본 콘텐츠 카드</td></tr><tr><td>카드 승격</td><td>_<code>{colors.surface-card-elevated}</code> (#222222)</td><td>터미널 창, 보조 버튼</td></tr><tr><td>대기의 빛</td><td><code>{colors.primary-glow}</code>을 사용한 방사형 그래디언트</td><td>영웅 스포트라이트 배경</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
-<li>**스포트라이트 글로우 배경** — 히어로 콘텐츠 뒤 중앙에 방사형 파란색 그라데이션이 배치됩니다.</li>
-<li>**터미널 창 밝기 사다리** — 2×2 모형은 캔버스 깊이 외부 + 표면 카드 상승 창을 사용합니다.</li>
+<li><strong>스포트라이트 글로우 배경</strong> — 히어로 콘텐츠 뒤 중앙에 방사형 파란색 그라데이션이 배치됩니다.</li>
+<li><strong>터미널 창 밝기 사다리</strong> — 2×2 모형은 캔버스 깊이 외부 + 표면 카드 상승 창을 사용합니다.</li>
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 0픽셀 | 예약됨 |</p>
-<p>| _`` | 4픽셀 | 인라인 태그 |</p>
-<p>| _`` | 6픽셀 | 압축 행 |</p>
-<p>| _`` | 8픽셀 | CTA 버튼, 양식 입력 |</p>
-<p>| _`` | 12px | 툴킷 카드, 코드 블록, 터미널 창 |</p>
-<p>| _`` | 16px | 기능 카드, 터미널 모형 그리드 |</p>
-<p>| _`` | 9999px | 섹션 라벨 배지 |</p>
-<p>| _`` | 9999px | 아바타 플레이트(희귀) |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>예약됨</td></tr><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>인라인 태그</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>압축 행</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>CTA 버튼, 양식 입력</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>툴킷 카드, 코드 블록, 터미널 창</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>기능 카드, 터미널 모형 그리드</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>섹션 라벨 배지</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>아바타 플레이트(희귀)</td></tr></tbody></table>
 <p>개발자를 위한 컴팩트한 인체공학적 반경 — 8px CTA, 12-16px 카드. '소비자 브랜드'가 아닌 '개발자 도구'라는 신호를 보냅니다.</p>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">상단 탐색</h4>
-<p>**`top-nav-dark`** — 기본 상단 탐색. 배경 ``, 텍스트 ``, 높이 64px. 레이아웃: Composio 워드마크 왼쪽, 기본 가로 메뉴(제품/툴킷/문서/가격/고객/블로그), GitHub 별 + 로그인 + "시작하기" 오른쪽.</p>
+<p><strong><code>top-nav-dark</code></strong> — 기본 상단 탐색. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.body-strong}</code>, 높이 64px. 레이아웃: Composio 워드마크 왼쪽, 기본 가로 메뉴(제품/툴킷/문서/가격/고객/블로그), GitHub 별 + 로그인 + "시작하기" 오른쪽.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 시그니처 Composio Blue CTA. 배경 ``, 텍스트 ``, 유형 ``(14px/500), 패딩 10px × 18px, 높이 40px, 반올림 ``(8px).</p>
-<p>**`button-primary-active`** — 프레스 상태. 배경 ``.</p>
-<p>**`button-secondary-dark`** — 표면 상승 보조. 배경 ``, 텍스트 ``.</p>
-<p>**`button-outline`** — 1px의 가는 선 테두리가 있는 투명.</p>
-<p>**`button-tertiary-text`** — 인라인 텍스트 링크.</p>
+<p><strong><code>button-primary</code></strong> — 시그니처 Composio Blue CTA. 배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button}</code>(14px/500), 패딩 10px × 18px, 높이 40px, 반올림 <code>{rounded.md}</code>(8px).</p>
+<p><strong><code>button-primary-active</code></strong> — 프레스 상태. 배경 <code>{colors.primary-active}</code>.</p>
+<p><strong><code>button-secondary-dark</code></strong> — 표면 상승 보조. 배경 <code>{colors.surface-card-elevated}</code>, 텍스트 <code>{colors.body-strong}</code>.</p>
+<p><strong><code>button-outline</code></strong> — 1px의 가는 선 테두리가 있는 투명.</p>
+<p><strong><code>button-tertiary-text</code></strong> — 인라인 텍스트 링크.</p>
 <h4 class="md-h4">영웅 및 분위기 있는 캐릭터</h4>
-<p>**`hero-band`** — 홈페이지 히어로. 배경 ``, ``(72px/500)의 전체 너비 디스플레이 헤드라인, 부제목, 2개의 CTA 및 중앙에 있는 터미널 모형 그리드 뒤에서 나오는 스포트라이트 글로우 배경.</p>
-<p>**`terminal-mockup-grid`** — 브랜드의 가장 강력한 시각적 시그니처입니다. ``(16px) 컨테이너 안에 어두운 코드/출력 패널의 2×2 그리드. 배경 ``, 패딩 32px, 간격 16px.</p>
-<p>**`terminal-pane`** — 모형 그리드 내부의 개별 코드/출력 패널. 배경 ``, ``의 텍스트 ``, 반올림 ``(12px), 패딩 20px.</p>
-<p>**`spotlight-glow-card`** — 중앙에 디스플레이 헤드라인이 있고 그 뒤에 방사형 파란색 빛이 있는 대형 기능 카드입니다. 배경 ``, ``의 텍스트 ``, 반올림 ``, 패딩 48px.</p>
+<p><strong><code>hero-band</code></strong> — 홈페이지 히어로. 배경 <code>{colors.canvas}</code>, <code>{typography.display-mega}</code>(72px/500)의 전체 너비 디스플레이 헤드라인, 부제목, 2개의 CTA 및 중앙에 있는 터미널 모형 그리드 뒤에서 나오는 스포트라이트 글로우 배경.</p>
+<p><strong><code>terminal-mockup-grid</code></strong> — 브랜드의 가장 강력한 시각적 시그니처입니다. <code>{rounded.xl}</code>(16px) 컨테이너 안에 어두운 코드/출력 패널의 2×2 그리드. 배경 <code>{colors.canvas-deep}</code>, 패딩 32px, 간격 16px.</p>
+<p><strong><code>terminal-pane</code></strong> — 모형 그리드 내부의 개별 코드/출력 패널. 배경 <code>{colors.surface-card}</code>, <code>{colors.body}</code>의 텍스트 <code>{typography.code}</code>, 반올림 <code>{rounded.lg}</code>(12px), 패딩 20px.</p>
+<p><strong><code>spotlight-glow-card</code></strong> — 중앙에 디스플레이 헤드라인이 있고 그 뒤에 방사형 파란색 빛이 있는 대형 기능 카드입니다. 배경 <code>{colors.surface-card}</code>, <code>{colors.body-strong}</code>의 텍스트 <code>{typography.display-md}</code>, 반올림 <code>{rounded.xl}</code>, 패딩 48px.</p>
 <h4 class="md-h4">카드</h4>
-<p>**`feature-card`** — 3업 혜택 그리드. 배경 ``, 텍스트 ``, 유형 ``, 반올림 ``, 패딩 28px.</p>
-<p>**`toolkit-card`** — 4업 툴킷 그리드(Slack, GitHub, Stripe, Notion, Linear 등). 배경 ``, 텍스트 ``, 유형 ``, 반올림 ``, 패딩 20px. 40px 정사각형 `` 상단, 툴킷 이름, 한 줄 설명.</p>
-<p>**`toolkit-icon`** — 사각형 아이콘 플레이트. 배경 ``, 반올림 ``, 40px 크기.</p>
-<p>**`testimonial-card`** — 견적 카드. 배경 ``, 텍스트 ``, 반올림 ``, 패딩 24px.</p>
+<p><strong><code>feature-card</code></strong> — 3업 혜택 그리드. 배경 <code>{colors.surface-card}</code>, 텍스트 <code>{colors.body}</code>, 유형 <code>{typography.title-md}</code>, 반올림 <code>{rounded.xl}</code>, 패딩 28px.</p>
+<p><strong><code>toolkit-card</code></strong> — 4업 툴킷 그리드(Slack, GitHub, Stripe, Notion, Linear 등). 배경 <code>{colors.surface-card}</code>, 텍스트 <code>{colors.body-strong}</code>, 유형 <code>{typography.title-sm}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 20px. 40px 정사각형 <code>{component.toolkit-icon}</code> 상단, 툴킷 이름, 한 줄 설명.</p>
+<p><strong><code>toolkit-icon</code></strong> — 사각형 아이콘 플레이트. 배경 <code>{colors.surface-card-elevated}</code>, 반올림 <code>{rounded.md}</code>, 40px 크기.</p>
+<p><strong><code>testimonial-card</code></strong> — 견적 카드. 배경 <code>{colors.surface-card}</code>, 텍스트 <code>{colors.body}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 24px.</p>
 <h4 class="md-h4">코드</h4>
-<p>**`code-block`** — 인라인 코드/터미널 블록. 배경 ``, ``의 텍스트 ``, 반올림 ``, 패딩 20px.</p>
+<p><strong><code>code-block</code></strong> — 인라인 코드/터미널 블록. 배경 <code>{colors.canvas-deep}</code>, <code>{colors.body}</code>의 텍스트 <code>{typography.code}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 20px.</p>
 <h4 class="md-h4">양식</h4>
-<p>**`text-input`** — 배경 ``, 텍스트 ``, 반올림 ``(8px), 패딩 12px × 16px, 높이 44px.</p>
-<p>**`search-input`** — 압축 검색 필드. 동일한 표면과 반경, 더 작은 패딩, 40픽셀 높이.</p>
+<p><strong><code>text-input</code></strong> — 배경 <code>{colors.surface-card}</code>, 텍스트 <code>{colors.body-strong}</code>, 반올림 <code>{rounded.md}</code>(8px), 패딩 12px × 16px, 높이 44px.</p>
+<p><strong><code>search-input</code></strong> — 압축 검색 필드. 동일한 표면과 반경, 더 작은 패딩, 40픽셀 높이.</p>
 <h4 class="md-h4">태그 및 배지</h4>
-<p>**`badge-pill`** — 작은 대문자 알약입니다. 배경 ``, 텍스트 ``, 유형 ``, 반올림 ``, 패딩 4px × 10px.</p>
+<p><strong><code>badge-pill</code></strong> — 작은 대문자 알약입니다. 배경 <code>{colors.surface-card-elevated}</code>, 텍스트 <code>{colors.body-strong}</code>, 유형 <code>{typography.caption-uppercase}</code>, 반올림 <code>{rounded.pill}</code>, 패딩 4px × 10px.</p>
 <h4 class="md-h4">CTA/바닥글</h4>
-<p>**`cta-band-spotlight`** — 프리풋터 밴드. 중앙에 방사형 스포트라이트 광선이 있는 배경 ``. 헤드라인 + 단일 기본 CTA 알약을 표시합니다. 96px 패딩.</p>
-<p>**`footer-dark`** — 바닥글 닫기 배경 ``, 텍스트 ``. 5열 링크 목록. 64×48px 패딩.</p>
-<p>**`footer-link`** — 배경 투명, 텍스트 ``, 유형 ``.</p>
+<p><strong><code>cta-band-spotlight</code></strong> — 프리풋터 밴드. 중앙에 방사형 스포트라이트 광선이 있는 배경 <code>{colors.canvas}</code>. 헤드라인 + 단일 기본 CTA 알약을 표시합니다. 96px 패딩.</p>
+<p><strong><code>footer-dark</code></strong> — 바닥글 닫기 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.body}</code>. 5열 링크 목록. 64×48px 패딩.</p>
+<p><strong><code>footer-link</code></strong> — 배경 투명, 텍스트 <code>{colors.body}</code>, 유형 <code>{typography.body-sm}</code>.</p>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>기본 CTA, 워드마크 및 스포트라이트 글로우를 위해 ``을 예약하세요.</li>
-<li>모든 CTA에 ``(8px)을 사용하세요. 전체 알약이 아닙니다.</li>
+<li>기본 CTA, 워드마크 및 스포트라이트 글로우를 위해 <code>{colors.primary}</code>을 예약하세요.</li>
+<li>모든 CTA에 <code>{rounded.md}</code>(8px)을 사용하세요. 전체 알약이 아닙니다.</li>
 <li>고도를 높이려면 밝기 단계 사다리를 사용하세요. 그림자를 피하세요.</li>
 <li>모든 영웅을 중앙의 방사형 파란색 스포트라이트 광선과 짝을 이루세요.</li>
-<li>렌더링 코드, ``을 통한 JetBrains Mono의 CLI 명령.</li>
+<li>렌더링 코드, <code>{typography.code}</code>을 통한 JetBrains Mono의 CLI 명령.</li>
 <li>2×2 터미널 모형 그리드를 홈페이지 히어로 앵커로 사용하세요.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
@@ -658,12 +598,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일 | _< 640px | Hero h1 72→36px; terminal mockup grid collapses to single pane; toolkit grid 1-up; nav hamburger. |</p>
-<p>| 태블릿 | 640~1024px | 영웅 h1 56px; 터미널 모형 그리드는 2×2로 유지됩니다. 툴킷 그리드 2-up. |_</p>
-<p>| 데스크탑 | 1024~1280px | 전체 영웅 h1 72px; 전체 2×2 터미널 모형; 툴킷 그리드 4-up. |</p>
-<p>| 와이드 | > 1280px | 콘텐츠는 1200px로 제한됩니다. |_</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>_&lt; 640px</td><td>Hero h1 72→36px; terminal mockup grid collapses to single pane; toolkit grid 1-up; nav hamburger.</td></tr><tr><td>태블릿</td><td>640~1024px</td><td>영웅 h1 56px; 터미널 모형 그리드는 2×2로 유지됩니다. 툴킷 그리드 2-up.</td></tr><tr><td>데스크탑</td><td>1024~1280px</td><td>전체 영웅 h1 72px; 전체 2×2 터미널 모형; 툴킷 그리드 4-up.</td></tr><tr><td>와이드</td><td>> 1280px</td><td>콘텐츠는 1200px로 제한됩니다.</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>40픽셀 높이의 기본 CTA — WCAG AA, AAA용으로 패딩됨</li>
@@ -678,9 +613,9 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에 집중하세요.</p>
-<p>2. CTA의 기본값은 ``(8px)입니다. 카드는 `` 또는 ``을 사용합니다.</p>
-<p>3. 변형은 `components:`.</p> 내부에 별도의 항목으로 존재합니다.
-<p>4. 어디에서나 __CODEBCK_682___을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
+<p>2. CTA의 기본값은 <code>{rounded.md}</code>(8px)입니다. 카드는 <code>{rounded.lg}</code> 또는 <code>{rounded.xl}</code>을 사용합니다.</p>
+<p>3. 변형은 <code>components:</code>.</p> 내부에 별도의 항목으로 존재합니다.
+<p>4. 어디에서나 <code>{token.refs}</code>을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
 <p>5. 호버 상태는 문서화되지 않았습니다.</p>
 <p>6. 디스플레이용 abcDiatype 500, 본체용 400/600. 모든 코드 표면에 JetBrains Mono가 있습니다.</p>
 <p>7. Composio Blue는 여전히 희귀합니다.</p>
@@ -692,90 +627,75 @@ footer a:hover{color:var(--text)}
 <li>초점을 벗어난 양식 유효성 검사 상태는 캡처된 표면에 표시되지 않습니다.</li>
 </ul></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
-<p>Composio のマーケティング サイトは、本格的な開発者インフラストラクチャ ブランドのように見えます。雰囲気は典型的な AI ツールのスタートアップというよりも Vercel や Stripe Docs に近いです。ベース キャンバスは、白に近い色__CODEBCK_537___ (#0f0f0f) と、**深いエレクトリック ブルー** (`` — #0007cd) の単一電圧を持ち、すべての主要な CTA、ブランド ワードマーク、ホームページのヒーローを支える雰囲気のあるスポットライトの輝きを保持しています。</p>
-<p>Type は、**abcDiatype** を、ディスプレイ、本文、ナビゲーション、キャプション全体にわたる単一のファミリーとして実行します。ディスプレイのウェイトは 500 です。自信に満ちていますが、大げさではありません。コード ブロックと端末モックアップは JetBrains Mono に切り替わります。</p>
-<p>ページのリズムは一枚岩です。暗いキャンバスが上から下まであり、カードの表面を介して微妙な高低差があります。 The brand's strongest visual signature is a **four-pane terminal-style mockup** — a 2×2 grid of dark code/output panels with a central blue spotlight glow behind them.</p>
-<p>**主な特徴:**</p>
+<p>Composio のマーケティング サイトは、本格的な開発者インフラストラクチャ ブランドのように見えます。雰囲気は典型的な AI ツールのスタートアップというよりも Vercel や Stripe Docs に近いです。ベース キャンバスは、白に近い色<code>{colors.canvas}</code> (#0f0f0f) と、<strong>深いエレクトリック ブルー</strong> (<code>{colors.primary}</code> — #0007cd) の単一電圧を持ち、すべての主要な CTA、ブランド ワードマーク、ホームページのヒーローを支える雰囲気のあるスポットライトの輝きを保持しています。</p>
+<p>Type は、<strong>abcDiatype</strong> を、ディスプレイ、本文、ナビゲーション、キャプション全体にわたる単一のファミリーとして実行します。ディスプレイのウェイトは 500 です。自信に満ちていますが、大げさではありません。コード ブロックと端末モックアップは JetBrains Mono に切り替わります。</p>
+<p>ページのリズムは一枚岩です。暗いキャンバスが上から下まであり、カードの表面を介して微妙な高低差があります。 The brand's strongest visual signature is a <strong>four-pane terminal-style mockup</strong> — a 2×2 grid of dark code/output panels with a central blue spotlight glow behind them.</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>単一アクセント: `` (#0007cd) プライマリ CTA、ワードマーク、スポットライト グロー用。</li>
+<li>単一アクセント: <code>{colors.primary}</code> (#0007cd) プライマリ CTA、ワードマーク、スポットライト グロー用。</li>
 <li>単一のファミリーなし: abcDiatype はコード (JetBrains Mono) 以外のすべてを保持します。</li>
-<li>暗いモノリシック キャンバス: `` は上から下まで続きます。 `` および `` の明るさステップからの深度。</li>
+<li>暗いモノリシック キャンバス: <code>{colors.canvas}</code> は上から下まで続きます。 <code>{colors.surface-card}</code> および <code>{colors.surface-card-elevated}</code> の明るさステップからの深度。</li>
 <li>ターミナル モックアップのヒーロー: コード/出力ペインの 2×2 グリッドがブランドの特徴です。</li>
-<li>コンパクトな錠剤のジオメトリ: CTA は完全な錠剤ではなく、__CODEBCK_543___ (8 ピクセル) に位置します — 開発者ツールの方言。</li>
+<li>コンパクトな錠剤のジオメトリ: CTA は完全な錠剤ではなく、<code>{rounded.md}</code> (8 ピクセル) に位置します — 開発者ツールの方言。</li>
 <li>スポットライトのような雰囲気の背景: ヒーロー コンテンツの背後にある放射状の青い輝き。</li>
 <li>96px セクションのリズム。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**コンポジオ ブルー** (`` — #0007cd): プライマリ CTA、ワードマーク、スポットライト グロー センター。</li>
-<li>**コンポジオ ブルー アクティブ** (`` — #0005a3): 状態を押します。</li>
-<li>**スポットライト グロー トーン** (`` — #1a26ff): 放射状の大気グローの内側で使用される明るい青。</li>
-<li>**アクセントシアン** (`` — #00d4ff): データフローの視覚化は控えめに。</li>
-<li>**アクセント バイオレット** (`` — #7b3aed): 特定の製品のイラスト内のみ。</li>
+<li><strong>コンポジオ ブルー</strong> (<code>{colors.primary}</code> — #0007cd): プライマリ CTA、ワードマーク、スポットライト グロー センター。</li>
+<li><strong>コンポジオ ブルー アクティブ</strong> (<code>{colors.primary-active}</code> — #0005a3): 状態を押します。</li>
+<li><strong>スポットライト グロー トーン</strong> (<code>{colors.primary-glow}</code> — #1a26ff): 放射状の大気グローの内側で使用される明るい青。</li>
+<li><strong>アクセントシアン</strong> (<code>{colors.accent-cyan}</code> — #00d4ff): データフローの視覚化は控えめに。</li>
+<li><strong>アクセント バイオレット</strong> (<code>{colors.accent-violet}</code> — #7b3aed): 特定の製品のイラスト内のみ。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — #0f0f0f): ページフロア — ほぼ黒。</li>
-<li>**キャンバス ディープ** (`` — #000000): 端末モックアップ グリッドおよびコード ブロック用の純粋な黒。</li>
-<li>**サーフェス カード** (`` — #181818): デフォルトのコンテンツ カード。</li>
-<li>**Surface Card Elevated** (`` — #222222): ターミナル ペイン、セカンダリ ボタン。</li>
-<li>**表面強度** (`` — #2a2a2a): ドロップダウン メニュー。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — #0f0f0f): ページフロア — ほぼ黒。</li>
+<li><strong>キャンバス ディープ</strong> (<code>{colors.canvas-deep}</code> — #000000): 端末モックアップ グリッドおよびコード ブロック用の純粋な黒。</li>
+<li><strong>サーフェス カード</strong> (<code>{colors.surface-card}</code> — #181818): デフォルトのコンテンツ カード。</li>
+<li><strong>Surface Card Elevated</strong> (<code>{colors.surface-card-elevated}</code> — #222222): ターミナル ペイン、セカンダリ ボタン。</li>
+<li><strong>表面強度</strong> (<code>{colors.surface-strong}</code> — #2a2a2a): ドロップダウン メニュー。</li>
 </ul>
 <h4 class="md-h4">ヘアライン</h4>
 <ul>
-<li>**ヘアライン** (`` — #222222): デフォルトの 1 ピクセルの分割線。</li>
-<li>**ヘアライン ソフト** (`` — #1a1a1a): より軽い分割線。</li>
-<li>**強いヘアライン** (`` — #333333): より強力なパネル アウトライン。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — #222222): デフォルトの 1 ピクセルの分割線。</li>
+<li><strong>ヘアライン ソフト</strong> (<code>{colors.hairline-soft}</code> — #1a1a1a): より軽い分割線。</li>
+<li><strong>強いヘアライン</strong> (<code>{colors.hairline-strong}</code> — #333333): より強力なパネル アウトライン。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — #ffffff): 見出しを表示します。</li>
-<li>**本文** (`` — #a8a8a8): デフォルトの実行テキスト — ソフトグレー。</li>
-<li>**ボディ ストロング** (`` — #ffffff): インクと同じ。</li>
-<li>**ミュート** (`` — #888888): 字幕、パンくずリスト。</li>
-<li>**ミュートソフト** (`` — #666666): 無効なテキスト。</li>
-<li>**プライマリ** (`` — #ffffff): 青色の CTA に白いテキスト。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — #ffffff): 見出しを表示します。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — #a8a8a8): デフォルトの実行テキスト — ソフトグレー。</li>
+<li><strong>ボディ ストロング</strong> (<code>{colors.body-strong}</code> — #ffffff): インクと同じ。</li>
+<li><strong>ミュート</strong> (<code>{colors.muted}</code> — #888888): 字幕、パンくずリスト。</li>
+<li><strong>ミュートソフト</strong> (<code>{colors.muted-soft}</code> — #666666): 無効なテキスト。</li>
+<li><strong>プライマリ</strong> (<code>{colors.on-primary}</code> — #ffffff): 青色の CTA に白いテキスト。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**成功** (`` — #33d17a): 「オンライン」、「アクティブ」インジケーター。</li>
-<li>**エラー** (`` — #ff4d4d): 検証エラー。</li>
+<li><strong>成功</strong> (<code>{colors.semantic-success}</code> — #33d17a): 「オンライン」、「アクティブ」インジケーター。</li>
+<li><strong>エラー</strong> (<code>{colors.semantic-error}</code> — #ff4d4d): 検証エラー。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>_システムはすべてのテキスト ロールにわたって **abcDiatype** (Lineto) を実行します。 コード ブロックは **JetBrains Mono** に切り替わります。フォールバック: `ui-sans-serif, system-ui, sans-serif`.</p>
+<p>_システムはすべてのテキスト ロールにわたって <strong>abcDiatype</strong> (Lineto) を実行します。 コード ブロックは <strong>JetBrains Mono</strong> に切り替わります。フォールバック: <code>ui-sans-serif, system-ui, sans-serif</code>.</p>
 <h4 class="md-h4">階層_</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 72ピクセル | 500 | 1.05 | -2.16ピクセル |ホームページのヒーロー h1 |</p>
-<p>| `` | 56ピクセル | 500 | 1.05 | -1.68ピクセル |補助ヒーロー |</p>
-<p>| `` | 44ピクセル | 500 | 1.1 | -1.32ピクセル |セクションヘッド |</p>
-<p>| `` | 32ピクセル | 500 | 1.15 | -0.96ピクセル |サブセクションの見出し |</p>
-<p>| `` | 24ピクセル | 500 | 1.25 | -0.5ピクセル |カード グループのタイトル |</p>
-<p>| `` | 18ピクセル | 600 | 1.4 | 0 |コンポーネントのタイトル |</p>
-<p>| `` | 16ピクセル | 600 | 1.4 | 0 |ツールキット カードのタイトル |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0 |デフォルトの本文 |</p>
-<p>| `` | 14ピクセル | 400 | 1.5 | 0 |フッター本文 |</p>
-<p>| `` | 13ピクセル | 400 | 1.4 | 0 |写真のキャプション |</p>
-<p>| `` | 11ピクセル | 600 | 1.4 | 0.88ピクセル |セクション ラベル、バッジ丸薬 |</p>
-<p>| `` | 13ピクセル | 400 | 1.5 | 0 |コードブロック — JetBrains Mono |</p>
-<p>| `` | 14ピクセル | 500 | 1.0 | 0 | CTA 錠剤ラベル |</p>
-<p>| `` | 14ピクセル | 500 | 1.4 | 0 |トップナビゲーション メニュー |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-mega}</code></td><td>72ピクセル</td><td>500</td><td>1.05</td><td>-2.16ピクセル</td><td>ホームページのヒーロー h1</td></tr><tr><td><code>{typography.display-xl}</code></td><td>56ピクセル</td><td>500</td><td>1.05</td><td>-1.68ピクセル</td><td>補助ヒーロー</td></tr><tr><td><code>{typography.display-lg}</code></td><td>44ピクセル</td><td>500</td><td>1.1</td><td>-1.32ピクセル</td><td>セクションヘッド</td></tr><tr><td><code>{typography.display-md}</code></td><td>32ピクセル</td><td>500</td><td>1.15</td><td>-0.96ピクセル</td><td>サブセクションの見出し</td></tr><tr><td><code>{typography.display-sm}</code></td><td>24ピクセル</td><td>500</td><td>1.25</td><td>-0.5ピクセル</td><td>カード グループのタイトル</td></tr><tr><td><code>{typography.title-md}</code></td><td>18ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>コンポーネントのタイトル</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>ツールキット カードのタイトル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>デフォルトの本文</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>フッター本文</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>400</td><td>1.4</td><td>0</td><td>写真のキャプション</td></tr><tr><td><code>{typography.caption-uppercase}</code></td><td>11ピクセル</td><td>600</td><td>1.4</td><td>0.88ピクセル</td><td>セクション ラベル、バッジ丸薬</td></tr><tr><td><code>{typography.code}</code></td><td>13ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>コードブロック — JetBrains Mono</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>500</td><td>1.0</td><td>0</td><td>CTA 錠剤ラベル</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>トップナビゲーション メニュー</td></tr></tbody></table>
 <h4 class="md-h4">原則_</h4>
 <ul>
-<li>**表示のウェイトは 500 のままです。** 自信はありますが、太字で表示されません。</li>
-<li>**すべての役割にわたる abcDiatype。** 表示/本体ファミリーの分割はありません。</li>
-<li>**すべてのコード サーフェイスに JetBrains Mono。**</li>
+<li><strong>表示のウェイトは 500 のままです。</strong> 自信はありますが、太字で表示されません。</li>
+<li><strong>すべての役割にわたる abcDiatype。</strong> 表示/本体ファミリーの分割はありません。</li>
+<li><strong>すべてのコード サーフェイスに JetBrains Mono。</strong></li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>abcDiatype は、Lineto ライセンスの書体です。オープンソースの代替品: **Inter**、ウェイト 500、文字間隔 -1.5%。</p>
+<p>abcDiatype は、Lineto ライセンスの書体です。オープンソースの代替品: <strong>Inter</strong>、ウェイト 500、文字間隔 -1.5%。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位:** 4px.</li>
-<li>_**トークン:** `` 4px · `` 8px · `` 12px · `` 16px · `` 20px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**セクション パディング:** メジャー バンドの場合は `` (96 ピクセル)。</li>
+<li><strong>基本単位:</strong> 4px.</li>
+<li><strong>トークン:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.base}</code> 16px · <code>{spacing.md}</code> 20px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>セクション パディング:</strong> メジャー バンドの場合は <code>{spacing.section}</code> (96 ピクセル)。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
@@ -788,70 +708,55 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>暗いキャンバスは独自の奥行きを生み出します。空白は混雑したように感じることなく、タイトなままにすることができます。バンド間は96ピクセル。バンド内のカード間は 24 ピクセル</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>システムは**明るさステップ上昇**を使用します。ドロップ シャドウをキャストする代わりに、サーフェスの明るさが段階的に増加します。 微妙な放射状の青い輝きと組み合わせることで、集中したダークモードの雰囲気が作成されます。</p>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|フラット（キャンバス） | `` (#0f0f0f) |ボディバンド、フッター |</p>
-<p>|凹型 | `` (#000000) |ターミナル モックアップ グリッド背景、コード ブロック |</p>
-<p>|カード | `` (#181818) |デフォルトのコンテンツ カード |</p>
-<p>|カードの昇格 | `` (#222222) |ターミナル ペイン、二次ボタン |</p>
-<p>|大気の輝き | `` を使用した放射状グラデーション |ヒーローのスポットライトの背景 |</p>
+<p>システムは<strong>明るさステップ上昇</strong>を使用します。ドロップ シャドウをキャストする代わりに、サーフェスの明るさが段階的に増加します。 微妙な放射状の青い輝きと組み合わせることで、集中したダークモードの雰囲気が作成されます。</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット（キャンバス）</td><td><code>{colors.canvas}</code> (#0f0f0f)</td><td>ボディバンド、フッター</td></tr><tr><td>凹型</td><td><code>{colors.canvas-deep}</code> (#000000)</td><td>ターミナル モックアップ グリッド背景、コード ブロック</td></tr><tr><td>カード</td><td><code>{colors.surface-card}</code> (#181818)</td><td>デフォルトのコンテンツ カード</td></tr><tr><td>カードの昇格</td><td><code>{colors.surface-card-elevated}</code> (#222222)</td><td>ターミナル ペイン、二次ボタン</td></tr><tr><td>大気の輝き</td><td><code>{colors.primary-glow}</code> を使用した放射状グラデーション</td><td>ヒーローのスポットライトの背景</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
-<li>**スポットライト グロー背景** — ヒーロー コンテンツの背後を中心とした放射状の青のグラデーション。</li>
-<li>**ターミナル ペインの明るさラダー** — 2×2 モックアップは、キャンバスの深さの外側 + 表面カードの高さのペインを使用します。</li>
+<li><strong>スポットライト グロー背景</strong> — ヒーロー コンテンツの背後を中心とした放射状の青のグラデーション。</li>
+<li><strong>ターミナル ペインの明るさラダー</strong> — 2×2 モックアップは、キャンバスの深さの外側 + 表面カードの高さのペインを使用します。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 0ピクセル |予約済み |</p>
-<p>| `` | 4ピクセル |インライン タグ |</p>
-<p>| `` | 6ピクセル |コンパクトな行 |</p>
-<p>| `` | 8ピクセル | CTA ボタン、フォーム入力 |</p>
-<p>| `` | 12ピクセル |ツールキット カード、コード ブロック、ターミナル ペイン |</p>
-<p>| `` | 16ピクセル |フィーチャー カード、端子モックアップ グリッド |</p>
-<p>| `` | 9999ピクセル |セクション ラベル バッジ |</p>
-<p>| `` | 9999ピクセル |アバター プレート (レア) |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>予約済み</td></tr><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>インライン タグ</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>コンパクトな行</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>CTA ボタン、フォーム入力</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>ツールキット カード、コード ブロック、ターミナル ペイン</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>フィーチャー カード、端子モックアップ グリッド</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>セクション ラベル バッジ</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>アバター プレート (レア)</td></tr></tbody></table>
 <p>_開発者にとって人間工学に基づいたコンパクトな半径 - 8 ピクセルの CTA、12 ～ 16 ピクセルのカード。 「消費者ブランド」ではなく「開発者ツール」であることを示します。</p>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">トップナビゲーション_</h4>
-<p>_**`top-nav-dark`** — デフォルトのトップ ナビゲーション。背景__CODEBCK_604___、テキスト__CODEBCK_605___、高さ64ピクセル。レイアウト: コンポジット ワードマーク 左、プライマリ水平メニュー (製品 / ツールキット / ドキュメント / 価格設定 / 顧客 / ブログ)、GitHub スター + サインイン + 「始める」右。</p>
+<p><strong><code>top-nav-dark</code></strong> — デフォルトのトップ ナビゲーション。背景<code>{colors.canvas}</code>、テキスト<code>{colors.body-strong}</code>、高さ64ピクセル。レイアウト: コンポジット ワードマーク 左、プライマリ水平メニュー (製品 / ツールキット / ドキュメント / 価格設定 / 顧客 / ブログ)、GitHub スター + サインイン + 「始める」右。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 特徴的な Composio Blue CTA。背景 ``、テキスト ``、タイプ `` (14px / 500)、パディング 10px × 18px、高さ 40px、丸め `` (8px).</p>
-<p>**`button-primary-active`** — プレス状態。背景 ``.</p>
-<p>_**`button-secondary-dark`** — 表面上昇二次。背景__CODEBCK_614___、テキスト__CODEBCK_615___.</p>
-<p>**`button-outline`** — 1 ピクセルのヘアラインの強い境界線を持つ透明。</p>
-<p>**`button-tertiary-text`** — インライン テキスト リンク。</p>
+<p><strong><code>button-primary</code></strong> — 特徴的な Composio Blue CTA。背景 <code>{colors.primary}</code>、テキスト <code>{colors.on-primary}</code>、タイプ <code>{typography.button}</code> (14px / 500)、パディング 10px × 18px、高さ 40px、丸め <code>{rounded.md}</code> (8px).</p>
+<p><strong><code>button-primary-active</code></strong> — プレス状態。背景 <code>{colors.primary-active}</code>.</p>
+<p><strong><code>button-secondary-dark</code></strong> — 表面上昇二次。背景<code>{colors.surface-card-elevated}</code>、テキスト<code>{colors.body-strong}</code>.</p>
+<p><strong><code>button-outline</code></strong> — 1 ピクセルのヘアラインの強い境界線を持つ透明。</p>
+<p><strong><code>button-tertiary-text</code></strong> — インライン テキスト リンク。</p>
 <h4 class="md-h4">ヒーローと雰囲気</h4>
-<p>_**`hero-band`** — ホームページのヒーロー。背景 ``、__CODEBCK_620___ (72px / 500) の全幅表示見出し、小見出し、2 つの CTA、および中央の端末モックアップ グリッドの背後から放射されるスポットライトの背景。</p>
-<p>**`terminal-mockup-grid`** — ブランドの最も強力な視覚的特徴。 `` (16px) コンテナ内のダーク コード/出力パネルの 2×2 グリッド。背景 ``、パディング 32 ピクセル、ギャップ 16 ピクセル。</p>
-<p>_**`terminal-pane`** — モックアップ グリッド内の個別のコード/出力パネル。 背景__CODEBCK_625___、テキスト__CODEBCK_626___、__CODEBCK_627___、丸め__CODEBCK_628___ (12ピクセル)、パディング20ピクセル。</p>
-<p>**`spotlight-glow-card`** — 中央に表示される見出しとその背後にある放射状の青い輝きを持つ大きなフィーチャー カード。背景__CODEBCK_630___、テキスト__CODEBCK_631___、__CODEBCK_632___、丸め__CODEBCK_633___、パディング48px.</p>
+<p><strong><code>hero-band</code></strong> — ホームページのヒーロー。背景 <code>{colors.canvas}</code>、<code>{typography.display-mega}</code> (72px / 500) の全幅表示見出し、小見出し、2 つの CTA、および中央の端末モックアップ グリッドの背後から放射されるスポットライトの背景。</p>
+<p><strong><code>terminal-mockup-grid</code></strong> — ブランドの最も強力な視覚的特徴。 <code>{rounded.xl}</code> (16px) コンテナ内のダーク コード/出力パネルの 2×2 グリッド。背景 <code>{colors.canvas-deep}</code>、パディング 32 ピクセル、ギャップ 16 ピクセル。</p>
+<p><strong><code>terminal-pane</code></strong> — モックアップ グリッド内の個別のコード/出力パネル。 背景<code>{colors.surface-card}</code>、テキスト<code>{colors.body}</code>、<code>{typography.code}</code>、丸め<code>{rounded.lg}</code> (12ピクセル)、パディング20ピクセル。</p>
+<p><strong><code>spotlight-glow-card</code></strong> — 中央に表示される見出しとその背後にある放射状の青い輝きを持つ大きなフィーチャー カード。背景<code>{colors.surface-card}</code>、テキスト<code>{colors.body-strong}</code>、<code>{typography.display-md}</code>、丸め<code>{rounded.xl}</code>、パディング48px.</p>
 <h4 class="md-h4">カード</h4>
-<p>**`feature-card`** — 3 アップ特典グリッド。背景__CODEBCK_635___、テキスト__CODEBCK_636___、タイプ__CODEBCK_637___、丸め__CODEBCK_638___、パディング28px.</p>
-<p>_**`toolkit-card`** — 4 つのツールキット グリッド (Slack、GitHub、Stripe、Notion、Linear など)。背景__CODEBCK_640___、テキスト__CODEBCK_641___、タイプ__CODEBCK_642___、丸め__CODEBCK_643___、パディング20ピクセル。 40 ピクセルの正方形 `` 上部、ツールキット名、1 行の説明。</p>
-<p>**`toolkit-icon`** — 正方形のアイコン プレート。背景__CODEBCK_646___、角丸__CODEBCK_647___、40ピクセルサイズ。</p>
-<p>**`testimonial-card`** — 引用カード。背景__CODEBCK_649___、テキスト__CODEBCK_650___、角丸__CODEBCK_651___、パディング24ピクセル。</p>
+<p><strong><code>feature-card</code></strong> — 3 アップ特典グリッド。背景<code>{colors.surface-card}</code>、テキスト<code>{colors.body}</code>、タイプ<code>{typography.title-md}</code>、丸め<code>{rounded.xl}</code>、パディング28px.</p>
+<p><strong><code>toolkit-card</code></strong> — 4 つのツールキット グリッド (Slack、GitHub、Stripe、Notion、Linear など)。背景<code>{colors.surface-card}</code>、テキスト<code>{colors.body-strong}</code>、タイプ<code>{typography.title-sm}</code>、丸め<code>{rounded.lg}</code>、パディング20ピクセル。 40 ピクセルの正方形 <code>{component.toolkit-icon}</code> 上部、ツールキット名、1 行の説明。</p>
+<p><strong><code>toolkit-icon</code></strong> — 正方形のアイコン プレート。背景<code>{colors.surface-card-elevated}</code>、角丸<code>{rounded.md}</code>、40ピクセルサイズ。</p>
+<p><strong><code>testimonial-card</code></strong> — 引用カード。背景<code>{colors.surface-card}</code>、テキスト<code>{colors.body}</code>、角丸<code>{rounded.lg}</code>、パディング24ピクセル。</p>
 <h4 class="md-h4">コード</h4>
-<p>_**`code-block`** — インライン コード/端子ブロック。背景__CODEBCK_653___、__CODEBCK_655___内のテキスト__CODEBCK_654___、丸め__CODEBCK_656___、パディング20px.</p>
+<p><strong><code>code-block</code></strong> — インライン コード/端子ブロック。背景<code>{colors.canvas-deep}</code>、<code>{colors.body}</code>内のテキスト<code>{typography.code}</code>、丸め<code>{rounded.lg}</code>、パディング20px.</p>
 <h4 class="md-h4">フォーム</h4>
-<p>_**`text-input`** — 背景__CODEBCK_658___、テキスト__CODEBCK_659___、角丸__CODEBCK_660___ (8px)、パディング12px × 16px、高さ44px。</p>
-<p>**`search-input`** — コンパクトな検索フィールド。同じサーフェスと半径、より小さいパディング、40 ピクセルの高さ。</p>
+<p><strong><code>text-input</code></strong> — 背景<code>{colors.surface-card}</code>、テキスト<code>{colors.body-strong}</code>、角丸<code>{rounded.md}</code> (8px)、パディング12px × 16px、高さ44px。</p>
+<p><strong><code>search-input</code></strong> — コンパクトな検索フィールド。同じサーフェスと半径、より小さいパディング、40 ピクセルの高さ。</p>
 <h4 class="md-h4">タグとバッジ</h4>
-<p>**`badge-pill`** — 小さな大文字の錠剤。背景__CODEBCK_663___、テキスト__CODEBCK_664___、タイプ__CODEBCK_665___、丸め__CODEBCK_666___、パディング4px × 10px.</p>
+<p><strong><code>badge-pill</code></strong> — 小さな大文字の錠剤。背景<code>{colors.surface-card-elevated}</code>、テキスト<code>{colors.body-strong}</code>、タイプ<code>{typography.caption-uppercase}</code>、丸め<code>{rounded.pill}</code>、パディング4px × 10px.</p>
 <h4 class="md-h4">CTA / フッター</h4>
-<p>_**`cta-band-spotlight`** — プレフッター バンド。中心に放射状のスポットライトが輝く背景__CODEBCK_668___。見出し + 単一の主要な CTA ピルを表示します。 96 ピクセルのパディング。</p>
-<p>**`footer-dark`** — フッターを閉じます。背景__CODEBCK_670___、テキスト__CODEBCK_671___。 5列のリンクリスト。 64×48 ピクセルのパディング。</p>
-<p>**`footer-link`** - 背景透明、テキスト__CODEBCK_673___、タイプ__CODEBCK_674___.</p>
+<p><strong><code>cta-band-spotlight</code></strong> — プレフッター バンド。中心に放射状のスポットライトが輝く背景<code>{colors.canvas}</code>。見出し + 単一の主要な CTA ピルを表示します。 96 ピクセルのパディング。</p>
+<p><strong><code>footer-dark</code></strong> — フッターを閉じます。背景<code>{colors.canvas}</code>、テキスト<code>{colors.body}</code>。 5列のリンクリスト。 64×48 ピクセルのパディング。</p>
+<p><strong><code>footer-link</code></strong> - 背景透明、テキスト<code>{colors.body}</code>、タイプ<code>{typography.body-sm}</code>.</p>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_675___ はプライマリ CTA、ワードマーク、スポットライト グロー用に予約してください。</li>
-<li>すべての CTA に `` (8 ピクセル) を使用します。丸薬全体ではありません。</li>
+<li><code>{colors.primary}</code> はプライマリ CTA、ワードマーク、スポットライト グロー用に予約してください。</li>
+<li>すべての CTA に <code>{rounded.md}</code> (8 ピクセル) を使用します。丸薬全体ではありません。</li>
 <li>_標高には明るさの階段梯子を使用します。ドロップ シャドウを避けてください。</li>
 <li>すべてのヒーローを中心にある放射状の青いスポットライトの輝きと組み合わせます。</li>
-<li>__CODEBCK_677___ 経由で JetBrains Mono でコード、CLI コマンドをレンダリングします。</li>
+<li><code>{typography.code}</code> 経由で JetBrains Mono でコード、CLI コマンドをレンダリングします。</li>
 <li>2×2 端子モックアップ グリッドをホームページのヒーロー アンカーとして使用します。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
@@ -865,12 +770,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 640px | Hero h1 72→36px; terminal mockup grid collapses to single pane; toolkit grid 1-up; nav hamburger. |</p>
-<p>|タブレット | 640–1024ピクセル |ヒーロー h1 56px;端末モックアップのグリッドは 2×2 のままです。ツールキットグリッド 2 アップ。 |</p>
-<p>|デスクトップ | 1024–1280ピクセル |フルヒーロー h1 72px;完全な 2×2 端子モックアップ。ツールキットグリッド 4 アップ。 |</p>
-<p>|ワイド | > 1280ピクセル |コンテンツの上限は 1200 ピクセルです。 |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 640px</td><td>Hero h1 72→36px; terminal mockup grid collapses to single pane; toolkit grid 1-up; nav hamburger.</td></tr><tr><td>タブレット</td><td>640–1024ピクセル</td><td>ヒーロー h1 56px;端末モックアップのグリッドは 2×2 のままです。ツールキットグリッド 2 アップ。</td></tr><tr><td>デスクトップ</td><td>1024–1280ピクセル</td><td>フルヒーロー h1 72px;完全な 2×2 端子モックアップ。ツールキットグリッド 4 アップ。</td></tr><tr><td>ワイド</td><td>> 1280ピクセル</td><td>コンテンツの上限は 1200 ピクセルです。</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット_</h4>
 <ul>
 <li>高さ 40 ピクセルのプライマリ CTA — WCAG AA で、AAA 用にパディングされます。</li>
@@ -885,9 +785,9 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに注目してください。</p>
-<p>2. CTA のデフォルトは `` (8px) です。カードは `` または `` を使用します。</p>
-<p>3.バリアントは、__CODEBCK_681___.</p> 内の個別のエントリとして存在します。
-<p>4.どこでも `` を使用します。16 進数をインライン化しないでください。</p>
+<p>2. CTA のデフォルトは <code>{rounded.md}</code> (8px) です。カードは <code>{rounded.lg}</code> または <code>{rounded.xl}</code> を使用します。</p>
+<p>3.バリアントは、<code>components:</code>.</p> 内の個別のエントリとして存在します。
+<p>4.どこでも <code>{token.refs}</code> を使用します。16 進数をインライン化しないでください。</p>
 <p>5.ホバー状態は文書化されていません。</p>
 <p>6. abcDiatype ディスプレイ用 500、本体用 400/600。 JetBrains Mono はすべてのコード サーフェスにあります。</p>
 <p>7.コンポジオ ブルーは引き続き希少です。</p>
@@ -906,10 +806,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Composio's color system, anchored by #0007cd, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Composio's color system, anchored by #0007cd, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Composio's color system, anchored by #0007cd, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="posthog">Posthog Design System</a></li>
@@ -917,7 +815,7 @@ footer a:hover{color:var(--text)}
     <li><a href="sanity">Sanity Design System</a></li>
     <li><a href="raycast">Raycast Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -940,8 +838,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Composio", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Composio에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Composioへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -970,8 +868,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

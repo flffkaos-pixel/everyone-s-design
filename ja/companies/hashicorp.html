@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/hashicorp" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/hashicorp" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/hashicorp" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/hashicorp" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/hashicorp" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>HashiCorp デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An enterprise-infrastructure marketing canvas built around a near-black ground (#000000) and a system of per-product accent colors — Terraform purple, Vault yellow, Consul pink, Waypoint cyan, Vagrant blue — that act as identity tokens rather than decorative palette. Display type is hashicorpSans set in 600/700 with tight 1.17–1.21 line-heights; body type runs the same family at 500 weight with re" data-ko="거의 검은 바탕(#000000)과 제품별 강조 색상 시스템(Terraform 보라색, Vault 노란색, Consul 핑크, Waypoint 청록색, Vagrant 파란색)을 중심으로 구축된 엔터프라이즈 인프라 마케팅 캔버스는 장식용 팔레트가 아닌 ID 토큰 역할을 합니다. 디스플레이 유형은 600/700으로 설정된 hashicorpSans이며 라인 높이가 1.17~1.21로 빡빡합니다. 체형은 편안한 1.50–1.71 라인 높이로 500 체중으로 동일한 제품군을 운영합니다. 카드는 1px 반투명 회색 테두리가 있는 목탄 표면으로 표시됩니다. 제품 쇼케이스 카드는 제품별 색채 그라데이션으로 들어갑니다. 시스템은 자신감 있고 기술적이며 의도적으로 다중 제품으로 읽혀집니다. 모든 섹션은 그것이 나타내는 Hash" data-ja="黒に近い地面 (#000000) と製品ごとのアクセント カラーのシステム (Terraform パープル、Vault イエロー、Consul ピンク、Waypoint シアン、Vagrant ブルー) を中心に構築されたエンタープライズ インフラストラクチャ マーケティング キャンバス。これらは装飾パレットではなくアイデンティティ トークンとして機能します。表示タイプは 600/700 に設定された hach​​icorpSans で、行の高さは 1.17 ～ 1.21 です。ボディタイプは、体重 500、ラインの高さ 1.50 ～ 1.71 で同じファミリーを実行します。カードは、1 ピクセルの半透明の灰色の境界線を持つ木炭の表面として表示されます。製品ショーケース カードは、製品ごとに色彩のグラデーションに変化します。このシステムは、自信があり、技術的で、意図的に複数の製品を使用して">黒に近い地面 (#000000) と製品ごとのアクセント カラーのシステム (Terraform パープル、Vault イエロー、Consul ピンク、Waypoint シアン、Vagrant ブルー) を中心に構築されたエンタープライズ インフラストラクチャ マーケティング キャンバス。これらは装飾パレットではなくアイデンティティ トークンとして機能します。表示タイプは 600/700 に設定された hach​​icorpSans で、行の高さは 1.17 ～ 1.21 です。ボディタイプは、体重 500、ラインの高さ 1.50 ～ 1.71 で同じファミリーを実行します。カードは、1 ピクセルの半透明の灰色の境界線を持つ木炭の表面として表示されます。製品ショーケース カードは、製品ごとに色彩のグラデーションに変化します。このシステムは、自信があり、技術的で、意図的に複数の製品を使用して</p>
+    <p class="desc-text" data-lang-content data-en="An enterprise-infrastructure marketing canvas built around a near-black ground (#000000) and a system of per-product accent colors — Terraform purple, Vault yellow, Consul pink, Waypoint cyan, Vagrant blue — that act as identity tokens rather than decorative palette." data-ko="거의 검은 바탕(#000000)과 제품별 강조 색상 시스템(Terraform 보라색, Vault 노란색, Consul 핑크, Waypoint 청록색, Vagrant 파란색)을 중심으로 구축된 엔터프라이즈 인프라 마케팅 캔버스는 장식용 팔레트가 아닌 ID 토큰 역할을 합니다. 디스플레이 유형은 600/700으로 설정된 hashicorpSans이며 라인 높이가 1.17~1.21로 빡빡합니다. 체형은 편안한 1.50–1.71 라인 높이로 500 체중으로 동일한 제품군을 운영합니다. 카드는 1px 반투명 회색 테두리가 있는 목탄 표면으로 표시됩니다. 제품 쇼케이스 카드는 제품별 색채 그라데이션으로 들어갑니다. 시스템은 자신감 있고 기술적이며 의도적으로 다중 제품으로 읽혀집니다." data-ja="黒に近い地面 (#000000) と製品ごとのアクセント カラーのシステム (Terraform パープル、Vault イエロー、Consul ピンク、Waypoint シアン、Vagrant ブルー) を中心に構築されたエンタープライズ インフラストラクチャ マーケティング キャンバス。これらは装飾パレットではなくアイデンティティ トークンとして機能します。表示タイプは 600/700 に設定された hach​​icorpSans で、行の高さは 1.17 ～ 1.21 です。ボディタイプは、体重 500、ラインの高さ 1.50 ～ 1.71 で同じファミリーを実行します。カードは、1 ピクセルの半透明の灰色の境界線を持つ木炭の表面として表示されます。製品ショーケース カードは、製品ごとに色彩のグラデーションに変化します。">黒に近い地面 (#000000) と製品ごとのアクセント カラーのシステム (Terraform パープル、Vault イエロー、Consul ピンク、Waypoint シアン、Vagrant ブルー) を中心に構築されたエンタープライズ インフラストラクチャ マーケティング キャンバス。これらは装飾パレットではなくアイデンティティ トークンとして機能します。表示タイプは 600/700 に設定された hach​​icorpSans で、行の高さは 1.17 ～ 1.21 です。ボディタイプは、体重 500、ラインの高さ 1.50 ～ 1.71 で同じファミリーを実行します。カードは、1 ピクセルの半透明の灰色の境界線を持つ木炭の表面として表示されます。製品ショーケース カードは、製品ごとに色彩のグラデーションに変化します。</p>
   </div>
 </header>
 
@@ -280,281 +285,248 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>HashiCorp のマーケティング キャンバスは、汎用性を感じさせずに複数の製品ポートフォリオを提供するほぼ黒地です。主な表面は、__CODEBCK_693___ (ピュア ブラック) で、__CODEBCK_694___ のチャコール カードと 1 ピクセルの半透明のグレーのヘアラインが重ねられています。クロムはモノクロです — 白い丸薬ボタン (``)、白色タイプ、灰色のセカンダリ タイプ — しかし、システムは、特定のセクションがどの HashiCorp ツールに属しているかを示す **製品ごとのアクセント カラーのパレット** によってまとめられています: Terraform パープル、Vault イエロー、Consul レッド、ウェイポイント シアン、Vagrant ブルー、Nomad グリーン、境界コーラル。</p>
-<p>表示タイプは **bashicorpSans** で、重みは 600/700、行の高さはタイト (1.17 ～ 1.21) です。ボディタイプはウェイト 500 の同じファミリーで、ラインの高さは意図的に緩和されています (1.50 ～ 1.71)。このコントラストは企業向けのテンプレートではなく、編集的なもののように感じられます。 CTA は錠剤ではなく小さな `` 8 ピクセルのコーナーを使用し、システムの読み取りを消費者向けではなく開発者向けに保ちます。</p>
-<p>署名デバイスは **product-card** ファミリです。各 HashiCorp 製品には、ホーム ページとインフラストラクチャ ページに独自の色のカード バリアントがあり、Terraform を紫色の地面に、Vault を黄色に、Waypoint をシアン色に持ち上げます。これらは装飾的なグラデーションではなく、アイデンティティ サーフェスです。ページをスクロールしている読者は、そのセクションがどの製品に関するものであるかを目の端で判断できます。</p>
-<p>_**主な特徴:**</p>
+<p>HashiCorp のマーケティング キャンバスは、汎用性を感じさせずに複数の製品ポートフォリオを提供するほぼ黒地です。主な表面は、<code>{colors.canvas}</code> (ピュア ブラック) で、<code>{colors.surface-1}</code> のチャコール カードと 1 ピクセルの半透明のグレーのヘアラインが重ねられています。クロムはモノクロです — 白い丸薬ボタン (<code>{components.button-primary}</code>)、白色タイプ、灰色のセカンダリ タイプ — しかし、システムは、特定のセクションがどの HashiCorp ツールに属しているかを示す <strong>製品ごとのアクセント カラーのパレット</strong> によってまとめられています: Terraform パープル、Vault イエロー、Consul レッド、ウェイポイント シアン、Vagrant ブルー、Nomad グリーン、境界コーラル。</p>
+<p>表示タイプは <strong>bashicorpSans</strong> で、重みは 600/700、行の高さはタイト (1.17 ～ 1.21) です。ボディタイプはウェイト 500 の同じファミリーで、ラインの高さは意図的に緩和されています (1.50 ～ 1.71)。このコントラストは企業向けのテンプレートではなく、編集的なもののように感じられます。 CTA は錠剤ではなく小さな <code>{rounded.md}</code> 8 ピクセルのコーナーを使用し、システムの読み取りを消費者向けではなく開発者向けに保ちます。</p>
+<p>署名デバイスは <strong>product-card</strong> ファミリです。各 HashiCorp 製品には、ホーム ページとインフラストラクチャ ページに独自の色のカード バリアントがあり、Terraform を紫色の地面に、Vault を黄色に、Waypoint をシアン色に持ち上げます。これらは装飾的なグラデーションではなく、アイデンティティ サーフェスです。ページをスクロールしている読者は、そのセクションがどの製品に関するものであるかを目の端で判断できます。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>ブラック キャンバスのマーケティング システム: `` は、ヒーロー、本文、価格設定、比較表、フッターなどの表面です。</li>
-<li>_**製品ごとの色の識別**: Terraform ``、Vault ``、ウェイポイント ``、Vagrant ``、Consul ``、Nomad ``、境界`` — それぞれに独自のボタンとカードのバリエーションがあります。</li>
+<li>ブラック キャンバスのマーケティング システム: <code>{colors.canvas}</code> は、ヒーロー、本文、価格設定、比較表、フッターなどの表面です。</li>
+<li><strong>製品ごとの色の識別</strong>: Terraform <code>{colors.product-terraform}</code>、Vault <code>{colors.product-vault}</code>、ウェイポイント <code>{colors.product-waypoint}</code>、Vagrant <code>{colors.product-vagrant}</code>、Consul <code>{colors.product-consul}</code>、Nomad <code>{colors.product-nomad}</code>、境界<code>{colors.product-boundary}</code> — それぞれに独自のボタンとカードのバリエーションがあります。</li>
 <li>表示見出しは、行の高さ 1.17 ～ 1.21 (タイト) の hachicorpSans 600/700 を実行します。ボディは 500 と 1.50 ～ 1.71 (リラックス) で同じファミリーを実行します。比例的なギャップがブランドの声です。</li>
-<li>CTA の形状は `` 8 ピクセルです。錠剤ではありません。システムはコンシューマー アプリではなく開発者ツールとして認識されます。</li>
+<li>CTA の形状は <code>{rounded.md}</code> 8 ピクセルです。錠剤ではありません。システムはコンシューマー アプリではなく開発者ツールとして認識されます。</li>
 <li>シャドウ駆動の標高ではなく、木炭のサーフェス リフト (キャンバス → サーフェス 1 → サーフェス 2)。</li>
-<li>1px の半透明のグレーのヘアライン (`rgba(178,182,189,0.1)`) がカードと仕切りを定義します。境界線は目に見えるというよりも感じられます。</li>
+<li>1px の半透明のグレーのヘアライン (<code>rgba(178,182,189,0.1)</code>) がカードと仕切りを定義します。境界線は目に見えるというよりも感じられます。</li>
 <li>眉毛のタイポグラフィー (12 ～ 13 ピクセル、600 ウェイト、0.6 ピクセルのポジティブ トラッキング、大文字) は、すべてのセクションをカテゴリ ラベルとしてマークします。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <p>> ソース ページ: bashicorp.com/en (ホーム)、/en/infrastructure-cloud、/en/products/terraform、/en/pricing、/en/resources?contentType=PDF.</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**黒** ({colors.primary}): システムのプライマリ サーフェス。 キャンバス、フッター、比較テーブル、ヒーロー - すべて黒。</li>
-<li>**白** ({colors.on-primary}): 黒地にテキストを反転。 `button-primary`.</li> のキャンバス
-<li>**アクセント ブルー** ({colors.accent-blue}): マーケティング画面全体のハイパーリンク。</li>
-<li>**訪問済み紫** ({colors.semantic-visited}): 訪問済みリンクの状態。</li>
+<li><strong>黒</strong> ({colors.primary}): システムのプライマリ サーフェス。 キャンバス、フッター、比較テーブル、ヒーロー - すべて黒。</li>
+<li><strong>白</strong> ({colors.on-primary}): 黒地にテキストを反転。 <code>button-primary</code>. のキャンバス
+</li><li><strong>アクセント ブルー</strong> ({colors.accent-blue}): マーケティング画面全体のハイパーリンク。</li>
+<li><strong>訪問済み紫</strong> ({colors.semantic-visited}): 訪問済みリンクの状態。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** ({colors.canvas}): デフォルトのページの背景。</li>
-<li>**サーフェス 1** ({colors.surface-1}): キャンバスの 1 つ上の木炭 — フィーチャー カード、価格設定カード、リソース タイル。</li>
-<li>**Surface 2** ({colors.surface-2}): 上の 2 つのステップ — 注目の価格カード、セカンダリ ボタン、ホバーされた製品クロム。</li>
-<li>**Surface 3** ({colors.surface-3}): 上の 3 つのステップ — 小さなチップ、バッジ、サブナビゲーションの背景。</li>
-<li>**ヘアライン** ({colors.hairline}): カードと仕切りの 1 ピクセルの境界線。</li>
-<li>**ヘアライン ソフト** ({colors.hairline-soft}): 微妙な区切り線 — 比較表の行。</li>
-<li>**反転キャンバス** ({colors.inverse-canvas}): 純白 — `button-primary` の表面としてのみ使用されます。</li>
+<li><strong>キャンバス</strong> ({colors.canvas}): デフォルトのページの背景。</li>
+<li><strong>サーフェス 1</strong> ({colors.surface-1}): キャンバスの 1 つ上の木炭 — フィーチャー カード、価格設定カード、リソース タイル。</li>
+<li><strong>Surface 2</strong> ({colors.surface-2}): 上の 2 つのステップ — 注目の価格カード、セカンダリ ボタン、ホバーされた製品クロム。</li>
+<li><strong>Surface 3</strong> ({colors.surface-3}): 上の 3 つのステップ — 小さなチップ、バッジ、サブナビゲーションの背景。</li>
+<li><strong>ヘアライン</strong> ({colors.hairline}): カードと仕切りの 1 ピクセルの境界線。</li>
+<li><strong>ヘアライン ソフト</strong> ({colors.hairline-soft}): 微妙な区切り線 — 比較表の行。</li>
+<li><strong>反転キャンバス</strong> ({colors.inverse-canvas}): 純白 — <code>button-primary</code> の表面としてのみ使用されます。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** ({colors.ink}): すべての見出しと強調された本文タイプ - 純白。</li>
-<li>**インクミュート** ({colors.ink-muted}): #b2b6bd のセカンダリ タイプ — メタ情報、フッター列。</li>
-<li>**インク微妙** ({colors.ink-subtle}): #656a76 の第 3 タイプ — フォーム ヘルパー テキスト、タイムスタンプ、脚注。</li>
+<li><strong>インク</strong> ({colors.ink}): すべての見出しと強調された本文タイプ - 純白。</li>
+<li><strong>インクミュート</strong> ({colors.ink-muted}): #b2b6bd のセカンダリ タイプ — メタ情報、フッター列。</li>
+<li><strong>インク微妙</strong> ({colors.ink-subtle}): #656a76 の第 3 タイプ — フォーム ヘルパー テキスト、タイムスタンプ、脚注。</li>
 </ul>
 <h4 class="md-h4">製品ごとの ID (署名)</h4>
 <p>HashiCorp のマーケティングは、単一のアクセント カラーによってまとめられているのではなく、製品固有のアクセントのシステムによってまとめられており、各アクセントはセクションがどのツールを表すかを示すために使用されます。</p>
 <ul>
-<li>**Terraform パープル** ({colors.product-terraform}): Terraform セクション、Terraform CTA、ホーム ヒーロー上の紫色の 3D キューブ。</li>
-<li>**Terraform Bright** ({colors.product-terraform-bright}): 飽和ハイライト — Terraform ページのリンク強調。</li>
-<li>**Vault Yellow** ({colors.product-vault}): Vault セクションと CTA。</li>
-<li>**レッド領事** ({colors.product-consul}): 領事セクション。</li>
-<li>**ウェイポイント シアン** ({colors.product-waypoint}): ウェイポイント セクション、ホバー/アクティブ用のディープ バリアント ``。</li>
-<li>**Vagrant Blue** ({colors.product-vagrant}): Vagrant セクション。</li>
-<li>**Nomad Green** ({colors.product-nomad}): Nomad セクション。</li>
-<li>**境界コーラル** ({colors.product-boundary}): 境界セクション。</li>
+<li><strong>Terraform パープル</strong> ({colors.product-terraform}): Terraform セクション、Terraform CTA、ホーム ヒーロー上の紫色の 3D キューブ。</li>
+<li><strong>Terraform Bright</strong> ({colors.product-terraform-bright}): 飽和ハイライト — Terraform ページのリンク強調。</li>
+<li><strong>Vault Yellow</strong> ({colors.product-vault}): Vault セクションと CTA。</li>
+<li><strong>レッド領事</strong> ({colors.product-consul}): 領事セクション。</li>
+<li><strong>ウェイポイント シアン</strong> ({colors.product-waypoint}): ウェイポイント セクション、ホバー/アクティブ用のディープ バリアント <code>{colors.product-waypoint-deep}</code>。</li>
+<li><strong>Vagrant Blue</strong> ({colors.product-vagrant}): Vagrant セクション。</li>
+<li><strong>Nomad Green</strong> ({colors.product-nomad}): Nomad セクション。</li>
+<li><strong>境界コーラル</strong> ({colors.product-boundary}): 境界セクション。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**成功** ({colors.semantic-success}): ポジティブな状態 (ノマド グリーンとしても再利用)。</li>
-<li>**警告** ({colors.semantic-warning}): 警告状態 (Vault も黄色)。</li>
-<li>**エラー** ({colors.semantic-error}): エラー状態 (領事館も赤色)。</li>
-<li>**アンバー 100** ({colors.amber-100}): ソフトで温かみのあるハイライト — 抽出されていますが、控えめに使用されています。</li>
-<li>**アンバー 200** ({colors.amber-200}): 注意バッジ用の飽和したアンバー。</li>
-<li>**ブルー 7** ({colors.blue-7}): 統合コア グラデーションで使用される深いネイビー。</li>
+<li><strong>成功</strong> ({colors.semantic-success}): ポジティブな状態 (ノマド グリーンとしても再利用)。</li>
+<li><strong>警告</strong> ({colors.semantic-warning}): 警告状態 (Vault も黄色)。</li>
+<li><strong>エラー</strong> ({colors.semantic-error}): エラー状態 (領事館も赤色)。</li>
+<li><strong>アンバー 100</strong> ({colors.amber-100}): ソフトで温かみのあるハイライト — 抽出されていますが、控えめに使用されています。</li>
+<li><strong>アンバー 200</strong> ({colors.amber-200}): 注意バッジ用の飽和したアンバー。</li>
+<li><strong>ブルー 7</strong> ({colors.blue-7}): 統合コア グラデーションで使用される深いネイビー。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
 <ul>
-<li>**hachicorpSans** — HashiCorp 独自のマーケティング書体。幾何学的で、クリーンで、少しヒューマニスト。フォールバック スタック `__hashicorpSans_Fallback_96f0ca` (システム フォント)、次に `-apple-system, BlinkMacSystemFont, Segoe UI, helvetica, arial`.</li>
+<li><strong>hachicorpSans</strong> — HashiCorp 独自のマーケティング書体。幾何学的で、クリーンで、少しヒューマニスト。フォールバック スタック <code>__hashicorpSans_Fallback_96f0ca</code> (システム フォント)、次に <code>-apple-system, BlinkMacSystemFont, Segoe UI, helvetica, arial</code>.</li>
 </ul>
 <p>_同じファミリーにはディスプレイ、本文、ボタン、キャプションが含まれます。個別のディスプレイと本文の組み合わせはありません。 階層は、重み (本文 500 / 強調 600 / 表示 700) と、意図的な行の高さのコントラスト (表示ではタイト、本文ではリラックス) によって決まります。</p>
 <h4 class="md-h4">階層_</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 80ピクセル | 700 | 1.17 | -2.5ピクセル |最大のヒーローの見出し |</p>
-<p>| `` | 56ピクセル | 700 | 1.18 | -1.6ピクセル |セクション冒頭の見出し |</p>
-<p>| `` | 40ピクセル | 600 | 1.19 | -1.0ピクセル |サブセクションの見出し |</p>
-<p>| `` | 28ピクセル | 600 | 1.21 | -0.6ピクセル |価格帯のタイトル、CTA バナーの見出し |</p>
-<p>| `` | 22ピクセル | 600 | 1.18 | -0.4ピクセル |フィーチャー カードのタイトル |</p>
-<p>| `` | 20ピクセル | 600 | 1.35 | -0.2ピクセル |長い形式の導入段落 |</p>
-<p>| `` | 18ピクセル | 500 | 1.69 | 0 |ヒーローの小見出し、本文 |</p>
-<p>| `` | 16ピクセル | 500 | 1.50 | 0 |デフォルトの本文 |</p>
-<p>| `` | 14ピクセル | 500 | 1.71 | 0 |カード本文、フッター列 |</p>
-<p>| `` | 13ピクセル | 500 | 1.38 | 0.2ピクセル |メタ、比較セル ラベル |</p>
-<p>| `` | 14ピクセル | 600 | 1.29 | 0 |ピル/四角形の CTA ボタン |</p>
-<p>| `` | 12ピクセル | 600 | 1.23 | 0.6ピクセル |大文字セクションの眉毛 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>80ピクセル</td><td>700</td><td>1.17</td><td>-2.5ピクセル</td><td>最大のヒーローの見出し</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>700</td><td>1.18</td><td>-1.6ピクセル</td><td>セクション冒頭の見出し</td></tr><tr><td><code>{typography.display-md}</code></td><td>40ピクセル</td><td>600</td><td>1.19</td><td>-1.0ピクセル</td><td>サブセクションの見出し</td></tr><tr><td><code>{typography.headline}</code></td><td>28ピクセル</td><td>600</td><td>1.21</td><td>-0.6ピクセル</td><td>価格帯のタイトル、CTA バナーの見出し</td></tr><tr><td><code>{typography.card-title}</code></td><td>22ピクセル</td><td>600</td><td>1.18</td><td>-0.4ピクセル</td><td>フィーチャー カードのタイトル</td></tr><tr><td><code>{typography.subhead}</code></td><td>20ピクセル</td><td>600</td><td>1.35</td><td>-0.2ピクセル</td><td>長い形式の導入段落</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>500</td><td>1.69</td><td>0</td><td>ヒーローの小見出し、本文</td></tr><tr><td><code>{typography.body}</code></td><td>16ピクセル</td><td>500</td><td>1.50</td><td>0</td><td>デフォルトの本文</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>500</td><td>1.71</td><td>0</td><td>カード本文、フッター列</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>500</td><td>1.38</td><td>0.2ピクセル</td><td>メタ、比較セル ラベル</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>600</td><td>1.29</td><td>0</td><td>ピル/四角形の CTA ボタン</td></tr><tr><td><code>{typography.eyebrow}</code></td><td>12ピクセル</td><td>600</td><td>1.23</td><td>0.6ピクセル</td><td>大文字セクションの眉毛</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>**ディスプレイではタイト、ボディではリラックス。** ディスプレイの行高さは 1.17 ～ 1.21 です。ボディリフトは 1.50 ～ 1.71 です。サイズと行の高さのコントラストによって階層が決まります。</li>
-<li>**重み階層は小さいです。** 本文 500 / 強調 600 / 表示 700。極端な光/黒はありません - ブランドは設計どおりに読み取れます。</li>
-<li>**アイブロウ ポジティブ トラッキングされた大文字の 12 ピクセルがセクション ヘッダーです。** 意味のあるセクションにはすべて、見出しの上に 1 つあります。</li>
-<li>**モノラルは使用しません。** 開発者ツールのブランドであるにもかかわらず、マーケティング サーフェイスには等幅のフェイスは使用されていません。コード ボイスは製品内のサーフェイス用に予約されています。</li>
+<li><strong>ディスプレイではタイト、ボディではリラックス。</strong> ディスプレイの行高さは 1.17 ～ 1.21 です。ボディリフトは 1.50 ～ 1.71 です。サイズと行の高さのコントラストによって階層が決まります。</li>
+<li><strong>重み階層は小さいです。</strong> 本文 500 / 強調 600 / 表示 700。極端な光/黒はありません - ブランドは設計どおりに読み取れます。</li>
+<li><strong>アイブロウ ポジティブ トラッキングされた大文字の 12 ピクセルがセクション ヘッダーです。</strong> 意味のあるセクションにはすべて、見出しの上に 1 つあります。</li>
+<li><strong>モノラルは使用しません。</strong> 開発者ツールのブランドであるにもかかわらず、マーケティング サーフェイスには等幅のフェイスは使用されていません。コード ボイスは製品内のサーフェイス用に予約されています。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>hachicorpSans を使用せずに実装する場合、適切なオープンソースの代替には **Inter** (最も近い幾何学的文字セット)、**Geist Sans**、または **IBM Plex Sans** が含まれます。ウェイト 500 / 600 / 700 の Inter は、hachicorpSans のプロポーションに非常に近似しています。行の高さを手動で ~0.02 下げて調整する必要があります。</p>
+<p>hachicorpSans を使用せずに実装する場合、適切なオープンソースの代替には <strong>Inter</strong> (最も近い幾何学的文字セット)、<strong>Geist Sans</strong>、または <strong>IBM Plex Sans</strong> が含まれます。ウェイト 500 / 600 / 700 の Inter は、hachicorpSans のプロポーションに非常に近似しています。行の高さを手動で ~0.02 下げて調整する必要があります。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位**: 8px (主な増分は 4 / 8 / 12 / 16 / 24 / 32 / 48)。</li>
-<li>_**トークン (前付)**: `` 1px · `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>カード内部のパディング: `` 製品カードでは 24 ピクセル。 `` 価格カードでは 32 ピクセル。 `` CTA バナーでは 48 ピクセル。</li>
-<li>ボタンのパディング: ``.</li> で縦 10 ピクセル、横 18 ピクセル
-<li>ユニバーサル リズム定数: `` (96 ピクセル) 主要セクション間の垂直方向のギャップ。</li>
+<li><strong>基本単位</strong>: 8px (主な増分は 4 / 8 / 12 / 16 / 24 / 32 / 48)。</li>
+<li><strong>トークン (前付)</strong>: <code>{spacing.hair}</code> 1px · <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li>カード内部のパディング: <code>{spacing.lg}</code> 製品カードでは 24 ピクセル。 <code>{spacing.xl}</code> 価格カードでは 32 ピクセル。 <code>{spacing.xxl}</code> CTA バナーでは 48 ピクセル。</li>
+<li>ボタンのパディング: <code>{components.button-primary}</code>. で縦 10 ピクセル、横 18 ピクセル
+</li><li>ユニバーサル リズム定数: <code>{spacing.section}</code> (96 ピクセル) 主要セクション間の垂直方向のギャップ。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>コンテンツの最大幅は約 1280 ピクセルで、サイドガターはデスクトップの `` からモバイルの `` まで拡大します。</li>
+<li>コンテンツの最大幅は約 1280 ピクセルで、サイドガターはデスクトップの <code>{spacing.xxl}</code> からモバイルの <code>{spacing.lg}</code> まで拡大します。</li>
 <li>商品カード グリッドは、デスクトップでは 3 つ、タブレットでは 2 つ、モバイルでは 1 つです。</li>
 <li>価格階層グリッドはデスクトップ全体で 3 つずつあります。以下の比較表は固定幅の左列を使用しています。</li>
 <li>リソース ディレクトリ (PDF ライブラリ) は 4 アップの高密度サムネイル グリッドを使用します。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>_暗いキャンバスは空白です。セクションは、白のギャップではなく、サーフェス リフト (キャンバス → サーフェス 1) によって分離されます。 セクション内では、十分な `` 32 ピクセルのギャップがカードを分割します。 `` 行は 24 ピクセルで区切られます。</p>
+<p>_暗いキャンバスは空白です。セクションは、白のギャップではなく、サーフェス リフト (キャンバス → サーフェス 1) によって分離されます。 セクション内では、十分な <code>{spacing.xl}</code> 32 ピクセルのギャップがカードを分割します。 <code>{spacing.lg}</code> 行は 24 ピクセルで区切られます。</p>
 <h3 class="md-h3">標高と深度</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 (フラット) |影も境界線もありません |キャンバスにマウントされた表示タイプ、ヒーロー、フッター |</p>
-<p>| 1 (チャコールリフト) | `` 背景 + 1px `rgba(178,182,189,0.1)` 境界線 |デフォルトのカード、リソース タイル、価格設定カード |</p>
-<p>| 2 (表面 2 リフト) | `` 背景 + 1px `` 境界線 |注目の価格設定カード、ホバー カード、サブナビゲーション |</p>
-<p>| 3 (製品クロマチック) |製品ごとのアクセント カラーの背景 - Terraform パープル、Vault イエロー、ウェイポイント シアン |製品ショーケース カード |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影も境界線もありません</td><td>キャンバスにマウントされた表示タイプ、ヒーロー、フッター</td></tr><tr><td>1 (チャコールリフト)</td><td><code>{colors.surface-1}</code> 背景 + 1px <code>rgba(178,182,189,0.1)</code> 境界線</td><td>デフォルトのカード、リソース タイル、価格設定カード</td></tr><tr><td>2 (表面 2 リフト)</td><td><code>{colors.surface-2}</code> 背景 + 1px <code>{colors.hairline}</code> 境界線</td><td>注目の価格設定カード、ホバー カード、サブナビゲーション</td></tr><tr><td>3 (製品クロマチック)</td><td>製品ごとのアクセント カラーの背景 - Terraform パープル、Vault イエロー、ウェイポイント シアン</td><td>製品ショーケース カード</td></tr></tbody></table>
 <p>_商品の色彩レベルは「モーダルリフト」ではなく、アイデンティティデバイスです。 Terraform カードは、フィーチャー カードと同じ Z 平面に配置されます。違いは深さではなく意味です。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
-<li>**3D 製品ビジュアル** - 等角投影の紫色の立方体 (Terraform)、半透明の黄色の金庫 (Vault)、および同様の製品に似た色のイラストが、ヒーロー セクションの右側の列に配置されています。</li>
-<li>**1 ピクセルの半透明のグレーのヘアライン** が優勢なエッジです。境界線は競合することなく表示されます。</li>
-<li>**暗い場所ではドロップ シャドウはありません。** カードは表面の変化によって浮き上がります。影は付きません。</li>
+<li><strong>3D 製品ビジュアル</strong> - 等角投影の紫色の立方体 (Terraform)、半透明の黄色の金庫 (Vault)、および同様の製品に似た色のイラストが、ヒーロー セクションの右側の列に配置されています。</li>
+<li><strong>1 ピクセルの半透明のグレーのヘアライン</strong> が優勢なエッジです。境界線は競合することなく表示されます。</li>
+<li><strong>暗い場所ではドロップ シャドウはありません。</strong> カードは表面の変化によって浮き上がります。影は付きません。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |小さなチップ / バッジ |</p>
-<p>| `` | 6ピクセル |インライン タグ |</p>
-<p>| `` | 8ピクセル |すべての CTA ボタン、フォーム入力、リスト項目 |</p>
-<p>| `` | 12ピクセル |フィーチャー カード、製品カード、価格カード |</p>
-<p>| `` | 16ピクセル |大きなイラストタイル |</p>
-<p>| `` | 24ピクセル | CTA バナー パネル |</p>
-<p>| `` | 9999ピクセル |眉毛スタイルの製品の錠剤 (小さなチップ) |</p>
-<p>| `` | 9999ピクセル |アバター サークル (マーケティングでは珍しい) |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>小さなチップ / バッジ</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>インライン タグ</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>すべての CTA ボタン、フォーム入力、リスト項目</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>フィーチャー カード、製品カード、価格カード</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>大きなイラストタイル</td></tr><tr><td><code>{rounded.xxl}</code></td><td>24ピクセル</td><td>CTA バナー パネル</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>眉毛スタイルの製品の錠剤 (小さなチップ)</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>アバター サークル (マーケティングでは珍しい)</td></tr></tbody></table>
 <h4 class="md-h4">写真とイラストの幾何学</h4>
 <ul>
 <li>製品の 3D イラストでは、コンテナ内でフルブリードが使用されており、丸い内側マスクは使用されていません。</li>
-<li>顧客マーキーのロゴ チップは、__CODEBCK_754___ 1 ピクセルのヘアラインを持つ 6 ピクセルのタイル上に配置されます。</li>
-<li>リソースのサムネイルは__CODEBCK_755___ 12ピクセルのコーナーを使用します。</li>
+<li>顧客マーキーのロゴ チップは、<code>{rounded.sm}</code> 1 ピクセルのヘアラインを持つ 6 ピクセルのタイル上に配置されます。</li>
+<li>リソースのサムネイルは<code>{rounded.lg}</code> 12ピクセルのコーナーを使用します。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">ボタン</h4>
-<p>_**`button-primary`** — 白い角丸長方形の CTA。すべてのページでプライマリ CTA として使用されます。</p>
+<p><strong><code>button-primary</code></strong> — 白い角丸長方形の CTA。すべてのページでプライマリ CTA として使用されます。</p>
 <ul>
-<li>背景__CODEBCK_757___、テキスト__CODEBCK_758___、入力__CODEBCK_759___、パディング10ピクセル18ピクセル、丸め__CODEBCK_760___.</li>
-<li>押された状態は__CODEBCK_761___にあります。</li>
+<li>背景<code>{colors.inverse-canvas}</code>、テキスト<code>{colors.inverse-ink}</code>、入力<code>{typography.button}</code>、パディング10ピクセル18ピクセル、丸め<code>{rounded.md}</code>.</li>
+<li>押された状態は<code>button-primary-pressed</code>にあります。</li>
 </ul>
-<p>**`button-secondary`** — 木炭の角丸長方形。 セカンダリ CTA、「ドキュメントを読む」/「営業担当者に相談する」。</p>
+<p><strong><code>button-secondary</code></strong> — 木炭の角丸長方形。 セカンダリ CTA、「ドキュメントを読む」/「営業担当者に相談する」。</p>
 <ul>
-<li>背景__CODEBCK_763___、テキスト__CODEBCK_764___、入力__CODEBCK_765___、丸め__CODEBCK_766___、パディング10ピクセル18ピクセル。</li>
+<li>背景<code>{colors.surface-2}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.md}</code>、パディング10ピクセル18ピクセル。</li>
 </ul>
-<p>**`button-tertiary`** — テキストのみを扱うキャンバス上の裸のゴースト ボタン。</p>
+<p><strong><code>button-tertiary</code></strong> — テキストのみを扱うキャンバス上の裸のゴースト ボタン。</p>
 <ul>
-<li>背景__CODEBCK_768___、テキスト__CODEBCK_769___、入力__CODEBCK_770___、丸め__CODEBCK_771___、パディング10ピクセル18ピクセル。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.md}</code>、パディング10ピクセル18ピクセル。</li>
 </ul>
-<p>_**`button-product-terraform`** — Terraform ページ上の Terraform 色付きの CTA。</p>
+<p><strong><code>button-product-terraform</code></strong> — Terraform ページ上の Terraform 色付きの CTA。</p>
 <ul>
-<li>背景__CODEBCK_773___、テキスト__CODEBCK_774___、入力__CODEBCK_775___、丸め__CODEBCK_776___、パディング10ピクセル18ピクセル。</li>
+<li>背景<code>{colors.product-terraform}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.md}</code>、パディング10ピクセル18ピクセル。</li>
 </ul>
-<p>**`button-product-vault`** — Vault 黄色の CTA。</p>
+<p><strong><code>button-product-vault</code></strong> — Vault 黄色の CTA。</p>
 <ul>
-<li>背景__CODEBCK_778___、テキスト__CODEBCK_779___ (黄色には濃い色のテキストが必要)、入力__CODEBCK_780___、丸め__CODEBCK_781___、パディング10ピクセル18ピクセル。</li>
+<li>背景<code>{colors.product-vault}</code>、テキスト<code>{colors.inverse-ink}</code> (黄色には濃い色のテキストが必要)、入力<code>{typography.button}</code>、丸め<code>{rounded.md}</code>、パディング10ピクセル18ピクセル。</li>
 </ul>
-<p>**`button-product-waypoint`** — ウェイポイント-シアン CTA.</p>
+<p><strong><code>button-product-waypoint</code></strong> — ウェイポイント-シアン CTA.</p>
 <ul>
-<li>背景__CODEBCK_783___、テキスト__CODEBCK_784___、入力__CODEBCK_785___、丸め__CODEBCK_786___、パディング10ピクセル18ピクセル。</li>
+<li>背景<code>{colors.product-waypoint}</code>、テキスト<code>{colors.inverse-ink}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.md}</code>、パディング10ピクセル18ピクセル。</li>
 </ul>
-<p>(ベイグラント ブルー、ノマド グリーン、領事レッド、境界コーラルは、それぞれの__CODEBCK_787___ トークンで同じパターンに従います。)</p>
+<p>(ベイグラント ブルー、ノマド グリーン、領事レッド、境界コーラルは、それぞれの<code>{colors.product-*}</code> トークンで同じパターンに従います。)</p>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`product-card`** — デフォルトの製品ショーケース カード — 表面 1 木炭。</p>
+<p><strong><code>product-card</code></strong> — デフォルトの製品ショーケース カード — 表面 1 木炭。</p>
 <ul>
-<li>背景__CODEBCK_789___、テキスト__CODEBCK_790___、入力__CODEBCK_791___、丸め__CODEBCK_792___、パディング24ピクセル。</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.lg}</code>、パディング24ピクセル。</li>
 </ul>
-<p>**`product-card-terraform`** — Terraform 紫色の地面を持つ製品カード (モーダル標高ではなく、アイデンティティ サーフェスとして使用)。</p>
+<p><strong><code>product-card-terraform</code></strong> — Terraform 紫色の地面を持つ製品カード (モーダル標高ではなく、アイデンティティ サーフェスとして使用)。</p>
 <ul>
-<li>背景__CODEBCK_794___、テキスト__CODEBCK_795___、入力__CODEBCK_796___、丸め__CODEBCK_797___、パディング24ピクセル</li>
+<li>背景<code>{colors.product-terraform}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.lg}</code>、パディング24ピクセル</li>
 </ul>
-<p>**`product-card-vault`** — ボールトの黄色の地面。</p>
+<p><strong><code>product-card-vault</code></strong> — ボールトの黄色の地面。</p>
 <ul>
-<li>背景__CODEBCK_799___、テキスト__CODEBCK_800___、それ以外は同一の構造。</li>
+<li>背景<code>{colors.product-vault}</code>、テキスト<code>{colors.inverse-ink}</code>、それ以外は同一の構造。</li>
 </ul>
-<p>**`product-card-waypoint`** — ウェイポイント - シアンの地面。</p>
+<p><strong><code>product-card-waypoint</code></strong> — ウェイポイント - シアンの地面。</p>
 <ul>
-<li>背景__CODEBCK_802___、テキスト__CODEBCK_803___、それ以外は同一の構造。</li>
+<li>背景<code>{colors.product-waypoint}</code>、テキスト<code>{colors.inverse-ink}</code>、それ以外は同一の構造。</li>
 </ul>
 <p>(他の製品バリアントは、それぞれの製品トークンと同じ形状に従います。)</p>
-<p>**`feature-card`** — サーフェス 1 の一般的なフィーチャのハイライト。</p>
+<p><strong><code>feature-card</code></strong> — サーフェス 1 の一般的なフィーチャのハイライト。</p>
 <ul>
-<li>背景__CODEBCK_805___、テキスト__CODEBCK_806___、入力__CODEBCK_807___、丸め__CODEBCK_808___、パディング24ピクセル</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.lg}</code>、パディング24ピクセル</li>
 </ul>
-<p>**`pricing-card`** — `/en/pricing`.</p> の価格帯
+<p><strong><code>pricing-card</code></strong> — <code>/en/pricing</code>.</p> の価格帯
 <ul>
-<li>背景__CODEBCK_811___、テキスト__CODEBCK_812___、入力__CODEBCK_813___、丸め__CODEBCK_814___、パディング32ピクセル。</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.lg}</code>、パディング32ピクセル。</li>
 </ul>
-<p>_**`pricing-card-featured`** — 推奨レベル (表面リフトにより視覚的に強調)。</p>
+<p><strong><code>pricing-card-featured</code></strong> — 推奨レベル (表面リフトにより視覚的に強調)。</p>
 <ul>
-<li>背景__CODEBCK_816___、それ以外は同一構造</li>
+<li>背景<code>{colors.surface-2}</code>、それ以外は同一構造</li>
 </ul>
-<p>**`resource-card`** — リソース ディレクトリ内の PDF/ホワイトペーパー/ガイド タイル。</p>
+<p><strong><code>resource-card</code></strong> — リソース ディレクトリ内の PDF/ホワイトペーパー/ガイド タイル。</p>
 <ul>
-<li>背景__CODEBCK_818___、テキスト__CODEBCK_819___、入力__CODEBCK_820___、丸め__CODEBCK_821___、パディング16ピクセル。</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-sm}</code>、丸め<code>{rounded.lg}</code>、パディング16ピクセル。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** + **`text-input-focused`** — シート数の価格設定およびお問い合わせフォームのフォーム フィールド。</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong> — シート数の価格設定およびお問い合わせフォームのフォーム フィールド。</p>
 <ul>
-<li>背景__CODEBCK_824___、テキスト__CODEBCK_825___、入力__CODEBCK_826___、丸め__CODEBCK_827___、パディング10ピクセル14ピクセル。</li>
-<li>フォーカスされた状態は同じ表面を保持します。フォーカス リングは 1 ピクセル `` のアウトラインです。</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.md}</code>、パディング10ピクセル14ピクセル。</li>
+<li>フォーカスされた状態は同じ表面を保持します。フォーカス リングは 1 ピクセル <code>{colors.accent-blue}</code> のアウトラインです。</li>
 </ul>
 <h4 class="md-h4">ピルとチップス</h4>
-<p>_**`product-pill`** — コンテンツがどの製品に属しているかを示すために、ヒーローの見出しの上やリソース カード上で使用される小さな製品名チップ。</p>
+<p><strong><code>product-pill</code></strong> — コンテンツがどの製品に属しているかを示すために、ヒーローの見出しの上やリソース カード上で使用される小さな製品名チップ。</p>
 <ul>
-<li>背景__CODEBCK_830___、テキスト__CODEBCK_831_ __、タイプ ``、丸め ``、パディング 4px 10px.</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink-muted}</code> __、タイプ <code>{typography.caption}</code>、丸め <code>{rounded.pill}</code>、パディング 4px 10px.</li>
 </ul>
 <h4 class="md-h4">比較表</h4>
-<p>**`comparison-row`** — 価格比較表内の 1 行。</p>
+<p><strong><code>comparison-row</code></strong> — 価格比較表内の 1 行。</p>
 <ul>
-<li>背景__CODEBCK_835___、テキスト__CODEBCK_836___、入力__CODEBCK_837___。 行区切り文字は ``.</li> です
-</ul>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink-muted}</code>、入力<code>{typography.body-sm}</code>。 行区切り文字は <code>{colors.hairline-soft}</code>. です
+</li></ul>
 <h4 class="md-h4">CTA バナー</h4>
-<p>**`cta-banner`** — 終了 CTA を持つ長い形式のページの下部に使用される大きな丸いパネル。</p>
+<p><strong><code>cta-banner</code></strong> — 終了 CTA を持つ長い形式のページの下部に使用される大きな丸いパネル。</p>
 <ul>
-<li>背景__CODEBCK_840___、テキスト__CODEBCK_841___、入力__CODEBCK_842___、丸め__CODEBCK_843___、パディング48ピクセル。</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.subhead}</code>、丸め<code>{rounded.xxl}</code>、パディング48ピクセル。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`top-nav`** — 左側に HashiCorp のロゴマーク、プライマリ ナビゲーション リンクが中央にあり、右側に `button-primary` (「サインアップ」) + `button-secondary` (「サインイン」) のペアが付いた黒いバーです。</p>
+<p><strong><code>top-nav</code></strong> — 左側に HashiCorp のロゴマーク、プライマリ ナビゲーション リンクが中央にあり、右側に <code>button-primary</code> (「サインアップ」) + <code>button-secondary</code> (「サインイン」) のペアが付いた黒いバーです。</p>
 <ul>
-<li>背景__CODEBCK_847___、テキスト__CODEBCK_848___、タイプ__CODEBCK_849___、高さ64ピクセル</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.body-sm}</code>、高さ64ピクセル</li>
 <li>モバイル: プライマリ リンクをハンバーガーに折りたたむ。プライマリ CTA は表示されたままになります。</li>
 </ul>
 <h4 class="md-h4">フッター</h4>
-<p>**`footer`** — `` 上の高密度リンク グリッド。左側にワードマークがあり、キャプション サイズのリンクが 5 ～ 6 列あります。</p>
+<p><strong><code>footer</code></strong> — <code>{colors.canvas}</code> 上の高密度リンク グリッド。左側にワードマークがあり、キャプション サイズのリンクが 5 ～ 6 列あります。</p>
 <ul>
-<li>背景__CODEBCK_852___、テキスト__CODEBCK_853___、入力__CODEBCK_854___、パディング64ピクセル32ピクセル。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink-muted}</code>、入力<code>{typography.caption}</code>、パディング64ピクセル32ピクセル。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_855___ (黒) と `` (木炭) をシステムの 2 つのアンカー サーフェスとして予約します。ページのすべてのバンドはいずれか一方です。</li>
-<li>特定の HashiCorp 製品に関するセクションを導入する場合は、セクション ピル、CTA ボタン、および (該当する場合) ショーケース カードの背景に、その製品の `` トークンを一貫して使用してください。</li>
-<li>CTA ボタンで `` 8 ピクセルを使用します。 HashiCorp のブランドは、消費者向けではなく、開発されたものとして読み取れます。</li>
+<li><code>{colors.canvas}</code> (黒) と <code>{colors.surface-1}</code> (木炭) をシステムの 2 つのアンカー サーフェスとして予約します。ページのすべてのバンドはいずれか一方です。</li>
+<li>特定の HashiCorp 製品に関するセクションを導入する場合は、セクション ピル、CTA ボタン、および (該当する場合) ショーケース カードの背景に、その製品の <code>{colors.product-*}</code> トークンを一貫して使用してください。</li>
+<li>CTA ボタンで <code>{rounded.md}</code> 8 ピクセルを使用します。 HashiCorp のブランドは、消費者向けではなく、開発されたものとして読み取れます。</li>
 <li>タイトなディスプレイの行の高さ (1.17 ～ 1.21) とリラックスしたボディの行の高さ (1.50 ～ 1.71) を組み合わせます。コントラストはブランドの声です。</li>
-<li>すべての意味のあるセクションの上に眉毛タイポグラフィ (``、大文字、0.6 ピクセルの追跡) を使用します。</li>
+<li>すべての意味のあるセクションの上に眉毛タイポグラフィ (<code>{typography.eyebrow}</code>、大文字、0.6 ピクセルの追跡) を使用します。</li>
 <li>サーフェス リフト (キャンバス → サーフェス 1 → サーフェス 2) を使用して、暗部の階層を表現します。</li>
-<li>_製品の識別用に製品の彩色カードを予約します。一般的な機能カードを ``.</li> に保持します
-</ul>
+<li>_製品の識別用に製品の彩色カードを予約します。一般的な機能カードを <code>{colors.surface-1}</code>. に保持します
+</li></ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
 <li>ライトモードのマーケティング ページを配布しないでください。 HashiCorp のマーケティング ブランドは暗いです。</li>
-<li>文書化された__CODEBCK_861___ / `ink-muted` / `ink-subtle` セットの外に中間調のグレーのテキストを導入しないでください。</li>
-<li>CTA の角を直角にしないでください。`` 0 ピクセルではなく 8 ピクセルを使用してください。</li>
+<li>文書化された<code>ink</code> / <code>ink-muted</code> / <code>ink-subtle</code> セットの外に中間調のグレーのテキストを導入しないでください。</li>
+<li>CTA の角を直角にしないでください。<code>{rounded.md}</code> 0 ピクセルではなく 8 ピクセルを使用してください。</li>
 <li>その商品に関するものではないページの CTA に商品のアクセント カラーを使用しないでください。 Vault ページの Terraform の紫色はブランド違反です。</li>
 <li>同じビューポート内で複数の製品アクセントを組み合わせないでください。システムは「このセクションはこのツールに関するものです」と表示し、アクセントを混合するとその信号が壊れます。</li>
 <li>暗い場所にドロップ シャドウを追加しないでください。表面揚力は高度をもたらします。</li>
-<li>__CODEBCK_865___ を、見出しについては表示のみを含まないもの、本文については別のファミリーに置き換えないでください。 ブランドは、階層全体にわたって 1 つのファミリーによってまとめられています。</li>
+<li><code>hashicorpSans</code> を、見出しについては表示のみを含まないもの、本文については別のファミリーに置き換えないでください。 ブランドは、階層全体にわたって 1 つのファミリーによってまとめられています。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|デスクトップXL | 1440ピクセル |デフォルトのデスクトップ レイアウト |</p>
-<p>|デスクトップ | 1280ピクセル |価格設定 3 アップ グリッドを維持 |</p>
-<p>|タブレット | 1024ピクセル |製品カード グリッド 3 アップ → 2 アップ |</p>
-<p>|モバイルLG | 768ピクセル |価格比較は階層アコーディオンごとになります。ナビがハンバーガーになります |</p>
-<p>|モバイル | 480ピクセル |すべてを単一列にします。 display-xl は 80px → ~36px にスケールします |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>デスクトップXL</td><td>1440ピクセル</td><td>デフォルトのデスクトップ レイアウト</td></tr><tr><td>デスクトップ</td><td>1280ピクセル</td><td>価格設定 3 アップ グリッドを維持</td></tr><tr><td>タブレット</td><td>1024ピクセル</td><td>製品カード グリッド 3 アップ → 2 アップ</td></tr><tr><td>モバイルLG</td><td>768ピクセル</td><td>価格比較は階層アコーディオンごとになります。ナビがハンバーガーになります</td></tr><tr><td>モバイル</td><td>480ピクセル</td><td>すべてを単一列にします。 display-xl は 80px → ~36px にスケールします</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
-<li>CTA ボタン (`button-primary`、__CODEBCK_867___) は、ビューポート全体で 40 ピクセル以上のタップ高さを維持します。</li>
+<li>CTA ボタン (<code>button-primary</code>、<code>button-secondary</code>) は、ビューポート全体で 40 ピクセル以上のタップ高さを維持します。</li>
 <li>製品の錠剤はデスクトップでは高さ 24 ピクセルですが、タッチ ビューポートでは 28 ピクセルまで拡大されます。</li>
 <li>フォーム入力はタッチ ビューポートで 44 ピクセル以上のタップ ターゲットを保持します。</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**ナビゲーション**: 右アンカーの CTA を含む水平ナビゲーションは、768 ピクセル未満でハンバーガー オーバーレイに折りたたまれます。プライマリ CTA はバーに表示されたままになります。</li>
-<li>**商品カード グリッド**: 3 アップ → 1024 ピクセルで 2 アップ → 768 ピクセル未満で 1 アップ。</li>
-<li>**価格比較表**: 水平スクロールを避けるため、768 ピクセル未満では階層ごとのアコーディオンに折りたたまれます。</li>
-<li>**表示タイプ**: `` 80 ピクセルは、ネガティブ トラッキングのパーセンテージを維持しながら、モバイルでは `` 40 ピクセルに向かって拡大縮小します。</li>
+<li><strong>ナビゲーション</strong>: 右アンカーの CTA を含む水平ナビゲーションは、768 ピクセル未満でハンバーガー オーバーレイに折りたたまれます。プライマリ CTA はバーに表示されたままになります。</li>
+<li><strong>商品カード グリッド</strong>: 3 アップ → 1024 ピクセルで 2 アップ → 768 ピクセル未満で 1 アップ。</li>
+<li><strong>価格比較表</strong>: 水平スクロールを避けるため、768 ピクセル未満では階層ごとのアコーディオンに折りたたまれます。</li>
+<li><strong>表示タイプ</strong>: <code>{typography.display-xl}</code> 80 ピクセルは、ネガティブ トラッキングのパーセンテージを維持しながら、モバイルでは <code>{typography.display-md}</code> 40 ピクセルに向かって拡大縮小します。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -562,20 +534,20 @@ footer a:hover{color:var(--text)}
 <li>顧客のロゴ マーキーは水平方向に拡大縮小され、狭い幅では 2 行目に折り返される場合があります。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに注目し、__CODEBCK_870___ トークン名で参照します。</p>
+<p>1.一度に 1 つのコンポーネントに注目し、<code>components:</code> トークン名で参照します。</p>
 <p>2.新しいセクションを導入するときは、まずそれが汎用機能 (表面-1) であるか製品アイデンティティ セクション (製品-* カラー) であるかを決定します。</p>
-<p>3.デフォルトのボディはウェイト 500 で `` です。 CTA バナーとフィーチャー カード内でのみ `` にリーチします。</p>
-<p>4.編集後に__CODEBCK_873___を実行します。</p>
-<p>5.新しい製品バリアントを個別のコンポーネント エントリとして追加します (`product-card-nomad`、__CODEBCK_875___ など)。</p>
+<p>3.デフォルトのボディはウェイト 500 で <code>{typography.body}</code> です。 CTA バナーとフィーチャー カード内でのみ <code>{typography.subhead}</code> にリーチします。</p>
+<p>4.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行します。</p>
+<p>5.新しい製品バリアントを個別のコンポーネント エントリとして追加します (<code>product-card-nomad</code>、<code>button-product-consul</code> など)。</p>
 <p>6.製品ごとのパレットを装飾ではなく ID トークンとして扱います。製品の文脈から外れた製品の色に手を伸ばすと、ブランドは漂流してしまいます。</p>
 <p>7。すべてのセクションの上に眉毛タイプは必須です。これをスキップすると、セクションがフローティングとして読み取られます。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
-<li>正確な製品色の 16 進値は、直接抽出された `--mds-color-*` CSS 変数セットから取得されます。これらは HashiCorp の正規のブランド仕様です。</li>
+<li>正確な製品色の 16 進値は、直接抽出された <code>--mds-color-*</code> CSS 変数セットから取得されます。これらは HashiCorp の正規のブランド仕様です。</li>
 <li>ダーク サーフェス システムではシャドウの標高ではなく表面リフトが使用されるため、シャドウ トークンについては詳しく文書化されていません。</li>
 <li>フォーム フィールド エラーと検証スタイルが検査されたページに表示されません。</li>
 <li>ダーク モードが唯一のマーケティング モードです。ライト モードへの適応については文書化されていません。</li>
-<li>Consul、Nomad、Vagrant、および Boundary のプロダクト カードのバリアントは、文書化された Terraform / Vault / Waypoint パターンに従っていますが、散文でのみ参照されています。正式なエントリが必要な場合は、__CODEBCK_877___、__CODEBCK_878___ など</li> として追加できます。
+<li>Consul、Nomad、Vagrant、および Boundary のプロダクト カードのバリアントは、文書化された Terraform / Vault / Waypoint パターンに従っていますが、散文でのみ参照されています。正式なエントリが必要な場合は、<code>product-card-consul</code>、<code>product-card-nomad</code> など</li> として追加できます。
 </ul></div>
   </div>
 </section>
@@ -585,17 +557,15 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Typography & Readability</h3>
     <p>Hashicorp selects <strong>system font</strong> as its primary typeface, a choice that reflects a focus on readability and cross-platform consistency. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Hashicorp's user experience.</p>
-    <h3 class="md-h3">Typography & Readability</h3>
-    <p>Hashicorp selects <strong>system font</strong> as its primary typeface, a choice that reflects a focus on readability and cross-platform consistency. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Hashicorp's user experience.</p>
-    <h3 class="md-h3">Typography & Readability</h3>
-    <p>Hashicorp selects <strong>system font</strong> as its primary typeface, a choice that reflects a focus on readability and cross-platform consistency. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Hashicorp's user experience.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/mongodb">Mongodb Design System</a></li>
     <li><a href="/ja/companies/sentry">Sentry Design System</a></li>
     <li><a href="/ja/companies/ibm">Ibm Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -618,8 +588,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to HashiCorp", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "HashiCorp에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "HashiCorpへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -648,8 +618,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

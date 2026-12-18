@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/apple" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/apple" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/apple" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/apple" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/apple" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Apple 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A photography-first interface that turns marketing into a museum gallery. Edge-to-edge product tiles alternate light and dark canvases, framed by SF Pro Display headlines with negative letter-spacing and a single Action Blue (#0066cc) interactive color. UI chrome recedes so the product can speak — no decorative gradients, no shadows on chrome, only the one signature drop-shadow under product image" data-ko="마케팅을 박물관 갤러리로 바꾸는 사진 우선 인터페이스입니다. 가장자리에서 가장자리까지 제품 타일은 밝고 어두운 캔버스를 번갈아 표시하며 음수 문자 간격과 단일 Action Blue(#0066cc) 대화형 색상이 있는 SF Pro 디스플레이 헤드라인으로 구성됩니다. 제품이 말할 수 있도록 UI 크롬이 뒤로 물러납니다. 장식용 그라데이션이 없고 크롬에 ​​그림자가 없으며 표면에 있는 제품 이미지 아래에 하나의 시그니처 그림자만 있습니다." data-ja="マーケティングを美術館のギャラリーに変える写真ファーストのインターフェース。端から端までの製品タイルは明るいキャンバスと暗いキャンバスを交互に配置し、負の文字間隔と単一のアクション ブルー (#0066cc) インタラクティブ カラーを備えた SF Pro ディスプレイの見出しで囲まれています。 UI のクロムは後退して製品が話すことができるようになります。装飾的なグラデーションやクロム上の影はなく、表面に置かれた製品画像の下に 1 つの特徴的なドロップシャドウだけが表示されます。">마케팅을 박물관 갤러리로 바꾸는 사진 우선 인터페이스입니다. 가장자리에서 가장자리까지 제품 타일은 밝고 어두운 캔버스를 번갈아 표시하며 음수 문자 간격과 단일 Action Blue(#0066cc) 대화형 색상이 있는 SF Pro 디스플레이 헤드라인으로 구성됩니다. 제품이 말할 수 있도록 UI 크롬이 뒤로 물러납니다. 장식용 그라데이션이 없고 크롬에 ​​그림자가 없으며 표면에 있는 제품 이미지 아래에 하나의 시그니처 그림자만 있습니다.</p>
+    <p class="desc-text" data-lang-content data-en="A photography-first interface that turns marketing into a museum gallery. Edge-to-edge product tiles alternate light and dark canvases, framed by SF Pro Display headlines with negative letter-spacing and a single Action Blue (#0066cc) interactive color." data-ko="마케팅을 박물관 갤러리로 바꾸는 사진 우선 인터페이스입니다. 가장자리에서 가장자리까지 제품 타일은 밝고 어두운 캔버스를 번갈아 표시하며 음수 문자 간격과 단일 Action Blue(#0066cc) 대화형 색상이 있는 SF Pro 디스플레이 헤드라인으로 구성됩니다. 제품이 말할 수 있도록 UI 크롬이 뒤로 물러납니다. 장식용 그라데이션이 없고 크롬에 ​​그림자가 없으며 표면에 있는 제품 이미지 아래에 하나의 시그니처 그림자만 있습니다." data-ja="マーケティングを美術館のギャラリーに変える写真ファーストのインターフェース。端から端までの製品タイルは明るいキャンバスと暗いキャンバスを交互に配置し、負の文字間隔と単一のアクション ブルー (#0066cc) インタラクティブ カラーを備えた SF Pro ディスプレイの見出しで囲まれています。 UI のクロムは後退して製品が話すことができるようになります。装飾的なグラデーションやクロム上の影はなく、表面に置かれた製品画像の下に 1 つの特徴的なドロップシャドウだけが表示されます。">마케팅을 박물관 갤러리로 바꾸는 사진 우선 인터페이스입니다. 가장자리에서 가장자리까지 제품 타일은 밝고 어두운 캔버스를 번갈아 표시하며 음수 문자 간격과 단일 Action Blue(#0066cc) 대화형 색상이 있는 SF Pro 디스플레이 헤드라인으로 구성됩니다. 제품이 말할 수 있도록 UI 크롬이 뒤로 물러납니다. 장식용 그라데이션이 없고 크롬에 ​​그림자가 없으며 표면에 있는 제품 이미지 아래에 하나의 시그니처 그림자만 있습니다.</p>
   </div>
 </header>
 
@@ -278,255 +283,216 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
-<p>Apple의 웹 존재는 **거의 보이지 않는 UI로 구성된 경건한 제품 사진**의 마스터클래스입니다. 모든 페이지는 전체 제품 "타일"의 스택입니다. 밝은 캔버스와 어두운 캔버스가 번갈아 가며 각 캔버스는 주요 헤드라인, 한 줄짜리 태그라인, 두 개의 작은 파란색 알약 CTA 및 엄청나게 선명한 제품 렌더링을 중심으로 합니다. 제품과 경쟁하는 것은 없습니다. 타이포그래피는 자신감이 있지만 조용합니다. 색상은 순백색, 회백색 양피지 또는 검정색에 가까운 타일입니다. 상호작용 요소는 하나의 차분한 파란색입니다.</p>
-<p>현대 SaaS 표준에서도 밀도가 비정상적으로 낮습니다. 각 타일은 대략 하나의 뷰포트를 차지하며 장식용 크롬이 없습니다. 즉, 테두리, 그라데이션, 장식 프레임, 헤드라인에 그림자가 없습니다. 고도는 제품 이미지가 표면에 있을 때만 나타납니다(시각적 무게를 위한 단일 소프트 `rgba(0, 0, 0, 0.22) 3px 5px 30px` 드롭). 그 결과 박물관 갤러리처럼 느껴지는 카탈로그가 탄생했습니다. 벽이 사라지고 유물이 대신하게 됩니다.</p>
-<p>매장 및 매장 표면은 동일한 섀시를 유지하지만 모드를 전환합니다. 제품 구성자(iPhone 17 Pro, 액세서리 그리드)는 ``(18px) 반경에 얇은 테두리가 있고 지속적이고 얇은 하위 탐색 스트립과 쌍을 이루는 흰색 유틸리티 카드의 빽빽한 그리드를 도입합니다. 환경 페이지는 더 어둡고 사설적인 성향을 띠고 있습니다. 다섯 가지 표면 모두에서 타이포그래피 시스템, 간격 리듬 및 단일 파란색 액센트가 일관됩니다. 이는 서로 다른 볼륨으로 표현된 하나의 디자인 언어입니다.</p>
-<p>**주요 특성:**</p>
+<p>Apple의 웹 존재는 <strong>거의 보이지 않는 UI로 구성된 경건한 제품 사진</strong>의 마스터클래스입니다. 모든 페이지는 전체 제품 "타일"의 스택입니다. 밝은 캔버스와 어두운 캔버스가 번갈아 가며 각 캔버스는 주요 헤드라인, 한 줄짜리 태그라인, 두 개의 작은 파란색 알약 CTA 및 엄청나게 선명한 제품 렌더링을 중심으로 합니다. 제품과 경쟁하는 것은 없습니다. 타이포그래피는 자신감이 있지만 조용합니다. 색상은 순백색, 회백색 양피지 또는 검정색에 가까운 타일입니다. 상호작용 요소는 하나의 차분한 파란색입니다.</p>
+<p>현대 SaaS 표준에서도 밀도가 비정상적으로 낮습니다. 각 타일은 대략 하나의 뷰포트를 차지하며 장식용 크롬이 없습니다. 즉, 테두리, 그라데이션, 장식 프레임, 헤드라인에 그림자가 없습니다. 고도는 제품 이미지가 표면에 있을 때만 나타납니다(시각적 무게를 위한 단일 소프트 <code>rgba(0, 0, 0, 0.22) 3px 5px 30px</code> 드롭). 그 결과 박물관 갤러리처럼 느껴지는 카탈로그가 탄생했습니다. 벽이 사라지고 유물이 대신하게 됩니다.</p>
+<p>매장 및 매장 표면은 동일한 섀시를 유지하지만 모드를 전환합니다. 제품 구성자(iPhone 17 Pro, 액세서리 그리드)는 <code>{rounded.lg}</code>(18px) 반경에 얇은 테두리가 있고 지속적이고 얇은 하위 탐색 스트립과 쌍을 이루는 흰색 유틸리티 카드의 빽빽한 그리드를 도입합니다. 환경 페이지는 더 어둡고 사설적인 성향을 띠고 있습니다. 다섯 가지 표면 모두에서 타이포그래피 시스템, 간격 리듬 및 단일 파란색 액센트가 일관됩니다. 이는 서로 다른 볼륨으로 표현된 하나의 디자인 언어입니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
 <li>사진 우선 프리젠테이션; 제품이 말할 수 있도록 UI가 뒤로 물러납니다.</li>
 <li>교대로 풀 블리드 타일 섹션: 흰색/양피지 ← 검정색에 가까운 색상 변경 자체가 섹션 구분선 역할을 합니다.</li>
-<li>단일 파란색 악센트(`` — #0066cc)는 모든 대화형 요소를 전달합니다. 두 번째 브랜드 색상이 없습니다.</li>
-<li>두 개의 버튼 문법: 작은 파란색 알약 CTA(``) 및 압축 유틸리티 직사각형(``).</li>
+<li>단일 파란색 악센트(<code>{colors.primary}</code> — #0066cc)는 모든 대화형 요소를 전달합니다. 두 번째 브랜드 색상이 없습니다.</li>
+<li>두 개의 버튼 문법: 작은 파란색 알약 CTA(<code>{rounded.pill}</code>) 및 압축 유틸리티 직사각형(<code>{rounded.sm}</code>).</li>
 <li>SF 프로 디스플레이 + SF 프로 텍스트 — 시그니처 "Apple Tight" 헤드라인 느낌을 위해 디스플레이 크기에 음수 문자 간격을 적용했습니다.</li>
 <li>제품 이미지가 숨 쉬어야 할 때만 속삭이듯 부드러운 높이가 사용됩니다. 전체 시스템에서 정확히 하나의 그림자입니다.</li>
-<li>단단한 2행 탐색: 슬림형 `` + 제품별 ``(지속적인 오른쪽 정렬 기본 CTA 포함)</li>
+<li>단단한 2행 탐색: 슬림형 <code>{component.global-nav}</code> + 제품별 <code>{component.sub-nav-frosted}</code>(지속적인 오른쪽 정렬 기본 CTA 포함)</li>
 <li>여러 페이지에 걸친 섹션 리듬: 밝은 영웅 → 어두운 제품 타일 → 밝은 유틸리티 타일 → 어두운 타일 → 양피지 바닥글 — 예측 가능한 펄스.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> **분석된 소스 페이지:** 홈페이지, 환경, 매장, iPhone 17 Pro 구매 페이지, 액세서리 색인. 색상 시스템은 5개 표면 모두에서 동일합니다. 표면 모드 혼합만 다릅니다.</p>
+<p>> <strong>분석된 소스 페이지:</strong> 홈페이지, 환경, 매장, iPhone 17 Pro 구매 페이지, 액세서리 색인. 색상 시스템은 5개 표면 모두에서 동일합니다. 표면 모드 혼합만 다릅니다.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**액션 블루**(`` — #0066cc): 단일 브랜드 수준의 대화형 색상입니다. 모든 텍스트 링크, 모든 파란색 알약 CTA("자세히 알아보기", "구매") 및 포커스 링 루트. 이것은 Apple의 조용하지만 보편적인 "click me" 신호입니다. 누르기 상태는 16진수 변경이 아닌 활성 배율 변환을 통해 약간 더 어두운 변형으로 전환됩니다.</li>
-<li>**포커스 블루** (`` — #0071e3): Action Blue의 약간 더 밝은 형제, 버튼의 키보드 포커스 링용으로 예약됨(`outline: 2px solid`).</li>
-<li>**스카이 링크 블루**(`` — #2997ff): 복사 내 링크 및 인라인 설명선을 위해 어두운 표면에 사용되는 더 밝은 파란색입니다. 여기서 Action Blue는 타일 배경에서 사라집니다.</li>
+<li><strong>액션 블루</strong>(<code>{colors.primary}</code> — #0066cc): 단일 브랜드 수준의 대화형 색상입니다. 모든 텍스트 링크, 모든 파란색 알약 CTA("자세히 알아보기", "구매") 및 포커스 링 루트. 이것은 Apple의 조용하지만 보편적인 "click me" 신호입니다. 누르기 상태는 16진수 변경이 아닌 활성 배율 변환을 통해 약간 더 어두운 변형으로 전환됩니다.</li>
+<li><strong>포커스 블루</strong> (<code>{colors.primary-focus}</code> — #0071e3): Action Blue의 약간 더 밝은 형제, 버튼의 키보드 포커스 링용으로 예약됨(<code>outline: 2px solid</code>).</li>
+<li><strong>스카이 링크 블루</strong>(<code>{colors.primary-on-dark}</code> — #2997ff): 복사 내 링크 및 인라인 설명선을 위해 어두운 표면에 사용되는 더 밝은 파란색입니다. 여기서 Action Blue는 타일 배경에서 사라집니다.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**순백색**(`` — #ffffff): 주요 캔버스입니다. 콘텐츠, 유틸리티 카드, 매장 타일, 구성 그리드.</li>
-<li>**양피지** (`` — #f5f5f7): 시그니처 Apple 오프화이트. 상점 유틸리티 섹션의 조명 타일, 바닥글 영역 및 기본 페이지 캔버스를 대체하는 데 사용됩니다. 흰색과 리듬을 만들 정도로만 다릅니다.</li>
-<li>**진주 단추** (`` — #fafafc): 보조 "고스트" 단추의 채우기로 사용되는 거의 흰색입니다. 양피지 캔버스보다 가벼우므로 단추는 여전히 ``에 대한 단추로 읽힙니다.</li>
-<li>**검은색에 가까운 타일 1**(`` — #272729): 홈페이지 제품 그리드의 기본 어두운 타일 표면입니다.</li>
-<li>**검은색에 가까운 타일 2**(`` — #2a2a2c): 마이크로 스텝 라이터 — 어두운 타일이 타일 1 바로 위 또는 아래에 위치하여 가장 희미한 분리를 만드는 데 사용됩니다.</li>
-<li>**검은색에 가까운 타일 3**(`` — #252527): 마이크로 스텝 더 어두워짐 — 스택 하단과 내장된 비디오/플레이어 프레임에 사용됩니다.</li>
-<li>**퓨어 블랙**(`` — #000000): 진정한 공백을 위해 예약됨 — 비디오 플레이어 배경, 가장자리 간 사진 오버레이, 전역 탐색 모음 배경.</li>
-<li>**반투명 칩 회색** (`` — #d2d2d7): 원형 제어 버튼용 사진에 사용되는 반투명 회색 칩의 기본 16진수입니다. 프로덕션에서는 `rgba(210, 210, 215, 0.64)`.</li>로 ~64% 알파로 적용됩니다.
-</ul>
+<li><strong>순백색</strong>(<code>{colors.canvas}</code> — #ffffff): 주요 캔버스입니다. 콘텐츠, 유틸리티 카드, 매장 타일, 구성 그리드.</li>
+<li><strong>양피지</strong> (<code>{colors.canvas-parchment}</code> — #f5f5f7): 시그니처 Apple 오프화이트. 상점 유틸리티 섹션의 조명 타일, 바닥글 영역 및 기본 페이지 캔버스를 대체하는 데 사용됩니다. 흰색과 리듬을 만들 정도로만 다릅니다.</li>
+<li><strong>진주 단추</strong> (<code>{colors.surface-pearl}</code> — #fafafc): 보조 "고스트" 단추의 채우기로 사용되는 거의 흰색입니다. 양피지 캔버스보다 가벼우므로 단추는 여전히 <code>{colors.canvas-parchment}</code>에 대한 단추로 읽힙니다.</li>
+<li><strong>검은색에 가까운 타일 1</strong>(<code>{colors.surface-tile-1}</code> — #272729): 홈페이지 제품 그리드의 기본 어두운 타일 표면입니다.</li>
+<li><strong>검은색에 가까운 타일 2</strong>(<code>{colors.surface-tile-2}</code> — #2a2a2c): 마이크로 스텝 라이터 — 어두운 타일이 타일 1 바로 위 또는 아래에 위치하여 가장 희미한 분리를 만드는 데 사용됩니다.</li>
+<li><strong>검은색에 가까운 타일 3</strong>(<code>{colors.surface-tile-3}</code> — #252527): 마이크로 스텝 더 어두워짐 — 스택 하단과 내장된 비디오/플레이어 프레임에 사용됩니다.</li>
+<li><strong>퓨어 블랙</strong>(<code>{colors.surface-black}</code> — #000000): 진정한 공백을 위해 예약됨 — 비디오 플레이어 배경, 가장자리 간 사진 오버레이, 전역 탐색 모음 배경.</li>
+<li><strong>반투명 칩 회색</strong> (<code>{colors.surface-chip-translucent}</code> — #d2d2d7): 원형 제어 버튼용 사진에 사용되는 반투명 회색 칩의 기본 16진수입니다. 프로덕션에서는 <code>rgba(210, 210, 215, 0.64)</code>.로 ~64% 알파로 적용됩니다.
+</li></ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**검은색에 가까운 잉크**(`` — #1d1d1f): 모든 헤드라인, 모든 본문 단락 및 어두운 유틸리티 버튼 채우기의 목소리입니다. 페이지를 인쇄된 느낌보다는 사진 같은 느낌으로 유지하기 위해 순수한 검정색 대신 선택했습니다.</li>
-<li>**본문**(`` — #1d1d1f): 잉크와 동일한 16진수 — Apple은 밝은 표면의 모든 텍스트에 검정색에 가까운 하나의 톤을 사용합니다.</li>
-<li>**Body On Dark** (`` — #ffffff): 어두운 타일과 전역 탐색 모음의 모든 텍스트입니다.</li>
-<li>**바디 음소거**(`` — #cccccc): 순백색이 너무 클 수 있는 어두운 타일의 보조 복사본입니다.</li>
-<li>**잉크 음소거 80**(`` — #333333): 흰색 펄 버튼 표면의 본문 텍스트 - 순수한 검정색보다 약간 부드럽습니다.</li>
-<li>**잉크 음소거 48**(`` — #7a7a7a): 비활성화된 버튼 텍스트 및 법적 세부 인쇄.</li>
+<li><strong>검은색에 가까운 잉크</strong>(<code>{colors.ink}</code> — #1d1d1f): 모든 헤드라인, 모든 본문 단락 및 어두운 유틸리티 버튼 채우기의 목소리입니다. 페이지를 인쇄된 느낌보다는 사진 같은 느낌으로 유지하기 위해 순수한 검정색 대신 선택했습니다.</li>
+<li><strong>본문</strong>(<code>{colors.body}</code> — #1d1d1f): 잉크와 동일한 16진수 — Apple은 밝은 표면의 모든 텍스트에 검정색에 가까운 하나의 톤을 사용합니다.</li>
+<li><strong>Body On Dark</strong> (<code>{colors.body-on-dark}</code> — #ffffff): 어두운 타일과 전역 탐색 모음의 모든 텍스트입니다.</li>
+<li><strong>바디 음소거</strong>(<code>{colors.body-muted}</code> — #cccccc): 순백색이 너무 클 수 있는 어두운 타일의 보조 복사본입니다.</li>
+<li><strong>잉크 음소거 80</strong>(<code>{colors.ink-muted-80}</code> — #333333): 흰색 펄 버튼 표면의 본문 텍스트 - 순수한 검정색보다 약간 부드럽습니다.</li>
+<li><strong>잉크 음소거 48</strong>(<code>{colors.ink-muted-48}</code> — #7a7a7a): 비활성화된 버튼 텍스트 및 법적 세부 인쇄.</li>
 </ul>
 <h4 class="md-h4">가는선 및 테두리</h4>
 <ul>
-<li>**디바이더 소프트**(`` — #f0f0f0): 보조 버튼의 "테두리" 톤 — 하드 라인이 아닌 링 섀도우 역할을 합니다. 프로덕션에서는 종종 `rgba(0, 0, 0, 0.04)`.</li>로 적용됩니다.
-<li>**가는 선** (`` — #e0e0e0): 상점 유틸리티 카드 및 구성 칩의 1px 가는 선 테두리입니다.</li>
+<li><strong>디바이더 소프트</strong>(<code>{colors.divider-soft}</code> — #f0f0f0): 보조 버튼의 "테두리" 톤 — 하드 라인이 아닌 링 섀도우 역할을 합니다. 프로덕션에서는 종종 <code>rgba(0, 0, 0, 0.04)</code>.로 적용됩니다.
+</li><li><strong>가는 선</strong> (<code>{colors.hairline}</code> — #e0e0e0): 상점 유틸리티 카드 및 구성 칩의 1px 가는 선 테두리입니다.</li>
 </ul>
 <h4 class="md-h4">브랜드 그라데이션</h4>
-<p>**장식적인 그라데이션이 없습니다.** 제품 사진(iPhone 17 Pro 카메라 플레이트, Apple Watch 밴드, AirPods 반사)의 분위기 있는 깊이는 CSS 그라데이션 오버레이가 아니라 이미지에 내재되어 있습니다. 환경 페이지의 주인공은 사진 분위기(새벽의 산 풍경)를 사용하지만 그라데이션 토큰은 정의되지 않습니다. Apple은 그라데이션 기반 디자인 토큰이 전혀 없는 보기 드문 명품 브랜드 사이트입니다.</p>
+<p><strong>장식적인 그라데이션이 없습니다.</strong> 제품 사진(iPhone 17 Pro 카메라 플레이트, Apple Watch 밴드, AirPods 반사)의 분위기 있는 깊이는 CSS 그라데이션 오버레이가 아니라 이미지에 내재되어 있습니다. 환경 페이지의 주인공은 사진 분위기(새벽의 산 풍경)를 사용하지만 그라데이션 토큰은 정의되지 않습니다. Apple은 그라데이션 기반 디자인 토큰이 전혀 없는 보기 드문 명품 브랜드 사이트입니다.</p>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
 <ul>
-<li>**디스플레이**: `SF Pro Display, system-ui, -apple-system, sans-serif` — 19px 이상의 크기에 최적화된 Apple의 독점 디스플레이 화면입니다. 모든 헤드라인의 목소리를 정의합니다.</li>
-<li>**본문/UI**: `SF Pro Text, system-ui, -apple-system, sans-serif` — 20px 미만의 본문 문구, 캡션, 버튼 및 링크에 사용되는 텍스트 최적화 변형입니다.</li>
-<li>**OpenType 기능**: `font-variant-numeric: numerator`은 숫자 링크(가격표, 사양 시트)에서 활성화됩니다. Display sizes rely on tight tracking rather than contextual ligatures.</li>
+<li><strong>디스플레이</strong>: <code>SF Pro Display, system-ui, -apple-system, sans-serif</code> — 19px 이상의 크기에 최적화된 Apple의 독점 디스플레이 화면입니다. 모든 헤드라인의 목소리를 정의합니다.</li>
+<li><strong>본문/UI</strong>: <code>SF Pro Text, system-ui, -apple-system, sans-serif</code> — 20px 미만의 본문 문구, 캡션, 버튼 및 링크에 사용되는 텍스트 최적화 변형입니다.</li>
+<li><strong>OpenType 기능</strong>: <code>font-variant-numeric: numerator</code>은 숫자 링크(가격표, 사양 시트)에서 활성화됩니다. Display sizes rely on tight tracking rather than contextual ligatures.</li>
 </ul>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 56px | 600 | 1.07 | -0.28px | 영웅 헤드라인; 서명 "Apple Tight" 추적 |</p>
-<p>| _`` | 40px | 600 | 1.10 | 0 | 모든 제품 타일 위에 타일 헤드라인 |</p>
-<p>| _`` | 34px | 600 | 1.47 | -0.374px | 섹션 헤드(표시 비율의 SF Pro 텍스트) |</p>
-<p>| _`` | 28px | 400 | 1.14 | 0.196px | 제품 타일 하위 사본 |</p>
-<p>| _`` | 24px | 300 | 1.5 | 0 | 환경 페이지 리드 단락(드문 가중치 300) |</p>
-<p>| _`` | 21px | 600 | 1.19 | 0.231px | 하위 타일 태그라인; 하위 탐색 카테고리 이름 |</p>
-<p>| _`` | 17px | 600 | 1.24 | -0.374px | 인라인 강한 강조 |</p>
-<p>| _`` | 17px | 400 | 1.47 | -0.374px | 기본 단락 |</p>
-<p>| _`` | 17px | 400 | 2.41 | 0 | 바닥글/저장 유틸리티 링크 목록(느슨한 선행) |</p>
-<p>| _`` | 14px | 400 | 1.43 | -0.224px | 보조 캡션, 버튼 텍스트 |</p>
-<p>| _`` | 14px | 600 | 1.29 | -0.224px | 강조된 캡션 |</p>
-<p>| _`` | 18px | 300 | 1.0 | 0 | 스토어 히어로 CTA(드문 가중치 300) |</p>
-<p>| _`` | 14px | 400 | 1.29 | -0.224px | 유틸리티/탐색 버튼 라벨 |</p>
-<p>| _`` | 12px | 400 | 1.0 | -0.12px | 작은 글씨, 바닥글 본문 |</p>
-<p>| _`` | 10픽셀 | 400 | 1.3 | -0.08px | 마이크로 법적 면책조항 |</p>
-<p>| _`` | 12px | 400 | 1.0 | -0.12px | 전역 탐색 메뉴 항목 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.hero-display}</code></td><td>56px</td><td>600</td><td>1.07</td><td>-0.28px</td><td>영웅 헤드라인; 서명 "Apple Tight" 추적</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>40px</td><td>600</td><td>1.10</td><td>0</td><td>모든 제품 타일 위에 타일 헤드라인</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>34px</td><td>600</td><td>1.47</td><td>-0.374px</td><td>섹션 헤드(표시 비율의 SF Pro 텍스트)</td></tr><tr><td>_<code>{typography.lead}</code></td><td>28px</td><td>400</td><td>1.14</td><td>0.196px</td><td>제품 타일 하위 사본</td></tr><tr><td>_<code>{typography.lead-airy}</code></td><td>24px</td><td>300</td><td>1.5</td><td>0</td><td>환경 페이지 리드 단락(드문 가중치 300)</td></tr><tr><td>_<code>{typography.tagline}</code></td><td>21px</td><td>600</td><td>1.19</td><td>0.231px</td><td>하위 타일 태그라인; 하위 탐색 카테고리 이름</td></tr><tr><td>_<code>{typography.body-strong}</code></td><td>17px</td><td>600</td><td>1.24</td><td>-0.374px</td><td>인라인 강한 강조</td></tr><tr><td>_<code>{typography.body}</code></td><td>17px</td><td>400</td><td>1.47</td><td>-0.374px</td><td>기본 단락</td></tr><tr><td>_<code>{typography.dense-link}</code></td><td>17px</td><td>400</td><td>2.41</td><td>0</td><td>바닥글/저장 유틸리티 링크 목록(느슨한 선행)</td></tr><tr><td>_<code>{typography.caption}</code></td><td>14px</td><td>400</td><td>1.43</td><td>-0.224px</td><td>보조 캡션, 버튼 텍스트</td></tr><tr><td>_<code>{typography.caption-strong}</code></td><td>14px</td><td>600</td><td>1.29</td><td>-0.224px</td><td>강조된 캡션</td></tr><tr><td>_<code>{typography.button-large}</code></td><td>18px</td><td>300</td><td>1.0</td><td>0</td><td>스토어 히어로 CTA(드문 가중치 300)</td></tr><tr><td>_<code>{typography.button-utility}</code></td><td>14px</td><td>400</td><td>1.29</td><td>-0.224px</td><td>유틸리티/탐색 버튼 라벨</td></tr><tr><td>_<code>{typography.fine-print}</code></td><td>12px</td><td>400</td><td>1.0</td><td>-0.12px</td><td>작은 글씨, 바닥글 본문</td></tr><tr><td>_<code>{typography.micro-legal}</code></td><td>10픽셀</td><td>400</td><td>1.3</td><td>-0.08px</td><td>마이크로 법적 면책조항</td></tr><tr><td>_<code>{typography.nav-link}</code></td><td>12px</td><td>400</td><td>1.0</td><td>-0.12px</td><td>전역 탐색 메뉴 항목</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**디스플레이 크기의 음수 문자 간격.** 17px 이상의 모든 헤드라인에는 약간의 추적 조임이 있습니다(`-0.12 → -0.374px`). 이는 상징적인 "Apple Tight" 헤드라인 케이던스를 생성합니다. 12px 이하에서는 절대 사용하지 마세요.</li>
-<li>**본문은 16px이 아니라 17px입니다.** Apple은 SaaS 규칙을 깨고 단락 텍스트를 17px로 실행합니다. 추가 픽셀은 페이지에 "스캔이 아닌 읽기" 속도를 제공합니다.</li>
-<li>**가중치 300은 실제적이고 드뭅니다.** 소수의 큰 크기 읽기에 의도적으로 사용됩니다(18px/300의 `` 및 24px/300의 ``). 이는 우연이 아닙니다. 콘텐츠가 경쾌하게 느껴져야 하는 순간을 위해 예약된 밝은 분위기의 단서입니다.</li>
-<li>**헤드라인의 경우 가중치 700이 아니라 600입니다.** Apple의 헤드라인은 가중치 600입니다. 가중치 700은 더 많은 어설션이 필요할 때 ``(21px)에 드물게 사용됩니다.</li>
-<li>**줄 높이는 상황에 따라 다릅니다.** 표시 크기는 1.07~1.19(긴밀함)를 사용합니다. 본체는 1.47을 사용합니다. 바닥글/스토어의 유틸리티 링크 스택은 비정상적으로 완화된 2.41(``)을 사용합니다. 2.41은 버그가 아닙니다. 바닥글의 조밀한 링크 열이 숨쉬는 방식입니다.</li>
-<li>**무게 500은 고의로 없습니다.** 사다리는 300/400/600/700입니다. 중간 중량 판독값은 항상 600을 사용합니다.</li>
+<li><strong>디스플레이 크기의 음수 문자 간격.</strong> 17px 이상의 모든 헤드라인에는 약간의 추적 조임이 있습니다(<code>-0.12 → -0.374px</code>). 이는 상징적인 "Apple Tight" 헤드라인 케이던스를 생성합니다. 12px 이하에서는 절대 사용하지 마세요.</li>
+<li><strong>본문은 16px이 아니라 17px입니다.</strong> Apple은 SaaS 규칙을 깨고 단락 텍스트를 17px로 실행합니다. 추가 픽셀은 페이지에 "스캔이 아닌 읽기" 속도를 제공합니다.</li>
+<li><strong>가중치 300은 실제적이고 드뭅니다.</strong> 소수의 큰 크기 읽기에 의도적으로 사용됩니다(18px/300의 <code>{typography.button-large}</code> 및 24px/300의 <code>{typography.lead-airy}</code>). 이는 우연이 아닙니다. 콘텐츠가 경쾌하게 느껴져야 하는 순간을 위해 예약된 밝은 분위기의 단서입니다.</li>
+<li><strong>헤드라인의 경우 가중치 700이 아니라 600입니다.</strong> Apple의 헤드라인은 가중치 600입니다. 가중치 700은 더 많은 어설션이 필요할 때 <code>{typography.tagline}</code>(21px)에 드물게 사용됩니다.</li>
+<li><strong>줄 높이는 상황에 따라 다릅니다.</strong> 표시 크기는 1.07~1.19(긴밀함)를 사용합니다. 본체는 1.47을 사용합니다. 바닥글/스토어의 유틸리티 링크 스택은 비정상적으로 완화된 2.41(<code>{typography.dense-link}</code>)을 사용합니다. 2.41은 버그가 아닙니다. 바닥글의 조밀한 링크 열이 숨쉬는 방식입니다.</li>
+<li><strong>무게 500은 고의로 없습니다.</strong> 사다리는 300/400/600/700입니다. 중간 중량 판독값은 항상 600을 사용합니다.</li>
 </ul>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
 <p>SF Pro는 Apple의 독점 시스템 글꼴입니다. 오프시스템 구축 시:</p>
 <ul>
-<li>첫 번째 스택 항목으로 `system-ui, -apple-system, BlinkMacSystemFont`을 사용하세요. macOS/iOS/Safari에서는 실제 SF Pro로 확인됩니다.</li>
-<li>Apple이 아닌 플랫폼의 경우 **Inter**(Google Fonts, 변수)는 가장 가까운 오픈 소스 버전입니다. __CODEBCK_725___를 포함한 가중치 600의 Inter는 SF Pro의 반올림된 "a" 문자와 비슷합니다.</li>
-<li>디스플레이 크기를 `letter-spacing` `-0.01em` 줄여 Apple의 타이트한 느낌을 재현합니다. Inter의 기본 추적은 SF Pro보다 약간 더 넓게 실행됩니다.</li>
-<li>본문 텍스트의 경우 Inter를 대체할 때 line-height를 `0.03`(1.47 → 1.44)만큼 좁힙니다. Inter의 x 높이가 높을수록 선행이 덜 필요합니다.</li>
+<li>첫 번째 스택 항목으로 <code>system-ui, -apple-system, BlinkMacSystemFont</code>을 사용하세요. macOS/iOS/Safari에서는 실제 SF Pro로 확인됩니다.</li>
+<li>Apple이 아닌 플랫폼의 경우 <strong>Inter</strong>(Google Fonts, 변수)는 가장 가까운 오픈 소스 버전입니다. <code>font-feature-settings: &quot;ss03&quot;</code>를 포함한 가중치 600의 Inter는 SF Pro의 반올림된 "a" 문자와 비슷합니다.</li>
+<li>디스플레이 크기를 <code>letter-spacing</code> <code>-0.01em</code> 줄여 Apple의 타이트한 느낌을 재현합니다. Inter의 기본 추적은 SF Pro보다 약간 더 넓게 실행됩니다.</li>
+<li>본문 텍스트의 경우 Inter를 대체할 때 line-height를 <code>0.03</code>(1.47 → 1.44)만큼 좁힙니다. Inter의 x 높이가 높을수록 선행이 덜 필요합니다.</li>
 </ul>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위:** 8px. 하위 기본 값(2, 4, 5, 6, 7)은 엄격한 인쇄 조정에 사용됩니다. 구조적 레이아웃은 8/12/16/20/24.</li>에 맞춰집니다.
-<li>**토큰:** `` 4px · `` 8px · `` 12px · `` 17px · `` 24px · `` 32px · `` 48px · `` 80px.</li>
-<li>**섹션 수직 패딩:** ``(80px) 제품 타일 내부; 타일은 간격이 0인 가장자리에서 가장자리까지 스택됩니다(색상 변경으로 중단이 제공됨).</li>
-<li>**카드 패딩:** 유틸리티 그리드 카드 내부 ``(24px).</li>
-<li>**버튼 패딩:** 세로 8~11px, 가로 15~22px.</li>
-<li>**범용 리듬 상수:** 17px 본문 줄 높이 승수(~25px 줄) 및 21px 태그라인 크기가 분석된 모든 페이지에 표시됩니다.</li>
+<li><strong>기본 단위:</strong> 8px. 하위 기본 값(2, 4, 5, 6, 7)은 엄격한 인쇄 조정에 사용됩니다. 구조적 레이아웃은 8/12/16/20/24.에 맞춰집니다.
+</li><li><strong>토큰:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 17px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 80px.</li>
+<li><strong>섹션 수직 패딩:</strong> <code>{spacing.section}</code>(80px) 제품 타일 내부; 타일은 간격이 0인 가장자리에서 가장자리까지 스택됩니다(색상 변경으로 중단이 제공됨).</li>
+<li><strong>카드 패딩:</strong> 유틸리티 그리드 카드 내부 <code>{spacing.lg}</code>(24px).</li>
+<li><strong>버튼 패딩:</strong> 세로 8~11px, 가로 15~22px.</li>
+<li><strong>범용 리듬 상수:</strong> 17px 본문 줄 높이 승수(~25px 줄) 및 21px 태그라인 크기가 분석된 모든 페이지에 표시됩니다.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
-<li>**최대 콘텐츠 너비:** 텍스트가 많은 섹션(환경)에서 ~980px, 제품 그리드(매장, 액세서리)에서 ~1440px, 제품 타일(홈페이지)의 풀 블리드.</li>
-<li>**열 패턴:** 매장/액세서리의 3~5열 유틸리티 카드 그리드; 홈페이지 임시 섹션에 2열 타일이 나란히 표시됩니다. 제품 타일 히어로의 단일 열 중심 스택.</li>
-<li>**홈통:** 유틸리티 그리드의 카드 사이 20~24픽셀.</li>
+<li><strong>최대 콘텐츠 너비:</strong> 텍스트가 많은 섹션(환경)에서 ~980px, 제품 그리드(매장, 액세서리)에서 ~1440px, 제품 타일(홈페이지)의 풀 블리드.</li>
+<li><strong>열 패턴:</strong> 매장/액세서리의 3~5열 유틸리티 카드 그리드; 홈페이지 임시 섹션에 2열 타일이 나란히 표시됩니다. 제품 타일 히어로의 단일 열 중심 스택.</li>
+<li><strong>홈통:</strong> 유틸리티 그리드의 카드 사이 20~24픽셀.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
 <p>Apple의 공백은 제품의 받침대입니다. 모든 타일은 헤드라인 위 최소 64px, 아래 48~64px 공기로 시작됩니다. 제품 렌더링은 결코 혼잡하지 않습니다. 제품 이미지에 가장 가까운 콘텐츠는 최소 40px 이상 떨어져 있습니다. 바닥글은 이 문제를 해결하는 유일한 영역입니다. 여기에서 Apple은 전체 정보 아키텍처를 한 눈에 볼 수 있도록 의도적으로 밀도를 높였습니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 플랫 | 그림자 없음, 테두리 없음 | 풀 블리드 타일, 전역 탐색, 바닥글, 본문 섹션 |</p>
-<p>| 부드러운 헤어라인 | 1px `rgba(0, 0, 0, 0.08)` 테두리 | 유틸리티 카드, 하위 탐색 젖빛 유리 분리기 |</p>
-<p>| 배경 흐림 | `backdrop-filter: blur(N)` 양피지 80% | 하위 탐색 및 iPhone은 부동 고정 막대를 구매합니다 |</p>
-<p>| 제품 섀도우 | _`rgba(0, 0, 0, 0.22) 3px 5px 30px 0` | 제품 렌더링이 표면에 놓여 있음(시스템에서 유일하게 실제 "그림자") |</p>
-<p>**그림자 철학.** Apple은 **정확히 하나의** 그림자를 사용하며 사진 제품 이미지에 적용됩니다. 카드나 버튼, 텍스트에는 적용되지 않습니다. UI의 상승은 (a) 표면 색상 변경(밝은 타일 ← 어두운 타일) 및 (b) 고정 막대의 배경 흐림으로 인해 발생합니다. 단일 그림자는 UI 계층 구조가 아니라 제품에 무게를 부여하는 것입니다.</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>플랫</td><td>그림자 없음, 테두리 없음</td><td>풀 블리드 타일, 전역 탐색, 바닥글, 본문 섹션</td></tr><tr><td>부드러운 헤어라인</td><td>1px <code>rgba(0, 0, 0, 0.08)</code> 테두리</td><td>유틸리티 카드, 하위 탐색 젖빛 유리 분리기</td></tr><tr><td>배경 흐림</td><td><code>backdrop-filter: blur(N)</code> 양피지 80%</td><td>하위 탐색 및 iPhone은 부동 고정 막대를 구매합니다</td></tr><tr><td>제품 섀도우</td><td>_<code>rgba(0, 0, 0, 0.22) 3px 5px 30px 0</code></td><td>제품 렌더링이 표면에 놓여 있음(시스템에서 유일하게 실제 "그림자")</td></tr></tbody></table>
+<p><strong>그림자 철학.</strong> Apple은 <strong>정확히 하나의</strong> 그림자를 사용하며 사진 제품 이미지에 적용됩니다. 카드나 버튼, 텍스트에는 적용되지 않습니다. UI의 상승은 (a) 표면 색상 변경(밝은 타일 ← 어두운 타일) 및 (b) 고정 막대의 배경 흐림으로 인해 발생합니다. 단일 그림자는 UI 계층 구조가 아니라 제품에 무게를 부여하는 것입니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
-<li>**환경 페이지(사진 비스타)의 대기 이미지**는 분위기를 제공합니다. CSS 그라데이션이 포함되지 않았습니다.</li>
-<li>**가장자리에서 가장자리 타일 교체**는 경계나 그림자 없이 리듬을 만듭니다. 색상 변경 자체가 구분선입니다.</li>
-<li>**배경 필터 흐림**은 `` 및 ``에서 장식용이 아닌 기능적인 '콘텐츠 위에 떠 있는' 효과를 만듭니다.</li>
+<li><strong>환경 페이지(사진 비스타)의 대기 이미지</strong>는 분위기를 제공합니다. CSS 그라데이션이 포함되지 않았습니다.</li>
+<li><strong>가장자리에서 가장자리 타일 교체</strong>는 경계나 그림자 없이 리듬을 만듭니다. 색상 변경 자체가 구분선입니다.</li>
+<li><strong>배경 필터 흐림</strong>은 <code>{component.sub-nav-frosted}</code> 및 <code>{component.floating-sticky-bar}</code>에서 장식용이 아닌 기능적인 '콘텐츠 위에 떠 있는' 효과를 만듭니다.</li>
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 0픽셀 | 풀 블리드 제품 타일(코너 라운딩 없음) |</p>
-<p>| _`` | 5픽셀 | 미묘한 칩 스타일로 지정된 인라인 링크(드물게) |</p>
-<p>| _`` | 8픽셀 | 어두운 유틸리티 버튼(로그인, 가방), 인라인 카드 이미지 |</p>
-<p>| _`` | 11px | 화이트 펄 버튼 캡슐 |</p>
-<p>| _`` | 18px | 유틸리티 카드, 액세서리 그리드 카드 저장 |</p>
-<p>| _`` | 9999px | 기본 파란색 알약 CTA, 하위 탐색 구매 버튼, 구성 옵션 칩, 검색 입력 - 시그니처 Apple 알약 |</p>
-<p>| _`` | 9999px / 50% | 사진 위에 떠다니는 원형 제어 칩 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>풀 블리드 제품 타일(코너 라운딩 없음)</td></tr><tr><td>_<code>{rounded.xs}</code></td><td>5픽셀</td><td>미묘한 칩 스타일로 지정된 인라인 링크(드물게)</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>8픽셀</td><td>어두운 유틸리티 버튼(로그인, 가방), 인라인 카드 이미지</td></tr><tr><td>_<code>{rounded.md}</code></td><td>11px</td><td>화이트 펄 버튼 캡슐</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>18px</td><td>유틸리티 카드, 액세서리 그리드 카드 저장</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>기본 파란색 알약 CTA, 하위 탐색 구매 버튼, 구성 옵션 칩, 검색 입력 - 시그니처 Apple 알약</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px / 50%</td><td>사진 위에 떠다니는 원형 제어 칩</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
 <ul>
-<li>**히어로 이미지**: 홈페이지에서 풀 블리드, 21:9 이상; 환경 및 상점 페이지의 경우 16:9입니다. 제품 렌더링은 사진처럼 사실적이며 종종 타일 배경이 되는 색조 표면에서 촬영됩니다.</li>
-<li>**제품 렌더링**: 투명도가 있는 PNG/WebP; 표면 타일 위에 놓고 시스템 그림자를 선택하세요.</li>
-<li>**액세서리 그리드**: ``(18px) 반경에서 정사각형 1:1 자르기, 밝은 중립 배경, 20~40px 내부 패딩으로 중앙에 제품 배치.</li>
-<li>**히어로 타일에는 둥근 이미지가 없습니다** — 이미지는 풀 블리드 직사각형입니다. 반올림(``, ``)은 인라인 카드 이미지에만 나타납니다.</li>
-<li>모든 중단점에서 반응형 `srcset` 및 `sizes`을 통한 지연 로딩; CDN에 최적화된 WebP.</li>
+<li><strong>히어로 이미지</strong>: 홈페이지에서 풀 블리드, 21:9 이상; 환경 및 상점 페이지의 경우 16:9입니다. 제품 렌더링은 사진처럼 사실적이며 종종 타일 배경이 되는 색조 표면에서 촬영됩니다.</li>
+<li><strong>제품 렌더링</strong>: 투명도가 있는 PNG/WebP; 표면 타일 위에 놓고 시스템 그림자를 선택하세요.</li>
+<li><strong>액세서리 그리드</strong>: <code>{rounded.lg}</code>(18px) 반경에서 정사각형 1:1 자르기, 밝은 중립 배경, 20~40px 내부 패딩으로 중앙에 제품 배치.</li>
+<li><strong>히어로 타일에는 둥근 이미지가 없습니다</strong> — 이미지는 풀 블리드 직사각형입니다. 반올림(<code>{rounded.sm}</code>, <code>{rounded.lg}</code>)은 인라인 카드 이미지에만 나타납니다.</li>
+<li>모든 중단점에서 반응형 <code>srcset</code> 및 <code>sizes</code>을 통한 지연 로딩; CDN에 최적화된 WebP.</li>
 </ul>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">상단 탐색</h4>
-<p>**`global-nav`** — 모든 페이지 상단에 고정된 매우 얇은 검정색 탐색 모음입니다. 배경 ``, 높이 44px, 텍스트 `` ``(12px / 400 / -0.12px 추적). 링크는 조용하고 ~20px 간격으로 상단을 가로지르며 연결됩니다. 오른쪽 정렬 클러스터: 검색, 가방 아이콘 — 항상 표시됩니다. 모바일에서는 ~834px 및 Apple 로고 중앙에서 햄버거로 축소됩니다.</p>
-<p>**`sub-nav-frosted`** — 전역 탐색 아래에 고정되는 표면별 탐색입니다. 배경 필터 흐림을 사용하여 불투명도 80%의 배경 ``, 반투명 유리 효과 생성. 높이 52px. 왼쪽 콘텐츠: ``(21px/600)의 제품 카테고리 이름("iPhone", "Store", "Accessories"). 콘텐츠 오른쪽: ``(14px)의 인라인 탐색 링크, 영구 ``("구매") 또는 유틸리티 링크로 끝남.</p>
+<p><strong><code>global-nav</code></strong> — 모든 페이지 상단에 고정된 매우 얇은 검정색 탐색 모음입니다. 배경 <code>{colors.surface-black}</code>, 높이 44px, 텍스트 <code>{colors.on-dark}</code> <code>{typography.nav-link}</code>(12px / 400 / -0.12px 추적). 링크는 조용하고 ~20px 간격으로 상단을 가로지르며 연결됩니다. 오른쪽 정렬 클러스터: 검색, 가방 아이콘 — 항상 표시됩니다. 모바일에서는 ~834px 및 Apple 로고 중앙에서 햄버거로 축소됩니다.</p>
+<p><strong><code>sub-nav-frosted</code></strong> — 전역 탐색 아래에 고정되는 표면별 탐색입니다. 배경 필터 흐림을 사용하여 불투명도 80%의 배경 <code>{colors.canvas-parchment}</code>, 반투명 유리 효과 생성. 높이 52px. 왼쪽 콘텐츠: <code>{typography.tagline}</code>(21px/600)의 제품 카테고리 이름("iPhone", "Store", "Accessories"). 콘텐츠 오른쪽: <code>{typography.button-utility}</code>(14px)의 인라인 탐색 링크, 영구 <code>{component.button-primary}</code>("구매") 또는 유틸리티 링크로 끝남.</p>
 <h4 class="md-h4">버튼</h4>
-<p>_**`button-primary`** — 시그니처 Apple 액션입니다. 배경 ``(Action Blue #0066cc), 텍스트 `` in ``(SF Pro Text 17px / 400), 둥근 ``(전체 알약 — 캡슐 모양), 패딩 11px × 22px. 전체 알약 반경은 브랜드 행동 신호입니다.</p>
+<p><strong><code>button-primary</code></strong> — 시그니처 Apple 액션입니다. 배경 <code>{colors.primary}</code>(Action Blue #0066cc), 텍스트 <code>{colors.on-primary}</code> in <code>{typography.body}</code>(SF Pro Text 17px / 400), 둥근 <code>{rounded.pill}</code>(전체 알약 — 캡슐 모양), 패딩 11px × 22px. 전체 알약 반경은 브랜드 행동 신호입니다.</p>
 <ul>
-<li>활성 상태: `` — `transform: scale(0.95)`(시스템 전체의 마이크로 상호작용).</li>
-<li>포커스 상태: `` — 2px 실선 `` 윤곽선.</li>
+<li>활성 상태: <code>{component.button-primary-active}</code> — <code>transform: scale(0.95)</code>(시스템 전체의 마이크로 상호작용).</li>
+<li>포커스 상태: <code>{component.button-primary-focus}</code> — 2px 실선 <code>{colors.primary-focus}</code> 윤곽선.</li>
 </ul>
-<p>**`button-secondary-pill`** — 두 개의 파란색 알약이 함께 나타날 때 두 번째 CTA로 사용됩니다("자세히 알아보기" / "구매"). 배경 투명, 텍스트 ``, 1px 단색 `` 테두리, 둥근 ``, 패딩 11px × 22px. "유령 알약"으로 읽습니다.</p>
-<p>**`button-dark-utility`** — 전역 탐색 작업(로그인, 가방, 언어 선택기). 배경 ``(#1d1d1f), ``(14px / 400 / -0.224px 추적)의 텍스트 ``, 반올림 ``(8px), 패딩 8px × 15px. 활성 상태는 `transform: scale(0.95)`.</p>을 통해 축소됩니다.
-<p>**`button-pearl-capsule`** — 제품 카드 보조 버튼입니다. 배경 ``(#fafafc), ``(14px)의 텍스트 ``, 3px 실선 `` 테두리(보이는 선이 아닌 부드러운 링 역할), 둥근 ``(11px), 패딩 8px × 14px.</p>
-<p>**`button-store-hero`** — 스토어 히어로 화면에 사용되는 더 큰 기본 CTA입니다. ``과 동일한 Action Blue + Paper White이지만 ``(18px / 300 - 희귀한 가중치 300에 유의) 및 약간 더 많은 패딩(14px × 28px)을 사용합니다. 매장 방문 시 드물게 사용됩니다.</p>
-<p>**`button-icon-circular`** — 사진 위에 떠 있습니다. 44 × 44px, 배경 `` ~64% 알파, 아이콘 ``, 반올림 ``. 캐러셀 컨트롤, 닫기 버튼, 이미지 내 컨트롤(iPhone 구매 페이지의 제품 이미지 썸네일)에 사용됩니다.</p>
-<p>**`text-link`** — ``의 인라인 본문 링크(액션 블루). 문맥에 따라 밑줄이 그어지거나 밑줄이 그어지지 않습니다.</p>
-<p>**`text-link-on-dark`** — ``(스카이 링크 블루 #2997ff)의 어두운 타일에 있는 인라인 본문 링크 — 액션 블루가 ``.</p>에 대해 사라집니다.
+<p><strong><code>button-secondary-pill</code></strong> — 두 개의 파란색 알약이 함께 나타날 때 두 번째 CTA로 사용됩니다("자세히 알아보기" / "구매"). 배경 투명, 텍스트 <code>{colors.primary}</code>, 1px 단색 <code>{colors.primary}</code> 테두리, 둥근 <code>{rounded.pill}</code>, 패딩 11px × 22px. "유령 알약"으로 읽습니다.</p>
+<p><strong><code>button-dark-utility</code></strong> — 전역 탐색 작업(로그인, 가방, 언어 선택기). 배경 <code>{colors.ink}</code>(#1d1d1f), <code>{colors.on-dark}</code>(14px / 400 / -0.224px 추적)의 텍스트 <code>{typography.button-utility}</code>, 반올림 <code>{rounded.sm}</code>(8px), 패딩 8px × 15px. 활성 상태는 <code>transform: scale(0.95)</code>.</p>을 통해 축소됩니다.
+<p><strong><code>button-pearl-capsule</code></strong> — 제품 카드 보조 버튼입니다. 배경 <code>{colors.surface-pearl}</code>(#fafafc), <code>{colors.ink-muted-80}</code>(14px)의 텍스트 <code>{typography.caption}</code>, 3px 실선 <code>{colors.divider-soft}</code> 테두리(보이는 선이 아닌 부드러운 링 역할), 둥근 <code>{rounded.md}</code>(11px), 패딩 8px × 14px.</p>
+<p><strong><code>button-store-hero</code></strong> — 스토어 히어로 화면에 사용되는 더 큰 기본 CTA입니다. <code>{component.button-primary}</code>과 동일한 Action Blue + Paper White이지만 <code>{typography.button-large}</code>(18px / 300 - 희귀한 가중치 300에 유의) 및 약간 더 많은 패딩(14px × 28px)을 사용합니다. 매장 방문 시 드물게 사용됩니다.</p>
+<p><strong><code>button-icon-circular</code></strong> — 사진 위에 떠 있습니다. 44 × 44px, 배경 <code>{colors.surface-chip-translucent}</code> ~64% 알파, 아이콘 <code>{colors.ink}</code>, 반올림 <code>{rounded.full}</code>. 캐러셀 컨트롤, 닫기 버튼, 이미지 내 컨트롤(iPhone 구매 페이지의 제품 이미지 썸네일)에 사용됩니다.</p>
+<p><strong><code>text-link</code></strong> — <code>{colors.primary}</code>의 인라인 본문 링크(액션 블루). 문맥에 따라 밑줄이 그어지거나 밑줄이 그어지지 않습니다.</p>
+<p><strong><code>text-link-on-dark</code></strong> — <code>{colors.primary-on-dark}</code>(스카이 링크 블루 #2997ff)의 어두운 타일에 있는 인라인 본문 링크 — 액션 블루가 <code>{colors.surface-tile-1}</code>.</p>에 대해 사라집니다.
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`product-tile-light`** — 풀 블리드 조명 타일. 배경 ``(흰색), 텍스트 ``, 둥근 ``(0 — 타일이 가장자리에 닿음), 수직 패딩 ``(80px). 중앙 스택: ``(40px/600)의 제품 이름 → ``(28px/400)의 한 줄 태그라인 → 2개의 `` CTA("자세히 알아보기"/ "구매") → 제품 렌더링이 시스템 그림자와 함께 표면에 놓여 있습니다.</p>
-<p>_**`product-tile-parchment`** — ``과 동일하지만 ``(#f5f5f7)에 있습니다. 두 개의 연속된 흰색 타일을 부수는 데 사용됩니다.</p>
-<p>**`product-tile-dark`** — 풀 블리드 어두운 타일. 배경 ``(#272729), 텍스트 ``, 둥근 ``, 세로 패딩 ``(80px). 밝은 타일과 동일한 콘텐츠 스택이지만 인라인 복사의 경우 `` 및 ``(Action Blue는 여전히 어두운 표면에서 작동함)이 있습니다. 홈페이지 제품 그리드에서 교대로 어두운 띠로 사용됩니다.</p>
-<p>_**`product-tile-dark-2`** — ``(#2a2a2c)의 변형입니다. 어두운 타일이 `` 바로 위 또는 아래에 위치하여 미세한 밝기 변화를 통해 가장 희미한 분리를 만드는 데 사용됩니다.</p>
-<p>_**`product-tile-dark-3`** — ``(#252527)의 변형입니다. 스택 하단과 삽입된 비디오/플레이어 프레임에 사용됩니다.</p>
-<p>**`store-utility-card`** — 매장 그리드 및 액세서리 그리드에 사용됩니다. 배경 ``(흰색), 1px 단색 `` 테두리, 둥근 ``(18px), 패딩 ``(24px). 상단: 제품 이미지(내부 이미지 반경이 ``(8px)인 1:1 자르기). 아래: ``(17px/600)의 제품 이름, ``(17px/400)의 가격 및 ``("구매" 또는 "자세히 알아보기"). 기본적으로 그림자가 없습니다. 제품 렌더링 자체는 시스템 제품 섀도우를 전달합니다.</p>
-<p>_**`configurator-option-chip`** — iPhone 17 Pro 구매 페이지에 사용되는 알약 모양의 탭 가능한 셀입니다. 배경 ``, ``의 텍스트 ``, 반올림 ``, 패딩 12px × 16px. 작은 제품 썸네일 + 라벨 + 가격 델타가 포함되어 있습니다. 행당 4~5개의 옵션이 그리드로 배열되어 있습니다.</p>
-<p>**`configurator-option-chip-selected`** — 선택된 상태. 테두리가 2px 솔리드 ``으로 업그레이드되었습니다. 같은 모양, 같은 내용.</p>
-<p>_**`environment-quote-card`** — 환경 페이지에 특화된 사진 캔버스 히어로입니다. 대체 색상으로 ``을 사용하는 어두운 사진 배경(새벽의 산 전망), ``(40px)의 중앙 흰색 텍스트 헤드라인, 헤드라인 위의 작은 녹색 "Apple 2030" 그림 문자 로고, 아래 단일 ``. 패딩 ``(80px).</p>
-<p>_**`floating-sticky-bar`** — 스크롤하는 동안 iPhone 17 Pro 구매 페이지의 뷰포트 하단에 떠 있습니다. 배경 `` 불투명도 80%, `backdrop-filter: blur(N)`, 높이 64px, 패딩 12px × 32px. 왼쪽: `` 단위의 총 실행 가격. 오른쪽: `` ("가방에 담기").</p>
+<p><strong><code>product-tile-light</code></strong> — 풀 블리드 조명 타일. 배경 <code>{colors.canvas}</code>(흰색), 텍스트 <code>{colors.ink}</code>, 둥근 <code>{rounded.none}</code>(0 — 타일이 가장자리에 닿음), 수직 패딩 <code>{spacing.section}</code>(80px). 중앙 스택: <code>{typography.display-lg}</code>(40px/600)의 제품 이름 → <code>{typography.lead}</code>(28px/400)의 한 줄 태그라인 → 2개의 <code>{component.button-primary}</code> CTA("자세히 알아보기"/ "구매") → 제품 렌더링이 시스템 그림자와 함께 표면에 놓여 있습니다.</p>
+<p><strong><code>product-tile-parchment</code></strong> — <code>{component.product-tile-light}</code>과 동일하지만 <code>{colors.canvas-parchment}</code>(#f5f5f7)에 있습니다. 두 개의 연속된 흰색 타일을 부수는 데 사용됩니다.</p>
+<p><strong><code>product-tile-dark</code></strong> — 풀 블리드 어두운 타일. 배경 <code>{colors.surface-tile-1}</code>(#272729), 텍스트 <code>{colors.on-dark}</code>, 둥근 <code>{rounded.none}</code>, 세로 패딩 <code>{spacing.section}</code>(80px). 밝은 타일과 동일한 콘텐츠 스택이지만 인라인 복사의 경우 <code>{component.text-link-on-dark}</code> 및 <code>{component.button-primary}</code>(Action Blue는 여전히 어두운 표면에서 작동함)이 있습니다. 홈페이지 제품 그리드에서 교대로 어두운 띠로 사용됩니다.</p>
+<p><strong><code>product-tile-dark-2</code></strong> — <code>{colors.surface-tile-2}</code>(#2a2a2c)의 변형입니다. 어두운 타일이 <code>{component.product-tile-dark}</code> 바로 위 또는 아래에 위치하여 미세한 밝기 변화를 통해 가장 희미한 분리를 만드는 데 사용됩니다.</p>
+<p><strong><code>product-tile-dark-3</code></strong> — <code>{colors.surface-tile-3}</code>(#252527)의 변형입니다. 스택 하단과 삽입된 비디오/플레이어 프레임에 사용됩니다.</p>
+<p><strong><code>store-utility-card</code></strong> — 매장 그리드 및 액세서리 그리드에 사용됩니다. 배경 <code>{colors.canvas}</code>(흰색), 1px 단색 <code>{colors.hairline}</code> 테두리, 둥근 <code>{rounded.lg}</code>(18px), 패딩 <code>{spacing.lg}</code>(24px). 상단: 제품 이미지(내부 이미지 반경이 <code>{rounded.sm}</code>(8px)인 1:1 자르기). 아래: <code>{typography.body-strong}</code>(17px/600)의 제품 이름, <code>{typography.body}</code>(17px/400)의 가격 및 <code>{component.text-link}</code>("구매" 또는 "자세히 알아보기"). 기본적으로 그림자가 없습니다. 제품 렌더링 자체는 시스템 제품 섀도우를 전달합니다.</p>
+<p><strong><code>configurator-option-chip</code></strong> — iPhone 17 Pro 구매 페이지에 사용되는 알약 모양의 탭 가능한 셀입니다. 배경 <code>{colors.canvas}</code>, <code>{colors.ink}</code>의 텍스트 <code>{typography.caption}</code>, 반올림 <code>{rounded.pill}</code>, 패딩 12px × 16px. 작은 제품 썸네일 + 라벨 + 가격 델타가 포함되어 있습니다. 행당 4~5개의 옵션이 그리드로 배열되어 있습니다.</p>
+<p><strong><code>configurator-option-chip-selected</code></strong> — 선택된 상태. 테두리가 2px 솔리드 <code>{colors.primary-focus}</code>으로 업그레이드되었습니다. 같은 모양, 같은 내용.</p>
+<p><strong><code>environment-quote-card</code></strong> — 환경 페이지에 특화된 사진 캔버스 히어로입니다. 대체 색상으로 <code>{colors.surface-tile-1}</code>을 사용하는 어두운 사진 배경(새벽의 산 전망), <code>{typography.display-lg}</code>(40px)의 중앙 흰색 텍스트 헤드라인, 헤드라인 위의 작은 녹색 "Apple 2030" 그림 문자 로고, 아래 단일 <code>{component.button-primary}</code>. 패딩 <code>{spacing.section}</code>(80px).</p>
+<p><strong><code>floating-sticky-bar</code></strong> — 스크롤하는 동안 iPhone 17 Pro 구매 페이지의 뷰포트 하단에 떠 있습니다. 배경 <code>{colors.canvas-parchment}</code> 불투명도 80%, <code>backdrop-filter: blur(N)</code>, 높이 64px, 패딩 12px × 32px. 왼쪽: <code>{typography.body}</code> 단위의 총 실행 가격. 오른쪽: <code>{component.button-primary}</code> ("가방에 담기").</p>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`search-input`** — 액세서리 검색 입력입니다. 배경 ``, 텍스트 `` ``(17px), 1px 실선 `rgba(0, 0, 0, 0.08)` 테두리, 둥근 ``(전체 알약 - 검색도 알약 모양이며 CTA 문법과 일치), 패딩 12px × 20px, 높이 44px. 주요 아이콘: 14px의 문자 검색, 음소거된 색조.</p>
+<p><strong><code>search-input</code></strong> — 액세서리 검색 입력입니다. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code> <code>{typography.body}</code>(17px), 1px 실선 <code>rgba(0, 0, 0, 0.08)</code> 테두리, 둥근 <code>{rounded.pill}</code>(전체 알약 - 검색도 알약 모양이며 CTA 문법과 일치), 패딩 12px × 20px, 높이 44px. 주요 아이콘: 14px의 문자 검색, 음소거된 색조.</p>
 <p>분석된 페이지에는 오류 및 유효성 검사 상태가 표시되지 않았습니다.</p>
 <h4 class="md-h4">바닥글</h4>
-<p>_**`footer`** — 배경 ``(#f5f5f7), 텍스트 ``. ``의 링크 열(17px / 400 / 2.41 줄 높이 — 완화된 행간이 조밀한 열을 스캔 가능하게 만드는 것입니다). ``(14px/600)의 열 제목입니다. `` 텍스트가 포함된 ``(12px/400)의 맨 아래에 있는 법적 행입니다. 세로 패딩 64px.</p>
+<p><strong><code>footer</code></strong> — 배경 <code>{colors.canvas-parchment}</code>(#f5f5f7), 텍스트 <code>{colors.ink-muted-80}</code>. <code>{typography.dense-link}</code>의 링크 열(17px / 400 / 2.41 줄 높이 — 완화된 행간이 조밀한 열을 스캔 가능하게 만드는 것입니다). <code>{typography.caption-strong}</code>(14px/600)의 열 제목입니다. <code>{typography.fine-print}</code> 텍스트가 포함된 <code>{colors.ink-muted-48}</code>(12px/400)의 맨 아래에 있는 법적 행입니다. 세로 패딩 64px.</p>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>링크, 알약 CTA, 초점 신호 등 모든 대화형 요소에 ``(Action Blue #0066cc)를 사용하세요. 단일 악센트는 협상할 수 없습니다.</li>
-<li>음수 문자 간격(`-0.28 → -0.374px`)을 사용하여 `` 또는 ``에 헤드라인을 설정하여 "Apple Tight" 시그니처를 얻습니다.</li>
-<li>16px가 아닌 ``(17px / 400 / 1.47 / -0.374px)에서 본문 복사를 실행하세요. 추가 픽셀은 브랜드의 읽기 속도를 정의합니다.</li>
-<li>풀 블리드 섹션 리듬의 경우 ``(또는 양피지) 및 ``을 대체합니다. 색상 변경은 구분선입니다.</li>
-<li>기본 파란색 CTA 및 "작업"으로 읽어야 하는 기타 요소(구성기 칩, 검색 입력, 고정 막대 CTA)에 대해 ``을 예약하세요.</li>
-<li>단일 제품 그림자(`rgba(0, 0, 0, 0.22) 3px 5px 30px`)는 표면에 있는 제품 렌더링에만 적용하고 카드, 버튼 또는 텍스트에는 적용하지 마세요.</li>
-<li>모든 버튼의 활성/누름 상태로 `transform: scale(0.95)`을 사용하세요. 이는 시스템 전체의 마이크로 상호 작용입니다.</li>
-<li>전역 탐색 유지 ``(진짜 검정색) — 대부분의 페이지에 순수한 검정색이 나타나는 유일한 위치입니다.</li>
+<li>링크, 알약 CTA, 초점 신호 등 모든 대화형 요소에 <code>{colors.primary}</code>(Action Blue #0066cc)를 사용하세요. 단일 악센트는 협상할 수 없습니다.</li>
+<li>음수 문자 간격(<code>{typography.hero-display}</code>)을 사용하여 <code>{typography.display-lg}</code> 또는 <code>-0.28 → -0.374px</code>에 헤드라인을 설정하여 "Apple Tight" 시그니처를 얻습니다.</li>
+<li>16px가 아닌 <code>{typography.body}</code>(17px / 400 / 1.47 / -0.374px)에서 본문 복사를 실행하세요. 추가 픽셀은 브랜드의 읽기 속도를 정의합니다.</li>
+<li>풀 블리드 섹션 리듬의 경우 <code>{component.product-tile-light}</code>(또는 양피지) 및 <code>{component.product-tile-dark}</code>을 대체합니다. 색상 변경은 구분선입니다.</li>
+<li>기본 파란색 CTA 및 "작업"으로 읽어야 하는 기타 요소(구성기 칩, 검색 입력, 고정 막대 CTA)에 대해 <code>{rounded.pill}</code>을 예약하세요.</li>
+<li>단일 제품 그림자(<code>rgba(0, 0, 0, 0.22) 3px 5px 30px</code>)는 표면에 있는 제품 렌더링에만 적용하고 카드, 버튼 또는 텍스트에는 적용하지 마세요.</li>
+<li>모든 버튼의 활성/누름 상태로 <code>transform: scale(0.95)</code>을 사용하세요. 이는 시스템 전체의 마이크로 상호 작용입니다.</li>
+<li>전역 탐색 유지 <code>{colors.surface-black}</code>(진짜 검정색) — 대부분의 페이지에 순수한 검정색이 나타나는 유일한 위치입니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
-<li>두 번째 강조 색상을 도입하지 마세요. 모든 "클릭하세요" 신호는 ``(액션 블루)입니다.</li>
+<li>두 번째 강조 색상을 도입하지 마세요. 모든 "클릭하세요" 신호는 <code>{colors.primary}</code>(액션 블루)입니다.</li>
 <li>카드, 버튼, 텍스트에 그림자를 추가하지 마세요. 그림자는 제품 이미지용으로 예약되어 있습니다.</li>
 <li>그라데이션을 장식용 배경으로 사용하지 마세요. 분위기는 사진에서 나옵니다.</li>
 <li>Don't set body copy at weight 500 — Apple's ladder is 300 / 400 / 600 / 700, with 500 deliberately absent. 본문은 항상 400입니다. 강한 인라인은 600입니다. 디스플레이는 600입니다.</li>
 <li>풀 블리드 타일을 둥글게 하지 마십시오. 타일은 직사각형이고 가장자리가 맞닿아 있습니다. 색상 변경은 구분선입니다.</li>
 <li>본문의 줄 높이를 1.47 미만으로 조이지 마세요. 편집 선두는 브랜드의 일부입니다.</li>
-<li>반경 문법을 혼합하지 마십시오. 컴팩트 유틸리티의 경우 ``, 유틸리티 카드의 경우 ``, 알약의 경우 ``을 사용하고 그 사이에는 아무것도 사용하지 마십시오(드문 `` 진주 버튼 제외).</li>
-<li>밝은 표면에는 ``(스카이 링크 블루)을 사용하지 마세요. 어두운 타일 전용 변형입니다. Action Blue는 밝은 표면에 적합합니다.</li>
+<li>반경 문법을 혼합하지 마십시오. 컴팩트 유틸리티의 경우 <code>{rounded.sm}</code>, 유틸리티 카드의 경우 <code>{rounded.lg}</code>, 알약의 경우 <code>{rounded.pill}</code>을 사용하고 그 사이에는 아무것도 사용하지 마십시오(드문 <code>{rounded.md}</code> 진주 버튼 제외).</li>
+<li>밝은 표면에는 <code>{colors.primary-on-dark}</code>(스카이 링크 블루)을 사용하지 마세요. 어두운 타일 전용 변형입니다. Action Blue는 밝은 표면에 적합합니다.</li>
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 소형 전화기 | ≤ 419px | 단일 열 타일; 하위 탐색은 카테고리 이름 + 기본 CTA로만 축소됩니다. hero typography drops to 28px |</p>
-<p>| 전화 | 420~640px | 단일 열 스택; 제품은 타일 너비의 80%까지 크기를 렌더링합니다. 영웅 h1이 34px로 떨어짐 |</p>
-<p>| 대형 전화기 | 641~735px | 타일이 더 단단한 패딩으로 전환됩니다(세로 48px 대 80px). 작은 글씨로 인쇄된 포장지 |</p>
-<p>| 태블릿 초상화 | 736~833px | 글로벌 탐색이 햄버거로 축소됩니다. 하위 탐색은 카테고리 칩을 숨기고 기본 CTA를 유지합니다 |</p>
-<p>| 태블릿 풍경 | 834~1023px | 전역 탐색은 완전히 확장되어 반환됩니다. 3열 유틸리티 그리드가 2열로 됨 |</p>
-<p>| 소형 데스크탑 | 1024~1068px | 제품 타일은 여백 홈통이 있는 2/3 너비를 사용합니다. 영웅 h1은 40px로 유지됩니다 |</p>
-<p>| 데스크탑 | 1069~1440px | 전체 레이아웃; 4-5개의 기둥 저장소 그리드; 콘텐츠 최대 1440px |</p>
-<p>| 와이드 데스크탑 | ≥ 1441px | 콘텐츠는 1440px로 잠기고 여백은 추가 너비를 흡수합니다 |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>소형 전화기</td><td>≤ 419px</td><td>단일 열 타일; 하위 탐색은 카테고리 이름 + 기본 CTA로만 축소됩니다. hero typography drops to 28px</td></tr><tr><td>전화</td><td>420~640px</td><td>단일 열 스택; 제품은 타일 너비의 80%까지 크기를 렌더링합니다. 영웅 h1이 34px로 떨어짐</td></tr><tr><td>대형 전화기</td><td>641~735px</td><td>타일이 더 단단한 패딩으로 전환됩니다(세로 48px 대 80px). 작은 글씨로 인쇄된 포장지</td></tr><tr><td>태블릿 초상화</td><td>736~833px</td><td>글로벌 탐색이 햄버거로 축소됩니다. 하위 탐색은 카테고리 칩을 숨기고 기본 CTA를 유지합니다</td></tr><tr><td>태블릿 풍경</td><td>834~1023px</td><td>전역 탐색은 완전히 확장되어 반환됩니다. 3열 유틸리티 그리드가 2열로 됨</td></tr><tr><td>소형 데스크탑</td><td>1024~1068px</td><td>제품 타일은 여백 홈통이 있는 2/3 너비를 사용합니다. 영웅 h1은 40px로 유지됩니다</td></tr><tr><td>데스크탑</td><td>1069~1440px</td><td>전체 레이아웃; 4-5개의 기둥 저장소 그리드; 콘텐츠 최대 1440px</td></tr><tr><td>와이드 데스크탑</td><td>≥ 1441px</td><td>콘텐츠는 1440px로 잠기고 여백은 추가 너비를 흡수합니다</td></tr></tbody></table>
 <p>상담원에게 중요한 구조적 중단점: 1440px(콘텐츠 잠금), 1068px(소형 데스크톱), 833px(태블릿 가로 방향 전환), 734px(태블릿 세로 방향), 640px(휴대폰), 480px(소형 휴대폰)</p>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
-<li>최소 44 × 44픽셀. ``은 ~44 × 100픽셀에 도달합니다(최대 알약 반경을 사용하면 라벨에서 제안하는 것보다 가시적 히트 영역이 더 넉넉해집니다).</li>
-<li>``은(는) 정확히 44 × 44px입니다.</li>
+<li>최소 44 × 44픽셀. <code>{component.button-primary}</code>은 ~44 × 100픽셀에 도달합니다(최대 알약 반경을 사용하면 라벨에서 제안하는 것보다 가시적 히트 영역이 더 넉넉해집니다).</li>
+<li><code>{component.button-icon-circular}</code>은(는) 정확히 44 × 44px입니다.</li>
 <li>전역 탐색 유틸리티 링크는 더 작습니다(~32 × 80px). 이는 정밀한 데스크톱 작업이기 때문에 의도적으로 더 좁은 대상에 위치하며 모바일 햄버거는 833px 이하에서 링크를 대체합니다.</li>
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**전역 탐색**: 데스크탑의 전체 수평 링크 행 → 834px 이하에서 Apple 로고 + 햄버거 + 가방 아이콘으로 축소됩니다.</li>
-<li>**Sub-nav**: category name + inline links + primary CTA → category name + primary CTA only at mobile; 인라인 링크가 햄버거 트레이로 이동합니다.</li>
-<li>**제품 타일**: 834px에서 2열에서 1열로 스택됩니다. 소형 휴대폰에서는 수직 패딩이 80px → 48px로 조여집니다.</li>
-<li>**유틸리티 그리드**(스토어, 액세서리): 5열 → 4열(1440px) → 3열(1068px) → 2열(834px) → 1열(640px).</li>
-<li>**히어로 타이포그래피**: ``(56px) → 1068px에서 ``(40px) → 640px에서 34px → 419px에서 28px.</li>
+<li><strong>전역 탐색</strong>: 데스크탑의 전체 수평 링크 행 → 834px 이하에서 Apple 로고 + 햄버거 + 가방 아이콘으로 축소됩니다.</li>
+<li><strong>Sub-nav</strong>: category name + inline links + primary CTA → category name + primary CTA only at mobile; 인라인 링크가 햄버거 트레이로 이동합니다.</li>
+<li><strong>제품 타일</strong>: 834px에서 2열에서 1열로 스택됩니다. 소형 휴대폰에서는 수직 패딩이 80px → 48px로 조여집니다.</li>
+<li><strong>유틸리티 그리드</strong>(스토어, 액세서리): 5열 → 4열(1440px) → 3열(1068px) → 2열(834px) → 1열(640px).</li>
+<li><strong>히어로 타이포그래피</strong>: <code>{typography.hero-display}</code>(56px) → 1068px에서 <code>{typography.display-lg}</code>(40px) → 640px에서 34px → 419px에서 28px.</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
-<li>모든 제품 이미지는 중단점 일치 자르기와 함께 반응형 `srcset`을 사용합니다.</li>
+<li>모든 제품 이미지는 중단점 일치 자르기와 함께 반응형 <code>srcset</code>을 사용합니다.</li>
 <li>영웅 사진은 모바일에서 아트 방향을 바꿀 수 있습니다(예: 환경 페이지의 전망이 모바일에서 더 큰 가로 세로 비율로 잘려 피사체의 프레임이 다르게 구성됨).</li>
 <li>제품 렌더링은 중단점 전체에서 1:1 또는 4:3 화면비를 유지합니다. 배율만 변경됩니다.</li>
 <li>지연 로딩이 기본값입니다. 상단 영웅이 열심히 로드됩니다.</li>
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
-<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 키를 직접 참조합니다(``, ``).</p>
-<p>2. 기존 구성요소의 변형(`-active`, `-focus`, `-2`, `-3`)은 `components:`.</p>에 별도의 항목으로 존재합니다.
-<p>3. 어디서나 ``을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
+<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 키를 직접 참조합니다(<code>{component.product-tile-dark}</code>, <code>{component.search-input}</code>).</p>
+<p>2. 기존 구성요소의 변형(<code>-active</code>, <code>-focus</code>, <code>-2</code>, <code>-3</code>)은 <code>components:</code>.</p>에 별도의 항목으로 존재합니다.
+<p>3. 어디서나 <code>{token.refs}</code>을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
 <p>4. 문서에 마우스를 올리지 마세요. 기본 및 활성/누름 상태만 해당됩니다.</p>
 <p>5. 디스플레이 헤드라인은 음수 문자 간격으로 SF Pro Display 600을 유지합니다. 본문은 SF Pro Text 400을 17px로 유지합니다. 경계는 깨질 수 없습니다.</p>
-<p>6. 단일 그림자(`rgba(0, 0, 0, 0.22) 3px 5px 30px`)는 제품 사진용으로만 예약되어 있습니다.</p>
+<p>6. 단일 그림자(<code>rgba(0, 0, 0, 0.22) 3px 5px 30px</code>)는 제품 사진용으로만 예약되어 있습니다.</p>
 <p>7. 강조가 의심스러운 경우: 크롬을 추가하기 전에 표면을 대체합니다(밝은 타일 → 어두운 타일).</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
 <li>양식 유효성 검사 및 오류 상태가 분석된 페이지에 표시되지 않았습니다. 중립 검색 입력만 문서화되어 있습니다.</li>
-<li>홈페이지에 삽입된 비디오/플레이어 프레임은 ``을 사용합니다. 내부 플레이어 컨트롤은 문서화되어 있지 않습니다(웹 디자인 토큰이 아닌 플랫폼 위젯입니다).</li>
+<li>홈페이지에 삽입된 비디오/플레이어 프레임은 <code>{colors.surface-black}</code>을 사용합니다. 내부 플레이어 컨트롤은 문서화되어 있지 않습니다(웹 디자인 토큰이 아닌 플랫폼 위젯입니다).</li>
 <li>일부 구성요소 이미지는 동적(회전하는 제품 히어로)이며 구체적인 복사본은 표면마다 다릅니다. 구성요소 사양은 회전하는 콘텐츠가 아닌 구조를 지정합니다.</li>
 <li>상점 및 액세서리 유틸리티 카드에 대한 다크 모드 대응 항목은 분석된 페이지에 표시되지 않았습니다. 문서화된 시스템은 Apple이 기본적으로 제공하는 주간/빛이 지배적인 변형입니다.</li>
-<li>대기 사진(환경 페이지 산 풍경)은 디자인 토큰이 아닌 콘텐츠 자산입니다. 문서화된 ``은 구조적 표면만 설명합니다.</li>
-<li>`` 및 ``의 정확한 배경화면 필터 흐림 반경은 플랫폼에 따라 다릅니다. 프로덕션 CSS는 `saturate(180%) blur(20px)`를 일반적인 기준으로 사용하지만 값은 토큰으로 형식화되지 않습니다.</li>
+<li>대기 사진(환경 페이지 산 풍경)은 디자인 토큰이 아닌 콘텐츠 자산입니다. 문서화된 <code>{component.environment-quote-card}</code>은 구조적 표면만 설명합니다.</li>
+<li><code>{component.sub-nav-frosted}</code> 및 <code>{component.floating-sticky-bar}</code>의 정확한 배경화면 필터 흐림 반경은 플랫폼에 따라 다릅니다. 프로덕션 CSS는 <code>saturate(180%) blur(20px)</code>를 일반적인 기준으로 사용하지만 값은 토큰으로 형식화되지 않습니다.</li>
 </ul></div>
     
   </div>
@@ -537,17 +503,15 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Apple's color system, anchored by #0066cc, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Apple's color system, anchored by #0066cc, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Apple's color system, anchored by #0066cc, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/nike">Nike Design System</a></li>
     <li><a href="/ko/companies/uber">Uber Design System</a></li>
     <li><a href="/ko/companies/meta">Meta Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -570,8 +534,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Apple", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Apple에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Appleへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -600,8 +564,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

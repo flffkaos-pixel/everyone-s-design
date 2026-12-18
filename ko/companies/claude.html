@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/claude" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/claude" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/claude" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/claude" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/claude" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Claude 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A warm-canvas editorial interface for Anthropic&#x27;s Claude product. The system anchors on a tinted cream canvas with serif display headlines, warm coral CTAs, and dark navy product surfaces (code editor mockups, model showcase cards). Brand voltage comes from the cream/coral pairing — deliberately warm and humanist where most AI brands use cool blue + slate. Type voice runs a slab-serif display (&quot;Co" data-ko="Anthropic의 Claude 제품을 위한 따뜻한 캔버스 편집 인터페이스입니다. 시스템은 세리프 디스플레이 헤드라인, 따뜻한 산호색 CTA 및 짙은 남색 제품 표면(코드 편집기 모형, 모델 쇼케이스 카드)이 있는 색조 크림 캔버스에 고정됩니다. 브랜드 전압은 크림/산호 조합에서 비롯됩니다. 대부분의 AI 브랜드는 차가운 파란색 + 슬레이트를 사용하는 반면 의도적으로 따뜻하고 인본주의적입니다. Type voice는 h1/h2에 대해 슬랩-세리프 디스플레이(&quot;Copernicus&quot; / Tiempos Headline)를 실행하고 본문에 대해 인본주의적인 산세리프 표시를 실행합니다. 시그니처인 Anthropic 블랙 방사형 스파이크 마크가 워드마크를 고정합니다." data-ja="Anthropic の Claude 製品用の温かみのあるキャンバスの編集インターフェイス。このシステムは、セリフ表示の見出し、温かみのあるコーラルの CTA、ダークネイビーの製品表面 (コード エディターのモックアップ、モデル ショーケース カード) を備えた色合いのクリーム色のキャンバスに固定されています。ブランドのボルテージはクリームとコーラルの組み合わせから生まれます。ほとんどの AI ブランドがクールなブルーとスレートを使用しているのに対し、意図的に温かみとヒューマニズムを感じさせます。タイプボイスは、h1/h2 にスラブセリフ表示 (「コペルニクス」/ティエンポス ヘッドライン) を実行し、ボディにはヒューマニストのサンズを実行します。特徴的な Anthropic の黒い放射状のスパイク マークがワードマークを固定します。">Anthropic의 Claude 제품을 위한 따뜻한 캔버스 편집 인터페이스입니다. 시스템은 세리프 디스플레이 헤드라인, 따뜻한 산호색 CTA 및 짙은 남색 제품 표면(코드 편집기 모형, 모델 쇼케이스 카드)이 있는 색조 크림 캔버스에 고정됩니다. 브랜드 전압은 크림/산호 조합에서 비롯됩니다. 대부분의 AI 브랜드는 차가운 파란색 + 슬레이트를 사용하는 반면 의도적으로 따뜻하고 인본주의적입니다. Type voice는 h1/h2에 대해 슬랩-세리프 디스플레이("Copernicus" / Tiempos Headline)를 실행하고 본문에 대해 인본주의적인 산세리프 표시를 실행합니다. 시그니처인 Anthropic 블랙 방사형 스파이크 마크가 워드마크를 고정합니다.</p>
+    <p class="desc-text" data-lang-content data-en="A warm-canvas editorial interface for Anthropic&#x27;s Claude product. The system anchors on a tinted cream canvas with serif display headlines, warm coral CTAs, and dark navy product surfaces (code editor mockups, model showcase cards). Brand voltage comes from the cream/coral pairing — deliberately warm and humanist where most AI brands use cool blue + slate." data-ko="Anthropic의 Claude 제품을 위한 따뜻한 캔버스 편집 인터페이스입니다. 시스템은 세리프 디스플레이 헤드라인, 따뜻한 산호색 CTA 및 짙은 남색 제품 표면(코드 편집기 모형, 모델 쇼케이스 카드)이 있는 색조 크림 캔버스에 고정됩니다. 브랜드 전압은 크림/산호 조합에서 비롯됩니다. 대부분의 AI 브랜드는 차가운 파란색 + 슬레이트를 사용하는 반면 의도적으로 따뜻하고 인본주의적입니다. Type voice는 h1/h2에 대해 슬랩-세리프 디스플레이(&quot;Copernicus&quot; / Tiempos Headline)를 실행하고 본문에 대해 인본주의적인 산세리프 표시를 실행합니다. 시그니처인 Anthropic 블랙 방사형 스파이크 마크가 워드마크를 고정합니다." data-ja="Anthropic の Claude 製品用の温かみのあるキャンバスの編集インターフェイス。このシステムは、セリフ表示の見出し、温かみのあるコーラルの CTA、ダークネイビーの製品表面 (コード エディターのモックアップ、モデル ショーケース カード) を備えた色合いのクリーム色のキャンバスに固定されています。ブランドのボルテージはクリームとコーラルの組み合わせから生まれます。ほとんどの AI ブランドがクールなブルーとスレートを使用しているのに対し、意図的に温かみとヒューマニズムを感じさせます。タイプボイスは、h1/h2 にスラブセリフ表示 (「コペルニクス」/ティエンポス ヘッドライン) を実行し、ボディにはヒューマニストのサンズを実行します。特徴的な Anthropic の黒い放射状のスパイク マークがワードマークを固定します。">Anthropic의 Claude 제품을 위한 따뜻한 캔버스 편집 인터페이스입니다. 시스템은 세리프 디스플레이 헤드라인, 따뜻한 산호색 CTA 및 짙은 남색 제품 표면(코드 편집기 모형, 모델 쇼케이스 카드)이 있는 색조 크림 캔버스에 고정됩니다. 브랜드 전압은 크림/산호 조합에서 비롯됩니다. 대부분의 AI 브랜드는 차가운 파란색 + 슬레이트를 사용하는 반면 의도적으로 따뜻하고 인본주의적입니다. Type voice는 h1/h2에 대해 슬랩-세리프 디스플레이("Copernicus" / Tiempos Headline)를 실행하고 본문에 대해 인본주의적인 산세리프 표시를 실행합니다. 시그니처인 Anthropic 블랙 방사형 스파이크 마크가 워드마크를 고정합니다.</p>
   </div>
 </header>
 
@@ -281,65 +286,65 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
-<p>Claude.com은 AI 제품 카테고리에서 가장 따뜻하고 편집적인 인터페이스입니다. 기본 분위기는 **틴트 크림 캔버스**(`` — #faf9f5)입니다. 확실히 따뜻하며, 의도적으로 다른 모든 AI 브랜드가 사용하는 시원한 회백색은 아닙니다. 헤드라인은 **StyreneB / Inter** 본문 산세와 쌍을 이루는 음수 문자 간격으로 무게 400에서 **슬랩 세리프 디스플레이**("Copernicus" / Tiempos Headline)를 실행합니다. 이 조합은 SaaS 마케팅 페이지가 아닌 문학 출판물처럼 느껴집니다.</p>
-<p>브랜드 전압은 **크림 + 산호 조합**에서 나옵니다. 산호(`` — #cc785c)는 모든 기본 CTA, 브랜드 워드마크 및 풀 블리드 콜아웃 카드에 사용되는 시그니처 인류적 악센트입니다. 산호는 따뜻하고 약간 조용하며 결코 청록색/파란색이 아닙니다. 이는 OpenAI의 시원한 슬레이트, Google의 포화된 파란색 및 Microsoft의 기업 청록색에 대한 의도적인 반대 위치입니다.</p>
+<p>Claude.com은 AI 제품 카테고리에서 가장 따뜻하고 편집적인 인터페이스입니다. 기본 분위기는 <strong>틴트 크림 캔버스</strong>(<code>{colors.canvas}</code> — #faf9f5)입니다. 확실히 따뜻하며, 의도적으로 다른 모든 AI 브랜드가 사용하는 시원한 회백색은 아닙니다. 헤드라인은 <strong>StyreneB / Inter</strong> 본문 산세와 쌍을 이루는 음수 문자 간격으로 무게 400에서 <strong>슬랩 세리프 디스플레이</strong>("Copernicus" / Tiempos Headline)를 실행합니다. 이 조합은 SaaS 마케팅 페이지가 아닌 문학 출판물처럼 느껴집니다.</p>
+<p>브랜드 전압은 <strong>크림 + 산호 조합</strong>에서 나옵니다. 산호(<code>{colors.primary}</code> — #cc785c)는 모든 기본 CTA, 브랜드 워드마크 및 풀 블리드 콜아웃 카드에 사용되는 시그니처 인류적 악센트입니다. 산호는 따뜻하고 약간 조용하며 결코 청록색/파란색이 아닙니다. 이는 OpenAI의 시원한 슬레이트, Google의 포화된 파란색 및 Microsoft의 기업 청록색에 대한 의도적인 반대 위치입니다.</p>
 <p>시스템에는 페이지별로 교대로 표시되는 세 가지 표면 모드가 있습니다.</p>
-<p>1. **크림 캔버스** (``) — 기본 본체 바닥</p>
-<p>2. **밝은 크림색 카드** (``) — 기능 카드 배경</p>
-<p>3. **다크 네이비 제품 표면** (``) — 코드 편집기 모형, 모델 쇼케이스 카드, 바닥글 앞 CTA, 바닥글 자체</p>
+<p>1. <strong>크림 캔버스</strong> (<code>{colors.canvas}</code>) — 기본 본체 바닥</p>
+<p>2. <strong>밝은 크림색 카드</strong> (<code>{colors.surface-card}</code>) — 기능 카드 배경</p>
+<p>3. <strong>다크 네이비 제품 표면</strong> (<code>{colors.surface-dark}</code>) — 코드 편집기 모형, 모델 쇼케이스 카드, 바닥글 앞 CTA, 바닥글 자체</p>
 <p>어두운 표면은 Claude가 제품 크롬(코드 블록, 터미널 출력, 모델 비교 테이블, 에이전트 흐름 다이어그램)을 보여주는 곳입니다. 크림색과 어두운색의 대비가 페이지의 속도 리듬입니다.</p>
-<p>**주요 특성:**</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>따뜻한 크림색 캔버스(`` — #faf9f5)와 어두운 따뜻한 잉크 텍스트(`` — #141413). 브랜드를 정의하는 색상 선택</li>
-<li>산호 기본 CTA(`` — #cc785c). 개별 버튼에는 거의 사용되지 않으며 풀 블리드 산호 콜아웃 카드에는 많이 사용됩니다.</li>
+<li>따뜻한 크림색 캔버스(<code>{colors.canvas}</code> — #faf9f5)와 어두운 따뜻한 잉크 텍스트(<code>{colors.ink}</code> — #141413). 브랜드를 정의하는 색상 선택</li>
+<li>산호 기본 CTA(<code>{colors.primary}</code> — #cc785c). 개별 버튼에는 거의 사용되지 않으며 풀 블리드 산호 콜아웃 카드에는 많이 사용됩니다.</li>
 <li>Slab-serif는 Copernicus/Tiempos를 통해 헤드라인을 음수 간격으로 400으로 표시합니다. 문학적 논설의 목소리를 위해 인본주의적인 신체와 짝을 이룹니다.</li>
-<li>다크 네이비 제품 모형 카드(`` — #181715)에는 코드 블록, 터미널 패널, 모델 비교 데이터가 포함되어 있습니다. 브랜드는 추상적인 마케팅 일러스트레이션보다는 제품 크롬을 대규모로 보여줍니다.</li>
-<li>밝은 크림색 기능 카드(`` — #efe9de) — 캔버스보다 약간 더 어둡고 콘텐츠 기반 기능 설명에 사용됩니다.</li>
+<li>다크 네이비 제품 모형 카드(<code>{colors.surface-dark}</code> — #181715)에는 코드 블록, 터미널 패널, 모델 비교 데이터가 포함되어 있습니다. 브랜드는 추상적인 마케팅 일러스트레이션보다는 제품 크롬을 대규모로 보여줍니다.</li>
+<li>밝은 크림색 기능 카드(<code>{colors.surface-card}</code> — #efe9de) — 캔버스보다 약간 더 어둡고 콘텐츠 기반 기능 설명에 사용됩니다.</li>
 <li>인류 방사형 스파이크 마크(작은 검정색 별표 모양의 문자 모양(4스포크 방사형))는 브랜드 워드마크 접두사 및 콘텐츠 표시로 나타납니다.</li>
-<li>경계 반경은 계층적입니다. 버튼 + 입력의 경우 ``(8px), 콘텐츠 + 제품 카드의 경우 ``(12px), 히어로 일러스트레이션 컨테이너의 경우 ``(16px), 배지의 경우 ``</li>
-<li>섹션 리듬 ``(96px) — 최신 SaaS 표준. 내부 카드 패딩은 ``(32px)에서 넉넉하게 유지됩니다.</li>
+<li>경계 반경은 계층적입니다. 버튼 + 입력의 경우 <code>{rounded.md}</code>(8px), 콘텐츠 + 제품 카드의 경우 <code>{rounded.lg}</code>(12px), 히어로 일러스트레이션 컨테이너의 경우 <code>{rounded.xl}</code>(16px), 배지의 경우 <code>{rounded.pill}</code></li>
+<li>섹션 리듬 <code>{spacing.section}</code>(96px) — 최신 SaaS 표준. 내부 카드 패딩은 <code>{spacing.xl}</code>(32px)에서 넉넉하게 유지됩니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**산호/기본** (`` — #cc785c): 시그니처 인류의 따뜻한 산호초. 모든 기본 CTA 배경, 풀 블리드 산호 콜아웃 카드, 브랜드 워드마크 악센트에 사용됩니다. 스파이크 마크 로고 외에 가장 잘 알려진 인류적 색상입니다.</li>
-<li>**산호 활성**(`` — #a9583e): 누르기/호버-더 어두운 변형.</li>
-<li>**산호 비활성화**(`` — #e6dfd8): 채도가 낮은 크림색 비활성화 상태.</li>
-<li>**액센트 청록색**(`` — #5db8a6): 보조 제품 표면에 드물게 사용됩니다(단말기 상태 표시기, 커넥터 페이지의 "활성 연결" 점).</li>
-<li>**액센트 앰버**(`` — #e8a55a): 카테고리 배지와 인라인 하이라이트에 사용되는 작은 컴패니언 따뜻한 톤입니다.</li>
+<li><strong>산호/기본</strong> (<code>{colors.primary}</code> — #cc785c): 시그니처 인류의 따뜻한 산호초. 모든 기본 CTA 배경, 풀 블리드 산호 콜아웃 카드, 브랜드 워드마크 악센트에 사용됩니다. 스파이크 마크 로고 외에 가장 잘 알려진 인류적 색상입니다.</li>
+<li><strong>산호 활성</strong>(<code>{colors.primary-active}</code> — #a9583e): 누르기/호버-더 어두운 변형.</li>
+<li><strong>산호 비활성화</strong>(<code>{colors.primary-disabled}</code> — #e6dfd8): 채도가 낮은 크림색 비활성화 상태.</li>
+<li><strong>액센트 청록색</strong>(<code>{colors.accent-teal}</code> — #5db8a6): 보조 제품 표면에 드물게 사용됩니다(단말기 상태 표시기, 커넥터 페이지의 "활성 연결" 점).</li>
+<li><strong>액센트 앰버</strong>(<code>{colors.accent-amber}</code> — #e8a55a): 카테고리 배지와 인라인 하이라이트에 사용되는 작은 컴패니언 따뜻한 톤입니다.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스** (`` — #faf9f5): 기본 페이지 바닥입니다. 틴티드 크림 - 따뜻함, 의도적으로 순백색이 아님.</li>
-<li>**부드러운 표면**(`` — #f5f0e8): 섹션 구분선, 매우 부드러운 밴드 배경.</li>
-<li>**표면 카드**(`` — #efe9de): 기능 카드, 콘텐츠 카드. 캔버스보다 한 단계 더 어둡습니다.</li>
-<li>**표면 크림 강함**(`` — #e8e0d2): 선택한 카테고리 탭과 강조된 섹션 밴드에 사용되는 가장 강한 크림 변형입니다.</li>
-<li>**어두운 표면**(`` — #181715): 코드 편집기 모형, 모델 쇼케이스 카드, 바닥글. 지배적인 어두운 표면.</li>
-<li>**표면이 어둡게 상승됨** (`` — #252320): 어두운 밴드 내부에 상승된 카드(모형의 설정 패널).</li>
-<li>**어두운 표면 부드러움** (`` — #1f1e1b): 약간 더 밝은 어두움, 더 큰 어두운 카드 내부의 코드 블록 배경에 사용됩니다.</li>
-<li>**헤어라인** (`` — #e6dfd8): 크림색 표면의 1px 테두리 톤입니다. ``와 동일한 16진수 — 테두리는 잉크 선이 아니라 하나의 고도 단계처럼 느껴집니다.</li>
-<li>**헤어라인 소프트**(`` — #ebe6df): 동일한 밴드 내부에 거의 눈에 띄지 않는 구분선이 사용되었습니다.</li>
+<li><strong>캔버스</strong> (<code>{colors.canvas}</code> — #faf9f5): 기본 페이지 바닥입니다. 틴티드 크림 - 따뜻함, 의도적으로 순백색이 아님.</li>
+<li><strong>부드러운 표면</strong>(<code>{colors.surface-soft}</code> — #f5f0e8): 섹션 구분선, 매우 부드러운 밴드 배경.</li>
+<li><strong>표면 카드</strong>(<code>{colors.surface-card}</code> — #efe9de): 기능 카드, 콘텐츠 카드. 캔버스보다 한 단계 더 어둡습니다.</li>
+<li><strong>표면 크림 강함</strong>(<code>{colors.surface-cream-strong}</code> — #e8e0d2): 선택한 카테고리 탭과 강조된 섹션 밴드에 사용되는 가장 강한 크림 변형입니다.</li>
+<li><strong>어두운 표면</strong>(<code>{colors.surface-dark}</code> — #181715): 코드 편집기 모형, 모델 쇼케이스 카드, 바닥글. 지배적인 어두운 표면.</li>
+<li><strong>표면이 어둡게 상승됨</strong> (<code>{colors.surface-dark-elevated}</code> — #252320): 어두운 밴드 내부에 상승된 카드(모형의 설정 패널).</li>
+<li><strong>어두운 표면 부드러움</strong> (<code>{colors.surface-dark-soft}</code> — #1f1e1b): 약간 더 밝은 어두움, 더 큰 어두운 카드 내부의 코드 블록 배경에 사용됩니다.</li>
+<li><strong>헤어라인</strong> (<code>{colors.hairline}</code> — #e6dfd8): 크림색 표면의 1px 테두리 톤입니다. <code>{colors.primary-disabled}</code>와 동일한 16진수 — 테두리는 잉크 선이 아니라 하나의 고도 단계처럼 느껴집니다.</li>
+<li><strong>헤어라인 소프트</strong>(<code>{colors.hairline-soft}</code> — #ebe6df): 동일한 밴드 내부에 거의 눈에 띄지 않는 구분선이 사용되었습니다.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크** (`` — #141413): 모든 헤드라인과 기본 텍스트. 따뜻한 어두움, 약간 빛이 없는 순수한 검정색.</li>
-<li>**Body Strong** (`` — #252523): 강조된 단락, 리드 텍스트.</li>
-<li>**본문**(`` — #3d3d3a): 기본 실행 텍스트 색상.</li>
-<li>**음소거됨**(`` — #6c6a64): 하위 제목, 탐색경로, 바닥글 인접 보조 텍스트.</li>
-<li>**음소거 소프트**(`` — #8e8b82): 캡션, 작은 글씨, 저작권 표시.</li>
-<li>**기본**(`` — #ffffff): 산호색 버튼의 텍스트.</li>
-<li>**어두운 부분** (`` — #faf9f5): 어두운 표면에 사용되는 크림색 흰색(캔버스 톤과 동일).</li>
-<li>**어둡고 부드러운**(`` — #a09d96): 바닥글 본문 텍스트, 어두운 모형의 보조 레이블.</li>
+<li><strong>잉크</strong> (<code>{colors.ink}</code> — #141413): 모든 헤드라인과 기본 텍스트. 따뜻한 어두움, 약간 빛이 없는 순수한 검정색.</li>
+<li><strong>Body Strong</strong> (<code>{colors.body-strong}</code> — #252523): 강조된 단락, 리드 텍스트.</li>
+<li><strong>본문</strong>(<code>{colors.body}</code> — #3d3d3a): 기본 실행 텍스트 색상.</li>
+<li><strong>음소거됨</strong>(<code>{colors.muted}</code> — #6c6a64): 하위 제목, 탐색경로, 바닥글 인접 보조 텍스트.</li>
+<li><strong>음소거 소프트</strong>(<code>{colors.muted-soft}</code> — #8e8b82): 캡션, 작은 글씨, 저작권 표시.</li>
+<li><strong>기본</strong>(<code>{colors.on-primary}</code> — #ffffff): 산호색 버튼의 텍스트.</li>
+<li><strong>어두운 부분</strong> (<code>{colors.on-dark}</code> — #faf9f5): 어두운 표면에 사용되는 크림색 흰색(캔버스 톤과 동일).</li>
+<li><strong>어둡고 부드러운</strong>(<code>{colors.on-dark-soft}</code> — #a09d96): 바닥글 본문 텍스트, 어두운 모형의 보조 레이블.</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**성공** (`` — #5db872): 녹색 상태 점, "사용 가능" 표시기.</li>
-<li>**경고** (`` — #d4a017): 경고 문구(마케팅 표면에서는 드물다).</li>
-<li>**오류**(`` — #c64545): 유효성 검사 오류.</li>
+<li><strong>성공</strong> (<code>{colors.success}</code> — #5db872): 녹색 상태 점, "사용 가능" 표시기.</li>
+<li><strong>경고</strong> (<code>{colors.warning}</code> — #d4a017): 경고 문구(마케팅 표면에서는 드물다).</li>
+<li><strong>오류</strong>(<code>{colors.error}</code> — #c64545): 유효성 검사 오류.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>시스템은 헤드라인의 슬랩-세리프 표시 표면으로 **Copernicus**(또는 **Tiempos Headline** 대체)를 실행하고 본문, 탐색 및 UI 레이블에 대한 인본주의 산세로 **StyreneB**(또는 대체로 **Inter**)를 실행합니다. **JetBrains Mono**는 코드 블록을 처리합니다. 대체 스택은 디스플레이의 경우 `Tiempos Headline, Garamond, "Times New Roman", serif`, 본문의 경우 `Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`을 수행합니다.</p>
+<p>시스템은 헤드라인의 슬랩-세리프 표시 표면으로 <strong>Copernicus</strong>(또는 <strong>Tiempos Headline</strong> 대체)를 실행하고 본문, 탐색 및 UI 레이블에 대한 인본주의 산세로 <strong>StyreneB</strong>(또는 대체로 <strong>Inter</strong>)를 실행합니다. <strong>JetBrains Mono</strong>는 코드 블록을 처리합니다. 대체 스택은 디스플레이의 경우 <code>Tiempos Headline, Garamond, &quot;Times New Roman&quot;, serif</code>, 본문의 경우 <code>Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code>을 수행합니다.</p>
 <p>디스플레이/본문 분할은 편집용입니다.</p>
 <ul>
 <li>코페르니쿠스 세리프(가중치 400, 네거티브 트래킹) → h1, h2, h3, 히어로 표시</li>
@@ -347,72 +352,43 @@ footer a:hover{color:var(--text)}
 <li>JetBrains Mono → 모든 코드 블록 및 터미널 텍스트</li>
 </ul>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 64px | 400 | 1.05 | -1.5px | 홈페이지 h1 ("생각하는 파트너를 만나세요") — 코페르니쿠스 셰리프 |</p>
-<p>| _`` | 48px | 400 | 1.1 | -1픽셀 | 섹션 머리 — 코페르니쿠스 |</p>
-<p>| _`` | 36px | 400 | 1.15 | -0.5px | 하위 섹션 머리글, 모델 이름 — 코페르니쿠스 |</p>
-<p>| _`` | 28px | 400 | 1.2 | -0.3px | 가격 책정 계층 이름, 콜아웃 헤드라인 — Copernicus |</p>
-<p>| _`` | 22px | 500 | 1.3 | 0 | 가격 책정 계획 크기 라벨 — StyreneB |</p>
-<p>| _`` | 18px | 500 | 1.4 | 0 | 기능 카드 제목, 소개 단락 |</p>
-<p>| _`` | 16px | 500 | 1.4 | 0 | 커넥터 타일 제목, 목록 레이블 |</p>
-<p>| _`` | 16px | 400 | 1.55 | 0 | 기본 실행 텍스트 — StyreneB |</p>
-<p>| _`` | 14px | 400 | 1.55 | 0 | 바닥글 본문, 작은 글씨 |</p>
-<p>| _`` | 13px | 500 | 1.4 | 0 | 배지 라벨, 캡션 |</p>
-<p>| _`` | 12px | 500 | 1.4 | 1.5픽셀 | 카테고리 태그, "NEW" 배지 |</p>
-<p>| _`` | 14px | 400 | 1.6 | 0 | 코드 블록 — JetBrains Mono |</p>
-<p>| _`` | 14px | 500 | 1.0 | 0 | 표준 버튼 라벨 |</p>
-<p>| _`` | 14px | 500 | 1.4 | 0 | 상단 탐색 메뉴 항목 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xl}</code></td><td>64px</td><td>400</td><td>1.05</td><td>-1.5px</td><td>홈페이지 h1 ("생각하는 파트너를 만나세요") — 코페르니쿠스 셰리프</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>48px</td><td>400</td><td>1.1</td><td>-1픽셀</td><td>섹션 머리 — 코페르니쿠스</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>36px</td><td>400</td><td>1.15</td><td>-0.5px</td><td>하위 섹션 머리글, 모델 이름 — 코페르니쿠스</td></tr><tr><td>_<code>{typography.display-sm}</code></td><td>28px</td><td>400</td><td>1.2</td><td>-0.3px</td><td>가격 책정 계층 이름, 콜아웃 헤드라인 — Copernicus</td></tr><tr><td>_<code>{typography.title-lg}</code></td><td>22px</td><td>500</td><td>1.3</td><td>0</td><td>가격 책정 계획 크기 라벨 — StyreneB</td></tr><tr><td>_<code>{typography.title-md}</code></td><td>18px</td><td>500</td><td>1.4</td><td>0</td><td>기능 카드 제목, 소개 단락</td></tr><tr><td>_<code>{typography.title-sm}</code></td><td>16px</td><td>500</td><td>1.4</td><td>0</td><td>커넥터 타일 제목, 목록 레이블</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>기본 실행 텍스트 — StyreneB</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.55</td><td>0</td><td>바닥글 본문, 작은 글씨</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>500</td><td>1.4</td><td>0</td><td>배지 라벨, 캡션</td></tr><tr><td>_<code>{typography.caption-uppercase}</code></td><td>12px</td><td>500</td><td>1.4</td><td>1.5픽셀</td><td>카테고리 태그, "NEW" 배지</td></tr><tr><td>_<code>{typography.code}</code></td><td>14px</td><td>400</td><td>1.6</td><td>0</td><td>코드 블록 — JetBrains Mono</td></tr><tr><td>_<code>{typography.button}</code></td><td>14px</td><td>500</td><td>1.0</td><td>0</td><td>표준 버튼 라벨</td></tr><tr><td>_<code>{typography.nav-link}</code></td><td>14px</td><td>500</td><td>1.4</td><td>0</td><td>상단 탐색 메뉴 항목</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <p>디스플레이 크기는 가중치 400(일반)을 사용하며 굵게 표시되지 않습니다. 음수 문자 간격(-0.3~-1.5px)은 필수입니다. 이 문자가 없으면 코페르니쿠스는 브랜드가 아닌 것으로 읽혀집니다. 세리프 문자는 Anthropic에 문학적이고 사려 깊은 목소리를 부여하는 요소입니다. 산세리프 디스플레이로 전환하면 Claude가 다른 모든 AI 도구처럼 느껴질 것입니다.</p>
 <p>본문 유형은 단락의 경우 가중치 400, 레이블 및 강조 문구의 경우 가중치 500을 유지합니다. 산스 바디는 휴머니스트(StyreneB)이며 결코 기하학적이지 않습니다. 인테르는 비슷한 인본주의적 비율로 인해 대체물로 받아들여질 수 있다. Helvetica나 Arial은 너무 중립적이어서 따뜻한 편집의 느낌을 깨뜨릴 수 있습니다.</p>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>Copernicus / Tiempos Headline을 사용할 수 없는 경우 무게 500, 글자 간격 -0.02em의 **Cormorant Garamond**가 가장 가까운 오픈 소스 근사치입니다. **EB Garamond**는 대체 버전입니다. StyreneB의 경우 **Inter**가 가장 일치합니다. 둘 다 화면 읽기용으로 설계된 인문주의 산세입니다. **Söhne**은 라이센스가 있는 경우 또 다른 유사한 대안입니다.</p>
+<p>Copernicus / Tiempos Headline을 사용할 수 없는 경우 무게 500, 글자 간격 -0.02em의 <strong>Cormorant Garamond</strong>가 가장 가까운 오픈 소스 근사치입니다. <strong>EB Garamond</strong>는 대체 버전입니다. StyreneB의 경우 <strong>Inter</strong>가 가장 일치합니다. 둘 다 화면 읽기용으로 설계된 인문주의 산세입니다. <strong>Söhne</strong>은 라이센스가 있는 경우 또 다른 유사한 대안입니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위:** 4px.</li>
-<li>**토큰:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**섹션 패딩:** ``(96px) — 최신 SaaS 리듬.</li>
-<li>**카드 내부 패딩:** 기능 카드, 가격 등급 카드, 모델 비교 카드의 경우 ``(32px); ``(24px) 코드 창 카드 및 커넥터 타일용.</li>
-<li>**콜아웃/CTA 밴드:** ``(48px) 산호 콜아웃 카드 내부; 더 큰 어두운 CTA 밴드 내부 64px.</li>
+<li><strong>기본 단위:</strong> 4px.</li>
+<li><strong>토큰:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>섹션 패딩:</strong> <code>{spacing.section}</code>(96px) — 최신 SaaS 리듬.</li>
+<li><strong>카드 내부 패딩:</strong> 기능 카드, 가격 등급 카드, 모델 비교 카드의 경우 <code>{spacing.xl}</code>(32px); <code>{spacing.lg}</code>(24px) 코드 창 카드 및 커넥터 타일용.</li>
+<li><strong>콜아웃/CTA 밴드:</strong> <code>{spacing.xxl}</code>(48px) 산호 콜아웃 카드 내부; 더 큰 어두운 CTA 밴드 내부 64px.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
-<li>**최대 콘텐츠 너비:** 중앙 ~1200픽셀.</li>
-<li>**편집 본문:** 단일 12열 그리드; Hero는 종종 6/6 분할을 사용합니다(h1 왼쪽, 그림 오른쪽).</li>
-<li>**기능 카드 그리드:** 데스크톱에서 3업, 태블릿에서 2업, 모바일에서 1업.</li>
-<li>**커넥터 타일 그리드:** 데스크탑에서는 4-up 또는 6-up, 태블릿에서는 2-up, 모바일에서는 1-up.</li>
-<li>**가격표:** 데스크톱에서는 3업(주로 무료/프로/팀/엔터프라이즈), 모바일에서는 1업.</li>
+<li><strong>최대 콘텐츠 너비:</strong> 중앙 ~1200픽셀.</li>
+<li><strong>편집 본문:</strong> 단일 12열 그리드; Hero는 종종 6/6 분할을 사용합니다(h1 왼쪽, 그림 오른쪽).</li>
+<li><strong>기능 카드 그리드:</strong> 데스크톱에서 3업, 태블릿에서 2업, 모바일에서 1업.</li>
+<li><strong>커넥터 타일 그리드:</strong> 데스크탑에서는 4-up 또는 6-up, 태블릿에서는 2-up, 모바일에서는 1-up.</li>
+<li><strong>가격표:</strong> 데스크톱에서는 3업(주로 무료/프로/팀/엔터프라이즈), 모바일에서는 1업.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
 <p>크림색 캔버스 + 세리프 디스플레이 + 넉넉한 내부 패딩이 편집 속도를 높입니다. Claude는 마케팅 템플릿이 아니라 긴 형식의 잡지 칼럼처럼 읽습니다. 밴드 사이의 공백은 96px로 균일하게 유지됩니다. 카드 내부의 공백은 32px로 넉넉하여 글자를 쉽게 입력할 수 있습니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 플랫 | 그림자 없음, 테두리 없음 | 본문 섹션, 상단 탐색, 히어로 밴드 |</p>
-<p>| 부드러운 헤어라인 | 1px `` 테두리 | 입력, 하위 탐색, 가끔 카드에 있음 |</p>
-<p>| 크림 카드 | `` 배경 — 그림자 없음 | 기능 카드, 콘텐츠 카드 |</p>
-<p>| 어두운 표면 카드 | `` 배경 — 그림자 없음 | 코드 편집기 모형, 모델 쇼케이스 카드 |</p>
-<p>| 미묘한 그림자 | 낮은 알파의 희미한 그림자 | 마우스 오버 상태(시스템에서는 `0 1px 3px rgba(20,20,19,0.08)`를 거의 사용하지 않음) |</p>
-<p>입면 철학은 **색상 블록 우선, 그림자 희귀**입니다. 대부분의 깊이는 크림색과 어두운 표면의 대비에서 비롯됩니다. 그림자는 최소화됩니다. 어두운 표면 모형에는 외부 그림자 없이 세부 정보를 추가하는 자체 내부 제품 크롬(코드 편집기 스크롤 막대, 줄 번호, 구문 강조 표시)이 있습니다.</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>플랫</td><td>그림자 없음, 테두리 없음</td><td>본문 섹션, 상단 탐색, 히어로 밴드</td></tr><tr><td>부드러운 헤어라인</td><td>1px <code>{colors.hairline}</code> 테두리</td><td>입력, 하위 탐색, 가끔 카드에 있음</td></tr><tr><td>크림 카드</td><td><code>{colors.surface-card}</code> 배경 — 그림자 없음</td><td>기능 카드, 콘텐츠 카드</td></tr><tr><td>어두운 표면 카드</td><td><code>{colors.surface-dark}</code> 배경 — 그림자 없음</td><td>코드 편집기 모형, 모델 쇼케이스 카드</td></tr><tr><td>미묘한 그림자</td><td>낮은 알파의 희미한 그림자</td><td>마우스 오버 상태(시스템에서는 <code>0 1px 3px rgba(20,20,19,0.08)</code>를 거의 사용하지 않음)</td></tr></tbody></table>
+<p>입면 철학은 <strong>색상 블록 우선, 그림자 희귀</strong>입니다. 대부분의 깊이는 크림색과 어두운 표면의 대비에서 비롯됩니다. 그림자는 최소화됩니다. 어두운 표면 모형에는 외부 그림자 없이 세부 정보를 추가하는 자체 내부 제품 크롬(코드 편집기 스크롤 막대, 줄 번호, 구문 강조 표시)이 있습니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
 <li>인류 스파이크 마크 글리프(4스포크 방사형 별표)는 브랜드 워드마크에 작은 검은색 표시로 표시되고 콘텐츠 표시로 인라인으로 표시됩니다.</li>
-<li>코드 편집기 모형에는 고유한 내부 깊이가 있습니다. 음소거된 파란색/주황색/회색의 구문 강조 텍스트, ``의 줄 번호, ``의 하단에 있는 상태 표시줄.</li>
+<li>코드 편집기 모형에는 고유한 내부 깊이가 있습니다. 음소거된 파란색/주황색/회색의 구문 강조 텍스트, <code>{colors.muted-soft}</code>의 줄 번호, <code>{colors.surface-dark-elevated}</code>의 하단에 있는 상태 표시줄.</li>
 <li>일부 영웅 일러스트레이션은 크림색에 산호색과 짙은 남색 획이 있는 간단한 라인 아트를 사용합니다. 최소한의 손으로 그린 느낌이 들며 결코 사실적이지 않습니다.</li>
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 배지 액센트 및 작은 드롭다운용으로 예약됨 |</p>
-<p>| _`` | 6픽셀 | 작은 인라인 버튼, 드롭다운 항목 |</p>
-<p>| _`` | 8픽셀 | 표준 CTA 버튼, 텍스트 입력, 카테고리 탭 |</p>
-<p>| _`` | 12px | 콘텐츠 카드(기능, 가격, 코드 창, 모델 비교) |</p>
-<p>| _`` | 16px | 영웅 일러스트레이션 컨테이너, 더 큰 윤곽 구성 요소 |</p>
-<p>| _`` | 9999px | 배지 알약, "NEW" 태그 |</p>
-<p>| _`` | 9999px / 50% | 아바타 대체, 아이콘 버튼 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>배지 액센트 및 작은 드롭다운용으로 예약됨</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>작은 인라인 버튼, 드롭다운 항목</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>표준 CTA 버튼, 텍스트 입력, 카테고리 탭</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>콘텐츠 카드(기능, 가격, 코드 창, 모델 비교)</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>영웅 일러스트레이션 컨테이너, 더 큰 윤곽 구성 요소</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>배지 알약, "NEW" 태그</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px / 50%</td><td>아바타 대체, 아이콘 버튼</td></tr></tbody></table>
 <h4 class="md-h4">사진 및 일러스트레이션</h4>
 <p>클로드의 영웅은 사진을 거의 사용하지 않습니다. 대신 다음을 사용합니다:</p>
 <ul>
@@ -424,48 +400,48 @@ footer a:hover{color:var(--text)}
 <p>사진을 사용하는 경우(드물게 – 주로 회원 평가) 아바타는 직경 40픽셀의 완벽한 원으로 자릅니다.</p>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">상단 탐색</h4>
-<p>_**`top-nav`** — 모든 페이지 상단에 고정된 크림색 탐색 모음. 높이 64px, `` 배경. 왼쪽에 Anthropic 스파이크 마크 + "Claude" 워드마크가 있고 기본 가로 메뉴(제품, 솔루션, 사용 사례, 가격, 연구, 회사) 중앙 왼쪽, "로그인" 텍스트 링크가 있는 오른쪽 클러스터, "Claude 사용해 보기" ``(산호). ``(StyreneB 14px / 500).</p>의 메뉴 항목
+<p><strong><code>top-nav</code></strong> — 모든 페이지 상단에 고정된 크림색 탐색 모음. 높이 64px, <code>{colors.canvas}</code> 배경. 왼쪽에 Anthropic 스파이크 마크 + "Claude" 워드마크가 있고 기본 가로 메뉴(제품, 솔루션, 사용 사례, 가격, 연구, 회사) 중앙 왼쪽, "로그인" 텍스트 링크가 있는 오른쪽 클러스터, "Claude 사용해 보기" <code>{component.button-primary}</code>(산호). <code>{typography.nav-link}</code>(StyreneB 14px / 500).</p>의 메뉴 항목
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 시그니처 산호 CTA입니다. 배경 ``(#cc785c), 텍스트 ``(흰색), 유형 ``(StyreneB 14px/500), 패딩 12px × 20px, 높이 40px, 반올림 ``(8px). 활성 상태 `button-primary-active`가 ``(#a9583e)로 어두워집니다.</p>
-<p>_**`button-secondary`** — 가는선 윤곽선이 있는 크림색 버튼. 배경 ``, 텍스트 ``, 1px 가는선 테두리, 기본과 동일한 패딩 + 높이 + 반경.</p>
-<p>_**`button-secondary-on-dark`** — `` 카드에 사용됩니다. 배경 ``(#252320), 텍스트 ``. 어둠을 유지합니다. 시스템은 어두운 표면에서 결코 밝은 보조 빛으로 전환되지 않습니다.</p>
-<p>**`button-text-link`** — 인라인 텍스트 버튼, 배경 없음. 상단 탐색 및 인라인 CTA 링크의 "로그인"에 사용됩니다.</p>
-<p>**`button-icon-circular`** — 36px 원형 아이콘 버튼. 배경 ``, 가는선 테두리, 잉크 색상 아이콘. 회전식 화살표, 공유, "더 보기"에 사용됩니다.</p>
-<p>**`text-link`** — ``(산호)의 인라인 본문 링크. 언론에 밑줄이 그어져 있음; 산호 인라인 링크는 시스템의 가장 독특한 작은 세부 사항 중 하나입니다.</p>
+<p><strong><code>button-primary</code></strong> — 시그니처 산호 CTA입니다. 배경 <code>{colors.primary}</code>(#cc785c), 텍스트 <code>{colors.on-primary}</code>(흰색), 유형 <code>{typography.button}</code>(StyreneB 14px/500), 패딩 12px × 20px, 높이 40px, 반올림 <code>{rounded.md}</code>(8px). 활성 상태 <code>button-primary-active</code>가 <code>{colors.primary-active}</code>(#a9583e)로 어두워집니다.</p>
+<p><strong><code>button-secondary</code></strong> — 가는선 윤곽선이 있는 크림색 버튼. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 1px 가는선 테두리, 기본과 동일한 패딩 + 높이 + 반경.</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — <code>{colors.surface-dark}</code> 카드에 사용됩니다. 배경 <code>{colors.surface-dark-elevated}</code>(#252320), 텍스트 <code>{colors.on-dark}</code>. 어둠을 유지합니다. 시스템은 어두운 표면에서 결코 밝은 보조 빛으로 전환되지 않습니다.</p>
+<p><strong><code>button-text-link</code></strong> — 인라인 텍스트 버튼, 배경 없음. 상단 탐색 및 인라인 CTA 링크의 "로그인"에 사용됩니다.</p>
+<p><strong><code>button-icon-circular</code></strong> — 36px 원형 아이콘 버튼. 배경 <code>{colors.canvas}</code>, 가는선 테두리, 잉크 색상 아이콘. 회전식 화살표, 공유, "더 보기"에 사용됩니다.</p>
+<p><strong><code>text-link</code></strong> — <code>{colors.primary}</code>(산호)의 인라인 본문 링크. 언론에 밑줄이 그어져 있음; 산호 인라인 링크는 시스템의 가장 독특한 작은 세부 사항 중 하나입니다.</p>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>_**`hero-band`** — 6-6 그리드가 있는 크림 캔버스 히어로: 왼쪽의 h1 + 하위 헤드라인 + 버튼 행, 오른쪽의 히어로 일러스트레이션 카드 또는 제품 모형 카드. 수직 패딩 `` (96px).</p>
-<p>_**`hero-illustration-card`** — 영웅의 오른쪽 아티팩트가 들어 있는 더 큰 카드 — 때로는 크림색 배경에 산호 획 선 그림이 있고 때로는 어두운 코드 편집기 모형이 있습니다. 배경 `` 또는 `` 상황에 따라 반올림됨 ``(16px).</p>
-<p>**`feature-card`** — 3업 피처 그리드에 사용됩니다. 배경 ``(#efe9de — 약간 더 어두운 크림), 둥근 ``(12px), 내부 패딩 ``(32px). 상단에 작은 아이콘, `` 헤드라인, ``.</p>의 본문 설명이 포함됩니다.
-<p>**`product-mockup-card-dark`** — 실제 Claude 제품 크롬(채팅 인터페이스, 코드 편집기, 에이전트 컨트롤)을 보여주는 진한 남색 카드입니다. 배경 ``, 둥근 ``, 내부 패딩 ``(32px). ``의 텍스트 라벨과 아래의 제품 UI 조각을 전달합니다.</p>
-<p>**`code-window-card`** — 행 번호가 포함된 코드 편집기, ``(JetBrains Mono)의 구문 강조 코드, 때로는 아래의 "실행" 버튼 또는 터미널 출력 패널을 표시하는 특수한 어두운 카드입니다. 내부 코드 블록에 대한 ``이 있는 배경 ``, 반올림된 ``, 패딩 ``(24px). Claude Code 제품 페이지의 시그니처 시각적 요소입니다.</p>
-<p>_**`model-comparison-card`** — 홈페이지의 "어떤 문제에 직면해 있나요?"에 사용됩니다. Opus / Sonnet / Haiku를 비교하는 섹션. 가는선 테두리가 있는 배경 ``, 둥근 ``, 내부 패딩 ``(32px). 모델 이름, 짧은 기능 설명 및 자세한 내용을 보려면 ``을 포함합니다.</p>
-<p>**`pricing-tier-card`** — 표준 등급 카드. 가는선 테두리가 있는 배경 ``, 둥근 ``, 패딩 ``(32px). 계획 이름은 ``(StyreneB), 가격은 ``(Copernicus serif!), 기능 체크리스트는 ``, 하단에는 ``이 표시됩니다.</p>
-<p>**`pricing-tier-card-featured`** — 추천 계층(일반적으로 "Pro" 또는 "Team")입니다. 배경은 ``로 뒤집히고, 텍스트는 ``로 반전됩니다. 어두운 표면은 주요 계층 신호입니다.</p>
-<p>**`callout-card-coral`** — 주요 클릭 유도 문구가 포함된 풀 블리드 산호 카드입니다. 배경 ``(#cc785c), 텍스트 ``(흰색), 둥근 ``, 패딩 ``(48px). 산호 표면은 전압입니다. 내부 CTA는 반전된 버튼 스타일(산호색에 크림/캔버스 버튼)을 사용합니다.</p>
-<p>**`connector-tile`** — 커넥터 페이지의 통합 그리드에 사용됩니다. 가는선 테두리가 있는 배경 ``, 둥근 ``, 패딩 20px. 각 타일에는 상단에 로고, `` 커넥터 이름 및 간단한 설명이 표시됩니다.</p>
+<p><strong><code>hero-band</code></strong> — 6-6 그리드가 있는 크림 캔버스 히어로: 왼쪽의 h1 + 하위 헤드라인 + 버튼 행, 오른쪽의 히어로 일러스트레이션 카드 또는 제품 모형 카드. 수직 패딩 <code>{spacing.section}</code> (96px).</p>
+<p><strong><code>hero-illustration-card</code></strong> — 영웅의 오른쪽 아티팩트가 들어 있는 더 큰 카드 — 때로는 크림색 배경에 산호 획 선 그림이 있고 때로는 어두운 코드 편집기 모형이 있습니다. 배경 <code>{colors.canvas}</code> 또는 <code>{colors.surface-dark}</code> 상황에 따라 반올림됨 <code>{rounded.xl}</code>(16px).</p>
+<p><strong><code>feature-card</code></strong> — 3업 피처 그리드에 사용됩니다. 배경 <code>{colors.surface-card}</code>(#efe9de — 약간 더 어두운 크림), 둥근 <code>{rounded.lg}</code>(12px), 내부 패딩 <code>{spacing.xl}</code>(32px). 상단에 작은 아이콘, <code>{typography.title-md}</code> 헤드라인, <code>{typography.body-md}</code>.</p>의 본문 설명이 포함됩니다.
+<p><strong><code>product-mockup-card-dark</code></strong> — 실제 Claude 제품 크롬(채팅 인터페이스, 코드 편집기, 에이전트 컨트롤)을 보여주는 진한 남색 카드입니다. 배경 <code>{colors.surface-dark}</code>, 둥근 <code>{rounded.lg}</code>, 내부 패딩 <code>{spacing.xl}</code>(32px). <code>{colors.on-dark}</code>의 텍스트 라벨과 아래의 제품 UI 조각을 전달합니다.</p>
+<p><strong><code>code-window-card</code></strong> — 행 번호가 포함된 코드 편집기, <code>{typography.code}</code>(JetBrains Mono)의 구문 강조 코드, 때로는 아래의 "실행" 버튼 또는 터미널 출력 패널을 표시하는 특수한 어두운 카드입니다. 내부 코드 블록에 대한 <code>{colors.surface-dark}</code>이 있는 배경 <code>{colors.surface-dark-soft}</code>, 반올림된 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>(24px). Claude Code 제품 페이지의 시그니처 시각적 요소입니다.</p>
+<p><strong><code>model-comparison-card</code></strong> — 홈페이지의 "어떤 문제에 직면해 있나요?"에 사용됩니다. Opus / Sonnet / Haiku를 비교하는 섹션. 가는선 테두리가 있는 배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 내부 패딩 <code>{spacing.xl}</code>(32px). 모델 이름, 짧은 기능 설명 및 자세한 내용을 보려면 <code>{component.text-link}</code>을 포함합니다.</p>
+<p><strong><code>pricing-tier-card</code></strong> — 표준 등급 카드. 가는선 테두리가 있는 배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>(32px). 계획 이름은 <code>{typography.title-lg}</code>(StyreneB), 가격은 <code>{typography.display-sm}</code>(Copernicus serif!), 기능 체크리스트는 <code>{typography.body-md}</code>, 하단에는 <code>{component.button-primary}</code>이 표시됩니다.</p>
+<p><strong><code>pricing-tier-card-featured</code></strong> — 추천 계층(일반적으로 "Pro" 또는 "Team")입니다. 배경은 <code>{colors.surface-dark}</code>로 뒤집히고, 텍스트는 <code>{colors.on-dark}</code>로 반전됩니다. 어두운 표면은 주요 계층 신호입니다.</p>
+<p><strong><code>callout-card-coral</code></strong> — 주요 클릭 유도 문구가 포함된 풀 블리드 산호 카드입니다. 배경 <code>{colors.primary}</code>(#cc785c), 텍스트 <code>{colors.on-primary}</code>(흰색), 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>(48px). 산호 표면은 전압입니다. 내부 CTA는 반전된 버튼 스타일(산호색에 크림/캔버스 버튼)을 사용합니다.</p>
+<p><strong><code>connector-tile</code></strong> — 커넥터 페이지의 통합 그리드에 사용됩니다. 가는선 테두리가 있는 배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 20px. 각 타일에는 상단에 로고, <code>{typography.title-sm}</code> 커넥터 이름 및 간단한 설명이 표시됩니다.</p>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 텍스트 입력. 배경 ``, 텍스트 ``, 유형 ``, 반올림 ``(8px), 패딩 10px × 14px, 높이 40px. ``.</p>의 1px 가는선 테두리
-<p>**`text-input-focused`** — 포커스 상태. 강조를 위해 테두리가 두꺼워지거나 ``(산호)로 이동합니다. 3px 산호-15%-알파 외부 링을 운반합니다.</p>
-<p>**`cookie-consent-card`** — 오른쪽 하단에 떠 있는 어두운 쿠키 배너. 배경 ``, 텍스트 ``, 둥근 ``, 패딩 ``(24px). 크림색 페이지에 어두운 표면이 작은 크기로 나타나는 몇 안 되는 곳 중 하나입니다.</p>
+<p><strong><code>text-input</code></strong> — 표준 텍스트 입력. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.body-md}</code>, 반올림 <code>{rounded.md}</code>(8px), 패딩 10px × 14px, 높이 40px. <code>{colors.hairline}</code>.</p>의 1px 가는선 테두리
+<p><strong><code>text-input-focused</code></strong> — 포커스 상태. 강조를 위해 테두리가 두꺼워지거나 <code>{colors.primary}</code>(산호)로 이동합니다. 3px 산호-15%-알파 외부 링을 운반합니다.</p>
+<p><strong><code>cookie-consent-card</code></strong> — 오른쪽 하단에 떠 있는 어두운 쿠키 배너. 배경 <code>{colors.surface-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>(24px). 크림색 페이지에 어두운 표면이 작은 크기로 나타나는 몇 안 되는 곳 중 하나입니다.</p>
 <h4 class="md-h4">태그/배지</h4>
-<p>_**`badge-pill`** — 카테고리 태그에 사용되는 작은 알약 라벨입니다. 배경 ``, 텍스트 ``, 유형 ``(13px/500), 반올림 ``, 패딩 4px × 12px.</p>
-<p>**`badge-coral`** — 'NEW', 'BETA'에 대한 산호색 배지, 주요 하이라이트. 배경 ``, 텍스트 ``, 유형 ``(12px / 500 / 1.5px 추적), 반올림 ``, 패딩 4px × 12px.</p>
+<p><strong><code>badge-pill</code></strong> — 카테고리 태그에 사용되는 작은 알약 라벨입니다. 배경 <code>{colors.surface-card}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.caption}</code>(13px/500), 반올림 <code>{rounded.pill}</code>, 패딩 4px × 12px.</p>
+<p><strong><code>badge-coral</code></strong> — 'NEW', 'BETA'에 대한 산호색 배지, 주요 하이라이트. 배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.caption-uppercase}</code>(12px / 500 / 1.5px 추적), 반올림 <code>{rounded.pill}</code>, 패딩 4px × 12px.</p>
 <h4 class="md-h4">탭/필터</h4>
-<p>**`category-tab`** + **`category-tab-active`** — 솔루션/커넥터 페이지의 하위 탐색 행에 사용됩니다. 비활성: 투명한 배경, `` 텍스트. 활성: `` 배경, `` 텍스트. 패딩 8px × 14px, 반올림 ``.</p>
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — 솔루션/커넥터 페이지의 하위 탐색 행에 사용됩니다. 비활성: 투명한 배경, <code>{colors.muted}</code> 텍스트. 활성: <code>{colors.surface-card}</code> 배경, <code>{colors.ink}</code> 텍스트. 패딩 8px × 14px, 반올림 <code>{rounded.md}</code>.</p>
 <h4 class="md-h4">CTA/바닥글</h4>
-<p>**`cta-band-coral`** — 바닥글 앞부분 'Claude 사용해 보기' CTA 카드입니다. 전각 산호 채우기, 흰색 유형, 둥근 ``, 패딩 64px. ``(여전히 세리프체!)의 h2, 하위 라인 및 크림 버튼 CTA를 전달합니다.</p>
-<p>**`cta-band-dark`** — 개발자 중심 페이지의 대체 바닥글 앞부분 밴드입니다. 배경 ``, 텍스트 ``, 반올림 ``, 패딩 64px. 종종 코드 창 카드와 쌍을 이룹니다.</p>
-<p>**`footer`** — 모든 페이지를 닫는 짙은 남색 바닥글입니다. 배경 ``(#181715), 텍스트 ``. 제품/회사/자원/법률을 다루는 데스크탑의 4열 링크 목록입니다. 수직 패딩 64px. Anthropic 스파이크 마크 + "Anthropic" 워드마크는 ``의 상단에 위치합니다. 바닥글은 절대 반전되지 않습니다.</p>
+<p><strong><code>cta-band-coral</code></strong> — 바닥글 앞부분 'Claude 사용해 보기' CTA 카드입니다. 전각 산호 채우기, 흰색 유형, 둥근 <code>{rounded.lg}</code>, 패딩 64px. <code>{typography.display-sm}</code>(여전히 세리프체!)의 h2, 하위 라인 및 크림 버튼 CTA를 전달합니다.</p>
+<p><strong><code>cta-band-dark</code></strong> — 개발자 중심 페이지의 대체 바닥글 앞부분 밴드입니다. 배경 <code>{colors.surface-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 64px. 종종 코드 창 카드와 쌍을 이룹니다.</p>
+<p><strong><code>footer</code></strong> — 모든 페이지를 닫는 짙은 남색 바닥글입니다. 배경 <code>{colors.surface-dark}</code>(#181715), 텍스트 <code>{colors.on-dark-soft}</code>. 제품/회사/자원/법률을 다루는 데스크탑의 4열 링크 목록입니다. 수직 패딩 64px. Anthropic 스파이크 마크 + "Anthropic" 워드마크는 <code>{colors.on-dark}</code>의 상단에 위치합니다. 바닥글은 절대 반전되지 않습니다.</p>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하라</h4>
 <ul>
 <li>크림색 캔버스에 모든 페이지를 고정하세요. 순수한 흰색은 "다른 AI 도구"로 읽혀집니다. 따뜻한 색조가 브랜드 차별화 요소입니다.</li>
 <li>모든 디스플레이 헤드라인에 Copernicus serif를 사용하세요. StyreneB 산세 바디와 페어링됩니다. 디스플레이 크기의 음수 문자 간격은 협상할 수 없습니다.</li>
-<li>기본 CTA 및 풀 블리드 `` 순간을 위해 ``(산호)을 예약하세요. 다른 곳에서 악센트 순간을 산호색으로 칠하지 마세요.</li>
-<li>실제 Claude 제품 크롬을 표시하려면 `` 및 ``을 사용하세요. 실제 코드를 보여줄 수 있으면 코드의 마케팅 일러스트레이션을 그리지 마십시오.</li>
-_HTMLTAG_561___밴드를 번갈아가며 ``(크림)과 ``(네이비)를 페어링하세요. 크림 투 다크 리듬은 브랜드의 속도 메커니즘입니다.</li>
+<li>기본 CTA 및 풀 블리드 <code>{colors.primary}</code> 순간을 위해 <code>{component.callout-card-coral}</code>(산호)을 예약하세요. 다른 곳에서 악센트 순간을 산호색으로 칠하지 마세요.</li>
+<li>실제 Claude 제품 크롬을 표시하려면 <code>{component.product-mockup-card-dark}</code> 및 <code>{component.code-window-card}</code>을 사용하세요. 실제 코드를 보여줄 수 있으면 코드의 마케팅 일러스트레이션을 그리지 마십시오.</li>
+<li>밴드를 번갈아가며 <code>{component.feature-card}</code>(크림)과 <code>{component.product-mockup-card-dark}</code>(네이비)를 페어링하세요. 크림 투 다크 리듬은 브랜드의 속도 메커니즘입니다.</li>
 <li>브랜드 워드마크 접두어로 Anthropic 스파이크 마크 글리프를 사용하세요. 워드마크 자체 내에서 마크를 어두운 바탕에 흰색으로 반전시키지 마십시오.</li>
-<li>주요 밴드 사이에 ``(96px)을 적용합니다.</li>
+<li>주요 밴드 사이에 <code>{spacing.section}</code>(96px)을 적용합니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
@@ -479,23 +455,18 @@ _HTMLTAG_561___밴드를 번갈아가며 ``(크림)과 ``(네이비)를 페어�
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일 | _< 768px | Hamburger nav; hero h1 64→32px; hero-illustration-card stacks below content; feature grids 1-up; connector tiles 2-up; pricing 1-up; footer 4 cols → 1 |</p>
-<p>| 태블릿 | 768~1024px | 상단 탐색은 수평을 유지하지만 더 조여집니다. 기능 카드 2개; 커넥터 타일 3업; 2업 가격 |</p>
-<p>| 데스크탑 | 1024~1440px | 모든 메뉴 항목이 포함된 전체 상단 탐색 기능 3업 기능 카드; 4-up 또는 6-up 커넥터 타일; 3개 가격 책정 등급 |</p>
-<p>| 와이드 | > 1440px | 외부 호흡 공간이 더 많은 데스크탑과 동일합니다. 최대 콘텐츠 너비는 1200px |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>_&lt; 768px</td><td>Hamburger nav; hero h1 64→32px; hero-illustration-card stacks below content; feature grids 1-up; connector tiles 2-up; pricing 1-up; footer 4 cols → 1</td></tr><tr><td>태블릿</td><td>768~1024px</td><td>상단 탐색은 수평을 유지하지만 더 조여집니다. 기능 카드 2개; 커넥터 타일 3업; 2업 가격</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>모든 메뉴 항목이 포함된 전체 상단 탐색 기능 3업 기능 카드; 4-up 또는 6-up 커넥터 타일; 3개 가격 책정 등급</td></tr><tr><td>와이드</td><td>> 1440px</td><td>외부 호흡 공간이 더 많은 데스크탑과 동일합니다. 최대 콘텐츠 너비는 1200px</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
-<li>`` 최소 40 × 40px.</li>
-<li>`` 정확히 36 × 36 — WCAG 44보다 약간 낮지만 시각적으로 중앙에 위치합니다.</li>
-<li>`` 높이는 40픽셀입니다.</li>
+<li><code>{component.button-primary}</code> 최소 40 × 40px.</li>
+<li><code>{component.button-icon-circular}</code> 정확히 36 × 36 — WCAG 44보다 약간 낮지만 시각적으로 중앙에 위치합니다.</li>
+<li><code>{component.text-input}</code> 높이는 40픽셀입니다.</li>
 <li>커넥터 타일 전체 카드 영역을 탭할 수 있습니다. 유효 탭 영역 >> 44px.</li>
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>상위 탐색 메뉴가 _< 768px; menu opens as a full-screen cream sheet.</li>에서 햄버거로 접힙니다.
-<li>Hero 밴드의 6-6 그리드는 모바일에서 단일 열로 축소됩니다. 먼저 h1 + 하위 헤드 + 버튼이 있고 그 다음 아래에 일러스트레이션/모형 카드가 있습니다.</li>
+<li>상위 탐색 메뉴가 _&lt; 768px; menu opens as a full-screen cream sheet.에서 햄버거로 접힙니다.
+</li><li>Hero 밴드의 6-6 그리드는 모바일에서 단일 열로 축소됩니다. 먼저 h1 + 하위 헤드 + 버튼이 있고 그 다음 아래에 일러스트레이션/모형 카드가 있습니다.</li>
 <li>기능 그리드는 카드를 축소하는 대신 열을 줄입니다.</li>
 <li>가격 등급 카드 축소 4 → 2 → 1; 기능 계층의 어두운 표면은 모든 중단점에서 시각적으로 뚜렷하게 유지됩니다.</li>
 <li>코드 창 카드는 코드 줄을 래핑하는 대신 카드 내에서 가로 스크롤을 허용하여 모든 중단점에서 코드 가독성을 유지합니다.</li>
@@ -507,9 +478,9 @@ _HTMLTAG_561___밴드를 번갈아가며 ``(크림)과 ``(네이비)를 페어�
 <li>평가의 아바타 사진은 중단점마다 원으로 잘립니다.</li>
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
-<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 키(``, ``)를 참조합니다.</p>
-<p>2. 기존 구성 요소의 변형(`-active`, `-disabled`, `-focused`)은 `components:`.</p>에 별도의 항목으로 존재합니다.
-<p>3. 어디에서나 __CODEBCK_880___을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
+<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 키(<code>{component.feature-card}</code>, <code>{component.code-window-card}</code>)를 참조합니다.</p>
+<p>2. 기존 구성 요소의 변형(<code>-active</code>, <code>-disabled</code>, <code>-focused</code>)은 <code>components:</code>.</p>에 별도의 항목으로 존재합니다.
+<p>3. 어디에서나 <code>{token.refs}</code>을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
 <p>4. 문서에 마우스를 올리지 마세요. 기본 및 활성/누름 상태만 해당됩니다.</p>
 <p>5. 디스플레이 헤드라인은 네거티브 추적과 함께 Copernicus serif 400을 유지합니다. 몸체는 StyreneB / Inter 400으로 유지됩니다. 분할은 깨지지 않습니다.</p>
 <p>6. 크림+코랄+다크네이비 삼위일체에요. 네 번째 표면 톤을 도입하지 마세요(보라색 카드 없음, 녹색 섹션 없음).</p>
@@ -519,7 +490,7 @@ _HTMLTAG_561___밴드를 번갈아가며 ``(크림)과 ``(네이비)를 페어�
 <li>Copernicus 및 StyreneB는 라이선스가 부여된 Anthropic 서체이며 공개 웹 글꼴로 사용할 수 없습니다. 대체 항목(세리프는 Tiempos Headline / Cormorant Garamond / EB Garamond, sans는 Inter / Söhne)은 타이포그래피 섹션에 문서화되어 있습니다.</li>
 <li>Anthropic 방사형 스파이크 마크는 인라인 SVG로 렌더링된 브랜드 글리프입니다. 여기서는 시스템 토큰으로 공식화되지 않았습니다. 로고 자산으로 취급하세요.</li>
 <li>애니메이션 및 전환 타이밍(채팅 메시지 공개, 홈페이지의 코드 블록 타자기 효과, 에이전트 흐름 다이어그램 애니메이션)은 범위에 포함되지 않습니다.</li>
-<li>__CODEBCK_881___ 이외의 양식 유효성 검사 상태는 추출되지 않습니다. 오류/성공 상태를 확인하려면 등록 또는 피드백 흐름이 필요합니다.</li>
+<li><code>{component.text-input-focused}</code> 이외의 양식 유효성 검사 상태는 추출되지 않습니다. 오류/성공 상태를 확인하려면 등록 또는 피드백 흐름이 필요합니다.</li>
 <li>실제 Claude 제품 표면(claude.ai 채팅 인터페이스)은 마케팅 사이트와 일부 토큰을 공유하지만 이 마케팅 표면 문서의 범위를 벗어나는 많은 제품별 구성 요소(채팅 풍선, 메시지 도구, 파일 업로드 칩, 대화 기록 사이드바)를 추가합니다.</li>
 <li>특정 페이지의 "에이전트"/"컴퓨터 사용" 데모 카드에는 브라우저를 제어하는 애니메이션 Claude가 표시됩니다. 정적 스크린샷은 애니메이션 크롬을 완전히 캡처하지 못합니다.</li>
 </ul></div>
@@ -532,10 +503,8 @@ _HTMLTAG_561___밴드를 번갈아가며 ``(크림)과 ``(네이비)를 페어�
   <div class="body-section">
     <div><h3 class="md-h3">Visual Identity & Brand Recognition</h3>
     <p>What makes Claude's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
-    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
-    <p>What makes Claude's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
-    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
-    <p>What makes Claude's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/cohere">Cohere Design System</a></li>
@@ -543,7 +512,7 @@ _HTMLTAG_561___밴드를 번갈아가며 ``(크림)과 ``(네이비)를 페어�
     <li><a href="/ko/companies/mistral.ai">Mistral Design System</a></li>
     <li><a href="/ko/companies/x.ai">X Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -566,8 +535,8 @@ _HTMLTAG_561___밴드를 번갈아가며 ``(크림)과 ``(네이비)를 페어�
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Claude", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Claude에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Claudeへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -596,8 +565,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

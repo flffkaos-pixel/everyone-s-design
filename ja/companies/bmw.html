@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/bmw" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/bmw" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/bmw" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/bmw" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/bmw" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>BMW デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="BMW&#x27;s corporate site — distinct from BMW M&#x27;s motorsport-bombastic variant, this is a measured and settled corporate-automotive interface. On a light (cream-tinted white) canvas, BMW corporate blue (#1c69d4) carries every primary CTA; dark navy hero bands frame model photography. BMW Type Next Latin sets the entire hierarchy on two weights — heavy 700 display and Light 300 body. Configuration and r" data-ko="BMW의 기업 사이트는 BMW M의 모터스포츠의 폭탄적인 변형과는 달리 측정되고 안정된 기업-자동차 인터페이스입니다. 밝은(크림색 흰색) 캔버스에 BMW Corporate Blue(#1c69d4)는 모든 기본 CTA를 전달합니다. 다크 네이비 영웅 밴드 프레임 모델 사진. BMW Type Next Latin은 무거운 700 디스플레이와 Light 300 본체라는 두 가지 무게로 전체 계층 구조를 설정합니다. 구성 및 예약 흐름은 카드 기반 4업 그리드를 통해 이루어지며 각 카드에는 모델 렌더링, 이름 및 &quot;자세히 알아보기&quot; 링크가 포함되어 있습니다." data-ja="BMW のコーポレート サイト — BMW M のモータースポーツ大げさなバージョンとは異なり、これは慎重かつ定着した企業と自動車のインターフェイスです。明るい (クリームがかった白) のキャンバスに、BMW コーポレート ブルー (#1c69d4) が主要な CTA をすべて載せています。ダークネイビーのヒーローバンドのフレームモデル写真。 BMW Type Next Latin は、重い 700 ディスプレイと軽い 300 ボディという 2 つの重みで階層全体を設定します。構成と予約のフローはカードベースの 4 アップ グリッドに沿って行われ、各カードにはモデルのレンダリング、名前、および「詳細」リンクが保持されます。">BMW のコーポレート サイト — BMW M のモータースポーツ大げさなバージョンとは異なり、これは慎重かつ定着した企業と自動車のインターフェイスです。明るい (クリームがかった白) のキャンバスに、BMW コーポレート ブルー (#1c69d4) が主要な CTA をすべて載せています。ダークネイビーのヒーローバンドのフレームモデル写真。 BMW Type Next Latin は、重い 700 ディスプレイと軽い 300 ボディという 2 つの重みで階層全体を設定します。構成と予約のフローはカードベースの 4 アップ グリッドに沿って行われ、各カードにはモデルのレンダリング、名前、および「詳細」リンクが保持されます。</p>
+    <p class="desc-text" data-lang-content data-en="BMW&#x27;s corporate site — distinct from BMW M&#x27;s motorsport-bombastic variant, this is a measured and settled corporate-automotive interface. On a light (cream-tinted white) canvas, BMW corporate blue (#1c69d4) carries every primary CTA; dark navy hero bands frame model photography. BMW Type Next Latin sets the entire hierarchy on two weights — heavy 700 display and Light 300 body." data-ko="BMW의 기업 사이트는 BMW M의 모터스포츠의 폭탄적인 변형과는 달리 측정되고 안정된 기업-자동차 인터페이스입니다. 밝은(크림색 흰색) 캔버스에 BMW Corporate Blue(#1c69d4)는 모든 기본 CTA를 전달합니다. 다크 네이비 영웅 밴드 프레임 모델 사진. BMW Type Next Latin은 무거운 700 디스플레이와 Light 300 본체라는 두 가지 무게로 전체 계층 구조를 설정합니다. 구성 및 예약 흐름은 카드 기반 4업 그리드를 통해 이루어지며 각 카드에는 모델 렌더링, 이름 및 &quot;자세히 알아보기&quot; 링크가 포함되어 있습니다." data-ja="BMW のコーポレート サイト — BMW M のモータースポーツ大げさなバージョンとは異なり、これは慎重かつ定着した企業と自動車のインターフェイスです。明るい (クリームがかった白) のキャンバスに、BMW コーポレート ブルー (#1c69d4) が主要な CTA をすべて載せています。ダークネイビーのヒーローバンドのフレームモデル写真。 BMW Type Next Latin は、重い 700 ディスプレイと軽い 300 ボディという 2 つの重みで階層全体を設定します。構成と予約のフローはカードベースの 4 アップ グリッドに沿って行われ、各カードにはモデルのレンダリング、名前、および「詳細」リンクが保持されます。">BMW のコーポレート サイト — BMW M のモータースポーツ大げさなバージョンとは異なり、これは慎重かつ定着した企業と自動車のインターフェイスです。明るい (クリームがかった白) のキャンバスに、BMW コーポレート ブルー (#1c69d4) が主要な CTA をすべて載せています。ダークネイビーのヒーローバンドのフレームモデル写真。 BMW Type Next Latin は、重い 700 ディスプレイと軽い 300 ボディという 2 つの重みで階層全体を設定します。構成と予約のフローはカードベースの 4 アップ グリッドに沿って行われ、各カードにはモデルのレンダリング、名前、および「詳細」リンクが保持されます。</p>
   </div>
 </header>
 
@@ -277,61 +282,61 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>BMW のコーポレート サイトには、モータースポーツを大々的に宣伝する BMW M よりもはるかに **慎重で企業自動車向け**のインターフェイスが搭載されています。雰囲気は明るいです。__CODEBCK_626___ (#ffffff) がベース サーフェス、__CODEBCK_627___ (#fafafa) はソフト グレーのカード プレートを持ち、ダーク ネイビーは`` (#1a2129) はヒーロー バンド内にのみ表示されます。ページごとに 1 つずつ表示され、リード モデルのレンダリングを構成します。</p>
-<p>Type は、BMW のライセンスを受けた **BMW Type Next Latin** を 2 つのウェイト、ヘビー 700 (ディスプレイ + ボタン + ナビ) とライト 300 (ボディ + セカンダリ コピー) で実行します。そのコントラスト、薄い段落の隣に重厚な表示があり、それが編集者の特徴であり、ブランドの「ヨーロッパで設計された」声を伝えています。ウェイト 500 は意図的に省略されています。ウェイト 400 は、ニュートラル ユーティリティ コンテキストのキャプションとナビゲーション リンクにのみ表示されます。</p>
-<p>ブランド アクション カラーである **BMW コーポレート ブルー** (`` — #1c69d4) は、すべてのプライマリ CTA で単独で機能します。ボタンは **長方形、角 0 ピクセル**、白色タイプです。このサイトでは、青いボタンとダークネイビーのヒーローの組み合わせがページのリズム全体でローテーションされています。 M トリコロール ストライプ (`` → `` → ``) は、モータースポーツのコンテキストおよび M モデルのバッジ/仕切りとしてのみ表示されます。企業サイトのメイン言語では決して表示されません。</p>
+<p>BMW のコーポレート サイトには、モータースポーツを大々的に宣伝する BMW M よりもはるかに <strong>慎重で企業自動車向け</strong>のインターフェイスが搭載されています。雰囲気は明るいです。<code>{colors.canvas}</code> (#ffffff) がベース サーフェス、<code>{colors.surface-card}</code> (#fafafa) はソフト グレーのカード プレートを持ち、ダーク ネイビーは<code>{colors.surface-dark}</code> (#1a2129) はヒーロー バンド内にのみ表示されます。ページごとに 1 つずつ表示され、リード モデルのレンダリングを構成します。</p>
+<p>Type は、BMW のライセンスを受けた <strong>BMW Type Next Latin</strong> を 2 つのウェイト、ヘビー 700 (ディスプレイ + ボタン + ナビ) とライト 300 (ボディ + セカンダリ コピー) で実行します。そのコントラスト、薄い段落の隣に重厚な表示があり、それが編集者の特徴であり、ブランドの「ヨーロッパで設計された」声を伝えています。ウェイト 500 は意図的に省略されています。ウェイト 400 は、ニュートラル ユーティリティ コンテキストのキャプションとナビゲーション リンクにのみ表示されます。</p>
+<p>ブランド アクション カラーである <strong>BMW コーポレート ブルー</strong> (<code>{colors.primary}</code> — #1c69d4) は、すべてのプライマリ CTA で単独で機能します。ボタンは <strong>長方形、角 0 ピクセル</strong>、白色タイプです。このサイトでは、青いボタンとダークネイビーのヒーローの組み合わせがページのリズム全体でローテーションされています。 M トリコロール ストライプ (<code>{colors.m-blue-light}</code> → <code>{colors.m-blue-dark}</code> → <code>{colors.m-red}</code>) は、モータースポーツのコンテキストおよび M モデルのバッジ/仕切りとしてのみ表示されます。企業サイトのメイン言語では決して表示されません。</p>
 <p>_構成と予約のフローでは、フィルター チップ、モデル カード、価格表などの同じシステム上にディーラー側の在庫 UI が追加されますが、タイポグラフィと色は同一のままです。密度だけが上がります。</p>
-<p>**主な特徴:**</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>Light `` はベース サーフェスです。ダークネイビー `` はヒーローバンド内にのみ表示されます — ページのリズムはコントラストに依存します。</li>
-<li>BMW コーポレート ブルー (`` — #1c69d4) は、単一の主要なアクション カラーとして機能します。</li>
+<li>Light <code>{colors.canvas}</code> はベース サーフェスです。ダークネイビー <code>{colors.surface-dark}</code> はヒーローバンド内にのみ表示されます — ページのリズムはコントラストに依存します。</li>
+<li>BMW コーポレート ブルー (<code>{colors.primary}</code> — #1c69d4) は、単一の主要なアクション カラーとして機能します。</li>
 <li>BMW タイプ ネクスト ラテン: 重量 300 のボディに対して重量 700 の表示が特徴です。</li>
-<li>ボタンは **長方形、半径 0 ピクセル** - 企業の方言であり、M のスポーティな半径とは異なります。</li>
+<li>ボタンは <strong>長方形、半径 0 ピクセル</strong> - 企業の方言であり、M のスポーティな半径とは異なります。</li>
 <li>モデル カードは、ヘアラインの境界線がない、または最小限の境界線のみの 4 アップまたは 5 アップのグリッドとして実行されます (白いプレート + 写真 + タイトルのみ)。</li>
 <li>写真 (モデルのレンダリング) は環境内にあり、影はありません。奥行きは完全にカラーブロックのコントラストから生まれます。</li>
 <li>M トリコロール ストライプは、M モデルのコンテキストでのみ表示されます。企業言語の一部ではありません。</li>
-<li>セクションのリズムは、すべての主要バンドで__CODEBCK_636___ (80ピクセル) に保持されます。</li>
+<li>セクションのリズムは、すべての主要バンドで<code>{spacing.section}</code> (80ピクセル) に保持されます。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>**BMW ブルー (プライマリ)** (`` — #1c69d4): 単一のブランド アクション カラー。すべてのプライマリ CTA、「詳細」リンク プレフィックス (青色のテキスト)、ナビゲーション リンクのアクティブ状態。 `` (#0653b6) にシフトします。</li>
-<li>**M ブルー ライト** (`` — #0066b1) + **M ブルー ダーク** (`` — #1c69d4) + **M レッド** (`` — #e22718): M トリコロール ストライプ — が表示されます企業サイトでは M モデルのページと「M」バッジのみが表示されます。 CTA カラーとしては使用しないでください。</li>
+<li><strong>BMW ブルー (プライマリ)</strong> (<code>{colors.primary}</code> — #1c69d4): 単一のブランド アクション カラー。すべてのプライマリ CTA、「詳細」リンク プレフィックス (青色のテキスト)、ナビゲーション リンクのアクティブ状態。 <code>{colors.primary-active}</code> (#0653b6) にシフトします。</li>
+<li><strong>M ブルー ライト</strong> (<code>{colors.m-blue-light}</code> — #0066b1) + <strong>M ブルー ダーク</strong> (<code>{colors.m-blue-dark}</code> — #1c69d4) + <strong>M レッド</strong> (<code>{colors.m-red}</code> — #e22718): M トリコロール ストライプ — が表示されます企業サイトでは M モデルのページと「M」バッジのみが表示されます。 CTA カラーとしては使用しないでください。</li>
 </ul>
 <h4 class="md-h4">表面</h4>
 <ul>
-<li>**キャンバス** (`` — #ffffff): デフォルトのページ表面。</li>
-<li>**Surface Soft** (`` — #f7f7f7): フッターおよびサブナビゲーション バンド用のソフト グレー。</li>
-<li>**表面カード** (`` — #fafafa): モデル カードの写真ブロックの背後にあるライト プレート。</li>
-<li>**表面が強い** (`` — #ebebeb): セクションの区切りとして使用されるわずかに重いグレー。</li>
-<li>**サーフェス ダーク** (`` — #1a2129): ヒーロー バンドおよび大きなダーク CTA 用のダーク ネイビー。純粋な黒ではなく、温かみのある色合いを持っています。</li>
-<li>**サーフェス ダーク エレベーテッド** (`` — #262e38): 1 段階軽くなり、ダーク ヒーローの上にネストされたカードに使用されます。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — #ffffff): デフォルトのページ表面。</li>
+<li><strong>Surface Soft</strong> (<code>{colors.surface-soft}</code> — #f7f7f7): フッターおよびサブナビゲーション バンド用のソフト グレー。</li>
+<li><strong>表面カード</strong> (<code>{colors.surface-card}</code> — #fafafa): モデル カードの写真ブロックの背後にあるライト プレート。</li>
+<li><strong>表面が強い</strong> (<code>{colors.surface-strong}</code> — #ebebeb): セクションの区切りとして使用されるわずかに重いグレー。</li>
+<li><strong>サーフェス ダーク</strong> (<code>{colors.surface-dark}</code> — #1a2129): ヒーロー バンドおよび大きなダーク CTA 用のダーク ネイビー。純粋な黒ではなく、温かみのある色合いを持っています。</li>
+<li><strong>サーフェス ダーク エレベーテッド</strong> (<code>{colors.surface-dark-elevated}</code> — #262e38): 1 段階軽くなり、ダーク ヒーローの上にネストされたカードに使用されます。</li>
 </ul>
 <h4 class="md-h4">ヘアライン</h4>
 <ul>
-<li>**ヘアライン** (`` — #e6e6e6): 1 ピクセルの分割線 — 入力アウトライン、コンフィギュレーター カード アウトライン、テーブル区切り記号。</li>
-<li>**ヘアライン ストロング** (`` — #cccccc): より見やすくなった 1 ピクセルのアウトライン — 副ボタンが無効になり、表の境界線が強調されました。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — #e6e6e6): 1 ピクセルの分割線 — 入力アウトライン、コンフィギュレーター カード アウトライン、テーブル区切り記号。</li>
+<li><strong>ヘアライン ストロング</strong> (<code>{colors.hairline-strong}</code> — #cccccc): より見やすくなった 1 ピクセルのアウトライン — 副ボタンが無効になり、表の境界線が強調されました。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — #262626): すべての表示テキストとプライマリ テキスト。純粋な黒ではなく、写真に対して柔らかいです。</li>
-<li>**本文** (`` — #3c3c3c): デフォルトの実行テキスト。</li>
-<li>**ボディ ストロング** (`` — #1a1a1a): 段落とリード テキストを強調しました。</li>
-<li>**ミュート** (`` — #6b6b6b): フッター リンク、パンくずリスト、キャプション。</li>
-<li>**ミュート ソフト** (`` — #9a9a9a): 無効なテキスト、細字の合法。</li>
-<li>**プライマリ** (`` — #ffffff): 青いボタンに白い文字。</li>
-<li>**ダーク上** (`` — #ffffff): ダーク ヒーロー バンドに白いテキスト。</li>
-<li>**ダーク ソフト上** (`` — #bbbbbb): ダーク バンド上の二次テキストのわずかに落ち着いた白。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — #262626): すべての表示テキストとプライマリ テキスト。純粋な黒ではなく、写真に対して柔らかいです。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — #3c3c3c): デフォルトの実行テキスト。</li>
+<li><strong>ボディ ストロング</strong> (<code>{colors.body-strong}</code> — #1a1a1a): 段落とリード テキストを強調しました。</li>
+<li><strong>ミュート</strong> (<code>{colors.muted}</code> — #6b6b6b): フッター リンク、パンくずリスト、キャプション。</li>
+<li><strong>ミュート ソフト</strong> (<code>{colors.muted-soft}</code> — #9a9a9a): 無効なテキスト、細字の合法。</li>
+<li><strong>プライマリ</strong> (<code>{colors.on-primary}</code> — #ffffff): 青いボタンに白い文字。</li>
+<li><strong>ダーク上</strong> (<code>{colors.on-dark}</code> — #ffffff): ダーク ヒーロー バンドに白いテキスト。</li>
+<li><strong>ダーク ソフト上</strong> (<code>{colors.on-dark-soft}</code> — #bbbbbb): ダーク バンド上の二次テキストのわずかに落ち着いた白。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**成功** (`` — #22c55e): 確認メッセージと「利用可能」インジケーター。</li>
-<li>**警告** (`` — #f59e0b): 警告コールアウト。</li>
-<li>**エラー** (`` — #dc2626): 検証エラー。</li>
+<li><strong>成功</strong> (<code>{colors.success}</code> — #22c55e): 確認メッセージと「利用可能」インジケーター。</li>
+<li><strong>警告</strong> (<code>{colors.warning}</code> — #f59e0b): 警告コールアウト。</li>
+<li><strong>エラー</strong> (<code>{colors.error}</code> — #dc2626): 検証エラー。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>システムは **BMW Type Next Latin** を、通常 (ディスプレイ + UI ラベル) と **BMW Type Next Latin Light** (本体 + セカンダリ コピー) の 2 つのカットで実行します。 フォールバック スタック: `system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`.</p>
+<p>システムは <strong>BMW Type Next Latin</strong> を、通常 (ディスプレイ + UI ラベル) と <strong>BMW Type Next Latin Light</strong> (本体 + セカンダリ コピー) の 2 つのカットで実行します。 フォールバック スタック: <code>system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code>.</p>
 <p>ディスプレイと本文の分割は機能します:</p>
 <ul>
 <li>BMW Type Next Latin (700) → 見出し、ボタン ラベル、ナビゲーション リンクを表示</li>
@@ -340,127 +345,100 @@ footer a:hover{color:var(--text)}
 </ul>
 <p>この 3 方向の分割は BMW M を反映しています。企業と M サブブランドは同じタイポグラフィー DNA を共有しています。重量とサイズの比率のみが異なります。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 64ピクセル | 700 | 1.05 | 0 | Hero h1 (「iX3」、モデル名) |</p>
-<p>| `` | 48ピクセル | 700 | 1.1 | 0 |セクションヘッド |</p>
-<p>| `` | 32ピクセル | 700 | 1.15 | 0 |サブセクションの見出し |</p>
-<p>| `` | 24ピクセル | 700 | 1.25 | 0 | CTA バンドの見出し |</p>
-<p>| `` | 20ピクセル | 700 | 1.3 | 0 |カード グループのタイトル |</p>
-<p>| `` | 18ピクセル | 700 | 1.4 | 0 |モデル カードのタイトル、紹介文 |</p>
-<p>| `` | 16ピクセル | 700 | 1.4 | 0 |在庫カードのタイトル、リストのラベル |</p>
-<p>| `` | 16ピクセル | 300 (ライト) | 1.55 | 0 |デフォルトのボディ — BMW タイプ ネクスト ラテン ライト |</p>
-<p>| `` | 14ピクセル | 300 (ライト) | 1.55 | 0 |フッター本文、細字 |</p>
-<p>| `` | 12ピクセル | 400 | 1.4 | 0.5ピクセル |写真キャプション、メタ |</p>
-<p>| `` | 13ピクセル | 700 | 1.3 | 1.5ピクセル | 「詳細」インライン リンク、カテゴリ タブ |</p>
-<p>| `` | 14ピクセル | 700 | 1.0 | 0.5ピクセル |標準 CTA ボタン ラベル |</p>
-<p>| `` | 14ピクセル | 400 | 1.4 | 0.3ピクセル |トップナビゲーションのメニュー項目 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>64ピクセル</td><td>700</td><td>1.05</td><td>0</td><td>Hero h1 (「iX3」、モデル名)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48ピクセル</td><td>700</td><td>1.1</td><td>0</td><td>セクションヘッド</td></tr><tr><td><code>{typography.display-md}</code></td><td>32ピクセル</td><td>700</td><td>1.15</td><td>0</td><td>サブセクションの見出し</td></tr><tr><td><code>{typography.display-sm}</code></td><td>24ピクセル</td><td>700</td><td>1.25</td><td>0</td><td>CTA バンドの見出し</td></tr><tr><td><code>{typography.title-lg}</code></td><td>20ピクセル</td><td>700</td><td>1.3</td><td>0</td><td>カード グループのタイトル</td></tr><tr><td><code>{typography.title-md}</code></td><td>18ピクセル</td><td>700</td><td>1.4</td><td>0</td><td>モデル カードのタイトル、紹介文</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16ピクセル</td><td>700</td><td>1.4</td><td>0</td><td>在庫カードのタイトル、リストのラベル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>300 (ライト)</td><td>1.55</td><td>0</td><td>デフォルトのボディ — BMW タイプ ネクスト ラテン ライト</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>300 (ライト)</td><td>1.55</td><td>0</td><td>フッター本文、細字</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>1.4</td><td>0.5ピクセル</td><td>写真キャプション、メタ</td></tr><tr><td><code>{typography.label-uppercase}</code></td><td>13ピクセル</td><td>700</td><td>1.3</td><td>1.5ピクセル</td><td>「詳細」インライン リンク、カテゴリ タブ</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>700</td><td>1.0</td><td>0.5ピクセル</td><td>標準 CTA ボタン ラベル</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14ピクセル</td><td>400</td><td>1.4</td><td>0.3ピクセル</td><td>トップナビゲーションのメニュー項目</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>**700/300 コントラスト** は編集者の特徴です。ウェイト 500 がシステムにありません。</li>
-<li>**負の文字間隔なし** — BMW Type Next Latin はワイド ボディで動作するため、トラッキングはデフォルトのままです。ここでは、Apple/Cal.com スタイルの厳格化がブランドから外れています。</li>
-<li>**大文字のインライン リンク** — 「詳細を見る」スタイルの CTA は、1.5 ピクセルのトラッキングで大文字で実行されます。 「機械加工された精密さ」の声。</li>
-<li>**ウェイト 400 は狭い路地に住んでいます** — キャプションとナビゲーション リンクのみであり、どちらも中立的なユーティリティの役割です。</li>
+<li><strong>700/300 コントラスト</strong> は編集者の特徴です。ウェイト 500 がシステムにありません。</li>
+<li><strong>負の文字間隔なし</strong> — BMW Type Next Latin はワイド ボディで動作するため、トラッキングはデフォルトのままです。ここでは、Apple/Cal.com スタイルの厳格化がブランドから外れています。</li>
+<li><strong>大文字のインライン リンク</strong> — 「詳細を見る」スタイルの CTA は、1.5 ピクセルのトラッキングで大文字で実行されます。 「機械加工された精密さ」の声。</li>
+<li><strong>ウェイト 400 は狭い路地に住んでいます</strong> — キャプションとナビゲーション リンクのみであり、どちらも中立的なユーティリティの役割です。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>BMW Type Next Latin は、BMW のライセンスを受けた書体です。オープンソースの代替案:</p>
 <ul>
-<li>**Inter** (変数) — ウェイト 700/300 でほぼ一致します。 文字間隔は 0.0em のままにしておきます。</li>
-<li>**Sira Condensed** — わずかに圧縮された BMW タイプの感触を実現します。</li>
+<li><strong>Inter</strong> (変数) — ウェイト 700/300 でほぼ一致します。 文字間隔は 0.0em のままにしておきます。</li>
+<li><strong>Sira Condensed</strong> — わずかに圧縮された BMW タイプの感触を実現します。</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位:** 8 ピクセル。</li>
-<li>**トークン:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 80px.</li>
-<li>**セクション パディング:** 主要な編集バンドごとに `` (80 ピクセル)。</li>
-<li>**カードの内部パディング:** モデル カードとフィーチャー カードの場合は `` (24 ピクセル)。</li>
+<li><strong>基本単位:</strong> 8 ピクセル。</li>
+<li><strong>トークン:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 80px.</li>
+<li><strong>セクション パディング:</strong> 主要な編集バンドごとに <code>{spacing.section}</code> (80 ピクセル)。</li>
+<li><strong>カードの内部パディング:</strong> モデル カードとフィーチャー カードの場合は <code>{spacing.lg}</code> (24 ピクセル)。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**コンテンツの最大幅:** ~1440px 中央揃え。</li>
-<li>**編集本文:** 単一の 12 列グリッド。</li>
-<li>**モデル カード グリッド:** デスクトップでは 4 アップまたは 5 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
-<li>**コンフィギュレーター インベントリ グリッド:** 3 つのフィルター行 + 4 つの車両カード、高密度のレイアウト。</li>
+<li><strong>コンテンツの最大幅:</strong> ~1440px 中央揃え。</li>
+<li><strong>編集本文:</strong> 単一の 12 列グリッド。</li>
+<li><strong>モデル カード グリッド:</strong> デスクトップでは 4 アップまたは 5 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
+<li><strong>コンフィギュレーター インベントリ グリッド:</strong> 3 つのフィルター行 + 4 つの車両カード、高密度のレイアウト。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>_BMW のホワイトスペース戦略は、BMW M のモータースポーツを意識した擲弾兵よりも厳しく、企業側はより公益事業主導型です。セクションリズムは80pxです（Mの96pxではありません）。カードのパディングは 24 ピクセルです (M の 32 ピクセルではありません)。ページはより密度が高く、ディーラーとしての機能がさらに強化されました。</p>
+<p>BMW のホワイトスペース戦略は、BMW M のモータースポーツを意識した擲弾兵よりも厳しく、企業側はより公益事業主導型です。セクションリズムは80pxです（Mの96pxではありません）。カードのパディングは 24 ピクセルです (M の 32 ピクセルではありません)。ページはより密度が高く、ディーラーとしての機能がさらに強化されました。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|フラット |影も境界線もありません |本文、トップナビゲーション、フッター、ヒーローバンド |</p>
-<p>|柔らかいヘアライン | 1px `` 境界線 |コンフィギュレータ オプション タイル、テーブル ディバイダ |</p>
-<p>|カード表面 | `` 背景 — 影なし |モデルカード写真プレート |</p>
-<p>|写真 |端から端までの写真 |ヒーロー バンド、モデルのレンダリング |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット</td><td>影も境界線もありません</td><td>本文、トップナビゲーション、フッター、ヒーローバンド</td></tr><tr><td>柔らかいヘアライン</td><td>1px <code>{colors.hairline}</code> 境界線</td><td>コンフィギュレータ オプション タイル、テーブル ディバイダ</td></tr><tr><td>カード表面</td><td><code>{colors.surface-card}</code> 背景 — 影なし</td><td>モデルカード写真プレート</td></tr><tr><td>写真</td><td>端から端までの写真</td><td>ヒーロー バンド、モデルのレンダリング</td></tr></tbody></table>
 <p>システムはドロップ シャドウを使用しません。奥行きは、(a) カラーブロックのコントラスト (ライト キャンバスとダーク ヒーロー) および (b) 写真の被写体 + 照明によってもたらされます。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
-<li>**`m-stripe-divider`** — 高さ 4 ピクセルの水平三色ストライプ (`` → `` → ``)。 M モデルのコンテキスト、モータースポーツのバッジ、または M 関連のセクションの仕切りとしてのみ。 主要な企業フローの一部ではありません。</li>
-<li>**写真の深度** — フルブリードの車両写真 (照明 + 被写体) は、Chrome で行われる機能を果たします。</li>
+<li><strong><code>m-stripe-divider</code></strong> — 高さ 4 ピクセルの水平三色ストライプ (<code>{colors.m-blue-light}</code> → <code>{colors.m-blue-dark}</code> → <code>{colors.m-red}</code>)。 M モデルのコンテキスト、モータースポーツのバッジ、または M 関連のセクションの仕切りとしてのみ。 主要な企業フローの一部ではありません。</li>
+<li><strong>写真の深度</strong> — フルブリードの車両写真 (照明 + 被写体) は、Chrome で行われる機能を果たします。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 0ピクセル |すべてのボタン、カード、入力、コンフィギュレーター チップ — 主要な半径 |</p>
-<p>| `` | 2ピクセル |非常に小さなバッジ、非常に珍しい |</p>
-<p>| `` | 4ピクセル |小さなインライン ボタン (まれ) |</p>
-<p>| `` | 8ピクセル |モバイル専用の折りたたみカード (レア) |</p>
-<p>| `` | 12ピクセル |非常にまれです — モーダル/ダイアログ コーナー |</p>
-<p>| `` | 9999ピクセル |一部のコンテキストでチップをフィルタリングする (まれ) |</p>
-<p>| `` | 9999ピクセル / 50% |アバター、円形アイコン ボタン |</p>
-<p>半径階層はバイナリです: **すべてが長方形、アイコン ボタンのみ円形。** Apple や Cal.com のソフトコーナーの SaaS 言語とは明らかに異なり、BMW 企業自動車の「エンジニアリングされた精度」の声に近いです。</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>すべてのボタン、カード、入力、コンフィギュレーター チップ — 主要な半径</td></tr><tr><td><code>{rounded.xs}</code></td><td>2ピクセル</td><td>非常に小さなバッジ、非常に珍しい</td></tr><tr><td><code>{rounded.sm}</code></td><td>4ピクセル</td><td>小さなインライン ボタン (まれ)</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>モバイル専用の折りたたみカード (レア)</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>非常にまれです — モーダル/ダイアログ コーナー</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>一部のコンテキストでチップをフィルタリングする (まれ)</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル / 50%</td><td>アバター、円形アイコン ボタン</td></tr></tbody></table>
+<p>半径階層はバイナリです: <strong>すべてが長方形、アイコン ボタンのみ円形。</strong> Apple や Cal.com のソフトコーナーの SaaS 言語とは明らかに異なり、BMW 企業自動車の「エンジニアリングされた精度」の声に近いです。</p>
 <h4 class="md-h4">写真の幾何学</h4>
 <ul>
 <li>ヒーローの写真は、16:9 または 21:9 の映画のような比率でフルブリードされます。</li>
-<li>モデル カードの写真は 16 時 10 分に、__CODEBCK_698___ 隅まで端から端まで配置されています。</li>
+<li>モデル カードの写真は 16 時 10 分に、<code>{rounded.none}</code> 隅まで端から端まで配置されています。</li>
 <li>コンフィギュレーター車両は白いスタジオの背景にレンダリングされ、完全なシルエットが表示されます。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">トップナビゲーション_</h4>
-<p>_**`top-nav`** — ページの上部に固定された白い粘着ナビゲーション バー。高さ 64 ピクセル、__CODEBCK_700___ 背景。左: BMW の円形バッジのロゴ。中央: 主要な水平メニュー (モデル、次世代、中古品、ディーラー、試乗)。右: カート アイコン、言語ピッカー、プロフィール。メニュー項目は `` (14px / 400 / 0.3px 追跡).</p> でレンダリングされます。
+<p><strong><code>top-nav</code></strong> — ページの上部に固定された白い粘着ナビゲーション バー。高さ 64 ピクセル、<code>{colors.canvas}</code> 背景。左: BMW の円形バッジのロゴ。中央: 主要な水平メニュー (モデル、次世代、中古品、ディーラー、試乗)。右: カート アイコン、言語ピッカー、プロフィール。メニュー項目は <code>{typography.nav-link}</code> (14px / 400 / 0.3px 追跡).</p> でレンダリングされます。
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 署名のプライマリ CTA。背景 `` (BMW ブルー #1c69d4)、テキスト ``、タイプ `` (BMW Type Next Latin 14px / 700 / 0.5px トラッキング)、パディング 14px × 32px、高さ 48px、角丸 `` (0px — 長方形)。プレス状態: `button-primary-active` から `` に移行します。</p>
-<p>_**`button-secondary`** — ヘアラインの輪郭を持つ白いボタン。背景 ``、テキスト ``、1 ピクセル `` 境界線、同じパディング + 高さ + 半径。</p>
-<p>**`button-secondary-on-dark`** — ダーク ヒーロー バンドで使用されます。背景は透明、テキスト ``、1 ピクセル `` 境界線、同じ長方形。</p>
-<p>_**`button-text-link`** — 大文字で区切られたインライン リンク。背景なし、テキスト ``、タイプ `` (13px / 700 / 1.5px トラッキング)。 「LEARN MORE」と読み、__CODEBCK_719___ 山形記号で終了します。</p>
-<p>**`text-link`** — ボディ コピー内のインライン リンク。 `` テキスト。デフォルトでは下線なし。コンテキストごとに下線を付けます。</p>
+<p><strong><code>button-primary</code></strong> — 署名のプライマリ CTA。背景 <code>{colors.primary}</code> (BMW ブルー #1c69d4)、テキスト <code>{colors.on-primary}</code>、タイプ <code>{typography.button}</code> (BMW Type Next Latin 14px / 700 / 0.5px トラッキング)、パディング 14px × 32px、高さ 48px、角丸 <code>{rounded.none}</code> (0px — 長方形)。プレス状態: <code>button-primary-active</code> から <code>{colors.primary-active}</code> に移行します。</p>
+<p><strong><code>button-secondary</code></strong> — ヘアラインの輪郭を持つ白いボタン。背景 <code>{colors.canvas}</code>、テキスト <code>{colors.ink}</code>、1 ピクセル <code>{colors.hairline-strong}</code> 境界線、同じパディング + 高さ + 半径。</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — ダーク ヒーロー バンドで使用されます。背景は透明、テキスト <code>{colors.on-dark}</code>、1 ピクセル <code>{colors.on-dark}</code> 境界線、同じ長方形。</p>
+<p><strong><code>button-text-link</code></strong> — 大文字で区切られたインライン リンク。背景なし、テキスト <code>{colors.ink}</code>、タイプ <code>{typography.label-uppercase}</code> (13px / 700 / 1.5px トラッキング)。 「LEARN MORE」と読み、<code>›</code> 山形記号で終了します。</p>
+<p><strong><code>text-link</code></strong> — ボディ コピー内のインライン リンク。 <code>{colors.ink}</code> テキスト。デフォルトでは下線なし。コンテキストごとに下線を付けます。</p>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`hero-band-dark`** — 全幅のダークネイビーのヒーロー。背景__CODEBCK_723___、テキスト__CODEBCK_724___、垂直パディング__CODEBCK_725___ (80ピクセル)。中央揃え: `` (64px / 700) のモデル名 + 小見出し + 車両レンダリング (右揃えまたは下)。 単一の `` (青) または ``.</p>
-<p>_**`hero-photo-band`** — ライトキャンバス モデルのショーケース バンド。背景__CODEBCK_730___、テキスト__CODEBCK_731___。車両のレンダリングは広い領域を占めます。右または下に、見出し + 2 つのリンク CTA + サブタグライン。</p>
-<p>**`model-card`** — ホームページの 4 アップまたは 5 アップ モデル カード グリッドで使用されます (「BMW iX3」、「BMW iX」、「BMW 5 シリーズ」)。背景__CODEBCK_733___、角丸__CODEBCK_734___、パディング__CODEBCK_735___ (24ピクセル)。内容: 上部のモデル レンダリング (`` の``)、その下の `` (18px / 700) のモデル名、__CODEBCK_739___ (14px / 300) の 1 行のタグライン、__CODEBCK_740___ (「詳細›").</p>
-<p>**`model-card-photo`** — カードの写真プレート。背景__CODEBCK_742___ (#fafafa — ソフトグレー)、丸みを帯びた__CODEBCK_743___、車両は完全なシルエットでレンダリングされます。パディングゼロ — 写真は端から端まで続きます。</p>
-<p>**`feature-photo-card`** — 機能/ライフスタイル カード。背景__CODEBCK_745___、パディング__CODEBCK_746___。 16:9 の写真が上部、__CODEBCK_747___ 見出しと本文の抜粋が下にあります。</p>
-<p>**`spec-cell`** — 技術仕様セル (モデル詳細ページ)。ヘアラインの仕切りで区切られた透明な背景。上部に値 (`` 24px / 700)、下にラベル (``)。</p>
+<p><strong><code>hero-band-dark</code></strong> — 全幅のダークネイビーのヒーロー。背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>、垂直パディング<code>{spacing.section}</code> (80ピクセル)。中央揃え: <code>{typography.display-xl}</code> (64px / 700) のモデル名 + 小見出し + 車両レンダリング (右揃えまたは下)。 単一の <code>{component.button-primary}</code> (青) または <code>{component.button-secondary-on-dark}</code>.</p>
+<p><strong><code>hero-photo-band</code></strong> — ライトキャンバス モデルのショーケース バンド。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>。車両のレンダリングは広い領域を占めます。右または下に、見出し + 2 つのリンク CTA + サブタグライン。</p>
+<p><strong><code>model-card</code></strong> — ホームページの 4 アップまたは 5 アップ モデル カード グリッドで使用されます (「BMW iX3」、「BMW iX」、「BMW 5 シリーズ」)。背景<code>{colors.canvas}</code>、角丸<code>{rounded.none}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。内容: 上部のモデル レンダリング (<code>{component.model-card-photo}</code> の<code>{colors.surface-card}</code>)、その下の <code>{typography.title-md}</code> (18px / 700) のモデル名、<code>{typography.body-sm}</code> (14px / 300) の 1 行のタグライン、<code>{component.button-text-link}</code> (「詳細›").</p>
+<p><strong><code>model-card-photo</code></strong> — カードの写真プレート。背景<code>{colors.surface-card}</code> (#fafafa — ソフトグレー)、丸みを帯びた<code>{rounded.none}</code>、車両は完全なシルエットでレンダリングされます。パディングゼロ — 写真は端から端まで続きます。</p>
+<p><strong><code>feature-photo-card</code></strong> — 機能/ライフスタイル カード。背景<code>{colors.canvas}</code>、パディング<code>{spacing.lg}</code>。 16:9 の写真が上部、<code>{typography.title-md}</code> 見出しと本文の抜粋が下にあります。</p>
+<p><strong><code>spec-cell</code></strong> — 技術仕様セル (モデル詳細ページ)。ヘアラインの仕切りで区切られた透明な背景。上部に値 (<code>{typography.display-sm}</code> 24px / 700)、下にラベル (<code>{typography.label-uppercase}</code>)。</p>
 <h4 class="md-h4">インベントリとコンフィギュレータ</h4>
-<p>**`inventory-card`** — ディーラー在庫ページの車両ごとに 1 枚のカード。背景__CODEBCK_752___、パディング__CODEBCK_753___ (16ピクセル)、丸め__CODEBCK_754___。車両の写真が上、モデル + バリエーション名 + 価格 + 「表示」リンクが下にあります。</p>
-<p>**`filter-chip`** + **`filter-chip-active`** — インベントリ フィルター チップ (モデル、年、価格帯)。非アクティブ: 背景 ``、1 ピクセル `` 境界線、テキスト ``、タイプ ``。アクティブ: 背景 ``、テキスト ``。パディング 8 ピクセル × 14 ピクセル、半径 ``.</p>
-<p>**`configurator-option-tile`** + **`configurator-option-tile-selected`** — コンフィギュレーター選択セル (色、ホイール、室内装飾)。非アクティブ: 背景 ``、1 ピクセルのヘアライン。選択済み: 2px `` 境界線。パディング 16 ピクセル × 24 ピクセル、半径 ``.</p>
+<p><strong><code>inventory-card</code></strong> — ディーラー在庫ページの車両ごとに 1 枚のカード。背景<code>{colors.canvas}</code>、パディング<code>{spacing.md}</code> (16ピクセル)、丸め<code>{rounded.none}</code>。車両の写真が上、モデル + バリエーション名 + 価格 + 「表示」リンクが下にあります。</p>
+<p><strong><code>filter-chip</code></strong> + <strong><code>filter-chip-active</code></strong> — インベントリ フィルター チップ (モデル、年、価格帯)。非アクティブ: 背景 <code>{colors.canvas}</code>、1 ピクセル <code>{colors.hairline-strong}</code> 境界線、テキスト <code>{colors.ink}</code>、タイプ <code>{typography.caption}</code>。アクティブ: 背景 <code>{colors.ink}</code>、テキスト <code>{colors.on-dark}</code>。パディング 8 ピクセル × 14 ピクセル、半径 <code>{rounded.none}</code>.</p>
+<p><strong><code>configurator-option-tile</code></strong> + <strong><code>configurator-option-tile-selected</code></strong> — コンフィギュレーター選択セル (色、ホイール、室内装飾)。非アクティブ: 背景 <code>{colors.canvas}</code>、1 ピクセルのヘアライン。選択済み: 2px <code>{colors.primary}</code> 境界線。パディング 16 ピクセル × 24 ピクセル、半径 <code>{rounded.none}</code>.</p>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** — 標準のテキスト入力。背景__CODEBCK_770___、テキスト__CODEBCK_771___、タイプ__CODEBCK_772___、丸め__CODEBCK_773___ (0px)、パディング14px × 16px、高さ48px、ヘアライン境界線1px。焦点が合うと、境界線がインクのように太くなります。</p>
-<p>_**`cookie-consent-card`** — Cookie バナー。背景 ``、1 ピクセルのヘアライン、パディング `` (24 ピクセル)、__CODEBCK_777___ (14 ピクセル / 300 — 合法的なコピーでも明るい)。</p>
+<p><strong><code>text-input</code></strong> — 標準のテキスト入力。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.body-md}</code>、丸め<code>{rounded.none}</code> (0px)、パディング14px × 16px、高さ48px、ヘアライン境界線1px。焦点が合うと、境界線がインクのように太くなります。</p>
+<p><strong><code>cookie-consent-card</code></strong> — Cookie バナー。背景 <code>{colors.canvas}</code>、1 ピクセルのヘアライン、パディング <code>{spacing.lg}</code> (24 ピクセル)、<code>{typography.body-sm}</code> (14 ピクセル / 300 — 合法的なコピーでも明るい)。</p>
 <h4 class="md-h4">タブ/タグ</h4>
-<p>**`category-tab`** + **`category-tab-active`** — カテゴリのサブナビゲーション。非アクティブ: 透明 + `` 大文字のラベル。アクティブ: 透明 + `` 大文字のラベル + 2 ピクセルのインクの下線。 12 ピクセルの垂直パディング、水平半径なし。</p>
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — カテゴリのサブナビゲーション。非アクティブ: 透明 + <code>{colors.muted}</code> 大文字のラベル。アクティブ: 透明 + <code>{colors.ink}</code> 大文字のラベル + 2 ピクセルのインクの下線。 12 ピクセルの垂直パディング、水平半径なし。</p>
 <h4 class="md-h4">ブランド署名_</h4>
-<p>_**`m-stripe-divider`** — 高さ 4 ピクセルの水平三色ストライプ (`` → `` → ``)。 M モデルのコンテキスト、モータースポーツのバッジ、または M 関連のセクションの仕切りとしてのみ。企業のメインフローから外れている。 M モデルの詳細ページと M パフォーマンス バッジでは、インライン ディバイダーの役割を果たします。</p>
+<p><strong><code>m-stripe-divider</code></strong> — 高さ 4 ピクセルの水平三色ストライプ (<code>{colors.m-blue-light}</code> → <code>{colors.m-blue-dark}</code> → <code>{colors.m-red}</code>)。 M モデルのコンテキスト、モータースポーツのバッジ、または M 関連のセクションの仕切りとしてのみ。企業のメインフローから外れている。 M モデルの詳細ページと M パフォーマンス バッジでは、インライン ディバイダーの役割を果たします。</p>
 <h4 class="md-h4">CTA / フッター</h4>
-<p>**`cta-band-photo`** — プレフッター「Discover the New iX3」スタイルのバンド。背景__CODEBCK_787___とフルブリードの車両写真。 `` (32px / 700) + 単一の `` の中央揃えの見出し。 80 ピクセルのパディング。</p>
-<p>**`footer`** — ソフトグレーの終了フッター。背景 `` (#f7f7f7 — 真っ白ではない — ソフトグレー)、テキスト ``。 4 列のリンク リスト: モデル / サービス / ディーラー / 概要。垂直パディング64ピクセル。以下、__CODEBCK_793___ の著作権行と__CODEBCK_794___.</p>
+<p><strong><code>cta-band-photo</code></strong> — プレフッター「Discover the New iX3」スタイルのバンド。背景<code>{colors.surface-dark}</code>とフルブリードの車両写真。 <code>{typography.display-md}</code> (32px / 700) + 単一の <code>{component.button-secondary-on-dark}</code> の中央揃えの見出し。 80 ピクセルのパディング。</p>
+<p><strong><code>footer</code></strong> — ソフトグレーの終了フッター。背景 <code>{colors.surface-soft}</code> (#f7f7f7 — 真っ白ではない — ソフトグレー)、テキスト <code>{colors.body}</code>。 4 列のリンク リスト: モデル / サービス / ディーラー / 概要。垂直パディング64ピクセル。以下、<code>{typography.body-sm}</code> の著作権行と<code>{colors.muted}</code>.</p>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_795___ (真っ白) にすべてのページを置きます。 `` はヒーロー バンドのみに予約してください。</li>
-<li>プライマリ CTA を `` (BMW ブルー) + `` の白いテキスト + `` 0 ピクセルのコーナー (企業の署名) と組み合わせます。</li>
-<li>_BMW Type Next Latin 700 に表示見出しを設定し、Light 300 に本文を設定します。 コントラストは交渉の余地のないものです。</li>
+<li><code>{colors.canvas}</code> (真っ白) にすべてのページを置きます。 <code>{colors.surface-dark}</code> はヒーロー バンドのみに予約してください。</li>
+<li>プライマリ CTA を <code>{colors.primary}</code> (BMW ブルー) + <code>{colors.on-primary}</code> の白いテキスト + <code>{rounded.none}</code> 0 ピクセルのコーナー (企業の署名) と組み合わせます。</li>
+<li>BMW Type Next Latin 700 に表示見出しを設定し、Light 300 に本文を設定します。 コントラストは交渉の余地のないものです。</li>
 <li>「詳細を見る」などの大文字の文字間隔のリンクをインライン CTA として使用します。</li>
-<li>モデル カードの写真を `` に配置し、その下にタイトルを付けます (BMW 企業の標準パターン)。</li>
-<li>__CODEBCK_801___ (80 ピクセル) でセクションのリズムを保持します。BMW M の 96 ピクセルよりもタイトです。</li>
+<li>モデル カードの写真を <code>{colors.surface-card}</code> に配置し、その下にタイトルを付けます (BMW 企業の標準パターン)。</li>
+<li><code>{spacing.section}</code> (80 ピクセル) でセクションのリズムを保持します。BMW M の 96 ピクセルよりもタイトです。</li>
 <li>M トリコロール ストライプは、M モデル コンテキストとモータースポーツ ディバイダー用に予約してください。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
 <li>青以外のブランド カラーを追加しないでください。BMW ブルーが唯一の主要なアクション カラーです。</li>
-<li>錠剤や丸いボタンは使用しないでください — `` (0px) の長方形がブランド ボタンです。</li>
+<li>錠剤や丸いボタンは使用しないでください — <code>{rounded.none}</code> (0px) の長方形がブランド ボタンです。</li>
 <li>_表示ウェイトを 500 に落とさないでください。システムは 700 / 400 / 300 を使用します。 500 がありません。</li>
 <li>ボディ タイプを大胆にしないでください — Light 300 は、BMW 社の編集者の声です。</li>
 <li>カードにドロップ シャドウを追加しないでください。奥行きは写真とカラーブロックのコントラストから生まれます。</li>
@@ -470,16 +448,11 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 768px | Hamburger nav; hero h1 64→40px; model card grid 1-up; configurator filter chips 2-up; footer 4 col → 1 col |</p>
-<p>|タブレット | 768–1024ピクセル |上部のナビゲーションが狭くなり、二次メニューが「その他」の下に隠れます。モデルカード2アップ。在庫 2 アップ |</p>
-<p>|デスクトップ | 1024–1440ピクセル |完全なトップナビゲーション。 4-up または 5-up モデルのカード グリッド。インベントリ3アップ。完全なコンフィギュレータ UI |</p>
-<p>|ワイド | > 1440ピクセル |デスクトップと同じで、コンテンツは 1440px に固定されます。側溝が残りを吸収します |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 768px</td><td>Hamburger nav; hero h1 64→40px; model card grid 1-up; configurator filter chips 2-up; footer 4 col → 1 col</td></tr><tr><td>タブレット</td><td>768–1024ピクセル</td><td>上部のナビゲーションが狭くなり、二次メニューが「その他」の下に隠れます。モデルカード2アップ。在庫 2 アップ</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>完全なトップナビゲーション。 4-up または 5-up モデルのカード グリッド。インベントリ3アップ。完全なコンフィギュレータ UI</td></tr><tr><td>ワイド</td><td>> 1440ピクセル</td><td>デスクトップと同じで、コンテンツは 1440px に固定されます。側溝が残りを吸収します</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
-<li>`` 最小 48 × 48 ピクセル — WCAG AAA (44 × 44) 以上。</li>
-<li>`` 高さ 48 ピクセル</li>
+<li><code>{component.button-primary}</code> 最小 48 × 48 ピクセル — WCAG AAA (44 × 44) 以上。</li>
+<li><code>{component.text-input}</code> 高さ 48 ピクセル</li>
 <li>カテゴリ タブは 12 ピクセルの垂直パディングで実行され、有効なタップ領域は 44 ピクセルを超えます。</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
@@ -497,10 +470,10 @@ footer a:hover{color:var(--text)}
 <li>在庫車両の写真は、モバイルでは 16:9 から 4:3 に移動する可能性があります。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.単一のコンポーネントに焦点を当てます。 YAML キーを直接参照します (``、__CODEBCK_806___)。</p>
-<p>2.新しいコンポーネントのデフォルトは `` (0px) です。 `` は円形のアイコン ボタンにのみ使用してください。</p>
-<p>3. バリアント (`-active`、__CODEBCK_810___、__CODEBCK_811___) は、__CODEBCK_812___ ブロック内の個別のエントリとして存在します。</p>
-<p>4. `` どこでも — 16 進数をインライン化しないでください。</p>
+<p>1.単一のコンポーネントに焦点を当てます。 YAML キーを直接参照します (<code>{component.model-card}</code>、<code>{component.button-primary}</code>)。</p>
+<p>2.新しいコンポーネントのデフォルトは <code>{rounded.none}</code> (0px) です。 <code>{rounded.full}</code> は円形のアイコン ボタンにのみ使用してください。</p>
+<p>3. バリアント (<code>-active</code>、<code>-disabled</code>、<code>-selected</code>) は、<code>components:</code> ブロック内の個別のエントリとして存在します。</p>
+<p>4. <code>{token.refs}</code> どこでも — 16 進数をインライン化しないでください。</p>
 <p>5.ホバー状態は決して文書化されません。デフォルトおよびアクティブ/押された状態のみ。</p>
 <p>6.表示見出しは BMW Type Next Latin 700 のままです。ボディはライト300のままです。トリオは修正されました。</p>
 <p>7. UI 文字列を単一の言語に保ちます。ページのロケールと一致させます。</p>
@@ -508,10 +481,10 @@ footer a:hover{color:var(--text)}
 <ul>
 <li>BMW Type Next Latin は BMW にライセンスされており、パブリック Web フォントとして公開されていません。ウェイト 700/300 のインテルが代替品として文書化されています。</li>
 <li>アニメーションと遷移のタイミング (コンフィギュレーターの色の交換、モデル カードのホバー表示) はここでは対象外です。</li>
-<li>_`` フォーカスを超えるフォーム検証状態は抽出されませんでした。エラー/成功状態には専用のフォーム ページが必要です。</li>
+<li>_<code>{component.text-input}</code> フォーカスを超えるフォーム検証状態は抽出されませんでした。エラー/成功状態には専用のフォーム ページが必要です。</li>
 <li>ディーラー在庫サブドメインは、メインの企業サイトとタイポグラフィと色を共有しています。 UI 密度のみが増加します (フィルター、テーブル、価格)。</li>
 <li>Cookie 同意オーバーレイはヒーローの一部を隠す可能性があります。リード ヒーロー バンドのコンテンツは完全にはキャプチャされない可能性があります。</li>
-<li>_M トリコロール ストライプは、この企業サイトではめったに表示されません。モータースポーツの完全なコンテキストは BMW M サイトにあります。</li>
+<li>M トリコロール ストライプは、この企業サイトではめったに表示されません。モータースポーツの完全なコンテキストは BMW M サイトにあります。</li>
 </ul></div>
   </div>
 </section>
@@ -521,16 +494,14 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Practical Takeaways for Designers</h3>
     <p>Studying Bmw's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Bmw applies its tokens at <a href="https://bmw.com" target="_blank" rel="noopener noreferrer">bmw.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Bmw's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Bmw applies its tokens at <a href="https://bmw.com" target="_blank" rel="noopener noreferrer">bmw.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Bmw's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Bmw applies its tokens at <a href="https://bmw.com" target="_blank" rel="noopener noreferrer">bmw.com</a>.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/lamborghini">Lamborghini Design System</a></li>
     <li><a href="/ja/companies/tesla">Tesla Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -553,8 +524,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to BMW", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "BMW에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "BMWへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -583,8 +554,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

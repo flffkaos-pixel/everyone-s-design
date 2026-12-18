@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Coinbase Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An institutional-grade crypto exchange whose marketing surfaces read like a quietly-confident financial-services brand. The base canvas is pure white; Coinbase Blue (`#0052ff`) is the single brand voltage, used scarcely on primary CTAs, signature glyphs, and inline accent moments. Type runs Coinbase&#x27;s licensed CoinbaseDisplay (display) and CoinbaseSans (body) at modest weights — display sits at we" data-ko="조용히 자신감을 갖고 있는 금융 서비스 브랜드처럼 마케팅 표면에서 읽히는 기관급 암호화폐 거래소입니다. 기본 캔버스는 순백색입니다. Coinbase Blue(`#0052ff`)는 단일 브랜드 전압으로 기본 CTA, 서명 글리프 및 인라인 악센트 순간에 거의 사용되지 않습니다. Type은 Coinbase의 라이선스를 받은 CoinbaseDisplay(디스플레이) 및 CoinbaseSans(본문)을 적당한 무게로 실행합니다. 디스플레이의 무게는 700이 아닌 400으로, 핀테크의 과격함보다는 편집의 평온함을 나타냅니다. 페이지 리듬은 밝은 흰색 섹션, 부드러운 회색 엘리베이션 밴드, 제품 UI 모형 카드를 들고 있는 완전한 어두운 편집 영웅(`#0a0b0d`) 사이에서 회전합니다. 도상학은 기하학적이고 최소한입" data-ja="機関投資家向けの暗号通貨取引所で、マーケティング面では静かに自信を持っている金融サービス ブランドのように見えます。ベースのキャンバスは真っ白です。 Coinbase Blue (`#0052ff`) は単一ブランドの電圧であり、主要 CTA、署名グリフ、およびインライン アクセント モーメントではほとんど使用されません。 Type は、Coinbase のライセンスを受けた CoinbaseDisplay (ディスプレイ) と CoinbaseSans (ボディ) を控えめなウェイトで実行します。ディスプレイのウェイトは 700 ではなく 400 で、フィンテック大げさではなく編集部の冷静さを示しています。ページのリズムは、明るい白いセクション、柔らかい灰色の標高帯、製品 UI モックアップ カードを備えたフルブリードの暗い編集ヒーロー (`#0a0b0d`) の間で回転します。図像は幾">An institutional-grade crypto exchange whose marketing surfaces read like a quietly-confident financial-services brand. The base canvas is pure white; Coinbase Blue (`#0052ff`) is the single brand voltage, used scarcely on primary CTAs, signature glyphs, and inline accent moments. Type runs Coinbase&#x27;s licensed CoinbaseDisplay (display) and CoinbaseSans (body) at modest weights — display sits at we</p>
+    <p class="desc-text" data-lang-content data-en="An institutional-grade crypto exchange whose marketing surfaces read like a quietly-confident financial-services brand. The base canvas is pure white; Coinbase Blue (#0052ff) is the single brand voltage, used scarcely on primary CTAs, signature glyphs, and inline accent moments." data-ko="조용히 자신감을 갖고 있는 금융 서비스 브랜드처럼 마케팅 표면에서 읽히는 기관급 암호화폐 거래소입니다. 기본 캔버스는 순백색입니다. Coinbase Blue(#0052ff)는 단일 브랜드 전압으로 기본 CTA, 서명 글리프 및 인라인 악센트 순간에 거의 사용되지 않습니다. Type은 Coinbase의 라이선스를 받은 CoinbaseDisplay(디스플레이) 및 CoinbaseSans(본문)을 적당한 무게로 실행합니다. 디스플레이의 무게는 700이 아닌 400으로, 핀테크의 과격함보다는 편집의 평온함을 나타냅니다. 페이지 리듬은 밝은 흰색 섹션, 부드러운 회색 엘리베이션 밴드, 제품 UI 모형 카드를 들고 있는 완전한 어두운 편집 영웅(#0a0b0d) 사이에서 회전합니다." data-ja="機関投資家向けの暗号通貨取引所で、マーケティング面では静かに自信を持っている金融サービス ブランドのように見えます。ベースのキャンバスは真っ白です。 Coinbase Blue (#0052ff) は単一ブランドの電圧であり、主要 CTA、署名グリフ、およびインライン アクセント モーメントではほとんど使用されません。 Type は、Coinbase のライセンスを受けた CoinbaseDisplay (ディスプレイ) と CoinbaseSans (ボディ) を控えめなウェイトで実行します。ディスプレイのウェイトは 700 ではなく 400 で、フィンテック大げさではなく編集部の冷静さを示しています。ページのリズムは、明るい白いセクション、柔らかい灰色の標高帯、製品 UI モックアップ カードを備えたフルブリードの暗い編集ヒーロー (#0a0b0d) の間で回転します。">An institutional-grade crypto exchange whose marketing surfaces read like a quietly-confident financial-services brand. The base canvas is pure white; Coinbase Blue (#0052ff) is the single brand voltage, used scarcely on primary CTAs, signature glyphs, and inline accent moments.</p>
   </div>
 </header>
 
@@ -278,178 +283,147 @@ footer a:hover{color:var(--text)}
   <h2 data-lang="design_philosophy">Design Philosophy</h2>
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
-<p>Coinbase reads like an institutional financial brand that happens to trade crypto — the marketing surfaces are quiet, white-canvas, editorially-spaced, and almost monochromatic. The single brand voltage is **Coinbase Blue** (`{colors.primary}` — #0052ff), used scarcely: every primary CTA pill, the brand wordmark, and inline emphasis links. Beyond that one blue, the system is white canvas + ink + soft gray elevation bands + a deep near-black editorial canvas (`{colors.surface-dark}` — #0a0b0d) for full-bleed product-mockup heroes.</p>
-<p>Type pairs **CoinbaseDisplay** for hero headlines with **CoinbaseSans** for body, captions, and navigation. Display sits at **weight 400** — not the 700+ typical of trading platforms. The choice signals editorial calm and institutional trust rather than fintech urgency.</p>
-<p>The page rhythm rotates three modes: bright white editorial sections, soft-gray elevation bands, and **full-bleed dark editorial heroes** carrying layered product-UI mockup cards. The dark hero with floating dashboard mockups is the single most distinctive component.</p>
-<p>**Key Characteristics:**</p>
+<p>Coinbase reads like an institutional financial brand that happens to trade crypto — the marketing surfaces are quiet, white-canvas, editorially-spaced, and almost monochromatic. The single brand voltage is <strong>Coinbase Blue</strong> (<code>{colors.primary}</code> — #0052ff), used scarcely: every primary CTA pill, the brand wordmark, and inline emphasis links. Beyond that one blue, the system is white canvas + ink + soft gray elevation bands + a deep near-black editorial canvas (<code>{colors.surface-dark}</code> — #0a0b0d) for full-bleed product-mockup heroes.</p>
+<p>Type pairs <strong>CoinbaseDisplay</strong> for hero headlines with <strong>CoinbaseSans</strong> for body, captions, and navigation. Display sits at <strong>weight 400</strong> — not the 700+ typical of trading platforms. The choice signals editorial calm and institutional trust rather than fintech urgency.</p>
+<p>The page rhythm rotates three modes: bright white editorial sections, soft-gray elevation bands, and <strong>full-bleed dark editorial heroes</strong> carrying layered product-UI mockup cards. The dark hero with floating dashboard mockups is the single most distinctive component.</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
-<li>Single accent color: `{colors.primary}` (#0052ff Coinbase Blue) carries every primary CTA, wordmark, and inline brand link. Used scarcely.</li>
+<li>Single accent color: <code>{colors.primary}</code> (#0052ff Coinbase Blue) carries every primary CTA, wordmark, and inline brand link. Used scarcely.</li>
 <li>Modest display weights — CoinbaseDisplay at weight 400, never 700+.</li>
-<li>Editorial pill geometry: every CTA is `{rounded.pill}` (100px), every asset glyph is `{rounded.full}`, every card is `{rounded.xl}` (24px). Sharp corners absent.</li>
-<li>Full-bleed dark heroes with floating product-UI cards: `{component.hero-band-dark}` plus inline `{component.product-ui-card-dark}` mockups is the brand&#x27;s strongest signature pattern.</li>
-<li>Trading semantics: `{colors.semantic-up}` (#05b169) and `{colors.semantic-down}` (#cf202f) — text color only, never background fills.</li>
+<li>Editorial pill geometry: every CTA is <code>{rounded.pill}</code> (100px), every asset glyph is <code>{rounded.full}</code>, every card is <code>{rounded.xl}</code> (24px). Sharp corners absent.</li>
+<li>Full-bleed dark heroes with floating product-UI cards: <code>{component.hero-band-dark}</code> plus inline <code>{component.product-ui-card-dark}</code> mockups is the brand&#x27;s strongest signature pattern.</li>
+<li>Trading semantics: <code>{colors.semantic-up}</code> (#05b169) and <code>{colors.semantic-down}</code> (#cf202f) — text color only, never background fills.</li>
 <li>96px section rhythm — generous editorial pacing.</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
-<li>**Coinbase Blue** (`{colors.primary}` — #0052ff): The single brand color. Every primary CTA pill, the Coinbase wordmark, and inline brand links.</li>
-<li>**Coinbase Blue Active** (`{colors.primary-active}` — #003ecc): Press-state darken on the primary pill.</li>
-<li>**Coinbase Blue Disabled** (`{colors.primary-disabled}` — #a8b8cc): Faded-blue tint for disabled CTAs.</li>
-<li>**Accent Yellow** (`{colors.accent-yellow}` — #f4b000): A small sub-brand accent used very sparingly on Bitcoin/asset glyph fills inside feature cards. Illustrative-only, not an action color.</li>
+<li><strong>Coinbase Blue</strong> (<code>{colors.primary}</code> — #0052ff): The single brand color. Every primary CTA pill, the Coinbase wordmark, and inline brand links.</li>
+<li><strong>Coinbase Blue Active</strong> (<code>{colors.primary-active}</code> — #003ecc): Press-state darken on the primary pill.</li>
+<li><strong>Coinbase Blue Disabled</strong> (<code>{colors.primary-disabled}</code> — #a8b8cc): Faded-blue tint for disabled CTAs.</li>
+<li><strong>Accent Yellow</strong> (<code>{colors.accent-yellow}</code> — #f4b000): A small sub-brand accent used very sparingly on Bitcoin/asset glyph fills inside feature cards. Illustrative-only, not an action color.</li>
 </ul>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Canvas** (`{colors.canvas}` — #ffffff): The default page floor.</li>
-<li>**Surface Soft** (`{colors.surface-soft}` — #f7f7f7): Subtle alternating band surface.</li>
-<li>**Surface Strong** (`{colors.surface-strong}` — #eef0f3): The light-gray fill behind secondary buttons, search pills, asset-icon plates.</li>
-<li>**Surface Dark** (`{colors.surface-dark}` — #0a0b0d): Deep near-black canvas for full-bleed dark heroes, CTA bands. Same hex as `{colors.ink}` — page-floor and text-color share the value.</li>
-<li>**Surface Dark Elevated** (`{colors.surface-dark-elevated}` — #16181c): One step lighter, used for floating product-UI mockup cards inside dark heroes.</li>
+<li><strong>Canvas</strong> (<code>{colors.canvas}</code> — #ffffff): The default page floor.</li>
+<li><strong>Surface Soft</strong> (<code>{colors.surface-soft}</code> — #f7f7f7): Subtle alternating band surface.</li>
+<li><strong>Surface Strong</strong> (<code>{colors.surface-strong}</code> — #eef0f3): The light-gray fill behind secondary buttons, search pills, asset-icon plates.</li>
+<li><strong>Surface Dark</strong> (<code>{colors.surface-dark}</code> — #0a0b0d): Deep near-black canvas for full-bleed dark heroes, CTA bands. Same hex as <code>{colors.ink}</code> — page-floor and text-color share the value.</li>
+<li><strong>Surface Dark Elevated</strong> (<code>{colors.surface-dark-elevated}</code> — #16181c): One step lighter, used for floating product-UI mockup cards inside dark heroes.</li>
 </ul>
 <h4 class="md-h4">Hairlines</h4>
 <ul>
-<li>**Hairline** (`{colors.hairline}` — #dee1e6): Default 1px divider on white surfaces.</li>
-<li>**Hairline Soft** (`{colors.hairline-soft}` — #eef0f3): Lighter divider — same hex as `{colors.surface-strong}`.</li>
+<li><strong>Hairline</strong> (<code>{colors.hairline}</code> — #dee1e6): Default 1px divider on white surfaces.</li>
+<li><strong>Hairline Soft</strong> (<code>{colors.hairline-soft}</code> — #eef0f3): Lighter divider — same hex as <code>{colors.surface-strong}</code>.</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**Ink** (`{colors.ink}` — #0a0b0d): Display headings, primary nav, body emphasis.</li>
-<li>**Body** (`{colors.body}` — #5b616e): Default running-text — slightly cool gray.</li>
-<li>**Body Strong** (`{colors.body-strong}` — #0a0b0d): Same as ink, used for stronger emphasis.</li>
-<li>**Muted** (`{colors.muted}` — #7c828a): Sub-titles, breadcrumbs, footer secondary.</li>
-<li>**Muted Soft** (`{colors.muted-soft}` — #a8acb3): Disabled link text.</li>
-<li>**On Primary** (`{colors.on-primary}` — #ffffff): White text on Coinbase Blue CTAs.</li>
-<li>**On Dark** (`{colors.on-dark}` — #ffffff): White text on dark heroes.</li>
-<li>**On Dark Soft** (`{colors.on-dark-soft}` — #a8acb3): Muted off-white for secondary text on dark.</li>
+<li><strong>Ink</strong> (<code>{colors.ink}</code> — #0a0b0d): Display headings, primary nav, body emphasis.</li>
+<li><strong>Body</strong> (<code>{colors.body}</code> — #5b616e): Default running-text — slightly cool gray.</li>
+<li><strong>Body Strong</strong> (<code>{colors.body-strong}</code> — #0a0b0d): Same as ink, used for stronger emphasis.</li>
+<li><strong>Muted</strong> (<code>{colors.muted}</code> — #7c828a): Sub-titles, breadcrumbs, footer secondary.</li>
+<li><strong>Muted Soft</strong> (<code>{colors.muted-soft}</code> — #a8acb3): Disabled link text.</li>
+<li><strong>On Primary</strong> (<code>{colors.on-primary}</code> — #ffffff): White text on Coinbase Blue CTAs.</li>
+<li><strong>On Dark</strong> (<code>{colors.on-dark}</code> — #ffffff): White text on dark heroes.</li>
+<li><strong>On Dark Soft</strong> (<code>{colors.on-dark-soft}</code> — #a8acb3): Muted off-white for secondary text on dark.</li>
 </ul>
 <h4 class="md-h4">Trading Semantics</h4>
 <ul>
-<li>**Semantic Up** (`{colors.semantic-up}` — #05b169): &quot;Price up&quot; green, text color only.</li>
-<li>**Semantic Down** (`{colors.semantic-down}` — #cf202f): &quot;Price down&quot; red, text color only.</li>
+<li><strong>Semantic Up</strong> (<code>{colors.semantic-up}</code> — #05b169): &quot;Price up&quot; green, text color only.</li>
+<li><strong>Semantic Down</strong> (<code>{colors.semantic-down}</code> — #cf202f): &quot;Price down&quot; red, text color only.</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
-<p>The system runs **CoinbaseDisplay** (display headlines), **CoinbaseSans** (body, navigation, captions, buttons), **CoinbaseIcons** (icon font), and **CoinbaseMono** for tabular numerical data. Fallback stack: `-apple-system, system-ui, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif`.</p>
+<p>The system runs <strong>CoinbaseDisplay</strong> (display headlines), <strong>CoinbaseSans</strong> (body, navigation, captions, buttons), <strong>CoinbaseIcons</strong> (icon font), and <strong>CoinbaseMono</strong> for tabular numerical data. Fallback stack: <code>-apple-system, system-ui, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif</code>.</p>
 <p>The display/body split is functional: CoinbaseDisplay carries hero headlines only; CoinbaseSans carries everything else.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.display-mega}` | 80px | 400 | 1.0 | -2px | Homepage hero h1 |</p>
-<p>| `{typography.display-xl}` | 64px | 400 | 1.0 | -1.6px | Subsidiary heroes |</p>
-<p>| `{typography.display-lg}` | 52px | 400 | 1.0 | -1.3px | Section heads |</p>
-<p>| `{typography.display-md}` | 44px | 400 | 1.09 | -1px | CTA-band headlines |</p>
-<p>| `{typography.display-sm}` | 36px | 400 | 1.11 | -0.5px | Sub-section heads — CoinbaseSans |</p>
-<p>| `{typography.title-lg}` | 32px | 400 | 1.13 | -0.4px | Card group titles |</p>
-<p>| `{typography.title-md}` | 18px | 600 | 1.33 | 0 | Component titles, asset row primary |</p>
-<p>| `{typography.title-sm}` | 16px | 600 | 1.25 | 0 | List labels |</p>
-<p>| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Default body |</p>
-<p>| `{typography.body-strong}` | 16px | 700 | 1.5 | 0 | Emphasized body |</p>
-<p>| `{typography.body-sm}` | 14px | 400 | 1.5 | 0 | Footer body |</p>
-<p>| `{typography.caption}` | 13px | 400 | 1.5 | 0 | Photo captions |</p>
-<p>| `{typography.caption-strong}` | 12px | 600 | 1.5 | 0 | Badge pill labels |</p>
-<p>| `{typography.number-display}` | 18px | 500 | 1.4 | 0 | Asset prices, percent changes — CoinbaseMono |</p>
-<p>| `{typography.button}` | 16px | 600 | 1.15 | 0 | Standard CTA pill |</p>
-<p>| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | Top-nav menu items |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.display-mega}</code></td><td>80px</td><td>400</td><td>1.0</td><td>-2px</td><td>Homepage hero h1</td></tr><tr><td><code>{typography.display-xl}</code></td><td>64px</td><td>400</td><td>1.0</td><td>-1.6px</td><td>Subsidiary heroes</td></tr><tr><td><code>{typography.display-lg}</code></td><td>52px</td><td>400</td><td>1.0</td><td>-1.3px</td><td>Section heads</td></tr><tr><td><code>{typography.display-md}</code></td><td>44px</td><td>400</td><td>1.09</td><td>-1px</td><td>CTA-band headlines</td></tr><tr><td><code>{typography.display-sm}</code></td><td>36px</td><td>400</td><td>1.11</td><td>-0.5px</td><td>Sub-section heads — CoinbaseSans</td></tr><tr><td><code>{typography.title-lg}</code></td><td>32px</td><td>400</td><td>1.13</td><td>-0.4px</td><td>Card group titles</td></tr><tr><td><code>{typography.title-md}</code></td><td>18px</td><td>600</td><td>1.33</td><td>0</td><td>Component titles, asset row primary</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16px</td><td>600</td><td>1.25</td><td>0</td><td>List labels</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>Default body</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16px</td><td>700</td><td>1.5</td><td>0</td><td>Emphasized body</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.5</td><td>0</td><td>Footer body</td></tr><tr><td><code>{typography.caption}</code></td><td>13px</td><td>400</td><td>1.5</td><td>0</td><td>Photo captions</td></tr><tr><td><code>{typography.caption-strong}</code></td><td>12px</td><td>600</td><td>1.5</td><td>0</td><td>Badge pill labels</td></tr><tr><td><code>{typography.number-display}</code></td><td>18px</td><td>500</td><td>1.4</td><td>0</td><td>Asset prices, percent changes — CoinbaseMono</td></tr><tr><td><code>{typography.button}</code></td><td>16px</td><td>600</td><td>1.15</td><td>0</td><td>Standard CTA pill</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14px</td><td>500</td><td>1.4</td><td>0</td><td>Top-nav menu items</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
 <ul>
-<li>**Display weight stays at 400.** The single most distinctive typographic choice — signals &quot;calm institutional brand&quot; rather than &quot;trading-platform urgency.&quot;</li>
-<li>**Negative letter-spacing on display only.** Display uses -1px to -2px tracking; body stays at 0.</li>
-<li>**CoinbaseMono on every number.** Asset prices, percent changes — anything tabular renders in CoinbaseMono.</li>
+<li><strong>Display weight stays at 400.</strong> The single most distinctive typographic choice — signals &quot;calm institutional brand&quot; rather than &quot;trading-platform urgency.&quot;</li>
+<li><strong>Negative letter-spacing on display only.</strong> Display uses -1px to -2px tracking; body stays at 0.</li>
+<li><strong>CoinbaseMono on every number.</strong> Asset prices, percent changes — anything tabular renders in CoinbaseMono.</li>
 </ul>
 <h4 class="md-h4">Note on Font Substitutes</h4>
 <p>CoinbaseDisplay, CoinbaseSans, and CoinbaseMono are licensed Coinbase typefaces.</p>
 <ul>
-<li>**CoinbaseDisplay → Inter** at weight 400, letter-spacing -1.5%.</li>
-<li>**CoinbaseSans → Inter** at weight 400/600.</li>
-<li>**CoinbaseMono → JetBrains Mono** or **Geist Mono** at weight 500.</li>
+<li><strong>CoinbaseDisplay → Inter</strong> at weight 400, letter-spacing -1.5%.</li>
+<li><strong>CoinbaseSans → Inter</strong> at weight 400/600.</li>
+<li><strong>CoinbaseMono → JetBrains Mono</strong> or <strong>Geist Mono</strong> at weight 500.</li>
 </ul>
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit:** 4px.</li>
-<li>**Tokens:** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.base}` 16px · `{spacing.md}` 20px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.</li>
-<li>**Section padding:** `{spacing.section}` (96px) for every major editorial band.</li>
-<li>**Card internal padding:** `{spacing.xl}` (32px) for feature cards and product-UI mockups.</li>
+<li><strong>Base unit:</strong> 4px.</li>
+<li><strong>Tokens:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.base}</code> 16px · <code>{spacing.md}</code> 20px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>Section padding:</strong> <code>{spacing.section}</code> (96px) for every major editorial band.</li>
+<li><strong>Card internal padding:</strong> <code>{spacing.xl}</code> (32px) for feature cards and product-UI mockups.</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
-<li>**Max content width:** ~1200px centered. Hero photography full-bleed.</li>
-<li>**Editorial body:** Single 12-column grid.</li>
-<li>**Feature card grids:** 2-up at desktop for hero splits, 3-up for benefit grids.</li>
-<li>**Footer:** 6-column link list at desktop.</li>
+<li><strong>Max content width:</strong> ~1200px centered. Hero photography full-bleed.</li>
+<li><strong>Editorial body:</strong> Single 12-column grid.</li>
+<li><strong>Feature card grids:</strong> 2-up at desktop for hero splits, 3-up for benefit grids.</li>
+<li><strong>Footer:</strong> 6-column link list at desktop.</li>
 </ul>
 <h4 class="md-h4">Whitespace Philosophy</h4>
 <p>Generous editorial pacing — closer to Bloomberg or the Financial Times than to a trading dashboard. 96px between bands; cards inside bands sit 24px apart. Density lives behind login walls, not on marketing.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| Flat | No shadow, no border | 80% of surfaces |</p>
-<p>| Hairline border | 1px `{colors.hairline}` | Feature card outlines on white |</p>
-<p>| Soft drop | `0 4px 12px rgba(0, 0, 0, 0.04)` | Single shadow tier — hovered cards |</p>
-<p>| Photographic | Full-bleed product-UI mockups | Hero depth |</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>Flat</td><td>No shadow, no border</td><td>80% of surfaces</td></tr><tr><td>Hairline border</td><td>1px <code>{colors.hairline}</code></td><td>Feature card outlines on white</td></tr><tr><td>Soft drop</td><td><code>0 4px 12px rgba(0, 0, 0, 0.04)</code></td><td>Single shadow tier — hovered cards</td></tr><tr><td>Photographic</td><td>Full-bleed product-UI mockups</td><td>Hero depth</td></tr></tbody></table>
 <h4 class="md-h4">Decorative Depth</h4>
 <ul>
-<li>**Layered product-UI cards inside dark heroes** is the most distinctive decorative pattern — a `{component.product-ui-card-dark}` floats above a darker base canvas, often with a second smaller card overlapping at an angle.</li>
-<li>**Geometric brand illustrations** carry illustrative depth where shadows would otherwise.</li>
+<li><strong>Layered product-UI cards inside dark heroes</strong> is the most distinctive decorative pattern — a <code>{component.product-ui-card-dark}</code> floats above a darker base canvas, often with a second smaller card overlapping at an angle.</li>
+<li><strong>Geometric brand illustrations</strong> carry illustrative depth where shadows would otherwise.</li>
 </ul>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.none}` | 0px | Reserved (essentially unused) |</p>
-<p>| `{rounded.xs}` | 4px | Inline tags |</p>
-<p>| `{rounded.sm}` | 8px | Compact rows |</p>
-<p>| `{rounded.md}` | 12px | Form inputs |</p>
-<p>| `{rounded.lg}` | 16px | Mid-size cards |</p>
-<p>| `{rounded.xl}` | 24px | Feature cards, product-UI mockups, pricing tiers |</p>
-<p>| `{rounded.pill}` | 100px | All CTA buttons, search pills, badges |</p>
-<p>| `{rounded.full}` | 9999px | Asset icon circles, avatars |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0px</td><td>Reserved (essentially unused)</td></tr><tr><td><code>{rounded.xs}</code></td><td>4px</td><td>Inline tags</td></tr><tr><td><code>{rounded.sm}</code></td><td>8px</td><td>Compact rows</td></tr><tr><td><code>{rounded.md}</code></td><td>12px</td><td>Form inputs</td></tr><tr><td><code>{rounded.lg}</code></td><td>16px</td><td>Mid-size cards</td></tr><tr><td><code>{rounded.xl}</code></td><td>24px</td><td>Feature cards, product-UI mockups, pricing tiers</td></tr><tr><td><code>{rounded.pill}</code></td><td>100px</td><td>All CTA buttons, search pills, badges</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>Asset icon circles, avatars</td></tr></tbody></table>
 <p>Pill for interactive, card-radius (24px) for containers, full circle for icons. Sharp corners absent.</p>
 <h3 class="md-h3">Components</h3>
 <h4 class="md-h4">Top Navigation</h4>
-<p>**`top-nav-light`** — Default top nav on white pages. Background `{colors.canvas}`, text `{colors.ink}`, height 64px. Layout: Coinbase wordmark left, primary horizontal menu (Cryptocurrencies / Individuals / Businesses / Institutions / Developers / Company), search-icon + globe + Sign In + Sign Up CTAs right.</p>
-<p>**`top-nav-on-dark`** — Top nav over a dark hero band. Background `{colors.surface-dark}`, text `{colors.on-dark}`. Same layout.</p>
+<p><strong><code>top-nav-light</code></strong> — Default top nav on white pages. Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, height 64px. Layout: Coinbase wordmark left, primary horizontal menu (Cryptocurrencies / Individuals / Businesses / Institutions / Developers / Company), search-icon + globe + Sign In + Sign Up CTAs right.</p>
+<p><strong><code>top-nav-on-dark</code></strong> — Top nav over a dark hero band. Background <code>{colors.surface-dark}</code>, text <code>{colors.on-dark}</code>. Same layout.</p>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-primary`** — The signature Coinbase Blue pill. Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button}` (16px / 600), padding 12px × 20px, height 44px, rounded `{rounded.pill}` (100px).</p>
-<p>**`button-primary-active`** — Press state. Background `{colors.primary-active}`, deeper blue.</p>
-<p>**`button-primary-disabled`** — Faded blue tint. Background `{colors.primary-disabled}`. Cursor not-allowed.</p>
-<p>**`button-secondary-light`** — Soft-gray secondary on white surfaces. Background `{colors.surface-strong}`, text `{colors.ink}`, same pill geometry.</p>
-<p>**`button-secondary-dark`** — Used on dark heroes. Background `{colors.surface-dark-elevated}`, text `{colors.on-dark}`, same pill geometry.</p>
-<p>**`button-outline-on-dark`** — Transparent pill with white outline. Background transparent, text `{colors.on-dark}`, 1px white border.</p>
-<p>**`button-tertiary-text`** — Inline text link. Background transparent, text `{colors.primary}`, type `{typography.button}`.</p>
-<p>**`button-pill-cta`** — Larger pill CTA used on the homepage hero (&quot;Get started&quot;). Same Coinbase Blue palette but with 56px height and 16px × 32px padding for a prouder stance.</p>
+<p><strong><code>button-primary</code></strong> — The signature Coinbase Blue pill. Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.button}</code> (16px / 600), padding 12px × 20px, height 44px, rounded <code>{rounded.pill}</code> (100px).</p>
+<p><strong><code>button-primary-active</code></strong> — Press state. Background <code>{colors.primary-active}</code>, deeper blue.</p>
+<p><strong><code>button-primary-disabled</code></strong> — Faded blue tint. Background <code>{colors.primary-disabled}</code>. Cursor not-allowed.</p>
+<p><strong><code>button-secondary-light</code></strong> — Soft-gray secondary on white surfaces. Background <code>{colors.surface-strong}</code>, text <code>{colors.ink}</code>, same pill geometry.</p>
+<p><strong><code>button-secondary-dark</code></strong> — Used on dark heroes. Background <code>{colors.surface-dark-elevated}</code>, text <code>{colors.on-dark}</code>, same pill geometry.</p>
+<p><strong><code>button-outline-on-dark</code></strong> — Transparent pill with white outline. Background transparent, text <code>{colors.on-dark}</code>, 1px white border.</p>
+<p><strong><code>button-tertiary-text</code></strong> — Inline text link. Background transparent, text <code>{colors.primary}</code>, type <code>{typography.button}</code>.</p>
+<p><strong><code>button-pill-cta</code></strong> — Larger pill CTA used on the homepage hero (&quot;Get started&quot;). Same Coinbase Blue palette but with 56px height and 16px × 32px padding for a prouder stance.</p>
 <h4 class="md-h4">Hero Bands</h4>
-<p>**`hero-band-dark`** — The signature full-bleed dark hero. Background `{colors.surface-dark}`, text `{colors.on-dark}`, full-bleed layered product-UI mockup cards. Display headline left in `{typography.display-mega}` (80px / 400), subhead in `{typography.body-md}`, two CTAs.</p>
-<p>**`hero-band-light`** — White-canvas variant used on Wealth and Explore. Background `{colors.canvas}`, text `{colors.ink}`. Same skeleton, light palette.</p>
+<p><strong><code>hero-band-dark</code></strong> — The signature full-bleed dark hero. Background <code>{colors.surface-dark}</code>, text <code>{colors.on-dark}</code>, full-bleed layered product-UI mockup cards. Display headline left in <code>{typography.display-mega}</code> (80px / 400), subhead in <code>{typography.body-md}</code>, two CTAs.</p>
+<p><strong><code>hero-band-light</code></strong> — White-canvas variant used on Wealth and Explore. Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>. Same skeleton, light palette.</p>
 <h4 class="md-h4">Cards</h4>
-<p>**`product-ui-card-dark`** — The floating product-UI mockup. Background `{colors.surface-dark-elevated}`, text `{colors.on-dark}`, rounded `{rounded.xl}` (24px), padding 32px. Often shown as 2-3 stacked cards at slight rotation, mimicking a layered dashboard.</p>
-<p>**`product-ui-card-light`** — Light-canvas variant used on Explore for asset cards. Background `{colors.canvas}`, text `{colors.ink}`, same geometry, 1px hairline border.</p>
-<p>**`feature-card`** — Used in 3-up and 2-up grids. Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.title-md}`, rounded `{rounded.xl}`, padding 32px.</p>
+<p><strong><code>product-ui-card-dark</code></strong> — The floating product-UI mockup. Background <code>{colors.surface-dark-elevated}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.xl}</code> (24px), padding 32px. Often shown as 2-3 stacked cards at slight rotation, mimicking a layered dashboard.</p>
+<p><strong><code>product-ui-card-light</code></strong> — Light-canvas variant used on Explore for asset cards. Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, same geometry, 1px hairline border.</p>
+<p><strong><code>feature-card</code></strong> — Used in 3-up and 2-up grids. Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, type <code>{typography.title-md}</code>, rounded <code>{rounded.xl}</code>, padding 32px.</p>
 <h4 class="md-h4">Trading Surfaces</h4>
-<p>**`asset-row`** — Horizontal row in asset lists (Explore, Wealth). Background transparent, 1px hairline divider. Layout: 32px circular asset icon left, asset name + ticker, price column in `{typography.number-display}`, 24h change column with `{component.price-up-cell}` or `{component.price-down-cell}`.</p>
-<p>**`price-up-cell`** + **`price-down-cell`** — Inline price-change cells. Color only — green or red text in `{typography.number-display}`, no background fill.</p>
-<p>**`asset-icon-circular`** — Circular plate behind asset glyphs. Background `{colors.surface-strong}`, rounded `{rounded.full}`, 32px diameter.</p>
+<p><strong><code>asset-row</code></strong> — Horizontal row in asset lists (Explore, Wealth). Background transparent, 1px hairline divider. Layout: 32px circular asset icon left, asset name + ticker, price column in <code>{typography.number-display}</code>, 24h change column with <code>{component.price-up-cell}</code> or <code>{component.price-down-cell}</code>.</p>
+<p><strong><code>price-up-cell</code></strong> + <strong><code>price-down-cell</code></strong> — Inline price-change cells. Color only — green or red text in <code>{typography.number-display}</code>, no background fill.</p>
+<p><strong><code>asset-icon-circular</code></strong> — Circular plate behind asset glyphs. Background <code>{colors.surface-strong}</code>, rounded <code>{rounded.full}</code>, 32px diameter.</p>
 <h4 class="md-h4">Pricing</h4>
-<p>**`pricing-tier-card`** — Standard pricing tier on Developer Platform. Background `{colors.canvas}`, rounded `{rounded.xl}`, padding 32px, 1px hairline border. Layout: tier name + price + feature checklist + CTA pill.</p>
-<p>**`pricing-tier-featured`** — The featured tier. Background `{colors.surface-dark}`, text `{colors.on-dark}`. Same skeleton, dark palette — visual inversion signals &quot;highlighted choice&quot; without colored ribbons.</p>
+<p><strong><code>pricing-tier-card</code></strong> — Standard pricing tier on Developer Platform. Background <code>{colors.canvas}</code>, rounded <code>{rounded.xl}</code>, padding 32px, 1px hairline border. Layout: tier name + price + feature checklist + CTA pill.</p>
+<p><strong><code>pricing-tier-featured</code></strong> — The featured tier. Background <code>{colors.surface-dark}</code>, text <code>{colors.on-dark}</code>. Same skeleton, dark palette — visual inversion signals &quot;highlighted choice&quot; without colored ribbons.</p>
 <h4 class="md-h4">Forms</h4>
-<p>**`text-input`** — Standard text input. Background `{colors.canvas}`, text `{colors.ink}`, rounded `{rounded.md}` (12px), padding 14px × 16px, height 48px, 1px hairline border. On focus, border thickens to 2px Coinbase Blue.</p>
-<p>**`search-input-pill`** — Pill-shaped search bar. Background `{colors.surface-strong}`, rounded `{rounded.pill}`, padding 12px × 20px, height 44px.</p>
+<p><strong><code>text-input</code></strong> — Standard text input. Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, rounded <code>{rounded.md}</code> (12px), padding 14px × 16px, height 48px, 1px hairline border. On focus, border thickens to 2px Coinbase Blue.</p>
+<p><strong><code>search-input-pill</code></strong> — Pill-shaped search bar. Background <code>{colors.surface-strong}</code>, rounded <code>{rounded.pill}</code>, padding 12px × 20px, height 44px.</p>
 <h4 class="md-h4">Tags &amp; Badges</h4>
-<p>**`badge-pill`** — Small uppercase pill used as section labels (&quot;INSTITUTIONAL&quot;, &quot;REGULATED&quot;). Background `{colors.surface-strong}`, text `{colors.ink}`, type `{typography.caption-strong}`, rounded `{rounded.pill}`.</p>
+<p><strong><code>badge-pill</code></strong> — Small uppercase pill used as section labels (&quot;INSTITUTIONAL&quot;, &quot;REGULATED&quot;). Background <code>{colors.surface-strong}</code>, text <code>{colors.ink}</code>, type <code>{typography.caption-strong}</code>, rounded <code>{rounded.pill}</code>.</p>
 <h4 class="md-h4">CTA / Footer</h4>
-<p>**`cta-band-dark`** — Pre-footer &quot;Take control of your money&quot; band. Background `{colors.surface-dark}`, text `{colors.on-dark}`, vertical padding 96px. Centered headline + two CTAs.</p>
-<p>**`footer-light`** — Closing white-canvas footer. Background `{colors.canvas}`, text `{colors.body}`. 6-column link list.</p>
-<p>**`footer-link`** — Individual footer link. Background transparent, text `{colors.body}`.</p>
-<p>**`legal-band`** — Bottom strip beneath footer columns. All text `{colors.muted}` at `{typography.caption}`.</p>
+<p><strong><code>cta-band-dark</code></strong> — Pre-footer &quot;Take control of your money&quot; band. Background <code>{colors.surface-dark}</code>, text <code>{colors.on-dark}</code>, vertical padding 96px. Centered headline + two CTAs.</p>
+<p><strong><code>footer-light</code></strong> — Closing white-canvas footer. Background <code>{colors.canvas}</code>, text <code>{colors.body}</code>. 6-column link list.</p>
+<p><strong><code>footer-link</code></strong> — Individual footer link. Background transparent, text <code>{colors.body}</code>.</p>
+<p><strong><code>legal-band</code></strong> — Bottom strip beneath footer columns. All text <code>{colors.muted}</code> at <code>{typography.caption}</code>.</p>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>Reserve `{colors.primary}` (Coinbase Blue) for primary CTAs, wordmark, brand-glyph illustrations, inline accent links.</li>
-<li>Set every CTA as `{rounded.pill}` (100px); every asset glyph as `{rounded.full}`.</li>
+<li>Reserve <code>{colors.primary}</code> (Coinbase Blue) for primary CTAs, wordmark, brand-glyph illustrations, inline accent links.</li>
+<li>Set every CTA as <code>{rounded.pill}</code> (100px); every asset glyph as <code>{rounded.full}</code>.</li>
 <li>Keep CoinbaseDisplay headlines at weight 400.</li>
 <li>Use the dark/light band rotation as page rhythm.</li>
-<li>Render every numerical value in CoinbaseMono via `{typography.number-display}`.</li>
+<li>Render every numerical value in CoinbaseMono via <code>{typography.number-display}</code>.</li>
 <li>Pair every dark hero with a layered product-UI mockup card stack.</li>
 </ul>
 <h4 class="md-h4">Don&#x27;t</h4>
@@ -457,23 +431,18 @@ footer a:hover{color:var(--text)}
 <li>Don&#x27;t introduce a secondary brand color. Coinbase Blue is the only action color; trading green/red are semantic-only.</li>
 <li>Don&#x27;t bold display copy — display sits at weight 400; bolding shifts the brand voice.</li>
 <li>Don&#x27;t add drop shadow tiers — system has one shadow tier.</li>
-<li>Don&#x27;t use sharp `{rounded.none}` (0px) on CTAs.</li>
+<li>Don&#x27;t use sharp <code>{rounded.none}</code> (0px) on CTAs.</li>
 <li>Don&#x27;t mix CoinbaseDisplay and CoinbaseSans inside the same headline.</li>
 <li>Don&#x27;t use trading green/red as a button background.</li>
 <li>Don&#x27;t extract a CTA color from a third-party widget (cookie consent, OneTrust). The brand&#x27;s CTA color is what appears on actual product CTAs, not on injected modals.</li>
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| Mobile | &lt; 640px | Hero h1 80→40px; feature card grid 1-up; asset row stacks; nav collapses to hamburger; layered product-UI cards collapse to single card. |</p>
-<p>| Tablet | 640–1024px | Hero h1 64px; feature card grid 2-up; asset rows stay horizontal but compress columns. |</p>
-<p>| Desktop | 1024–1280px | Full hero h1 80px; feature card grid 3-up; full asset row layout. |</p>
-<p>| Wide | &gt; 1280px | Content caps at 1200px; hero photography full-bleed. |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Mobile</td><td>&lt; 640px</td><td>Hero h1 80→40px; feature card grid 1-up; asset row stacks; nav collapses to hamburger; layered product-UI cards collapse to single card.</td></tr><tr><td>Tablet</td><td>640–1024px</td><td>Hero h1 64px; feature card grid 2-up; asset rows stay horizontal but compress columns.</td></tr><tr><td>Desktop</td><td>1024–1280px</td><td>Full hero h1 80px; feature card grid 3-up; full asset row layout.</td></tr><tr><td>Wide</td><td>&gt; 1280px</td><td>Content caps at 1200px; hero photography full-bleed.</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
 <ul>
 <li>Primary CTA pill at 44px height — at WCAG AAA.</li>
-<li>Larger hero pill (`{component.button-pill-cta}`) at 56px — well above AAA.</li>
+<li>Larger hero pill (<code>{component.button-pill-cta}</code>) at 56px — well above AAA.</li>
 <li>Asset icon circles at 32px — borderline; padded 8px row creates effective 48px tap zone.</li>
 <li>Search pill at 44px height — at AAA.</li>
 </ul>
@@ -487,9 +456,9 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Iteration Guide</h3>
 <p>1. Focus on a single component at a time. Reference YAML keys directly.</p>
-<p>2. New CTAs default to `{rounded.pill}` (100px); new icon plates default to `{rounded.full}`. Cards use `{rounded.xl}`.</p>
-<p>3. Variants live as separate entries inside the `components:` block.</p>
-<p>4. Use `{token.refs}` everywhere — never inline hex.</p>
+<p>2. New CTAs default to <code>{rounded.pill}</code> (100px); new icon plates default to <code>{rounded.full}</code>. Cards use <code>{rounded.xl}</code>.</p>
+<p>3. Variants live as separate entries inside the <code>components:</code> block.</p>
+<p>4. Use <code>{token.refs}</code> everywhere — never inline hex.</p>
 <p>5. Hover state never documented. Only Default and Active/Pressed.</p>
 <p>6. CoinbaseDisplay 400 for display, CoinbaseSans 400/600/700 for body. CoinbaseMono on every number.</p>
 <p>7. Coinbase Blue stays scarce — one or two blue moments per band.</p>
@@ -502,178 +471,147 @@ footer a:hover{color:var(--text)}
 <li>Accent yellow appears only inside Bitcoin asset glyph illustrations; documented as illustrative-only.</li>
 </ul></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
-<p>Coinbase는 암호화폐를 거래하는 기관 금융 브랜드처럼 읽혀집니다. 마케팅 표면은 조용하고 흰색 캔버스이며 편집 공간이 있으며 거의 단색입니다. 단일 브랜드 전압은 **Coinbase Blue**(`` — #0052ff)이며 거의 사용되지 않습니다. 모든 기본 CTA 알약, 브랜드 워드마크 및 인라인 강조 링크입니다. 그 파란색 외에도 시스템은 완전한 제품 모형 영웅을 위한 흰색 캔버스 + 잉크 + 부드러운 회색 엘리베이션 밴드 + 검정색에 가까운 편집 캔버스(`` — #0a0b0d)입니다.</p>
-<p>주요 헤드라인의 경우 **CoinbaseDisplay**를 본문, 캡션 및 탐색의 경우 **CoinbaseSans**와 쌍을 이룹니다. 디스플레이는 **무게 400**에 위치하며 일반적인 거래 플랫폼의 700+가 아닙니다. 이번 선택은 핀테크의 긴급성보다는 편집부의 평온함과 제도적 신뢰를 나타냅니다.</p>
-<p>페이지 리듬은 밝은 흰색 편집 섹션, 부드러운 회색 엘리베이션 밴드, 계층화된 제품 UI 모형 카드를 들고 있는 **완전한 어두운 편집 영웅**의 세 가지 모드로 순환됩니다. 대시보드 모형이 떠 있는 다크 히어로는 가장 독특한 구성 요소입니다.</p>
-<p>**주요 특성:**</p>
+<p>Coinbase는 암호화폐를 거래하는 기관 금융 브랜드처럼 읽혀집니다. 마케팅 표면은 조용하고 흰색 캔버스이며 편집 공간이 있으며 거의 단색입니다. 단일 브랜드 전압은 <strong>Coinbase Blue</strong>(<code>{colors.primary}</code> — #0052ff)이며 거의 사용되지 않습니다. 모든 기본 CTA 알약, 브랜드 워드마크 및 인라인 강조 링크입니다. 그 파란색 외에도 시스템은 완전한 제품 모형 영웅을 위한 흰색 캔버스 + 잉크 + 부드러운 회색 엘리베이션 밴드 + 검정색에 가까운 편집 캔버스(<code>{colors.surface-dark}</code> — #0a0b0d)입니다.</p>
+<p>주요 헤드라인의 경우 <strong>CoinbaseDisplay</strong>를 본문, 캡션 및 탐색의 경우 <strong>CoinbaseSans</strong>와 쌍을 이룹니다. 디스플레이는 <strong>무게 400</strong>에 위치하며 일반적인 거래 플랫폼의 700+가 아닙니다. 이번 선택은 핀테크의 긴급성보다는 편집부의 평온함과 제도적 신뢰를 나타냅니다.</p>
+<p>페이지 리듬은 밝은 흰색 편집 섹션, 부드러운 회색 엘리베이션 밴드, 계층화된 제품 UI 모형 카드를 들고 있는 <strong>완전한 어두운 편집 영웅</strong>의 세 가지 모드로 순환됩니다. 대시보드 모형이 떠 있는 다크 히어로는 가장 독특한 구성 요소입니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>단일 강조 색상: ``(#0052ff Coinbase Blue)은 모든 기본 CTA, 워드마크 및 인라인 브랜드 링크를 전달합니다. 거의 사용되지 않습니다.</li>
+<li>단일 강조 색상: <code>{colors.primary}</code>(#0052ff Coinbase Blue)은 모든 기본 CTA, 워드마크 및 인라인 브랜드 링크를 전달합니다. 거의 사용되지 않습니다.</li>
 <li>가장 적당한 디스플레이 무게 — Coinbase디스플레이는 무게가 400이며 절대 700+는 아닙니다.</li>
-<li>편집 알약 모양: 모든 CTA는 ``(100px), 모든 자산 문양은 ``, 모든 카드는 ``(24px)입니다. 날카로운 모서리가 없습니다.</li>
-<li>플로팅 제품 UI 카드를 갖춘 풀 블리드 다크 히어로: `` 및 인라인 `` 모형은 브랜드의 가장 강력한 시그니처 패턴입니다.</li>
-<li>거래 의미: ``(#05b169) 및 ``(#cf202f) — 텍스트 색상만, 배경 채우기 없음.</li>
+<li>편집 알약 모양: 모든 CTA는 <code>{rounded.pill}</code>(100px), 모든 자산 문양은 <code>{rounded.full}</code>, 모든 카드는 <code>{rounded.xl}</code>(24px)입니다. 날카로운 모서리가 없습니다.</li>
+<li>플로팅 제품 UI 카드를 갖춘 풀 블리드 다크 히어로: <code>{component.hero-band-dark}</code> 및 인라인 <code>{component.product-ui-card-dark}</code> 모형은 브랜드의 가장 강력한 시그니처 패턴입니다.</li>
+<li>거래 의미: <code>{colors.semantic-up}</code>(#05b169) 및 <code>{colors.semantic-down}</code>(#cf202f) — 텍스트 색상만, 배경 채우기 없음.</li>
 <li>96px 섹션 리듬 — 넉넉한 편집 속도.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**Coinbase Blue** (`` — #0052ff): 단일 브랜드 색상입니다. 모든 기본 CTA 알약, Coinbase 워드마크 및 인라인 브랜드 링크.</li>
-<li>**Coinbase Blue Active** (`` — #003ecc): 기본 알약을 누르면 상태가 어두워집니다.</li>
-<li>**Coinbase 파란색 비활성화됨**(`` — #a8b8cc): 비활성화된 CTA에 대한 희미한 파란색 색조.</li>
-<li>**액센트 노란색** (`` — #f4b000): 비트코인/자산 문자 모양에 아주 드물게 사용되는 작은 하위 브랜드 액센트가 기능 카드 내부를 채웁니다. 예시일 뿐이며 작업 색상은 아닙니다.</li>
+<li><strong>Coinbase Blue</strong> (<code>{colors.primary}</code> — #0052ff): 단일 브랜드 색상입니다. 모든 기본 CTA 알약, Coinbase 워드마크 및 인라인 브랜드 링크.</li>
+<li><strong>Coinbase Blue Active</strong> (<code>{colors.primary-active}</code> — #003ecc): 기본 알약을 누르면 상태가 어두워집니다.</li>
+<li><strong>Coinbase 파란색 비활성화됨</strong>(<code>{colors.primary-disabled}</code> — #a8b8cc): 비활성화된 CTA에 대한 희미한 파란색 색조.</li>
+<li><strong>액센트 노란색</strong> (<code>{colors.accent-yellow}</code> — #f4b000): 비트코인/자산 문자 모양에 아주 드물게 사용되는 작은 하위 브랜드 액센트가 기능 카드 내부를 채웁니다. 예시일 뿐이며 작업 색상은 아닙니다.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스** (`` — #ffffff): 기본 페이지 바닥.</li>
-<li>**부드러운 표면**(`` — #f7f7f7): 미묘한 교대 밴드 표면.</li>
-<li>**표면이 강함** (`` — #eef0f3): 보조 버튼, 검색 알약, 자산 아이콘 플레이트 뒤의 밝은 회색 채우기.</li>
-<li>**Surface Dark** (`` — #0a0b0d): 완전한 다크 히어로, CTA 밴드를 위한 짙은 검정색 캔버스입니다. ``와 동일한 16진수 — 페이지 바닥 및 텍스트 색상은 값을 공유합니다.</li>
-<li>**Surface Dark Elevated** (`` — #16181c): 한 단계 더 가벼워지고, 다크 히어로 내부에 떠 있는 제품 UI 모형 카드에 사용됩니다.</li>
+<li><strong>캔버스</strong> (<code>{colors.canvas}</code> — #ffffff): 기본 페이지 바닥.</li>
+<li><strong>부드러운 표면</strong>(<code>{colors.surface-soft}</code> — #f7f7f7): 미묘한 교대 밴드 표면.</li>
+<li><strong>표면이 강함</strong> (<code>{colors.surface-strong}</code> — #eef0f3): 보조 버튼, 검색 알약, 자산 아이콘 플레이트 뒤의 밝은 회색 채우기.</li>
+<li><strong>Surface Dark</strong> (<code>{colors.surface-dark}</code> — #0a0b0d): 완전한 다크 히어로, CTA 밴드를 위한 짙은 검정색 캔버스입니다. <code>{colors.ink}</code>와 동일한 16진수 — 페이지 바닥 및 텍스트 색상은 값을 공유합니다.</li>
+<li><strong>Surface Dark Elevated</strong> (<code>{colors.surface-dark-elevated}</code> — #16181c): 한 단계 더 가벼워지고, 다크 히어로 내부에 떠 있는 제품 UI 모형 카드에 사용됩니다.</li>
 </ul>
 <h4 class="md-h4">헤어라인</h4>
 <ul>
-<li>**가는 선** (`` — #dee1e6): 흰색 표면의 기본 1px 구분선.</li>
-<li>**헤어라인 소프트**(`` — #eef0f3): 더 가벼운 구분선 — ``.</li>과 동일한 16진수
-</ul>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — #dee1e6): 흰색 표면의 기본 1px 구분선.</li>
+<li><strong>헤어라인 소프트</strong>(<code>{colors.hairline-soft}</code> — #eef0f3): 더 가벼운 구분선 — <code>{colors.surface-strong}</code>.과 동일한 16진수
+</li></ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크**(`` — #0a0b0d): 표시 제목, 기본 탐색, 본문 강조.</li>
-<li>**본문**(`` — #5b616e): 기본 실행 텍스트 — 약간 차가운 회색.</li>
-<li>**Body Strong** (`` — #0a0b0d): 잉크와 동일하며 더 강한 강조에 사용됩니다.</li>
-<li>**음소거됨**(`` — #7c828a): 부제목, 탐색경로, 바닥글 보조.</li>
-<li>**음소거 소프트**(`` — #a8acb3): 링크 텍스트가 비활성화되었습니다.</li>
-<li>**기본**(`` — #ffffff): Coinbase Blue CTA의 흰색 텍스트.</li>
-<li>**어두운 부분**(`` — #ffffff): 어두운 영웅의 흰색 텍스트입니다.</li>
-<li>**어두운 부드러움**(`` — #a8acb3): 어두움의 보조 텍스트에 대해 회백색을 음소거합니다.</li>
+<li><strong>잉크</strong>(<code>{colors.ink}</code> — #0a0b0d): 표시 제목, 기본 탐색, 본문 강조.</li>
+<li><strong>본문</strong>(<code>{colors.body}</code> — #5b616e): 기본 실행 텍스트 — 약간 차가운 회색.</li>
+<li><strong>Body Strong</strong> (<code>{colors.body-strong}</code> — #0a0b0d): 잉크와 동일하며 더 강한 강조에 사용됩니다.</li>
+<li><strong>음소거됨</strong>(<code>{colors.muted}</code> — #7c828a): 부제목, 탐색경로, 바닥글 보조.</li>
+<li><strong>음소거 소프트</strong>(<code>{colors.muted-soft}</code> — #a8acb3): 링크 텍스트가 비활성화되었습니다.</li>
+<li><strong>기본</strong>(<code>{colors.on-primary}</code> — #ffffff): Coinbase Blue CTA의 흰색 텍스트.</li>
+<li><strong>어두운 부분</strong>(<code>{colors.on-dark}</code> — #ffffff): 어두운 영웅의 흰색 텍스트입니다.</li>
+<li><strong>어두운 부드러움</strong>(<code>{colors.on-dark-soft}</code> — #a8acb3): 어두움의 보조 텍스트에 대해 회백색을 음소거합니다.</li>
 </ul>
 <h4 class="md-h4">거래 의미</h4>
 <ul>
-<li>**의미 상승** (`` — #05b169): "가격 인상" 녹색, 텍스트 색상만.</li>
-<li>**의미적 하향** (`` — #cf202f): "가격 하향" 빨간색, 텍스트 색상만.</li>
+<li><strong>의미 상승</strong> (<code>{colors.semantic-up}</code> — #05b169): "가격 인상" 녹색, 텍스트 색상만.</li>
+<li><strong>의미적 하향</strong> (<code>{colors.semantic-down}</code> — #cf202f): "가격 하향" 빨간색, 텍스트 색상만.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>시스템은 표 형식의 숫자 데이터에 대해 **CoinbaseDisplay**(헤드라인 표시), **CoinbaseSans**(본문, 탐색, 캡션, 버튼), **CoinbaseIcons**(아이콘 글꼴) 및 **CoinbaseMono**를 실행합니다. 대체 스택: `-apple-system, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif`.</p>
+<p>시스템은 표 형식의 숫자 데이터에 대해 <strong>CoinbaseDisplay</strong>(헤드라인 표시), <strong>CoinbaseSans</strong>(본문, 탐색, 캡션, 버튼), <strong>CoinbaseIcons</strong>(아이콘 글꼴) 및 <strong>CoinbaseMono</strong>를 실행합니다. 대체 스택: <code>-apple-system, system-ui, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif</code>.</p>
 <p>디스플레이/본문 분할이 작동합니다. CoinbaseDisplay는 주요 헤드라인만 전달합니다. CoinbaseSans는 다른 모든 것을 담고 있습니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 80px | 400 | 1.0 | -2px | 홈페이지 히어로 h1 |</p>
-<p>| _`` | 64px | 400 | 1.0 | -1.6px | 자회사 영웅 |</p>
-<p>| _`` | 52px | 400 | 1.0 | -1.3px | 섹션 헤드 |</p>
-<p>| _`` | 44px | 400 | 1.09 | -1픽셀 | CTA 밴드 헤드라인 |</p>
-<p>| _`` | 36px | 400 | 1.11 | -0.5px | 하위 섹션 헤드 — CoinbaseSans |</p>
-<p>| _`` | 32px | 400 | 1.13 | -0.4px | 카드 그룹 제목 |</p>
-<p>| _`` | 18px | 600 | 1.33 | 0 | 구성요소 제목, 자산 행 기본 |</p>
-<p>| _`` | 16px | 600 | 1.25 | 0 | 라벨 목록 |</p>
-<p>| _`` | 16px | 400 | 1.5 | 0 | 기본 본문 |</p>
-<p>| _`` | 16px | 700 | 1.5 | 0 | 강조된 본문 |</p>
-<p>| _`` | 14px | 400 | 1.5 | 0 | 바닥글 본문 |</p>
-<p>| _`` | 13px | 400 | 1.5 | 0 | 사진 캡션 |</p>
-<p>| _`` | 12px | 600 | 1.5 | 0 | 배지 알약 라벨 |</p>
-<p>| _`` | 18px | 500 | 1.4 | 0 | 자산 가격, 변동률 — CoinbaseMono |</p>
-<p>| _`` | 16px | 600 | 1.15 | 0 | 표준 CTA 알약 |</p>
-<p>| _`` | 14px | 500 | 1.4 | 0 | 상단 탐색 메뉴 항목 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-mega}</code></td><td>80px</td><td>400</td><td>1.0</td><td>-2px</td><td>홈페이지 히어로 h1</td></tr><tr><td>_<code>{typography.display-xl}</code></td><td>64px</td><td>400</td><td>1.0</td><td>-1.6px</td><td>자회사 영웅</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>52px</td><td>400</td><td>1.0</td><td>-1.3px</td><td>섹션 헤드</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>44px</td><td>400</td><td>1.09</td><td>-1픽셀</td><td>CTA 밴드 헤드라인</td></tr><tr><td>_<code>{typography.display-sm}</code></td><td>36px</td><td>400</td><td>1.11</td><td>-0.5px</td><td>하위 섹션 헤드 — CoinbaseSans</td></tr><tr><td>_<code>{typography.title-lg}</code></td><td>32px</td><td>400</td><td>1.13</td><td>-0.4px</td><td>카드 그룹 제목</td></tr><tr><td>_<code>{typography.title-md}</code></td><td>18px</td><td>600</td><td>1.33</td><td>0</td><td>구성요소 제목, 자산 행 기본</td></tr><tr><td>_<code>{typography.title-sm}</code></td><td>16px</td><td>600</td><td>1.25</td><td>0</td><td>라벨 목록</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>기본 본문</td></tr><tr><td>_<code>{typography.body-strong}</code></td><td>16px</td><td>700</td><td>1.5</td><td>0</td><td>강조된 본문</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.5</td><td>0</td><td>바닥글 본문</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>400</td><td>1.5</td><td>0</td><td>사진 캡션</td></tr><tr><td>_<code>{typography.caption-strong}</code></td><td>12px</td><td>600</td><td>1.5</td><td>0</td><td>배지 알약 라벨</td></tr><tr><td>_<code>{typography.number-display}</code></td><td>18px</td><td>500</td><td>1.4</td><td>0</td><td>자산 가격, 변동률 — CoinbaseMono</td></tr><tr><td>_<code>{typography.button}</code></td><td>16px</td><td>600</td><td>1.15</td><td>0</td><td>표준 CTA 알약</td></tr><tr><td>_<code>{typography.nav-link}</code></td><td>14px</td><td>500</td><td>1.4</td><td>0</td><td>상단 탐색 메뉴 항목</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**표시 가중치는 400으로 유지됩니다.** 가장 독특한 인쇄체 선택은 "거래 플랫폼의 긴급성"보다는 "차분한 기관 브랜드"를 나타냅니다.</li>
-<li>**디스플레이에서만 음수 문자 간격이 적용됩니다.** 디스플레이는 -1px ~ -2px 추적을 사용합니다. 본문은 0.</li>에 유지됩니다.
-<li>**모든 숫자에 대한 CoinbaseMono.** 자산 가격, 백분율 변동 — CoinbaseMono에서 모든 표 형식 렌더링이 가능합니다.</li>
+<li><strong>표시 가중치는 400으로 유지됩니다.</strong> 가장 독특한 인쇄체 선택은 "거래 플랫폼의 긴급성"보다는 "차분한 기관 브랜드"를 나타냅니다.</li>
+<li><strong>디스플레이에서만 음수 문자 간격이 적용됩니다.</strong> 디스플레이는 -1px ~ -2px 추적을 사용합니다. 본문은 0.에 유지됩니다.
+</li><li><strong>모든 숫자에 대한 CoinbaseMono.</strong> 자산 가격, 백분율 변동 — CoinbaseMono에서 모든 표 형식 렌더링이 가능합니다.</li>
 </ul>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
 <p>CoinbaseDisplay, CoinbaseSans 및 CoinbaseMono는 라이선스가 부여된 Coinbase 서체입니다.</p>
 <ul>
-<li>**CoinbaseDisplay → Inter** 무게 400, 문자 간격 -1.5%.</li>
-<li>**CoinbaseSans → Inter** 무게 400/600.</li>
-<li>**CoinbaseMono → JetBrains Mono** 또는 무게 500의 **Geist Mono**.</li>
+<li><strong>CoinbaseDisplay → Inter</strong> 무게 400, 문자 간격 -1.5%.</li>
+<li><strong>CoinbaseSans → Inter</strong> 무게 400/600.</li>
+<li><strong>CoinbaseMono → JetBrains Mono</strong> 또는 무게 500의 <strong>Geist Mono</strong>.</li>
 </ul>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위:** 4px.</li>
-<li>**토큰:** `` 4px · `` 8px · `` 12px · `` 16px · `` 20px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**섹션 패딩:** 모든 주요 편집 밴드에 대해 ``(96px).</li>
-<li>**카드 내부 패딩:** 기능 카드 및 제품 UI 모형의 경우 ``(32px).</li>
+<li><strong>기본 단위:</strong> 4px.</li>
+<li><strong>토큰:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.base}</code> 16px · <code>{spacing.md}</code> 20px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>섹션 패딩:</strong> 모든 주요 편집 밴드에 대해 <code>{spacing.section}</code>(96px).</li>
+<li><strong>카드 내부 패딩:</strong> 기능 카드 및 제품 UI 모형의 경우 <code>{spacing.xl}</code>(32px).</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
-<li>**최대 콘텐츠 너비:** 중앙 중심 ~1200픽셀. 영웅 사진 풀블리드.</li>
-<li>**편집 본문:** 단일 12열 그리드.</li>
-<li>**기능 카드 그리드:** 영웅 분할을 위한 데스크탑의 2-up, 혜택 그리드의 3-up.</li>
-<li>**바닥글:** 데스크톱의 6열 링크 목록.</li>
+<li><strong>최대 콘텐츠 너비:</strong> 중앙 중심 ~1200픽셀. 영웅 사진 풀블리드.</li>
+<li><strong>편집 본문:</strong> 단일 12열 그리드.</li>
+<li><strong>기능 카드 그리드:</strong> 영웅 분할을 위한 데스크탑의 2-up, 혜택 그리드의 3-up.</li>
+<li><strong>바닥글:</strong> 데스크톱의 6열 링크 목록.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
 <p>풍부한 편집 속도 — 거래 대시보드보다 Bloomberg 또는 Financial Times에 더 가깝습니다. 밴드 간 96px; 밴드 내부의 카드는 24px 간격으로 배치됩니다. 밀도는 마케팅이 아닌 로그인 벽 뒤에 있습니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 플랫 | 그림자 없음, 테두리 없음 | 표면의 80% |</p>
-<p>| 헤어라인 테두리 | 1픽셀 `` | 흰색의 기능 카드 개요 |</p>
-<p>| 소프트 드롭 | _`0 4px 12px rgba(0, 0, 0, 0.04)` | 단일 섀도우 계층 — 마우스를 올려 놓은 카드 |</p>
-<p>| 사진 | 풀 블리드 제품 UI 모형 | 영웅 깊이 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>플랫</td><td>그림자 없음, 테두리 없음</td><td>표면의 80%</td></tr><tr><td>헤어라인 테두리</td><td>1픽셀 <code>{colors.hairline}</code></td><td>흰색의 기능 카드 개요</td></tr><tr><td>소프트 드롭</td><td>_<code>0 4px 12px rgba(0, 0, 0, 0.04)</code></td><td>단일 섀도우 계층 — 마우스를 올려 놓은 카드</td></tr><tr><td>사진</td><td>풀 블리드 제품 UI 모형</td><td>영웅 깊이</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
-<li>**어두운 영웅 내부의 계층화된 제품 UI 카드**는 가장 독특한 장식 패턴입니다. ``는 더 어두운 기본 캔버스 위에 떠 있으며, 종종 두 번째 작은 카드가 비스듬히 겹쳐져 있습니다.</li>
-<li>**기하학적 브랜드 일러스트레이션**은 그림자가 표현하는 깊이를 전달합니다.</li>
+<li><strong>어두운 영웅 내부의 계층화된 제품 UI 카드</strong>는 가장 독특한 장식 패턴입니다. <code>{component.product-ui-card-dark}</code>는 더 어두운 기본 캔버스 위에 떠 있으며, 종종 두 번째 작은 카드가 비스듬히 겹쳐져 있습니다.</li>
+<li><strong>기하학적 브랜드 일러스트레이션</strong>은 그림자가 표현하는 깊이를 전달합니다.</li>
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">테두리 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 0픽셀 | 예약됨(기본적으로 사용되지 않음) |</p>
-<p>| _`` | 4픽셀 | 인라인 태그 |</p>
-<p>| _`` | 8픽셀 | 압축 행 |</p>
-<p>| _`` | 12px | 양식 입력 |</p>
-<p>| _`` | 16px | 중간 크기 카드 |</p>
-<p>| _`` | 24px | 기능 카드, 제품 UI 모형, 가격 책정 계층 |</p>
-<p>| _`` | 100px | 모든 CTA 버튼, 검색 알약, 배지 |</p>
-<p>| _`` | 9999px | 자산 아이콘 원, 아바타 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>예약됨(기본적으로 사용되지 않음)</td></tr><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>인라인 태그</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>8픽셀</td><td>압축 행</td></tr><tr><td>_<code>{rounded.md}</code></td><td>12px</td><td>양식 입력</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>16px</td><td>중간 크기 카드</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>24px</td><td>기능 카드, 제품 UI 모형, 가격 책정 계층</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>100px</td><td>모든 CTA 버튼, 검색 알약, 배지</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>자산 아이콘 원, 아바타</td></tr></tbody></table>
 <p>대화형 알약, 컨테이너용 카드 반경(24px), 아이콘용 원형. 날카로운 모서리가 없습니다.</p>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">상단 탐색</h4>
-<p>**`top-nav-light`** — 흰색 페이지의 기본 상단 탐색입니다. 배경 ``, 텍스트 ``, 높이 64px. 레이아웃: 왼쪽 코인베이스 워드마크, 기본 가로 메뉴(암호화폐/개인/기업/기관/개발자/회사), 검색 아이콘 + 지구본 + 로그인 + 가입 CTA 오른쪽.</p>
-<p>**`top-nav-on-dark`** — 다크 히어로 밴드의 상위 탐색입니다. 배경 ``, 텍스트 ``. 동일한 레이아웃.</p>
+<p><strong><code>top-nav-light</code></strong> — 흰색 페이지의 기본 상단 탐색입니다. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 높이 64px. 레이아웃: 왼쪽 코인베이스 워드마크, 기본 가로 메뉴(암호화폐/개인/기업/기관/개발자/회사), 검색 아이콘 + 지구본 + 로그인 + 가입 CTA 오른쪽.</p>
+<p><strong><code>top-nav-on-dark</code></strong> — 다크 히어로 밴드의 상위 탐색입니다. 배경 <code>{colors.surface-dark}</code>, 텍스트 <code>{colors.on-dark}</code>. 동일한 레이아웃.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 시그니처 Coinbase Blue 알약. 배경 ``, 텍스트 ``, 유형 ``(16px/600), 패딩 12px × 20px, 높이 44px, 반올림 ``(100px).</p>
-<p>**`button-primary-active`** — 프레스 상태. 배경 ``, 진한 파란색.</p>
-<p>**`button-primary-disabled`** — 희미한 파란색 색조. 배경 ``. 커서가 허용되지 않습니다.</p>
-<p>**`button-secondary-light`** — 흰색 표면에 부드러운 회색 보조. 배경 ``, 텍스트 ``, 동일한 알약 형상.</p>
-<p>**`button-secondary-dark`** — 다크 히어로에 사용됩니다. 배경 ``, 텍스트 ``, 동일한 알약 형상.</p>
-<p>**`button-outline-on-dark`** — 흰색 윤곽선이 있는 투명한 알약. 배경 투명, 텍스트 ``, 1px 흰색 테두리.</p>
-<p>**`button-tertiary-text`** — 인라인 텍스트 링크. 배경 투명, 텍스트 ``, 유형 ``.</p>
-<p>_**`button-pill-cta`** — 홈페이지 히어로("시작하기")에 사용되는 더 큰 알약 CTA입니다. 동일한 Coinbase Blue 팔레트이지만 더 자랑스러운 입장을 위해 높이가 56px이고 패딩이 16px × 32px입니다.</p>
+<p><strong><code>button-primary</code></strong> — 시그니처 Coinbase Blue 알약. 배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button}</code>(16px/600), 패딩 12px × 20px, 높이 44px, 반올림 <code>{rounded.pill}</code>(100px).</p>
+<p><strong><code>button-primary-active</code></strong> — 프레스 상태. 배경 <code>{colors.primary-active}</code>, 진한 파란색.</p>
+<p><strong><code>button-primary-disabled</code></strong> — 희미한 파란색 색조. 배경 <code>{colors.primary-disabled}</code>. 커서가 허용되지 않습니다.</p>
+<p><strong><code>button-secondary-light</code></strong> — 흰색 표면에 부드러운 회색 보조. 배경 <code>{colors.surface-strong}</code>, 텍스트 <code>{colors.ink}</code>, 동일한 알약 형상.</p>
+<p><strong><code>button-secondary-dark</code></strong> — 다크 히어로에 사용됩니다. 배경 <code>{colors.surface-dark-elevated}</code>, 텍스트 <code>{colors.on-dark}</code>, 동일한 알약 형상.</p>
+<p><strong><code>button-outline-on-dark</code></strong> — 흰색 윤곽선이 있는 투명한 알약. 배경 투명, 텍스트 <code>{colors.on-dark}</code>, 1px 흰색 테두리.</p>
+<p><strong><code>button-tertiary-text</code></strong> — 인라인 텍스트 링크. 배경 투명, 텍스트 <code>{colors.primary}</code>, 유형 <code>{typography.button}</code>.</p>
+<p><strong><code>button-pill-cta</code></strong> — 홈페이지 히어로("시작하기")에 사용되는 더 큰 알약 CTA입니다. 동일한 Coinbase Blue 팔레트이지만 더 자랑스러운 입장을 위해 높이가 56px이고 패딩이 16px × 32px입니다.</p>
 <h4 class="md-h4">히어로 밴드</h4>
-<p>_**`hero-band-dark`** — 시그니처 풀블리드 다크 히어로입니다. 배경 ``, 텍스트 ``, 풀 블리드 레이어 제품 UI 모형 카드. ``(80px/400)에 왼쪽 표시 헤드라인, ``에 하위 헤드, 두 개의 CTA.</p>
-<p>**`hero-band-light`** — 부(Wealth) 및 탐색(Explore)에 사용되는 흰색 캔버스 변형입니다. 배경 ``, 텍스트 ``. 동일한 뼈대, 밝은 팔레트.</p>
+<p><strong><code>hero-band-dark</code></strong> — 시그니처 풀블리드 다크 히어로입니다. 배경 <code>{colors.surface-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 풀 블리드 레이어 제품 UI 모형 카드. <code>{typography.display-mega}</code>(80px/400)에 왼쪽 표시 헤드라인, <code>{typography.body-md}</code>에 하위 헤드, 두 개의 CTA.</p>
+<p><strong><code>hero-band-light</code></strong> — 부(Wealth) 및 탐색(Explore)에 사용되는 흰색 캔버스 변형입니다. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>. 동일한 뼈대, 밝은 팔레트.</p>
 <h4 class="md-h4">카드</h4>
-<p>**`product-ui-card-dark`** — 플로팅 제품 UI 모형. 배경 ``, 텍스트 ``, 반올림 ``(24px), 패딩 32px. 계층형 대시보드를 모방하여 약간 회전하면서 2~3개의 카드가 쌓인 형태로 표시되는 경우가 많습니다.</p>
-<p>**`product-ui-card-light`** — 자산 카드 탐색에 사용되는 라이트 캔버스 변형입니다. 배경 ``, 텍스트 ``, 동일한 기하학, 1px 가는선 테두리.</p>
-<p>**`feature-card`** — 3등분 그리드와 2등분 그리드에 사용됩니다. 배경 ``, 텍스트 ``, 유형 ``, 반올림 ``, 패딩 32px.</p>
+<p><strong><code>product-ui-card-dark</code></strong> — 플로팅 제품 UI 모형. 배경 <code>{colors.surface-dark-elevated}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.xl}</code>(24px), 패딩 32px. 계층형 대시보드를 모방하여 약간 회전하면서 2~3개의 카드가 쌓인 형태로 표시되는 경우가 많습니다.</p>
+<p><strong><code>product-ui-card-light</code></strong> — 자산 카드 탐색에 사용되는 라이트 캔버스 변형입니다. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 동일한 기하학, 1px 가는선 테두리.</p>
+<p><strong><code>feature-card</code></strong> — 3등분 그리드와 2등분 그리드에 사용됩니다. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.title-md}</code>, 반올림 <code>{rounded.xl}</code>, 패딩 32px.</p>
 <h4 class="md-h4">거래 표면</h4>
-<p>**`asset-row`** — 자산 목록(탐색, 부)의 가로 행. 배경은 투명하며 1px 헤어라인 구분선입니다. 레이아웃: 왼쪽 32px 순환 자산 아이콘, 자산 이름 + 티커, ``의 가격 열, `` 또는 ``.</p>의 24시간 변경 열
-<p>**`price-up-cell`** + **`price-down-cell`** — 인라인 가격 변경 셀. 색상만 — ``의 녹색 또는 빨간색 텍스트, 배경 채우기 없음.</p>
-<p>**`asset-icon-circular`** — 자산 문자 모양 뒤의 원형 플레이트. 배경 ``, 둥근 ``, 32px 직경.</p>
+<p><strong><code>asset-row</code></strong> — 자산 목록(탐색, 부)의 가로 행. 배경은 투명하며 1px 헤어라인 구분선입니다. 레이아웃: 왼쪽 32px 순환 자산 아이콘, 자산 이름 + 티커, <code>{typography.number-display}</code>의 가격 열, <code>{component.price-up-cell}</code> 또는 <code>{component.price-down-cell}</code>.</p>의 24시간 변경 열
+<p><strong><code>price-up-cell</code></strong> + <strong><code>price-down-cell</code></strong> — 인라인 가격 변경 셀. 색상만 — <code>{typography.number-display}</code>의 녹색 또는 빨간색 텍스트, 배경 채우기 없음.</p>
+<p><strong><code>asset-icon-circular</code></strong> — 자산 문자 모양 뒤의 원형 플레이트. 배경 <code>{colors.surface-strong}</code>, 둥근 <code>{rounded.full}</code>, 32px 직경.</p>
 <h4 class="md-h4">가격</h4>
-<p>**`pricing-tier-card`** — 개발자 플랫폼의 표준 가격 책정 계층입니다. 배경 ``, 둥근 ``, 패딩 32px, 1px 가는선 테두리. 레이아웃: 계층 이름 + 가격 + 기능 체크리스트 + CTA 알약.</p>
-<p>**`pricing-tier-featured`** — 추천 계층입니다. 배경 ``, 텍스트 ``. 동일한 뼈대, 어두운 팔레트 — 시각적 반전은 컬러 리본 없이 "강조된 선택"을 나타냅니다.</p>
+<p><strong><code>pricing-tier-card</code></strong> — 개발자 플랫폼의 표준 가격 책정 계층입니다. 배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.xl}</code>, 패딩 32px, 1px 가는선 테두리. 레이아웃: 계층 이름 + 가격 + 기능 체크리스트 + CTA 알약.</p>
+<p><strong><code>pricing-tier-featured</code></strong> — 추천 계층입니다. 배경 <code>{colors.surface-dark}</code>, 텍스트 <code>{colors.on-dark}</code>. 동일한 뼈대, 어두운 팔레트 — 시각적 반전은 컬러 리본 없이 "강조된 선택"을 나타냅니다.</p>
 <h4 class="md-h4">양식</h4>
-<p>**`text-input`** — 표준 텍스트 입력. 배경 ``, 텍스트 ``, 둥근 ``(12px), 패딩 14px × 16px, 높이 48px, 가는선 테두리 1px. 초점이 맞춰지면 테두리가 2px Coinbase Blue로 두꺼워집니다.</p>
-<p>**`search-input-pill`** — 알약 모양의 검색 창. 배경 ``, 둥근 ``, 패딩 12px × 20px, 높이 44px.</p>
+<p><strong><code>text-input</code></strong> — 표준 텍스트 입력. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 둥근 <code>{rounded.md}</code>(12px), 패딩 14px × 16px, 높이 48px, 가는선 테두리 1px. 초점이 맞춰지면 테두리가 2px Coinbase Blue로 두꺼워집니다.</p>
+<p><strong><code>search-input-pill</code></strong> — 알약 모양의 검색 창. 배경 <code>{colors.surface-strong}</code>, 둥근 <code>{rounded.pill}</code>, 패딩 12px × 20px, 높이 44px.</p>
 <h4 class="md-h4">태그 및 배지</h4>
-<p>_**`badge-pill`** — 섹션 레이블("INSTITUTIONAL", "REGULATED")로 사용되는 작은 대문자 알약입니다. 배경 ``, 텍스트 ``, 유형 ``, 반올림 ``.</p>
+<p><strong><code>badge-pill</code></strong> — 섹션 레이블("INSTITUTIONAL", "REGULATED")로 사용되는 작은 대문자 알약입니다. 배경 <code>{colors.surface-strong}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.caption-strong}</code>, 반올림 <code>{rounded.pill}</code>.</p>
 <h4 class="md-h4">CTA/바닥글</h4>
-<p>**`cta-band-dark`** — 앞부분 "돈을 관리하세요" 밴드. 배경 ``, 텍스트 ``, 세로 패딩 96px. 중앙 헤드라인 + CTA 2개.</p>
-<p>**`footer-light`** — 흰색 캔버스 바닥글을 닫습니다. 배경 ``, 텍스트 ``. 6열 링크 목록.</p>
-<p>**`footer-link`** — 개별 바닥글 링크. 배경 투명, 텍스트 ``.</p>
-<p>_**`legal-band`** — 바닥글 열 아래의 하단 스트립. 모든 텍스트 ``(``.</p>)
+<p><strong><code>cta-band-dark</code></strong> — 앞부분 "돈을 관리하세요" 밴드. 배경 <code>{colors.surface-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 세로 패딩 96px. 중앙 헤드라인 + CTA 2개.</p>
+<p><strong><code>footer-light</code></strong> — 흰색 캔버스 바닥글을 닫습니다. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.body}</code>. 6열 링크 목록.</p>
+<p><strong><code>footer-link</code></strong> — 개별 바닥글 링크. 배경 투명, 텍스트 <code>{colors.body}</code>.</p>
+<p><strong><code>legal-band</code></strong> — 바닥글 열 아래의 하단 스트립. 모든 텍스트 <code>{colors.muted}</code>(<code>{typography.caption}</code>.</p>)
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하라</h4>
 <ul>
-<li>기본 CTA, 워드마크, 브랜드 문양 일러스트레이션, 인라인 악센트 링크를 위해 ``(Coinbase Blue)을 예약하세요.</li>
-<li>모든 CTA를 ``(100px)으로 설정합니다. 모든 자산 문자 모양은 ``.</li>입니다.
-<li>CoinbaseDisplay 헤드라인을 400으로 유지합니다.</li>
+<li>기본 CTA, 워드마크, 브랜드 문양 일러스트레이션, 인라인 악센트 링크를 위해 <code>{colors.primary}</code>(Coinbase Blue)을 예약하세요.</li>
+<li>모든 CTA를 <code>{rounded.pill}</code>(100px)으로 설정합니다. 모든 자산 문자 모양은 <code>{rounded.full}</code>.입니다.
+</li><li>CoinbaseDisplay 헤드라인을 400으로 유지합니다.</li>
 <li>어두운/밝은 밴드 회전을 페이지 리듬으로 사용하세요.</li>
-<li>__CODEBCK_742___를 통해 CoinbaseMono의 모든 숫자 값을 렌더링합니다.</li>
+<li><code>{typography.number-display}</code>를 통해 CoinbaseMono의 모든 숫자 값을 렌더링합니다.</li>
 <li>모든 어두운 영웅을 계층화된 제품 UI 모형 카드 스택과 결합하세요.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
@@ -681,23 +619,18 @@ footer a:hover{color:var(--text)}
 <li>보조 브랜드 색상을 소개하지 마세요. Coinbase Blue가 유일한 액션 색상입니다. 녹색/빨간색 거래는 의미만 있습니다.</li>
 <li>디스플레이 문구를 굵게 표시하지 마세요. 디스플레이 무게는 400입니다. 굵은 글씨는 브랜드 목소리를 변화시킵니다.</li>
 <li>드롭 섀도우 계층을 추가하지 마세요. 시스템에는 섀도우 계층이 하나 있습니다.</li>
-<li>CTA에 날카로운 문자 ``(0px)을 사용하지 마세요.</li>
+<li>CTA에 날카로운 문자 <code>{rounded.none}</code>(0px)을 사용하지 마세요.</li>
 <li>같은 헤드라인에 CoinbaseDisplay와 CoinbaseSans를 혼합하지 마세요.</li>
 <li>녹색/빨간색 거래를 버튼 배경으로 사용하지 마세요.</li>
 <li>타사 위젯(쿠키 동의, OneTrust)에서 CTA 색상을 추출하지 마세요. 브랜드의 CTA 색상은 삽입된 모달이 아닌 실제 제품 CTA에 표시되는 색상입니다.</li>
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일 | _< 640px | Hero h1 80→40px; feature card grid 1-up; asset row stacks; nav collapses to hamburger; layered product-UI cards collapse to single card. |</p>
-<p>| 태블릿 | 640~1024px | 영웅 h1 64px; 기능 카드 그리드 2업; 자산 행은 수평으로 유지되지만 열은 압축됩니다. |</p>
-<p>| 데스크탑 | 1024~1280px | 전체 영웅 h1 80px; 기능 카드 그리드 3업; 전체 자산 행 레이아웃. |</p>
-<p>| 와이드 | > 1280px | 콘텐츠는 1200px로 제한됩니다. 영웅 사진 풀블리드. |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>_&lt; 640px</td><td>Hero h1 80→40px; feature card grid 1-up; asset row stacks; nav collapses to hamburger; layered product-UI cards collapse to single card.</td></tr><tr><td>태블릿</td><td>640~1024px</td><td>영웅 h1 64px; 기능 카드 그리드 2업; 자산 행은 수평으로 유지되지만 열은 압축됩니다.</td></tr><tr><td>데스크탑</td><td>1024~1280px</td><td>전체 영웅 h1 80px; 기능 카드 그리드 3업; 전체 자산 행 레이아웃.</td></tr><tr><td>와이드</td><td>> 1280px</td><td>콘텐츠는 1200px로 제한됩니다. 영웅 사진 풀블리드.</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>44px 높이의 기본 CTA 알약 — WCAG AAA.</li>
-<li>56px의 더 큰 영웅 알약(``) — AAA보다 훨씬 높습니다.</li>
+<li>56px의 더 큰 영웅 알약(<code>{component.button-pill-cta}</code>) — AAA보다 훨씬 높습니다.</li>
 <li>32px의 자산 아이콘 원 — 경계선; 패딩된 8px 행은 효과적인 48px 탭 영역을 생성합니다.</li>
 <li>44px 높이의 알약 검색 - AAA에서.</li>
 </ul>
@@ -711,9 +644,9 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요. YAML 키를 직접 참조하세요.</p>
-<p>2. 새 CTA의 기본값은 ``(100px)입니다. 새 아이콘 플레이트의 기본값은 ``입니다. 카드 사용 ``.</p>
-<p>3. 변형은 `components:` 블록 내에 별도의 항목으로 존재합니다.</p>
-<p>4. 어디에서나 ``을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
+<p>2. 새 CTA의 기본값은 <code>{rounded.pill}</code>(100px)입니다. 새 아이콘 플레이트의 기본값은 <code>{rounded.full}</code>입니다. 카드 사용 <code>{rounded.xl}</code>.</p>
+<p>3. 변형은 <code>components:</code> 블록 내에 별도의 항목으로 존재합니다.</p>
+<p>4. 어디에서나 <code>{token.refs}</code>을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
 <p>5. 호버 상태는 문서화되지 않았습니다. 기본값 및 활성/누름만 가능합니다.</p>
 <p>6. 디스플레이용 CoinbaseDisplay 400, 본체용 CoinbaseSans 400/600/700. 모든 번호에 대한 CoinbaseMono.</p>
 <p>7. Coinbase Blue는 여전히 부족합니다. 밴드당 1~2개의 파란색 순간이 있습니다.</p>
@@ -726,178 +659,147 @@ footer a:hover{color:var(--text)}
 <li>악센트 노란색은 비트코인 자산 문양 그림 내부에만 나타납니다. 설명용으로만 문서화되어 있습니다.</li>
 </ul></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
-<p>Coinbase は、仮想通貨を取引する機関金融ブランドのように見えます。マーケティング面は静かで、白いキャンバスで、編集部分が配置され、ほぼ単色です。単一ブランド ボルテージは **Coinbase Blue** (_`` — #0052ff) で、すべての主要な CTA ピル、ブランドのワードマーク、およびインライン強調リンクなど、ほとんど使用されません。その 1 つの青を超えると、このシステムは白いキャンバス + インク + ソフト グレーの標高バンド + 黒に近い濃い編集キャンバス (`` — #0a0b0d) で構成され、フルブリードの製品モックアップのヒーローが表示されます。</p>
-<p>ヒーローの見出しには **CoinbaseDisplay**、本文、キャプション、ナビゲーションには **CoinbaseSans** をペアとして入力します。ディスプレイは **ウェイト 400** で、取引プラットフォームの一般的な 700 以上ではありません。この選択は、フィンテックの緊急性ではなく、編集者の冷静さと機関の信頼を示しています。</p>
-<p>ページのリズムは 3 つのモードを回転させます。明るい白い編集セクション、ソフト グレーの標高バンド、および階層化された製品 UI モックアップ カードを運ぶ **フルブリードのダークな編集ヒーロー**です。フローティング ダッシュボード モックアップを備えたダーク ヒーローは、最も特徴的なコンポーネントです。</p>
-<p>_**主な特徴:**</p>
+<p>Coinbase は、仮想通貨を取引する機関金融ブランドのように見えます。マーケティング面は静かで、白いキャンバスで、編集部分が配置され、ほぼ単色です。単一ブランド ボルテージは <strong>Coinbase Blue</strong> (_<code>{colors.primary}</code> — #0052ff) で、すべての主要な CTA ピル、ブランドのワードマーク、およびインライン強調リンクなど、ほとんど使用されません。その 1 つの青を超えると、このシステムは白いキャンバス + インク + ソフト グレーの標高バンド + 黒に近い濃い編集キャンバス (<code>{colors.surface-dark}</code> — #0a0b0d) で構成され、フルブリードの製品モックアップのヒーローが表示されます。</p>
+<p>ヒーローの見出しには <strong>CoinbaseDisplay</strong>、本文、キャプション、ナビゲーションには <strong>CoinbaseSans</strong> をペアとして入力します。ディスプレイは <strong>ウェイト 400</strong> で、取引プラットフォームの一般的な 700 以上ではありません。この選択は、フィンテックの緊急性ではなく、編集者の冷静さと機関の信頼を示しています。</p>
+<p>ページのリズムは 3 つのモードを回転させます。明るい白い編集セクション、ソフト グレーの標高バンド、および階層化された製品 UI モックアップ カードを運ぶ <strong>フルブリードのダークな編集ヒーロー</strong>です。フローティング ダッシュボード モックアップを備えたダーク ヒーローは、最も特徴的なコンポーネントです。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>単一のアクセント カラー: `` (#0052ff Coinbase Blue) には、すべての主要な CTA、ワードマーク、インライン ブランド リンクが含まれます。ほとんど使用されていません。</li>
+<li>単一のアクセント カラー: <code>{colors.primary}</code> (#0052ff Coinbase Blue) には、すべての主要な CTA、ワードマーク、インライン ブランド リンクが含まれます。ほとんど使用されていません。</li>
 <li>控えめな表示ウェイト — CoinbaseDisplay はウェイト 400 で、700 以上はありません。</li>
-<li>編集ピルのジオメトリ: すべての CTA は `` (100 ピクセル)、すべてのアセット グリフは ``、すべてのカードは `` (24 ピクセル) です。鋭い角はありません。</li>
-<li>フローティング製品 UI カードを備えたフルブリードのダーク ヒーロー: `` とインライン `` モックアップは、ブランドの最も強力なシグネチャ パターンです。</li>
-<li>取引セマンティクス: `` (#05b169) および `` (#cf202f) — テキストの色のみであり、背景は塗りつぶされません。</li>
+<li>編集ピルのジオメトリ: すべての CTA は <code>{rounded.pill}</code> (100 ピクセル)、すべてのアセット グリフは <code>{rounded.full}</code>、すべてのカードは <code>{rounded.xl}</code> (24 ピクセル) です。鋭い角はありません。</li>
+<li>フローティング製品 UI カードを備えたフルブリードのダーク ヒーロー: <code>{component.hero-band-dark}</code> とインライン <code>{component.product-ui-card-dark}</code> モックアップは、ブランドの最も強力なシグネチャ パターンです。</li>
+<li>取引セマンティクス: <code>{colors.semantic-up}</code> (#05b169) および <code>{colors.semantic-down}</code> (#cf202f) — テキストの色のみであり、背景は塗りつぶされません。</li>
 <li>96px セクションのリズム — ゆったりとした編集ペース。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>_**コインベース ブルー** (`` — #0052ff): ブランドの単一カラー。すべての主要な CTA ピル、Coinbase ワードマーク、およびインライン ブランド リンク。</li>
-<li>**Coinbase Blue Active** (`` — #003ecc): 主要錠剤を押すと状態が暗くなります。</li>
-<li>**Coinbase Blue Disabled** (`` — #a8b8cc): 無効になっている CTA の色あせた青の色合い。</li>
-<li>**アクセントイエロー** (`` — #f4b000): ビットコイン/資産グリフで非常に控えめに使用される小さなサブブランドのアクセントがフィーチャーカード内を埋めます。説明のみを目的としており、アクション カラーではありません。</li>
+<li><strong>コインベース ブルー</strong> (<code>{colors.primary}</code> — #0052ff): ブランドの単一カラー。すべての主要な CTA ピル、Coinbase ワードマーク、およびインライン ブランド リンク。</li>
+<li><strong>Coinbase Blue Active</strong> (<code>{colors.primary-active}</code> — #003ecc): 主要錠剤を押すと状態が暗くなります。</li>
+<li><strong>Coinbase Blue Disabled</strong> (<code>{colors.primary-disabled}</code> — #a8b8cc): 無効になっている CTA の色あせた青の色合い。</li>
+<li><strong>アクセントイエロー</strong> (<code>{colors.accent-yellow}</code> — #f4b000): ビットコイン/資産グリフで非常に控えめに使用される小さなサブブランドのアクセントがフィーチャーカード内を埋めます。説明のみを目的としており、アクション カラーではありません。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — #ffffff): デフォルトのページフロア。</li>
-<li>**表面ソフト** (`` — #f7f7f7): 微妙な交互バンド表面。</li>
-<li>**Surface Strong** (`` — #eef0f3): 二次ボタン、検索ピル、アセット アイコン プレートの背後にあるライトグレーの塗りつぶし。</li>
-<li>**Surface Dark** (`` — #0a0b0d): フルブリードのダーク ヒーロー、CTA バンド向けの深く黒に近いキャンバス。 `` と同じ 16 進数 — ページ フロアとテキストの色は値を共有します。</li>
-<li>**Surface Dark Elevated** (`` — #16181c): 1 段階軽くなり、ダーク ヒーロー内のフローティング製品 UI モックアップ カードに使用されます。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — #ffffff): デフォルトのページフロア。</li>
+<li><strong>表面ソフト</strong> (<code>{colors.surface-soft}</code> — #f7f7f7): 微妙な交互バンド表面。</li>
+<li><strong>Surface Strong</strong> (<code>{colors.surface-strong}</code> — #eef0f3): 二次ボタン、検索ピル、アセット アイコン プレートの背後にあるライトグレーの塗りつぶし。</li>
+<li><strong>Surface Dark</strong> (<code>{colors.surface-dark}</code> — #0a0b0d): フルブリードのダーク ヒーロー、CTA バンド向けの深く黒に近いキャンバス。 <code>{colors.ink}</code> と同じ 16 進数 — ページ フロアとテキストの色は値を共有します。</li>
+<li><strong>Surface Dark Elevated</strong> (<code>{colors.surface-dark-elevated}</code> — #16181c): 1 段階軽くなり、ダーク ヒーロー内のフローティング製品 UI モックアップ カードに使用されます。</li>
 </ul>
 <h4 class="md-h4">ヘアライン</h4>
 <ul>
-<li>**ヘアライン** (`` — #dee1e6): 白い表面上のデフォルトの 1 ピクセルの分割線。</li>
-<li>**ヘアライン ソフト** (`` — #eef0f3): より軽い分割線 — `` と同じ六角形。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — #dee1e6): 白い表面上のデフォルトの 1 ピクセルの分割線。</li>
+<li><strong>ヘアライン ソフト</strong> (<code>{colors.hairline-soft}</code> — #eef0f3): より軽い分割線 — <code>{colors.surface-strong}</code> と同じ六角形。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — #0a0b0d): 見出し、プライマリ ナビゲーション、本文の強調を表示します。</li>
-<li>**本文** (`` — #5b616e): デフォルトの実行テキスト — ややクールなグレー。</li>
-<li>**ボディ ストロング** (`` — #0a0b0d): インクと同じで、より強調するために使用されます。</li>
-<li>**ミュート** (`` — #7c828a): サブタイトル、ブレッドクラム、セカンダリ フッター。</li>
-<li>**ミュートソフト** (`` — #a8acb3): リンクテキストが無効になりました。</li>
-<li>**プライマリ上** (`` — #ffffff): Coinbase Blue CTA の白いテキスト。</li>
-<li>**ダーク上** (`` — #ffffff): ダーク ヒーローに白いテキスト。</li>
-<li>**ダーク ソフト上** (`` — #a8acb3): ダークのセカンダリ テキストはオフホワイトでミュートされます。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — #0a0b0d): 見出し、プライマリ ナビゲーション、本文の強調を表示します。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — #5b616e): デフォルトの実行テキスト — ややクールなグレー。</li>
+<li><strong>ボディ ストロング</strong> (<code>{colors.body-strong}</code> — #0a0b0d): インクと同じで、より強調するために使用されます。</li>
+<li><strong>ミュート</strong> (<code>{colors.muted}</code> — #7c828a): サブタイトル、ブレッドクラム、セカンダリ フッター。</li>
+<li><strong>ミュートソフト</strong> (<code>{colors.muted-soft}</code> — #a8acb3): リンクテキストが無効になりました。</li>
+<li><strong>プライマリ上</strong> (<code>{colors.on-primary}</code> — #ffffff): Coinbase Blue CTA の白いテキスト。</li>
+<li><strong>ダーク上</strong> (<code>{colors.on-dark}</code> — #ffffff): ダーク ヒーローに白いテキスト。</li>
+<li><strong>ダーク ソフト上</strong> (<code>{colors.on-dark-soft}</code> — #a8acb3): ダークのセカンダリ テキストはオフホワイトでミュートされます。</li>
 </ul>
 <h4 class="md-h4">取引セマンティクス</h4>
 <ul>
-<li>**セマンティックアップ** (`` — #05b169): 「価格アップ」緑色、テキストの色のみ。</li>
-<li>**セマンティック ダウン** (`` — #cf202f): 「値下げ」赤、テキストの色のみ。</li>
+<li><strong>セマンティックアップ</strong> (<code>{colors.semantic-up}</code> — #05b169): 「価格アップ」緑色、テキストの色のみ。</li>
+<li><strong>セマンティック ダウン</strong> (<code>{colors.semantic-down}</code> — #cf202f): 「値下げ」赤、テキストの色のみ。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>システムは、**CoinbaseDisplay** (見出しの表示)、**CoinbaseSans** (本文、ナビゲーション、キャプション、ボタン)、**CoinbaseIcons** (アイコン フォント)、および表形式の数値データの **CoinbaseMono** を実行します。 フォールバック スタック: `-apple-system, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif`.</p>
+<p>システムは、<strong>CoinbaseDisplay</strong> (見出しの表示)、<strong>CoinbaseSans</strong> (本文、ナビゲーション、キャプション、ボタン)、<strong>CoinbaseIcons</strong> (アイコン フォント)、および表形式の数値データの <strong>CoinbaseMono</strong> を実行します。 フォールバック スタック: <code>-apple-system, system-ui, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif</code>.</p>
 <p>表示と本文の分割は機能します。CoinbaseDisplay にはヒーローの見出しのみが表示されます。 CoinbaseSans はその他すべてを取り扱っています。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 80ピクセル | 400 | 1.0 | -2ピクセル |ホームページ ヒーロー h1 |</p>
-<p>| `` | 64ピクセル | 400 | 1.0 | -1.6ピクセル |補助ヒーロー |</p>
-<p>| `` | 52ピクセル | 400 | 1.0 | -1.3ピクセル |セクションヘッド |</p>
-<p>| `` | 44ピクセル | 400 | 1.09 | -1ピクセル | CTA バンドの見出し |</p>
-<p>| `` | 36ピクセル | 400 | 1.11 | -0.5ピクセル |サブセクションの先頭 — CoinbaseSans |</p>
-<p>| `` | 32ピクセル | 400 | 1.13 | -0.4ピクセル |カード グループのタイトル |</p>
-<p>| `` | 18ピクセル | 600 | 1.33 | 0 |コンポーネント タイトル、アセット行プライマリ |</p>
-<p>| `` | 16ピクセル | 600 | 1.25 | 0 |リストのラベル |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0 |デフォルトの本文 |</p>
-<p>| `` | 16ピクセル | 700 | 1.5 | 0 |強調された本文 |</p>
-<p>| `` | 14ピクセル | 400 | 1.5 | 0 |フッター本文 |</p>
-<p>| `` | 13ピクセル | 400 | 1.5 | 0 |写真のキャプション |</p>
-<p>| `` | 12ピクセル | 600 | 1.5 | 0 |バッジの錠剤ラベル |</p>
-<p>| `` | 18ピクセル | 500 | 1.4 | 0 |資産価格、変化率 — CoinbaseMono |</p>
-<p>| `` | 16ピクセル | 600 | 1.15 | 0 |標準 CTA ピル |</p>
-<p>| `` | 14ピクセル | 500 | 1.4 | 0 |トップナビゲーション メニュー項目 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-mega}</code></td><td>80ピクセル</td><td>400</td><td>1.0</td><td>-2ピクセル</td><td>ホームページ ヒーロー h1</td></tr><tr><td><code>{typography.display-xl}</code></td><td>64ピクセル</td><td>400</td><td>1.0</td><td>-1.6ピクセル</td><td>補助ヒーロー</td></tr><tr><td><code>{typography.display-lg}</code></td><td>52ピクセル</td><td>400</td><td>1.0</td><td>-1.3ピクセル</td><td>セクションヘッド</td></tr><tr><td><code>{typography.display-md}</code></td><td>44ピクセル</td><td>400</td><td>1.09</td><td>-1ピクセル</td><td>CTA バンドの見出し</td></tr><tr><td><code>{typography.display-sm}</code></td><td>36ピクセル</td><td>400</td><td>1.11</td><td>-0.5ピクセル</td><td>サブセクションの先頭 — CoinbaseSans</td></tr><tr><td><code>{typography.title-lg}</code></td><td>32ピクセル</td><td>400</td><td>1.13</td><td>-0.4ピクセル</td><td>カード グループのタイトル</td></tr><tr><td><code>{typography.title-md}</code></td><td>18ピクセル</td><td>600</td><td>1.33</td><td>0</td><td>コンポーネント タイトル、アセット行プライマリ</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16ピクセル</td><td>600</td><td>1.25</td><td>0</td><td>リストのラベル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>デフォルトの本文</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16ピクセル</td><td>700</td><td>1.5</td><td>0</td><td>強調された本文</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>フッター本文</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>写真のキャプション</td></tr><tr><td><code>{typography.caption-strong}</code></td><td>12ピクセル</td><td>600</td><td>1.5</td><td>0</td><td>バッジの錠剤ラベル</td></tr><tr><td><code>{typography.number-display}</code></td><td>18ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>資産価格、変化率 — CoinbaseMono</td></tr><tr><td><code>{typography.button}</code></td><td>16ピクセル</td><td>600</td><td>1.15</td><td>0</td><td>標準 CTA ピル</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>トップナビゲーション メニュー項目</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>**表示ウェイトは 400 のままです。** 唯一最も特徴的なタイポグラフィの選択 — 「取引プラットフォームの緊急性」ではなく「穏やかな機関ブランド」を示しています。</li>
-<li>**表示時のみ負の文字間隔。** 表示では -1px ～ -2px のトラッキングが使用されます。本文は 0.</li> のままです
-<li>**すべての数値に CoinbaseMono を表示します。** 資産価格、パーセント変化 — 表形式のものはすべて CoinbaseMono に表示されます。</li>
+<li><strong>表示ウェイトは 400 のままです。</strong> 唯一最も特徴的なタイポグラフィの選択 — 「取引プラットフォームの緊急性」ではなく「穏やかな機関ブランド」を示しています。</li>
+<li><strong>表示時のみ負の文字間隔。</strong> 表示では -1px ～ -2px のトラッキングが使用されます。本文は 0. のままです
+</li><li><strong>すべての数値に CoinbaseMono を表示します。</strong> 資産価格、パーセント変化 — 表形式のものはすべて CoinbaseMono に表示されます。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>CoinbaseDisplay、CoinbaseSans、および CoinbaseMono は、ライセンスを取得した Coinbase 書体です。</p>
 <ul>
-<li>**CoinbaseDisplay → Inter**、ウェイト 400、文字間隔 -1.5%。</li>
-<li>**CoinbaseSans → Inter** (ウェイト 400/600)。</li>
-<li>**CoinbaseMono → JetBrains Mono** または **Geist Mono** (重量 500)。</li>
+<li><strong>CoinbaseDisplay → Inter</strong>、ウェイト 400、文字間隔 -1.5%。</li>
+<li><strong>CoinbaseSans → Inter</strong> (ウェイト 400/600)。</li>
+<li><strong>CoinbaseMono → JetBrains Mono</strong> または <strong>Geist Mono</strong> (重量 500)。</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位:** 4px.</li>
-<li>_**トークン:** `` 4px · `` 8px · `` 12px · `` 16px · `` 20px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**セクション パディング:** 主要な編集バンドごとに `` (96 ピクセル)。</li>
-<li>**カードの内部パディング:** `` (32 ピクセル) フィーチャー カードと製品 UI モックアップ用。</li>
+<li><strong>基本単位:</strong> 4px.</li>
+<li><strong>トークン:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.base}</code> 16px · <code>{spacing.md}</code> 20px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>セクション パディング:</strong> 主要な編集バンドごとに <code>{spacing.section}</code> (96 ピクセル)。</li>
+<li><strong>カードの内部パディング:</strong> <code>{spacing.xl}</code> (32 ピクセル) フィーチャー カードと製品 UI モックアップ用。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>_**コンテンツの最大幅:** 中央に最大 1200 ピクセル。 ヒーロー写真フルブリード。</li>
-<li>**編集本文:** 単一の 12 列グリッド。</li>
-<li>**フィーチャー カード グリッド:** ヒーロー スプリットの場合はデスクトップで 2 アップ、特典グリッドの場合は 3 アップ。</li>
-<li>**フッター:** デスクトップの 6 列のリンク リスト。</li>
+<li><strong>コンテンツの最大幅:</strong> 中央に最大 1200 ピクセル。 ヒーロー写真フルブリード。</li>
+<li><strong>編集本文:</strong> 単一の 12 列グリッド。</li>
+<li><strong>フィーチャー カード グリッド:</strong> ヒーロー スプリットの場合はデスクトップで 2 アップ、特典グリッドの場合は 3 アップ。</li>
+<li><strong>フッター:</strong> デスクトップの 6 列のリンク リスト。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>寛大な編集ペース — 取引ダッシュボードよりもブルームバーグやフィナンシャル・タイムズに近い。バンド間は96ピクセル。バンド内のカードは 24 ピクセル離れて配置されます。密度はマーケティングではなく、ログインの壁の背後に存在します。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|フラット |影も境界線もありません |表面の 80% |</p>
-<p>|ヘアラインボーダー | ヘアラインボーダー1px `` |白のフィーチャー カードのアウトライン |</p>
-<p>|ソフトドロップ | `0 4px 12px rgba(0, 0, 0, 0.04)` |単一のシャドウ層 — ホバーされたカード |</p>
-<p>|写真 |フルブリードの製品 UI モックアップ |ヒーローの深さ |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット</td><td>影も境界線もありません</td><td>表面の 80%</td></tr><tr><td>ヘアラインボーダー</td><td>ヘアラインボーダー1px <code>{colors.hairline}</code></td><td>白のフィーチャー カードのアウトライン</td></tr><tr><td>ソフトドロップ</td><td><code>0 4px 12px rgba(0, 0, 0, 0.04)</code></td><td>単一のシャドウ層 — ホバーされたカード</td></tr><tr><td>写真</td><td>フルブリードの製品 UI モックアップ</td><td>ヒーローの深さ</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ_</h4>
 <ul>
-<li>**ダーク ヒーロー内のレイヤー化された製品 UI カード** は、最も特徴的な装飾パターンです。__CODEBCK_644___ は、暗いベース キャンバスの上に浮かび上がり、多くの場合、2 番目の小さなカードが斜めに重なっています。</li>
-<li>**幾何学的なブランドのイラスト** は、影が存在する場合に奥行きのあるイラストを表現します。</li>
+<li><strong>ダーク ヒーロー内のレイヤー化された製品 UI カード</strong> は、最も特徴的な装飾パターンです。<code>{component.product-ui-card-dark}</code> は、暗いベース キャンバスの上に浮かび上がり、多くの場合、2 番目の小さなカードが斜めに重なっています。</li>
+<li><strong>幾何学的なブランドのイラスト</strong> は、影が存在する場合に奥行きのあるイラストを表現します。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 0ピクセル |予約済み (基本的には未使用) |</p>
-<p>| `` | 4ピクセル |インライン タグ |</p>
-<p>| `` | 8ピクセル |コンパクトな行 |</p>
-<p>| `` | 12ピクセル |フォーム入力 |</p>
-<p>| `` | 16ピクセル |中サイズのカード |</p>
-<p>| `` | 24ピクセル |フィーチャー カード、製品 UI モックアップ、価格帯 |</p>
-<p>| `` | 100ピクセル |すべての CTA ボタン、検索ピル、バッジ |</p>
-<p>| `` | 9999ピクセル |アセット アイコン サークル、アバター |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>予約済み (基本的には未使用)</td></tr><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>インライン タグ</td></tr><tr><td><code>{rounded.sm}</code></td><td>8ピクセル</td><td>コンパクトな行</td></tr><tr><td><code>{rounded.md}</code></td><td>12ピクセル</td><td>フォーム入力</td></tr><tr><td><code>{rounded.lg}</code></td><td>16ピクセル</td><td>中サイズのカード</td></tr><tr><td><code>{rounded.xl}</code></td><td>24ピクセル</td><td>フィーチャー カード、製品 UI モックアップ、価格帯</td></tr><tr><td><code>{rounded.pill}</code></td><td>100ピクセル</td><td>すべての CTA ボタン、検索ピル、バッジ</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>アセット アイコン サークル、アバター</td></tr></tbody></table>
 <p>_インタラクティブの場合はピル、コンテナの場合はカード半径 (24 ピクセル)、アイコンの場合は完全な円。鋭い角はありません。</p>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">トップナビゲーション</h4>
-<p>_**`top-nav-light`** — 白いページのデフォルトのトップ ナビゲーション。背景__CODEBCK_654___、テキスト__CODEBCK_655___、高さ64ピクセル。レイアウト: Coinbase のワードマーク左、プライマリ水平メニュー (暗号通貨 / 個人 / 企業 / 機関 / 開発者 / 会社)、右に検索アイコン + グローブ + サインイン + サインアップ CTA。</p>
-<p>**`top-nav-on-dark`** — ダーク ヒーロー バンドのトップ ナビゲーション。背景__CODEBCK_657___、テキスト__CODEBCK_658___。同じレイアウト。</p>
+<p><strong><code>top-nav-light</code></strong> — 白いページのデフォルトのトップ ナビゲーション。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、高さ64ピクセル。レイアウト: Coinbase のワードマーク左、プライマリ水平メニュー (暗号通貨 / 個人 / 企業 / 機関 / 開発者 / 会社)、右に検索アイコン + グローブ + サインイン + サインアップ CTA。</p>
+<p><strong><code>top-nav-on-dark</code></strong> — ダーク ヒーロー バンドのトップ ナビゲーション。背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>。同じレイアウト。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — Coinbase Blue の代表的な錠剤。背景 ``、テキスト ``、タイプ `` (16px / 600)、パディング 12px × 20px、高さ 44px、丸め `` (100px)。</p>
-<p>_**`button-primary-active`** — プレス状態。背景__CODEBCK_665___、濃い青色。</p>
-<p>**`button-primary-disabled`** — 色あせた青い色合い。背景__CODEBCK_667___。カーソルは使用できません。</p>
-<p>**`button-secondary-light`** — 白い表面にソフトグレーのセカンダリ。 背景__CODEBCK_669___、テキスト__CODEBCK_670___、同じ錠剤のジオメトリ。</p>
-<p>_**`button-secondary-dark`** — ダークヒーローに使用されます。背景__CODEBCK_672___、テキスト__CODEBCK_673___、同じ錠剤のジオメトリ。</p>
-<p>_**`button-outline-on-dark`** — 白い輪郭の透明な錠剤。背景は透明、テキスト__CODEBCK_675___、1ピクセルの白い境界線。</p>
-<p>**`button-tertiary-text`** — インライン テキスト リンク。背景は透明、テキスト__CODEBCK_677___、タイプ__CODEBCK_678___.</p>
-<p>_**`button-pill-cta`** — ホームページのヒーロー (「始めましょう」) で使用される大きな丸薬 CTA。同じ Coinbase Blue パレットですが、高さが 56 ピクセル、パディングが 16 ピクセル × 32 ピクセルで、より誇らしいスタンスを実現しています。</p>
+<p><strong><code>button-primary</code></strong> — Coinbase Blue の代表的な錠剤。背景 <code>{colors.primary}</code>、テキスト <code>{colors.on-primary}</code>、タイプ <code>{typography.button}</code> (16px / 600)、パディング 12px × 20px、高さ 44px、丸め <code>{rounded.pill}</code> (100px)。</p>
+<p><strong><code>button-primary-active</code></strong> — プレス状態。背景<code>{colors.primary-active}</code>、濃い青色。</p>
+<p><strong><code>button-primary-disabled</code></strong> — 色あせた青い色合い。背景<code>{colors.primary-disabled}</code>。カーソルは使用できません。</p>
+<p><strong><code>button-secondary-light</code></strong> — 白い表面にソフトグレーのセカンダリ。 背景<code>{colors.surface-strong}</code>、テキスト<code>{colors.ink}</code>、同じ錠剤のジオメトリ。</p>
+<p><strong><code>button-secondary-dark</code></strong> — ダークヒーローに使用されます。背景<code>{colors.surface-dark-elevated}</code>、テキスト<code>{colors.on-dark}</code>、同じ錠剤のジオメトリ。</p>
+<p><strong><code>button-outline-on-dark</code></strong> — 白い輪郭の透明な錠剤。背景は透明、テキスト<code>{colors.on-dark}</code>、1ピクセルの白い境界線。</p>
+<p><strong><code>button-tertiary-text</code></strong> — インライン テキスト リンク。背景は透明、テキスト<code>{colors.primary}</code>、タイプ<code>{typography.button}</code>.</p>
+<p><strong><code>button-pill-cta</code></strong> — ホームページのヒーロー (「始めましょう」) で使用される大きな丸薬 CTA。同じ Coinbase Blue パレットですが、高さが 56 ピクセル、パディングが 16 ピクセル × 32 ピクセルで、より誇らしいスタンスを実現しています。</p>
 <h4 class="md-h4">ヒーロー バンド_</h4>
-<p>**`hero-band-dark`** — 特徴的なフルブリードのダーク ヒーロー。背景 ``、テキスト ``、フルブリードのレイヤー化された製品 UI モックアップ カード。 `` (80px / 400) に左見出し、__CODEBCK_684___ に小見出し、2 つの CTA を表示します。</p>
-<p>**`hero-band-light`** — Wealth と Explore で使用される白いキャンバスのバリアント。背景__CODEBCK_686___、テキスト__CODEBCK_687___。同じスケルトン、ライト パレット。</p>
+<p><strong><code>hero-band-dark</code></strong> — 特徴的なフルブリードのダーク ヒーロー。背景 <code>{colors.surface-dark}</code>、テキスト <code>{colors.on-dark}</code>、フルブリードのレイヤー化された製品 UI モックアップ カード。 <code>{typography.display-mega}</code> (80px / 400) に左見出し、<code>{typography.body-md}</code> に小見出し、2 つの CTA を表示します。</p>
+<p><strong><code>hero-band-light</code></strong> — Wealth と Explore で使用される白いキャンバスのバリアント。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>。同じスケルトン、ライト パレット。</p>
 <h4 class="md-h4">カード</h4>
-<p>_**`product-ui-card-dark`** — フローティング製品 UI モックアップ。背景__CODEBCK_689___、テキスト__CODEBCK_690___、丸め__CODEBCK_691___ (24ピクセル)、パディング32ピクセル。多くの場合、層状のダッシュボードを模倣して、わずかに回転させて 2 ～ 3 枚のカードを重ねて表示されます。</p>
-<p>**`product-ui-card-light`** — アセット カードの Explore で使用されるライトキャンバスのバリアント。背景 ``、テキスト ``、同じジオメトリ、1 ピクセルのヘアライン境界線。</p>
-<p>**`feature-card`** — 3-up および 2-up グリッドで使用されます。背景__CODEBCK_696___、テキスト__CODEBCK_697___、タイプ__CODEBCK_698___、丸め__CODEBCK_699___、パディング32px.</p>
+<p><strong><code>product-ui-card-dark</code></strong> — フローティング製品 UI モックアップ。背景<code>{colors.surface-dark-elevated}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.xl}</code> (24ピクセル)、パディング32ピクセル。多くの場合、層状のダッシュボードを模倣して、わずかに回転させて 2 ～ 3 枚のカードを重ねて表示されます。</p>
+<p><strong><code>product-ui-card-light</code></strong> — アセット カードの Explore で使用されるライトキャンバスのバリアント。背景 <code>{colors.canvas}</code>、テキスト <code>{colors.ink}</code>、同じジオメトリ、1 ピクセルのヘアライン境界線。</p>
+<p><strong><code>feature-card</code></strong> — 3-up および 2-up グリッドで使用されます。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.title-md}</code>、丸め<code>{rounded.xl}</code>、パディング32px.</p>
 <h4 class="md-h4">取引面</h4>
-<p>**`asset-row`** — 資産リストの水平行 (Explore、Wealth)。背景は透明、1 ピクセルのヘアラインの仕切り。レイアウト: 32 ピクセルの円形アセット アイコン (左)、アセット名 + ティッカー、__CODEBCK_701___ の価格列、__CODEBCK_702___ または `` の 24 時間変更列。</p>
-<p>_**`price-up-cell`** + **`price-down-cell`** — インライン価格変更セル。カラーのみ - `` の緑または赤のテキスト、背景の塗りつぶしなし。</p>
-<p>**`asset-icon-circular`** — アセット グリフの後ろの円形プレート。背景__CODEBCK_708___、角丸__CODEBCK_709___、直径32ピクセル</p>
+<p><strong><code>asset-row</code></strong> — 資産リストの水平行 (Explore、Wealth)。背景は透明、1 ピクセルのヘアラインの仕切り。レイアウト: 32 ピクセルの円形アセット アイコン (左)、アセット名 + ティッカー、<code>{typography.number-display}</code> の価格列、<code>{component.price-up-cell}</code> または <code>{component.price-down-cell}</code> の 24 時間変更列。</p>
+<p><strong><code>price-up-cell</code></strong> + <strong><code>price-down-cell</code></strong> — インライン価格変更セル。カラーのみ - <code>{typography.number-display}</code> の緑または赤のテキスト、背景の塗りつぶしなし。</p>
+<p><strong><code>asset-icon-circular</code></strong> — アセット グリフの後ろの円形プレート。背景<code>{colors.surface-strong}</code>、角丸<code>{rounded.full}</code>、直径32ピクセル</p>
 <h4 class="md-h4">価格</h4>
-<p>**`pricing-tier-card`** — 開発者プラットフォームの標準価格レベル。背景__CODEBCK_711___、角丸__CODEBCK_712___、パディング32ピクセル、ヘアライン境界線1ピクセル。レイアウト: 階層名 + 価格 + 機能チェックリスト + CTA ピル。</p>
-<p>**`pricing-tier-featured`** — 注目の層。背景__CODEBCK_714___、テキスト__CODEBCK_715___。同じスケルトン、暗いパレット — 視覚的な反転は、色付きのリボンなしで「強調表示された選択肢」を示します。</p>
+<p><strong><code>pricing-tier-card</code></strong> — 開発者プラットフォームの標準価格レベル。背景<code>{colors.canvas}</code>、角丸<code>{rounded.xl}</code>、パディング32ピクセル、ヘアライン境界線1ピクセル。レイアウト: 階層名 + 価格 + 機能チェックリスト + CTA ピル。</p>
+<p><strong><code>pricing-tier-featured</code></strong> — 注目の層。背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>。同じスケルトン、暗いパレット — 視覚的な反転は、色付きのリボンなしで「強調表示された選択肢」を示します。</p>
 <h4 class="md-h4">フォーム</h4>
-<p>**`text-input`** — 標準のテキスト入力。背景 ``、テキスト ``、角丸 `` (12 ピクセル)、パディング 14 ピクセル × 16 ピクセル、高さ 48 ピクセル、ヘアライン境界線 1 ピクセル。フォーカスすると、境界線が 2px Coinbase Blue に太くなります。</p>
-<p>**`search-input-pill`** — 錠剤の形をした検索バー。背景__CODEBCK_721___、角丸__CODEBCK_722___、パディング12px × 20px、高さ44px.</p>
+<p><strong><code>text-input</code></strong> — 標準のテキスト入力。背景 <code>{colors.canvas}</code>、テキスト <code>{colors.ink}</code>、角丸 <code>{rounded.md}</code> (12 ピクセル)、パディング 14 ピクセル × 16 ピクセル、高さ 48 ピクセル、ヘアライン境界線 1 ピクセル。フォーカスすると、境界線が 2px Coinbase Blue に太くなります。</p>
+<p><strong><code>search-input-pill</code></strong> — 錠剤の形をした検索バー。背景<code>{colors.surface-strong}</code>、角丸<code>{rounded.pill}</code>、パディング12px × 20px、高さ44px.</p>
 <h4 class="md-h4">タグとバッジ</h4>
-<p>_**`badge-pill`** — セクション ラベルとして使用される小さな大文字のピル (「INSTITUTIONAL」、「REGULATED」)。 背景__CODEBCK_724___、テキスト__CODEBCK_725___、タイプ__CODEBCK_726___、丸め__CODEBCK_727___.</p>
+<p><strong><code>badge-pill</code></strong> — セクション ラベルとして使用される小さな大文字のピル (「INSTITUTIONAL」、「REGULATED」)。 背景<code>{colors.surface-strong}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.caption-strong}</code>、丸め<code>{rounded.pill}</code>.</p>
 <h4 class="md-h4">CTA / フッター</h4>
-<p>**`cta-band-dark`** — プレフッター「お金を管理する」バンド。背景__CODEBCK_729___、テキスト__CODEBCK_730___、垂直パディング96ピクセル。中央揃えの見出し + 2 つの CTA。</p>
-<p>_**`footer-light`** — 白いキャンバスのフッターを閉じます。背景__CODEBCK_732___、テキスト__CODEBCK_733___。 6 列のリンク リスト。</p>
-<p>_**`footer-link`** — 個別のフッター リンク。背景は透明、テキスト__CODEBCK_735___.</p>
-<p>_**`legal-band`** — フッター列の下の下部ストリップ。すべてのテキスト `` (__CODEBCK_738___).</p>
+<p><strong><code>cta-band-dark</code></strong> — プレフッター「お金を管理する」バンド。背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>、垂直パディング96ピクセル。中央揃えの見出し + 2 つの CTA。</p>
+<p><strong><code>footer-light</code></strong> — 白いキャンバスのフッターを閉じます。背景<code>{colors.canvas}</code>、テキスト<code>{colors.body}</code>。 6 列のリンク リスト。</p>
+<p><strong><code>footer-link</code></strong> — 個別のフッター リンク。背景は透明、テキスト<code>{colors.body}</code>.</p>
+<p><strong><code>legal-band</code></strong> — フッター列の下の下部ストリップ。すべてのテキスト <code>{colors.muted}</code> (<code>{typography.caption}</code>).</p>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_739___ (コインベース ブルー) は、プライマリ CTA、ワードマーク、ブランド グリフのイラスト、インライン アクセント リンク用に予約してください。</li>
-<li>すべての CTA を `` (100 ピクセル) として設定します。すべてのアセット グリフは__CODEBCK_741___.</li>
+<li><code>{colors.primary}</code> (コインベース ブルー) は、プライマリ CTA、ワードマーク、ブランド グリフのイラスト、インライン アクセント リンク用に予約してください。</li>
+<li>すべての CTA を <code>{rounded.pill}</code> (100 ピクセル) として設定します。すべてのアセット グリフは<code>{rounded.full}</code>.</li>
 <li>CoinbaseDisplay の見出しのウェイトを 400 に保ちます。</li>
 <li>ページのリズムとして暗い/明るいバンドの回転を使用します。</li>
-<li>__CODEBCK_742___ を介して CoinbaseMono のすべての数値をレンダリングします。</li>
+<li><code>{typography.number-display}</code> を介して CoinbaseMono のすべての数値をレンダリングします。</li>
 <li>すべてのダーク ヒーローを、レイヤード プロダクト UI モックアップ カード スタックと組み合わせます。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
@@ -905,23 +807,18 @@ footer a:hover{color:var(--text)}
 <li>二次的なブランドカラーを導入しないでください。 Coinbase Blue は唯一のアクションカラーです。取引緑/赤はセマンティックのみです。</li>
 <li>_コピーを太字で表示しないでください。表示はウェイト 400 で表示されます。太字はブランドの声を変えます。</li>
 <li>ドロップ シャドウ層を追加しないでください。システムには 1 つのシャドウ層があります。</li>
-<li>CTA ではシャープ__CODEBCK_743___ (0px) を使用しないでください。</li>
+<li>CTA ではシャープ<code>{rounded.none}</code> (0px) を使用しないでください。</li>
 <li>同じ見出し内で CoinbaseDisplay と CoinbaseSans を混在させないでください。</li>
 <li>取引緑/赤をボタンの背景として使用しないでください。</li>
 <li>サードパーティのウィジェットから CTA カラーを抽出しないでください (Cookie 同意、OneTrust)。ブランドの CTA カラーは、挿入されたモーダルではなく、実際の商品 CTA に表示されるものです。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 640px | Hero h1 80→40px; feature card grid 1-up; asset row stacks; nav collapses to hamburger; layered product-UI cards collapse to single card. |</p>
-<p>|タブレット | 640–1024ピクセル |ヒーロー h1 64px;フィーチャーカードグリッド2アップ。アセットの行は水平のままですが、列は圧縮されます。 |</p>
-<p>|デスクトップ | 1024–1280ピクセル |フルヒーロー h1 80px;フィーチャーカードグリッド 3 アップ。完全なアセット行レイアウト。 |</p>
-<p>|ワイド | > 1280ピクセル |コンテンツの上限は 1200 ピクセルです。ヒーロー写真フルブリード。 |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 640px</td><td>Hero h1 80→40px; feature card grid 1-up; asset row stacks; nav collapses to hamburger; layered product-UI cards collapse to single card.</td></tr><tr><td>タブレット</td><td>640–1024ピクセル</td><td>ヒーロー h1 64px;フィーチャーカードグリッド2アップ。アセットの行は水平のままですが、列は圧縮されます。</td></tr><tr><td>デスクトップ</td><td>1024–1280ピクセル</td><td>フルヒーロー h1 80px;フィーチャーカードグリッド 3 アップ。完全なアセット行レイアウト。</td></tr><tr><td>ワイド</td><td>> 1280ピクセル</td><td>コンテンツの上限は 1200 ピクセルです。ヒーロー写真フルブリード。</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>高さ 44 ピクセルのプライマリ CTA ピル - WCAG AAA。</li>
-<li>56 ピクセルの大きなヒーロー ピル (``) — AAA をはるかに上回ります。</li>
+<li>56 ピクセルの大きなヒーロー ピル (<code>{component.button-pill-cta}</code>) — AAA をはるかに上回ります。</li>
 <li>アセット アイコンは 32 ピクセルで円を描きます — 境界線。パディングされた 8 ピクセルの行により、有効な 48 ピクセルのタップ ゾーンが作成されます。</li>
 <li>高さ 44 ピクセルでピルを検索します — AAA で。</li>
 </ul>
@@ -935,9 +832,9 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キーを直接参照します。</p>
-<p>2.新しい CTA のデフォルトは `` (100px) です。新しいアイコン プレートのデフォルトは `` です。カードは__CODEBCK_747___.</p>を使用します
-<p>3.バリアントは、__CODEBCK_748___ ブロック内の個別のエントリとして存在します。</p>
-<p>4. `` をどこでも使用します。16 進数をインライン化しないでください。</p>
+<p>2.新しい CTA のデフォルトは <code>{rounded.pill}</code> (100px) です。新しいアイコン プレートのデフォルトは <code>{rounded.full}</code> です。カードは<code>{rounded.xl}</code>.</p>を使用します
+<p>3.バリアントは、<code>components:</code> ブロック内の個別のエントリとして存在します。</p>
+<p>4. <code>{token.refs}</code> をどこでも使用します。16 進数をインライン化しないでください。</p>
 <p>5.ホバー状態は文書化されていません。デフォルトおよびアクティブ/押下のみ。</p>
 <p>6.ディスプレイはCoinbaseDisplay 400、本体はCoinbaseSans 400/600/700。すべての数値の CoinbaseMono。</p>
 <p>7. Coinbase Blue は引き続き希少です — バンドごとに 1 つまたは 2 つのブルーモーメント。</p>
@@ -957,10 +854,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Industry Context</h3>
     <p>In the landscape of modern digital products, Coinbase's design system stands out for its distinctive visual identity. Compared to peers, Coinbase invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
-    <h3 class="md-h3">Industry Context</h3>
-    <p>In the landscape of modern digital products, Coinbase's design system stands out for its distinctive visual identity. Compared to peers, Coinbase invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
-    <h3 class="md-h3">Industry Context</h3>
-    <p>In the landscape of modern digital products, Coinbase's design system stands out for its distinctive visual identity. Compared to peers, Coinbase invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="kraken">Kraken Design System</a></li>
@@ -968,7 +863,7 @@ footer a:hover{color:var(--text)}
     <li><a href="binance">Binance Design System</a></li>
     <li><a href="mastercard">Mastercard Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -991,8 +886,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Coinbase", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Coinbase에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Coinbaseへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -1021,8 +916,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

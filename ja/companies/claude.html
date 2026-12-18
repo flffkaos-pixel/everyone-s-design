@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/claude" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/claude" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/claude" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/claude" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/claude" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Claude デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A warm-canvas editorial interface for Anthropic&#x27;s Claude product. The system anchors on a tinted cream canvas with serif display headlines, warm coral CTAs, and dark navy product surfaces (code editor mockups, model showcase cards). Brand voltage comes from the cream/coral pairing — deliberately warm and humanist where most AI brands use cool blue + slate. Type voice runs a slab-serif display (&quot;Co" data-ko="Anthropic의 Claude 제품을 위한 따뜻한 캔버스 편집 인터페이스입니다. 시스템은 세리프 디스플레이 헤드라인, 따뜻한 산호색 CTA 및 짙은 남색 제품 표면(코드 편집기 모형, 모델 쇼케이스 카드)이 있는 색조 크림 캔버스에 고정됩니다. 브랜드 전압은 크림/산호 조합에서 비롯됩니다. 대부분의 AI 브랜드는 차가운 파란색 + 슬레이트를 사용하는 반면 의도적으로 따뜻하고 인본주의적입니다. Type voice는 h1/h2에 대해 슬랩-세리프 디스플레이(&quot;Copernicus&quot; / Tiempos Headline)를 실행하고 본문에 대해 인본주의적인 산세리프 표시를 실행합니다. 시그니처인 Anthropic 블랙 방사형 스파이크 마크가 워드마크를 고정합니다." data-ja="Anthropic の Claude 製品用の温かみのあるキャンバスの編集インターフェイス。このシステムは、セリフ表示の見出し、温かみのあるコーラルの CTA、ダークネイビーの製品表面 (コード エディターのモックアップ、モデル ショーケース カード) を備えた色合いのクリーム色のキャンバスに固定されています。ブランドのボルテージはクリームとコーラルの組み合わせから生まれます。ほとんどの AI ブランドがクールなブルーとスレートを使用しているのに対し、意図的に温かみとヒューマニズムを感じさせます。タイプボイスは、h1/h2 にスラブセリフ表示 (「コペルニクス」/ティエンポス ヘッドライン) を実行し、ボディにはヒューマニストのサンズを実行します。特徴的な Anthropic の黒い放射状のスパイク マークがワードマークを固定します。">Anthropic の Claude 製品用の温かみのあるキャンバスの編集インターフェイス。このシステムは、セリフ表示の見出し、温かみのあるコーラルの CTA、ダークネイビーの製品表面 (コード エディターのモックアップ、モデル ショーケース カード) を備えた色合いのクリーム色のキャンバスに固定されています。ブランドのボルテージはクリームとコーラルの組み合わせから生まれます。ほとんどの AI ブランドがクールなブルーとスレートを使用しているのに対し、意図的に温かみとヒューマニズムを感じさせます。タイプボイスは、h1/h2 にスラブセリフ表示 (「コペルニクス」/ティエンポス ヘッドライン) を実行し、ボディにはヒューマニストのサンズを実行します。特徴的な Anthropic の黒い放射状のスパイク マークがワードマークを固定します。</p>
+    <p class="desc-text" data-lang-content data-en="A warm-canvas editorial interface for Anthropic&#x27;s Claude product. The system anchors on a tinted cream canvas with serif display headlines, warm coral CTAs, and dark navy product surfaces (code editor mockups, model showcase cards). Brand voltage comes from the cream/coral pairing — deliberately warm and humanist where most AI brands use cool blue + slate." data-ko="Anthropic의 Claude 제품을 위한 따뜻한 캔버스 편집 인터페이스입니다. 시스템은 세리프 디스플레이 헤드라인, 따뜻한 산호색 CTA 및 짙은 남색 제품 표면(코드 편집기 모형, 모델 쇼케이스 카드)이 있는 색조 크림 캔버스에 고정됩니다. 브랜드 전압은 크림/산호 조합에서 비롯됩니다. 대부분의 AI 브랜드는 차가운 파란색 + 슬레이트를 사용하는 반면 의도적으로 따뜻하고 인본주의적입니다. Type voice는 h1/h2에 대해 슬랩-세리프 디스플레이(&quot;Copernicus&quot; / Tiempos Headline)를 실행하고 본문에 대해 인본주의적인 산세리프 표시를 실행합니다. 시그니처인 Anthropic 블랙 방사형 스파이크 마크가 워드마크를 고정합니다." data-ja="Anthropic の Claude 製品用の温かみのあるキャンバスの編集インターフェイス。このシステムは、セリフ表示の見出し、温かみのあるコーラルの CTA、ダークネイビーの製品表面 (コード エディターのモックアップ、モデル ショーケース カード) を備えた色合いのクリーム色のキャンバスに固定されています。ブランドのボルテージはクリームとコーラルの組み合わせから生まれます。ほとんどの AI ブランドがクールなブルーとスレートを使用しているのに対し、意図的に温かみとヒューマニズムを感じさせます。タイプボイスは、h1/h2 にスラブセリフ表示 (「コペルニクス」/ティエンポス ヘッドライン) を実行し、ボディにはヒューマニストのサンズを実行します。特徴的な Anthropic の黒い放射状のスパイク マークがワードマークを固定します。">Anthropic の Claude 製品用の温かみのあるキャンバスの編集インターフェイス。このシステムは、セリフ表示の見出し、温かみのあるコーラルの CTA、ダークネイビーの製品表面 (コード エディターのモックアップ、モデル ショーケース カード) を備えた色合いのクリーム色のキャンバスに固定されています。ブランドのボルテージはクリームとコーラルの組み合わせから生まれます。ほとんどの AI ブランドがクールなブルーとスレートを使用しているのに対し、意図的に温かみとヒューマニズムを感じさせます。タイプボイスは、h1/h2 にスラブセリフ表示 (「コペルニクス」/ティエンポス ヘッドライン) を実行し、ボディにはヒューマニストのサンズを実行します。特徴的な Anthropic の黒い放射状のスパイク マークがワードマークを固定します。</p>
   </div>
 </header>
 
@@ -282,65 +287,65 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>Claude.com は、AI 製品カテゴリの中で最も温かみのある、編集性の高いインターフェイスです。基本的な雰囲気は **着色されたクリーム色のキャンバス** (`` — #faf9f5) です。明らかに温かみがあり、他のすべての AI ブランドが使用しているクールな灰白色ではありません。見出しは、**スラブセリフ表示** (「コペルニクス」/ティエンポス見出し) をウェイト 400 で負の文字間隔で実行し、**StyreneB / Inter** ボディサンと組み合わせます。この組み合わせは、SaaS マーケティング ページではなく、文学出版物のように感じられます。</p>
-<p>ブランドのボルテージは、**クリーム + コーラルの組み合わせ**から生まれます。コーラル (`` — #cc785c) は、すべての主要な CTA、ブランドのワードマーク、およびフルブリード コールアウト カードで使用される、特徴的なアンスロピック アクセントです。コーラルは温かみがあり、わずかに落ち着いており、決してシアン/ブルーではありません。これは、OpenAI のクールなスレート、Google の飽和したブルー、および Microsoft の企業シアンに対して意図的に対置されたものです。</p>
+<p>Claude.com は、AI 製品カテゴリの中で最も温かみのある、編集性の高いインターフェイスです。基本的な雰囲気は <strong>着色されたクリーム色のキャンバス</strong> (<code>{colors.canvas}</code> — #faf9f5) です。明らかに温かみがあり、他のすべての AI ブランドが使用しているクールな灰白色ではありません。見出しは、<strong>スラブセリフ表示</strong> (「コペルニクス」/ティエンポス見出し) をウェイト 400 で負の文字間隔で実行し、<strong>StyreneB / Inter</strong> ボディサンと組み合わせます。この組み合わせは、SaaS マーケティング ページではなく、文学出版物のように感じられます。</p>
+<p>ブランドのボルテージは、<strong>クリーム + コーラルの組み合わせ</strong>から生まれます。コーラル (<code>{colors.primary}</code> — #cc785c) は、すべての主要な CTA、ブランドのワードマーク、およびフルブリード コールアウト カードで使用される、特徴的なアンスロピック アクセントです。コーラルは温かみがあり、わずかに落ち着いており、決してシアン/ブルーではありません。これは、OpenAI のクールなスレート、Google の飽和したブルー、および Microsoft の企業シアンに対して意図的に対置されたものです。</p>
 <p>システムには、ページごとに切り替わる 3 つのサーフェス モードがあります:</p>
-<p>1. **クリーム キャンバス** (``) — デフォルトのボディ フロア</p>
-<p>2. **ライト クリーム カード** (``) — フィーチャー カード背景</p>
-<p>3. **ダークネイビーの製品表面** (``) — コードエディターのモックアップ、モデルショーケースカード、プレフッターCTA、フッター自体</p>
+<p>1. <strong>クリーム キャンバス</strong> (<code>{colors.canvas}</code>) — デフォルトのボディ フロア</p>
+<p>2. <strong>ライト クリーム カード</strong> (<code>{colors.surface-card}</code>) — フィーチャー カード背景</p>
+<p>3. <strong>ダークネイビーの製品表面</strong> (<code>{colors.surface-dark}</code>) — コードエディターのモックアップ、モデルショーケースカード、プレフッターCTA、フッター自体</p>
 <p>暗い表面は、Claude が製品のクロム (コード ブロック、端末出力、モデル比較テーブル、エージェント フロー図) を表示する場所です。クリーム色とダーク色のコントラストは、ページのペースのリズムです。</p>
-<p>**主な特徴:**</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>ウォーム クリーム キャンバス (`` — #faf9f5)、ダーク ウォーム インク テキスト (`` — #141413)。ブランドを定義する色の選択。</li>
-<li>_Coral プライマリ CTA (`` — #cc785c)。個々のボタンにはほとんど使用されず、フルブリード サンゴのコールアウト カードにはたっぷりと使用されます。</li>
+<li>ウォーム クリーム キャンバス (<code>{colors.canvas}</code> — #faf9f5)、ダーク ウォーム インク テキスト (<code>{colors.ink}</code> — #141413)。ブランドを定義する色の選択。</li>
+<li>Coral プライマリ CTA (<code>{colors.primary}</code> — #cc785c)。個々のボタンにはほとんど使用されず、フルブリード サンゴのコールアウト カードにはたっぷりと使用されます。</li>
 <li>_スラブセリフは、Copernicus / Tiempos 見出しを使用して、ウェイト 400、負の文字間隔で見出しを表示します。肉体を持たないヒューマニストと組み合わせて、文学的な編集者の声を表現します。</li>
-<li>ダークネイビーの製品モックアップ カード (`` — #181715) コード ブロック、端子パネル、モデル比較データが記載されています。このブランドは、抽象的なマーケティング イラストではなく、製品のクロームを大規模に示しています。</li>
-<li>ライトクリーム色のフィーチャーカード (`` — #efe9de) - キャンバスよりわずかに濃い色で、コンテンツ主導型のフィーチャー説明に使用されます。</li>
+<li>ダークネイビーの製品モックアップ カード (<code>{colors.surface-dark}</code> — #181715) コード ブロック、端子パネル、モデル比較データが記載されています。このブランドは、抽象的なマーケティング イラストではなく、製品のクロームを大規模に示しています。</li>
+<li>ライトクリーム色のフィーチャーカード (<code>{colors.surface-card}</code> — #efe9de) - キャンバスよりわずかに濃い色で、コンテンツ主導型のフィーチャー説明に使用されます。</li>
 <li>人造放射状スパイク マーク — 小さな黒いアスタリスクのようなグリフ (放射状の 4 本スポーク) — は、ブランドのワードマーク プレフィックスおよびコンテンツ マーカーとして表示されます。</li>
-<li>境界線の半径は階層的です: ボタン + 入力の場合は `` (8 ピクセル)、コンテンツ + 製品カードの場合は `` (12 ピクセル)、ヒーローのイラスト コンテナの場合は `` (16 ピクセル)、バッジの場合は `` です。</li>
-<li>セクション リズム `` (96px) — 最新の SaaS 標準。内部カードのパディングは__CODEBCK_685___ (32px).</li>と十分なままです。
-</ul>
+<li>境界線の半径は階層的です: ボタン + 入力の場合は <code>{rounded.md}</code> (8 ピクセル)、コンテンツ + 製品カードの場合は <code>{rounded.lg}</code> (12 ピクセル)、ヒーローのイラスト コンテナの場合は <code>{rounded.xl}</code> (16 ピクセル)、バッジの場合は <code>{rounded.pill}</code> です。</li>
+<li>セクション リズム <code>{spacing.section}</code> (96px) — 最新の SaaS 標準。内部カードのパディングは<code>{spacing.xl}</code> (32px).と十分なままです。
+</li></ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>**サンゴ / プライマリー** (`` — #cc785c): 代表的な人族の暖かいサンゴ。すべての主要な CTA 背景、フルブリード コーラルの吹き出しカード、ブランドのワードマーク アクセントに使用されます。 スパイクマークのロゴ以外で最もよく知られているアンスロピック カラー。</li>
-<li>**Coral Active** (`` — #a9583e): プレス/ホバーダークのバリアント。</li>
-<li>**コーラル無効** (`` — #e6dfd8): 彩度の低いクリーム色の無効状態。</li>
-<li>**アクセント ティール** (`` — #5db8a6): 二次製品の表面 (端子ステータス インジケーター、コネクタ ページの「アクティブな接続」ドット) では控えめに使用されます。</li>
-<li>**アクセント アンバー** (`` — #e8a55a): カテゴリ バッジとインライン ハイライトで使用される小さなコンパニオン ウォーム トーン。</li>
+<li><strong>サンゴ / プライマリー</strong> (<code>{colors.primary}</code> — #cc785c): 代表的な人族の暖かいサンゴ。すべての主要な CTA 背景、フルブリード コーラルの吹き出しカード、ブランドのワードマーク アクセントに使用されます。 スパイクマークのロゴ以外で最もよく知られているアンスロピック カラー。</li>
+<li><strong>Coral Active</strong> (<code>{colors.primary-active}</code> — #a9583e): プレス/ホバーダークのバリアント。</li>
+<li><strong>コーラル無効</strong> (<code>{colors.primary-disabled}</code> — #e6dfd8): 彩度の低いクリーム色の無効状態。</li>
+<li><strong>アクセント ティール</strong> (<code>{colors.accent-teal}</code> — #5db8a6): 二次製品の表面 (端子ステータス インジケーター、コネクタ ページの「アクティブな接続」ドット) では控えめに使用されます。</li>
+<li><strong>アクセント アンバー</strong> (<code>{colors.accent-amber}</code> — #e8a55a): カテゴリ バッジとインライン ハイライトで使用される小さなコンパニオン ウォーム トーン。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — #faf9f5): デフォルトのページフロア。色付きのクリーム — 温かみがあり、意図的に純白ではありません。</li>
-<li>**Surface Soft** (`` — #f5f0e8): セクション分割線、非常にソフトなバンドの背景。</li>
-<li>**サーフェス カード** (`` — #efe9de): フィーチャー カード、コンテンツ カード。キャンバスよりも一段暗い。</li>
-<li>**表面クリーム ストロング** (`` — #e8e0d2): 選択したカテゴリ タブおよび強調されたセクション バンドに使用される最強のクリーム バリアント。</li>
-<li>**Surface Dark** (`` — #181715): コード エディターのモックアップ、モデル ショーケース カード、フッター。支配的な暗い表面。</li>
-<li>**サーフェス ダーク エレベーテッド** (`` — #252320): ダーク バンド内のエレベート カード (モックアップの設定パネル)。</li>
-<li>**サーフェス ダーク ソフト** (`` — #1f1e1b): わずかに明るいダークで、大きなダーク カード内のコード ブロックの背景に使用されます。</li>
-<li>**ヘアライン** (`` — #e6dfd8): クリーム色の表面上の 1 ピクセルの境界線のトーン。 `` と同じ 16 進数 — 境界線はインク ラインではなく 1 つの標高ステップのように感じられます。</li>
-<li>**ヘアライン ソフト** (`` — #ebe6df): 同じバンド内で使用されるほとんど見えない仕切り。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — #faf9f5): デフォルトのページフロア。色付きのクリーム — 温かみがあり、意図的に純白ではありません。</li>
+<li><strong>Surface Soft</strong> (<code>{colors.surface-soft}</code> — #f5f0e8): セクション分割線、非常にソフトなバンドの背景。</li>
+<li><strong>サーフェス カード</strong> (<code>{colors.surface-card}</code> — #efe9de): フィーチャー カード、コンテンツ カード。キャンバスよりも一段暗い。</li>
+<li><strong>表面クリーム ストロング</strong> (<code>{colors.surface-cream-strong}</code> — #e8e0d2): 選択したカテゴリ タブおよび強調されたセクション バンドに使用される最強のクリーム バリアント。</li>
+<li><strong>Surface Dark</strong> (<code>{colors.surface-dark}</code> — #181715): コード エディターのモックアップ、モデル ショーケース カード、フッター。支配的な暗い表面。</li>
+<li><strong>サーフェス ダーク エレベーテッド</strong> (<code>{colors.surface-dark-elevated}</code> — #252320): ダーク バンド内のエレベート カード (モックアップの設定パネル)。</li>
+<li><strong>サーフェス ダーク ソフト</strong> (<code>{colors.surface-dark-soft}</code> — #1f1e1b): わずかに明るいダークで、大きなダーク カード内のコード ブロックの背景に使用されます。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — #e6dfd8): クリーム色の表面上の 1 ピクセルの境界線のトーン。 <code>{colors.primary-disabled}</code> と同じ 16 進数 — 境界線はインク ラインではなく 1 つの標高ステップのように感じられます。</li>
+<li><strong>ヘアライン ソフト</strong> (<code>{colors.hairline-soft}</code> — #ebe6df): 同じバンド内で使用されるほとんど見えない仕切り。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — #141413): すべての見出しと主要なテキスト。 温かみのある濃い色で、わずかに純粋な黒とは異なります。</li>
-<li>**強固な** (`` — #252523): 段落、リードテキストを強調しました。</li>
-<li>**本文** (`` — #3d3d3a): デフォルトの実行テキストの色。</li>
-<li>**ミュート** (`` — #6c6a64): 小見出し、パンくずリスト、フッターに隣接する二次テキスト。</li>
-<li>**ミュートソフト** (`` — #8e8b82): キャプション、細字、著作権行。</li>
-<li>**プライマリ** (`` — #ffffff): サンゴのボタン上のテキスト。</li>
-<li>**ダーク上** (`` — #faf9f5): クリームがかった白を暗い表面に使用します (キャンバスのトーンをエコーします)。</li>
-<li>**Dark Soft の場合** (`` — #a09d96): フッターの本文テキスト、ダーク モックアップのセカンダリ ラベル。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — #141413): すべての見出しと主要なテキスト。 温かみのある濃い色で、わずかに純粋な黒とは異なります。</li>
+<li><strong>強固な</strong> (<code>{colors.body-strong}</code> — #252523): 段落、リードテキストを強調しました。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — #3d3d3a): デフォルトの実行テキストの色。</li>
+<li><strong>ミュート</strong> (<code>{colors.muted}</code> — #6c6a64): 小見出し、パンくずリスト、フッターに隣接する二次テキスト。</li>
+<li><strong>ミュートソフト</strong> (<code>{colors.muted-soft}</code> — #8e8b82): キャプション、細字、著作権行。</li>
+<li><strong>プライマリ</strong> (<code>{colors.on-primary}</code> — #ffffff): サンゴのボタン上のテキスト。</li>
+<li><strong>ダーク上</strong> (<code>{colors.on-dark}</code> — #faf9f5): クリームがかった白を暗い表面に使用します (キャンバスのトーンをエコーします)。</li>
+<li><strong>Dark Soft の場合</strong> (<code>{colors.on-dark-soft}</code> — #a09d96): フッターの本文テキスト、ダーク モックアップのセカンダリ ラベル。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**成功** (`` — #5db872): 緑色のステータス ドット、「利用可能」インジケーター。</li>
-<li>**警告** (`` — #d4a017): 警告コールアウト (マーケティング画面ではまれです)。</li>
-<li>**エラー** (`` — #c64545): 検証エラー。</li>
+<li><strong>成功</strong> (<code>{colors.success}</code> — #5db872): 緑色のステータス ドット、「利用可能」インジケーター。</li>
+<li><strong>警告</strong> (<code>{colors.warning}</code> — #d4a017): 警告コールアウト (マーケティング画面ではまれです)。</li>
+<li><strong>エラー</strong> (<code>{colors.error}</code> — #c64545): 検証エラー。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>_システムは、見出しのスラブセリフ表示面として **Copernicus** (または代替として **Tiempos Headline**) を実行し、本文、ナビゲーション、および UI ラベルのヒューマニスト サンズとして **StyreneB** (または代替として **Inter**) を実行します。 **JetBrains Mono** はコード ブロックを処理します。 フォールバック スタックは、表示用に__CODEBCK_712___、本文用に__CODEBCK_713___を実行します。</p>
+<p>_システムは、見出しのスラブセリフ表示面として <strong>Copernicus</strong> (または代替として <strong>Tiempos Headline</strong>) を実行し、本文、ナビゲーション、および UI ラベルのヒューマニスト サンズとして <strong>StyreneB</strong> (または代替として <strong>Inter</strong>) を実行します。 <strong>JetBrains Mono</strong> はコード ブロックを処理します。 フォールバック スタックは、表示用に<code>Tiempos Headline, Garamond, &quot;Times New Roman&quot;, serif</code>、本文用に<code>Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code>を実行します。</p>
 <p>表示と本文の分割は編集上のものです:</p>
 <ul>
 <li>コペルニクスセリフ（ウェイト400、ネガティブトラッキング）→h1、h2、h3、ヒーロー表示</li>
@@ -348,72 +353,43 @@ footer a:hover{color:var(--text)}
 <li>JetBrains Mono → すべてのコード ブロックとターミナル テキスト</li>
 </ul>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 64ピクセル | 400 | 1.05 | -1.5ピクセル |ホームページ h1 (「考えるパートナーに会いましょう」) — コペルニクスのセリフ |</p>
-<p>| `` | 48ピクセル | 400 | 1.1 | -1ピクセル |セクションヘッド — コペルニクス |</p>
-<p>| `` | 36ピクセル | 400 | 1.15 | -0.5ピクセル |サブセクションの見出し、モデル名 — コペルニクス |</p>
-<p>| `` | 28ピクセル | 400 | 1.2 | -0.3ピクセル |価格帯の名前、吹き出しの見出し — コペルニクス |</p>
-<p>| `` | 22ピクセル | 500 | 1.3 | 0 |価格プランのサイズラベル — StyreneB |</p>
-<p>| `` | 18ピクセル | 500 | 1.4 | 0 |特集カードのタイトル、紹介文 |</p>
-<p>| `` | 16ピクセル | 500 | 1.4 | 0 |コネクタ タイル タイトル、リスト ラベル |</p>
-<p>| `` | 16ピクセル | 400 | 1.55 | 0 |デフォルトのランニングテキスト — StyreneB |</p>
-<p>| `` | 14ピクセル | 400 | 1.55 | 0 |フッター本文、細字 |</p>
-<p>| `` | 13ピクセル | 500 | 1.4 | 0 |バッジのラベル、キャプション |</p>
-<p>| `` | 12ピクセル | 500 | 1.4 | 1.5ピクセル |カテゴリ タグ、「NEW」バッジ |</p>
-<p>| `` | 14ピクセル | 400 | 1.6 | 0 |コードブロック — JetBrains Mono |</p>
-<p>| `` | 14ピクセル | 500 | 1.0 | 0 |標準のボタン ラベル |</p>
-<p>| `` | 14ピクセル | 500 | 1.4 | 0 |トップナビゲーションのメニュー項目 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>64ピクセル</td><td>400</td><td>1.05</td><td>-1.5ピクセル</td><td>ホームページ h1 (「考えるパートナーに会いましょう」) — コペルニクスのセリフ</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48ピクセル</td><td>400</td><td>1.1</td><td>-1ピクセル</td><td>セクションヘッド — コペルニクス</td></tr><tr><td><code>{typography.display-md}</code></td><td>36ピクセル</td><td>400</td><td>1.15</td><td>-0.5ピクセル</td><td>サブセクションの見出し、モデル名 — コペルニクス</td></tr><tr><td><code>{typography.display-sm}</code></td><td>28ピクセル</td><td>400</td><td>1.2</td><td>-0.3ピクセル</td><td>価格帯の名前、吹き出しの見出し — コペルニクス</td></tr><tr><td><code>{typography.title-lg}</code></td><td>22ピクセル</td><td>500</td><td>1.3</td><td>0</td><td>価格プランのサイズラベル — StyreneB</td></tr><tr><td><code>{typography.title-md}</code></td><td>18ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>特集カードのタイトル、紹介文</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>コネクタ タイル タイトル、リスト ラベル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>デフォルトのランニングテキスト — StyreneB</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>フッター本文、細字</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>バッジのラベル、キャプション</td></tr><tr><td><code>{typography.caption-uppercase}</code></td><td>12ピクセル</td><td>500</td><td>1.4</td><td>1.5ピクセル</td><td>カテゴリ タグ、「NEW」バッジ</td></tr><tr><td><code>{typography.code}</code></td><td>14ピクセル</td><td>400</td><td>1.6</td><td>0</td><td>コードブロック — JetBrains Mono</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>500</td><td>1.0</td><td>0</td><td>標準のボタン ラベル</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>トップナビゲーションのメニュー項目</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <p>表示サイズではウェイト 400 (標準) が使用され、太字は使用されません。負の文字間隔 (-0.3 から -1.5 ピクセル) は必須です。これがなければ、Copernicus はブランド外と見なされます。セリフ文字は、Anthropic に文学的で考慮された声を与えるものです。サンセリフ ディスプレイに切り替えると、クロードは他の AI ツールと同じように感じるでしょう。</p>
 <p>本文のタイプは、段落のウェイト 400、ラベルおよび強調フレーズのウェイト 500 のままです。身体のないものは人間主義的 (StyreneB) であり、決して幾何学的なものではありません。インテルは似たようなヒューマニスト的なプロポーションを持っているため、代役として受け入れられる。 Helvetica や Arial は中立的すぎて、温かい編集雰囲気を壊してしまいます。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>Copernicus / Tiempos Headline が利用できない場合は、ウェイト 500、文字間隔 -0.02em の **Cormorant Garamond** が最も近いオープンソースの近似値となります。 **EB Garamond** はフォールバックです。 StyreneB の場合、**Inter** が最もよく一致します。どちらも、スクリーン リーディング用に設計されたヒューマニストではありません。 **Söhne** は、ライセンスがあれば、もう 1 つの近い選択肢です。</p>
+<p>Copernicus / Tiempos Headline が利用できない場合は、ウェイト 500、文字間隔 -0.02em の <strong>Cormorant Garamond</strong> が最も近いオープンソースの近似値となります。 <strong>EB Garamond</strong> はフォールバックです。 StyreneB の場合、<strong>Inter</strong> が最もよく一致します。どちらも、スクリーン リーディング用に設計されたヒューマニストではありません。 <strong>Söhne</strong> は、ライセンスがあれば、もう 1 つの近い選択肢です。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位:** 4px.</li>
-<li>**トークン:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**セクション パディング:** `` (96 ピクセル) — 最新の SaaS リズム。</li>
-<li>**カードの内部パディング:** `` (32 ピクセル) フィーチャー カード、価格帯カード、モデル比較カードの場合。コード ウィンドウ カードおよびコネクタ タイルの場合は `` (24 ピクセル)。</li>
-<li>**吹き出し/CTA バンド:** `` (48 ピクセル) コーラル吹き出しカード内。大きい方の暗い CTA バンド内の 64 ピクセル。</li>
+<li><strong>基本単位:</strong> 4px.</li>
+<li><strong>トークン:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>セクション パディング:</strong> <code>{spacing.section}</code> (96 ピクセル) — 最新の SaaS リズム。</li>
+<li><strong>カードの内部パディング:</strong> <code>{spacing.xl}</code> (32 ピクセル) フィーチャー カード、価格帯カード、モデル比較カードの場合。コード ウィンドウ カードおよびコネクタ タイルの場合は <code>{spacing.lg}</code> (24 ピクセル)。</li>
+<li><strong>吹き出し/CTA バンド:</strong> <code>{spacing.xxl}</code> (48 ピクセル) コーラル吹き出しカード内。大きい方の暗い CTA バンド内の 64 ピクセル。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**コンテンツの最大幅:** 中央に最大 1200 ピクセル。</li>
-<li>**編集本文:** 単一の 12 列グリッド。主人公は 6/6 分割 (h1 左、イラスト右) をよく使用します。</li>
-<li>**フィーチャー カード グリッド:** デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
-<li>**コネクタ タイル グリッド:** デスクトップでは 4 アップまたは 6 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
-<li>**価格グリッド:** デスクトップでは 3 アップ (無料、プロ、チーム、エンタープライズが多い)、モバイルでは 1 アップ。</li>
+<li><strong>コンテンツの最大幅:</strong> 中央に最大 1200 ピクセル。</li>
+<li><strong>編集本文:</strong> 単一の 12 列グリッド。主人公は 6/6 分割 (h1 左、イラスト右) をよく使用します。</li>
+<li><strong>フィーチャー カード グリッド:</strong> デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
+<li><strong>コネクタ タイル グリッド:</strong> デスクトップでは 4 アップまたは 6 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
+<li><strong>価格グリッド:</strong> デスクトップでは 3 アップ (無料、プロ、チーム、エンタープライズが多い)、モバイルでは 1 アップ。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>クリーム色のキャンバス + セリフ表示 + たっぷりとした内部パディングが、編集のペースを生み出します。クロードは、マーケティング テンプレートというよりも、雑誌の長編コラムのように読んでいます。バンド間の空白は 96 ピクセルで均一のままです。カード内の空白は十分にあり (32 ピクセル)、文字が呼吸できるようにします。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|フラット |影も境界線もありません |ボディセクション、トップナビゲーション、ヒーローバンド |</p>
-<p>|柔らかいヘアライン | 1px `` 境界線 |入力、サブナビゲーション、カード上に時々 |</p>
-<p>|クリームカード | `` 背景 — 影なし |フィーチャー カード、コンテンツ カード |</p>
-<p>|暗い表面のカード | `` 背景 — 影なし |コード エディターのモックアップ、モデル ショーケース カード |</p>
-<p>|微妙なドロップシャドウ |低アルファでのかすかな影 |ホバー昇格状態 (システムは__CODEBCK_743___ をほとんど使用しません) |</p>
-<p>立面図の哲学は、**カラーブロック第一、シャドウレア**です。深みのほとんどは、クリーム色とダーク色の表面のコントラストから生まれます。影は最小限です。 ダーク サーフェス モックアップには独自の内部製品クロム (コード エディターのスクロールバー、行番号、構文の強調表示) があり、外部の影を必要とせずに詳細を追加します。</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット</td><td>影も境界線もありません</td><td>ボディセクション、トップナビゲーション、ヒーローバンド</td></tr><tr><td>柔らかいヘアライン</td><td>1px <code>{colors.hairline}</code> 境界線</td><td>入力、サブナビゲーション、カード上に時々</td></tr><tr><td>クリームカード</td><td><code>{colors.surface-card}</code> 背景 — 影なし</td><td>フィーチャー カード、コンテンツ カード</td></tr><tr><td>暗い表面のカード</td><td><code>{colors.surface-dark}</code> 背景 — 影なし</td><td>コード エディターのモックアップ、モデル ショーケース カード</td></tr><tr><td>微妙なドロップシャドウ</td><td>低アルファでのかすかな影</td><td>ホバー昇格状態 (システムは<code>0 1px 3px rgba(20,20,19,0.08)</code> をほとんど使用しません)</td></tr></tbody></table>
+<p>立面図の哲学は、<strong>カラーブロック第一、シャドウレア</strong>です。深みのほとんどは、クリーム色とダーク色の表面のコントラストから生まれます。影は最小限です。 ダーク サーフェス モックアップには独自の内部製品クロム (コード エディターのスクロールバー、行番号、構文の強調表示) があり、外部の影を必要とせずに詳細を追加します。</p>
 <h4 class="md-h4">装飾の深さ_</h4>
 <ul>
 <li>アントロピック スパイク マーク グリフ (4 本のスポークの放射状アスタリスク) は、ブランドのワードマークに小さな黒いマークとして表示され、コンテンツ マーカーとしてインラインで表示されます。</li>
-<li>コード エディターのモックアップには、独自の内部深度があります。ミュートされた青/オレンジ/グレーで構文強調表示されたテキスト、__CODEBCK_744___ の行番号、__CODEBCK_745___ の下部のステータス バー。</li>
+<li>コード エディターのモックアップには、独自の内部深度があります。ミュートされた青/オレンジ/グレーで構文強調表示されたテキスト、<code>{colors.muted-soft}</code> の行番号、<code>{colors.surface-dark-elevated}</code> の下部のステータス バー。</li>
 <li>一部のヒーローのイラストでは、クリーム色にコーラルとダークネイビーのストロークを使用したシンプルな線画が使用されています。ミニマルで手描きの雰囲気があり、決して写実的ではありません。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |バッジのアクセントと小さなドロップダウン用に予約されています |</p>
-<p>| `` | 6ピクセル |小さなインライン ボタン、ドロップダウン項目 |</p>
-<p>| `` | 8ピクセル |標準 CTA ボタン、テキスト入力、カテゴリ タブ |</p>
-<p>| `` | 12ピクセル |コンテンツ カード (機能、価格、コード ウィンドウ、モデルの比較) |</p>
-<p>| `` | 16ピクセル |ヒーロー イラスト コンテナ、大きなマーキー コンポーネント |</p>
-<p>| `` | 9999ピクセル |バッジ錠剤、「NEW」タグ |</p>
-<p>| `` | 9999ピクセル / 50% |アバターの代替、アイコン ボタン |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>バッジのアクセントと小さなドロップダウン用に予約されています</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>小さなインライン ボタン、ドロップダウン項目</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>標準 CTA ボタン、テキスト入力、カテゴリ タブ</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>コンテンツ カード (機能、価格、コード ウィンドウ、モデルの比較)</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>ヒーロー イラスト コンテナ、大きなマーキー コンポーネント</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>バッジ錠剤、「NEW」タグ</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル / 50%</td><td>アバターの代替、アイコン ボタン</td></tr></tbody></table>
 <h4 class="md-h4">写真とイラスト</h4>
 <p>_クロードの主人公は写真をほとんど使用しません。代わりに、</p> を使用します。
 <ul>
@@ -425,48 +401,48 @@ footer a:hover{color:var(--text)}
 <p>写真が使用される場合 (まれに、ほとんどが証言)、アバターは直径 40 ピクセルの完全な円に切り取られます。</p>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">トップナビゲーション</h4>
-<p>_**`top-nav`** — 各ページの上部に固定されたクリーム色のナビゲーション バー。高さ 64 ピクセル、__CODEBCK_754___ 背景。左側に人里離れたスパイク マーク + 「クロード」のワードマークが表示され、プライマリ水平メニュー (製品、ソリューション、ユース ケース、価格設定、リサーチ、会社) 中央左、右側のクラスターに「サインイン」テキスト リンク、「クロードを試す」__CODEBCK_755___ (サンゴ) が表示されます。 `` (StyreneB 14px / 500) のメニュー項目。</p>
+<p><strong><code>top-nav</code></strong> — 各ページの上部に固定されたクリーム色のナビゲーション バー。高さ 64 ピクセル、<code>{colors.canvas}</code> 背景。左側に人里離れたスパイク マーク + 「クロード」のワードマークが表示され、プライマリ水平メニュー (製品、ソリューション、ユース ケース、価格設定、リサーチ、会社) 中央左、右側のクラスターに「サインイン」テキスト リンク、「クロードを試す」<code>{component.button-primary}</code> (サンゴ) が表示されます。 <code>{typography.nav-link}</code> (StyreneB 14px / 500) のメニュー項目。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>_**`button-primary`** — 代表的なコーラル CTA。背景 `` (#cc785c)、テキスト `` (白)、タイプ `` (StyreneB 14px / 500)、パディング 12px × 20px、高さ 40px、角丸 `` (8px)。アクティブ状態__CODEBCK_762___は__CODEBCK_763___ (#a9583e)に暗くなります。</p>
-<p>**`button-secondary`** — ヘアラインの輪郭を持つクリーム色のボタン。背景__CODEBCK_765___、テキスト__CODEBCK_766___、1ピクセルのヘアライン境界線、プライマリと同じパディング+高さ+半径。</p>
-<p>**`button-secondary-on-dark`** — `` カード上で使用されます。背景__CODEBCK_769___ (#252320)、テキスト__CODEBCK_770___。 暗いまま — システムが暗い表面上で明るいセカンダリに反転することはありません。</p>
-<p>**`button-text-link`** — インライン テキスト ボタン、背景なし。トップナビゲーションおよびインライン CTA リンクの「サインイン」に使用されます。</p>
-<p>_**`button-icon-circular`** — 36 ピクセルの円形アイコン ボタン。背景__CODEBCK_773___、ヘアライン枠、インク色のアイコン。カルーセル矢印、共有、「もっと見る」に使用されます。</p>
-<p>**`text-link`** — `` (サンゴ) のインライン本文リンク。プレスでは下線付き。コーラルのインライン リンクは、システムの最も特徴的な細部の 1 つです。</p>
+<p><strong><code>button-primary</code></strong> — 代表的なコーラル CTA。背景 <code>{colors.primary}</code> (#cc785c)、テキスト <code>{colors.on-primary}</code> (白)、タイプ <code>{typography.button}</code> (StyreneB 14px / 500)、パディング 12px × 20px、高さ 40px、角丸 <code>{rounded.md}</code> (8px)。アクティブ状態<code>button-primary-active</code>は<code>{colors.primary-active}</code> (#a9583e)に暗くなります。</p>
+<p><strong><code>button-secondary</code></strong> — ヘアラインの輪郭を持つクリーム色のボタン。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルのヘアライン境界線、プライマリと同じパディング+高さ+半径。</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — <code>{colors.surface-dark}</code> カード上で使用されます。背景<code>{colors.surface-dark-elevated}</code> (#252320)、テキスト<code>{colors.on-dark}</code>。 暗いまま — システムが暗い表面上で明るいセカンダリに反転することはありません。</p>
+<p><strong><code>button-text-link</code></strong> — インライン テキスト ボタン、背景なし。トップナビゲーションおよびインライン CTA リンクの「サインイン」に使用されます。</p>
+<p><strong><code>button-icon-circular</code></strong> — 36 ピクセルの円形アイコン ボタン。背景<code>{colors.canvas}</code>、ヘアライン枠、インク色のアイコン。カルーセル矢印、共有、「もっと見る」に使用されます。</p>
+<p><strong><code>text-link</code></strong> — <code>{colors.primary}</code> (サンゴ) のインライン本文リンク。プレスでは下線付き。コーラルのインライン リンクは、システムの最も特徴的な細部の 1 つです。</p>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`hero-band`** — 6 ～ 6 グリッドのクリーム キャンバス ヒーロー: 左側に h1 + 小見出し + ボタンの列、右側にヒーローのイラスト カードまたは製品モックアップ カード。垂直パディング `` (96px).</p>
-<p>_**`hero-illustration-card`** — ヒーローの右側のアーティファクトを保持する大きなカード — 時にはクリーム色の背景にサンゴのストロークの線のイラスト、時にはダーク色のコードエディターのモックアップ。背景__CODEBCK_779___または__CODEBCK_780___（コンテキストに応じて、四捨五入__CODEBCK_781___（16ピクセル）。</p>）
-<p>**`feature-card`** — 3 アップ フィーチャ グリッドで使用されます。背景__CODEBCK_783___ (#efe9de — わずかに濃いクリーム色)、丸い__CODEBCK_784___ (12ピクセル)、内部パディング__CODEBCK_785___ (32ピクセル)。上部に小さなアイコン、__CODEBCK_786___ の見出し、__CODEBCK_787___ で本文の説明が表示されます。</p>
-<p>_**`product-mockup-card-dark`** — 実際の Claude 製品クロム (チャット インターフェイス、コード エディター、エージェント コントロール) を示すダークネイビーのカード。背景__CODEBCK_789___、角丸__CODEBCK_790___、内部パディング__CODEBCK_791___ (32ピクセル)。 `` のテキスト ラベルと以下の製品 UI フラグメントを保持します。</p>
-<p>**`code-window-card`** — 行番号付きのコード エディター、__CODEBCK_794___ (JetBrains Mono) の構文強調表示されたコード、および場合によってはその下の [実行] ボタンまたはターミナル出力パネルを示す特殊なダーク カード。背景__CODEBCK_795___と内部コードブロックの__CODEBCK_796___、丸められた__CODEBCK_797___、パディング__CODEBCK_798___ (24ピクセル)。 Claude Code 製品ページの特徴的な視覚要素。</p>
-<p>**`model-comparison-card`** — ホームページの「どの問題に直面していますか?」で使用されます。オーパス / ソネット / ハイクを比較するセクション。ヘアライン枠付きの背景__CODEBCK_800___、丸みを帯びた__CODEBCK_801___、内部パディング__CODEBCK_802___ (32ピクセル)。モデル名、短い機能紹介、および詳細については``が記載されています。</p>
-<p>_**`pricing-tier-card`** — 標準層カード。ヘアライン枠付きの背景__CODEBCK_805___、丸みを帯びた__CODEBCK_806___、パディング__CODEBCK_807___ (32ピクセル)。プラン名が__CODEBCK_808___ (スチレンB)、価格が__CODEBCK_809___ (コペルニクスセリフ!)、機能チェックリストが__CODEBCK_810___、下部に__CODEBCK_811___が表示されます。</p>
-<p>**`pricing-tier-card-featured`** — 注目のレベル (通常は「プロ」または「チーム」)。背景が__CODEBCK_813___に反転し、テキストが__CODEBCK_814___に反転します。暗い表面は注目層の信号です。</p>
-<p>_**`callout-card-coral`** — 主要な行動喚起を含むフルブリードのサンゴカード。背景__CODEBCK_816___ (#cc785c)、テキスト__CODEBCK_817___(白)、角丸__CODEBCK_818___、パディング__CODEBCK_819___(48ピクセル)。サンゴの表面は電圧です。内部の CTA は反転ボタン スタイル (コーラルのクリーム/キャンバス ボタン) を使用しています。</p>
-<p>**`connector-tile`** — コネクタ ページの統合グリッドで使用されます。背景__CODEBCK_821___、ヘアライン枠、丸みを帯びた__CODEBCK_822___、パディング20ピクセル。 各タイルの上部にはロゴ、__CODEBCK_823___ コネクタ名、および簡単な説明が表示されます。</p>
+<p><strong><code>hero-band</code></strong> — 6 ～ 6 グリッドのクリーム キャンバス ヒーロー: 左側に h1 + 小見出し + ボタンの列、右側にヒーローのイラスト カードまたは製品モックアップ カード。垂直パディング <code>{spacing.section}</code> (96px).</p>
+<p><strong><code>hero-illustration-card</code></strong> — ヒーローの右側のアーティファクトを保持する大きなカード — 時にはクリーム色の背景にサンゴのストロークの線のイラスト、時にはダーク色のコードエディターのモックアップ。背景<code>{colors.canvas}</code>または<code>{colors.surface-dark}</code>（コンテキストに応じて、四捨五入<code>{rounded.xl}</code>（16ピクセル）。</p>）
+<p><strong><code>feature-card</code></strong> — 3 アップ フィーチャ グリッドで使用されます。背景<code>{colors.surface-card}</code> (#efe9de — わずかに濃いクリーム色)、丸い<code>{rounded.lg}</code> (12ピクセル)、内部パディング<code>{spacing.xl}</code> (32ピクセル)。上部に小さなアイコン、<code>{typography.title-md}</code> の見出し、<code>{typography.body-md}</code> で本文の説明が表示されます。</p>
+<p><strong><code>product-mockup-card-dark</code></strong> — 実際の Claude 製品クロム (チャット インターフェイス、コード エディター、エージェント コントロール) を示すダークネイビーのカード。背景<code>{colors.surface-dark}</code>、角丸<code>{rounded.lg}</code>、内部パディング<code>{spacing.xl}</code> (32ピクセル)。 <code>{colors.on-dark}</code> のテキスト ラベルと以下の製品 UI フラグメントを保持します。</p>
+<p><strong><code>code-window-card</code></strong> — 行番号付きのコード エディター、<code>{typography.code}</code> (JetBrains Mono) の構文強調表示されたコード、および場合によってはその下の [実行] ボタンまたはターミナル出力パネルを示す特殊なダーク カード。背景<code>{colors.surface-dark}</code>と内部コードブロックの<code>{colors.surface-dark-soft}</code>、丸められた<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。 Claude Code 製品ページの特徴的な視覚要素。</p>
+<p><strong><code>model-comparison-card</code></strong> — ホームページの「どの問題に直面していますか?」で使用されます。オーパス / ソネット / ハイクを比較するセクション。ヘアライン枠付きの背景<code>{colors.canvas}</code>、丸みを帯びた<code>{rounded.lg}</code>、内部パディング<code>{spacing.xl}</code> (32ピクセル)。モデル名、短い機能紹介、および詳細については<code>{component.text-link}</code>が記載されています。</p>
+<p><strong><code>pricing-tier-card</code></strong> — 標準層カード。ヘアライン枠付きの背景<code>{colors.canvas}</code>、丸みを帯びた<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code> (32ピクセル)。プラン名が<code>{typography.title-lg}</code> (スチレンB)、価格が<code>{typography.display-sm}</code> (コペルニクスセリフ!)、機能チェックリストが<code>{typography.body-md}</code>、下部に<code>{component.button-primary}</code>が表示されます。</p>
+<p><strong><code>pricing-tier-card-featured</code></strong> — 注目のレベル (通常は「プロ」または「チーム」)。背景が<code>{colors.surface-dark}</code>に反転し、テキストが<code>{colors.on-dark}</code>に反転します。暗い表面は注目層の信号です。</p>
+<p><strong><code>callout-card-coral</code></strong> — 主要な行動喚起を含むフルブリードのサンゴカード。背景<code>{colors.primary}</code> (#cc785c)、テキスト<code>{colors.on-primary}</code>(白)、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>(48ピクセル)。サンゴの表面は電圧です。内部の CTA は反転ボタン スタイル (コーラルのクリーム/キャンバス ボタン) を使用しています。</p>
+<p><strong><code>connector-tile</code></strong> — コネクタ ページの統合グリッドで使用されます。背景<code>{colors.canvas}</code>、ヘアライン枠、丸みを帯びた<code>{rounded.lg}</code>、パディング20ピクセル。 各タイルの上部にはロゴ、<code>{typography.title-sm}</code> コネクタ名、および簡単な説明が表示されます。</p>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>_**`text-input`** — 標準のテキスト入力。背景 ``、テキスト ``、タイプ ``、丸め `` (8px)、パディング 10px × 14px、高さ 40px。 ``.</p> の 1 ピクセルのヘアライン境界線
-<p>**`text-input-focused`** — フォーカス状態。境界線を太くするか、__CODEBCK_831___ (サンゴ) に移動して強調します。アルファ 15% の 3 ピクセルのサンゴの外輪を保持します。</p>
-<p>_**`cookie-consent-card`** — 右下のフローティング ダーク クッキー バナー。背景__CODEBCK_833___、テキスト__CODEBCK_834___、丸め__CODEBCK_835___、パディング__CODEBCK_836___ (24ピクセル)。クリーム色のページに小さな範囲で暗い表面が現れる数少ない場所の 1 つです。</p>
+<p><strong><code>text-input</code></strong> — 標準のテキスト入力。背景 <code>{colors.canvas}</code>、テキスト <code>{colors.ink}</code>、タイプ <code>{typography.body-md}</code>、丸め <code>{rounded.md}</code> (8px)、パディング 10px × 14px、高さ 40px。 <code>{colors.hairline}</code>.</p> の 1 ピクセルのヘアライン境界線
+<p><strong><code>text-input-focused</code></strong> — フォーカス状態。境界線を太くするか、<code>{colors.primary}</code> (サンゴ) に移動して強調します。アルファ 15% の 3 ピクセルのサンゴの外輪を保持します。</p>
+<p><strong><code>cookie-consent-card</code></strong> — 右下のフローティング ダーク クッキー バナー。背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。クリーム色のページに小さな範囲で暗い表面が現れる数少ない場所の 1 つです。</p>
 <h4 class="md-h4">タグ/バッジ</h4>
-<p>**`badge-pill`** — カテゴリ タグに使用される小さな錠剤ラベル。背景__CODEBCK_838___、テキスト__CODEBCK_839___、タイプ__CODEBCK_840___ (13px / 500)、丸め__CODEBCK_841___、パディング4px × 12px.</p>
-<p>**`badge-coral`** — 「NEW」、「BETA」のコーラルフィルバッジ、注目のハイライト。背景 ``、テキスト ``、タイプ `` (12px / 500 / 1.5px トラッキング)、丸め ``、パディング 4px × 12px.</p>
+<p><strong><code>badge-pill</code></strong> — カテゴリ タグに使用される小さな錠剤ラベル。背景<code>{colors.surface-card}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.caption}</code> (13px / 500)、丸め<code>{rounded.pill}</code>、パディング4px × 12px.</p>
+<p><strong><code>badge-coral</code></strong> — 「NEW」、「BETA」のコーラルフィルバッジ、注目のハイライト。背景 <code>{colors.primary}</code>、テキスト <code>{colors.on-primary}</code>、タイプ <code>{typography.caption-uppercase}</code> (12px / 500 / 1.5px トラッキング)、丸め <code>{rounded.pill}</code>、パディング 4px × 12px.</p>
 <h4 class="md-h4">タブ/フィルター</h4>
-<p>**`category-tab`** + **`category-tab-active`** — ソリューション/コネクタ ページのサブナビゲーション行で使用されます。非アクティブ: 背景は透明、__CODEBCK_849___ テキスト。アクティブ: `` 背景、__CODEBCK_851___ テキスト。パディング 8 ピクセル × 14 ピクセル、角丸 ``.</p>
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — ソリューション/コネクタ ページのサブナビゲーション行で使用されます。非アクティブ: 背景は透明、<code>{colors.muted}</code> テキスト。アクティブ: <code>{colors.surface-card}</code> 背景、<code>{colors.ink}</code> テキスト。パディング 8 ピクセル × 14 ピクセル、角丸 <code>{rounded.md}</code>.</p>
 <h4 class="md-h4">CTA / フッター</h4>
-<p>**`cta-band-coral`** — プレフッター「Try Claude」CTA カード。全幅コーラル塗りつぶし、白タイプ、丸みを帯びた__CODEBCK_854___、パディング64ピクセル。 `` (セリフのままです!) の h2、サブライン、およびクリームボタンの CTA を含みます。</p>
-<p>**`cta-band-dark`** — 開発者向けページの代替プレフッター バンド。背景__CODEBCK_857___、テキスト__CODEBCK_858___、丸め__CODEBCK_859___、パディング64ピクセル。多くの場合、コード ウィンドウ カードと組み合わせます。</p>
-<p>_**`footer`** — すべてのページを閉じるダークネイビーのフッター。背景__CODEBCK_861___ (#181715)、テキスト__CODEBCK_862___。デスクトップ上の製品/会社/リソース/法務をカバーする 4 列のリンク リスト。垂直パディング64ピクセル。 Anthropic スパイク マーク + "Anthropic" ワードマークは、__CODEBCK_863___ の先頭にあります。フッターは決して反転しません。</p>
+<p><strong><code>cta-band-coral</code></strong> — プレフッター「Try Claude」CTA カード。全幅コーラル塗りつぶし、白タイプ、丸みを帯びた<code>{rounded.lg}</code>、パディング64ピクセル。 <code>{typography.display-sm}</code> (セリフのままです!) の h2、サブライン、およびクリームボタンの CTA を含みます。</p>
+<p><strong><code>cta-band-dark</code></strong> — 開発者向けページの代替プレフッター バンド。背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング64ピクセル。多くの場合、コード ウィンドウ カードと組み合わせます。</p>
+<p><strong><code>footer</code></strong> — すべてのページを閉じるダークネイビーのフッター。背景<code>{colors.surface-dark}</code> (#181715)、テキスト<code>{colors.on-dark-soft}</code>。デスクトップ上の製品/会社/リソース/法務をカバーする 4 列のリンク リスト。垂直パディング64ピクセル。 Anthropic スパイク マーク + "Anthropic" ワードマークは、<code>{colors.on-dark}</code> の先頭にあります。フッターは決して反転しません。</p>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
 <li>_クリーム色のキャンバスにすべてのページを固定します。真っ白は「その他の AI ツール」と読みます。温かみのある色合いがブランドの差別化要因となります。</li>
 <li>すべての表示見出しにコペルニクスセリフを使用します。 StyreneB sans bodyと組み合わせます。表示サイズにおける負の文字間隔は交渉の余地がありません。</li>
-<li>__CODEBCK_864___ (コーラル) はプライマリ CTA とフルブリード `` モーメント用に予約してください。アクセントの瞬間を他の場所にペイントしないでください。</li>
-<li>__CODEBCK_866___ と `` を使用して、実際のクロード製品のクロームを表示します。実際のコードを表示できる場合は、マーケティング用のコードのイラストを描かないでください。</li>
-<li>__CODEBCK_868___ (クリーム) と `` (ネイビー) をバンドを交互に組み合わせます。クリーム色からダーク色へのリズムは、ブランドのペーシング メカニズムです。</li>
+<li><code>{colors.primary}</code> (コーラル) はプライマリ CTA とフルブリード <code>{component.callout-card-coral}</code> モーメント用に予約してください。アクセントの瞬間を他の場所にペイントしないでください。</li>
+<li><code>{component.product-mockup-card-dark}</code> と <code>{component.code-window-card}</code> を使用して、実際のクロード製品のクロームを表示します。実際のコードを表示できる場合は、マーケティング用のコードのイラストを描かないでください。</li>
+<li><code>{component.feature-card}</code> (クリーム) と <code>{component.product-mockup-card-dark}</code> (ネイビー) をバンドを交互に組み合わせます。クリーム色からダーク色へのリズムは、ブランドのペーシング メカニズムです。</li>
 <li>_ブランドのワードマークのプレフィックスとして、人造スパイクマークのグリフを使用します。 ワードマーク自体内でマークを白地に暗色に反転しないでください。</li>
-<li>主要バンド間に__CODEBCK_870___ (96px)を適用します。</li>
+<li>主要バンド間に<code>{spacing.section}</code> (96px)を適用します。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
@@ -480,23 +456,18 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 768px | Hamburger nav; hero h1 64→32px; hero-illustration-card stacks below content; feature grids 1-up; connector tiles 2-up; pricing 1-up; footer 4 cols → 1 |</p>
-<p>|タブレット | 768–1024ピクセル |上部のナビゲーションは水平を保ちますが、締め付けられます。フィーチャーカード 2 アップ。コネクタ タイル 3 アップ。価格設定 2 アップ |</p>
-<p>|デスクトップ | 1024–1440ピクセル |すべてのメニュー項目を備えた完全なトップナビゲーション。 3アップのフィーチャーカード。 4 アップまたは 6 アップのコネクタ タイル。 3 段階の価格帯 |</p>
-<p>|ワイド | > 1440ピクセル |デスクトップと同じですが、より外側に呼吸するスペースがあります。コンテンツの最大幅の上限は 1200 ピクセル |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 768px</td><td>Hamburger nav; hero h1 64→32px; hero-illustration-card stacks below content; feature grids 1-up; connector tiles 2-up; pricing 1-up; footer 4 cols → 1</td></tr><tr><td>タブレット</td><td>768–1024ピクセル</td><td>上部のナビゲーションは水平を保ちますが、締め付けられます。フィーチャーカード 2 アップ。コネクタ タイル 3 アップ。価格設定 2 アップ</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>すべてのメニュー項目を備えた完全なトップナビゲーション。 3アップのフィーチャーカード。 4 アップまたは 6 アップのコネクタ タイル。 3 段階の価格帯</td></tr><tr><td>ワイド</td><td>> 1440ピクセル</td><td>デスクトップと同じですが、より外側に呼吸するスペースがあります。コンテンツの最大幅の上限は 1200 ピクセル</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット_</h4>
 <ul>
-<li>`` 少なくとも 40 × 40 ピクセル。</li>
-<li>`` 正確に 36 × 36 — WCAG 44 よりわずかに下回りますが、視覚的に中央に配置されます。</li>
-<li>`` 高さは 40 ピクセルです。</li>
+<li><code>{component.button-primary}</code> 少なくとも 40 × 40 ピクセル。</li>
+<li><code>{component.button-icon-circular}</code> 正確に 36 × 36 — WCAG 44 よりわずかに下回りますが、視覚的に中央に配置されます。</li>
+<li><code>{component.text-input}</code> 高さは 40 ピクセルです。</li>
 <li>コネクタ タイルのカード領域全体がタップ可能です。有効タップ領域 >> 44px.</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>__HTMLTAG_618___ で上部のナビゲーションが折りたたまれてハンバーガーになります
-<li>ヒーロー バンドの 6-6 グリッドは、モバイルでは単一列に折りたたまれます。最初に h1 + 小見出し + ボタン、次に下のイラスト/モックアップ カードです。</li>
+<li>&lt; 768px; menu opens as a full-screen cream sheet. で上部のナビゲーションが折りたたまれてハンバーガーになります
+</li><li>ヒーロー バンドの 6-6 グリッドは、モバイルでは単一列に折りたたまれます。最初に h1 + 小見出し + ボタン、次に下のイラスト/モックアップ カードです。</li>
 <li>フィーチャ グリッドは、カードを縮小するのではなく、列を削減します。</li>
 <li>_価格帯カードは 4 → 2 → 1 に崩壊します。注目層のダーク サーフェスは、どのブレークポイントでも視覚的に明確なままです。</li>
 <li>コード ウィンドウ カードは、コード行を折り返すのではなく、カード内で水平スクロールできるようにすることで、すべてのブレークポイントでコードの可読性を維持します。</li>
@@ -508,9 +479,9 @@ footer a:hover{color:var(--text)}
 <li>紹介文内のアバター写真は、ブレークポイントごとに円形にトリミングされます。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キー (``、__CODEBCK_875___) を参照します。</p>
-<p>2.既存のコンポーネント (`-active`、__CODEBCK_877___、__CODEBCK_878___) のバリアントは、__CODEBCK_879___.</p> の個別のエントリとして存在します。
-<p>3. どこでも `` を使用します。16 進数をインライン化しないでください。</p>
+<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キー (<code>{component.feature-card}</code>、<code>{component.code-window-card}</code>) を参照します。</p>
+<p>2.既存のコンポーネント (<code>-active</code>、<code>-disabled</code>、<code>-focused</code>) のバリアントは、<code>components:</code>.</p> の個別のエントリとして存在します。
+<p>3. どこでも <code>{token.refs}</code> を使用します。16 進数をインライン化しないでください。</p>
 <p>4.決してホバーを文書化しないでください。デフォルトおよびアクティブ/押された状態のみ。</p>
 <p>5.表示見出しは、ネガティブ トラッキングでも Copernicus serif 400 のままです。ボディはスチレンB / インター 400 のままです。分割は壊れません。</p>
 <p>6.クリーム＋コーラル＋ダークネイビーが三位一体。 4 番目の表面トーン (紫のカードや緑のセクションは禁止) を導入しないでください。</p>
@@ -520,7 +491,7 @@ footer a:hover{color:var(--text)}
 <li>Copernicus と StyreneB はライセンスされた Anthropic 書体であり、パブリック Web フォントとしては利用できません。代替文字 (セリフの場合は Tiempos Headline / Cormorant Garamond / EB Garamond、サンズの場合は Inter / Söhne) がタイポグラフィのセクションに記載されています。</li>
 <li>Anthropic 放射状スパイク マークは、インライン SVG としてレンダリングされるブランド グリフです。ここではシステム トークンとして形式化されていません。ロゴ アセットとして扱います。</li>
 <li>アニメーションと遷移のタイミング (チャット メッセージの表示、ホームページ上のコード ブロック タイプライター効果、エージェント フロー図のアニメーション) は対象外です。</li>
-<li>_`` を超えるフォーム検証状態は抽出されません。エラー/成功状態を確認するにはサインアップまたはフィードバック フローが必要です。</li>
+<li>_<code>{component.text-input-focused}</code> を超えるフォーム検証状態は抽出されません。エラー/成功状態を確認するにはサインアップまたはフィードバック フローが必要です。</li>
 <li>実際の Claude 製品サーフェス (claude.ai チャット インターフェイス) は、マーケティング サイトと一部のトークンを共有しますが、このマーケティング サーフェス ドキュメントの範囲外である多くの製品固有のコンポーネント (チャット バブル、メッセージ ツール、ファイル アップロード チップ、会話履歴サイドバー) を追加します。</li>
 <li>特定のページの「エージェント」/「コンピュータ使用」デモ カードには、ブラウザを制御しているクロードのアニメーションが表示されます。静的なスクリーンショットでは、アニメーション クロムが完全にキャプチャされていません。</li>
 </ul></div>
@@ -532,10 +503,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Visual Identity & Brand Recognition</h3>
     <p>What makes Claude's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
-    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
-    <p>What makes Claude's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
-    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
-    <p>What makes Claude's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#0a0a0a</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/cohere">Cohere Design System</a></li>
@@ -543,7 +512,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/mistral.ai">Mistral Design System</a></li>
     <li><a href="/ja/companies/x.ai">X Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -566,8 +535,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Claude", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Claude에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Claudeへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -596,8 +565,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

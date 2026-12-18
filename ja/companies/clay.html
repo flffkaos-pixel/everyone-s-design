@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/clay" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/clay" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/clay" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/clay" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/clay" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Clay デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A vibrant claymation-meets-data interface for Clay.com (GTM data-orchestration platform). Anchors on white canvas with dark-navy primary CTAs, custom rounded display type, and saturated single-color feature cards — hot pink, deep teal, lavender, peach, ochre — that punctuate long-scroll explainer pages. Brand voltage comes from 3D-rendered claymation illustrations (mountains, characters, mascots) " data-ko="Clay.com(GTM 데이터 조정 플랫폼)을 위한 생생한 클레이메이션과 데이터의 만남 인터페이스입니다. 짙은 남색 기본 CTA, 사용자 정의 둥근 디스플레이 유형 및 긴 스크롤 설명 페이지를 강조하는 포화 단색 기능 카드(핫 핑크, 짙은 청록색, 라벤더, 복숭아, 황토)가 있는 흰색 캔버스의 앵커입니다. 브랜드 전압은 완전한 영웅 아티팩트로 사용되는 3D 렌더링 클레이메이션 일러스트레이션(산, 캐릭터, 마스코트)과 제품 UI 조각을 보여주는 밝은 멀티 컬러 카드 표면에서 비롯됩니다." data-ja="Clay.com (GTM データ オーケストレーション プラットフォーム) の活気に満ちたクレイメーションとデータの融合インターフェイス。ダークネイビーのプライマリCTA、カスタムの丸い表示タイプ、飽和した単色のフィーチャカード（ホットピンク、ディープティール、ラベンダー、ピーチ、オークル）を備えた白いキャンバス上のアンカーが、長いスクロールの説明ページを中断します。ブランドのボルテージは、フルブリードのヒーロー アーティファクトとして使用される 3D レンダリングされたクレイメーション イラスト (山、キャラクター、マスコット) と、製品 UI の断片を示す明るいマルチカラーのカード表面から生まれます。">Clay.com (GTM データ オーケストレーション プラットフォーム) の活気に満ちたクレイメーションとデータの融合インターフェイス。ダークネイビーのプライマリCTA、カスタムの丸い表示タイプ、飽和した単色のフィーチャカード（ホットピンク、ディープティール、ラベンダー、ピーチ、オークル）を備えた白いキャンバス上のアンカーが、長いスクロールの説明ページを中断します。ブランドのボルテージは、フルブリードのヒーロー アーティファクトとして使用される 3D レンダリングされたクレイメーション イラスト (山、キャラクター、マスコット) と、製品 UI の断片を示す明るいマルチカラーのカード表面から生まれます。</p>
+    <p class="desc-text" data-lang-content data-en="A vibrant claymation-meets-data interface for Clay.com (GTM data-orchestration platform). Anchors on white canvas with dark-navy primary CTAs, custom rounded display type, and saturated single-color feature cards — hot pink, deep teal, lavender, peach, ochre — that punctuate long-scroll explainer pages. Brand voltage comes from 3D-rendered claymation illustrations (mountains, characters, mascots)" data-ko="Clay.com(GTM 데이터 조정 플랫폼)을 위한 생생한 클레이메이션과 데이터의 만남 인터페이스입니다. 짙은 남색 기본 CTA, 사용자 정의 둥근 디스플레이 유형 및 긴 스크롤 설명 페이지를 강조하는 포화 단색 기능 카드(핫 핑크, 짙은 청록색, 라벤더, 복숭아, 황토)가 있는 흰색 캔버스의 앵커입니다. 브랜드 전압은 완전한 영웅 아티팩트로 사용되는 3D 렌더링 클레이메이션 일러스트레이션(산, 캐릭터, 마스코트)과 제품 UI 조각을 보여주는 밝은 멀티 컬러 카드 표면에서 비롯됩니다." data-ja="Clay.com (GTM データ オーケストレーション プラットフォーム) の活気に満ちたクレイメーションとデータの融合インターフェイス。ダークネイビーのプライマリCTA、カスタムの丸い表示タイプ、飽和した単色のフィーチャカード（ホットピンク、ディープティール、ラベンダー、ピーチ、オークル）を備えた白いキャンバス上のアンカーが、長いスクロールの説明ページを中断します。ブランドのボルテージは、フルブリードのヒーロー アーティファクトとして使用される 3D レンダリングされたクレイメーション イラスト (山、キャラクター、マスコット) と、製品 UI の断片を示す明るいマルチカラーのカード表面から生まれます。">Clay.com (GTM データ オーケストレーション プラットフォーム) の活気に満ちたクレイメーションとデータの融合インターフェイス。ダークネイビーのプライマリCTA、カスタムの丸い表示タイプ、飽和した単色のフィーチャカード（ホットピンク、ディープティール、ラベンダー、ピーチ、オークル）を備えた白いキャンバス上のアンカーが、長いスクロールの説明ページを中断します。ブランドのボルテージは、フルブリードのヒーロー アーティファクトとして使用される 3D レンダリングされたクレイメーション イラスト (山、キャラクター、マスコット) と、製品 UI の断片を示す明るいマルチカラーのカード表面から生まれます。</p>
   </div>
 </header>
 
@@ -277,162 +282,134 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>Clay.com は、GTM データ カテゴリの中で最も遊び心のある B2B SaaS インターフェイスです。基本的な雰囲気は、**クリーム色がかった白いキャンバス** (`` — #fffaf0) で、ダークネイビーのインクタイプと **3D レンダリングされたクレイメーションのイラスト** (山、マスコット キャラクター、桃/黄土色/ラベンダーの風景) が主要なブランド ボルテージとして保持されています。ほとんどのデータ プラットフォーム ブランドがグリッドやグラデーションでクールに演出するのに対し、Clay は手作り風の 3D イラストや彩度の高い単色のフィーチャー カードに力を入れています。</p>
-<p>_タイプ音声は **プレーン ブラック** (またはインター ウェイト 500 ～ 600 で置き換え) を実行します。負の文字間隔で非常に大きなサイズ (72 ピクセル ヒーロー) で使用されるカスタムの丸い表示面です。体型は標準体重でインターを使用。表示ウェイトは 500 のままで、決して太字になることはありません。書体の丸みを帯びた文字により、ウェイトを必要とせずに暖かみが生まれます。</p>
-<p>コンポーネントの電圧は、ホット ピンク、ディープ ティール、ラベンダー、ピーチ、オークル、クリーム カードの 6 色パレットの **飽和単色フィーチャー カード**から得られます。各カードには、小規模な製品 UI フラグメント (Claygent エージェントの実行、シーケンサー フロー、CRM エンリッチメント出力) が表示されます。カラー カードは、すべてのロングスクロール ページの主要な視覚要素です。</p>
-<p>**主な特徴:**</p>
+<p>Clay.com は、GTM データ カテゴリの中で最も遊び心のある B2B SaaS インターフェイスです。基本的な雰囲気は、<strong>クリーム色がかった白いキャンバス</strong> (<code>{colors.canvas}</code> — #fffaf0) で、ダークネイビーのインクタイプと <strong>3D レンダリングされたクレイメーションのイラスト</strong> (山、マスコット キャラクター、桃/黄土色/ラベンダーの風景) が主要なブランド ボルテージとして保持されています。ほとんどのデータ プラットフォーム ブランドがグリッドやグラデーションでクールに演出するのに対し、Clay は手作り風の 3D イラストや彩度の高い単色のフィーチャー カードに力を入れています。</p>
+<p>_タイプ音声は <strong>プレーン ブラック</strong> (またはインター ウェイト 500 ～ 600 で置き換え) を実行します。負の文字間隔で非常に大きなサイズ (72 ピクセル ヒーロー) で使用されるカスタムの丸い表示面です。体型は標準体重でインターを使用。表示ウェイトは 500 のままで、決して太字になることはありません。書体の丸みを帯びた文字により、ウェイトを必要とせずに暖かみが生まれます。</p>
+<p>コンポーネントの電圧は、ホット ピンク、ディープ ティール、ラベンダー、ピーチ、オークル、クリーム カードの 6 色パレットの <strong>飽和単色フィーチャー カード</strong>から得られます。各カードには、小規模な製品 UI フラグメント (Claygent エージェントの実行、シーケンサー フロー、CRM エンリッチメント出力) が表示されます。カラー カードは、すべてのロングスクロール ページの主要な視覚要素です。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>クリーム色の白いキャンバス (`` — #fffaf0)。 Clay は、温かみのあるグレーの競合サイトと区別されます。</li>
-<li>ダークネイビー/ブラックのプライマリCTA (`` — #0a0a0a)。丸みを帯びたボタン `` (12 ピクセル) - フレンドリーでモダンですが、錠剤ではありません。</li>
-<li>6 色の飽和機能カード パレット: ``、__CODEBCK_545___、__CODEBCK_546___、__CODEBCK_547___、__CODEBCK_548___、__CODEBCK_549___ (クリーム)。</li>
+<li>クリーム色の白いキャンバス (<code>{colors.canvas}</code> — #fffaf0)。 Clay は、温かみのあるグレーの競合サイトと区別されます。</li>
+<li>ダークネイビー/ブラックのプライマリCTA (<code>{colors.primary}</code> — #0a0a0a)。丸みを帯びたボタン <code>{rounded.md}</code> (12 ピクセル) - フレンドリーでモダンですが、錠剤ではありません。</li>
+<li>6 色の飽和機能カード パレット: <code>{colors.brand-pink}</code>、<code>{colors.brand-teal}</code>、<code>{colors.brand-lavender}</code>、<code>{colors.brand-peach}</code>、<code>{colors.brand-ochre}</code>、<code>{colors.surface-card}</code> (クリーム)。</li>
 <li>フルブリードのヒーロー アーティファクトとしての 3D クレイメーション イラスト (山、キャラクター、抽象的な形状) - ブランドで最もよく知られた視覚要素。</li>
 <li>表示サイズで -1 ～ -2.5 ピクセルの文字間隔を持つ、ウェイト 500 のカスタムの丸みを帯びたプレーン ブラック表示書体。</li>
-<li>境界線の半径は十分です。ボタン + 入力の場合は `` (12 ピクセル)、コンテンツ カードの場合は `` (16 ピクセル)、フィーチャー カードの場合は `` (24 ピクセル) です。より大きな半径は、丸みを帯びた表示タイプの特性と一致します。</li>
+<li>境界線の半径は十分です。ボタン + 入力の場合は <code>{rounded.md}</code> (12 ピクセル)、コンテンツ カードの場合は <code>{rounded.lg}</code> (16 ピクセル)、フィーチャー カードの場合は <code>{rounded.xl}</code> (24 ピクセル) です。より大きな半径は、丸みを帯びた表示タイプの特性と一致します。</li>
 <li>カラーカード内に小規模に埋め込まれた製品 UI フラグメント — エージェントの実行ログ、シーケンサー フロー、エンリッチメントの結果。</li>
-<li>メジャーバンド間のセクションリズム__CODEBCK_553___ (96px)。</li>
-<li>フッターはクリーム色です (``) — Clay は暗いフッターを使用しません。最後のバンドも暖かな光を保っています。</li>
+<li>メジャーバンド間のセクションリズム<code>{spacing.section}</code> (96px)。</li>
+<li>フッターはクリーム色です (<code>{colors.surface-soft}</code>) — Clay は暗いフッターを使用しません。最後のバンドも暖かな光を保っています。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**プライマリ** (`` — #0a0a0a): すべてのプライマリ CTA、h1/h2 インク タイプ。わずかに暖かみのあるほぼ黒。</li>
-<li>**ブランド ピンク** (`` — #ff4d8b): ホットピンクのフィーチャーカード表面。シーケンサー / アウトバウンド機能ページ。</li>
-<li>**ブランド ティール** (`` — #1a3a3a): 深いティールグリーンのフィーチャー カード。 多くの場合、注目の価格帯。</li>
-<li>**ブランド ラベンダー** (`` — #b8a4ed): ソフト ラベンダーのフィーチャー カード。</li>
-<li>**ブランド ピーチ** (`` — #ffb084): 温かみのあるピーチのフィーチャー カード。</li>
-<li>**ブランドオークル** (`` — #e8b94a): マスタード/オークルのフィーチャーカードとイラストのアクセント。</li>
-<li>**ブランド ミント** (`` — #a4d4c5): イラストと小さなバッジにミントのアクセント。</li>
-<li>**ブランド コーラル** (`` — #ff6b5a): ハイライトのコーラル アクセント。</li>
+<li><strong>プライマリ</strong> (<code>{colors.primary}</code> — #0a0a0a): すべてのプライマリ CTA、h1/h2 インク タイプ。わずかに暖かみのあるほぼ黒。</li>
+<li><strong>ブランド ピンク</strong> (<code>{colors.brand-pink}</code> — #ff4d8b): ホットピンクのフィーチャーカード表面。シーケンサー / アウトバウンド機能ページ。</li>
+<li><strong>ブランド ティール</strong> (<code>{colors.brand-teal}</code> — #1a3a3a): 深いティールグリーンのフィーチャー カード。 多くの場合、注目の価格帯。</li>
+<li><strong>ブランド ラベンダー</strong> (<code>{colors.brand-lavender}</code> — #b8a4ed): ソフト ラベンダーのフィーチャー カード。</li>
+<li><strong>ブランド ピーチ</strong> (<code>{colors.brand-peach}</code> — #ffb084): 温かみのあるピーチのフィーチャー カード。</li>
+<li><strong>ブランドオークル</strong> (<code>{colors.brand-ochre}</code> — #e8b94a): マスタード/オークルのフィーチャーカードとイラストのアクセント。</li>
+<li><strong>ブランド ミント</strong> (<code>{colors.brand-mint}</code> — #a4d4c5): イラストと小さなバッジにミントのアクセント。</li>
+<li><strong>ブランド コーラル</strong> (<code>{colors.brand-coral}</code> — #ff6b5a): ハイライトのコーラル アクセント。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — #fffaf0): デフォルトのページフロア。クリーム色がかった白。</li>
-<li>**Surface Soft** (`` — #faf5e8): フッターと CTA バンドの背景。</li>
-<li>**表面カード** (`` — #f5f0e0): クリーム色のフィーチャー カード、紹介カード。</li>
-<li>**表面強力** (`` — #ebe6d6): 強調されたバンド用のより強力なクリーム。</li>
-<li>**サーフェス ダーク** (`` — #0a1a1a): 時折ダーク カード用に使用される、黒に近い濃い青緑色 (レア)。</li>
-<li>**サーフェス ダーク エレベート** (`` — #1a2a2a): エレベート ダーク カード。</li>
-<li>**ヘアライン** (`` — #e5e5e5): カードと入力の 1 ピクセルの境界線。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — #fffaf0): デフォルトのページフロア。クリーム色がかった白。</li>
+<li><strong>Surface Soft</strong> (<code>{colors.surface-soft}</code> — #faf5e8): フッターと CTA バンドの背景。</li>
+<li><strong>表面カード</strong> (<code>{colors.surface-card}</code> — #f5f0e0): クリーム色のフィーチャー カード、紹介カード。</li>
+<li><strong>表面強力</strong> (<code>{colors.surface-strong}</code> — #ebe6d6): 強調されたバンド用のより強力なクリーム。</li>
+<li><strong>サーフェス ダーク</strong> (<code>{colors.surface-dark}</code> — #0a1a1a): 時折ダーク カード用に使用される、黒に近い濃い青緑色 (レア)。</li>
+<li><strong>サーフェス ダーク エレベート</strong> (<code>{colors.surface-dark-elevated}</code> — #1a2a2a): エレベート ダーク カード。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — #e5e5e5): カードと入力の 1 ピクセルの境界線。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — #0a0a0a): 見出しと主要テキスト。</li>
-<li>**強固な本文** (`` — #1a1a1a): 本文を強調し、段落をリードします。</li>
-<li>**本文** (`` — #3a3a3a): デフォルトの実行テキスト。</li>
-<li>**ミュート** (`` — #6a6a6a): 小見出し、パンくずリスト、フッター本文。</li>
-<li>**ミュート ソフト** (`` — #9a9a9a): キャプション、細字。</li>
-<li>**プライマリ / ダーク** (`` — #ffffff): プライマリ ボタンのテキスト + ダーク機能カード (ティール)。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — #0a0a0a): 見出しと主要テキスト。</li>
+<li><strong>強固な本文</strong> (<code>{colors.body-strong}</code> — #1a1a1a): 本文を強調し、段落をリードします。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — #3a3a3a): デフォルトの実行テキスト。</li>
+<li><strong>ミュート</strong> (<code>{colors.muted}</code> — #6a6a6a): 小見出し、パンくずリスト、フッター本文。</li>
+<li><strong>ミュート ソフト</strong> (<code>{colors.muted-soft}</code> — #9a9a9a): キャプション、細字。</li>
+<li><strong>プライマリ / ダーク</strong> (<code>{colors.on-primary}</code> — #ffffff): プライマリ ボタンのテキスト + ダーク機能カード (ティール)。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**成功** (`` — #22c55e): 成功状態。</li>
-<li>**警告** (`` — #f59e0b): 警告コールアウト。</li>
-<li>**エラー** (`` — #ef4444): 検証エラー。</li>
+<li><strong>成功</strong> (<code>{colors.success}</code> — #22c55e): 成功状態。</li>
+<li><strong>警告</strong> (<code>{colors.warning}</code> — #f59e0b): 警告コールアウト。</li>
+<li><strong>エラー</strong> (<code>{colors.error}</code> — #ef4444): 検証エラー。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>_システムは、見出しには **プレーン ブラック** (カスタムの丸い表示面)、本文、ナビゲーション、UI には **インター** を実行します。ウェイト 500 のプレーン ブラック (負の文字間隔) は、すべての表示見出しを処理します。残りはインテルが処理する。 フォールバック スタックは両方とも `Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif` を実行します。</p>
+<p>_システムは、見出しには <strong>プレーン ブラック</strong> (カスタムの丸い表示面)、本文、ナビゲーション、UI には <strong>インター</strong> を実行します。ウェイト 500 のプレーン ブラック (負の文字間隔) は、すべての表示見出しを処理します。残りはインテルが処理する。 フォールバック スタックは両方とも <code>Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code> を実行します。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 72ピクセル | 500 | 1.0 | -2.5ピクセル |ホームページ h1 (「独自のデータで市場投入」) — プレーン ブラック |</p>
-<p>| `` | 56ピクセル | 500 | 1.05 | -2ピクセル |セクションの見出し — 黒無地 |</p>
-<p>| `` | 40ピクセル | 500 | 1.1 | -1ピクセル |サブセクションの見出し、製品名 |</p>
-<p>| `` | 32ピクセル | 500 | 1.15 | -0.5ピクセル | CTA バンドの責任者、フィーチャー カードのタイトル |</p>
-<p>| `` | 24ピクセル | 600 | 1.3 | -0.3ピクセル |価格プラン名、大きな機能タイトル |</p>
-<p>| `` | 18ピクセル | 600 | 1.4 | 0 |カードのタイトル、紹介文 |</p>
-<p>| `` | 16ピクセル | 600 | 1.4 | 0 |小さなカード タイトル、リスト ラベル |</p>
-<p>| `` | 16ピクセル | 400 | 1.55 | 0 |デフォルトの実行テキスト |</p>
-<p>| `` | 14ピクセル | 400 | 1.55 | 0 |フッター本文、細字 |</p>
-<p>| `` | 13ピクセル | 500 | 1.4 | 0 |バッジのラベル、キャプション |</p>
-<p>| `` | 12ピクセル | 600 | 1.4 | 1.5ピクセル |セクション ラベル、「FEATURED」バッジ |</p>
-<p>| `` | 14ピクセル | 600 | 1.0 | 0 |標準のボタン ラベル |</p>
-<p>| `` | 14ピクセル | 500 | 1.4 | 0 |トップナビゲーション メニュー項目 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>72ピクセル</td><td>500</td><td>1.0</td><td>-2.5ピクセル</td><td>ホームページ h1 (「独自のデータで市場投入」) — プレーン ブラック</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>500</td><td>1.05</td><td>-2ピクセル</td><td>セクションの見出し — 黒無地</td></tr><tr><td><code>{typography.display-md}</code></td><td>40ピクセル</td><td>500</td><td>1.1</td><td>-1ピクセル</td><td>サブセクションの見出し、製品名</td></tr><tr><td><code>{typography.display-sm}</code></td><td>32ピクセル</td><td>500</td><td>1.15</td><td>-0.5ピクセル</td><td>CTA バンドの責任者、フィーチャー カードのタイトル</td></tr><tr><td><code>{typography.title-lg}</code></td><td>24ピクセル</td><td>600</td><td>1.3</td><td>-0.3ピクセル</td><td>価格プラン名、大きな機能タイトル</td></tr><tr><td><code>{typography.title-md}</code></td><td>18ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>カードのタイトル、紹介文</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>小さなカード タイトル、リスト ラベル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>デフォルトの実行テキスト</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>フッター本文、細字</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>バッジのラベル、キャプション</td></tr><tr><td><code>{typography.caption-uppercase}</code></td><td>12ピクセル</td><td>600</td><td>1.4</td><td>1.5ピクセル</td><td>セクション ラベル、「FEATURED」バッジ</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>600</td><td>1.0</td><td>0</td><td>標準のボタン ラベル</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>トップナビゲーション メニュー項目</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <p>ウェイト 500 のプレーン ブラック + 負の文字間隔がブランドの声です。体重 700 にすると大げさだと思われます。書体の丸みを帯びた文字は、大胆な太さによって平坦になってしまう暖かさを加えます。</p>
 <p>本体とディスプレイの分割は機能します。プレーン ブラックの瞬間 (見出し) にはプレーン ブラック、その他すべて (実行中のテキスト、UI、ボタン) にはインターが使用されます。これらを混在させるとシステム違反になります。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>無地の黒が使用できない場合は、ウェイト 500、文字間隔 -0.05em の **Inter** が使用可能な近似値となります。 **Söhne Breit** の重量 Buch は、ライセンスがあれば代替品となります。重量 500 の **Recoleta** は、同様の丸みを帯びたディスプレイの暖かさを伝えます。</p>
+<p>無地の黒が使用できない場合は、ウェイト 500、文字間隔 -0.05em の <strong>Inter</strong> が使用可能な近似値となります。 <strong>Söhne Breit</strong> の重量 Buch は、ライセンスがあれば代替品となります。重量 500 の <strong>Recoleta</strong> は、同様の丸みを帯びたディスプレイの暖かさを伝えます。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位:** 4px.</li>
-<li>**トークン:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**セクション パディング:** 主要な編集バンド間の `` (96 ピクセル)。</li>
-<li>**カードの内部パディング:** フィーチャー カードと価格帯の場合は `` (32 ピクセル)。 `` (24px) お客様の声および製品モックアップ カード用。</li>
+<li><strong>基本単位:</strong> 4px.</li>
+<li><strong>トークン:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>セクション パディング:</strong> 主要な編集バンド間の <code>{spacing.section}</code> (96 ピクセル)。</li>
+<li><strong>カードの内部パディング:</strong> フィーチャー カードと価格帯の場合は <code>{spacing.xl}</code> (32 ピクセル)。 <code>{spacing.lg}</code> (24px) お客様の声および製品モックアップ カード用。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**コンテンツの最大幅:** 中央に最大 1280 ピクセル。</li>
-<li>**編集本文:** 単一の 12 列グリッド。ヒーローは 7/5 分割 (h1 左、イラスト右) をよく使用します。</li>
-<li>**フィーチャー カード グリッド:** デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
-<li>**価格グリッド:** デスクトップでは 3 ～ 4 アップ、モバイルでは 1 アップ。</li>
+<li><strong>コンテンツの最大幅:</strong> 中央に最大 1280 ピクセル。</li>
+<li><strong>編集本文:</strong> 単一の 12 列グリッド。ヒーローは 7/5 分割 (h1 左、イラスト右) をよく使用します。</li>
+<li><strong>フィーチャー カード グリッド:</strong> デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
+<li><strong>価格グリッド:</strong> デスクトップでは 3 ～ 4 アップ、モバイルでは 1 アップ。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>Clay は、大きな丸い表示見出しと飽和した機能カードの周囲に十分な空白を使用します。 クリーム色のキャンバス + カラー カード + 3D イラストは、競合するデータ プラットフォーム サイトにはない遊び心のある温かみを生み出します。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|フラット |影も境界線もありません |本文セクション、トップ ナビゲーション、ヒーロー |</p>
-<p>|柔らかいヘアライン | 1px `` 境界線 |入力、小さなコンテンツ カード |</p>
-<p>|飽和状態のカード |ブランド ピンク/ティール/ラベンダー/ピーチ/オークルの塗りつぶし — 影なし |フィーチャー カード |</p>
-<p>|クリームカード | `` 背景 — 影なし |お客様の声、二次カード |</p>
-<p>|微妙なドロップシャドウ |低アルファでのかすかな影 |ホバー上昇状態 (まれ) |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット</td><td>影も境界線もありません</td><td>本文セクション、トップ ナビゲーション、ヒーロー</td></tr><tr><td>柔らかいヘアライン</td><td>1px <code>{colors.hairline}</code> 境界線</td><td>入力、小さなコンテンツ カード</td></tr><tr><td>飽和状態のカード</td><td>ブランド ピンク/ティール/ラベンダー/ピーチ/オークルの塗りつぶし — 影なし</td><td>フィーチャー カード</td></tr><tr><td>クリームカード</td><td><code>{colors.surface-card}</code> 背景 — 影なし</td><td>お客様の声、二次カード</td></tr><tr><td>微妙なドロップシャドウ</td><td>低アルファでのかすかな影</td><td>ホバー上昇状態 (まれ)</td></tr></tbody></table>
 <p>_システムは濃い影を使用しません。深みは、クリーム色のキャンバスと明るいフィーチャ カードの間の飽和した色のコントラストから生まれます。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
-<li>**3D クレイメーション イラスト** — 手作りの 3D スタイルでレンダリングされた山、キャラクター、マスコット。ブランドで最も認知されている深さの要素。トークンではありません。これらはイラスト付きのアセットです。</li>
-<li>**マスコット キャラクター** は、機能カードおよび CTA のインライン図として表示されます。</li>
+<li><strong>3D クレイメーション イラスト</strong> — 手作りの 3D スタイルでレンダリングされた山、キャラクター、マスコット。ブランドで最も認知されている深さの要素。トークンではありません。これらはイラスト付きのアセットです。</li>
+<li><strong>マスコット キャラクター</strong> は、機能カードおよび CTA のインライン図として表示されます。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 6ピクセル |小さなバッジ、ドロップダウン項目 |</p>
-<p>| `` | 8ピクセル |小さなボタン、ヘアラインボーダーのアクセント |</p>
-<p>| `` | 12ピクセル |標準 CTA ボタン、テキスト入力 |</p>
-<p>| `` | 16ピクセル |コンテンツ カード、紹介カード、価格帯 |</p>
-<p>| `` | 24ピクセル |フィーチャー カード (飽和したブランド カラー カード) |</p>
-<p>| `` | 9999ピクセル |カテゴリ タブ、バッジの錠剤 |</p>
-<p>| `` | 9999ピクセル / 50% |アバター、アイコン ボタン |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>6ピクセル</td><td>小さなバッジ、ドロップダウン項目</td></tr><tr><td><code>{rounded.sm}</code></td><td>8ピクセル</td><td>小さなボタン、ヘアラインボーダーのアクセント</td></tr><tr><td><code>{rounded.md}</code></td><td>12ピクセル</td><td>標準 CTA ボタン、テキスト入力</td></tr><tr><td><code>{rounded.lg}</code></td><td>16ピクセル</td><td>コンテンツ カード、紹介カード、価格帯</td></tr><tr><td><code>{rounded.xl}</code></td><td>24ピクセル</td><td>フィーチャー カード (飽和したブランド カラー カード)</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>カテゴリ タブ、バッジの錠剤</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル / 50%</td><td>アバター、アイコン ボタン</td></tr></tbody></table>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">トップナビゲーション</h4>
-<p>**`top-nav`** — 上部に固定されたクリーム色のナビゲーション バー。高さ 64 ピクセル、__CODEBCK_614___ 背景。左側に Clay のロゴ + ワードマーク、中央にプライマリ水平メニュー (製品、ソリューション、リソース、価格、顧客)、右側のクラスターに「サインイン」+「無料試用」__CODEBCK_615___ が表示されます。 `` (Inter 14px / 500).</p> のメニュー項目
+<p><strong><code>top-nav</code></strong> — 上部に固定されたクリーム色のナビゲーション バー。高さ 64 ピクセル、<code>{colors.canvas}</code> 背景。左側に Clay のロゴ + ワードマーク、中央にプライマリ水平メニュー (製品、ソリューション、リソース、価格、顧客)、右側のクラスターに「サインイン」+「無料試用」<code>{component.button-primary}</code> が表示されます。 <code>{typography.nav-link}</code> (Inter 14px / 500).</p> のメニュー項目
 <h4 class="md-h4">ボタン</h4>
-<p>_**`button-primary`** — 背景 `` (黒に近い)、テキスト `` (白)、タイプ `` (インター 14px / 600)、パディング 12px × 20px、高さ 44px、丸め `` (12 ピクセル).</p>
-<p>**`button-secondary`** — ヘアラインの輪郭を持つクリーム色のボタン。背景__CODEBCK_623___、テキスト__CODEBCK_624___、1ピクセルのヘアライン枠。</p>
-<p>_**`button-on-color`** — 飽和したブランドカラーのフィーチャーカードの上に白いボタンが使用されています。プライマリと同じ形状ですが、反転されています (白い背景、インクのテキスト)。</p>
-<p>**`button-text-link`** — インライン テキスト ボタン、背景なし。 「サインイン」およびインライン リンク CTA に使用されます。</p>
-<p>**`text-link`** — `` のインライン本文リンクに下線を付けます。</p>
+<p><strong><code>button-primary</code></strong> — 背景 <code>{colors.primary}</code> (黒に近い)、テキスト <code>{colors.on-primary}</code> (白)、タイプ <code>{typography.button}</code> (インター 14px / 600)、パディング 12px × 20px、高さ 44px、丸め <code>{rounded.md}</code> (12 ピクセル).</p>
+<p><strong><code>button-secondary</code></strong> — ヘアラインの輪郭を持つクリーム色のボタン。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルのヘアライン枠。</p>
+<p><strong><code>button-on-color</code></strong> — 飽和したブランドカラーのフィーチャーカードの上に白いボタンが使用されています。プライマリと同じ形状ですが、反転されています (白い背景、インクのテキスト)。</p>
+<p><strong><code>button-text-link</code></strong> — インライン テキスト ボタン、背景なし。 「サインイン」およびインライン リンク CTA に使用されます。</p>
+<p><strong><code>text-link</code></strong> — <code>{colors.ink}</code> のインライン本文リンクに下線を付けます。</p>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>_**`hero-band`** — 7 ～ 5 グリッドのクリーム キャンバス ヒーロー: 左側に h1 + 小見出し + ボタンの列、右側に 3D クレイメーションのイラスト。 垂直パディング `` (96px).</p>
-<p>**`hero-illustration-card`** — 3D クレイメーション イラスト (山、マスコット キャラクター、抽象的な形状) を保持する右側のアーティファクト。背景__CODEBCK_632___、角丸__CODEBCK_633___ (24ピクセル)。イラストは成果物です。</p>
-<p>**`feature-card-pink`** / **`feature-card-teal`** / **`feature-card-lavender`** / **`feature-card-peach`** / **`feature-card-ochre`** — 飽和した単色のフィーチャー カード。背景はバリエーションごとに異なります。丸みを帯びた__CODEBCK_639___ (24ピクセル);パディング__CODEBCK_640___ (32ピクセル)。各カードには、__CODEBCK_641___ の h3、本文の説明、製品 UI フラグメントまたはマスコットのイラストが含まれています。テキストの色は、ピンクとティールのカードでは `` (白)、ラベンダー/ピーチ/オークルのカードでは `` (ダーク) に切り替わります (明るい彩度は暗いテキストに十分なコントラストを持っています)。</p>
-<p>**`feature-card-cream`** — `` の低キー機能カードのバリアント。彩度の高い色を保証しない、あまり強調されない特徴に使用されます。</p>
-<p>_**`product-mockup-card`** — 実際の Clay 製品 UI (Claygent エージェントの実行、シーケンサー フロー、CRM エンリッチメント テーブル) を示すカード。背景__CODEBCK_647___、ヘアライン枠、丸みのある__CODEBCK_648___、パディング__CODEBCK_649___ (24ピクセル)。</p>
-<p>**`testimonial-card`** — 顧客見積カード。背景__CODEBCK_651___ (クリーム色)、丸い__CODEBCK_652___、パディング__CODEBCK_653___ (24ピクセル)。上の行にはアバター + 名前 + 役割が表示されます。以下は__CODEBCK_654___.</p>の紹介文です。
-<p>_**`pricing-tier-card`** — 標準層カード。背景__CODEBCK_656___、ヘアライン付き、丸みのある__CODEBCK_657___、パディング__CODEBCK_658___ (32ピクセル)。</p>
-<p>**`pricing-tier-card-featured`** — 注目の層が `` (濃い青緑) に切り替わります。青緑色の表面が注目の信号です。</p>
-<p>**`expert-card`** — /experts ページで使用されます。ヘアライン付きの背景__CODEBCK_662___、丸みのある__CODEBCK_663___、パディング__CODEBCK_664___。上部にアバター、専門家名、専門分野、および「セッションの予約」リンクが表示されます。</p>
+<p><strong><code>hero-band</code></strong> — 7 ～ 5 グリッドのクリーム キャンバス ヒーロー: 左側に h1 + 小見出し + ボタンの列、右側に 3D クレイメーションのイラスト。 垂直パディング <code>{spacing.section}</code> (96px).</p>
+<p><strong><code>hero-illustration-card</code></strong> — 3D クレイメーション イラスト (山、マスコット キャラクター、抽象的な形状) を保持する右側のアーティファクト。背景<code>{colors.surface-soft}</code>、角丸<code>{rounded.xl}</code> (24ピクセル)。イラストは成果物です。</p>
+<p><strong><code>feature-card-pink</code></strong> / <strong><code>feature-card-teal</code></strong> / <strong><code>feature-card-lavender</code></strong> / <strong><code>feature-card-peach</code></strong> / <strong><code>feature-card-ochre</code></strong> — 飽和した単色のフィーチャー カード。背景はバリエーションごとに異なります。丸みを帯びた<code>{rounded.xl}</code> (24ピクセル);パディング<code>{spacing.xl}</code> (32ピクセル)。各カードには、<code>{typography.title-md}</code> の h3、本文の説明、製品 UI フラグメントまたはマスコットのイラストが含まれています。テキストの色は、ピンクとティールのカードでは <code>{colors.on-dark}</code> (白)、ラベンダー/ピーチ/オークルのカードでは <code>{colors.ink}</code> (ダーク) に切り替わります (明るい彩度は暗いテキストに十分なコントラストを持っています)。</p>
+<p><strong><code>feature-card-cream</code></strong> — <code>{colors.surface-card}</code> の低キー機能カードのバリアント。彩度の高い色を保証しない、あまり強調されない特徴に使用されます。</p>
+<p><strong><code>product-mockup-card</code></strong> — 実際の Clay 製品 UI (Claygent エージェントの実行、シーケンサー フロー、CRM エンリッチメント テーブル) を示すカード。背景<code>{colors.canvas}</code>、ヘアライン枠、丸みのある<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。</p>
+<p><strong><code>testimonial-card</code></strong> — 顧客見積カード。背景<code>{colors.surface-card}</code> (クリーム色)、丸い<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。上の行にはアバター + 名前 + 役割が表示されます。以下は<code>{typography.body-md}</code>.</p>の紹介文です。
+<p><strong><code>pricing-tier-card</code></strong> — 標準層カード。背景<code>{colors.canvas}</code>、ヘアライン付き、丸みのある<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code> (32ピクセル)。</p>
+<p><strong><code>pricing-tier-card-featured</code></strong> — 注目の層が <code>{colors.brand-teal}</code> (濃い青緑) に切り替わります。青緑色の表面が注目の信号です。</p>
+<p><strong><code>expert-card</code></strong> — /experts ページで使用されます。ヘアライン付きの背景<code>{colors.canvas}</code>、丸みのある<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code>。上部にアバター、専門家名、専門分野、および「セッションの予約」リンクが表示されます。</p>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>_**`text-input`** — 背景 ``、テキスト ``、タイプ ``、丸め `` (12 ピクセル)、パディング 12 ピクセル × 16 ピクセル、高さ 44 ピクセル。 1 ピクセルのヘアラインの境界線。</p>
-<p>**`text-input-focused`** — 強調するために境界線をインクで太くします。</p>
+<p><strong><code>text-input</code></strong> — 背景 <code>{colors.canvas}</code>、テキスト <code>{colors.ink}</code>、タイプ <code>{typography.body-md}</code>、丸め <code>{rounded.md}</code> (12 ピクセル)、パディング 12 ピクセル × 16 ピクセル、高さ 44 ピクセル。 1 ピクセルのヘアラインの境界線。</p>
+<p><strong><code>text-input-focused</code></strong> — 強調するために境界線をインクで太くします。</p>
 <h4 class="md-h4">タブ/バッジ</h4>
-<p>**`category-tab`** + **`category-tab-active`** — サブナビゲーションの錠剤型のタブ。非アクティブ: 透明 + ミュートされたテキスト。アクティブ: クリーム色のカード背景 + インク テキスト。パディング 8px × 16px.</p>
-<p>_**`badge-pill`** — `` (13px / 500)、角丸__CODEBCK_675___.</p>の小さなクリーム入り錠剤ラベル
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — サブナビゲーションの錠剤型のタブ。非アクティブ: 透明 + ミュートされたテキスト。アクティブ: クリーム色のカード背景 + インク テキスト。パディング 8px × 16px.</p>
+<p><strong><code>badge-pill</code></strong> — <code>{typography.caption}</code> (13px / 500)、角丸<code>{rounded.pill}</code>.</p>の小さなクリーム入り錠剤ラベル
 <h4 class="md-h4">CTA / フッター</h4>
-<p>_**`cta-band-illustrated`** — プレフッター「成長のアイデアを今すぐ現実に」バンド。背景__CODEBCK_677___、角丸__CODEBCK_678___、パディング80ピクセル。 ``、サブライン、__CODEBCK_680___ に h2 が含まれます。通常は、マスコットまたはシーンの 3D イラストと組み合わせられます。</p>
-<p>**`footer`** — クリーム色のフッター (ほとんどの SaaS サイトとは異なり、濃いネイビーではありません)。背景__CODEBCK_682___、テキスト__CODEBCK_683___。 4列のリンクリスト。垂直パディング80ピクセル。多くの場合、一番下に地平線風の 3D 山のイラスト (Clay の特徴的なフッター山) が表示されます。</p>
+<p><strong><code>cta-band-illustrated</code></strong> — プレフッター「成長のアイデアを今すぐ現実に」バンド。背景<code>{colors.surface-soft}</code>、角丸<code>{rounded.xl}</code>、パディング80ピクセル。 <code>{typography.display-md}</code>、サブライン、<code>{component.button-primary}</code> に h2 が含まれます。通常は、マスコットまたはシーンの 3D イラストと組み合わせられます。</p>
+<p><strong><code>footer</code></strong> — クリーム色のフッター (ほとんどの SaaS サイトとは異なり、濃いネイビーではありません)。背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.body}</code>。 4列のリンクリスト。垂直パディング80ピクセル。多くの場合、一番下に地平線風の 3D 山のイラスト (Clay の特徴的なフッター山) が表示されます。</p>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">_実行</h4>
 <ul>
-<li>クリーム色のキャンバスにすべてのページを固定します (`` — #fffaf0)。 暖色系の色合いにより、Clay は寒色グレーのデータ サイトと区別されます。</li>
+<li>クリーム色のキャンバスにすべてのページを固定します (<code>{colors.canvas}</code> — #fffaf0)。 暖色系の色合いにより、Clay は寒色グレーのデータ サイトと区別されます。</li>
 <li>3D クレイメーション イラストをヒーロー アーティファクトとして使用します。手作りの 3D キャラクターと山がブランドです。</li>
 <li>ピンク→ティール→ラベンダー→ピーチ→オークル→クリームという、飽和した特徴カードをページ全体で循環させます。同じ色を 2 回続けて繰り返すと、リズムが崩れたと見なされます。</li>
 <li>すべての表示見出しに負の文字間隔でウェイト 500 のプレーン ブラックを使用します。</li>
 <li>飽和した機能カード内に製品 UI フラグメントを表示します。ブランドのボルテージは抽象的なものではなく、製品主導型です。</li>
 <li>クリーム色のフッターを使用します (暗い色ではありません)。 Clay は、標準的なダークフッターの SaaS テンプレートではなく、意図的に暖かいクリームでページを閉じます。</li>
-<li>__CODEBCK_685___ (96 ピクセル) の垂直リズムですべてのバンドをアンカーします。</li>
+<li><code>{spacing.section}</code> (96 ピクセル) の垂直リズムですべてのバンドをアンカーします。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
@@ -446,30 +423,25 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 768px | Hamburger nav; hero h1 72→36px; hero-illustration-card stacks below; feature grids 1-up; pricing 1-up |</p>
-<p>|タブレット | 768–1024ピクセル |上部のナビゲーションが引き締められます。フィーチャーカード 2 アップ。価格設定 2 アップ |</p>
-<p>|デスクトップ | 1024–1440ピクセル |完全なトップナビゲーション。 3アップのフィーチャーカード。 3 段階の価格帯 |</p>
-<p>|ワイド | > 1440ピクセル |デスクトップと同じですが、より広いスペースを備えています。最大コンテンツ 1280px |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 768px</td><td>Hamburger nav; hero h1 72→36px; hero-illustration-card stacks below; feature grids 1-up; pricing 1-up</td></tr><tr><td>タブレット</td><td>768–1024ピクセル</td><td>上部のナビゲーションが引き締められます。フィーチャーカード 2 アップ。価格設定 2 アップ</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>完全なトップナビゲーション。 3アップのフィーチャーカード。 3 段階の価格帯</td></tr><tr><td>ワイド</td><td>> 1440ピクセル</td><td>デスクトップと同じですが、より広いスペースを備えています。最大コンテンツ 1280px</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
-<li>`` 最小 44 × 44 ピクセル (WCAG AAA と一致)。</li>
-<li>`` 高さは 44 ピクセルです。</li>
+<li><code>{component.button-primary}</code> 最小 44 × 44 ピクセル (WCAG AAA と一致)。</li>
+<li><code>{component.text-input}</code> 高さは 44 ピクセルです。</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>__HTMLTAG_498___ で上部のナビゲーションが折りたたまれてハンバーガーになります
-<li>Hero 7-5 グリッド → モバイルでは単一列。</li>
+<li>&lt; 768px. で上部のナビゲーションが折りたたまれてハンバーガーになります
+</li><li>Hero 7-5 グリッド → モバイルでは単一列。</li>
 <li>フィーチャー カード グリッドは、拡大縮小ではなく列を削減します。</li>
 <li>飽和した機能カードは、すべてのブレークポイントで色の塗りつぶしを保持します。</li>
 <li>価格帯カードは 4 → 2 → 1 に崩壊します。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キー (``、__CODEBCK_689___) を参照します。</p>
+<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キー (<code>{component.feature-card-pink}</code>、<code>{component.pricing-tier-card-featured}</code>) を参照します。</p>
 <p>2.機能に適切なブランド カラー カードを選択します。ピンクはアウトバウンド/シーケンサー、ティールはエンタープライズ/注目の製品、ラベンダーは AI エージェント製品、ピーチは一般的な SaaS の暖かさ、黄土色はコミュニティ/エキスパートに対応します。</p>
-<p>3.既存のコンポーネントのバリアント (`-active`、__CODEBCK_691___) は、別個のエントリとして存在します。</p>
-<p>4.どこでも `` を使用します。16 進数をインライン化しないでください。</p>
+<p>3.既存のコンポーネントのバリアント (<code>-active</code>、<code>-disabled</code>) は、別個のエントリとして存在します。</p>
+<p>4.どこでも <code>{token.refs}</code> を使用します。16 進数をインライン化しないでください。</p>
 <p>5.決してホバーを文書化しないでください。</p>
 <p>6.見出しの表示は、文字間隔が負の Plain Black 500 のままです。 ボディは Inter 400 のままです。</p>
 <p>7.クリーム全体のパレットはシステム規約です。暗いフッターを追加しないでください。</p>
@@ -479,7 +451,7 @@ footer a:hover{color:var(--text)}
 <li>3D クレイメーション イラストは、システム トークンではなく委託されたアセットであり、ページごとにレンダリングされます。</li>
 <li>_マスコット キャラクター (サイト内で繰り返し登場する名前付きキャラクター) はイラスト付きのアセットです。正確な系統と名前はトークンで形式化されていません。</li>
 <li>アニメーションと遷移のタイミング (スクロール時の 3D イラストの視差、フィーチャー カードの入口アニメーション) は対象外です。</li>
-<li>__CODEBCK_693___ を超えるフォーム検証状態は抽出されません。</li>
+<li><code>{component.text-input-focused}</code> を超えるフォーム検証状態は抽出されません。</li>
 <li>実際の Clay 製品サーフェス (アプリ内データ テーブル、数式エディター、エージェント ビルダー) は、マーケティング サイトと一部のトークンを共有しますが、範囲外の多くの製品固有のコンポーネントが追加されます。</li>
 </ul></div>
   </div>
@@ -490,10 +462,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Clay's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Clay's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Clay's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/sanity">Sanity Design System</a></li>
@@ -501,7 +471,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/linear.app">Linear Design System</a></li>
     <li><a href="/ja/companies/resend">Resend Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -524,8 +494,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Clay", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Clay에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Clayへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -554,8 +524,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

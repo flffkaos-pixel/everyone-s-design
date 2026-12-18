@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/cal" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/cal" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/cal" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/cal" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/cal" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Cal.com デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A clean, calendar-software-first interface anchored on white canvas with black primary CTAs and custom Cal Sans display typography. The system reads as friendly modern SaaS — generous whitespace, soft-rounded cards (~12px), product UI fragments shown directly inside cards, and a dark navy footer that visually closes long-scroll pages. Brand voltage comes from the Cal Sans display headline (a custo" data-ko="검은색 기본 CTA와 사용자 정의 Cal Sans 디스플레이 타이포그래피가 포함된 흰색 캔버스에 고정된 깔끔한 캘린더 소프트웨어 우선 인터페이스입니다. 시스템은 넉넉한 공백, 부드러운 둥근 카드(~12px), 카드 내부에 직접 표시되는 제품 UI 조각, 긴 스크롤 페이지를 시각적으로 닫는 짙은 남색 바닥글 등 친숙한 최신 SaaS로 읽혀집니다. 브랜드 가치는 강조 색상이 아닌 Cal Sans 디스플레이 헤드라인(맞춤형 기하학적 면)과 카드에 표시된 제품 UI 아티팩트에서 비롯됩니다." data-ja="白いキャンバスに、黒のプライマリ CTA とカスタムの Cal Sans 表示タイポグラフィーを備えたクリーンなカレンダー ソフトウェア ファーストのインターフェイス。このシステムは、フレンドリーな最新の SaaS のように見えます。寛大な空白、柔らかい丸みを帯びたカード (~12 ピクセル)、カード内に直接表示される製品 UI フラグメント、および長いスクロール ページを視覚的に閉じるダークネイビーのフッターです。ブランドのボルテージは、アクセントカラーではなく、Cal Sans ディスプレイの見出し (カスタムの幾何学的な面) と、カード内に表示される製品 UI アーティファクトから生まれます。">白いキャンバスに、黒のプライマリ CTA とカスタムの Cal Sans 表示タイポグラフィーを備えたクリーンなカレンダー ソフトウェア ファーストのインターフェイス。このシステムは、フレンドリーな最新の SaaS のように見えます。寛大な空白、柔らかい丸みを帯びたカード (~12 ピクセル)、カード内に直接表示される製品 UI フラグメント、および長いスクロール ページを視覚的に閉じるダークネイビーのフッターです。ブランドのボルテージは、アクセントカラーではなく、Cal Sans ディスプレイの見出し (カスタムの幾何学的な面) と、カード内に表示される製品 UI アーティファクトから生まれます。</p>
+    <p class="desc-text" data-lang-content data-en="A clean, calendar-software-first interface anchored on white canvas with black primary CTAs and custom Cal Sans display typography. The system reads as friendly modern SaaS — generous whitespace, soft-rounded cards (~12px), product UI fragments shown directly inside cards, and a dark navy footer that visually closes long-scroll pages." data-ko="검은색 기본 CTA와 사용자 정의 Cal Sans 디스플레이 타이포그래피가 포함된 흰색 캔버스에 고정된 깔끔한 캘린더 소프트웨어 우선 인터페이스입니다. 시스템은 넉넉한 공백, 부드러운 둥근 카드(~12px), 카드 내부에 직접 표시되는 제품 UI 조각, 긴 스크롤 페이지를 시각적으로 닫는 짙은 남색 바닥글 등 친숙한 최신 SaaS로 읽혀집니다. 브랜드 가치는 강조 색상이 아닌 Cal Sans 디스플레이 헤드라인(맞춤형 기하학적 면)과 카드에 표시된 제품 UI 아티팩트에서 비롯됩니다." data-ja="白いキャンバスに、黒のプライマリ CTA とカスタムの Cal Sans 表示タイポグラフィーを備えたクリーンなカレンダー ソフトウェア ファーストのインターフェイス。このシステムは、フレンドリーな最新の SaaS のように見えます。寛大な空白、柔らかい丸みを帯びたカード (~12 ピクセル)、カード内に直接表示される製品 UI フラグメント、および長いスクロール ページを視覚的に閉じるダークネイビーのフッターです。ブランドのボルテージは、アクセントカラーではなく、Cal Sans ディスプレイの見出し (カスタムの幾何学的な面) と、カード内に表示される製品 UI アーティファクトから生まれます。">白いキャンバスに、黒のプライマリ CTA とカスタムの Cal Sans 表示タイポグラフィーを備えたクリーンなカレンダー ソフトウェア ファーストのインターフェイス。このシステムは、フレンドリーな最新の SaaS のように見えます。寛大な空白、柔らかい丸みを帯びたカード (~12 ピクセル)、カード内に直接表示される製品 UI フラグメント、および長いスクロール ページを視覚的に閉じるダークネイビーのフッターです。ブランドのボルテージは、アクセントカラーではなく、Cal Sans ディスプレイの見出し (カスタムの幾何学的な面) と、カード内に表示される製品 UI アーティファクトから生まれます。</p>
   </div>
 </header>
 
@@ -282,201 +287,168 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>Cal.com のマーケティング サーフェスは、クリーンでフレンドリーな最新の SaaS インターフェイスです。白いキャンバス (`` — #ffffff) と黒のプライマリ CTA (`` — #111111)、カスタム **Cal Sans** 表示タイポグラフィ、__CODEBCK_633___ (#f5f5f5) 製品 UI フラグメントを保持するライトグレーのカード。このシステムは、印象づけようとすることなく自信を持って設計されているように見えます。すべてのバンドに明確な階層、十分な空白、単一の主要なアクションがあります。</p>
-<p>_タイプ音声は、**Cal Sans** (ブランドのカスタム幾何学的表示面 - h1、h2、h3、およびヒーローの見出しに使用) と **Inter** (その他すべてに使用 - 本文、ボタン、ナビゲーション、キャプション) の 2 つの役割にきれいに分割されます。 Cal Sans は、負の文字間隔 (サイズに応じて -0.5 ピクセルから -2 ピクセル) でウェイト 600 を使用します。モダンで、わずかに凝縮されており、明らかに Cal.com であるように感じられます。</p>
-<p>コンポーネントの電圧は、**カード内に直接表示される製品 UI フラグメント** (カレンダー ウィジェット、スケジュール フォーム、自動化図、統合タイル) から得られます。 Cal.com は製品のマーケティング用イラストを描いていません。マーケティング フローに埋め込まれた実際の製品のクロームを小規模で表示します。</p>
-<p>フッターが__CODEBCK_634___ (#101010) に切り替わります。黒に近い濃い色で、すべてのロングスクロール ページが視覚的に閉じられます。フッターはシステム内で唯一の暗い表面です。上記のものはすべて白とライトグレーのカードのままです。</p>
-<p>**主な特徴:**</p>
+<p>Cal.com のマーケティング サーフェスは、クリーンでフレンドリーな最新の SaaS インターフェイスです。白いキャンバス (<code>{colors.canvas}</code> — #ffffff) と黒のプライマリ CTA (<code>{colors.primary}</code> — #111111)、カスタム <strong>Cal Sans</strong> 表示タイポグラフィ、<code>{colors.surface-card}</code> (#f5f5f5) 製品 UI フラグメントを保持するライトグレーのカード。このシステムは、印象づけようとすることなく自信を持って設計されているように見えます。すべてのバンドに明確な階層、十分な空白、単一の主要なアクションがあります。</p>
+<p>_タイプ音声は、<strong>Cal Sans</strong> (ブランドのカスタム幾何学的表示面 - h1、h2、h3、およびヒーローの見出しに使用) と <strong>Inter</strong> (その他すべてに使用 - 本文、ボタン、ナビゲーション、キャプション) の 2 つの役割にきれいに分割されます。 Cal Sans は、負の文字間隔 (サイズに応じて -0.5 ピクセルから -2 ピクセル) でウェイト 600 を使用します。モダンで、わずかに凝縮されており、明らかに Cal.com であるように感じられます。</p>
+<p>コンポーネントの電圧は、<strong>カード内に直接表示される製品 UI フラグメント</strong> (カレンダー ウィジェット、スケジュール フォーム、自動化図、統合タイル) から得られます。 Cal.com は製品のマーケティング用イラストを描いていません。マーケティング フローに埋め込まれた実際の製品のクロームを小規模で表示します。</p>
+<p>フッターが<code>{colors.surface-dark}</code> (#101010) に切り替わります。黒に近い濃い色で、すべてのロングスクロール ページが視覚的に閉じられます。フッターはシステム内で唯一の暗い表面です。上記のものはすべて白とライトグレーのカードのままです。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>白いキャンバスに黒いプライマリ CTA (`` — #111111)。ボタンは `` (8px) で、信頼できるウェイト 600 のラベルが付いています。標準のフレンドリーな SaaS ボタン。</li>
-<li>カスタム `Cal Sans` 見出しの表示書体 (ここでは Inter Weight 600 に置き換えられています)。表示サイズ上の負の文字間隔 — 幾何学的で正確、わずかに凝縮されています。</li>
-<li>フィーチャー カード、お客様の声、および価格帯 (非フィーチャー) のライトグレーのカード表面 (`` — #f5f5f5)。注目の価格帯が__CODEBCK_639___ (明るいページにある唯一の暗いカード) に切り替わります。</li>
+<li>白いキャンバスに黒いプライマリ CTA (<code>{colors.primary}</code> — #111111)。ボタンは <code>{rounded.md}</code> (8px) で、信頼できるウェイト 600 のラベルが付いています。標準のフレンドリーな SaaS ボタン。</li>
+<li>カスタム <code>Cal Sans</code> 見出しの表示書体 (ここでは Inter Weight 600 に置き換えられています)。表示サイズ上の負の文字間隔 — 幾何学的で正確、わずかに凝縮されています。</li>
+<li>フィーチャー カード、お客様の声、および価格帯 (非フィーチャー) のライトグレーのカード表面 (<code>{colors.surface-card}</code> — #f5f5f5)。注目の価格帯が<code>{colors.surface-dark}</code> (明るいページにある唯一の暗いカード) に切り替わります。</li>
 <li>カードに直接埋め込まれた製品 UI フラグメント — Cal.com は、マーケティング カード内に実際のスケジュール ピッカー、カレンダー ウィジェット、統合グリッドを表示します。小規模な実際の製品クロームからのブランドボルテージ。</li>
-<li>Nav-pill-group (``) — グループ化されたナビゲーション セグメントを囲む小さなピル半径ラッパー (製品ビュー間のサブナビゲーション スイッチャーなど)。錠剤包装紙は、システムの特徴的な対話型コンポーネントの 1 つです。</li>
-<li>アバターは円形 (``)、直径 36 ピクセルで、紹介文の行やチーム一覧の画面で使用されます。</li>
-<li>フッターは濃いネイビー (`` — #101010)、明るいテキスト (`` — #a1a1aa) です。上の本文は白でも、暗いフッターはすべてのページを閉じます。</li>
-<li>主要バンド間のリズム間隔は__CODEBCK_644___ (96ピクセル)です。モダンなSaaSと感じるには十分にタイトですが、呼吸するには十分な余裕があります。</li>
-<li>境界線の半径は階層的です: ボタン + 入力の場合は `` (8 ピクセル)、コンテンツ カードの場合は `` (12 ピクセル)、ヒーロー アプリのモックアップ コンテナーの場合は `` (16 ピクセル)、nav-pill-group + バッジの場合は `` `` アバター + アイコン ボタン用。</li>
+<li>Nav-pill-group (<code>{component.nav-pill-group}</code>) — グループ化されたナビゲーション セグメントを囲む小さなピル半径ラッパー (製品ビュー間のサブナビゲーション スイッチャーなど)。錠剤包装紙は、システムの特徴的な対話型コンポーネントの 1 つです。</li>
+<li>アバターは円形 (<code>{rounded.full}</code>)、直径 36 ピクセルで、紹介文の行やチーム一覧の画面で使用されます。</li>
+<li>フッターは濃いネイビー (<code>{colors.surface-dark}</code> — #101010)、明るいテキスト (<code>{colors.on-dark-soft}</code> — #a1a1aa) です。上の本文は白でも、暗いフッターはすべてのページを閉じます。</li>
+<li>主要バンド間のリズム間隔は<code>{spacing.section}</code> (96ピクセル)です。モダンなSaaSと感じるには十分にタイトですが、呼吸するには十分な余裕があります。</li>
+<li>境界線の半径は階層的です: ボタン + 入力の場合は <code>{rounded.md}</code> (8 ピクセル)、コンテンツ カードの場合は <code>{rounded.lg}</code> (12 ピクセル)、ヒーロー アプリのモックアップ コンテナーの場合は <code>{rounded.xl}</code> (16 ピクセル)、nav-pill-group + バッジの場合は <code>{rounded.pill}</code> <code>{rounded.full}</code> アバター + アイコン ボタン用。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**プライマリ** (`` — #111111): 主要なアクションの色。すべてのプライマリ CTA、h1/h2 表示タイプ。 プレス状態は__CODEBCK_651___ (#242424) に移行します。</li>
-<li>**ブランド アクセント** (`` — #3b82f6): インライン リンクおよび小さなバッジ / 「顧客ストーリー」ハイライトで控えめに使用されます。 Cal.com はほぼモノクロのブランドです。青はめったに表示されません。</li>
-<li>**バッジ パステル** — カテゴリ バッジとアバター塗りつぶし用の小さなパステル セット: `` (#fb923c)、__CODEBCK_654___ (#ec4899)、__CODEBCK_655___ (#8b5cf6)、 `` (#34d399)。これらはタグピルや製品 UI フラグメント内の小さなアクセント部分に表示されますが、ヒーロー CTA には決して表示されません。</li>
+<li><strong>プライマリ</strong> (<code>{colors.primary}</code> — #111111): 主要なアクションの色。すべてのプライマリ CTA、h1/h2 表示タイプ。 プレス状態は<code>{colors.primary-active}</code> (#242424) に移行します。</li>
+<li><strong>ブランド アクセント</strong> (<code>{colors.brand-accent}</code> — #3b82f6): インライン リンクおよび小さなバッジ / 「顧客ストーリー」ハイライトで控えめに使用されます。 Cal.com はほぼモノクロのブランドです。青はめったに表示されません。</li>
+<li><strong>バッジ パステル</strong> — カテゴリ バッジとアバター塗りつぶし用の小さなパステル セット: <code>{colors.badge-orange}</code> (#fb923c)、<code>{colors.badge-pink}</code> (#ec4899)、<code>{colors.badge-violet}</code> (#8b5cf6)、 <code>{colors.badge-emerald}</code> (#34d399)。これらはタグピルや製品 UI フラグメント内の小さなアクセント部分に表示されますが、ヒーロー CTA には決して表示されません。</li>
 </ul>
 <h4 class="md-h4">表面</h4>
 <ul>
-<li>**キャンバス** (`` — #ffffff): デフォルトのページフロア。</li>
-<li>**Surface Soft** (`` — #f8f9fa): Nav-pill-group 背景、非常にソフトなセクション分割。</li>
-<li>**表面カード** (`` — #f5f5f5): フィーチャー カード、紹介カード、バッジ ピル、デフォルトのアバター塗りつぶし。</li>
-<li>**強い表面** (`` — #e5e7eb): ヘアライン境界線の代替品。ボタンの背景が無効になりました。</li>
-<li>**サーフェス ダーク** (`` — #101010): フッターの背景 — すべてのページで唯一の暗いサーフェス。注目の価格帯カードにも使用されます。</li>
-<li>**Surface Dark Elevated** (`` — #1a1a1a): ダーク フッター内のネストされたカードまたは注目の価格設定カードに使用されます。</li>
-<li>**ヘアライン** (`` — #e5e7eb): ライト サーフェス上の 1 ピクセルの境界線のトーン。入力枠、テーブルの分割線、コンテンツ カードのアウトラインに使用されます (場合によっては)。</li>
-<li>**ヘアライン ソフト** (`` — #f3f4f6): 白いキャンバスを共有するセクション間に使用される、ほとんど見えない仕切り。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — #ffffff): デフォルトのページフロア。</li>
+<li><strong>Surface Soft</strong> (<code>{colors.surface-soft}</code> — #f8f9fa): Nav-pill-group 背景、非常にソフトなセクション分割。</li>
+<li><strong>表面カード</strong> (<code>{colors.surface-card}</code> — #f5f5f5): フィーチャー カード、紹介カード、バッジ ピル、デフォルトのアバター塗りつぶし。</li>
+<li><strong>強い表面</strong> (<code>{colors.surface-strong}</code> — #e5e7eb): ヘアライン境界線の代替品。ボタンの背景が無効になりました。</li>
+<li><strong>サーフェス ダーク</strong> (<code>{colors.surface-dark}</code> — #101010): フッターの背景 — すべてのページで唯一の暗いサーフェス。注目の価格帯カードにも使用されます。</li>
+<li><strong>Surface Dark Elevated</strong> (<code>{colors.surface-dark-elevated}</code> — #1a1a1a): ダーク フッター内のネストされたカードまたは注目の価格設定カードに使用されます。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — #e5e7eb): ライト サーフェス上の 1 ピクセルの境界線のトーン。入力枠、テーブルの分割線、コンテンツ カードのアウトラインに使用されます (場合によっては)。</li>
+<li><strong>ヘアライン ソフト</strong> (<code>{colors.hairline-soft}</code> — #f3f4f6): 白いキャンバスを共有するセクション間に使用される、ほとんど見えない仕切り。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — #111111): すべての見出しと主要なテキスト。</li>
-<li>**本文** (`` — #374151): デフォルトの実行テキストの色。</li>
-<li>**ミュート** (`` — #6b7280): 二次テキスト — 小見出し、パンくずリスト、フッター本文。</li>
-<li>**ミュート ソフト** (`` — #898989): 三次テキスト — キャプション、細字、著作権行。</li>
-<li>**プライマリ / ダーク** (`` / `` — #ffffff): プライマリ ボタンとダーク フッターのテキスト。</li>
-<li>**Dark Soft の場合** (`` — #a1a1aa): フッター本文テキスト — リンク行はわずかに落ち着いた白です。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — #111111): すべての見出しと主要なテキスト。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — #374151): デフォルトの実行テキストの色。</li>
+<li><strong>ミュート</strong> (<code>{colors.muted}</code> — #6b7280): 二次テキスト — 小見出し、パンくずリスト、フッター本文。</li>
+<li><strong>ミュート ソフト</strong> (<code>{colors.muted-soft}</code> — #898989): 三次テキスト — キャプション、細字、著作権行。</li>
+<li><strong>プライマリ / ダーク</strong> (<code>{colors.on-primary}</code> / <code>{colors.on-dark}</code> — #ffffff): プライマリ ボタンとダーク フッターのテキスト。</li>
+<li><strong>Dark Soft の場合</strong> (<code>{colors.on-dark-soft}</code> — #a1a1aa): フッター本文テキスト — リンク行はわずかに落ち着いた白です。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**成功** (`` — #10b981): 製品 UI の確認状態、成功バッジ。</li>
-<li>**警告** (`` — #f59e0b): 警告コールアウト。</li>
-<li>**エラー** (`` — #ef4444): 検証エラー。</li>
+<li><strong>成功</strong> (<code>{colors.success}</code> — #10b981): 製品 UI の確認状態、成功バッジ。</li>
+<li><strong>警告</strong> (<code>{colors.warning}</code> — #f59e0b): 警告コールアウト。</li>
+<li><strong>エラー</strong> (<code>{colors.error}</code> — #ef4444): 検証エラー。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>_システムは、ディスプレイとブランド ワードマークに対して **Cal Sans** を実行し、その他すべてに対して **Inter** を実行します。 Cal Sans は、Cal.com のカスタム幾何学表示書体です。わずかに凝縮され、ウェイト 600、負の文字間隔です。 Inter は、本文、ボタン、ナビゲーション、キャプション、および表形式のコード ブロックを処理します。 フォールバック スタックは、両方のファミリーで `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif` を実行します。</p>
+<p>_システムは、ディスプレイとブランド ワードマークに対して <strong>Cal Sans</strong> を実行し、その他すべてに対して <strong>Inter</strong> を実行します。 Cal Sans は、Cal.com のカスタム幾何学表示書体です。わずかに凝縮され、ウェイト 600、負の文字間隔です。 Inter は、本文、ボタン、ナビゲーション、キャプション、および表形式のコード ブロックを処理します。 フォールバック スタックは、両方のファミリーで <code>-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code> を実行します。</p>
 <p>分割は機能しています:</p>
 <ul>
 <li>Cal Sans (ディスプレイ、600 ウェイト、-0.5 ～ -2 ピクセルのトラッキング) — h1、h2、h3</li>
 <li>Inter (本文 + UI、ウェイト 400 ～ 600、文字間隔 0) — 段落、ラベル、ボタン、ナビゲーション</li>
 </ul>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 64ピクセル | 600 | 1.05 | -2ピクセル |ホームページ h1 (「会議をスケジュールするより良い方法」) — Cal Sans |</p>
-<p>| `` | 48ピクセル | 600 | 1.1 | -1.5ピクセル |セクション責任者 (「万能スケジュール アプリ」) — Cal Sans |</p>
-<p>| `` | 36ピクセル | 600 | 1.15 | -1ピクセル |サブセクションの見出し、カードのタイトル — Cal Sans |</p>
-<p>| `` | 28ピクセル | 600 | 1.2 | -0.5ピクセル | CTA バンド責任者、価格帯の価格 — Cal Sans |</p>
-<p>| `` | 22ピクセル | 600 | 1.3 | -0.3ピクセル |料金プラン名 — Inter |</p>
-<p>| `` | 18ピクセル | 600 | 1.4 | 0 |特集カードのタイトル、紹介段落 |</p>
-<p>| `` | 16ピクセル | 600 | 1.4 | 0 |小さなカード タイトル、リスト ラベル |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0 |デフォルトの実行テキスト |</p>
-<p>| `` | 14ピクセル | 400 | 1.5 | 0 |フッター本文、細字 |</p>
-<p>| `` | 13ピクセル | 500 | 1.4 | 0 |バッジのラベル、キャプション |</p>
-<p>| `` | 14ピクセル | 400 | 1.5 | 0 |コード スニペット、API サンプル — JetBrains Mono |</p>
-<p>| `` | 14ピクセル | 600 | 1.0 | 0 |標準のボタン ラベル |</p>
-<p>| `` | 14ピクセル | 500 | 1.4 | 0 |トップナビゲーションのメニュー項目 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>64ピクセル</td><td>600</td><td>1.05</td><td>-2ピクセル</td><td>ホームページ h1 (「会議をスケジュールするより良い方法」) — Cal Sans</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48ピクセル</td><td>600</td><td>1.1</td><td>-1.5ピクセル</td><td>セクション責任者 (「万能スケジュール アプリ」) — Cal Sans</td></tr><tr><td><code>{typography.display-md}</code></td><td>36ピクセル</td><td>600</td><td>1.15</td><td>-1ピクセル</td><td>サブセクションの見出し、カードのタイトル — Cal Sans</td></tr><tr><td><code>{typography.display-sm}</code></td><td>28ピクセル</td><td>600</td><td>1.2</td><td>-0.5ピクセル</td><td>CTA バンド責任者、価格帯の価格 — Cal Sans</td></tr><tr><td><code>{typography.title-lg}</code></td><td>22ピクセル</td><td>600</td><td>1.3</td><td>-0.3ピクセル</td><td>料金プラン名 — Inter</td></tr><tr><td><code>{typography.title-md}</code></td><td>18ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>特集カードのタイトル、紹介段落</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>小さなカード タイトル、リスト ラベル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>デフォルトの実行テキスト</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>フッター本文、細字</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>バッジのラベル、キャプション</td></tr><tr><td><code>{typography.code}</code></td><td>14ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>コード スニペット、API サンプル — JetBrains Mono</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>600</td><td>1.0</td><td>0</td><td>標準のボタン ラベル</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>トップナビゲーションのメニュー項目</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <p>Cal Sans はブランドの象徴であり、すべてのディスプレイの見出しがそれを使用しています。サポート型はインターが担当。境界は厳密です。Cal Sans に本文コピーを入れたり、Inter に表示見出しを入れたりしないでください。マイナスの文字間隔のない Cal Sans はブランド外のものとして読み取られます。-0.5 から -2 ピクセルのトラッキングは音声の一部です。</p>
 <p>ディスプレイ ウェイトはすべてのサイズで 600 のままです。700 や 500 は決してありません。中間のウェイトが、Cal Sans を大げさになることなくモダンで自信に満ちたものにします。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>_Cal Sans が利用できない場合は、ウェイト 600、文字間隔 -0.04em の **Inter** が使用可能な近似値となります。 Cal Sans の幾何学的な特徴は、Inter の人文主義的な形式とは異なりますが、置き換えによって重みと追跡の特徴が維持されます。 重量 700 の **Manrope** も、これに近い代替品です。</p>
+<p>Cal Sans が利用できない場合は、ウェイト 600、文字間隔 -0.04em の <strong>Inter</strong> が使用可能な近似値となります。 Cal Sans の幾何学的な特徴は、Inter の人文主義的な形式とは異なりますが、置き換えによって重みと追跡の特徴が維持されます。 重量 700 の <strong>Manrope</strong> も、これに近い代替品です。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位:** 4px.</li>
-<li>**トークン:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**セクション パディング:** `` (96 ピクセル) — 編集バンド間の普遍的な垂直リズム。</li>
-<li>**カードの内部パディング:** フィーチャー カードおよび価格帯カードの場合は `` (32 ピクセル)。 `` (24 ピクセル) 紹介カードおよび製品モックアップ カード用。</li>
-<li>**ガター:** `` (24 ピクセル) 3 アップ グリッドのカード間。 `` (16 ピクセル) フッター列内。</li>
+<li><strong>基本単位:</strong> 4px.</li>
+<li><strong>トークン:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>セクション パディング:</strong> <code>{spacing.section}</code> (96 ピクセル) — 編集バンド間の普遍的な垂直リズム。</li>
+<li><strong>カードの内部パディング:</strong> フィーチャー カードおよび価格帯カードの場合は <code>{spacing.xl}</code> (32 ピクセル)。 <code>{spacing.lg}</code> (24 ピクセル) 紹介カードおよび製品モックアップ カード用。</li>
+<li><strong>ガター:</strong> <code>{spacing.lg}</code> (24 ピクセル) 3 アップ グリッドのカード間。 <code>{spacing.md}</code> (16 ピクセル) フッター列内。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**コンテンツの最大幅:** マーケティング ページを中心に ~1200 ピクセル。</li>
-<li>_**編集本文:** 単一の 12 列グリッド。ヒーロー バンドは、7/5 分割 (h1 左、アプリ モックアップ カード右) をよく使用します。</li>
-<li>**フィーチャー カード グリッド:** デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
-<li>**価格グリッド:** デスクトップでは 4 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
-<li>**フッター:** デスクトップでは 4 列のリンク リスト、タブレットでは 2 列、モバイルでは 1 列に折り返されます。</li>
+<li><strong>コンテンツの最大幅:</strong> マーケティング ページを中心に ~1200 ピクセル。</li>
+<li><strong>編集本文:</strong> 単一の 12 列グリッド。ヒーロー バンドは、7/5 分割 (h1 左、アプリ モックアップ カード右) をよく使用します。</li>
+<li><strong>フィーチャー カード グリッド:</strong> デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
+<li><strong>価格グリッド:</strong> デスクトップでは 4 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
+<li><strong>フッター:</strong> デスクトップでは 4 列のリンク リスト、タブレットでは 2 列、モバイルでは 1 列に折り返されます。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>Cal.com は、過剰ではないものの十分な空白を使用しています。セクションのパディングは 96 ピクセル (最新の SaaS 標準)、カード内部のパディングは 32 ピクセルのままです。リズムは高速スキャン用に調整されています。各バンドには単一の h1 + h2 + サポート カードがあり、リストが密集することはありません。結果は「自信を持って叫んでいない」と表示されます。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|フラット |影も境界線もありません |ボディセクション、トップナビゲーション、ヒーローバンド |</p>
-<p>|柔らかいヘアライン | 1px `` 境界線 |入力、テーブルの仕切り、場合によってはカード |</p>
-<p>|カード表面 | `` 背景 — 影なし |フィーチャーカード、紹介文 |</p>
-<p>|微妙なドロップシャドウ |低アルファでのかすかな影 |価格帯カード、ホバー昇格状態 (システムは `0 1px 2px rgba(0,0,0,0.05)` および `0 4px 12px rgba(0,0,0,0.08)` を使用します) |</p>
-<p>|注目の層 | `` 背景、影は必要ありません |注目の価格帯が暗い表面に反転します - 色のコントラストが高度の機能を果たします |</p>
-<p>エレベーションの哲学は**ソフトでモダン**です。エレベーションカード上の小さなドロップシャドウ、強調のためのカラーブロックのコントラストです。 濃い影、ニューモーフィズム、ガラスモーフィズムはありません。</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット</td><td>影も境界線もありません</td><td>ボディセクション、トップナビゲーション、ヒーローバンド</td></tr><tr><td>柔らかいヘアライン</td><td>1px <code>{colors.hairline}</code> 境界線</td><td>入力、テーブルの仕切り、場合によってはカード</td></tr><tr><td>カード表面</td><td><code>{colors.surface-card}</code> 背景 — 影なし</td><td>フィーチャーカード、紹介文</td></tr><tr><td>微妙なドロップシャドウ</td><td>低アルファでのかすかな影</td><td>価格帯カード、ホバー昇格状態 (システムは <code>0 1px 2px rgba(0,0,0,0.05)</code> および <code>0 4px 12px rgba(0,0,0,0.08)</code> を使用します)</td></tr><tr><td>注目の層</td><td><code>{colors.surface-dark}</code> 背景、影は必要ありません</td><td>注目の価格帯が暗い表面に反転します - 色のコントラストが高度の機能を果たします</td></tr></tbody></table>
+<p>エレベーションの哲学は<strong>ソフトでモダン</strong>です。エレベーションカード上の小さなドロップシャドウ、強調のためのカラーブロックのコントラストです。 濃い影、ニューモーフィズム、ガラスモーフィズムはありません。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
 <li>マーケティング カード内に埋め込まれたカレンダー ウィジェットと製品 UI フラグメントには、製品 UI 自体からの独自の内部シャドウが含まれています。これらはシステム トークンではなく、コンテンツとして表示される製品クロムです。</li>
-<li>お客様の声セクションのアバター サークルには、パステルの塗りつぶし色が含まれる場合があります (``、__CODEBCK_708___ など)。モノクロのブランド ボイスを壊すことなく、小さな色彩の華やかさを追加します。</li>
+<li>お客様の声セクションのアバター サークルには、パステルの塗りつぶし色が含まれる場合があります (<code>{colors.badge-orange}</code>、<code>{colors.badge-pink}</code> など)。モノクロのブランド ボイスを壊すことなく、小さな色彩の華やかさを追加します。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |ほとんど役に立ちません - バッジのアクセントとして使用されます |</p>
-<p>| `` | 6ピクセル |小さなインライン ボタン、ドロップダウン項目 |</p>
-<p>| `` | 8ピクセル |標準 CTA ボタン、テキスト入力、カテゴリ タブ |</p>
-<p>| `` | 12ピクセル |コンテンツ カード (フィーチャー カード、紹介カード、価格帯カード) |</p>
-<p>| `` | 16ピクセル |ヒーロー アプリのモックアップ カード (マーキー コンポーネントの半径がわずかに大きい) |</p>
-<p>| `` | 9999ピクセル | Nav ピル グループ、バッジ ピル |</p>
-<p>| `` | 9999ピクセル / 50% |アバター、アイコン ボタン |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>ほとんど役に立ちません - バッジのアクセントとして使用されます</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>小さなインライン ボタン、ドロップダウン項目</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>標準 CTA ボタン、テキスト入力、カテゴリ タブ</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>コンテンツ カード (フィーチャー カード、紹介カード、価格帯カード)</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>ヒーロー アプリのモックアップ カード (マーキー コンポーネントの半径がわずかに大きい)</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>Nav ピル グループ、バッジ ピル</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル / 50%</td><td>アバター、アイコン ボタン</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
-<p>アバター写真は、36 ピクセルまたは 40 ピクセルの__CODEBCK_716___ (正円) を使用します。マーケティング カード内の製品 UI フラグメントは、ネイティブ クロムを保持します (多くの場合、カレンダー グリッド セル、ボタン行など、独自の内部半径を持ちます)。ヒーロー イラスト ゾーンは、__CODEBCK_717___ コーナーで 16:9 または 4:3 の比率を使用します。</p>
+<p>アバター写真は、36 ピクセルまたは 40 ピクセルの<code>{rounded.full}</code> (正円) を使用します。マーケティング カード内の製品 UI フラグメントは、ネイティブ クロムを保持します (多くの場合、カレンダー グリッド セル、ボタン行など、独自の内部半径を持ちます)。ヒーロー イラスト ゾーンは、<code>{rounded.xl}</code> コーナーで 16:9 または 4:3 の比率を使用します。</p>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">トップナビゲーション_</h4>
-<p>**`top-nav`** — 各ページの上部に固定された白いナビゲーション バー。高さ 64 ピクセル、__CODEBCK_719___ 背景。左側に Cal.com のワードマーク + ロゴ (ブランドの円が付いた小文字の「Cal.com」)、中央に主要な水平メニュー (製品、ソリューション、リソース、価格設定、エンタープライズ)、右側のクラスターに「サインイン」テキストリンク、「無料サインアップ」__CODEBCK_720___、および時々表示される言語セレクターが表示されます。 `` (Inter 14px / 500).</p> のメニュー項目
-<p>**`nav-pill-group`** — 2 ～ 3 個のサブナビゲーション セグメントを囲む小さなピル半径ラッパー (例: 「パーソナル」/「チーム」/「エンタープライズ」間の製品モード切り替え器)。背景__CODEBCK_723___、内部パディング6ピクセル、丸め__CODEBCK_724___。アクティブなセグメントは、ラッパー内に微妙なドロップ シャドウが付いた白いキャンバスの錠剤としてレンダリングされます。ピルインピル治療は、Cal.com の特徴的なインタラクティブ コンポーネントの 1 つです。</p>
+<p><strong><code>top-nav</code></strong> — 各ページの上部に固定された白いナビゲーション バー。高さ 64 ピクセル、<code>{colors.canvas}</code> 背景。左側に Cal.com のワードマーク + ロゴ (ブランドの円が付いた小文字の「Cal.com」)、中央に主要な水平メニュー (製品、ソリューション、リソース、価格設定、エンタープライズ)、右側のクラスターに「サインイン」テキストリンク、「無料サインアップ」<code>{component.button-primary}</code>、および時々表示される言語セレクターが表示されます。 <code>{typography.nav-link}</code> (Inter 14px / 500).</p> のメニュー項目
+<p><strong><code>nav-pill-group</code></strong> — 2 ～ 3 個のサブナビゲーション セグメントを囲む小さなピル半径ラッパー (例: 「パーソナル」/「チーム」/「エンタープライズ」間の製品モード切り替え器)。背景<code>{colors.surface-soft}</code>、内部パディング6ピクセル、丸め<code>{rounded.pill}</code>。アクティブなセグメントは、ラッパー内に微妙なドロップ シャドウが付いた白いキャンバスの錠剤としてレンダリングされます。ピルインピル治療は、Cal.com の特徴的なインタラクティブ コンポーネントの 1 つです。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 署名のプライマリ CTA。背景 `` (#111111)、テキスト ``、タイプ `` (インター 14px / 600)、パディング 12px × 20px、高さ 40px、丸め `` (8px)。アクティブ状態 `button-primary-active` は `` (#242424) に移行します。</p>
-<p>_**`button-secondary`** — ヘアラインの輪郭を持つ白いボタン。背景__CODEBCK_733___、テキスト__CODEBCK_734___、1ピクセルのヘアライン境界線、プライマリと同じパディング+高さ+半径。</p>
-<p>**`button-icon-circular`** — 36 × 36 ピクセルの円形アイコン ボタン。背景__CODEBCK_736___、ヘアライン枠、インク色のアイコン。共有、「もっと見る」、カルーセル矢印に使用されます。</p>
-<p>**`button-text-link`** — インライン テキスト ボタン、背景なし。 上部ナビゲーションの「サインイン」とカード内のインライン CTA リンクに使用されます。</p>
-<p>**`text-link`** — `` のインライン本文リンク (ブランドはインライン リンクをモノクロのままにしています)。ホバー時に下線が引かれます (ホバー禁止ポリシーに従って文書化されていませんが、文脈のために言及されています)。</p>
+<p><strong><code>button-primary</code></strong> — 署名のプライマリ CTA。背景 <code>{colors.primary}</code> (#111111)、テキスト <code>{colors.on-primary}</code>、タイプ <code>{typography.button}</code> (インター 14px / 600)、パディング 12px × 20px、高さ 40px、丸め <code>{rounded.md}</code> (8px)。アクティブ状態 <code>button-primary-active</code> は <code>{colors.primary-active}</code> (#242424) に移行します。</p>
+<p><strong><code>button-secondary</code></strong> — ヘアラインの輪郭を持つ白いボタン。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルのヘアライン境界線、プライマリと同じパディング+高さ+半径。</p>
+<p><strong><code>button-icon-circular</code></strong> — 36 × 36 ピクセルの円形アイコン ボタン。背景<code>{colors.canvas}</code>、ヘアライン枠、インク色のアイコン。共有、「もっと見る」、カルーセル矢印に使用されます。</p>
+<p><strong><code>button-text-link</code></strong> — インライン テキスト ボタン、背景なし。 上部ナビゲーションの「サインイン」とカード内のインライン CTA リンクに使用されます。</p>
+<p><strong><code>text-link</code></strong> — <code>{colors.ink}</code> のインライン本文リンク (ブランドはインライン リンクをモノクロのままにしています)。ホバー時に下線が引かれます (ホバー禁止ポリシーに従って文書化されていませんが、文脈のために言及されています)。</p>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`hero-band`** — 7 ～ 5 グリッドの白いキャンバスのヒーロー: 左側に h1 + 小見出し + ボタンの行、右側に ``。垂直パディング `` (96px).</p>
-<p>**`hero-app-mockup-card`** — カレンダー グリッド、タイムスロット、および主要な [確認] ボタンが内部にある実際の Cal.com 予約ウィジェットを示す、より大きな製品 UI モックアップ カード。背景 ``、1 ピクセルのヘアライン境界線、丸みを帯びた `` (16 ピクセル)、微妙なドロップ シャドウ。主人公の右側のアーティファクトとして使用されます。</p>
-<p>_**`feature-card`** — 3 アップ機能グリッドで使用されます (「私たちを使えば、予定のスケジュール設定が簡単です」)。背景__CODEBCK_747___ (#f5f5f5)、丸め__CODEBCK_748___ (12ピクセル)、内部パディング__CODEBCK_749___ (32ピクセル)。上部に小さなアイコン、__CODEBCK_750___ の見出し、__CODEBCK_751___.</p> の本文の説明が表示されます。
-<p>_**`feature-icon-card`** — 低密度バンドの 4 アップ フィーチャ グリッドで使用される、より単純なカードのバリアント。ヘアライン枠付きの背景__CODEBCK_753___、丸みを帯びた__CODEBCK_754___、パディング__CODEBCK_755___ (24ピクセル)。小さなアイコン、__CODEBCK_756___ タイトル、短い説明が表示されます。</p>
-<p>_**`product-mockup-card`** — 実際の Cal.com 製品 UI フラグメント (ワークフロー エディター、カレンダー グリッド、統合グリッド、自動化フロー) を示すカード。背景__CODEBCK_758___、角丸__CODEBCK_759___、パディング__CODEBCK_760___ (24ピクセル)。内部の製品 UI には独自の内部クロムがあります。これらのカードは製品を表示するものであり、製品の周囲を装飾するものではありません。</p>
-<p>**`testimonial-card`** — 顧客見積グリッドで使用されます。背景__CODEBCK_762___、角丸__CODEBCK_763___、パディング__CODEBCK_764___ (24ピクセル)。一番上の行には `` + 名前 + 役割が含まれます。以下は__CODEBCK_766___.</p>の証言の引用です。
-<p>**`pricing-tier-card`** — 標準層カード。背景__CODEBCK_768___、角丸__CODEBCK_769___、パディング__CODEBCK_770___ (32ピクセル)。 `` にプラン名、__CODEBCK_772___ に価格、_`` に機能チェックリスト、そして下部に `` が表示されます。</p>
-<p>_**`pricing-tier-card-featured`** — 注目の層 (通常は「Teams」)。背景が__CODEBCK_776___ (#101010)に反転し、テキストが__CODEBCK_777___に反転します。暗い表面は注目層の信号です。アクセントの境界線、バッジ、スケールのシフトはありません。</p>
+<p><strong><code>hero-band</code></strong> — 7 ～ 5 グリッドの白いキャンバスのヒーロー: 左側に h1 + 小見出し + ボタンの行、右側に <code>{component.hero-app-mockup-card}</code>。垂直パディング <code>{spacing.section}</code> (96px).</p>
+<p><strong><code>hero-app-mockup-card</code></strong> — カレンダー グリッド、タイムスロット、および主要な [確認] ボタンが内部にある実際の Cal.com 予約ウィジェットを示す、より大きな製品 UI モックアップ カード。背景 <code>{colors.canvas}</code>、1 ピクセルのヘアライン境界線、丸みを帯びた <code>{rounded.xl}</code> (16 ピクセル)、微妙なドロップ シャドウ。主人公の右側のアーティファクトとして使用されます。</p>
+<p><strong><code>feature-card</code></strong> — 3 アップ機能グリッドで使用されます (「私たちを使えば、予定のスケジュール設定が簡単です」)。背景<code>{colors.surface-card}</code> (#f5f5f5)、丸め<code>{rounded.lg}</code> (12ピクセル)、内部パディング<code>{spacing.xl}</code> (32ピクセル)。上部に小さなアイコン、<code>{typography.title-md}</code> の見出し、<code>{typography.body-md}</code>.</p> の本文の説明が表示されます。
+<p><strong><code>feature-icon-card</code></strong> — 低密度バンドの 4 アップ フィーチャ グリッドで使用される、より単純なカードのバリアント。ヘアライン枠付きの背景<code>{colors.canvas}</code>、丸みを帯びた<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。小さなアイコン、<code>{typography.title-sm}</code> タイトル、短い説明が表示されます。</p>
+<p><strong><code>product-mockup-card</code></strong> — 実際の Cal.com 製品 UI フラグメント (ワークフロー エディター、カレンダー グリッド、統合グリッド、自動化フロー) を示すカード。背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。内部の製品 UI には独自の内部クロムがあります。これらのカードは製品を表示するものであり、製品の周囲を装飾するものではありません。</p>
+<p><strong><code>testimonial-card</code></strong> — 顧客見積グリッドで使用されます。背景<code>{colors.surface-card}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。一番上の行には <code>{component.avatar-circle}</code> + 名前 + 役割が含まれます。以下は<code>{typography.body-md}</code>.</p>の証言の引用です。
+<p><strong><code>pricing-tier-card</code></strong> — 標準層カード。背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code> (32ピクセル)。 <code>{typography.title-lg}</code> にプラン名、<code>{typography.display-sm}</code> に価格、_<code>{typography.body-md}</code> に機能チェックリスト、そして下部に <code>{component.button-primary}</code> が表示されます。</p>
+<p><strong><code>pricing-tier-card-featured</code></strong> — 注目の層 (通常は「Teams」)。背景が<code>{colors.surface-dark}</code> (#101010)に反転し、テキストが<code>{colors.on-dark}</code>に反転します。暗い表面は注目層の信号です。アクセントの境界線、バッジ、スケールのシフトはありません。</p>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** — 標準のテキスト入力。背景__CODEBCK_779___、テキスト__CODEBCK_780___、タイプ__CODEBCK_781___、丸め__CODEBCK_782___ (8ピクセル)、パディング10ピクセル×14ピクセル、高さ40ピクセル。 ``.</p> の 1 ピクセルのヘアライン境界線
-<p>_**`text-input-focused`** — フォーカス状態。境界線を太くするか、__CODEBCK_785___ に移動して強調します。</p>
+<p><strong><code>text-input</code></strong> — 標準のテキスト入力。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.body-md}</code>、丸め<code>{rounded.md}</code> (8ピクセル)、パディング10ピクセル×14ピクセル、高さ40ピクセル。 <code>{colors.hairline}</code>.</p> の 1 ピクセルのヘアライン境界線
+<p><strong><code>text-input-focused</code></strong> — フォーカス状態。境界線を太くするか、<code>{colors.ink}</code> に移動して強調します。</p>
 <h4 class="md-h4">タグ/バッジ</h4>
-<p>**`badge-pill`** — カテゴリ タグ (「製品」、「記事」、「新規」) およびパステル塗りつぶしのアバター代替品に使用される小さな錠剤ラベル。背景 `` またはバッジ パステルの 1 つ (``、__CODEBCK_789___ など)、テキスト ``、タイプ `` (13px / 500)、角丸 ``、パディング 4 ピクセル × 12px.</p>
-<p>**`avatar-circle`** — 直径 36 ピクセル、丸みを帯びた ``。 写真または__CODEBCK_795___.</p>のイニシャルを含むパステル塗りつぶしを保持します。
-<p>_**`rating-stars`** — `` (#fb923c) のインライン星評価。証言アバターの近くを使用して、5 つ星の満足度スコアを表示します。</p>
+<p><strong><code>badge-pill</code></strong> — カテゴリ タグ (「製品」、「記事」、「新規」) およびパステル塗りつぶしのアバター代替品に使用される小さな錠剤ラベル。背景 <code>{colors.surface-card}</code> またはバッジ パステルの 1 つ (<code>{colors.badge-orange}</code>、<code>{colors.badge-pink}</code> など)、テキスト <code>{colors.ink}</code>、タイプ <code>{typography.caption}</code> (13px / 500)、角丸 <code>{rounded.pill}</code>、パディング 4 ピクセル × 12px.</p>
+<p><strong><code>avatar-circle</code></strong> — 直径 36 ピクセル、丸みを帯びた <code>{rounded.full}</code>。 写真または<code>{typography.caption}</code>.</p>のイニシャルを含むパステル塗りつぶしを保持します。
+<p><strong><code>rating-stars</code></strong> — <code>{colors.badge-orange}</code> (#fb923c) のインライン星評価。証言アバターの近くを使用して、5 つ星の満足度スコアを表示します。</p>
 <h4 class="md-h4">タブ/フィルター</h4>
-<p>**`category-tab`** + **`category-tab-active`** — nav-pill-group 内で使用されます。非アクティブ: 背景は透明、__CODEBCK_800___ テキスト。アクティブ: `` 背景、__CODEBCK_802___ テキスト、錠剤グループ ラッパー内の微妙なドロップ シャドウ。パディング 8 ピクセル × 14 ピクセル、角丸 ``.</p>
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — nav-pill-group 内で使用されます。非アクティブ: 背景は透明、<code>{colors.muted}</code> テキスト。アクティブ: <code>{colors.canvas}</code> 背景、<code>{colors.ink}</code> テキスト、錠剤グループ ラッパー内の微妙なドロップ シャドウ。パディング 8 ピクセル × 14 ピクセル、角丸 <code>{rounded.md}</code>.</p>
 <h4 class="md-h4">CTA / フッター</h4>
-<p>_**`cta-band-light`** — プレフッターの「よりスマートでシンプルなスケジューリング」CTA カード。背景__CODEBCK_805___、角丸__CODEBCK_806___、パディング__CODEBCK_807___ (48ピクセル)。 `` に h2、サブライン、__CODEBCK_809___ を中央に配置します。</p>
-<p>**`footer`** — すべてのページを閉じるダークネイビーのフッター。背景__CODEBCK_811___ (#101010)、テキスト__CODEBCK_812___。デスクトップ上の製品/ソリューション/会社/リソースをカバーする 4 列のリンク リスト。垂直パディング64ピクセル。 Cal.com のワードマークは、__CODEBCK_813___ の左上にあります。フッターは、すべてのページで唯一の暗い面です。意図的に反転することで、ページが視覚的に閉じられます。</p>
+<p><strong><code>cta-band-light</code></strong> — プレフッターの「よりスマートでシンプルなスケジューリング」CTA カード。背景<code>{colors.surface-card}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code> (48ピクセル)。 <code>{typography.display-sm}</code> に h2、サブライン、<code>{component.button-primary}</code> を中央に配置します。</p>
+<p><strong><code>footer</code></strong> — すべてのページを閉じるダークネイビーのフッター。背景<code>{colors.surface-dark}</code> (#101010)、テキスト<code>{colors.on-dark-soft}</code>。デスクトップ上の製品/ソリューション/会社/リソースをカバーする 4 列のリンク リスト。垂直パディング64ピクセル。 Cal.com のワードマークは、<code>{colors.on-dark}</code> の左上にあります。フッターは、すべてのページで唯一の暗い面です。意図的に反転することで、ページが視覚的に閉じられます。</p>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_814___ (#111111) はプライマリ CTA および h1/h2 タイプ用に予約してください。 Cal.com のボタンは青ではなく、ほぼ黒です。</li>
+<li><code>{colors.primary}</code> (#111111) はプライマリ CTA および h1/h2 タイプ用に予約してください。 Cal.com のボタンは青ではなく、ほぼ黒です。</li>
 <li>すべての表示見出しに Cal Sans を使用します。インターボディと組み合わせます。境界を曖昧にしないでください。</li>
 <li>表示サイズに負の文字間隔を適用します (-0.5 ～ -2px)。 Cal Sans がなければ、ブランド外と見なされます。</li>
-<li>__CODEBCK_815___ (ライトグレー) と `` (クロム付き白) を意図的に使用します。グレーのカードは「抽象的な特徴の主張」を示し、白いカードは「実際の製品を見てください」ことを示します。</li>
+<li><code>{component.feature-card}</code> (ライトグレー) と <code>{component.product-mockup-card}</code> (クロム付き白) を意図的に使用します。グレーのカードは「抽象的な特徴の主張」を示し、白いカードは「実際の製品を見てください」ことを示します。</li>
 <li>マーケティング カード内に実際の製品 UI フラグメントを埋め込みます。製品自体を表示できる場合は、製品のマーケティング用イラストを描かないでください。</li>
 <li>_アバターの円は 36 ピクセル、完全な円、場合によってはパステルの塗りつぶしを維持してください。アバターは、バッジ パステルが表示される唯一の場所です。</li>
-<li>グループ化されたサブナビゲーション セグメントには `` を使用します。ピルインピル治療は特徴的です。</li>
+<li>グループ化されたサブナビゲーション セグメントには <code>{component.nav-pill-group}</code> を使用します。ピルインピル治療は特徴的です。</li>
 <li>すべてのページを暗いフッターで終了します。明から暗への移行は編集リズムの一部です。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
-<li>プライマリ CTA ではアクセント カラー (``、バッジ パステル) を使用しないでください。システムはアクション層がモノクロです。</li>
+<li>プライマリ CTA ではアクセント カラー (<code>{colors.brand-accent}</code>、バッジ パステル) を使用しないでください。システムはアクション層がモノクロです。</li>
 <li>600 を超える体重を太字で表示しないでください。700 の Cal Sans は大げさだと思われます。</li>
-<li>カードでは `` (16 ピクセル) を超える丸みを帯びた半径を使用しないでください。より大きな半径は、プロの予約ソフトウェアではなく、消費者向けアプリとして読み取られます。</li>
+<li>カードでは <code>{rounded.xl}</code> (16 ピクセル) を超える丸みを帯びた半径を使用しないでください。より大きな半径は、プロの予約ソフトウェアではなく、消費者向けアプリとして読み取られます。</li>
 <li>フッターと注目の価格帯以外の場所にダーク サーフェス カードを配置しないでください。暗い表面は意図的な、希少な信号です。</li>
 <li>_同じサーフェス モードを 2 つの連続したバンドで繰り返さないでください。 Cal.com のペースは、白→ライトグレー→白→製品モックアップカード→白→ダークフッターとなります。</li>
 <li>システムがすでにエンコードしているものを超えてホバー状態のスタイルを追加しないでください。押すとプライマリが暗くなります。他には何も変わりません。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 768px | Hamburger nav; hero h1 64→32px; hero-app-mockup-card stacks below content; feature grids 1-up; pricing 1-up; footer 4 cols → 1 |</p>
-<p>|タブレット | 768–1024ピクセル |上部のナビゲーションは水平を保ちますが、締め付けられます。 nav-pill-group ラップ;フィーチャーカード 2 アップ。価格設定 2 アップ |</p>
-<p>|デスクトップ | 1024–1440ピクセル |すべてのメニュー項目を備えた完全なトップナビゲーション。 3アップのフィーチャーカード。 4 段階の価格帯 |</p>
-<p>|ワイド | > 1440ピクセル |デスクトップと同じですが、より外側に呼吸するスペースがあります。コンテンツの最大幅の上限は 1200 ピクセル |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 768px</td><td>Hamburger nav; hero h1 64→32px; hero-app-mockup-card stacks below content; feature grids 1-up; pricing 1-up; footer 4 cols → 1</td></tr><tr><td>タブレット</td><td>768–1024ピクセル</td><td>上部のナビゲーションは水平を保ちますが、締め付けられます。 nav-pill-group ラップ;フィーチャーカード 2 アップ。価格設定 2 アップ</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>すべてのメニュー項目を備えた完全なトップナビゲーション。 3アップのフィーチャーカード。 4 段階の価格帯</td></tr><tr><td>ワイド</td><td>> 1440ピクセル</td><td>デスクトップと同じですが、より外側に呼吸するスペースがあります。コンテンツの最大幅の上限は 1200 ピクセル</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
-<li>`` 少なくとも 40 × 40 ピクセル</li>
-<li>`` は正確に 36 × 36 です。WCAG の 44 × 44 よりわずかに下回りますが、中央に配置されたアイコンと全円のシルエットがそれを補います。</li>
-<li>`` 高さは 40 ピクセルです。</li>
-nav-pill-group 内でレンダリングされた <li>`` には 8 × 14 パディングがあります。有効なタップ領域は周囲の錠剤と 44 ピクセル以上の範囲に収まります。</li>
+<li><code>{component.button-primary}</code> 少なくとも 40 × 40 ピクセル</li>
+<li><code>{component.button-icon-circular}</code> は正確に 36 × 36 です。WCAG の 44 × 44 よりわずかに下回りますが、中央に配置されたアイコンと全円のシルエットがそれを補います。</li>
+<li><code>{component.text-input}</code> 高さは 40 ピクセルです。
+nav-pill-group 内でレンダリングされた </li><li><code>{component.category-tab}</code> には 8 × 14 パディングがあります。有効なタップ領域は周囲の錠剤と 44 ピクセル以上の範囲に収まります。</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>__HTMLTAG_573___ で上部のナビゲーションが折りたたまれてハンバーガーになります
-<li>ヒーロー バンドの 7-5 グリッドは、モバイルでは単一列に折りたたまれます。最初に h1 + 小見出し + ボタン、次に下のアプリ モックアップ カードです。</li>
+<li>&lt; 768px; menu opens as a full-screen sheet. で上部のナビゲーションが折りたたまれてハンバーガーになります
+</li><li>ヒーロー バンドの 7-5 グリッドは、モバイルでは単一列に折りたたまれます。最初に h1 + 小見出し + ボタン、次に下のアプリ モックアップ カードです。</li>
 <li>フィーチャ グリッドは、カードを縮小するのではなく、列を削減します。</li>
 <li>_価格帯カードは 4 → 2 → 1 に崩壊します。注目層のダーク サーフェスは、どのブレークポイントでも視覚的に明確なままです。</li>
 <li>セグメントが水平に収まらない場合、Nav-pill-group はタブレット上で複数行に折り返されます。</li>
@@ -489,20 +461,20 @@ nav-pill-group 内でレンダリングされた <li>`` には 8 × 14 パディ
 <li>ヒーロー アプリのモックアップ カードはモバイルでも比例して拡大縮小されます。カレンダー グリッドは読みやすいままです。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キーを直接参照します (``、__CODEBCK_825___)。</p>
-<p>2.既存のコンポーネントのバリアント (`-active`、__CODEBCK_827___、__CODEBCK_828___) は、__CODEBCK_829___.</p> の個別のエントリとして存在します。
-<p>3.どこでも `` を使用します。16 進数をインライン化しないでください。</p>
+<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キーを直接参照します (<code>{component.feature-card}</code>、<code>{component.pricing-tier-card-featured}</code>)。</p>
+<p>2.既存のコンポーネントのバリアント (<code>-active</code>、<code>-disabled</code>、<code>-focused</code>) は、<code>components:</code>.</p> の個別のエントリとして存在します。
+<p>3.どこでも <code>{token.refs}</code> を使用します。16 進数をインライン化しないでください。</p>
 <p>4.決してホバーを文書化しないでください。デフォルトおよびアクティブ/押された状態のみ。</p>
 <p>5.見出しは Cal Sans 600 のままで、負の文字間隔で表示されます。ボディはインター400のまま。トリニティはブレません。</p>
 <p>6.暗いフッターは、ほとんどのページで唯一の暗い面です。他のダーク カードを気軽に追加しないでください。</p>
 <p>7.強調に迷った場合は、太字の Cal Sans の前に、Cal Sans を大きくしてください。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
-<li>デムブラント周波数アナライザーは__CODEBCK_831___をキャプチャしました — Cal.comは、ほとんどのCTAを__CODEBCK_833___タグではなくスタイル付き__CODEBCK_832___リンク要素としてレンダリングしますが、デムブラントのボタンセレクターはこれをキャプチャしません。 ボタン スタイルは、スクリーンショットのグラウンド トゥルース + 標準の Cal Sans / Inter ベースラインから文書化されています。</li>
-<li>_Cal Sans は Cal.com にライセンスされており、パブリック Web フォントとしては利用できません。代替案については、タイポグラフィのセクションに記載されています。</li>
+<li>デムブラント周波数アナライザーは<code>Buttons: 0 variants</code>をキャプチャしました — Cal.comは、ほとんどのCTAを<code>&lt;a&gt;</code>タグではなくスタイル付き<code>&lt;button&gt;</code>リンク要素としてレンダリングしますが、デムブラントのボタンセレクターはこれをキャプチャしません。 ボタン スタイルは、スクリーンショットのグラウンド トゥルース + 標準の Cal Sans / Inter ベースラインから文書化されています。</li>
+<li>Cal Sans は Cal.com にライセンスされており、パブリック Web フォントとしては利用できません。代替案については、タイポグラフィのセクションに記載されています。</li>
 <li>バッジ パステル セット (オレンジ / ピンク / バイオレット / エメラルド) は、観察されたアバターの塗りつぶしの色から文書化されています。正確な 16 進値は季節によって変化する可能性があります。</li>
 <li>アニメーションと遷移のタイミング (カレンダー スロット ピッカー、スケジュール確認、統合グリッドのホバー表示) は対象外です。</li>
-<li>__CODEBCK_834___ を超えるフォーム検証状態は抽出されません。エラー/成功状態を確認するにはサインアップまたは予約フローが必要です。</li>
+<li><code>{component.text-input-focused}</code> を超えるフォーム検証状態は抽出されません。エラー/成功状態を確認するにはサインアップまたは予約フローが必要です。</li>
 <li>実際の予約ウィジェット画面 (cal.com/{username}) は製品であり、マーケティング画面ではありません。その仕様は範囲外です。</li>
 <li>_紹介セクションのアバター写真には、写真の代わりにイニシャルがパステル調の円形で塗りつぶされることがあります。両方の処理が同じページに共存します。</li>
 </ul></div>
@@ -514,10 +486,8 @@ nav-pill-group 内でレンダリングされた <li>`` には 8 × 14 パディ
   <div class="body-section">
     <div><h3 class="md-h3">Industry Context</h3>
     <p>In the landscape of modern digital products, Cal's design system stands out for its distinctive visual identity. Compared to peers, Cal invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
-    <h3 class="md-h3">Industry Context</h3>
-    <p>In the landscape of modern digital products, Cal's design system stands out for its distinctive visual identity. Compared to peers, Cal invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
-    <h3 class="md-h3">Industry Context</h3>
-    <p>In the landscape of modern digital products, Cal's design system stands out for its distinctive visual identity. Compared to peers, Cal invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/zapier">Zapier Design System</a></li>
@@ -525,7 +495,7 @@ nav-pill-group 内でレンダリングされた <li>`` には 8 × 14 パディ
     <li><a href="/ja/companies/figma">Figma Design System</a></li>
     <li><a href="/ja/companies/slack">Slack Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -548,8 +518,8 @@ nav-pill-group 内でレンダリングされた <li>`` には 8 × 14 パディ
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Cal.com", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Cal.com에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Cal.comへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -578,8 +548,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

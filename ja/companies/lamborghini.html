@@ -151,6 +151,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -213,8 +218,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/lamborghini" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/lamborghini" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/lamborghini" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/lamborghini" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/lamborghini" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -231,7 +236,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Lamborghini デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="Lamborghini&#x27;s website is a cathedral of darkness — a digital stage where jet-black surfaces stretch infinitely and every element emerges from the void like a machine under a spotlight. Lamborghini Gold (#FFC000) and white are deployed with surgical precision against true black (#000000)." data-ko="" data-ja=""></p>
+    <p class="desc-text" data-lang-content data-en="Lamborghini&#x27;s website is a cathedral of darkness — a digital stage where jet-black surfaces stretch infinitely and every element emerges from the void like a machine under a spotlight. Lamborghini Gold (#FFC000) and white are deployed with surgical precision against true black (#000000)." data-ko="" data-ja="ランボルギーニのウェブサイトは暗闇の大聖堂です。漆黒の表面が無限に広がり、スポットライトを浴びた機械のようにあらゆる要素が虚空から現れるデジタル ステージです。ページはほぼ完全に黒です。">ランボルギーニのウェブサイトは暗闇の大聖堂です。漆黒の表面が無限に広がり、スポットライトを浴びた機械のようにあらゆる要素が虚空から現れるデジタル ステージです。ページはほぼ完全に黒です。</p>
   </div>
 </header>
 
@@ -299,17 +304,15 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Typography & Readability</h3>
     <p>Lamborghini selects <strong>LamboType</strong> as its primary typeface, a choice that reflects a distinctive brand personality. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Lamborghini's user experience.</p>
-    <h3 class="md-h3">Typography & Readability</h3>
-    <p>Lamborghini selects <strong>LamboType</strong> as its primary typeface, a choice that reflects a distinctive brand personality. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Lamborghini's user experience.</p>
-    <h3 class="md-h3">Typography & Readability</h3>
-    <p>Lamborghini selects <strong>LamboType</strong> as its primary typeface, a choice that reflects a distinctive brand personality. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Lamborghini's user experience.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/ferrari">Ferrari Design System</a></li>
     <li><a href="/ja/companies/renault">Renault Design System</a></li>
     <li><a href="/ja/companies/bugatti">Bugatti Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -334,8 +337,8 @@ const L10N = {
   ko: {"back":"&larr; 모든 디자인으로 돌아가기","color_palette":"컬러 팔레트","design_insights":"디자인 인사이트","typography":"타이포그래피","components":"컴포넌트","border_radius":"모서리 반경","design_philosophy":"디자인 철학","homepage_example":"홈페이지 예시","footer":"awesome-design-md 기반 &mdash; {count}개 디자인 시스템","features":"기능","sign_up":"무료 가입","explore":"탐색","learn_more":"자세히 알아보기","get_started":"시작하기","stats_users":"활성 사용자","stats_uptime":"가동률","products":"제품","articles":"기사","read_more":"더 읽기","spotlight":"스포트라이트"},
   ja: {"back":"&larr; すべてのデザインに戻る","color_palette":"カラーパレット","design_insights":"デザインインサイト","typography":"タイポグラフィ","components":"コンポーネント","border_radius":"ボーダー半径","design_philosophy":"デザイン哲学","homepage_example":"ホームページ例","footer":"awesome-design-md ベース &mdash; {count}のデザインシステム","features":"機能","sign_up":"無料登録","explore":"探索","learn_more":"詳細を見る","get_started":"始める","stats_users":"アクティブユーザー","stats_uptime":"稼働時間","products":"製品","articles":"記事","read_more":"続きを読む","spotlight":"スポットライト"}
 };
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -358,8 +361,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

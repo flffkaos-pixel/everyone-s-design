@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/figma" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/figma" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/figma" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/figma" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/figma" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Figma デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A confident black-and-white editorial frame interrupted by oversized, hand-cut pastel color blocks. The marketing canvas is rigorously monochrome — figmaSans variable type, pure white surfaces, pure black ink, pill-shaped CTAs — while each story section drops the page into a saturated lime, lavender, cream, mint, or pink panel that reads like a sticky note placed on a clean desk. The result is a d" data-ko="손으로 자른 대형 파스텔 컬러 블록이 자신감 넘치는 흑백 편집 프레임을 방해합니다. 마케팅 캔버스는 엄격한 단색(figmaSans 가변 유형, 순백색 표면, 순검정색 잉크, 알약 모양의 CTA)으로 구성되어 있으며, 각 스토리 섹션은 깨끗한 책상 위에 놓인 스티커 메모처럼 읽히는 강렬한 라임, 라벤더, 크림, 민트 또는 분홍색 패널에 페이지를 배치합니다. 그 결과 기술적인 동시에 즐거운 느낌을 주는 디자인 시스템, 즉 색상을 좋아하는 사람들이 만든 진지한 작업을 위한 도구가 탄생했습니다." data-ja="自信に満ちた白黒の編集フレームに、ハンドカットされた特大のパステル カラー ブロックが割り込まれています。マーケティング キャンバスは厳密にモノクロであり、figmaSans の可変タイプ、純白の表面、純黒のインク、丸薬の形の CTA で構成されていますが、ストーリーの各セクションではページが飽和したライム、ラベンダー、クリーム、ミント、またはピンクのパネルにドロップされ、きれいな机の上に置かれた付箋のように見えます。その結果、技術的でありながら楽しいデザイン システムが誕生しました。色を愛する人々によって作られた、本格的な作業のためのツールです。">自信に満ちた白黒の編集フレームに、ハンドカットされた特大のパステル カラー ブロックが割り込まれています。マーケティング キャンバスは厳密にモノクロであり、figmaSans の可変タイプ、純白の表面、純黒のインク、丸薬の形の CTA で構成されていますが、ストーリーの各セクションではページが飽和したライム、ラベンダー、クリーム、ミント、またはピンクのパネルにドロップされ、きれいな机の上に置かれた付箋のように見えます。その結果、技術的でありながら楽しいデザイン システムが誕生しました。色を愛する人々によって作られた、本格的な作業のためのツールです。</p>
+    <p class="desc-text" data-lang-content data-en="A confident black-and-white editorial frame interrupted by oversized, hand-cut pastel color blocks. The marketing canvas is rigorously monochrome — figmaSans variable type, pure white surfaces, pure black ink, pill-shaped CTAs — while each story section drops the page into a saturated lime, lavender, cream, mint, or pink panel that reads like a sticky note placed on a clean desk." data-ko="손으로 자른 대형 파스텔 컬러 블록이 자신감 넘치는 흑백 편집 프레임을 방해합니다. 마케팅 캔버스는 엄격한 단색(figmaSans 가변 유형, 순백색 표면, 순검정색 잉크, 알약 모양의 CTA)으로 구성되어 있으며, 각 스토리 섹션은 깨끗한 책상 위에 놓인 스티커 메모처럼 읽히는 강렬한 라임, 라벤더, 크림, 민트 또는 분홍색 패널에 페이지를 배치합니다. 그 결과 기술적인 동시에 즐거운 느낌을 주는 디자인 시스템, 즉 색상을 좋아하는 사람들이 만든 진지한 작업을 위한 도구가 탄생했습니다." data-ja="自信に満ちた白黒の編集フレームに、ハンドカットされた特大のパステル カラー ブロックが割り込まれています。マーケティング キャンバスは厳密にモノクロであり、figmaSans の可変タイプ、純白の表面、純黒のインク、丸薬の形の CTA で構成されていますが、ストーリーの各セクションではページが飽和したライム、ラベンダー、クリーム、ミント、またはピンクのパネルにドロップされ、きれいな机の上に置かれた付箋のように見えます。その結果、技術的でありながら楽しいデザイン システムが誕生しました。色を愛する人々によって作られた、本格的な作業のためのツールです。">自信に満ちた白黒の編集フレームに、ハンドカットされた特大のパステル カラー ブロックが割り込まれています。マーケティング キャンバスは厳密にモノクロであり、figmaSans の可変タイプ、純白の表面、純黒のインク、丸薬の形の CTA で構成されていますが、ストーリーの各セクションではページが飽和したライム、ラベンダー、クリーム、ミント、またはピンクのパネルにドロップされ、きれいな机の上に置かれた付箋のように見えます。その結果、技術的でありながら楽しいデザイン システムが誕生しました。色を愛する人々によって作られた、本格的な作業のためのツールです。</p>
   </div>
 </header>
 
@@ -277,276 +282,241 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>Figma のマーケティング キャンバスは、システム レベルでは、エディターのクリーンな白黒フレームです。クロム (トップ ナビゲーション、ボディ タイプ、フッター、プライマリ CTA) はモノクロです。見出しは、積極的なネガティブ トラッキングを備えた `figmaSans` で設定された特大の `` であり、ボディ コピーは同じ変数ファミリーのウェイト 320 ～ 340 の周りに浮かんでおり、小さなモノラル `` および `` ラベル (figmaMono、すべて大文字、ポジティブ トラッキング) がセクション マーカーとして機能します。すべての CTA は錠剤 — `` — であり、サイト全体の主なアクションは、同じ黒の `` と同じ白の `` を組み合わせたものです。</p>
-<p>このデザインをユニークにしているのは、これらのモノクロのブックエンド**の間**で起こっていることです。ページは、特大のパステルカラーの**カラーブロックセクション** (ライム、ラベンダー、クリーム、ミント、ピンク、コーラル、深いネイビー) に繰り返し落ちます。これらのセクションは、__CODEBCK_709___ のコーナーと__CODEBCK_710___ の内部パディングを備えたコンテンツ幅全体に広がっています。これらのブロックは、ストーリーテリングが存在する場所です。それらはカードに組み込まれたアクセントではありません。デザイナーがきれいな壁に巨大な付箋を並べるように、ビューポート全体に相当する垂直方向のスペースを占有します。 FigJam はパステルが最も多く含まれており、ホームページはフルセットを通して循環し、価格設定ページはライムの FAQ パネルで終わります。語彙は同じですが、ルートごとにリズムが異なります。</p>
+<p>Figma のマーケティング キャンバスは、システム レベルでは、エディターのクリーンな白黒フレームです。クロム (トップ ナビゲーション、ボディ タイプ、フッター、プライマリ CTA) はモノクロです。見出しは、積極的なネガティブ トラッキングを備えた , <code>{typography.display-xl}</code><code>figmaSans</code> で設定された特大の  であり、ボディ コピーは同じ変数ファミリーのウェイト 320 ～ 340 の周りに浮かんでおり、小さなモノラル <code>{typography.eyebrow}</code> および <code>{typography.caption}</code> ラベル (figmaMono、すべて大文字、ポジティブ トラッキング) がセクション マーカーとして機能します。すべての CTA は錠剤 — <code>{rounded.pill}</code> — であり、サイト全体の主なアクションは、同じ黒の <code>{components.button-primary}</code> と同じ白の <code>{components.button-secondary}</code> を組み合わせたものです。</p>
+<p>このデザインをユニークにしているのは、これらのモノクロのブックエンド<strong>の間</strong>で起こっていることです。ページは、特大のパステルカラーの<strong>カラーブロックセクション</strong> (ライム、ラベンダー、クリーム、ミント、ピンク、コーラル、深いネイビー) に繰り返し落ちます。これらのセクションは、<code>{rounded.lg}</code> のコーナーと<code>{spacing.xxl}</code> の内部パディングを備えたコンテンツ幅全体に広がっています。これらのブロックは、ストーリーテリングが存在する場所です。それらはカードに組み込まれたアクセントではありません。デザイナーがきれいな壁に巨大な付箋を並べるように、ビューポート全体に相当する垂直方向のスペースを占有します。 FigJam はパステルが最も多く含まれており、ホームページはフルセットを通して循環し、価格設定ページはライムの FAQ パネルで終わります。語彙は同じですが、ルートごとにリズムが異なります。</p>
 <p>これはコントラストに基づいて構築されたシステムです。モノクロ クロムによりカラー ブロックは装飾的ではなく意図的なものに感じられ、カラー ブロックによりモノクロ クロムはエンタープライズ SaaS ではなく編集用紙のように感じられます。密度は十分で、表示サイズに対して行の高さは厳しく、カラー ブロックや信頼性の高いタイポグラフィがすでに行っている作業を実行するために、インターフェイスは影やグラデーションに手を伸ばすことはありません。</p>
-<p>_**主な特徴:**</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>モノクロ システム コア: `` (黒) および `` (白) には、すべての CTA、すべての本文行、すべてのフッター リンクが含まれます。</li>
-<li>特大のパステル **カラーブロック セクション** (``、__CODEBCK_714___、__CODEBCK_715___、__CODEBCK_716___、__CODEBCK_717___、__CODEBCK_718___、__CODEBCK_719___) は、すべての長編の物語のリズムを定義しますページ。</li>
-<li>ピルは唯一のボタン形状です。テキスト CTA の場合は ``、アイコン ボタンの場合は `` です。どこにも四角いボタンがありません。</li>
-<li>`figmaSans` 異常に細かいウェイト増分 (320、330、340、450、480、540) で使用される可変書体 — タイプ システムは、複数のウェイト ファミリではなく、屈曲する単一の音声として読み取られます。</li>
+<li>モノクロ システム コア: <code>{colors.primary}</code> (黒) および <code>{colors.canvas}</code> (白) には、すべての CTA、すべての本文行、すべてのフッター リンクが含まれます。</li>
+<li>特大のパステル <strong>カラーブロック セクション</strong> (<code>{colors.block-lime}</code>、<code>{colors.block-lilac}</code>、<code>{colors.block-cream}</code>、<code>{colors.block-mint}</code>、<code>{colors.block-pink}</code>、<code>{colors.block-coral}</code>、<code>{colors.block-navy}</code>) は、すべての長編の物語のリズムを定義しますページ。</li>
+<li>ピルは唯一のボタン形状です。テキスト CTA の場合は <code>{rounded.pill}</code>、アイコン ボタンの場合は <code>{rounded.full}</code> です。どこにも四角いボタンがありません。</li>
+<li><code>figmaSans</code> 異常に細かいウェイト増分 (320、330、340、450、480、540) で使用される可変書体 — タイプ システムは、複数のウェイト ファミリではなく、屈曲する単一の音声として読み取られます。</li>
 <li>ディスプレイ サイズでの狭い負の文字間隔 (86 ピクセルで -1.72 ピクセル、64 ピクセルで -0.96 ピクセル) により、自信に満ちた編集リズムが生まれます。</li>
-<li>`figmaMono` カテゴリ ラベル、眉毛、およびキャプション用に予約されています。表示タイプと競合せずに分類にフラグを立てるため、常に大文字でポジティブなトラッキングを行います。</li>
+<li><code>figmaMono</code> カテゴリ ラベル、眉毛、およびキャプション用に予約されています。表示タイプと競合せずに分類にフラグを立てるため、常に大文字でポジティブなトラッキングを行います。</li>
 <li>カラーブロック ページのリズム (ホーム): 白のヒーロー → マーキー ストリップ → 白のフィーチャー → ライム システム ブロック → 海軍船舶製品ブロック → コーラル開発者ブロック → 白のテンプレート グリッド → 白のフッター。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <p>> ソース ページ: figma.com (ホーム)、/design/、/figjam/brainstorming-tool/、/pricing/、/contact/。</p>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>**黒** ({colors.primary}): システムのプライマリ。 すべての主要 CTA、すべての見出し、すべての本文行、マーキー ストリップ、暗いセクションの逆キャンバス。</li>
-<li>**白** ({colors.on-primary}): 黒い表面の反転テキスト。また、2 番目のピル ボタンの前景として使用されるキャンバスの色 (``)。</li>
-<li>**マゼンタ プロモーション** ({colors.accent-magenta}): プロモーション インライン ボタン用に予約された単一の飽和 CTA ピンク — たとえば、ライラック色の「Save your Spot」リリース ノート バナーに表示されます。ほとんど使用しないでください。セクションの色ではありません。</li>
+<li><strong>黒</strong> ({colors.primary}): システムのプライマリ。 すべての主要 CTA、すべての見出し、すべての本文行、マーキー ストリップ、暗いセクションの逆キャンバス。</li>
+<li><strong>白</strong> ({colors.on-primary}): 黒い表面の反転テキスト。また、2 番目のピル ボタンの前景として使用されるキャンバスの色 (<code>{components.button-secondary}</code>)。</li>
+<li><strong>マゼンタ プロモーション</strong> ({colors.accent-magenta}): プロモーション インライン ボタン用に予約された単一の飽和 CTA ピンク — たとえば、ライラック色の「Save your Spot」リリース ノート バナーに表示されます。ほとんど使用しないでください。セクションの色ではありません。</li>
 </ul>
 <h4 class="md-h4">表面</h4>
 <ul>
-<li>**キャンバス** ({colors.canvas}): デフォルトのページ背景とすべての白いカードの本文。</li>
-<li>**反転キャンバス** ({colors.inverse-canvas}): フッター、マーキー ストリップ、および「出荷製品」スタイルのストーリー セクションのサブセット。</li>
-<li>**Surface Soft** ({colors.surface-soft}): アイコン ボタン、テンプレート カード、フィーチャー イラスト タイルが白いキャンバス上に配置されるときに使用されるオフホワイトのタイル背景。</li>
-<li>**ヘアライン** ({colors.hairline}): フォーム入力、価格設定カード、および表の区切り線に 1 ピクセルの境界線を付けます。</li>
-<li>**ヘアライン ソフト** ({colors.hairline-soft}): さらに微妙な区切り線 - 比較表の行区切り文字とフッター列のルール。</li>
-<li>**ブロック ライム** ({colors.block-lime}): **システム/FAQ/お問い合わせフォーム**の特徴的なカラー ブロック。ホーム、価格設定、連絡先にわたって繰り返し発生します。</li>
-<li>**ライラックをブロック** ({colors.block-lilac}): `/design/` のヒーロー ブロック。インライン リリース ノートのプロモーション バナーも含まれます。</li>
-<li>**ブロック クリーム** ({colors.block-cream}): 柔らかく温かみのある背景 — FigJam ヒーロー ストリップ、テンプレート グリッド セクション。</li>
-<li>**ブロック ミント** ({colors.block-mint}): FigJam パステル セクション。</li>
-<li>**ブロック ピンク** ({colors.block-pink}): FigJam パステル セクション。</li>
-<li>**ブロック コーラル** ({colors.block-coral}): ホーム上の「製品の発送」コーラル ストーリー ブロック。</li>
-<li>**ブロック ネイビー** ({colors.block-navy}): 濃いインディゴのストーリー ブロック — フッターの上に暗い表面のみが表示されます。</li>
+<li><strong>キャンバス</strong> ({colors.canvas}): デフォルトのページ背景とすべての白いカードの本文。</li>
+<li><strong>反転キャンバス</strong> ({colors.inverse-canvas}): フッター、マーキー ストリップ、および「出荷製品」スタイルのストーリー セクションのサブセット。</li>
+<li><strong>Surface Soft</strong> ({colors.surface-soft}): アイコン ボタン、テンプレート カード、フィーチャー イラスト タイルが白いキャンバス上に配置されるときに使用されるオフホワイトのタイル背景。</li>
+<li><strong>ヘアライン</strong> ({colors.hairline}): フォーム入力、価格設定カード、および表の区切り線に 1 ピクセルの境界線を付けます。</li>
+<li><strong>ヘアライン ソフト</strong> ({colors.hairline-soft}): さらに微妙な区切り線 - 比較表の行区切り文字とフッター列のルール。</li>
+<li><strong>ブロック ライム</strong> ({colors.block-lime}): <strong>システム/FAQ/お問い合わせフォーム</strong>の特徴的なカラー ブロック。ホーム、価格設定、連絡先にわたって繰り返し発生します。</li>
+<li><strong>ライラックをブロック</strong> ({colors.block-lilac}): <code>/design/</code> のヒーロー ブロック。インライン リリース ノートのプロモーション バナーも含まれます。</li>
+<li><strong>ブロック クリーム</strong> ({colors.block-cream}): 柔らかく温かみのある背景 — FigJam ヒーロー ストリップ、テンプレート グリッド セクション。</li>
+<li><strong>ブロック ミント</strong> ({colors.block-mint}): FigJam パステル セクション。</li>
+<li><strong>ブロック ピンク</strong> ({colors.block-pink}): FigJam パステル セクション。</li>
+<li><strong>ブロック コーラル</strong> ({colors.block-coral}): ホーム上の「製品の発送」コーラル ストーリー ブロック。</li>
+<li><strong>ブロック ネイビー</strong> ({colors.block-navy}): 濃いインディゴのストーリー ブロック — フッターの上に暗い表面のみが表示されます。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** ({colors.ink}): すべての見出し、本文、およびキャプション タイプがライト サーフェス上にあります。マーケティングにおいて、これより柔らかいミッドグレーのテキストの役割はありません。ボディコピーは常に黒でウェイト 320 ～ 340 であり、ウェイト (不透明度ではなく) によって階層が決まります。</li>
-<li>**反転インク** ({colors.inverse-ink}): 逆キャンバス表面 (フッター、マーキー ストリップ、ネイビー カラー ブロック) に入力します。</li>
-<li>**オン反転ソフト** ({colors.on-inverse-soft}): 暗いセクションに対する円形のアイコン ボタンの表面に、最大 16% の不透明度で白が使用されます (トークンは基本色をキャプチャし、半透明はレンダリング時に適用されます)。</li>
+<li><strong>インク</strong> ({colors.ink}): すべての見出し、本文、およびキャプション タイプがライト サーフェス上にあります。マーケティングにおいて、これより柔らかいミッドグレーのテキストの役割はありません。ボディコピーは常に黒でウェイト 320 ～ 340 であり、ウェイト (不透明度ではなく) によって階層が決まります。</li>
+<li><strong>反転インク</strong> ({colors.inverse-ink}): 逆キャンバス表面 (フッター、マーキー ストリップ、ネイビー カラー ブロック) に入力します。</li>
+<li><strong>オン反転ソフト</strong> ({colors.on-inverse-soft}): 暗いセクションに対する円形のアイコン ボタンの表面に、最大 16% の不透明度で白が使用されます (トークンは基本色をキャプチャし、半透明はレンダリング時に適用されます)。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**サクセス グリーン** ({colors.semantic-success}): 価格に関する比較表のチェックマーク。サーフェスではなく、グリフの塗りつぶしとして使用されます。</li>
-<li>**オーバーレイ スクリム** ({colors.overlay-scrim}): モーダル/ビデオ オーバーレイ サーフェスの背後で最大 60% の不透明度で黒が使用されます (トークンはベースをキャプチャし、不透明度はレンダリング時に適用されます)。</li>
+<li><strong>サクセス グリーン</strong> ({colors.semantic-success}): 価格に関する比較表のチェックマーク。サーフェスではなく、グリフの塗りつぶしとして使用されます。</li>
+<li><strong>オーバーレイ スクリム</strong> ({colors.overlay-scrim}): モーダル/ビデオ オーバーレイ サーフェスの背後で最大 60% の不透明度で黒が使用されます (トークンはベースをキャプチャし、不透明度はレンダリング時に適用されます)。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
 <ul>
-<li>**figmaSans** — Figma 独自の可変書体。フォールバック スタック `figmaSans Fallback, SF Pro Display, system-ui, helvetica`。可変ウェイト軸は、異常に細かい増分 (320、330、340、450、480、540、700) で実行されます。設計システムは、段階的なウェイト ファミリではなく、単一の音声変調として読み取ります。</li>
-<li>**figmaMono** — 独自の等空間。フォールバック__CODEBCK_727___。 眉毛のラベルとキャプションにのみ使用され、常に大文字で、文字間隔は正の値になります。</li>
+<li><strong>figmaSans</strong> — Figma 独自の可変書体。フォールバック スタック <code>figmaSans Fallback, SF Pro Display, system-ui, helvetica</code>。可変ウェイト軸は、異常に細かい増分 (320、330、340、450、480、540、700) で実行されます。設計システムは、段階的なウェイト ファミリではなく、単一の音声変調として読み取ります。</li>
+<li><strong>figmaMono</strong> — 独自の等空間。フォールバック<code>figmaMono Fallback, SF Mono, menlo</code>。 眉毛のラベルとキャプションにのみ使用され、常に大文字で、文字間隔は正の値になります。</li>
 </ul>
-<p>OpenType `kern` はすべての役割にわたって有効です。</p>
+<p>OpenType <code>kern</code> はすべての役割にわたって有効です。</p>
 <h4 class="md-h4">階層_</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 86ピクセル | 340 | 1.00 | -1.72ピクセル |ヒーローの見出し (ホーム、FigJam) |</p>
-<p>| `` | 64ピクセル | 340 | 1.10 | -0.96ピクセル |セクション冒頭の見出し |</p>
-<p>| `` | 26ピクセル | 540 | 1.35 | -0.26ピクセル |カラーブロック内のストーリーブロックのタイトル |</p>
-<p>| `` | 26ピクセル | 340 | 1.35 | -0.26ピクセル |見出しに近い規模の長いイントロ段落 |</p>
-<p>| `` | 24ピクセル | 700 | 1.45 | 0 |価格帯のタイトル、機能カードのタイトル |</p>
-<p>| `` | 20ピクセル | 330 | 1.40 | -0.14ピクセル |ヒーローの本文のコピー、お問い合わせフォームのラベル |</p>
-<p>| `` | 18ピクセル | 320 | 1.45 | -0.26ピクセル |デフォルトの本文 |</p>
-<p>| `` | 16ピクセル | 330 | 1.45 | -0.14ピクセル |カード本文、フッター リンク リスト |</p>
-<p>| `` | 20ピクセル | 480 | 1.40 | -0.10ピクセル |インラインリンクの強調 |</p>
-<p>| `` | 20ピクセル | 480 | 1.40 | -0.10ピクセル |すべてのピル ボタン (プライマリおよびセカンダリ) |</p>
-<p>| `` | 18ピクセル | 400 | 1.30 | 0.54ピクセル | figmaMono 大文字セクション眉毛 |</p>
-<p>| `` | 12ピクセル | 400 | 1.00 | 0.60ピクセル | figmaMono 大文字のキャプション、フッター列見出し |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>86ピクセル</td><td>340</td><td>1.00</td><td>-1.72ピクセル</td><td>ヒーローの見出し (ホーム、FigJam)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>64ピクセル</td><td>340</td><td>1.10</td><td>-0.96ピクセル</td><td>セクション冒頭の見出し</td></tr><tr><td><code>{typography.headline}</code></td><td>26ピクセル</td><td>540</td><td>1.35</td><td>-0.26ピクセル</td><td>カラーブロック内のストーリーブロックのタイトル</td></tr><tr><td><code>{typography.subhead}</code></td><td>26ピクセル</td><td>340</td><td>1.35</td><td>-0.26ピクセル</td><td>見出しに近い規模の長いイントロ段落</td></tr><tr><td><code>{typography.card-title}</code></td><td>24ピクセル</td><td>700</td><td>1.45</td><td>0</td><td>価格帯のタイトル、機能カードのタイトル</td></tr><tr><td><code>{typography.body-lg}</code></td><td>20ピクセル</td><td>330</td><td>1.40</td><td>-0.14ピクセル</td><td>ヒーローの本文のコピー、お問い合わせフォームのラベル</td></tr><tr><td><code>{typography.body}</code></td><td>18ピクセル</td><td>320</td><td>1.45</td><td>-0.26ピクセル</td><td>デフォルトの本文</td></tr><tr><td><code>{typography.body-sm}</code></td><td>16ピクセル</td><td>330</td><td>1.45</td><td>-0.14ピクセル</td><td>カード本文、フッター リンク リスト</td></tr><tr><td><code>{typography.link}</code></td><td>20ピクセル</td><td>480</td><td>1.40</td><td>-0.10ピクセル</td><td>インラインリンクの強調</td></tr><tr><td><code>{typography.button}</code></td><td>20ピクセル</td><td>480</td><td>1.40</td><td>-0.10ピクセル</td><td>すべてのピル ボタン (プライマリおよびセカンダリ)</td></tr><tr><td><code>{typography.eyebrow}</code></td><td>18ピクセル</td><td>400</td><td>1.30</td><td>0.54ピクセル</td><td>figmaMono 大文字セクション眉毛</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>1.00</td><td>0.60ピクセル</td><td>figmaMono 大文字のキャプション、フッター列見出し</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>**サイズではなくウェイトがボディ コピーの階層を伝えます。** ウェイト 330 の 20 ピクセルの段落がウェイト 480 の 20 ピクセルのリンクの隣に配置されます。目はスケールを変更せずに強調を読み取ります。</li>
-<li>**負の文字間隔はサイズに応じて調整されます。** Display-xl は -1.72px をプルします。小見出しは -0.26px のみをプルします。ボディコピーはほぼゼロのままです。その結果、本体サイズでの読みやすさを犠牲にすることなく、編集感覚の表示タイプが実現しました。</li>
-<li>**Mono は分類法であり、本文ではありません。** figmaMono は眉毛とキャプション用に予約されており、段落の設定には決して使用されません。</li>
-<li>**ディスプレイの行の高さはタイトに、本体はゆったりとしています。** ディスプレイのサイズは 1.00 ～ 1.10 です。ボディは1.40〜1.45を実行します。コントラストは、見出しがグラフィックであり、本文が読み物であることを強調しています。</li>
+<li><strong>サイズではなくウェイトがボディ コピーの階層を伝えます。</strong> ウェイト 330 の 20 ピクセルの段落がウェイト 480 の 20 ピクセルのリンクの隣に配置されます。目はスケールを変更せずに強調を読み取ります。</li>
+<li><strong>負の文字間隔はサイズに応じて調整されます。</strong> Display-xl は -1.72px をプルします。小見出しは -0.26px のみをプルします。ボディコピーはほぼゼロのままです。その結果、本体サイズでの読みやすさを犠牲にすることなく、編集感覚の表示タイプが実現しました。</li>
+<li><strong>Mono は分類法であり、本文ではありません。</strong> figmaMono は眉毛とキャプション用に予約されており、段落の設定には決して使用されません。</li>
+<li><strong>ディスプレイの行の高さはタイトに、本体はゆったりとしています。</strong> ディスプレイのサイズは 1.00 ～ 1.10 です。ボディは1.40〜1.45を実行します。コントラストは、見出しがグラフィックであり、本文が読み物であることを強調しています。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>figmaSans / figmaMono にアクセスせずに実装する場合、適切なオープンソース代替品は、サンの場合は **Inter** (または **Geist**)、モノの場合は **JetBrains Mono** (または **Geist Mono**) です。 可変ウェイトの Inter は、figmaSans が使用する細粒度のウェイト軸とほぼ一致しています。 Inter のわずかに高い x-height を補うために、行の高さを手動で ~0.02 下げて調整することを期待してください。</p>
+<p>figmaSans / figmaMono にアクセスせずに実装する場合、適切なオープンソース代替品は、サンの場合は <strong>Inter</strong> (または <strong>Geist</strong>)、モノの場合は <strong>JetBrains Mono</strong> (または <strong>Geist Mono</strong>) です。 可変ウェイトの Inter は、figmaSans が使用する細粒度のウェイト軸とほぼ一致しています。 Inter のわずかに高い x-height を補うために、行の高さを手動で ~0.02 下げて調整することを期待してください。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**ベースユニット**: 8px.</li>
-<li>**トークン (前付)**: `` 1px · `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>セクション内部のパディング: カラーブロック セクションの__CODEBCK_750___ (48ピクセル)。</li>
-<li>カード内部のパディング: 価格カードとテンプレート タイルの `` (24 ピクセル)。</li>
-<li>フォーム入力パディング: `` 縦 12 ピクセル、横 14 ピクセル</li>
-<li>ボタン パディング: ピル ボタンの場合は `` 垂直 8 ピクセル、水平 24 ピクセル `button-secondary` で抽出された非対称 `8px 18px 10px` は、錠剤の内側でタイプを光学的に微調整します。</li>
-<li>ユニバーサル リズム定数: `` (96px) — 主要なコンテンツ セクション間の垂直方向のギャップは、ホーム、価格設定、および FigJam ページにわたって保持されます。</li>
+<li><strong>ベースユニット</strong>: 8px.</li>
+<li><strong>トークン (前付)</strong>: <code>{spacing.hair}</code> 1px · <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li>セクション内部のパディング: カラーブロック セクションの<code>{spacing.xxl}</code> (48ピクセル)。</li>
+<li>カード内部のパディング: 価格カードとテンプレート タイルの <code>{spacing.lg}</code> (24 ピクセル)。</li>
+<li>フォーム入力パディング: <code>{spacing.sm}</code> 縦 12 ピクセル、横 14 ピクセル</li>
+<li>ボタン パディング: ピル ボタンの場合は <code>{spacing.xs}</code> 垂直 8 ピクセル、水平 24 ピクセル <code>{spacing.lg}</code> で抽出された非対称 <code>8px 18px 10px</code> は、錠剤の内側でタイプを光学的に微調整します。</li>
+<li>ユニバーサル リズム定数: , <code>button-secondary</code><code>{spacing.section}</code> (96px) — 主要なコンテンツ セクション間の垂直方向のギャップは、ホーム、価格設定、および FigJam ページにわたって保持されます。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>コンテンツの最大幅は約 1280 ピクセル (明示的なブレークポイントの 1 つ) で、サイドガターはデスクトップの `` からモバイルの `` まで拡大します。</li>
+<li>コンテンツの最大幅は約 1280 ピクセル (明示的なブレークポイントの 1 つ) で、サイドガターはデスクトップの <code>{spacing.xxl}</code> からモバイルの <code>{spacing.lg}</code> まで拡大します。</li>
 <li>デスクトップの価格比較と FigJam テンプレート ギャラリーの 3 列および 4 列のグリッド。</li>
-<li>カラー ブロック セクションは列グリッドを分割します。コンテンツの幅にまたがり、丸みを帯びた `` の角の内側に完全な裁ち落としがあり、その内側に見出しと本文の 1 つの編集列を配置します。</li>
+<li>カラー ブロック セクションは列グリッドを分割します。コンテンツの幅にまたがり、丸みを帯びた <code>{rounded.lg}</code> の角の内側に完全な裁ち落としがあり、その内側に見出しと本文の 1 つの編集列を配置します。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>_ホワイトスペースは、カラーブロックに意図的な印象を与えるために使用されます。各色のパネルと次のパネルの間で、ページは白いキャンバスに戻り、__CODEBCK_761___ という一息つきます。カラー ブロック内では、活字自体に十分なサイド マージン (多くの場合、ブロックの各辺の幅の 1/4 以上) が与えられるため、パネルはコピーの壁ではなく、ポスターとして読み取れます。</p>
+<p>_ホワイトスペースは、カラーブロックに意図的な印象を与えるために使用されます。各色のパネルと次のパネルの間で、ページは白いキャンバスに戻り、<code>{spacing.section}</code> という一息つきます。カラー ブロック内では、活字自体に十分なサイド マージン (多くの場合、ブロックの各辺の幅の 1/4 以上) が与えられるため、パネルはコピーの壁ではなく、ポスターとして読み取れます。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 (フラット) |影も境界線もありません |カラーブロックセクション、反転キャンバスフッター、ヒーローのデフォルト |</p>
-<p>| 1 (生え際) | `` の 1 ピクセル `` の境界線 |価格カード、フォーム入力、比較表のセル |</p>
-<p>| 2 (ソフトエレベーション) |微妙なドロップ シャドウ約 0 4px 16px rgba(0,0,0,0.06) |フローティング テンプレート タイル、ドロップダウン メニュー |</p>
-<p>| 3 (モーダル) |より強い影 + `` の後ろ |ビデオ/画像ライトボックス オーバーレイ |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影も境界線もありません</td><td>カラーブロックセクション、反転キャンバスフッター、ヒーローのデフォルト</td></tr><tr><td>1 (生え際)</td><td><code>{colors.hairline}</code> の 1 ピクセル <code>{colors.canvas}</code> の境界線</td><td>価格カード、フォーム入力、比較表のセル</td></tr><tr><td>2 (ソフトエレベーション)</td><td>微妙なドロップ シャドウ約 0 4px 16px rgba(0,0,0,0.06)</td><td>フローティング テンプレート タイル、ドロップダウン メニュー</td></tr><tr><td>3 (モーダル)</td><td>より強い影 + <code>{colors.overlay-scrim}</code> の後ろ</td><td>ビデオ/画像ライトボックス オーバーレイ</td></tr></tbody></table>
 <p>Figma のマーケティング システムは設計上影が薄いように設計されており、カラー ブロックが従来の立面図の代わりになります。ほとんどの SaaS サイトでは注意を引くために影付きの白いカードが使用されますが、Figma では飽和した背景パネルが使用されます。これにより、まれな実際の影 (クリーム セクションの上に浮かんでいるフローティング テンプレート カードなど) が注目に値する例外のように感じられます。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
-<li>**カラーブロック セクション** は、主要な深度デバイスです。 白いキャンバスからライム/ラベンダー/クリームへの変化がセクション区切りです。</li>
-<li>**FigJam の付箋スタイルのコンポーネント サムネイル** — ボード上のメモのように配置された、軸からわずかにずれたパステルの長方形 — カード スタックではなく、コラージュとして読み取れます。</li>
-<li>**埋め込まれた製品 UI モック** (Figma デザイン パネル、FigJam キャンバス スニペット) は、カラー ブロック上のフラットなコンポジションとして表示されます。内部の影は微妙で、モック内にとどまります。</li>
+<li><strong>カラーブロック セクション</strong> は、主要な深度デバイスです。 白いキャンバスからライム/ラベンダー/クリームへの変化がセクション区切りです。</li>
+<li><strong>FigJam の付箋スタイルのコンポーネント サムネイル</strong> — ボード上のメモのように配置された、軸からわずかにずれたパステルの長方形 — カード スタックではなく、コラージュとして読み取れます。</li>
+<li><strong>埋め込まれた製品 UI モック</strong> (Figma デザイン パネル、FigJam キャンバス スニペット) は、カラー ブロック上のフラットなコンポジションとして表示されます。内部の影は微妙で、モック内にとどまります。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 2ピクセル | Anchor / link decoration corners |</p>
-<p>| `` | 6ピクセル |小さなチップ、サブナビゲーション タブ |</p>
-<p>| `` | 8ピクセル |フォーム入力、リスト項目、画像フレーム |</p>
-<p>| `` | 24ピクセル |価格カード、カラーブロックセクション、大きな画像コンテナ |</p>
-<p>| `` | 32ピクセル |ヒーロー機能パネル、特大吹き出し |</p>
-<p>| `` | 50ピクセル |すべてのテキスト CTA (プライマリ、セカンダリ、タブ切り替え) |</p>
-<p>| `` | 9999ピクセル |円形のアイコン ボタン、比較表のチェックマーク グリフ |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>2ピクセル</td><td>Anchor / link decoration corners</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>小さなチップ、サブナビゲーション タブ</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>フォーム入力、リスト項目、画像フレーム</td></tr><tr><td><code>{rounded.lg}</code></td><td>24ピクセル</td><td>価格カード、カラーブロックセクション、大きな画像コンテナ</td></tr><tr><td><code>{rounded.xl}</code></td><td>32ピクセル</td><td>ヒーロー機能パネル、特大吹き出し</td></tr><tr><td><code>{rounded.pill}</code></td><td>50ピクセル</td><td>すべてのテキスト CTA (プライマリ、セカンダリ、タブ切り替え)</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>円形のアイコン ボタン、比較表のチェックマーク グリフ</td></tr></tbody></table>
 <h4 class="md-h4">写真とイラストの幾何学</h4>
 <ul>
-<li>画像フレームは__CODEBCK_772___ (8ピクセル)を使用します。フレンドリーに感じるには十分であり、編集として読むには十分保守的です。</li>
-<li>ホーム グリッド上のテンプレート サムネイルは、__CODEBCK_773___ タイル内に配置され、埋め込みプレビューの周りに__CODEBCK_774___ の内部パディングが施されます。</li>
-<li>FigJam パステル付箋コンポーネントのサムネイルには、実際の付箋紙を模倣した小さな `` コーナーが保存されています。</li>
+<li>画像フレームは<code>{rounded.md}</code> (8ピクセル)を使用します。フレンドリーに感じるには十分であり、編集として読むには十分保守的です。</li>
+<li>ホーム グリッド上のテンプレート サムネイルは、<code>{rounded.md}</code> タイル内に配置され、埋め込みプレビューの周りに<code>{spacing.md}</code> の内部パディングが施されます。</li>
+<li>FigJam パステル付箋コンポーネントのサムネイルには、実際の付箋紙を模倣した小さな <code>{rounded.sm}</code> コーナーが保存されています。</li>
 <li>マーケティング画面にアバター サークルは表示されません — Figma のマーケティングでは擬人化が避けられています。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 上部のナビゲーション、すべてのヒーロー、およびすべての最後の CTA に表示される黒い「無料で始めましょう」の錠剤。</p>
+<p><strong><code>button-primary</code></strong> — 上部のナビゲーション、すべてのヒーロー、およびすべての最後の CTA に表示される黒い「無料で始めましょう」の錠剤。</p>
 <ul>
-<li>背景__CODEBCK_777___、テキスト__CODEBCK_778___、入力__CODEBCK_779___、パディング10px 20px、丸め__CODEBCK_780___.</li>
-<li>押された状態は__CODEBCK_781___ (同じ表面。ライブ サイトは暗い塗りつぶしではなくマイクロスケールに依存します)。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button}</code>、パディング10px 20px、丸め<code>{rounded.pill}</code>.</li>
+<li>押された状態は<code>button-primary-pressed</code> (同じ表面。ライブ サイトは暗い塗りつぶしではなくマイクロスケールに依存します)。</li>
 </ul>
-<p>**`button-secondary`** — 黒い文字の白い錠剤。三次ナビゲーション アクション (「営業に問い合わせる」) に使用され、主要な錠剤の視覚的な対応物として使用されます。</p>
+<p><strong><code>button-secondary</code></strong> — 黒い文字の白い錠剤。三次ナビゲーション アクション (「営業に問い合わせる」) に使用され、主要な錠剤の視覚的な対応物として使用されます。</p>
 <ul>
-<li>背景__CODEBCK_783___、テキスト__CODEBCK_784___、タイプ__CODEBCK_785___、パディング8px 18px 10px (タイプを光学的に中央に配置する非対称垂直)、丸め__CODEBCK_786___。 枠線なし。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.button}</code>、パディング8px 18px 10px (タイプを光学的に中央に配置する非対称垂直)、丸め<code>{rounded.pill}</code>。 枠線なし。</li>
 </ul>
-<p>**`button-tertiary-text`** — 上部ナビゲーションとフッター内のボタン ヒット ターゲットとしてスタイル設定されたプレーン テキスト リンク。</p>
+<p><strong><code>button-tertiary-text</code></strong> — 上部ナビゲーションとフッター内のボタン ヒット ターゲットとしてスタイル設定されたプレーン テキスト リンク。</p>
 <ul>
-<li>背景__CODEBCK_788___、テキスト__CODEBCK_789___、入力__CODEBCK_790___、丸め__CODEBCK_791___ (ターゲットのみにヒット)、パディング__CODEBCK_792___ ``.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.link}</code>、丸め<code>{rounded.full}</code> (ターゲットのみにヒット)、パディング<code>{spacing.xs}</code> <code>{spacing.sm}</code>.</li>
 </ul>
-<p>**`button-icon-circular`** — カルーセル コントロール、ソーシャル リンク、ライト サーフェス上のインライン アクションに使用される 40 ピクセルの円形アイコン ボタン。</p>
+<p><strong><code>button-icon-circular</code></strong> — カルーセル コントロール、ソーシャル リンク、ライト サーフェス上のインライン アクションに使用される 40 ピクセルの円形アイコン ボタン。</p>
 <ul>
-<li>背景__CODEBCK_795___、テキスト__CODEBCK_796___、角丸__CODEBCK_797___、サイズ40ピクセル</li>
+<li>背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.ink}</code>、角丸<code>{rounded.full}</code>、サイズ40ピクセル</li>
 </ul>
-<p>_**`button-icon-circular-inverse`** — 同じ形状で、逆キャンバス/ダークカラーのブロックで使用されます。</p>
+<p><strong><code>button-icon-circular-inverse</code></strong> — 同じ形状で、逆キャンバス/ダークカラーのブロックで使用されます。</p>
 <ul>
-<li>背景__CODEBCK_799___（半透明の白）、テキスト__CODEBCK_800___、角丸__CODEBCK_801___、サイズ40px。</li>
+<li>背景<code>{colors.on-inverse-soft}</code>（半透明の白）、テキスト<code>{colors.inverse-ink}</code>、角丸<code>{rounded.full}</code>、サイズ40px。</li>
 </ul>
-<p>**`button-magenta-promo`** — 飽和したピンク色の錠剤は、薄紫色の「Save your Spot」リリース ノート バナーなどの宣伝面内でのみ使用されます。 Figma の製品チームが、すでに色付けされたパネルに対して CTA をポップアップ表示したい場合のために予約されています。</p>
+<p><strong><code>button-magenta-promo</code></strong> — 飽和したピンク色の錠剤は、薄紫色の「Save your Spot」リリース ノート バナーなどの宣伝面内でのみ使用されます。 Figma の製品チームが、すでに色付けされたパネルに対して CTA をポップアップ表示したい場合のために予約されています。</p>
 <ul>
-<li>背景__CODEBCK_803___、テキスト__CODEBCK_804___、入力__CODEBCK_805___、丸め__CODEBCK_806___、パディング10ピクセル18ピクセル。</li>
+<li>背景<code>{colors.accent-magenta}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.pill}</code>、パディング10ピクセル18ピクセル。</li>
 </ul>
 <h4 class="md-h4">価格タブ</h4>
-<p>**`pricing-tab-default`** + **`pricing-tab-selected`** — `/pricing/`.</p> でスターター / プロフェッショナル / 組織 / エンタープライズを切り替えるピルトグル
+<p><strong><code>pricing-tab-default</code></strong> + <strong><code>pricing-tab-selected</code></strong> — <code>/pricing/</code>.</p> でスターター / プロフェッショナル / 組織 / エンタープライズを切り替えるピルトグル
 <ul>
-<li>デフォルト: `` 背景、__CODEBCK_811___ テキスト、角丸__CODEBCK_812___.</li>
-<li>選択済み: `` 背景、__CODEBCK_814___ テキスト — `button-primary` とまったく同じ表面であり、選択したタブがパッシブな状態ではなく、アクティブな CTA のように感じられます。</li>
+<li>デフォルト: <code>{colors.canvas}</code> 背景、<code>{colors.ink}</code> テキスト、角丸<code>{rounded.pill}</code>.</li>
+<li>選択済み: <code>{colors.primary}</code> 背景、<code>{colors.on-primary}</code> テキスト — <code>button-primary</code> とまったく同じ表面であり、選択したタブがパッシブな状態ではなく、アクティブな CTA のように感じられます。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** + **`text-input-focused`** - `/contact/` のフォーム フィールドとシート数ステッパーの価格設定。</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong> - <code>/contact/</code> のフォーム フィールドとシート数ステッパーの価格設定。</p>
 <ul>
-<li>背景__CODEBCK_819___、テキスト__CODEBCK_820___、入力__CODEBCK_821___、丸め__CODEBCK_822___、パディング12ピクセル14ピクセル。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.md}</code>、パディング12ピクセル14ピクセル。</li>
 <li>フォーカスされた状態は同じサーフェスを保持します — フォーカスは塗りつぶしの変更ではなく、リングを介して伝達されます。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`pricing-card`** — `/pricing/`.</p> の各層
+<p><strong><code>pricing-card</code></strong> — <code>/pricing/</code>.</p> の各層
 <ul>
-<li>背景__CODEBCK_825___、テキスト__CODEBCK_826___、入力__CODEBCK_827___、丸め__CODEBCK_828___、パディング__CODEBCK_829___。影付けではなく``でストロークしました。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code>。影付けではなく<code>{colors.hairline}</code>でストロークしました。</li>
 </ul>
-<p>**`pricing-card-feature-row`** — 比較テーブル内の 1 行。</p>
+<p><strong><code>pricing-card-feature-row</code></strong> — 比較テーブル内の 1 行。</p>
 <ul>
-<li>背景__CODEBCK_832___、テキスト__CODEBCK_833___、入力__CODEBCK_834___。 行区切り文字は ``.</li> です
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-sm}</code>。 行区切り文字は <code>{colors.hairline-soft}</code>. です
+</li></ul>
+<p><strong><code>template-card</code></strong> — ホームの「ユーザーが作成しているものを探索する」グリッドと FigJam テンプレート ギャラリーのサムネイル タイル。</p>
+<ul>
+<li>背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-sm}</code>、丸め<code>{rounded.md}</code>、パディング<code>{spacing.md}</code>.</li>
 </ul>
-<p>_**`template-card`** — ホームの「ユーザーが作成しているものを探索する」グリッドと FigJam テンプレート ギャラリーのサムネイル タイル。</p>
+<p><strong><code>feature-illustration-tile</code></strong> — 製品 UI モックまたはパステル イラストを保持する大きなコンポジション タイル。</p>
 <ul>
-<li>背景__CODEBCK_837___、テキスト__CODEBCK_838___、入力__CODEBCK_839___、丸め__CODEBCK_840___、パディング__CODEBCK_841___.</li>
-</ul>
-<p>**`feature-illustration-tile`** — 製品 UI モックまたはパステル イラストを保持する大きなコンポジション タイル。</p>
-<ul>
-<li>背景__CODEBCK_843___、テキスト__CODEBCK_844___、入力__CODEBCK_845___、丸め__CODEBCK_846___、パディング__CODEBCK_847___.</li>
+<li>背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.eyebrow}</code>、丸め<code>{rounded.md}</code>、パディング<code>{spacing.lg}</code>.</li>
 </ul>
 <h4 class="md-h4">カラーブロックセクション (署名)</h4>
-<p>Figma のマーケティングの特徴的な部分。それぞれは、__CODEBCK_848___ コーナーと `` 内部パディングを備えたコンテンツ幅全体のパネルです。バリエーション:</p>
-<p>**`color-block-section`** — 「システム」のストーリー (ホーム)、価格に関する FAQ、お問い合わせフォームの石灰地。</p>
+<p>Figma のマーケティングの特徴的な部分。それぞれは、<code>{rounded.lg}</code> コーナーと <code>{spacing.xxl}</code> 内部パディングを備えたコンテンツ幅全体のパネルです。バリエーション:</p>
+<p><strong><code>color-block-section</code></strong> — 「システム」のストーリー (ホーム)、価格に関する FAQ、お問い合わせフォームの石灰地。</p>
 <ul>
-<li>背景__CODEBCK_851___、テキスト__CODEBCK_852___、入力__CODEBCK_853___、丸め__CODEBCK_854___、パディング__CODEBCK_855___.</li>
+<li>背景<code>{colors.block-lime}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.subhead}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`color-block-section-lilac`** — `/design/` ヒーローと FigJam ハイライト セクションのラベンダー畑。</p>
+<p><strong><code>color-block-section-lilac</code></strong> — <code>/design/</code> ヒーローと FigJam ハイライト セクションのラベンダー畑。</p>
 <ul>
-<li>背景__CODEBCK_858___、それ以外は同一構造</li>
+<li>背景<code>{colors.block-lilac}</code>、それ以外は同一構造</li>
 </ul>
-<p>**`color-block-section-navy`** — ホーム「船舶製品」ストーリー ブロック用の深い藍色の地色。フッターの上にある唯一の逆カラーブロック サーフェス。</p>
+<p><strong><code>color-block-section-navy</code></strong> — ホーム「船舶製品」ストーリー ブロック用の深い藍色の地色。フッターの上にある唯一の逆カラーブロック サーフェス。</p>
 <ul>
-<li>背景__CODEBCK_860___、テキスト__CODEBCK_861___、それ以外は同一の構造。</li>
+<li>背景<code>{colors.block-navy}</code>、テキスト<code>{colors.inverse-ink}</code>、それ以外は同一の構造。</li>
 </ul>
-<p>(クリーム、ミント、ピンク、コーラルのブロック バリアントは、それぞれの__CODEBCK_862___ 表面と同じ形状に従います。)</p>
+<p>(クリーム、ミント、ピンク、コーラルのブロック バリアントは、それぞれの<code>{colors.block-*}</code> 表面と同じ形状に従います。)</p>
 <h4 class="md-h4">プロモーション バナー</h4>
-<p>**`promo-banner-lilac`** — リリース ノート / お問い合わせフォームの上に表示される「スポットを保存」インライン バナー。</p>
+<p><strong><code>promo-banner-lilac</code></strong> — リリース ノート / お問い合わせフォームの上に表示される「スポットを保存」インライン バナー。</p>
 <ul>
-<li>背景__CODEBCK_864___、テキスト__CODEBCK_865___、入力__CODEBCK_866___、丸め__CODEBCK_867___、パディング__CODEBCK_868___ ``。 右端に `button-magenta-promo` が表示されます。</li>
+<li>背景<code>{colors.block-lilac}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-sm}</code>、丸め<code>{rounded.md}</code>、パディング<code>{spacing.md}</code> <code>{spacing.lg}</code>。 右端に <code>button-magenta-promo</code> が表示されます。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`top-nav`** — ロゴ、プライマリ ナビゲーション リンク、サインイン リンク、および右アンカー付き__CODEBCK_872___ (「営業担当者へのお問い合わせ」) + `button-primary` (「無料で開始する」) のペアを含む固定された白いバー。</p>
+<p><strong><code>top-nav</code></strong> — ロゴ、プライマリ ナビゲーション リンク、サインイン リンク、および右アンカー付き<code>button-secondary</code> (「営業担当者へのお問い合わせ」) + <code>button-primary</code> (「無料で開始する」) のペアを含む固定された白いバー。</p>
 <ul>
-<li>背景__CODEBCK_874___、テキスト__CODEBCK_875___、タイプ__CODEBCK_876___、高さ56ピクセル</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.body-sm}</code>、高さ56ピクセル</li>
 <li>モバイル: プライマリ リンクをハンバーガーに折りたたんで、キャンバス全体のオーバーレイを開きます。 2 つの錠剤 CTA はバーに表示されたままになります。</li>
 </ul>
-<p>_**`marquee-strip`** — ナビゲーションのすぐ下にある薄い黒いリボンで、白の顧客ロゴがスクロールします。</p>
+<p><strong><code>marquee-strip</code></strong> — ナビゲーションのすぐ下にある薄い黒いリボンで、白の顧客ロゴがスクロールします。</p>
 <ul>
-<li>背景__CODEBCK_878___、テキスト__CODEBCK_879___、タイプ__CODEBCK_880___、高さ36ピクセル</li>
+<li>背景<code>{colors.inverse-canvas}</code>、テキスト<code>{colors.inverse-ink}</code>、タイプ<code>{typography.body-sm}</code>、高さ36ピクセル</li>
 </ul>
 <h4 class="md-h4">グリフの比較</h4>
-<p>**`comparison-checkmark`** — 価格比較マトリックスで使用される緑色のチェック。</p>
+<p><strong><code>comparison-checkmark</code></strong> — 価格比較マトリックスで使用される緑色のチェック。</p>
 <ul>
-<li>背景__CODEBCK_882___、グリフカラー__CODEBCK_883___、角丸__CODEBCK_884___、サイズ16px.</li>
+<li>背景<code>{colors.canvas}</code>、グリフカラー<code>{colors.semantic-success}</code>、角丸<code>{rounded.full}</code>、サイズ16px.</li>
 </ul>
 <h4 class="md-h4">フッター</h4>
-<p>_**`footer`** — 白いキャンバス上の密なリンク グリッドと、左上の表示ウェイトに設定されたワードマーク「Figma」。</p>
+<p><strong><code>footer</code></strong> — 白いキャンバス上の密なリンク グリッドと、左上の表示ウェイトに設定されたワードマーク「Figma」。</p>
 <ul>
-<li>背景__CODEBCK_886___、テキスト__CODEBCK_887___、列見出しと小さなリンクに__CODEBCK_888___と入力し、パディング__CODEBCK_889___上/下、__CODEBCK_890___側面。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、列見出しと小さなリンクに<code>{typography.caption}</code>と入力し、パディング<code>{spacing.section}</code>上/下、<code>{spacing.xl}</code>側面。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_891___ は、本物のプライマリ CTA および選択された州 (_`pricing-tab-selected`) 用に予約します。装飾的なアクセントとして使用しないでください。</li>
-<li>ストーリー セクションを導入するときは、__CODEBCK_893___ ファミリーから**1つ**のカラー ブロックを選択し、__CODEBCK_894___ のコーナーと__CODEBCK_895___ の内部パディングでコンテンツ幅全体に広がるようにします。</li>
-<li>_`figmaSans` を可変の重みで入力し続けます。階層を表現するには 320、330、340、480、540、700 から選択します。このセット以外の中間の重みは避けてください。</li>
-<li>__CODEBCK_897___ は眉毛とキャプションにのみ使用し、必ず大文字で、文書化された正の文字間隔を使用してください。</li>
-<li>すべての CTA を錠剤 (``) として、すべてのアイコン ボタンを円 (``) として構成します。</li>
-<li>2 つのカラー ブロックごとにページが **白いキャンバスに戻る**ようにして、各ブロックが意図的に読み取れるようにします。</li>
-<li>__CODEBCK_900___ と `button-secondary` をペアにする (セクションで主なアクションと販売/副次的なアクションの両方が必要な場合) — 黒と白のペアがブランド シグネチャです。</li>
+<li><code>{colors.primary}</code> は、本物のプライマリ CTA および選択された州 (_<code>pricing-tab-selected</code>) 用に予約します。装飾的なアクセントとして使用しないでください。</li>
+<li>ストーリー セクションを導入するときは、<code>{colors.block-*}</code> ファミリーから<strong>1つ</strong>のカラー ブロックを選択し、<code>{rounded.lg}</code> のコーナーと<code>{spacing.xxl}</code> の内部パディングでコンテンツ幅全体に広がるようにします。</li>
+<li>_<code>figmaSans</code> を可変の重みで入力し続けます。階層を表現するには 320、330、340、480、540、700 から選択します。このセット以外の中間の重みは避けてください。</li>
+<li><code>figmaMono</code> は眉毛とキャプションにのみ使用し、必ず大文字で、文書化された正の文字間隔を使用してください。</li>
+<li>すべての CTA を錠剤 (<code>{rounded.pill}</code>) として、すべてのアイコン ボタンを円 (<code>{rounded.full}</code>) として構成します。</li>
+<li>2 つのカラー ブロックごとにページが <strong>白いキャンバスに戻る</strong>ようにして、各ブロックが意図的に読み取れるようにします。</li>
+<li><code>button-primary</code> と <code>button-secondary</code> をペアにする (セクションで主なアクションと販売/副次的なアクションの両方が必要な場合) — 黒と白のペアがブランド シグネチャです。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
-<li>_中間灰色のテキストを導入しないでください。ボディの階層は、不透明度ではなく、__CODEBCK_902___ の重さによって決まります。</li>
+<li>_中間灰色のテキストを導入しないでください。ボディの階層は、不透明度ではなく、<code>figmaSans</code> の重さによって決まります。</li>
 <li>カラーブロック セクションにドロップ シャドウを追加しないでください。色は深度デバイスです。</li>
-<li>文書化された__CODEBCK_903___パレットおよび__CODEBCK_904___以外の新しいアクセントカラーを導入しないでください。たとえば、飽和したブランド オレンジを追加すると、システムが壊れます。</li>
+<li>文書化された<code>{colors.block-*}</code>パレットおよび<code>{colors.accent-magenta}</code>以外の新しいアクセントカラーを導入しないでください。たとえば、飽和したブランド オレンジを追加すると、システムが壊れます。</li>
 <li>単一のビューポート内に表示される複数のカラー ブロックを組み合わせないでください。Figma のペースにより、常に白いキャンバスがカラー ブロックを分離します。</li>
 <li>CTA を四角形にしないでください。 四角いボタンは別のブランドとして表示されます。</li>
-<li>_`figmaMono` を本文に含めないでください。これは分類ツールであり、読み上げ書体ではありません。</li>
-<li>__CODEBCK_906___ の黒い塗りつぶしを色付きのタブに置き換えないでください。ブランド パターンは「選択 = プライマリ サーフェス」です。</li>
+<li>_<code>figmaMono</code> を本文に含めないでください。これは分類ツールであり、読み上げ書体ではありません。</li>
+<li><code>pricing-tab-selected</code> の黒い塗りつぶしを色付きのタブに置き換えないでください。ブランド パターンは「選択 = プライマリ サーフェス」です。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>| 4K | 1920ピクセル |コンテンツの最大幅は 1280 ピクセルに保たれます。溝を拡張 |</p>
-<p>|デスクトップXL | 1440ピクセル |デフォルトのデスクトップ レイアウト |</p>
-<p>|デスクトップ | 1400ピクセル |比較テーブルの列幅が正規化されます |</p>
-<p>|デスクトップS | 1280ピクセル | 4 層以上のグリッドを維持した価格設定 |</p>
-<p>|タブレット | 960ピクセル |価格は4アップ→2アップと崩壊。ナビがハンバーガーになります |</p>
-<p>|モバイルL | 768ピクセル |カラーブロック セクションはフルブリードになります (端の角が丸くなりません) |</p>
-<p>|モバイル | 560ピクセル | Display-xl は 86 ピクセルから最大 48 ピクセルに減少します。錠剤の CTA は全角になります |</p>
-<p>|モバイルXS | 559ピクセル | 2 列のフッターを 1 列に折りたたむ |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>4K</td><td>1920ピクセル</td><td>コンテンツの最大幅は 1280 ピクセルに保たれます。溝を拡張</td></tr><tr><td>デスクトップXL</td><td>1440ピクセル</td><td>デフォルトのデスクトップ レイアウト</td></tr><tr><td>デスクトップ</td><td>1400ピクセル</td><td>比較テーブルの列幅が正規化されます</td></tr><tr><td>デスクトップS</td><td>1280ピクセル</td><td>4 層以上のグリッドを維持した価格設定</td></tr><tr><td>タブレット</td><td>960ピクセル</td><td>価格は4アップ→2アップと崩壊。ナビがハンバーガーになります</td></tr><tr><td>モバイルL</td><td>768ピクセル</td><td>カラーブロック セクションはフルブリードになります (端の角が丸くなりません)</td></tr><tr><td>モバイル</td><td>560ピクセル</td><td>Display-xl は 86 ピクセルから最大 48 ピクセルに減少します。錠剤の CTA は全角になります</td></tr><tr><td>モバイルXS</td><td>559ピクセル</td><td>2 列のフッターを 1 列に折りたたむ</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット_</h4>
 <ul>
-<li>ピル ボタン (`button-primary`、__CODEBCK_908___) は、すべてのビューポートにわたって最小 44 ピクセルのタップ高さを維持します。これは、__CODEBCK_909___ 20 ピクセルの行の高さと文書化された垂直パディングを組み合わせることで実現されます。</li>
-<li>円形アイコン ボタン (`button-icon-circular`) は、デスクトップでは 40 ピクセルですが、タッチ ビューポートでは 44 ピクセルまで拡大されます。</li>
-<li>_`/contact/` のフォーム入力の最小タップ ターゲットは高さ 48 ピクセルです。</li>
+<li>ピル ボタン (<code>button-primary</code>、<code>button-secondary</code>) は、すべてのビューポートにわたって最小 44 ピクセルのタップ高さを維持します。これは、<code>{typography.button}</code> 20 ピクセルの行の高さと文書化された垂直パディングを組み合わせることで実現されます。</li>
+<li>円形アイコン ボタン (<code>button-icon-circular</code>) は、デスクトップでは 40 ピクセルですが、タッチ ビューポートでは 44 ピクセルまで拡大されます。</li>
+<li>_<code>/contact/</code> のフォーム入力の最小タップ ターゲットは高さ 48 ピクセルです。</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**ナビゲーション**: 右にアンカーされた 2 つの錠剤があるデスクトップの水平ナビゲーションは、960 ピクセル未満でハンバーガー オーバーレイに折りたたまれます。 2 つの錠剤 (`Contact sales`、__CODEBCK_913___) は 560 ピクセルより上のバーに表示されたままになり、下のオーバーレイに重ねられます。</li>
-<li>**価格階層グリッド**: 4 アップ → 960 ピクセルで 2 アップ → 768 ピクセル未満で 1 アップ。ピルのトグルは水平のままで、560 ピクセル未満では必要に応じて水平にスクロールします。</li>
-<li>**カラーブロック セクション**: 768 ピクセルを超えるセクションでは、キャンバスの周囲に `` が保持されるため、角が丸くなっています。 768 ピクセル未満ではコーナーが削除され、ポスター効果のためにブロックがビューポートの端まではみ出します。</li>
-<li>**比較表**: 960 ピクセル未満では、水平スクロールを避けるために、マトリックスは層ごとのアコーディオンに折りたたまれます。</li>
+<li><strong>ナビゲーション</strong>: 右にアンカーされた 2 つの錠剤があるデスクトップの水平ナビゲーションは、960 ピクセル未満でハンバーガー オーバーレイに折りたたまれます。 2 つの錠剤 (<code>Contact sales</code>、<code>Get started for free</code>) は 560 ピクセルより上のバーに表示されたままになり、下のオーバーレイに重ねられます。</li>
+<li><strong>価格階層グリッド</strong>: 4 アップ → 960 ピクセルで 2 アップ → 768 ピクセル未満で 1 アップ。ピルのトグルは水平のままで、560 ピクセル未満では必要に応じて水平にスクロールします。</li>
+<li><strong>カラーブロック セクション</strong>: 768 ピクセルを超えるセクションでは、キャンバスの周囲に <code>{spacing.xxl}</code> が保持されるため、角が丸くなっています。 768 ピクセル未満ではコーナーが削除され、ポスター効果のためにブロックがビューポートの端まではみ出します。</li>
+<li><strong>比較表</strong>: 960 ピクセル未満では、水平スクロールを避けるために、マトリックスは層ごとのアコーディオンに折りたたまれます。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -555,18 +525,18 @@ footer a:hover{color:var(--text)}
 <li>付箋スタイルの FigJam サムネイルは、ブレークポイント間でわずかに軸から外れた回転を維持します。回転はブランドのシグナルであり、デスクトップのみの繁栄ではありません。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに注目し、__CODEBCK_915___ トークン名 (_``、__CODEBCK_917___) で参照します。</p>
-<p>2.新しいセクションを導入するときは、**最初に**、どの__CODEBCK_918___ トークンを配置するかを決定します。表面の選択は最も重要な決定です。</p>
-<p>3.デフォルトの本文タイプは `` です。カラー ブロック内でのみ `` または `` に到達します。</p>
-<p>4. 編集後に `npx @google/design.md lint DESIGN.md` を実行します。_`broken-ref`、__CODEBCK_924___、__CODEBCK_925___ の警告が自動的に発行されます。</p>
-<p>5.新しいバリアントを個別のコンポーネント エントリとして追加します (`-pressed`、__CODEBCK_927___)。散文の中に埋め込まないでください。</p>
-<p>6. `` を希少なものにしておきます。 2 つの `button-primary` インスタンスが同じビューポートに表示される場合、セクションは過剰な処理を行っています。一方を `button-secondary`.</p> に中立化します。
-<p>7。 `` を単発カラーとして扱います。プロモーション CTA はページごとに 1 つであり、2 つではありません。</p>
+<p>1.一度に 1 つのコンポーネントに注目し、<code>components:</code> トークン名 (_<code>{components.button-primary}</code>、<code>{components.color-block-section}</code>) で参照します。</p>
+<p>2.新しいセクションを導入するときは、<strong>最初に</strong>、どの<code>{colors.block-*}</code> トークンを配置するかを決定します。表面の選択は最も重要な決定です。</p>
+<p>3.デフォルトの本文タイプは <code>{typography.body}</code> です。カラー ブロック内でのみ <code>{typography.subhead}</code> または <code>{typography.headline}</code> に到達します。</p>
+<p>4. 編集後に <code>npx @google/design.md lint DESIGN.md</code> を実行します。_<code>broken-ref</code>、<code>contrast-ratio</code>、<code>orphaned-tokens</code> の警告が自動的に発行されます。</p>
+<p>5.新しいバリアントを個別のコンポーネント エントリとして追加します (<code>-pressed</code>、<code>-selected</code>)。散文の中に埋め込まないでください。</p>
+<p>6. <code>{colors.primary}</code> を希少なものにしておきます。 2 つの <code>button-primary</code> インスタンスが同じビューポートに表示される場合、セクションは過剰な処理を行っています。一方を <code>button-secondary</code>.</p> に中立化します。
+<p>7。 <code>{colors.accent-magenta}</code> を単発カラーとして扱います。プロモーション CTA はページごとに 1 つであり、2 つではありません。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
-<li>`` の正確なパステル 16 進値は、スクリーンショットのピクセルから導出されます。実稼働ソースは、CSS 変数を介して公開されていない名前付きトークンを使用している可能性があります。文書化された 16 進値は、正確なブランド仕様ではなく、忠実な近似値として扱ってください。</li>
-<li>マーケティング サイトにはダーク テーマが同梱されていないため、ダーク モードは文書化されていません。最も近いものは、ネイビーのカラー ブロック (`color-block-section-navy`) と反転キャンバス フッターです。</li>
-<li>フォーム フィールドのエラーと検証のスタイルは、__CODEBCK_934___ では表示されません。これは、静的なスクリーンショットではエラー状態がレンダリングされないためです。入力にはヘアラインの境界線があり、__CODEBCK_935___ の角が丸くなっています。エラー処理は文書化されていません。</li>
+<li><code>{colors.block-*}</code> の正確なパステル 16 進値は、スクリーンショットのピクセルから導出されます。実稼働ソースは、CSS 変数を介して公開されていない名前付きトークンを使用している可能性があります。文書化された 16 進値は、正確なブランド仕様ではなく、忠実な近似値として扱ってください。</li>
+<li>マーケティング サイトにはダーク テーマが同梱されていないため、ダーク モードは文書化されていません。最も近いものは、ネイビーのカラー ブロック (<code>color-block-section-navy</code>) と反転キャンバス フッターです。</li>
+<li>フォーム フィールドのエラーと検証のスタイルは、<code>/contact/</code> では表示されません。これは、静的なスクリーンショットではエラー状態がレンダリングされないためです。入力にはヘアラインの境界線があり、<code>{rounded.md}</code> の角が丸くなっています。エラー処理は文書化されていません。</li>
 <li>マーキー ストリップとカラーブロックのアニメーション表示アニメーションは文書化されていません (インタラクション禁止ポリシーに従って)。</li>
 </ul></div>
   </div>
@@ -577,10 +547,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Figma's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Figma's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Figma's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/framer">Framer Design System</a></li>
@@ -588,7 +556,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/clickhouse">Clickhouse Design System</a></li>
     <li><a href="/ja/companies/superhuman">Superhuman Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -611,8 +579,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Figma", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Figma에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Figmaへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -641,8 +609,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

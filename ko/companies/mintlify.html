@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/mintlify" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/mintlify" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/mintlify" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/mintlify" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/mintlify" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Mintlify 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="Mintlify presents documentation infrastructure with a dual-mode aesthetic — atmospheric sky-gradient marketing heroes (cloud illustration backdrops, soft cream-to-blue washes) paired with dense developer-grade documentation surfaces. The system uses Inter for UI prose, Geist Mono for code, and a signature Mintlify green ({colors.brand-green}) reserved for accent CTAs and active states. Black-pill " data-ko="Mintlify는 밀도가 높은 개발자급 문서 표면과 결합된 대기 하늘 그라데이션 마케팅 영웅(구름 그림 배경, 부드러운 크림색에서 파란색으로의 세척)이라는 이중 모드 미학을 갖춘 문서 인프라를 제공합니다. 시스템은 UI 구문에 Inter를, 코드에 Geist Mono를 사용하고 악센트 CTA 및 활성 상태를 위해 예약된 서명 Mintlify 녹색({colors.brand-green})을 사용합니다. 검은색 알약 기본 버튼이 마케팅을 지배하고, 흰색 바탕에 어두운 반전이 어두운 영웅 밴드에 나타나며, 3열 문서 레이아웃(사이드바/문문/TOC)이 개발자 경험을 고정합니다. 적용 범위는 홈페이지, 스타트업 프로그램, 가격 비교 및 ​​라이브 탭 문서 페이지에 걸쳐 있습니다." data-ja="Mintlify は、デュアルモードの美学を備えたドキュメント インフラストラクチャを提供します。つまり、大気の空のグラデーションのマーケティング ヒーロー (雲のイラストの背景、ソフトなクリーム色から青色のウォッシュ) と、高密度の開発者グレードのドキュメント サーフェスを組み合わせたものです。このシステムは、UI 散文には Inter、コードには Geist Mono、アクセント CTA とアクティブ ステート用に予約されたシグネチャ Mintlify グリーン ({colors.brand-green}) を使用します。黒の錠剤のプライマリ ボタンがマーケティングを支配し、ダーク ヒーローのバンドには白と黒の反転が表示され、3 列のドキュメント レイアウト (サイドバー/散文/目次) が開発者のエクスペリエンスを固定します。対象範囲は、ホームページ、スタートアップ プログラム、価格比">Mintlify는 밀도가 높은 개발자급 문서 표면과 결합된 대기 하늘 그라데이션 마케팅 영웅(구름 그림 배경, 부드러운 크림색에서 파란색으로의 세척)이라는 이중 모드 미학을 갖춘 문서 인프라를 제공합니다. 시스템은 UI 구문에 Inter를, 코드에 Geist Mono를 사용하고 악센트 CTA 및 활성 상태를 위해 예약된 서명 Mintlify 녹색({colors.brand-green})을 사용합니다. 검은색 알약 기본 버튼이 마케팅을 지배하고, 흰색 바탕에 어두운 반전이 어두운 영웅 밴드에 나타나며, 3열 문서 레이아웃(사이드바/문문/TOC)이 개발자 경험을 고정합니다. 적용 범위는 홈페이지, 스타트업 프로그램, 가격 비교 및 ​​라이브 탭 문서 페이지에 걸쳐 있습니다.</p>
+    <p class="desc-text" data-lang-content data-en="Mintlify presents documentation infrastructure with a dual-mode aesthetic — atmospheric sky-gradient marketing heroes (cloud illustration backdrops, soft cream-to-blue washes) paired with dense developer-grade documentation surfaces. The system uses Inter for UI prose, Geist Mono for code, and a signature Mintlify green ({colors.brand-green}) reserved for accent CTAs and active states." data-ko="Mintlify는 밀도가 높은 개발자급 문서 표면과 결합된 대기 하늘 그라데이션 마케팅 영웅(구름 그림 배경, 부드러운 크림색에서 파란색으로의 세척)이라는 이중 모드 미학을 갖춘 문서 인프라를 제공합니다. 시스템은 UI 구문에 Inter를, 코드에 Geist Mono를 사용하고 악센트 CTA 및 활성 상태를 위해 예약된 서명 Mintlify 녹색({colors.brand-green})을 사용합니다. 검은색 알약 기본 버튼이 마케팅을 지배하고, 흰색 바탕에 어두운 반전이 어두운 영웅 밴드에 나타나며, 3열 문서 레이아웃(사이드바/문문/TOC)이 개발자 경험을 고정합니다. 적용 범위는 홈페이지, 스타트업 프로그램, 가격 비교 및 ​​라이브 탭 문서 페이지에 걸쳐 있습니다." data-ja="Mintlify は、デュアルモードの美学を備えたドキュメント インフラストラクチャを提供します。つまり、大気の空のグラデーションのマーケティング ヒーロー (雲のイラストの背景、ソフトなクリーム色から青色のウォッシュ) と、高密度の開発者グレードのドキュメント サーフェスを組み合わせたものです。このシステムは、UI 散文には Inter、コードには Geist Mono、アクセント CTA とアクティブ ステート用に予約されたシグネチャ Mintlify グリーン ({colors.brand-green}) を使用します。黒の錠剤のプライマリ ボタンがマーケティングを支配し、ダーク ヒーローのバンドには白と黒の反転が表示され、3 列のドキュメント レイアウト (サイドバー/散文/目次) が開発者のエクスペリエンスを固定します。">Mintlify는 밀도가 높은 개발자급 문서 표면과 결합된 대기 하늘 그라데이션 마케팅 영웅(구름 그림 배경, 부드러운 크림색에서 파란색으로의 세척)이라는 이중 모드 미학을 갖춘 문서 인프라를 제공합니다. 시스템은 UI 구문에 Inter를, 코드에 Geist Mono를 사용하고 악센트 CTA 및 활성 상태를 위해 예약된 서명 Mintlify 녹색({colors.brand-green})을 사용합니다. 검은색 알약 기본 버튼이 마케팅을 지배하고, 흰색 바탕에 어두운 반전이 어두운 영웅 밴드에 나타나며, 3열 문서 레이아웃(사이드바/문문/TOC)이 개발자 경험을 고정합니다. 적용 범위는 홈페이지, 스타트업 프로그램, 가격 비교 및 ​​라이브 탭 문서 페이지에 걸쳐 있습니다.</p>
   </div>
 </header>
 
@@ -283,102 +288,81 @@ footer a:hover{color:var(--text)}
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
 <p>Mintlify는 세련된 마케팅 프리젠테이션과 개발자급 문서 밀도의 교차점에 자리잡고 있습니다. 홈 및 스타트업 페이지는 영화 같은 분위기의 영웅으로 열립니다. 홈페이지에는 구름 일러스트레이션이 포함된 부드러운 하늘 그라데이션 배경, 스타트업 페이지에는 로켓 발사가 포함된 어두운 청록색에서 민트색 그라데이션이 있으며 개발자 도구라기보다는 SaaS 랜딩 미학에 더 가깝습니다. 그런 다음 더 깊은 표면(가격 비교, 실시간 문서 페이지)은 Inter 본문 유형이 긴 형식의 산문, 구문 강조 코드 블록 및 3열 문서 그리드 전체에 걸쳐 14~16px 사본을 전달하는 조밀하고 정보가 많은 레이아웃으로 축소됩니다.</p>
 <p>브랜드의 시그니처 민트 그린({colors.brand-green})은 영웅 "시작하기" 알약 버튼, 기능 목록 내부의 녹색 확인 표시 아이콘, "추천" 가격 책정 계층 테두리 및 문서 UI 내부의 활성 상태 표시기에 드물지만 결정적으로 나타납니다. 검은 알약 기본 버튼이 마케팅 흐름을 지배합니다. 어두운 영웅 밴드에는 흰색 바탕에 어두운 반전이 나타납니다. Inter(본문, 제목)와 Geist Mono(코드 블록, 인라인 참조, 유형 서명)의 시그니처 쌍은 세 번째 서체를 요구하지 않고도 개발자 도구 DNA를 강화합니다.</p>
-<p>**주요 특성:**</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
 <li>분위기 있는 그라데이션 히어로 밴드(홈페이지에서는 하늘색에서 크림색까지, 스타트업에서는 청록색에서 민트색까지)가 영화 같은 마케팅 프레젠테이션을 제공합니다</li>
 <li>악센트 CTA, 활성 상태 및 기능 확인용으로 예약된 서명 Mintlify 민트 그린({colors.brand-green})</li>
-<li>마케팅 CTA를 위한 블랙필 기본 버튼({colors.primary} + ``)</li>
+<li>마케팅 CTA를 위한 블랙필 기본 버튼({colors.primary} + <code>{rounded.full}</code>)</li>
 <li>모든 UI 산문을 위한 Inter; 코드 블록, 인라인 코드 및 유형/속성 서명을 위한 Geist Mono</li>
 <li>장문의 개발자 읽기를 위한 조밀한 14픽셀 본문 유형을 갖춘 3열 문서 레이아웃(사이드바/문문/목차)</li>
-<li>엄격하게 제어되는 반경 규모: 마케팅 용도 ``(12px), 알약 버튼 사용 `` — 중간 모서리 부드럽게 처리 없음</li>
-<li>활기찬 추천 카드(``)는 감정적 영향을 위해 의도적으로 색상 리듬을 깨뜨립니다</li>
+<li>엄격하게 제어되는 반경 규모: 마케팅 용도 <code>{rounded.lg}</code>(12px), 알약 버튼 사용 <code>{rounded.full}</code> — 중간 모서리 부드럽게 처리 없음</li>
+<li>활기찬 추천 카드(<code>{colors.testimonial-orange}</code>)는 감정적 영향을 위해 의도적으로 색상 리듬을 깨뜨립니다</li>
 </ul>
 <h3 class="md-h3">색상</h3>
 <p>> 소스 페이지: mintlify.com/(홈페이지), /startups(프로그램 페이지), /pricing(비교), /docs/comComponents/tabs(라이브 문서). 토큰 적용 범위는 4개 페이지 모두에서 동일했습니다.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**Mintlify Mint**({colors.brand-green}): 시그니처 악센트 — 영웅 "시작하기" 알약 버튼에 사용됨, 기능 목록의 녹색 확인 표시, 주요 가격 책정 계층 테두리 악센트, 사이드바 활성 표시 점.</li>
-<li>**딥 민트** ({colors.brand-green-deep}): 민트 악센트의 프레스/액티브 변형입니다.</li>
-<li>**소프트 민트**({colors.brand-green-soft}): 성공 상태 및 확인 표면을 위한 미묘한 배경 색조.</li>
-<li>**브랜드 태그**({colors.brand-tag}): 문서 태그 및 참조 색상(`` JSX 스타일 주석 및 코드 태그 칩에 사용됨)</li>
-<li>**브랜드 주석**({colors.brand-annotate}): 인라인 코드 주석 녹색(두 개의 슬래시 코드 주석 시스템에 사용됨).</li>
-<li>**브랜드 경고**({colors.brand-warn}): 코드 경고 강조 표시(더 이상 사용되지 않음, 주의).</li>
-<li>**브랜드 오류**({colors.brand-error}): 필수 필드 라벨 및 오류 강조표시에 빨간색이 사용됩니다.</li>
-<li>**평가 오렌지**({colors.testimonial-orange}): "커서" 추천 카드와 따뜻한 설명선 표면에 사용되는 따뜻한 산호색 오렌지색입니다.</li>
+<li><strong>Mintlify Mint</strong>({colors.brand-green}): 시그니처 악센트 — 영웅 "시작하기" 알약 버튼에 사용됨, 기능 목록의 녹색 확인 표시, 주요 가격 책정 계층 테두리 악센트, 사이드바 활성 표시 점.</li>
+<li><strong>딥 민트</strong> ({colors.brand-green-deep}): 민트 악센트의 프레스/액티브 변형입니다.</li>
+<li><strong>소프트 민트</strong>({colors.brand-green-soft}): 성공 상태 및 확인 표면을 위한 미묘한 배경 색조.</li>
+<li><strong>브랜드 태그</strong>({colors.brand-tag}): 문서 태그 및 참조 색상(<code>&lt;Tabs&gt;</code> JSX 스타일 주석 및 코드 태그 칩에 사용됨)</li>
+<li><strong>브랜드 주석</strong>({colors.brand-annotate}): 인라인 코드 주석 녹색(두 개의 슬래시 코드 주석 시스템에 사용됨).</li>
+<li><strong>브랜드 경고</strong>({colors.brand-warn}): 코드 경고 강조 표시(더 이상 사용되지 않음, 주의).</li>
+<li><strong>브랜드 오류</strong>({colors.brand-error}): 필수 필드 라벨 및 오류 강조표시에 빨간색이 사용됩니다.</li>
+<li><strong>평가 오렌지</strong>({colors.testimonial-orange}): "커서" 추천 카드와 따뜻한 설명선 표면에 사용되는 따뜻한 산호색 오렌지색입니다.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스 화이트**({colors.canvas}): 기본 페이지 및 카드 배경.</li>
-<li>**캔버스 다크**({colors.canvas-dark}): 프로모션 배너, 어두운 반전 표면, 코드 편집기 래퍼.</li>
-<li>**표면** ({colors.surface}): 미묘한 섹션 배경, 검색 알약 나머지, 코드 인라인 배경, 사이드바 활성 상태.</li>
-<li>**Surface Soft** ({colors.surface-soft}): 더 조용한 섹션 배경과 FAQ 아코디언.</li>
-<li>**표면 코드**({colors.surface-code}): 어두운 코드 블록 래퍼 배경.</li>
-<li>**가는 선** ({colors.hairline}): 1px 테두리 및 기본 구분선.</li>
-<li>**가는 선 소프트**({colors.hairline-soft}): 더 조용한 표 행 구분선 및 보조 섹션 나누기.</li>
+<li><strong>캔버스 화이트</strong>({colors.canvas}): 기본 페이지 및 카드 배경.</li>
+<li><strong>캔버스 다크</strong>({colors.canvas-dark}): 프로모션 배너, 어두운 반전 표면, 코드 편집기 래퍼.</li>
+<li><strong>표면</strong> ({colors.surface}): 미묘한 섹션 배경, 검색 알약 나머지, 코드 인라인 배경, 사이드바 활성 상태.</li>
+<li><strong>Surface Soft</strong> ({colors.surface-soft}): 더 조용한 섹션 배경과 FAQ 아코디언.</li>
+<li><strong>표면 코드</strong>({colors.surface-code}): 어두운 코드 블록 래퍼 배경.</li>
+<li><strong>가는 선</strong> ({colors.hairline}): 1px 테두리 및 기본 구분선.</li>
+<li><strong>가는 선 소프트</strong>({colors.hairline-soft}): 더 조용한 표 행 구분선 및 보조 섹션 나누기.</li>
 </ul>
 <h4 class="md-h4">히어로 분위기</h4>
 <ul>
-<li>**Hero Sky From/To** ({colors.hero-sky-from}, {colors.hero-sky-to}): 홈페이지 영웅의 분위기 있는 하늘색에서 부드러운 크림색 그라데이션까지.</li>
-<li>**Hero Dark From / To** ({colors.hero-dark-from}, {colors.hero-dark-to}): 스타트업 영웅의 어두운 청록색에서 민트색 그라데이션.</li>
+<li><strong>Hero Sky From/To</strong> ({colors.hero-sky-from}, {colors.hero-sky-to}): 홈페이지 영웅의 분위기 있는 하늘색에서 부드러운 크림색 그라데이션까지.</li>
+<li><strong>Hero Dark From / To</strong> ({colors.hero-dark-from}, {colors.hero-dark-to}): 스타트업 영웅의 어두운 청록색에서 민트색 그라데이션.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크**({colors.ink}): 기본 헤드라인 및 CTA 텍스트.</li>
-<li>**차콜**({colors.charcoal}): 본문 텍스트, 코드 인라인 전경.</li>
-<li>**슬레이트**({colors.slate}): 보조 텍스트 및 메타데이터.</li>
-<li>**스틸**({colors.steel}): 3차 텍스트, 표 헤더, 사이드바 비활성 항목, 바닥글 링크.</li>
-<li>**스톤** ({colors.stone}): 캡션, 슬래시 2개 커서 색상, 음소거 라벨.</li>
-<li>**음소거**({colors.muted}): 라벨이 덜 강조되고 텍스트가 비활성화되었습니다.</li>
-<li>**어두운 곳**({colors.on-dark}): 어두운 표면(히어로 밴드, 코드 블록, 프로모션 배너)에 흰색 텍스트가 있습니다.</li>
-<li>**어두운 음소거 시**({colors.on-dark-muted}): 코드 블록 헤더 및 어두운 메타데이터에 대한 불투명도가 감소된 흰색입니다.</li>
+<li><strong>잉크</strong>({colors.ink}): 기본 헤드라인 및 CTA 텍스트.</li>
+<li><strong>차콜</strong>({colors.charcoal}): 본문 텍스트, 코드 인라인 전경.</li>
+<li><strong>슬레이트</strong>({colors.slate}): 보조 텍스트 및 메타데이터.</li>
+<li><strong>스틸</strong>({colors.steel}): 3차 텍스트, 표 헤더, 사이드바 비활성 항목, 바닥글 링크.</li>
+<li><strong>스톤</strong> ({colors.stone}): 캡션, 슬래시 2개 커서 색상, 음소거 라벨.</li>
+<li><strong>음소거</strong>({colors.muted}): 라벨이 덜 강조되고 텍스트가 비활성화되었습니다.</li>
+<li><strong>어두운 곳</strong>({colors.on-dark}): 어두운 표면(히어로 밴드, 코드 블록, 프로모션 배너)에 흰색 텍스트가 있습니다.</li>
+<li><strong>어두운 음소거 시</strong>({colors.on-dark-muted}): 코드 블록 헤더 및 어두운 메타데이터에 대한 불투명도가 감소된 흰색입니다.</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>입력 테두리, 필수 필드 레이블 및 유효성 검사 메시지에 대한 오류 신호음은 ``에서 파생됩니다.</li>
+<li>입력 테두리, 필수 필드 레이블 및 유효성 검사 메시지에 대한 오류 신호음은 <code>{colors.brand-error}</code>에서 파생됩니다.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>**Inter**(기본): UI 가독성을 위해 최적화된 가변 서체입니다. 본문, 제목, 탐색, 버튼 레이블, 캡션 등 모든 UI 표면에서 사용됩니다. 대체: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif.</p>
-<p>**Geist Mono**(코드): 코드 블록, 인라인 코드 참조, 유형 서명(예: `string`, `number`, `boolean`) 및 API 문서의 속성 이름 내부에 사용되는 고정 폭 서체입니다. 대체: 'SF Mono', Menlo, Consolas, 'Geist Mono Fallback', monospace.</p>
+<p><strong>Inter</strong>(기본): UI 가독성을 위해 최적화된 가변 서체입니다. 본문, 제목, 탐색, 버튼 레이블, 캡션 등 모든 UI 표면에서 사용됩니다. 대체: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif.</p>
+<p><strong>Geist Mono</strong>(코드): 코드 블록, 인라인 코드 참조, 유형 서명(예: <code>string</code>, <code>number</code>, <code>boolean</code>) 및 API 문서의 속성 이름 내부에 사용되는 고정 폭 서체입니다. 대체: 'SF Mono', Menlo, Consolas, 'Geist Mono Fallback', monospace.</p>
 <p>브랜드는 두 얼굴 모두에 이탤릭체 변형을 사용하지 않습니다. 무게(500/600), 색상 변화 또는 배경 강조(코드 참조에서)를 강조합니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 72px | 600 | 1.05 | -2px | 마케팅 히어로 디스플레이("지능형 지식 플랫폼") |</p>
-<p>| _`` | 56px | 600 | 1.10 | -1.5px | 주요 섹션 시작 부분("지능 시대에 맞춰 제작됨") |</p>
-<p>| _`` | 48px | 600 | 1.10 | -1픽셀 | 페이지 수준 헤드라인("원하는 조건에 따른 가격 책정") |</p>
-<p>| _`` | 36px | 600 | 1.20 | -0.5px | 섹션 헤드라인("Mintlify 시작 프로그램에 적용") |</p>
-<p>| _`` | 28px | 600 | 1.25 | 0 | 하위 섹션 헤더, "탭" 문서 페이지 제목 |</p>
-<p>| _`` | 22px | 600 | 1.30 | 0 | 카드 제목, 더 큰 기능 헤더 |</p>
-<p>| _`` | 18px | 600 | 1.40 | 0 | 더 작은 기능 헤더, FAQ 질문 제목 |</p>
-<p>| _`` | 18px | 400 | 1.50 | 0 | 영웅 자막, 본문 |</p>
-<p>| _`` | 16px | 400 | 1.50 | 0 | 기본 본문 텍스트 |</p>
-<p>| _`` | 16px | 500 | 1.50 | 0 | 본문 강조 |</p>
-<p>| _`` | 14px | 400 | 1.50 | 0 | 보조 본문, 표 셀, 탐색 |</p>
-<p>| _`` | 14px | 500 | 1.50 | 0 | 활성 사이드바 탐색, 버튼 라벨, 탭 라벨 |</p>
-<p>| _`` | 13px | 400 | 1.40 | 0 | 도우미 텍스트, 작은 글씨, 코드 블록 헤더 |</p>
-<p>| _`` | 13px | 600 | 1.40 | 0 | 배지 라벨 |</p>
-<p>| _`` | 12px | 500 | 1.40 | 0 | 바닥글 마이크로카피, 라벨 칩 |</p>
-<p>| _`` | 11px | 600 | 1.40 | 0.5픽셀 | 사이드바 섹션 헤더, "필수" 라벨 |</p>
-<p>| _`` | 14px | 500 | 1.30 | 0 | 알약 버튼 라벨 |</p>
-<p>| _`` | 14px | 400 | 1.50 | 0 | 코드 블록 내용 |</p>
-<p>| _`` | 13px | 400 | 1.40 | 0 | 더 작은 코드, 유형 서명 |</p>
-<p>| _`` | 13px | 500 | 1.30 | 0 | 인라인 `` 본문 참조 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.hero-display}</code></td><td>72px</td><td>600</td><td>1.05</td><td>-2px</td><td>마케팅 히어로 디스플레이("지능형 지식 플랫폼")</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>56px</td><td>600</td><td>1.10</td><td>-1.5px</td><td>주요 섹션 시작 부분("지능 시대에 맞춰 제작됨")</td></tr><tr><td>_<code>{typography.heading-1}</code></td><td>48px</td><td>600</td><td>1.10</td><td>-1픽셀</td><td>페이지 수준 헤드라인("원하는 조건에 따른 가격 책정")</td></tr><tr><td>_<code>{typography.heading-2}</code></td><td>36px</td><td>600</td><td>1.20</td><td>-0.5px</td><td>섹션 헤드라인("Mintlify 시작 프로그램에 적용")</td></tr><tr><td>_<code>{typography.heading-3}</code></td><td>28px</td><td>600</td><td>1.25</td><td>0</td><td>하위 섹션 헤더, "탭" 문서 페이지 제목</td></tr><tr><td>_<code>{typography.heading-4}</code></td><td>22px</td><td>600</td><td>1.30</td><td>0</td><td>카드 제목, 더 큰 기능 헤더</td></tr><tr><td>_<code>{typography.heading-5}</code></td><td>18px</td><td>600</td><td>1.40</td><td>0</td><td>더 작은 기능 헤더, FAQ 질문 제목</td></tr><tr><td>_<code>{typography.subtitle}</code></td><td>18px</td><td>400</td><td>1.50</td><td>0</td><td>영웅 자막, 본문</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.50</td><td>0</td><td>기본 본문 텍스트</td></tr><tr><td>_<code>{typography.body-md-medium}</code></td><td>16px</td><td>500</td><td>1.50</td><td>0</td><td>본문 강조</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>보조 본문, 표 셀, 탐색</td></tr><tr><td>_<code>{typography.body-sm-medium}</code></td><td>14px</td><td>500</td><td>1.50</td><td>0</td><td>활성 사이드바 탐색, 버튼 라벨, 탭 라벨</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>400</td><td>1.40</td><td>0</td><td>도우미 텍스트, 작은 글씨, 코드 블록 헤더</td></tr><tr><td>_<code>{typography.caption-bold}</code></td><td>13px</td><td>600</td><td>1.40</td><td>0</td><td>배지 라벨</td></tr><tr><td>_<code>{typography.micro}</code></td><td>12px</td><td>500</td><td>1.40</td><td>0</td><td>바닥글 마이크로카피, 라벨 칩</td></tr><tr><td>_<code>{typography.micro-uppercase}</code></td><td>11px</td><td>600</td><td>1.40</td><td>0.5픽셀</td><td>사이드바 섹션 헤더, "필수" 라벨</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>14px</td><td>500</td><td>1.30</td><td>0</td><td>알약 버튼 라벨</td></tr><tr><td>_<code>{typography.code-md}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>코드 블록 내용</td></tr><tr><td>_<code>{typography.code-sm}</code></td><td>13px</td><td>400</td><td>1.40</td><td>0</td><td>더 작은 코드, 유형 서명</td></tr><tr><td>_<code>{typography.code-inline}</code></td><td>13px</td><td>500</td><td>1.30</td><td>0</td><td>인라인 <code>&lt;Tabs&gt;</code> 본문 참조</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**단단한 영웅 선도**(1.05)는 72px 영웅에 잡지급 디스플레이 헤드라인을 생성합니다</li>
-<li>**음수 문자 간격**은 크기와 반대로 진행됩니다. 디스플레이 크기는 -2px에서 -1.5px를 사용합니다. 작은 제목은 0</li>로 완화됩니다.
-<li>**문서급 본문**(14~16px에서 1.50 줄 높이)은 조밀한 문서 표면에서 편안하게 긴 형식의 읽기를 보장합니다</li>
-<li>**Inter / Geist Mono 페어링** — 다른 모든 경우에는 Inter, 코드 참조를 위해서는 외과적으로 Geist Mono; 둘 사이의 대조는 브랜드의 개발자 존중 신호입니다</li>
-<li>**글자 간격이 0.5px 이상인 대문자 마이크로 라벨**에는 사이드바 섹션 헤더와 "필수" 주석 태그가 포함됩니다.</li>
+<li><strong>단단한 영웅 선도</strong>(1.05)는 72px 영웅에 잡지급 디스플레이 헤드라인을 생성합니다</li>
+<li><strong>음수 문자 간격</strong>은 크기와 반대로 진행됩니다. 디스플레이 크기는 -2px에서 -1.5px를 사용합니다. 작은 제목은 0로 완화됩니다.
+</li><li><strong>문서급 본문</strong>(14~16px에서 1.50 줄 높이)은 조밀한 문서 표면에서 편안하게 긴 형식의 읽기를 보장합니다</li>
+<li><strong>Inter / Geist Mono 페어링</strong> — 다른 모든 경우에는 Inter, 코드 참조를 위해서는 외과적으로 Geist Mono; 둘 사이의 대조는 브랜드의 개발자 존중 신호입니다</li>
+<li><strong>글자 간격이 0.5px 이상인 대문자 마이크로 라벨</strong>에는 사이드바 섹션 헤더와 "필수" 주석 태그가 포함됩니다.</li>
 </ul>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 4px(8px 기본 증분)</li>
-<li>**토큰**: ``(4px) · ``(8px) · ``(12px) · ``(16px) · ``(20px) · ``(24px) · ``(32px) · ``(40px) · ``(48px) · ``(64px) · ``(96px) · `` (120px)</li>
-<li>**섹션 리듬**: 마케팅 페이지는 주요 밴드 간에 ``(96px)을 사용합니다. 가격 비교가 ``(64px)로 강화되었습니다. 문서 표면에서는 하위 섹션</li> 사이에 ``(32px)을 사용합니다.
-<li>**카드 내부 패딩**: 컴팩트 카드의 경우 표준 ``(24px); 가격 카드 및 기능 패널의 경우 _``(32px) 영웅에 대한 추천 카드는 ``(64px)로 푸시됩니다. 카드 유무</li>
+<li><strong>기본 단위</strong>: 4px(8px 기본 증분)</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code>(4px) · <code>{spacing.xs}</code>(8px) · <code>{spacing.sm}</code>(12px) · <code>{spacing.md}</code>(16px) · <code>{spacing.lg}</code>(20px) · <code>{spacing.xl}</code>(24px) · <code>{spacing.xxl}</code>(32px) · <code>{spacing.xxxl}</code>(40px) · <code>{spacing.section-sm}</code>(48px) · <code>{spacing.section}</code>(64px) · <code>{spacing.section-lg}</code>(96px) · <code>{spacing.hero}</code> (120px)</li>
+<li><strong>섹션 리듬</strong>: 마케팅 페이지는 주요 밴드 간에 <code>{spacing.section-lg}</code>(96px)을 사용합니다. 가격 비교가 <code>{spacing.section}</code>(64px)로 강화되었습니다. 문서 표면에서는 하위 섹션 사이에 <code>{spacing.xxl}</code>(32px)을 사용합니다.
+</li><li><strong>카드 내부 패딩</strong>: 컴팩트 카드의 경우 표준 <code>{spacing.xl}</code>(24px); 가격 카드 및 기능 패널의 경우 _<code>{spacing.xxl}</code>(32px) 영웅에 대한 추천 카드는 <code>{spacing.section}</code>(64px)로 푸시됩니다. 카드 유무</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
@@ -389,16 +373,10 @@ footer a:hover{color:var(--text)}
 <li>로고 벽은 높이가 각각 80~100픽셀인 6업 고객 로고 행을 사용합니다</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
-<p>마케팅 표면은 콘텐츠에 넉넉한 호흡 공간을 제공합니다. — 스크롤 없이 볼 수 있는 부분의 ``(120px)은 분위기 있는 그라데이션 배경을 명확하게 읽을 수 있는 공간을 만듭니다. 문서가 대폭 강화되었습니다. 섹션 간격이 ``(32px)으로 줄어들고, 테이블 행이 ``(16px)로 압축되고, 사이드바 탐색이 ``(8px) 수직 리듬으로 압축됩니다.</p>
+<p>마케팅 표면은 콘텐츠에 넉넉한 호흡 공간을 제공합니다. — 스크롤 없이 볼 수 있는 부분의 <code>{spacing.hero}</code>(120px)은 분위기 있는 그라데이션 배경을 명확하게 읽을 수 있는 공간을 만듭니다. 문서가 대폭 강화되었습니다. 섹션 간격이 <code>{spacing.xxl}</code>(32px)으로 줄어들고, 테이블 행이 <code>{spacing.md}</code>(16px)로 압축되고, 사이드바 탐색이 <code>{spacing.xs}</code>(8px) 수직 리듬으로 압축됩니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
 <p>시스템은 전략적인 대기 깊이와 함께 주로 평평하게 실행됩니다.</p>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0(플랫) | 그림자가 없습니다. _`` 테두리 | 기본 카드, 테이블 행, 양식 입력 |</p>
-<p>| 1(미묘함) | _`rgba(0, 0, 0, 0.04) 0px 1px 2px 0px` | 마우스 오버 타일, 미묘한 하이라이트 |</p>
-<p>| 2 (카드) | _`rgba(0, 0, 0, 0.08) 0px 4px 12px 0px` | 표준 기능 카드 |</p>
-<p>| 3 (모형) | _`rgba(0, 0, 0, 0.12) 0px 24px 48px -8px` | Hero 제품 모형 프레임 — 홈페이지 Hero 문서 미리보기의 깊은 확산 드롭 |</p>
-<p>| 4(브랜드 틴트) | _`rgba(0, 212, 164, 0.08) 0px 8px 24px` | 주요 가격 등급 글로우 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자가 없습니다. _<code>{colors.hairline}</code> 테두리</td><td>기본 카드, 테이블 행, 양식 입력</td></tr><tr><td>1(미묘함)</td><td>_<code>rgba(0, 0, 0, 0.04) 0px 1px 2px 0px</code></td><td>마우스 오버 타일, 미묘한 하이라이트</td></tr><tr><td>2 (카드)</td><td>_<code>rgba(0, 0, 0, 0.08) 0px 4px 12px 0px</code></td><td>표준 기능 카드</td></tr><tr><td>3 (모형)</td><td>_<code>rgba(0, 0, 0, 0.12) 0px 24px 48px -8px</code></td><td>Hero 제품 모형 프레임 — 홈페이지 Hero 문서 미리보기의 깊은 확산 드롭</td></tr><tr><td>4(브랜드 틴트)</td><td>_<code>rgba(0, 212, 164, 0.08) 0px 8px 24px</code></td><td>주요 가격 등급 글로우</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
 <li>홈페이지 히어로는 깊이를 위해 대기 사진 배경(하늘 그라데이션의 구름 그림)을 사용합니다. 그림자가 필요하지 않습니다. 이미지가 작동합니다</li>
@@ -407,252 +385,244 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 인라인 코드 칩, 마이크로 태그 |</p>
-<p>| _`` | 6픽셀 | 사이드바 탐색 항목, 유형 배지 |</p>
-<p>| _`` | 8픽셀 | 입력, 검색 알약, 코드 블록, 보조 카드 |</p>
-<p>| _`` | 12px | 표준 카드, 가격 책정 계층, 영웅 모형, FAQ 항목 |</p>
-<p>| _`` | 16px | 더 큰 기능 패널 |</p>
-<p>| _`` | 24px | 주요 제품 쇼케이스 타일 |</p>
-<p>| _`` | 9999px | 모든 버튼, 알약 탭, 배지 |</p>
-<p>반경 규모는 엄격하게 규율되어 있습니다. 브랜드는 동일한 구성 요소 제품군에 대해 ``(8px)과 ``(12px) 사이의 코너 소프트닝을 사용하지 않습니다. 알약 버튼(``)은 보편적으로 사용됩니다. 직사각형 카드는 ``(12px)을 일관되게 사용합니다.</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>인라인 코드 칩, 마이크로 태그</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>사이드바 탐색 항목, 유형 배지</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>입력, 검색 알약, 코드 블록, 보조 카드</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>표준 카드, 가격 책정 계층, 영웅 모형, FAQ 항목</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>더 큰 기능 패널</td></tr><tr><td>_<code>{rounded.xxl}</code></td><td>24px</td><td>주요 제품 쇼케이스 타일</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>모든 버튼, 알약 탭, 배지</td></tr></tbody></table>
+<p>반경 규모는 엄격하게 규율되어 있습니다. 브랜드는 동일한 구성 요소 제품군에 대해 <code>{rounded.md}</code>(8px)과 <code>{rounded.lg}</code>(12px) 사이의 코너 소프트닝을 사용하지 않습니다. 알약 버튼(<code>{rounded.full}</code>)은 보편적으로 사용됩니다. 직사각형 카드는 <code>{rounded.lg}</code>(12px)을 일관되게 사용합니다.</p>
 <h4 class="md-h4">사진 기하학</h4>
 <ul>
 <li>영웅 일러스트레이션(구름, 로켓)은 내부 프레임 없이 풀 블리드 그라데이션 배경에 위치합니다.</li>
 <li>고객 로고 벽은 반올림 없이 1:1 비율의 셀을 사용합니다(로고는 워드마크로 인라인으로 표시됨)</li>
-<li>평가 사진은 ``(8px) 부드럽게 처리된 1:1 비율을 사용합니다</li>
-<li>코드 편집기 모형 히어로 이미지는 깊은 확산 그림자가 있는 헤어라인 테두리 카드의 ``(12px) 모서리를 사용합니다</li>
+<li>평가 사진은 <code>{rounded.md}</code>(8px) 부드럽게 처리된 1:1 비율을 사용합니다</li>
+<li>코드 편집기 모형 히어로 이미지는 깊은 확산 그림자가 있는 헤어라인 테두리 카드의 <code>{rounded.lg}</code>(12px) 모서리를 사용합니다</li>
 </ul>
 <h3 class="md-h3">구성요소</h3>
 <p>> 마우스오버 금지 정책에 따라 마우스오버 상태는 문서화되지 않습니다. 기본 및 누름/활성 상태만 해당됩니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 검은 알약 기본 CTA, 모든 표면에서 지배적인 작업입니다.</p>
+<p><strong><code>button-primary</code></strong> — 검은 알약 기본 CTA, 모든 표면에서 지배적인 작업입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 20px`, 반올림 ``.</li>
-<li>누른 상태 `button-primary-pressed` 리프트를 ``.</li>
-<li>비활성화 상태 `button-primary-disabled`는 `` 배경과 `` 텍스트를 사용합니다.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 20px</code>, 반올림 <code>{rounded.full}</code>.</li>
+<li>누른 상태 <code>button-primary-pressed</code> 리프트를 <code>{colors.charcoal}</code>.</li>
+<li>비활성화 상태 <code>button-primary-disabled</code>는 <code>{colors.hairline}</code> 배경과 <code>{colors.muted}</code> 텍스트를 사용합니다.</li>
 </ul>
-<p>**`button-accent-green`** — 브랜드 강조 CTA를 위한 민트 그린 알약(히어로 "시작하기", 주요 가격 CTA).</p>
+<p><strong><code>button-accent-green</code></strong> — 브랜드 강조 CTA를 위한 민트 그린 알약(히어로 "시작하기", 주요 가격 CTA).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 20px`, 반올림 ``.</li>
+<li>배경 <code>{colors.brand-green}</code>, 텍스트 <code>{colors.primary}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 20px</code>, 반올림 <code>{rounded.full}</code>.</li>
 </ul>
-<p>_**`button-on-dark`** — 다크 히어로 밴드에 사용하기 위한 흰색 알약(스타트업 페이지 "시작하기").</p>
+<p><strong><code>button-on-dark</code></strong> — 다크 히어로 밴드에 사용하기 위한 흰색 알약(스타트업 페이지 "시작하기").</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 20px`, 반올림 ``.</li>
+<li>배경 <code>{colors.on-dark}</code>, 텍스트 <code>{colors.primary}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 20px</code>, 반올림 <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-secondary`** — 보조 작업에 대해 설명된 알약.</p>
+<p><strong><code>button-secondary</code></strong> — 보조 작업에 대해 설명된 알약.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `10px 20px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 20px</code>, 둥근 <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-ghost`** — 더 조용해진 직사각형 고스트 버튼(사이드바 작업, 3차 탐색).</p>
+<p><strong><code>button-ghost</code></strong> — 더 조용해진 직사각형 고스트 버튼(사이드바 작업, 3차 탐색).</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `8px 12px`, 반올림 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>8px 12px</code>, 반올림 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-link`** — 미묘한 버튼 스타일의 인라인 텍스트 링크.</p>
+<p><strong><code>button-link</code></strong> — 미묘한 버튼 스타일의 인라인 텍스트 링크.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `0`. 활성화 시 밑줄이 나타납니다.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>0</code>. 활성화 시 밑줄이 나타납니다.</li>
 </ul>
-<p>**`button-icon-circular`** — 32×32px 원형 유틸리티 버튼(닫기, 복사, 화살표).</p>
+<p><strong><code>button-icon-circular</code></strong> — 32×32px 원형 유틸리티 버튼(닫기, 복사, 화살표).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 테두리 `1px solid `, 반올림 ``.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 반올림 <code>{rounded.full}</code>.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-base`** — 표준 문서/기능 카드.</p>
+<p><strong><code>card-base</code></strong> — 표준 문서/기능 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — 밝은 회색 표면의 기능 패널.</p>
+<p><strong><code>card-feature</code></strong> — 밝은 회색 표면의 기능 패널.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.surface}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-help`** — "도움이 필요하신가요?" 가격 비교 아래의 CTA 카드("빠른 시작 가이드", "기술 문서 작성 가이드", "창립자", "판매").</p>
+<p><strong><code>card-help</code></strong> — "도움이 필요하신가요?" 가격 비교 아래의 CTA 카드("빠른 시작 가이드", "기술 문서 작성 가이드", "창립자", "판매").</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-startup-perk`** — 스타트업 프로그램 혜택 그리드 항목("할인 및 크레딧", "우선순위 지원", "스타트업 팩", "창립자 커뮤니티").</p>
+<p><strong><code>card-startup-perk</code></strong> — 스타트업 프로그램 혜택 그리드 항목("할인 및 크레딧", "우선순위 지원", "스타트업 팩", "창립자 커뮤니티").</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `. 상단에 아이콘이 있으며 제목은 ``, 설명은 `` ``.</li>입니다.
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>. 상단에 아이콘이 있으며 제목은 <code>{typography.heading-5}</code>, 설명은 <code>{typography.body-sm}</code> <code>{colors.steel}</code>.입니다.
+</li></ul>
+<p><strong><code>pricing-card</code></strong> — 표준 가격 등급 카드.</p>
+<ul>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
+<li>제목 <code>{typography.heading-3}</code>, 가격 <code>{typography.display-lg}</code>, 기능 목록 <code>{typography.body-sm}</code> 녹색 확인 표시 아이콘이 있습니다.</li>
 </ul>
-<p>**`pricing-card`** — 표준 가격 등급 카드.</p>
+<p><strong><code>pricing-card-featured</code></strong> — 강조된 가격 책정 계층(Lift Off/추천 계획).</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
-<li>제목 ``, 가격 ``, 기능 목록 `` 녹색 확인 표시 아이콘이 있습니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>2px solid {colors.brand-green}</code>, 부드러운 브랜드 색조 그림자 <code>rgba(0, 212, 164, 0.08) 0px 8px 24px</code>.</li>
 </ul>
-<p>**`pricing-card-featured`** — 강조된 가격 책정 계층(Lift Off/추천 계획).</p>
+<p><strong><code>testimonial-card-feature</code></strong> — 사진 + 인용문이 포함된 밝은 주황색 대형 추천 카드("커서 — 우리가 지속적으로 목격한 최고의 성과를 내는 스타트업이 Mintlify를 사용하여 문서를 작성하는 것을 볼 수 있는 모든 YC 배치.").</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `2px solid `, 부드러운 브랜드 색조 그림자 `rgba(0, 212, 164, 0.08) 0px 8px 24px`.</li>
+<li>배경 <code>{colors.testimonial-orange}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.section}</code>. 오른쪽 사진, 왼쪽 <code>{typography.heading-3}</code>의 큰 인용문, 아래 <code>{typography.body-sm-medium}</code>.의 저작자 표시
+</li></ul>
+<p><strong><code>testimonial-card-quote</code></strong> — 시작 페이지에 있는 더 작은 흰색 추천 카드.</p>
+<ul>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`testimonial-card-feature`** — 사진 + 인용문이 포함된 밝은 주황색 대형 추천 카드("커서 — 우리가 지속적으로 목격한 최고의 성과를 내는 스타트업이 Mintlify를 사용하여 문서를 작성하는 것을 볼 수 있는 모든 YC 배치.").</p>
+<p><strong><code>founder-quote-card</code></strong> — 주황색 표면에 커서 창립자 추천 카드 변형이 있습니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``. 오른쪽 사진, 왼쪽 ``의 큰 인용문, 아래 ``.</li>의 저작자 표시
+<li>배경 <code>{colors.testimonial-orange}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>. 특정 창립자 초상화 + 인용문 처리를 수행합니다.</li>
 </ul>
-<p>**`testimonial-card-quote`** — 시작 페이지에 있는 더 작은 흰색 추천 카드.</p>
+<p><strong><code>startup-program-card</code></strong> — 혜택 그리드가 포함된 더 큰 애플리케이션/프로그램 카드 + CTA 적용.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
-</ul>
-<p>**`founder-quote-card`** — 주황색 표면에 커서 창립자 추천 카드 변형이 있습니다.</p>
-<ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``. 특정 창립자 초상화 + 인용문 처리를 수행합니다.</li>
-</ul>
-<p>**`startup-program-card`** — 혜택 그리드가 포함된 더 큰 애플리케이션/프로그램 카드 + CTA 적용.</p>
-<ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 텍스트 필드.</p>
+<p><strong><code>text-input</code></strong> — 표준 텍스트 필드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 테두리 `1px solid `, 둥근 ``, 패딩 ` `, 높이 40px.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 둥근 <code>{rounded.md}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>, 높이 40px.</li>
 </ul>
-<p>**`text-input-focused`** — 활성화된 상태.</p>
+<p><strong><code>text-input-focused</code></strong> — 활성화된 상태.</p>
 <ul>
-<li>경계가 `2px solid `로 전환 — 포커스는 브랜드 민트를 활성화 신호로 사용합니다.</li>
+<li>경계가 <code>2px solid {colors.brand-green}</code>로 전환 — 포커스는 브랜드 민트를 활성화 신호로 사용합니다.</li>
 </ul>
-<p>**`search-pill`** — 문서 상단 표시줄 검색.</p>
+<p><strong><code>search-pill</code></strong> — 문서 상단 표시줄 검색.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 높이 36px, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 반올림 <code>{rounded.md}</code>, 높이 36px, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">탭</h4>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — 밑줄 스타일 탭 탐색("첫 번째 탭/두 번째 탭/세 번째 탭"에 대한 문서 탭 구성 요소 내부에서 사용됨)</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 밑줄 스타일 탭 탐색("첫 번째 탭/두 번째 탭/세 번째 탭"에 대한 문서 탭 구성 요소 내부에서 사용됨)</p>
 <ul>
-<li>비활성: 텍스트 ``, 투명한 배경, 패딩 ` `. 활성: 텍스트 ``, ``.</li>의 2px 하단 테두리
+<li>비활성: 텍스트 <code>{colors.steel}</code>, 투명한 배경, 패딩 <code>{spacing.sm} {spacing.md}</code>. 활성: 텍스트 <code>{colors.ink}</code>, <code>{colors.ink}</code>.</li>의 2px 하단 테두리
 </ul>
-<p>**`pill-tab`** + **`pill-tab-active`** — 알약 스타일 탭 탐색(가격 페이지 상단: "가격/로드맵").</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — 알약 스타일 탭 탐색(가격 페이지 상단: "가격/로드맵").</p>
 <ul>
-<li>비활성: 배경 ``, 텍스트 ``, 테두리 `1px solid `, 패딩 `8px 16px`, 반올림 ``.</li>
-<li>활성: 배경 ``, 텍스트 ``, 테두리 없음.</li>
+<li>비활성: 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.steel}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 패딩 <code>8px 16px</code>, 반올림 <code>{rounded.full}</code>.</li>
+<li>활성: 배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 테두리 없음.</li>
 </ul>
-<p>**`toggle-monthly-yearly`** — 2가지 상태 알약 토글(가격 페이지의 월별/연간).</p>
+<p><strong><code>toggle-monthly-yearly</code></strong> — 2가지 상태 알약 토글(가격 페이지의 월별/연간).</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 `4px`. 활성 상태에서는 흰색 알약 엄지손가락이 선택한 위치로 이동합니다.</li>
+<li>배경 <code>{colors.surface}</code>, 둥근 <code>{rounded.full}</code>, 패딩 <code>4px</code>. 활성 상태에서는 흰색 알약 엄지손가락이 선택한 위치로 이동합니다.</li>
 </ul>
 <h4 class="md-h4">배지 및 상태</h4>
-<p>**`badge-discount`** — 연간 토글에 부착된 작은 녹색 "20% 할인" 배지.</p>
+<p><strong><code>badge-discount</code></strong> — 연간 토글에 부착된 작은 녹색 "20% 할인" 배지.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.brand-green}</code>, 텍스트 <code>{colors.primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-required`** — 문서 속성 행의 빨간색 "필수" 레이블입니다.</p>
+<p><strong><code>badge-required</code></strong> — 문서 속성 행의 빨간색 "필수" 레이블입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 6px`.</li>
+<li>배경 <code>{colors.brand-error}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.micro-uppercase}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 6px</code>.</li>
 </ul>
-<p>**`badge-type`** — 문서에 서명 칩을 입력하세요(예: `string`, `number`, `boolean`).</p>
+<p><strong><code>badge-type</code></strong> — 문서에 서명 칩을 입력하세요(예: <code>string</code>, <code>number</code>, <code>boolean</code>).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 6px`.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.code-sm}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 6px</code>.</li>
 </ul>
-<p>**`badge-tag`** — 문서 태그 칩(예: 본문 텍스트에 강조 표시된 `` 참조).</p>
+<p><strong><code>badge-tag</code></strong> — 문서 태그 칩(예: 본문 텍스트에 강조 표시된 <code>&lt;Tabs&gt;</code> 참조).</p>
 <ul>
-<li>배경 `rgba(55, 114, 207, 0.15)`, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>rgba(55, 114, 207, 0.15)</code>, 텍스트 <code>{colors.brand-tag}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 상단 탐색 메뉴 위의 끈적끈적한 검정색 프로모션 스트립(있는 경우).</p>
+<p><strong><code>promo-banner</code></strong> — 상단 탐색 메뉴 위의 끈적끈적한 검정색 프로모션 스트립(있는 경우).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 ` `.</li>
+<li>배경 <code>{colors.canvas-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>.</li>
 </ul>
 <h4 class="md-h4">코드</h4>
-<p>**`code-block`** — 구문 강조 코드 컨테이너.</p>
+<p><strong><code>code-block</code></strong> — 구문 강조 코드 컨테이너.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.surface-code}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.code-md}</code>, 반올림 <code>{rounded.md}</code>, 패딩 <code>{spacing.md}</code>.</li>
 </ul>
-<p>**`code-block-header`** — 언어 라벨 + 복사 버튼이 있는 코드 위의 헤더 표시줄.</p>
+<p><strong><code>code-block-header</code></strong> — 언어 라벨 + 복사 버튼이 있는 코드 위의 헤더 표시줄.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 ` `, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.surface-code}</code>, 텍스트 <code>{colors.on-dark-muted}</code>, 타이포그래피 <code>{typography.caption}</code>, 패딩 <code>{spacing.xs} {spacing.md}</code>, 하단 테두리 <code>1px solid {colors.hairline-dark}</code>.</li>
 </ul>
-<p>**`code-inline`** — 본문 산문의 인라인 `` 참조</p>
+<p><strong><code>code-inline</code></strong> — 본문 산문의 인라인 <code>&lt;Tabs&gt;</code> 참조</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 6px`, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.charcoal}</code>, 타이포그래피 <code>{typography.code-inline}</code>, 반올림 <code>{rounded.xs}</code>, 패딩 <code>2px 6px</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>_**`copy-code-button`** — 코드 블록 헤더의 "코드 복사" 버튼.</p>
+<p><strong><code>copy-code-button</code></strong> — 코드 블록 헤더의 "코드 복사" 버튼.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 둥근 ``, 패딩 ` `, 테두리 `1px solid `.</li>
+<li>배경 투명, 텍스트 <code>{colors.on-dark-muted}</code>, 타이포그래피 <code>{typography.caption}</code>, 둥근 <code>{rounded.sm}</code>, 패딩 <code>{spacing.xxs} {spacing.xs}</code>, 테두리 <code>1px solid {colors.hairline-dark}</code>.</li>
 </ul>
 <h4 class="md-h4">문서 구성요소</h4>
-<p>_**`property-row`** — API 속성 문서 행(예: 탭 페이지의 `defaultIndex`).</p>
+<p><strong><code>property-row</code></strong> — API 속성 문서 행(예: 탭 페이지의 <code>defaultIndex</code>).</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ` 0`, 하단 테두리 `1px solid `.</li>
-<li>레이아웃: ``의 속성 이름 + 유형 배지 + 선택적 필수 배지 + `` ``.</li>의 아래 설명
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 패딩 <code>{spacing.md} 0</code>, 하단 테두리 <code>1px solid {colors.hairline-soft}</code>.</li>
+<li>레이아웃: <code>{typography.code-inline}</code>의 속성 이름 + 유형 배지 + 선택적 필수 배지 + <code>{typography.body-sm}</code> <code>{colors.steel}</code>.</li>의 아래 설명
 </ul>
-<p>**`feature-comparison-table`** — 자세한 가격 페이지 기능 비교표.</p>
+<p><strong><code>feature-comparison-table</code></strong> — 자세한 가격 페이지 기능 비교표.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 반올림 <code>{rounded.md}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`feature-comparison-row`** — 비교 테이블 내의 개별 행.</p>
+<p><strong><code>feature-comparison-row</code></strong> — 비교 테이블 내의 개별 행.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `, 하단 테두리 `1px solid `. `` ``.</li>의 섹션 구분선
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.md} {spacing.lg}</code>, 하단 테두리 <code>1px solid {colors.hairline-soft}</code>. <code>{typography.micro-uppercase}</code> <code>{colors.steel}</code>.</li>의 섹션 구분선
 </ul>
-<p>**`sidebar-nav-item`** + **`sidebar-nav-item-active`** — 문서 왼쪽 레일 링크 항목.</p>
+<p><strong><code>sidebar-nav-item</code></strong> + <strong><code>sidebar-nav-item-active</code></strong> — 문서 왼쪽 레일 링크 항목.</p>
 <ul>
-<li>비활성: 배경 투명, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 ` `.</li>
-<li>활성: 배경 ``, 텍스트 ``, 타이포그래피 ``.</li>
+<li>비활성: 배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>{spacing.xs} {spacing.md}</code>.</li>
+<li>활성: 배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>.</li>
 </ul>
-<p>**`sidebar-section-header`** — 사이드바 내부의 대문자 섹션 헤더(예: "COMPONENTS", "PRIMITIVES").</p>
+<p><strong><code>sidebar-section-header</code></strong> — 사이드바 내부의 대문자 섹션 헤더(예: "COMPONENTS", "PRIMITIVES").</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `  `.</li>
+<li>배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.micro-uppercase}</code>, 패딩 <code>{spacing.md} {spacing.md} {spacing.xs}</code>.</li>
 </ul>
-<p>**`doc-toc-item`** + **`doc-toc-item-active`** — 오른쪽 목차 링크.</p>
+<p><strong><code>doc-toc-item</code></strong> + <strong><code>doc-toc-item-active</code></strong> — 오른쪽 목차 링크.</p>
 <ul>
-<li>비활성: 배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ` 0`.</li>
-<li>활성: 텍스트 ``, 활자체 ``, ``의 선택적인 왼쪽 테두리 악센트.</li>
+<li>비활성: 배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 패딩 <code>{spacing.xxs} 0</code>.</li>
+<li>활성: 텍스트 <code>{colors.ink}</code>, 활자체 <code>{typography.body-sm-medium}</code>, <code>{colors.brand-green}</code>의 선택적인 왼쪽 테두리 악센트.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**상단 탐색(마케팅)** — 로고, 링크 목록 및 오른쪽 CTA가 포함된 고정 흰색 막대.</p>
+<p><strong>상단 탐색(마케팅)</strong> — 로고, 링크 목록 및 오른쪽 CTA가 포함된 고정 흰색 막대.</p>
 <ul>
-<li>배경 ``, 높이 ~64px, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 높이 ~64px, 하단 테두리 <code>1px solid {colors.hairline-soft}</code>.</li>
 <li>왼쪽: Mintlify 워드마크 + 수평 링크 목록(솔루션, 가격, 고객, 문서, 변경 로그).</li>
 <li>오른쪽: 보조 "영업 담당자에게 문의" + 블랙필 "시작하기".</li>
 </ul>
-<p>**상위 탐색(문서)** — 중앙 검색 알약과 오른쪽 계정/업그레이드 CTA가 포함된 압축 탐색.</p>
+<p><strong>상위 탐색(문서)</strong> — 중앙 검색 알약과 오른쪽 계정/업그레이드 CTA가 포함된 압축 탐색.</p>
 <ul>
-<li>배경 ``, 높이 ~56px. 중앙의 검색 알약, "문서/가이드/API 참조/변경 로그" 링크 + "Talk to us" + 녹색 "시작하기" 오른쪽.</li>
+<li>배경 <code>{colors.canvas}</code>, 높이 ~56px. 중앙의 검색 알약, "문서/가이드/API 참조/변경 로그" 링크 + "Talk to us" + 녹색 "시작하기" 오른쪽.</li>
 </ul>
 <h4 class="md-h4">서명 구성 요소</h4>
-<p>_**`hero-band-sky`** — 분위기 있는 하늘색부터 크림색까지의 그라데이션과 구름 일러스트레이션이 포함된 홈페이지 히어로.</p>
+<p><strong><code>hero-band-sky</code></strong> — 분위기 있는 하늘색부터 크림색까지의 그라데이션과 구름 일러스트레이션이 포함된 홈페이지 히어로.</p>
 <ul>
-<li>배경 그라데이션 `linear-gradient(180deg,  0%,  100%)`, 텍스트 ``(그라데이션의 초기 부분) `` 아래로 이동, 패딩 ``.</li>
-<li>레이아웃: ``의 중앙 영웅 헤드라인, ``의 중앙 부제, 중앙 버튼 행(`button-accent-green` "시작하기" + `button-secondary` "대화하기"), 버튼 아래 제품 모형.</li>
+<li>배경 그라데이션 <code>linear-gradient(180deg, {colors.hero-sky-from} 0%, {colors.hero-sky-to} 100%)</code>, 텍스트 <code>{colors.on-dark}</code>(그라데이션의 초기 부분) <code>{colors.ink}</code> 아래로 이동, 패딩 <code>{spacing.hero}</code>.</li>
+<li>레이아웃: <code>{typography.hero-display}</code>의 중앙 영웅 헤드라인, <code>{typography.subtitle}</code>의 중앙 부제, 중앙 버튼 행(<code>button-accent-green</code> "시작하기" + <code>button-secondary</code> "대화하기"), 버튼 아래 제품 모형.</li>
 </ul>
-<p>**`hero-band-dark`** — 어두운 청록색에서 민트색까지의 그라데이션과 로켓 발사 일러스트레이션을 갖춘 스타트업 영웅.</p>
+<p><strong><code>hero-band-dark</code></strong> — 어두운 청록색에서 민트색까지의 그라데이션과 로켓 발사 일러스트레이션을 갖춘 스타트업 영웅.</p>
 <ul>
-<li>배경 그라데이션 `linear-gradient(135deg,  0%,  100%)`, 텍스트 ``, 패딩 ``.</li>
-<li>레이아웃: `` ``의 왼쪽 영웅 헤드라인, 오른쪽 그림(그라디언트를 가로지르는 로켓 절단), 버튼 행은 `button-on-dark`(흰색 알약) + 고스트 링크를 사용합니다.</li>
+<li>배경 그라데이션 <code>linear-gradient(135deg, {colors.hero-dark-from} 0%, {colors.hero-dark-to} 100%)</code>, 텍스트 <code>{colors.on-dark}</code>, 패딩 <code>{spacing.hero}</code>.</li>
+<li>레이아웃: <code>{typography.hero-display}</code> <code>{colors.on-dark}</code>의 왼쪽 영웅 헤드라인, 오른쪽 그림(그라디언트를 가로지르는 로켓 절단), 버튼 행은 <code>button-on-dark</code>(흰색 알약) + 고스트 링크를 사용합니다.</li>
 </ul>
-<p>**`hero-product-mockup`** — 홈페이지 히어로 내부에 프레임된 코드 편집기 모형.</p>
+<p><strong><code>hero-product-mockup</code></strong> — 홈페이지 히어로 내부에 프레임된 코드 편집기 모형.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 테두리 `1px solid `, 깊은 그림자 `rgba(0, 0, 0, 0.12) 0px 24px 48px -8px`.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 테두리 <code>1px solid {colors.hairline-soft}</code>, 깊은 그림자 <code>rgba(0, 0, 0, 0.12) 0px 24px 48px -8px</code>.</li>
 <li>문서 페이지 미리보기를 내부에 전달합니다(왼쪽 사이드바, 본문, 모의 UI 컨트롤).</li>
 </ul>
-<p>**`logo-wall-item`** — 6개 신뢰 행 그리드의 고객 로고 셀("Anthropic/Cognition/Mintlify/Vercel/react/Lovable", "Stripe/Block/PayPal/Compound/Auth").</p>
+<p><strong><code>logo-wall-item</code></strong> — 6개 신뢰 행 그리드의 고객 로고 셀("Anthropic/Cognition/Mintlify/Vercel/react/Lovable", "Stripe/Block/PayPal/Compound/Auth").</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md-medium}</code>, 패딩 <code>{spacing.lg}</code>.</li>
 <li>일관적인 수직 중앙 정렬을 사용하여 워드마크로 렌더링된 로고.</li>
 </ul>
-<p>**`faq-accordion-item`** — 자주 묻는 질문(FAQ) 패널 항목(가격 페이지에 표시).</p>
+<p><strong><code>faq-accordion-item</code></strong> — 자주 묻는 질문(FAQ) 패널 항목(가격 페이지에 표시).</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
-<li>``의 질문, `` ``의 확장된 답변, `` 16px의 갈매기 아이콘.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.md}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline-soft}</code>.</li>
+<li><code>{typography.heading-5}</code>의 질문, <code>{typography.body-md}</code> <code>{colors.steel}</code>의 확장된 답변, <code>{colors.steel}</code> 16px의 갈매기 아이콘.</li>
 </ul>
-<p>**`footer-region`** — 다중 열 사이트 바닥글.</p>
+<p><strong><code>footer-region</code></strong> — 다중 열 사이트 바닥글.</p>
 <ul>
-<li>배경 ``, 상단 테두리 `1px solid `, 패딩 ` `.</li>
+<li>배경 <code>{colors.canvas}</code>, 상단 테두리 <code>1px solid {colors.hairline}</code>, 패딩 <code>{spacing.section} {spacing.xxl}</code>.</li>
 <li>5개 열 그룹(탐색/리소스/회사/법률 + 브랜드 마크 열).</li>
-<li>`` ``의 섹션 헤더, `` ``.</li>의 링크 항목
+<li><code>{typography.body-sm-medium}</code> <code>{colors.ink}</code>의 섹션 헤더, <code>{typography.body-sm}</code> <code>{colors.steel}</code>.</li>의 링크 항목
 </ul>
-<p>**`footer-link`** — 바닥글의 개별 링크 항목.</p>
+<p><strong><code>footer-link</code></strong> — 바닥글의 개별 링크 항목.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ` 0`.</li>
+<li>배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 패딩 <code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하라</h4>
 <ul>
-<li>악센트 CTA 및 활성 상태 표시기에 대해서만 ``(Mintlify mint)를 예약합니다. 뷰포트당 하나의 악센트 버튼이라도 가중치를 전달합니다</li>
-<li>밝은 배경에서는 ``(검은색)을 주요 CTA로 사용하세요. 다크 히어로 밴드의 경우 `button-on-dark`(흰색 알약)으로 전환</li>
-<li>모든 버튼과 알약에 ``을 적용합니다. 알약 모서리를 부드럽게 하지 마십시오</li>
+<li>악센트 CTA 및 활성 상태 표시기에 대해서만 <code>{colors.brand-green}</code>(Mintlify mint)를 예약합니다. 뷰포트당 하나의 악센트 버튼이라도 가중치를 전달합니다</li>
+<li>밝은 배경에서는 <code>{colors.primary}</code>(검은색)을 주요 CTA로 사용하세요. 다크 히어로 밴드의 경우 <code>button-on-dark</code>(흰색 알약)으로 전환</li>
+<li>모든 버튼과 알약에 <code>{rounded.full}</code>을 적용합니다. 알약 모서리를 부드럽게 하지 마십시오</li>
 <li>Inter(UI 구문)를 Geist Mono(코드)와 페어링 — 세 번째 서체를 도입하지 마세요</li>
 <li>대기적인 그래디언트 히어로 밴드를 아껴서 사용하세요(홈페이지와 스타트업 페이지만). 더 깊은 표면을 평평하고 조밀하게 유지</li>
-<li>_``(12px)을 카드에 일관되게 적용합니다. 검색 알약 및 코드 블록과 같은 컴팩트 UI에서만 __CODEBCK_1424___(8px)을 사용하세요</li>
-<li>문서 내용을 ``(16px), 줄 높이 1.50으로 유지 — 압축하지 않음</li>
+<li>_<code>{rounded.lg}</code>(12px)을 카드에 일관되게 적용합니다. 검색 알약 및 코드 블록과 같은 컴팩트 UI에서만 <code>{rounded.md}</code>(8px)을 사용하세요</li>
+<li>문서 내용을 <code>{typography.body-md}</code>(16px), 줄 높이 1.50으로 유지 — 압축하지 않음</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
-<li>본문 또는 la에는 ``을 사용하지 마세요. rge 표면 — 신호가 손실됩니다</li>
+<li>본문 또는 la에는 <code>{colors.brand-green}</code>을 사용하지 마세요. rge 표면 — 신호가 손실됩니다</li>
 <li>민트, 태그 블루, 에러 레드, 추천 오렌지 외에 추가 강조 색상을 도입하지 마세요</li>
 <li>평평한 문서 카드에 무거운 그림자를 적용하지 마십시오. 히어로 제품 모형에 대한 예약 고도</li>
 <li>문서 줄 높이를 1.50 미만으로 줄이지 마십시오. 긴 형식의 가독성이 저하됩니다</li>
@@ -661,13 +631,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일(소형) | _< 480px | Single column. Hero scales to 36px. Pill nav collapses to hamburger. Pricing tiers stack 1-up. Footer 1-column accordion. |</p>
-<p>| 모바일(대형) | 480 – 767px | 작은 것과 동일하지만 기능 타일은 2-up을 렌더링합니다. 영웅의 크기는 44px로 조정됩니다. |_</p>
-<p>| 태블릿 | 768 – 1023px | 2열 특성 그리드. 알약 탭 탐색이 반환됩니다. 문서 사이드바가 서랍으로 축소됩니다. 영웅의 크기는 56px로 조정됩니다. |</p>
-<p>| 데스크탑 | 1024 – 1279px | 전체 3열 문서 그리드(사이드바/본문/TOC). 3계층 가격 카드 행. 72px의 영웅. |</p>
-<p>| 와이드 데스크탑 | ≥ 1280px | 더 넓어진 영웅 거터, 더 큰 제품 모형, 고정 240px 사이드바. |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일(소형)</td><td>_&lt; 480px</td><td>Single column. Hero scales to 36px. Pill nav collapses to hamburger. Pricing tiers stack 1-up. Footer 1-column accordion.</td></tr><tr><td>모바일(대형)</td><td>480 – 767px</td><td>작은 것과 동일하지만 기능 타일은 2-up을 렌더링합니다. 영웅의 크기는 44px로 조정됩니다.</td></tr><tr><td>태블릿</td><td>768 – 1023px</td><td>2열 특성 그리드. 알약 탭 탐색이 반환됩니다. 문서 사이드바가 서랍으로 축소됩니다. 영웅의 크기는 56px로 조정됩니다.</td></tr><tr><td>데스크탑</td><td>1024 – 1279px</td><td>전체 3열 문서 그리드(사이드바/본문/TOC). 3계층 가격 카드 행. 72px의 영웅.</td></tr><tr><td>와이드 데스크탑</td><td>≥ 1280px</td><td>더 넓어진 영웅 거터, 더 큰 제품 모형, 고정 240px 사이드바.</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>알약 버튼은 36~40픽셀의 유효 높이로 렌더링됩니다. 모바일에서는 패딩 재정의를 통해 44픽셀로 증가합니다.</li>
@@ -677,14 +641,14 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**프로모션 배너**는 전체 너비로 유지됩니다. < 480px</li>에서 잘립니다.
-<li>**1024px 미만의 상단 탐색**은 햄버거로 축소됩니다. 수평 링크가 서랍으로 이동</li>
-<li>**히어로 밴드**: 2열 영웅(텍스트 + 모형)이 접혀서 < 1024px; mockup rendered below text on mobile</li>에 쌓임
-<li>**문서 그리드**: 3열 데스크탑 → < 1024px → single-column at < 768px</li>의 사이드바 서랍
-<li>**가격 비교**: 3열 계층 → < 768px; comparison table becomes horizontal-scroll</li>에 1열 스택
-<li>**히어로 타이포그래피**: ``(72px) → 56px 태블릿 → 44px 모바일-대형 → 36px 모바일-소형</li>
-<li>**고객 로고 벽**: 6-up → 태블릿에서 3-up → 모바일에서 2-up</li>
-<li>**바닥글**: 데스크톱 5열 → 태블릿 2열 → 모바일 아코디언</li>
+<li><strong>프로모션 배너</strong>는 전체 너비로 유지됩니다. &lt; 480px</li>에서 잘립니다.
+<li><strong>1024px 미만의 상단 탐색</strong>은 햄버거로 축소됩니다. 수평 링크가 서랍으로 이동</li>
+<li><strong>히어로 밴드</strong>: 2열 영웅(텍스트 + 모형)이 접혀서 &lt; 1024px; mockup rendered below text on mobile</li>에 쌓임
+<li><strong>문서 그리드</strong>: 3열 데스크탑 → &lt; 1024px → single-column at &lt; 768px</li>의 사이드바 서랍
+<li><strong>가격 비교</strong>: 3열 계층 → &lt; 768px; comparison table becomes horizontal-scroll</li>에 1열 스택
+<li><strong>히어로 타이포그래피</strong>: <code>{typography.hero-display}</code>(72px) → 56px 태블릿 → 44px 모바일-대형 → 36px 모바일-소형</li>
+<li><strong>고객 로고 벽</strong>: 6-up → 태블릿에서 3-up → 모바일에서 2-up</li>
+<li><strong>바닥글</strong>: 데스크톱 5열 → 태블릿 2열 → 모바일 아코디언</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
@@ -694,19 +658,19 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성 요소에만 집중하세요. 시스템의 내부 일관성이 높습니다.</p>
-<p>2. 구성 요소 이름 및 토큰을 직접 참조하십시오(``, `-pressed`, ``). 다른 말로 표현하지 마세요.</p>
-<p>3. 깨진 참조 및 대비 문제를 파악하려면 편집 후 _`npx @google/design.md lint DESIGN.md`을 실행하세요.</p>
-<p>4. 새 변형을 별도의 `components:` 항목(`-pressed`, `-disabled`, `-focused`, `-active`)으로 추가합니다.</p>
-<p>5. 기본값은 본문의 경우 ``, 강조의 경우 ``입니다. 헤드라인이 하향 조정되었습니다 `hero-display → display-lg → heading-1 → heading-2 → heading-3 → heading-4 → heading-5`.</p>
-<p>6. ``을 악센트 순간에만 국한하세요. 일반적인 표면에 나타나는 경우 해당 역할을 얻었는지 물어보세요.</p>
-<p>7. 알약 모양의 버튼(``)은 항상; 사각형 버튼은 이 언어에서 '타사 위젯'을 나타냅니다.</p>
-<p>8. 문서 산문은 `` 16픽셀, 줄 높이 1.50에 속합니다. 밀도가 더 높으면 읽기 환경이 손상됩니다.</p>
+<p>2. 구성 요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.primary}</code>, <code>{component-name}-pressed</code>, <code>{rounded.full}</code>). 다른 말로 표현하지 마세요.</p>
+<p>3. 깨진 참조 및 대비 문제를 파악하려면 편집 후 _<code>npx @google/design.md lint DESIGN.md</code>을 실행하세요.</p>
+<p>4. 새 변형을 별도의 <code>components:</code> 항목(<code>-pressed</code>, <code>-disabled</code>, <code>-focused</code>, <code>-active</code>)으로 추가합니다.</p>
+<p>5. 기본값은 본문의 경우 <code>{typography.body-md}</code>, 강조의 경우 <code>{typography.subtitle}</code>입니다. 헤드라인이 하향 조정되었습니다 <code>hero-display → display-lg → heading-1 → heading-2 → heading-3 → heading-4 → heading-5</code>.</p>
+<p>6. <code>{colors.brand-green}</code>을 악센트 순간에만 국한하세요. 일반적인 표면에 나타나는 경우 해당 역할을 얻었는지 물어보세요.</p>
+<p>7. 알약 모양의 버튼(<code>{rounded.full}</code>)은 항상; 사각형 버튼은 이 언어에서 '타사 위젯'을 나타냅니다.</p>
+<p>8. 문서 산문은 <code>{typography.body-md}</code> 16픽셀, 줄 높이 1.50에 속합니다. 밀도가 더 높으면 읽기 환경이 손상됩니다.</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
 <li>캔버스, 표면, 잉크 및 가는선에 대한 특정 다크 모드 토큰 값은 이 페이지에 표시되지 않습니다. 해당 브랜드는 아직 게시된 다크 모드 팔레트를 출시하지 않았습니다</li>
 <li>애니메이션/전환 타이밍은 추출되지 않습니다. 호버/포커스 상태 전환을 위해 150~200ms의 용이성을 권장합니다</li>
-<li>양식 유효성 검사 성공 상태는 기본값 이상으로 명시적으로 캡처되지 않습니다. 표준 녹색 테두리 + 성공 배지 패턴을 다음과 같이 구현합니다.__HTMLTAG_1060___
-<li>문서 내부의 코드 구문 강조 팔레트가 형식화되지 않았습니다. 문서 샘플에는 자체 두 개의 슬래시 스타일 주석 시스템 토큰(예: ``, ``, ``)이 있지만 전체 강조 표시 체계는 열거되지 않습니다</li>
+<li>양식 유효성 검사 성공 상태는 기본값 이상으로 명시적으로 캡처되지 않습니다. 표준 녹색 테두리 + 성공 배지 패턴을 다음과 같이 구현합니다.</li>
+<li>문서 내부의 코드 구문 강조 팔레트가 형식화되지 않았습니다. 문서 샘플에는 자체 두 개의 슬래시 스타일 주석 시스템 토큰(예: <code>{colors.brand-tag}</code>, <code>{colors.brand-annotate}</code>, <code>{colors.brand-warn}</code>)이 있지만 전체 강조 표시 체계는 열거되지 않습니다</li>
 </ul></div>
     
   </div>
@@ -717,10 +681,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Color Strategy Analysis</h3>
     <p>With <strong>236</strong> documented color tokens, Mintlify balances brand consistency with functional hierarchy. The primary palette (#0a0a0a) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Mintlify avoids through careful saturation management and deliberate negative space.</p>
-    <h3 class="md-h3">Color Strategy Analysis</h3>
-    <p>With <strong>236</strong> documented color tokens, Mintlify balances brand consistency with functional hierarchy. The primary palette (#0a0a0a) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Mintlify avoids through careful saturation management and deliberate negative space.</p>
-    <h3 class="md-h3">Color Strategy Analysis</h3>
-    <p>With <strong>236</strong> documented color tokens, Mintlify balances brand consistency with functional hierarchy. The primary palette (#0a0a0a) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Mintlify avoids through careful saturation management and deliberate negative space.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/clay">Clay Design System</a></li>
@@ -728,7 +690,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ko/companies/replicate">Replicate Design System</a></li>
     <li><a href="/ko/companies/sanity">Sanity Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -751,8 +713,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Mintlify", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Mintlify에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Mintlifyへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -781,8 +743,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

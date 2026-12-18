@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Notion Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice — anchored by a deep navy hero band ({colors.brand-navy}) decorated with brand-colored sticky-note dots and mesh wire illustrations, a signature purple pill primary CTA ({colors.primary}), and a rich palette of pastel-tinted feature cards that echo the colorful database properties of the live prod" data-ko="Notion은 브랜드 색상의 점착 메모지 점과 메쉬 와이어 일러스트레이션으로 장식된 딥 네이비 히어로 밴드({colors.brand-navy}), 시그니처 보라색 알약 기본 CTA({colors.primary}), 라이브 제품의 다채로운 데이터베이스 속성을 반영하는 풍부한 파스텔 색조 기능 카드 팔레트를 기반으로 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간으로 나타납니다. 이 시스템은 모든 UI 표면에서 Notion-Sans(인터 기반) 서체를 사용하고 4단계 가격 비교(무료/플러스/비즈니스/엔터프라이즈)를 고정하고 영웅 밴드 내부에 라이브 작업 공간 UI 모형을 직접 제공합니다. 적용 범위는 홈페이지, 기업, 제품 AI, 제품 에이전트, 스타트업 및 가격 책정 표면에 걸쳐 있" data-ja="Notion は、自信に満ちたイラストを多用したブランド ボイスを通じて、オールインワン ワークスペースとしての地位を確立しています。ブランド カラーの付箋ドットとメッシュ ワイヤーのイラストで装飾されたディープ ネイビーのヒーロー バンド ({colors.brand-navy})、特徴的な紫色の錠剤のプライマリ CTA ({colors.primary})、および実際の製品のカラフルなデータベース プロパティを反映するパステル調のフィーチャー カードの豊富なパレットによって支えられています。このシステムは、すべての UI サーフェスにわたって Notion-Sans (Inter ベース) 書体を使用し、4 段階の価格比較 (Free / Plus / Business / Enterprise) を固定し、ライブ ワークスペース UI モックアップをヒーロー バンド内に直接表示します">Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice — anchored by a deep navy hero band ({colors.brand-navy}) decorated with brand-colored sticky-note dots and mesh wire illustrations, a signature purple pill primary CTA ({colors.primary}), and a rich palette of pastel-tinted feature cards that echo the colorful database properties of the live prod</p>
+    <p class="desc-text" data-lang-content data-en="Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice — anchored by a deep navy hero band ({colors.brand-navy}) decorated with brand-colored sticky-note dots and mesh wire illustrations, a signature purple pill primary CTA ({colors.primary})." data-ko="Notion은 브랜드 색상의 점착 메모지 점과 메쉬 와이어 일러스트레이션으로 장식된 딥 네이비 히어로 밴드({colors.brand-navy}), 시그니처 보라색 알약 기본 CTA({colors.primary}), 라이브 제품의 다채로운 데이터베이스 속성을 반영하는 풍부한 파스텔 색조 기능 카드 팔레트를 기반으로 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간으로 나타납니다. 이 시스템은 모든 UI 표면에서 Notion-Sans(인터 기반) 서체를 사용하고 4단계 가격 비교(무료/플러스/비즈니스/엔터프라이즈)를 고정하고 영웅 밴드 내부에 라이브 작업 공간 UI 모형을 직접 제공합니다." data-ja="Notion は、自信に満ちたイラストを多用したブランド ボイスを通じて、オールインワン ワークスペースとしての地位を確立しています。ブランド カラーの付箋ドットとメッシュ ワイヤーのイラストで装飾されたディープ ネイビーのヒーロー バンド ({colors.brand-navy})、特徴的な紫色の錠剤のプライマリ CTA ({colors.primary})、および実際の製品のカラフルなデータベース プロパティを反映するパステル調のフィーチャー カードの豊富なパレットによって支えられています。">Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice — anchored by a deep navy hero band ({colors.brand-navy}) decorated with brand-colored sticky-note dots and mesh wire illustrations, a signature purple pill primary CTA ({colors.primary}).</p>
   </div>
 </header>
 
@@ -280,13 +285,13 @@ footer a:hover{color:var(--text)}
   <h2 data-lang="design_philosophy">Design Philosophy</h2>
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
-<p>Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice. The homepage opens with **&quot;Meet the night shift.&quot;** rendered centered over a deep navy hero band ({colors.brand-navy}), decorated with brand-colored sticky-note dots and mesh wire illustrations scattered around the headline. The signature **purple pill primary CTA** ({colors.primary}) &quot;Get Notion free&quot; sits at the visual center, paired with an outlined &quot;Request a demo&quot; secondary. Below the buttons, a real Notion workspace UI mockup card (the &quot;Ramp HQ&quot; kanban board) breaks out of the hero band with a deep diffuse drop shadow.</p>
-<p>Below the hero, the page cycles through a distinctive sequence of feature sections: a dense sticky-note &quot;Keep work moving 24/7&quot; panel with red/blue/green/purple/teal status icons; a **bold yellow** ({colors.card-tint-yellow-bold}) &quot;Ask your on-demand assistants&quot; banner card flanked by orange/rose/mint pastel feature tiles showing assistant UI mockups; and a &quot;Bring all your work together&quot; 3-column grid with brand-colored mockups (sky-blue tutorial card, light Notion calendar, brown/rust testimonial slate). The pricing page renders 4 tiers (Free / Plus / Business / Enterprise) horizontally with one tier featured (purple-bordered) and a dense feature comparison table running below.</p>
-<p>The system uses a Notion-Sans typeface (Inter-based) across every UI surface — humanist-geometric character that pairs naturally with the colorful illustrations. Buttons are `{rounded.md}` (8px) rectangles, NOT pills — distinguishing Notion&#x27;s sober rectangular geometry from competitors that use pills universally. Cards use `{rounded.lg}` (12px) consistently.</p>
-<p>**Key Characteristics:**</p>
+<p>Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice. The homepage opens with <strong>&quot;Meet the night shift.&quot;</strong> rendered centered over a deep navy hero band ({colors.brand-navy}), decorated with brand-colored sticky-note dots and mesh wire illustrations scattered around the headline. The signature <strong>purple pill primary CTA</strong> ({colors.primary}) &quot;Get Notion free&quot; sits at the visual center, paired with an outlined &quot;Request a demo&quot; secondary. Below the buttons, a real Notion workspace UI mockup card (the &quot;Ramp HQ&quot; kanban board) breaks out of the hero band with a deep diffuse drop shadow.</p>
+<p>Below the hero, the page cycles through a distinctive sequence of feature sections: a dense sticky-note &quot;Keep work moving 24/7&quot; panel with red/blue/green/purple/teal status icons; a <strong>bold yellow</strong> ({colors.card-tint-yellow-bold}) &quot;Ask your on-demand assistants&quot; banner card flanked by orange/rose/mint pastel feature tiles showing assistant UI mockups; and a &quot;Bring all your work together&quot; 3-column grid with brand-colored mockups (sky-blue tutorial card, light Notion calendar, brown/rust testimonial slate). The pricing page renders 4 tiers (Free / Plus / Business / Enterprise) horizontally with one tier featured (purple-bordered) and a dense feature comparison table running below.</p>
+<p>The system uses a Notion-Sans typeface (Inter-based) across every UI surface — humanist-geometric character that pairs naturally with the colorful illustrations. Buttons are <code>{rounded.md}</code> (8px) rectangles, NOT pills — distinguishing Notion&#x27;s sober rectangular geometry from competitors that use pills universally. Cards use <code>{rounded.lg}</code> (12px) consistently.</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
 <li>Deep navy hero band ({colors.brand-navy}) with scattered sticky-note dots + mesh wire decorative illustrations</li>
-<li>**Signature purple pill** ({colors.primary}) primary CTA — Notion&#x27;s recognizable &quot;Get Notion free&quot; button color</li>
+<li><strong>Signature purple pill</strong> ({colors.primary}) primary CTA — Notion&#x27;s recognizable &quot;Get Notion free&quot; button color</li>
 <li>Real Notion workspace UI mockup card embedded in the hero with deep drop shadow</li>
 <li>Bold yellow feature banner ({colors.card-tint-yellow-bold}) for high-emphasis content sections</li>
 <li>Pastel feature card palette (peach, rose, mint, lavender, sky, yellow) echoing the live product database properties</li>
@@ -299,88 +304,73 @@ footer a:hover{color:var(--text)}
 <p>&gt; Source pages: notion.com/ (homepage), /enterprise, /product/ai, /product/agents, /startups, /pricing. Token coverage was identical across all six pages.</p>
 <h4 class="md-h4">Brand &amp; Primary</h4>
 <ul>
-<li>**Notion Purple** ({colors.primary}): Signature primary CTA color — the unmistakable &quot;Get Notion free&quot; pill button. Reserved for the dominant CTA only.</li>
-<li>**Purple Pressed** ({colors.primary-pressed}): Pressed-state variant</li>
-<li>**Purple Deep** ({colors.primary-deep}): Deeper variant for emphasis</li>
-<li>**Brand Navy** ({colors.brand-navy}): Hero band background — deep navy</li>
-<li>**Brand Navy Deep** ({colors.brand-navy-deep}): Deeper navy for promo banner</li>
-<li>**Brand Navy Mid** ({colors.brand-navy-mid}): Mid-spectrum navy</li>
-<li>**Link Blue** ({colors.link-blue}): Inline text link blue (NOT primary CTA)</li>
-<li>**Link Blue Pressed** ({colors.link-blue-pressed}): Pressed-state link blue</li>
+<li><strong>Notion Purple</strong> ({colors.primary}): Signature primary CTA color — the unmistakable &quot;Get Notion free&quot; pill button. Reserved for the dominant CTA only.</li>
+<li><strong>Purple Pressed</strong> ({colors.primary-pressed}): Pressed-state variant</li>
+<li><strong>Purple Deep</strong> ({colors.primary-deep}): Deeper variant for emphasis</li>
+<li><strong>Brand Navy</strong> ({colors.brand-navy}): Hero band background — deep navy</li>
+<li><strong>Brand Navy Deep</strong> ({colors.brand-navy-deep}): Deeper navy for promo banner</li>
+<li><strong>Brand Navy Mid</strong> ({colors.brand-navy-mid}): Mid-spectrum navy</li>
+<li><strong>Link Blue</strong> ({colors.link-blue}): Inline text link blue (NOT primary CTA)</li>
+<li><strong>Link Blue Pressed</strong> ({colors.link-blue-pressed}): Pressed-state link blue</li>
 </ul>
 <h4 class="md-h4">Brand Color Spectrum (echoes live product database properties)</h4>
 <ul>
-<li>**Brand Pink** ({colors.brand-pink}): Pink accent</li>
-<li>**Brand Pink Deep** ({colors.brand-pink-deep}): Deeper pink</li>
-<li>**Brand Orange** ({colors.brand-orange}): Orange accent</li>
-<li>**Brand Orange Deep** ({colors.brand-orange-deep}): Deeper orange-rust</li>
-<li>**Brand Purple** ({colors.brand-purple}): Purple accent variant</li>
-<li>**Brand Purple 300** ({colors.brand-purple-300}): Light purple</li>
-<li>**Brand Purple 800** ({colors.brand-purple-800}): Deep purple for tag text</li>
-<li>**Brand Teal** ({colors.brand-teal}): Teal accent</li>
-<li>**Brand Green** ({colors.brand-green}): Bright green</li>
-<li>**Brand Yellow** ({colors.brand-yellow}): Soft yellow</li>
-<li>**Brand Brown** ({colors.brand-brown}): Brand brown for &quot;earthy&quot; tints</li>
+<li><strong>Brand Pink</strong> ({colors.brand-pink}): Pink accent</li>
+<li><strong>Brand Pink Deep</strong> ({colors.brand-pink-deep}): Deeper pink</li>
+<li><strong>Brand Orange</strong> ({colors.brand-orange}): Orange accent</li>
+<li><strong>Brand Orange Deep</strong> ({colors.brand-orange-deep}): Deeper orange-rust</li>
+<li><strong>Brand Purple</strong> ({colors.brand-purple}): Purple accent variant</li>
+<li><strong>Brand Purple 300</strong> ({colors.brand-purple-300}): Light purple</li>
+<li><strong>Brand Purple 800</strong> ({colors.brand-purple-800}): Deep purple for tag text</li>
+<li><strong>Brand Teal</strong> ({colors.brand-teal}): Teal accent</li>
+<li><strong>Brand Green</strong> ({colors.brand-green}): Bright green</li>
+<li><strong>Brand Yellow</strong> ({colors.brand-yellow}): Soft yellow</li>
+<li><strong>Brand Brown</strong> ({colors.brand-brown}): Brand brown for &quot;earthy&quot; tints</li>
 </ul>
 <h4 class="md-h4">Card Tints (Pastel Feature Card Backgrounds)</h4>
 <ul>
-<li>**Tint Peach** ({colors.card-tint-peach}): Pale peach</li>
-<li>**Tint Rose** ({colors.card-tint-rose}): Pale rose-pink</li>
-<li>**Tint Mint** ({colors.card-tint-mint}): Pale mint-green</li>
-<li>**Tint Lavender** ({colors.card-tint-lavender}): Pale lavender</li>
-<li>**Tint Sky** ({colors.card-tint-sky}): Pale sky-blue</li>
-<li>**Tint Yellow** ({colors.card-tint-yellow}): Pale yellow</li>
-<li>**Tint Yellow Bold** ({colors.card-tint-yellow-bold}): Bold yellow for high-emphasis feature banners (&quot;Ask your on-demand assistants&quot;)</li>
-<li>**Tint Cream** ({colors.card-tint-cream}): Cream tint</li>
-<li>**Tint Gray** ({colors.card-tint-gray}): Neutral surface</li>
+<li><strong>Tint Peach</strong> ({colors.card-tint-peach}): Pale peach</li>
+<li><strong>Tint Rose</strong> ({colors.card-tint-rose}): Pale rose-pink</li>
+<li><strong>Tint Mint</strong> ({colors.card-tint-mint}): Pale mint-green</li>
+<li><strong>Tint Lavender</strong> ({colors.card-tint-lavender}): Pale lavender</li>
+<li><strong>Tint Sky</strong> ({colors.card-tint-sky}): Pale sky-blue</li>
+<li><strong>Tint Yellow</strong> ({colors.card-tint-yellow}): Pale yellow</li>
+<li><strong>Tint Yellow Bold</strong> ({colors.card-tint-yellow-bold}): Bold yellow for high-emphasis feature banners (&quot;Ask your on-demand assistants&quot;)</li>
+<li><strong>Tint Cream</strong> ({colors.card-tint-cream}): Cream tint</li>
+<li><strong>Tint Gray</strong> ({colors.card-tint-gray}): Neutral surface</li>
 </ul>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Canvas White** ({colors.canvas}): Page background and primary card surface</li>
-<li>**Surface** ({colors.surface}): Subtle section backgrounds, search-pill rest, featured pricing tier</li>
-<li>**Surface Soft** ({colors.surface-soft}): Quieter section divisions</li>
-<li>**Hairline** ({colors.hairline}): 1px borders and primary dividers</li>
-<li>**Hairline Soft** ({colors.hairline-soft}): Quieter dividers</li>
-<li>**Hairline Strong** ({colors.hairline-strong}): Stronger 1px border for inputs</li>
+<li><strong>Canvas White</strong> ({colors.canvas}): Page background and primary card surface</li>
+<li><strong>Surface</strong> ({colors.surface}): Subtle section backgrounds, search-pill rest, featured pricing tier</li>
+<li><strong>Surface Soft</strong> ({colors.surface-soft}): Quieter section divisions</li>
+<li><strong>Hairline</strong> ({colors.hairline}): 1px borders and primary dividers</li>
+<li><strong>Hairline Soft</strong> ({colors.hairline-soft}): Quieter dividers</li>
+<li><strong>Hairline Strong</strong> ({colors.hairline-strong}): Stronger 1px border for inputs</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**Ink Deep** ({colors.ink-deep}): Pure black for emphasis</li>
-<li>**Ink** ({colors.ink}): Primary headlines and body text</li>
-<li>**Charcoal** ({colors.charcoal}): Body emphasis (Notion&#x27;s signature warm-charcoal)</li>
-<li>**Slate** ({colors.slate}): Secondary text</li>
-<li>**Steel** ({colors.steel}): Tertiary, footer links</li>
-<li>**Stone** ({colors.stone}): Muted labels</li>
-<li>**Muted** ({colors.muted}): Disabled, placeholders</li>
-<li>**On Dark** ({colors.on-dark}): White text on dark surfaces</li>
-<li>**On Dark Muted** ({colors.on-dark-muted}): Reduced-opacity white</li>
+<li><strong>Ink Deep</strong> ({colors.ink-deep}): Pure black for emphasis</li>
+<li><strong>Ink</strong> ({colors.ink}): Primary headlines and body text</li>
+<li><strong>Charcoal</strong> ({colors.charcoal}): Body emphasis (Notion&#x27;s signature warm-charcoal)</li>
+<li><strong>Slate</strong> ({colors.slate}): Secondary text</li>
+<li><strong>Steel</strong> ({colors.steel}): Tertiary, footer links</li>
+<li><strong>Stone</strong> ({colors.stone}): Muted labels</li>
+<li><strong>Muted</strong> ({colors.muted}): Disabled, placeholders</li>
+<li><strong>On Dark</strong> ({colors.on-dark}): White text on dark surfaces</li>
+<li><strong>On Dark Muted</strong> ({colors.on-dark-muted}): Reduced-opacity white</li>
 </ul>
 <h4 class="md-h4">Semantic</h4>
 <ul>
-<li>**Success** ({colors.semantic-success}): Confirmation green</li>
-<li>**Warning** ({colors.semantic-warning}): Mid-priority alerts (orange)</li>
-<li>**Error** ({colors.semantic-error}): Validation errors (red)</li>
+<li><strong>Success</strong> ({colors.semantic-success}): Confirmation green</li>
+<li><strong>Warning</strong> ({colors.semantic-warning}): Mid-priority alerts (orange)</li>
+<li><strong>Error</strong> ({colors.semantic-error}): Validation errors (red)</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
-<p>**Notion Sans** (primary): Notion&#x27;s custom Inter-based variable typeface. Fallbacks: Inter, -apple-system, system-ui, &#x27;Segoe UI&#x27;, Helvetica, sans-serif. Humanist-geometric character used across every UI surface.</p>
+<p><strong>Notion Sans</strong> (primary): Notion&#x27;s custom Inter-based variable typeface. Fallbacks: Inter, -apple-system, system-ui, &#x27;Segoe UI&#x27;, Helvetica, sans-serif. Humanist-geometric character used across every UI surface.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.hero-display}` | 80px | 600 | 1.05 | -2px | Hero (&quot;Meet the night shift&quot;) |</p>
-<p>| `{typography.display-lg}` | 56px | 600 | 1.10 | -1px | Section openers |</p>
-<p>| `{typography.heading-1}` | 48px | 600 | 1.15 | -0.5px | Page-level headlines (&quot;Try for free&quot;) |</p>
-<p>| `{typography.heading-2}` | 36px | 600 | 1.20 | -0.5px | Subsection headlines (&quot;Keep work moving 24/7&quot;) |</p>
-<p>| `{typography.heading-3}` | 28px | 600 | 1.25 | 0 | Card titles |</p>
-<p>| `{typography.heading-4}` | 22px | 600 | 1.30 | 0 | Feature tile titles |</p>
-<p>| `{typography.heading-5}` | 18px | 600 | 1.40 | 0 | FAQ questions |</p>
-<p>| `{typography.subtitle}` | 18px | 400 | 1.50 | 0 | Hero subtitle |</p>
-<p>| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | Primary body text |</p>
-<p>| `{typography.body-md-medium}` | 16px | 500 | 1.55 | 0 | Body emphasis |</p>
-<p>| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | Secondary body |</p>
-<p>| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | Active sidebar, button labels |</p>
-<p>| `{typography.caption-bold}` | 13px | 600 | 1.40 | 0 | Badge labels |</p>
-<p>| `{typography.button-md}` | 14px | 500 | 1.30 | 0 | Button labels |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.hero-display}</code></td><td>80px</td><td>600</td><td>1.05</td><td>-2px</td><td>Hero (&quot;Meet the night shift&quot;)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56px</td><td>600</td><td>1.10</td><td>-1px</td><td>Section openers</td></tr><tr><td><code>{typography.heading-1}</code></td><td>48px</td><td>600</td><td>1.15</td><td>-0.5px</td><td>Page-level headlines (&quot;Try for free&quot;)</td></tr><tr><td><code>{typography.heading-2}</code></td><td>36px</td><td>600</td><td>1.20</td><td>-0.5px</td><td>Subsection headlines (&quot;Keep work moving 24/7&quot;)</td></tr><tr><td><code>{typography.heading-3}</code></td><td>28px</td><td>600</td><td>1.25</td><td>0</td><td>Card titles</td></tr><tr><td><code>{typography.heading-4}</code></td><td>22px</td><td>600</td><td>1.30</td><td>0</td><td>Feature tile titles</td></tr><tr><td><code>{typography.heading-5}</code></td><td>18px</td><td>600</td><td>1.40</td><td>0</td><td>FAQ questions</td></tr><tr><td><code>{typography.subtitle}</code></td><td>18px</td><td>400</td><td>1.50</td><td>0</td><td>Hero subtitle</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>Primary body text</td></tr><tr><td><code>{typography.body-md-medium}</code></td><td>16px</td><td>500</td><td>1.55</td><td>0</td><td>Body emphasis</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>Secondary body</td></tr><tr><td><code>{typography.body-sm-medium}</code></td><td>14px</td><td>500</td><td>1.50</td><td>0</td><td>Active sidebar, button labels</td></tr><tr><td><code>{typography.caption-bold}</code></td><td>13px</td><td>600</td><td>1.40</td><td>0</td><td>Badge labels</td></tr><tr><td><code>{typography.button-md}</code></td><td>14px</td><td>500</td><td>1.30</td><td>0</td><td>Button labels</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
 <ul>
 <li>Tight hero leading (1.05) on 80px display</li>
@@ -391,9 +381,9 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit**: 4px (8px primary increment)</li>
-<li>**Tokens**: `{spacing.xxs}` (4px) through `{spacing.hero}` (120px)</li>
-<li>**Section rhythm**: Marketing pages use `{spacing.section-lg}` (96px); pricing tightens to `{spacing.section}` (64px)</li>
+<li><strong>Base unit</strong>: 4px (8px primary increment)</li>
+<li><strong>Tokens</strong>: <code>{spacing.xxs}</code> (4px) through <code>{spacing.hero}</code> (120px)</li>
+<li><strong>Section rhythm</strong>: Marketing pages use <code>{spacing.section-lg}</code> (96px); pricing tightens to <code>{spacing.section}</code> (64px)</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
@@ -404,13 +394,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">Whitespace Philosophy</h4>
 <p>Marketing surfaces use generous breathing room between feature card bands. Workspace mockup card on hero gets full-width treatment with deep drop shadow.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| 0 (flat) | No shadow; `{colors.hairline}` border | Default cards, table rows |</p>
-<p>| 1 (subtle) | `rgba(15, 15, 15, 0.04) 0px 1px 2px 0px` | Hover-elevated tiles |</p>
-<p>| 2 (card) | `rgba(15, 15, 15, 0.08) 0px 4px 12px 0px` | Feature cards |</p>
-<p>| 3 (mockup) | `rgba(15, 15, 15, 0.20) 0px 24px 48px -8px` | Hero workspace mockup card |</p>
-<p>| 4 (modal) | `rgba(15, 15, 15, 0.16) 0px 16px 48px -8px` | Modals, dropdowns |</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>0 (flat)</td><td>No shadow; <code>{colors.hairline}</code> border</td><td>Default cards, table rows</td></tr><tr><td>1 (subtle)</td><td><code>rgba(15, 15, 15, 0.04) 0px 1px 2px 0px</code></td><td>Hover-elevated tiles</td></tr><tr><td>2 (card)</td><td><code>rgba(15, 15, 15, 0.08) 0px 4px 12px 0px</code></td><td>Feature cards</td></tr><tr><td>3 (mockup)</td><td><code>rgba(15, 15, 15, 0.20) 0px 24px 48px -8px</code></td><td>Hero workspace mockup card</td></tr><tr><td>4 (modal)</td><td><code>rgba(15, 15, 15, 0.16) 0px 16px 48px -8px</code></td><td>Modals, dropdowns</td></tr></tbody></table>
 <h4 class="md-h4">Decorative Depth</h4>
 <ul>
 <li>Hero workspace mockup card uses deep diffuse drop shadow (Level 3) — significant elevation against the navy band</li>
@@ -419,209 +403,200 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.xs}` | 4px | Tag chips |</p>
-<p>| `{rounded.sm}` | 6px | Type badges |</p>
-<p>| `{rounded.md}` | 8px | Buttons, inputs, search-pill |</p>
-<p>| `{rounded.lg}` | 12px | Cards, pricing tiers, agent tiles, workspace mockup |</p>
-<p>| `{rounded.xl}` | 16px | Larger feature panels |</p>
-<p>| `{rounded.xxl}` | 20px | Featured product showcases |</p>
-<p>| `{rounded.xxxl}` | 24px | Larger feature cards |</p>
-<p>| `{rounded.full}` | 9999px | Status badges, pill tabs (NOT regular buttons) |</p>
-<p>Notion&#x27;s geometry is sober-editorial — `{rounded.md}` (8px) buttons distinguish it from pill-button-everywhere brands.</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4px</td><td>Tag chips</td></tr><tr><td><code>{rounded.sm}</code></td><td>6px</td><td>Type badges</td></tr><tr><td><code>{rounded.md}</code></td><td>8px</td><td>Buttons, inputs, search-pill</td></tr><tr><td><code>{rounded.lg}</code></td><td>12px</td><td>Cards, pricing tiers, agent tiles, workspace mockup</td></tr><tr><td><code>{rounded.xl}</code></td><td>16px</td><td>Larger feature panels</td></tr><tr><td><code>{rounded.xxl}</code></td><td>20px</td><td>Featured product showcases</td></tr><tr><td><code>{rounded.xxxl}</code></td><td>24px</td><td>Larger feature cards</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>Status badges, pill tabs (NOT regular buttons)</td></tr></tbody></table>
+<p>Notion&#x27;s geometry is sober-editorial — <code>{rounded.md}</code> (8px) buttons distinguish it from pill-button-everywhere brands.</p>
 <h3 class="md-h3">Components</h3>
 <p>&gt; Per the no-hover policy, hover states are NOT documented.</p>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-primary`** — Signature purple rectangular primary CTA, the dominant action.</p>
+<p><strong><code>button-primary</code></strong> — Signature purple rectangular primary CTA, the dominant action.</p>
 <ul>
-<li>Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.button-md}`, padding `10px 18px`, rounded `{rounded.md}`.</li>
-<li>Pressed state `button-primary-pressed` deepens to `{colors.primary-pressed}`.</li>
-<li>Disabled state uses `{colors.hairline}` background.</li>
+<li>Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, typography <code>{typography.button-md}</code>, padding <code>10px 18px</code>, rounded <code>{rounded.md}</code>.</li>
+<li>Pressed state <code>button-primary-pressed</code> deepens to <code>{colors.primary-pressed}</code>.</li>
+<li>Disabled state uses <code>{colors.hairline}</code> background.</li>
 </ul>
-<p>**`button-dark`** — Black rectangular CTA on light backgrounds.</p>
+<p><strong><code>button-dark</code></strong> — Black rectangular CTA on light backgrounds.</p>
 <ul>
-<li>Background `{colors.ink-deep}`, text `{colors.on-dark}`, typography `{typography.button-md}`, padding `10px 18px`, rounded `{rounded.md}`.</li>
+<li>Background <code>{colors.ink-deep}</code>, text <code>{colors.on-dark}</code>, typography <code>{typography.button-md}</code>, padding <code>10px 18px</code>, rounded <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-secondary`** — Outlined rectangular for secondary actions (&quot;Request a demo&quot;).</p>
+<p><strong><code>button-secondary</code></strong> — Outlined rectangular for secondary actions (&quot;Request a demo&quot;).</p>
 <ul>
-<li>Background transparent, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, typography `{typography.button-md}`, padding `10px 18px`, rounded `{rounded.md}`.</li>
+<li>Background transparent, text <code>{colors.ink}</code>, border <code>1px solid {colors.hairline-strong}</code>, typography <code>{typography.button-md}</code>, padding <code>10px 18px</code>, rounded <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-on-dark`** — White button on dark hero bands.</p>
+<p><strong><code>button-on-dark</code></strong> — White button on dark hero bands.</p>
 <ul>
-<li>Background `{colors.on-dark}`, text `{colors.ink}`, typography `{typography.button-md}`, padding `10px 18px`, rounded `{rounded.md}`.</li>
+<li>Background <code>{colors.on-dark}</code>, text <code>{colors.ink}</code>, typography <code>{typography.button-md}</code>, padding <code>10px 18px</code>, rounded <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-secondary-on-dark`** — Outlined button on dark.</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — Outlined button on dark.</p>
 <ul>
-<li>Background transparent, text `{colors.on-dark}`, border `1px solid {colors.on-dark-muted}`, typography `{typography.button-md}`, padding `10px 18px`, rounded `{rounded.md}`.</li>
+<li>Background transparent, text <code>{colors.on-dark}</code>, border <code>1px solid {colors.on-dark-muted}</code>, typography <code>{typography.button-md}</code>, padding <code>10px 18px</code>, rounded <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-ghost`** — Quieter ghost button.</p>
+<p><strong><code>button-ghost</code></strong> — Quieter ghost button.</p>
 <ul>
-<li>Background transparent, text `{colors.ink}`, typography `{typography.button-md}`, padding `8px 12px`, rounded `{rounded.sm}`.</li>
+<li>Background transparent, text <code>{colors.ink}</code>, typography <code>{typography.button-md}</code>, padding <code>8px 12px</code>, rounded <code>{rounded.sm}</code>.</li>
 </ul>
-<p>**`button-link`** — Inline blue text link (NOT primary purple).</p>
+<p><strong><code>button-link</code></strong> — Inline blue text link (NOT primary purple).</p>
 <ul>
-<li>Background transparent, text `{colors.link-blue}`, typography `{typography.body-sm-medium}`, padding `0`.</li>
+<li>Background transparent, text <code>{colors.link-blue}</code>, typography <code>{typography.body-sm-medium}</code>, padding <code>0</code>.</li>
 </ul>
 <h4 class="md-h4">Cards &amp; Containers</h4>
-<p>**`card-base`** — Standard content card.</p>
+<p><strong><code>card-base</code></strong> — Standard content card.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — Feature card with larger padding.</p>
+<p><strong><code>card-feature</code></strong> — Feature card with larger padding.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature-yellow-bold`** — Bold yellow feature banner for high-emphasis content (&quot;Ask your on-demand assistants&quot;).</p>
+<p><strong><code>card-feature-yellow-bold</code></strong> — Bold yellow feature banner for high-emphasis content (&quot;Ask your on-demand assistants&quot;).</p>
 <ul>
-<li>Background `{colors.card-tint-yellow-bold}`, text `{colors.charcoal}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`.</li>
+<li>Background <code>{colors.card-tint-yellow-bold}</code>, text <code>{colors.charcoal}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-feature-peach`** + **`card-feature-rose`** + **`card-feature-mint`** + **`card-feature-sky`** + **`card-feature-lavender`** + **`card-feature-yellow`** + **`card-feature-cream`** — Pastel-tinted feature cards.</p>
+<p><strong><code>card-feature-peach</code></strong> + <strong><code>card-feature-rose</code></strong> + <strong><code>card-feature-mint</code></strong> + <strong><code>card-feature-sky</code></strong> + <strong><code>card-feature-lavender</code></strong> + <strong><code>card-feature-yellow</code></strong> + <strong><code>card-feature-cream</code></strong> — Pastel-tinted feature cards.</p>
 <ul>
-<li>Each variant uses its corresponding `card-tint-*` color as background, text `{colors.charcoal}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`.</li>
+<li>Each variant uses its corresponding <code>card-tint-*</code> color as background, text <code>{colors.charcoal}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-agent-tile`** — Agent assistant tile.</p>
+<p><strong><code>card-agent-tile</code></strong> — Agent assistant tile.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-template`** — Template thumbnail card.</p>
+<p><strong><code>card-template</code></strong> — Template thumbnail card.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.lg}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.lg}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-startup-perk`** — Startup-program perk grid item.</p>
+<p><strong><code>card-startup-perk</code></strong> — Startup-program perk grid item.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card`** — Standard pricing tier card.</p>
+<p><strong><code>pricing-card</code></strong> — Standard pricing tier card.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card-featured`** — Featured pricing tier (Plus or Business — purple-bordered).</p>
+<p><strong><code>pricing-card-featured</code></strong> — Featured pricing tier (Plus or Business — purple-bordered).</p>
 <ul>
-<li>Background `{colors.surface}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `2px solid {colors.primary}`.</li>
+<li>Background <code>{colors.surface}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>, border <code>2px solid {colors.primary}</code>.</li>
 </ul>
 <h4 class="md-h4">Inputs &amp; Forms</h4>
-<p>**`text-input`** — Standard text field.</p>
+<p><strong><code>text-input</code></strong> — Standard text field.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`, height 44px.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, border <code>1px solid {colors.hairline-strong}</code>, rounded <code>{rounded.md}</code>, padding <code>{spacing.sm} {spacing.md}</code>, height 44px.</li>
 </ul>
-<p>**`text-input-focused`** — Activated state.</p>
+<p><strong><code>text-input-focused</code></strong> — Activated state.</p>
 <ul>
-<li>Border switches to `2px solid {colors.primary}` (purple).</li>
+<li>Border switches to <code>2px solid {colors.primary}</code> (purple).</li>
 </ul>
-<p>**`search-pill`** — Search bar.</p>
+<p><strong><code>search-pill</code></strong> — Search bar.</p>
 <ul>
-<li>Background `{colors.surface}`, text `{colors.steel}`, typography `{typography.body-md}`, rounded `{rounded.md}`, height 44px, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.surface}</code>, text <code>{colors.steel}</code>, typography <code>{typography.body-md}</code>, rounded <code>{rounded.md}</code>, height 44px, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">Tabs</h4>
-<p>**`pill-tab`** + **`pill-tab-active`** — Pill-style tab nav for top-level switching.</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — Pill-style tab nav for top-level switching.</p>
 <ul>
-<li>Inactive: text `{colors.steel}`, border `1px solid {colors.hairline}`, padding `{spacing.xs} {spacing.md}`, rounded `{rounded.full}`.</li>
-<li>Active: background `{colors.ink-deep}`, text `{colors.on-dark}`.</li>
+<li>Inactive: text <code>{colors.steel}</code>, border <code>1px solid {colors.hairline}</code>, padding <code>{spacing.xs} {spacing.md}</code>, rounded <code>{rounded.full}</code>.</li>
+<li>Active: background <code>{colors.ink-deep}</code>, text <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — Underline-style tab navigation.</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — Underline-style tab navigation.</p>
 <ul>
-<li>Inactive: text `{colors.steel}`, no border. Active: text `{colors.ink}`, 2px bottom border in `{colors.ink}`.</li>
+<li>Inactive: text <code>{colors.steel}</code>, no border. Active: text <code>{colors.ink}</code>, 2px bottom border in <code>{colors.ink}</code>.</li>
 </ul>
 <h4 class="md-h4">Badges &amp; Status</h4>
-<p>**`badge-purple`** — Purple status badge (matches primary CTA).</p>
+<p><strong><code>badge-purple</code></strong> — Purple status badge (matches primary CTA).</p>
 <ul>
-<li>Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.</li>
+<li>Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.full}</code>, padding <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-pink`** — Pink accent badge.</p>
+<p><strong><code>badge-pink</code></strong> — Pink accent badge.</p>
 <ul>
-<li>Background `{colors.brand-pink}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.</li>
+<li>Background <code>{colors.brand-pink}</code>, text <code>{colors.on-primary}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.full}</code>, padding <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-orange`** — Orange accent badge.</p>
+<p><strong><code>badge-orange</code></strong> — Orange accent badge.</p>
 <ul>
-<li>Background `{colors.brand-orange}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.</li>
+<li>Background <code>{colors.brand-orange}</code>, text <code>{colors.on-primary}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.full}</code>, padding <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-tag-purple`** — Soft-purple feature tag chip.</p>
+<p><strong><code>badge-tag-purple</code></strong> — Soft-purple feature tag chip.</p>
 <ul>
-<li>Background `{colors.card-tint-lavender}`, text `{colors.brand-purple-800}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.</li>
+<li>Background <code>{colors.card-tint-lavender}</code>, text <code>{colors.brand-purple-800}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.sm}</code>, padding <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-tag-orange`** — Soft-orange feature tag.</p>
+<p><strong><code>badge-tag-orange</code></strong> — Soft-orange feature tag.</p>
 <ul>
-<li>Background `{colors.card-tint-peach}`, text `{colors.brand-orange-deep}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.</li>
+<li>Background <code>{colors.card-tint-peach}</code>, text <code>{colors.brand-orange-deep}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.sm}</code>, padding <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-tag-green`** — Soft-mint feature tag.</p>
+<p><strong><code>badge-tag-green</code></strong> — Soft-mint feature tag.</p>
 <ul>
-<li>Background `{colors.card-tint-mint}`, text `{colors.brand-green}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.</li>
+<li>Background <code>{colors.card-tint-mint}</code>, text <code>{colors.brand-green}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.sm}</code>, padding <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-popular`** — &quot;Most Popular&quot; tier indicator.</p>
+<p><strong><code>badge-popular</code></strong> — &quot;Most Popular&quot; tier indicator.</p>
 <ul>
-<li>Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.</li>
+<li>Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.full}</code>, padding <code>4px 10px</code>.</li>
 </ul>
-<p>**`promo-banner`** — Light surface promo strip ABOVE the top nav.</p>
+<p><strong><code>promo-banner</code></strong> — Light surface promo strip ABOVE the top nav.</p>
 <ul>
-<li>Background `{colors.surface}`, text `{colors.ink}`, typography `{typography.body-sm-medium}`, padding `{spacing.sm} {spacing.md}`. (&quot;Developers: Get a first look at our new Developer Platform on May 13.&quot;)</li>
+<li>Background <code>{colors.surface}</code>, text <code>{colors.ink}</code>, typography <code>{typography.body-sm-medium}</code>, padding <code>{spacing.sm} {spacing.md}</code>. (&quot;Developers: Get a first look at our new Developer Platform on May 13.&quot;)</li>
 </ul>
 <h4 class="md-h4">Tables</h4>
-<p>**`comparison-table`** — Pricing feature comparison table.</p>
+<p><strong><code>comparison-table</code></strong> — Pricing feature comparison table.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.body-sm}`, rounded `{rounded.md}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, typography <code>{typography.body-sm}</code>, rounded <code>{rounded.md}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`comparison-row`** — Individual feature row.</p>
+<p><strong><code>comparison-row</code></strong> — Individual feature row.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md} {spacing.lg}`, bottom border `1px solid {colors.hairline-soft}`.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, padding <code>{spacing.md} {spacing.lg}</code>, bottom border <code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">Documentation Components</h4>
-<p>**`workspace-mockup-card`** — Embedded Notion workspace UI mockup on hero band (&quot;Ramp HQ&quot; kanban board).</p>
+<p><strong><code>workspace-mockup-card</code></strong> — Embedded Notion workspace UI mockup on hero band (&quot;Ramp HQ&quot; kanban board).</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, border `1px solid {colors.hairline}`, deep shadow `rgba(15, 15, 15, 0.20) 0px 24px 48px -8px`. Carries actual Notion product UI mock.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, border <code>1px solid {colors.hairline}</code>, deep shadow <code>rgba(15, 15, 15, 0.20) 0px 24px 48px -8px</code>. Carries actual Notion product UI mock.</li>
 </ul>
-<p>**`testimonial-card`** — Customer testimonial card.</p>
+<p><strong><code>testimonial-card</code></strong> — Customer testimonial card.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`logo-wall-item`** — Customer logo wordmark cell.</p>
+<p><strong><code>logo-wall-item</code></strong> — Customer logo wordmark cell.</p>
 <ul>
-<li>Background transparent, text `{colors.steel}`, typography `{typography.body-md-medium}`, padding `{spacing.lg}`.</li>
+<li>Background transparent, text <code>{colors.steel}</code>, typography <code>{typography.body-md-medium}</code>, padding <code>{spacing.lg}</code>.</li>
 </ul>
-<p>**`faq-accordion-item`** — FAQ panel.</p>
+<p><strong><code>faq-accordion-item</code></strong> — FAQ panel.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.md}`, padding `{spacing.xl}`, bottom border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.md}</code>, padding <code>{spacing.xl}</code>, bottom border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`stat-row`** — Stats strip with bar chart visualization (&quot;More productivity. Fewer tools.&quot;).</p>
+<p><strong><code>stat-row</code></strong> — Stats strip with bar chart visualization (&quot;More productivity. Fewer tools.&quot;).</p>
 <ul>
-<li>Background `{colors.surface}`, text `{colors.ink}`, rounded `{rounded.lg}`, padding `{spacing.section-sm}`.</li>
+<li>Background <code>{colors.surface}</code>, text <code>{colors.ink}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.section-sm}</code>.</li>
 </ul>
-<p>**`cta-banner-light`** — Light surface CTA banner.</p>
+<p><strong><code>cta-banner-light</code></strong> — Light surface CTA banner.</p>
 <ul>
-<li>Background `{colors.surface}`, text `{colors.ink}`, rounded `{rounded.lg}`, padding `{spacing.section}`.</li>
+<li>Background <code>{colors.surface}</code>, text <code>{colors.ink}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.section}</code>.</li>
 </ul>
 <h4 class="md-h4">Navigation</h4>
-<p>**Top Navigation (Marketing)** — Sticky white bar.</p>
+<p><strong>Top Navigation (Marketing)</strong> — Sticky white bar.</p>
 <ul>
-<li>Background `{colors.canvas}`, height ~64px, bottom border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, height ~64px, bottom border <code>1px solid {colors.hairline}</code>.</li>
 <li>Left: Notion &quot;N&quot; logo + &quot;Product / AI / Solutions / Resources / Enterprise / Pricing / Request a demo&quot; links.</li>
 <li>Right: &quot;Get Notion free&quot; purple button + &quot;Log in&quot; link.</li>
 </ul>
 <h4 class="md-h4">Signature Components</h4>
-<p>**`hero-band-dark`** — Deep navy hero band with embedded workspace mockup and decorative dots/wires.</p>
+<p><strong><code>hero-band-dark</code></strong> — Deep navy hero band with embedded workspace mockup and decorative dots/wires.</p>
 <ul>
-<li>Background `{colors.brand-navy}`, text `{colors.on-dark}`, padding `{spacing.hero}`.</li>
-<li>Layout: centered headline `{typography.hero-display}`, subtitle, button row (`button-primary` purple + `button-secondary-on-dark`), `workspace-mockup-card` below.</li>
+<li>Background <code>{colors.brand-navy}</code>, text <code>{colors.on-dark}</code>, padding <code>{spacing.hero}</code>.</li>
+<li>Layout: centered headline <code>{typography.hero-display}</code>, subtitle, button row (<code>button-primary</code> purple + <code>button-secondary-on-dark</code>), <code>workspace-mockup-card</code> below.</li>
 <li>Atmospheric decoration: scattered colorful sticky-note dots and mesh wire illustrations around the hero content (NOT a literal pattern fill — handled per-page via SVG/illustration).</li>
 </ul>
-<p>**`footer-region`** — Multi-column light footer.</p>
+<p><strong><code>footer-region</code></strong> — Multi-column light footer.</p>
 <ul>
-<li>Background `{colors.canvas}`, padding `{spacing.section} {spacing.xxl}`, top border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, padding <code>{spacing.section} {spacing.xxl}</code>, top border <code>1px solid {colors.hairline}</code>.</li>
 <li>6-column link grid (Product / Download / Resources / Notion for / Company / Legal).</li>
 </ul>
-<p>**`footer-link`** — Individual footer link.</p>
+<p><strong><code>footer-link</code></strong> — Individual footer link.</p>
 <ul>
-<li>Background transparent, text `{colors.steel}`, typography `{typography.body-sm}`, padding `{spacing.xxs} 0`.</li>
+<li>Background transparent, text <code>{colors.steel}</code>, typography <code>{typography.body-sm}</code>, padding <code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>Use `{colors.primary}` (purple) as the dominant CTA across all surfaces — it&#x27;s the brand&#x27;s recognizable signal</li>
+<li>Use <code>{colors.primary}</code> (purple) as the dominant CTA across all surfaces — it&#x27;s the brand&#x27;s recognizable signal</li>
 <li>Pair deep navy hero bands ({colors.brand-navy}) with the purple button + decorative sticky-note dots</li>
 <li>Use pastel feature card tints (peach, rose, mint, lavender, sky, yellow) generously</li>
-<li>Use `{colors.card-tint-yellow-bold}` for high-emphasis &quot;Ask the assistant&quot;-style banner cards</li>
-<li>Apply `{rounded.md}` (8px) to buttons consistently — Notion uses rectangles, not pills</li>
-<li>Apply `{rounded.lg}` (12px) to all card families</li>
+<li>Use <code>{colors.card-tint-yellow-bold}</code> for high-emphasis &quot;Ask the assistant&quot;-style banner cards</li>
+<li>Apply <code>{rounded.md}</code> (8px) to buttons consistently — Notion uses rectangles, not pills</li>
+<li>Apply <code>{rounded.lg}</code> (12px) to all card families</li>
 <li>Maintain Notion-Sans across every UI surface</li>
 <li>Use the workspace mockup card on hero bands to show actual product UI</li>
 </ul>
@@ -635,13 +610,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| Mobile (small) | &lt; 480px | Single column. Hero 36px. Pricing 1-up. |</p>
-<p>| Mobile (large) | 480 – 767px | Feature cards 2-up. Hero 48px. |</p>
-<p>| Tablet | 768 – 1023px | 2-column feature grids. Hero 56px. |</p>
-<p>| Desktop | 1024 – 1279px | 4-tier pricing card row. Hero 72px. |</p>
-<p>| Wide Desktop | ≥ 1280px | Full 80px hero presentation. |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Mobile (small)</td><td>&lt; 480px</td><td>Single column. Hero 36px. Pricing 1-up.</td></tr><tr><td>Mobile (large)</td><td>480 – 767px</td><td>Feature cards 2-up. Hero 48px.</td></tr><tr><td>Tablet</td><td>768 – 1023px</td><td>2-column feature grids. Hero 56px.</td></tr><tr><td>Desktop</td><td>1024 – 1279px</td><td>4-tier pricing card row. Hero 72px.</td></tr><tr><td>Wide Desktop</td><td>≥ 1280px</td><td>Full 80px hero presentation.</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
 <ul>
 <li>Buttons render at 40–44px effective height</li>
@@ -650,13 +619,13 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">Collapsing Strategy</h4>
 <ul>
-<li>**Promo banner** stays full-width; truncates at &lt; 480px</li>
-<li>**Top nav** below 1024px collapses to hamburger</li>
-<li>**Hero band**: workspace mockup card moves below text/buttons on mobile</li>
-<li>**Pricing tiers**: 4-column → 2-column tablet → 1-column mobile</li>
-<li>**Feature cards**: 3-up desktop → 2-up tablet → 1-up mobile</li>
-<li>**Hero typography**: 80px → 56px → 48px → 36px</li>
-<li>**Footer**: 6-column desktop → 3-column tablet → accordion mobile</li>
+<li><strong>Promo banner</strong> stays full-width; truncates at &lt; 480px</li>
+<li><strong>Top nav</strong> below 1024px collapses to hamburger</li>
+<li><strong>Hero band</strong>: workspace mockup card moves below text/buttons on mobile</li>
+<li><strong>Pricing tiers</strong>: 4-column → 2-column tablet → 1-column mobile</li>
+<li><strong>Feature cards</strong>: 3-up desktop → 2-up tablet → 1-up mobile</li>
+<li><strong>Hero typography</strong>: 80px → 56px → 48px → 36px</li>
+<li><strong>Footer</strong>: 6-column desktop → 3-column tablet → accordion mobile</li>
 </ul>
 <h4 class="md-h4">Image Behavior</h4>
 <ul>
@@ -667,11 +636,11 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">Iteration Guide</h3>
 <p>1. Focus on ONE component at a time</p>
 <p>2. Reference component names and tokens directly</p>
-<p>3. Run `npx @google/design.md lint DESIGN.md` after edits</p>
-<p>4. Add new variants as separate `components:` entries</p>
-<p>5. Default to `{typography.body-md}` for body</p>
-<p>6. Keep `{colors.primary}` (purple) as the primary CTA — distinct from `{colors.link-blue}` for inline links</p>
-<p>7. Use `{rounded.md}` for buttons (rectangles), `{rounded.lg}` for cards, `{rounded.full}` for pill tabs/badges only</p>
+<p>3. Run <code>npx @google/design.md lint DESIGN.md</code> after edits</p>
+<p>4. Add new variants as separate <code>components:</code> entries</p>
+<p>5. Default to <code>{typography.body-md}</code> for body</p>
+<p>6. Keep <code>{colors.primary}</code> (purple) as the primary CTA — distinct from <code>{colors.link-blue}</code> for inline links</p>
+<p>7. Use <code>{rounded.md}</code> for buttons (rectangles), <code>{rounded.lg}</code> for cards, <code>{rounded.full}</code> for pill tabs/badges only</p>
 <h3 class="md-h3">Known Gaps</h3>
 <ul>
 <li>Specific dark-mode token values not surfaced beyond hero bands</li>
@@ -680,13 +649,13 @@ footer a:hover{color:var(--text)}
 <li>Pastel-tint mapping (which feature uses which tint) is observation-based — the actual brand library may have more entries</li>
 </ul></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
-<p>Notion은 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간을 선보입니다. 홈페이지는 **"야근 근무를 만나다"**로 열립니다. 딥 네이비 영웅 밴드({colors.brand-navy})를 중심으로 렌더링되고 브랜드 색상의 점착 메모지 점과 헤드라인 주위에 흩어져 있는 메시 와이어 일러스트레이션으로 장식되어 있습니다. 시그니처 **보라색 알약 기본 CTA** ({colors.primary}) "Get Notion free"는 시각적 중앙에 위치하며 윤곽이 잡힌 "데모 요청" 보조 메시지와 쌍을 이룹니다. 버튼 아래에는 실제 Notion 작업 공간 UI 모형 카드("Ramp HQ" 칸반 보드)가 깊은 확산 그림자로 영웅 밴드에서 나옵니다.</p>
-<p>주인공 아래의 페이지는 기능 섹션의 독특한 순서를 순환합니다. 빨간색/파란색/녹색/보라색/청록색 상태 아이콘이 있는 조밀한 스티커 메모 "연중무휴 24시간 작업 유지" 패널; **굵은 노란색** ({colors.card-tint-yellow-bold}) "주문형 도우미에게 물어보세요" 배너 카드 옆에는 보조 UI 모형을 보여주는 오렌지/로즈/민트 파스텔 기능 타일이 있습니다. 브랜드 색상 모형(하늘색 튜토리얼 카드, 밝은 Notion 달력, 갈색/녹슨 추천 슬레이트)이 포함된 "모든 작업을 함께 가져옵니다" 3열 그리드. 가격 페이지에는 4개 계층(무료/플러스/비즈니스/엔터프라이즈)이 수평으로 표시되며 한 계층(보라색 테두리)이 표시되고 아래에는 밀집된 기능 비교 테이블이 실행됩니다.</p>
-<p>시스템은 모든 UI 표면에서 Notion-Sans 서체(인터 기반)를 사용합니다. 즉, 다채로운 일러스트레이션과 자연스럽게 어울리는 인본주의적 기하학적 문자입니다. 버튼은 알약이 아닌 ``(8px) 직사각형입니다. 알약을 보편적으로 사용하는 경쟁업체와 Notion의 차분한 직사각형 형상을 구별합니다. 카드는 ``(12px)을 일관되게 사용합니다.</p>
-<p>**주요 특성:**</p>
+<p>Notion은 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간을 선보입니다. 홈페이지는 <strong>"야근 근무를 만나다"</strong>로 열립니다. 딥 네이비 영웅 밴드({colors.brand-navy})를 중심으로 렌더링되고 브랜드 색상의 점착 메모지 점과 헤드라인 주위에 흩어져 있는 메시 와이어 일러스트레이션으로 장식되어 있습니다. 시그니처 <strong>보라색 알약 기본 CTA</strong> ({colors.primary}) "Get Notion free"는 시각적 중앙에 위치하며 윤곽이 잡힌 "데모 요청" 보조 메시지와 쌍을 이룹니다. 버튼 아래에는 실제 Notion 작업 공간 UI 모형 카드("Ramp HQ" 칸반 보드)가 깊은 확산 그림자로 영웅 밴드에서 나옵니다.</p>
+<p>주인공 아래의 페이지는 기능 섹션의 독특한 순서를 순환합니다. 빨간색/파란색/녹색/보라색/청록색 상태 아이콘이 있는 조밀한 스티커 메모 "연중무휴 24시간 작업 유지" 패널; <strong>굵은 노란색</strong> ({colors.card-tint-yellow-bold}) "주문형 도우미에게 물어보세요" 배너 카드 옆에는 보조 UI 모형을 보여주는 오렌지/로즈/민트 파스텔 기능 타일이 있습니다. 브랜드 색상 모형(하늘색 튜토리얼 카드, 밝은 Notion 달력, 갈색/녹슨 추천 슬레이트)이 포함된 "모든 작업을 함께 가져옵니다" 3열 그리드. 가격 페이지에는 4개 계층(무료/플러스/비즈니스/엔터프라이즈)이 수평으로 표시되며 한 계층(보라색 테두리)이 표시되고 아래에는 밀집된 기능 비교 테이블이 실행됩니다.</p>
+<p>시스템은 모든 UI 표면에서 Notion-Sans 서체(인터 기반)를 사용합니다. 즉, 다채로운 일러스트레이션과 자연스럽게 어울리는 인본주의적 기하학적 문자입니다. 버튼은 알약이 아닌 <code>{rounded.md}</code>(8px) 직사각형입니다. 알약을 보편적으로 사용하는 경쟁업체와 Notion의 차분한 직사각형 형상을 구별합니다. 카드는 <code>{rounded.lg}</code>(12px)을 일관되게 사용합니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
 <li>점착 메모지가 흩어져 있고 메쉬 와이어 장식 일러스트가 있는 딥 네이비 영웅 밴드({colors.brand-navy})</li>
-<li>**시그니처 보라색 알약** ({colors.primary}) 기본 CTA — Notion의 인식 가능한 "Get Notion free" 버튼 색상</li>
+<li><strong>시그니처 보라색 알약</strong> ({colors.primary}) 기본 CTA — Notion의 인식 가능한 "Get Notion free" 버튼 색상</li>
 <li>깊은 그림자가 있는 영웅에 삽입된 실제 Notion 작업 공간 UI 모형 카드</li>
 <li>강조된 콘텐츠 섹션을 위한 굵은 노란색 기능 배너({colors.card-tint-yellow-bold})</li>
 <li>실시간 제품 데이터베이스 속성을 반영하는 파스텔 기능 카드 팔레트(복숭아, 장미, 민트, 라벤더, 하늘, 노란색)</li>
@@ -699,88 +668,73 @@ footer a:hover{color:var(--text)}
 <p>> 소스 페이지: notion.com/(홈페이지), /enterprise, /product/ai, /product/agents, /startups, /pricing. 토큰 적용 범위는 6개 페이지 모두에서 동일했습니다.</p>
 <h4 class="md-h4">브랜드 및 주요</h4>
 <ul>
-<li>**Notion Purple** ({colors.primary}): 시그니처 기본 CTA 색상 — 틀림없는 "Notion 무료 받기" 알약 버튼. 주요 CTA에만 예약되어 있습니다.</li>
-<li>**보라색 누름**({colors.primary-pressed}): 누름 상태 변형</li>
-<li>**보라색 딥**({colors.primary-deep}): 강조를 위한 더 깊은 변형</li>
-<li>**브랜드 네이비** ({colors.brand-navy}): 히어로 밴드 배경 — 딥 네이비</li>
-<li>**브랜드 네이비 딥**({colors.brand-navy-deep}): 프로모션 배너용 딥 네이비</li>
-<li>**브랜드 네이비 미드** ({colors.brand-navy-mid}): 미드 스펙트럼 네이비</li>
-<li>**링크 파란색**({colors.link-blue}): 인라인 텍스트 링크 파란색(기본 CTA 아님)</li>
-<li>**링크 파란색 누름**({colors.link-blue-pressed}): 누른 상태 링크 파란색</li>
+<li><strong>Notion Purple</strong> ({colors.primary}): 시그니처 기본 CTA 색상 — 틀림없는 "Notion 무료 받기" 알약 버튼. 주요 CTA에만 예약되어 있습니다.</li>
+<li><strong>보라색 누름</strong>({colors.primary-pressed}): 누름 상태 변형</li>
+<li><strong>보라색 딥</strong>({colors.primary-deep}): 강조를 위한 더 깊은 변형</li>
+<li><strong>브랜드 네이비</strong> ({colors.brand-navy}): 히어로 밴드 배경 — 딥 네이비</li>
+<li><strong>브랜드 네이비 딥</strong>({colors.brand-navy-deep}): 프로모션 배너용 딥 네이비</li>
+<li><strong>브랜드 네이비 미드</strong> ({colors.brand-navy-mid}): 미드 스펙트럼 네이비</li>
+<li><strong>링크 파란색</strong>({colors.link-blue}): 인라인 텍스트 링크 파란색(기본 CTA 아님)</li>
+<li><strong>링크 파란색 누름</strong>({colors.link-blue-pressed}): 누른 상태 링크 파란색</li>
 </ul>
 <h4 class="md-h4">브랜드 색상 스펙트럼(실제 제품 데이터베이스 속성과 동일)</h4>
 <ul>
-<li>**브랜드 핑크**({colors.brand-pink}): 핑크 액센트</li>
-<li>**브랜드 핑크 딥** ({colors.brand-pink-deep}): 딥 핑크</li>
-<li>**브랜드 오렌지**({colors.brand-orange}): 오렌지 액센트</li>
-<li>**브랜드 오렌지 딥**({colors.brand-orange-deep}): 딥 오렌지-러스트</li>
-<li>**브랜드 퍼플**({colors.brand-purple}): 퍼플 액센트 변형</li>
-<li>**브랜드 퍼플 300** ({colors.brand-purple-300}): 라이트 퍼플</li>
-<li>**브랜드 퍼플 800**({colors.brand-purple-800}): 태그 텍스트용 딥 퍼플</li>
-<li>**브랜드 청록색** ({colors.brand-teal}): 청록색 악센트</li>
-<li>**브랜드 그린**({colors.brand-green}): 밝은 녹색</li>
-<li>**브랜드 노란색**({colors.brand-yellow}): 부드러운 노란색</li>
-<li>**브랜드 브라운**({colors.brand-brown}): "흙색" 색조를 위한 브랜드 브라운</li>
+<li><strong>브랜드 핑크</strong>({colors.brand-pink}): 핑크 액센트</li>
+<li><strong>브랜드 핑크 딥</strong> ({colors.brand-pink-deep}): 딥 핑크</li>
+<li><strong>브랜드 오렌지</strong>({colors.brand-orange}): 오렌지 액센트</li>
+<li><strong>브랜드 오렌지 딥</strong>({colors.brand-orange-deep}): 딥 오렌지-러스트</li>
+<li><strong>브랜드 퍼플</strong>({colors.brand-purple}): 퍼플 액센트 변형</li>
+<li><strong>브랜드 퍼플 300</strong> ({colors.brand-purple-300}): 라이트 퍼플</li>
+<li><strong>브랜드 퍼플 800</strong>({colors.brand-purple-800}): 태그 텍스트용 딥 퍼플</li>
+<li><strong>브랜드 청록색</strong> ({colors.brand-teal}): 청록색 악센트</li>
+<li><strong>브랜드 그린</strong>({colors.brand-green}): 밝은 녹색</li>
+<li><strong>브랜드 노란색</strong>({colors.brand-yellow}): 부드러운 노란색</li>
+<li><strong>브랜드 브라운</strong>({colors.brand-brown}): "흙색" 색조를 위한 브랜드 브라운</li>
 </ul>
 <h4 class="md-h4">카드 색조(파스텔 기능 카드 배경)</h4>
 <ul>
-<li>**틴트 피치** ({colors.card-tint-peach}): 페일 피치</li>
-<li>**틴트 로즈**({colors.card-tint-rose}): 페일 로즈 핑크</li>
-<li>**틴트 민트** ({colors.card-tint-mint}): 페일 민트 그린</li>
-<li>**틴트 라벤더** ({colors.card-tint-lavender}): 페일 라벤더</li>
-<li>**틴트 스카이**({colors.card-tint-sky}): 옅은 하늘색</li>
-<li>**틴트 옐로우**({colors.card-tint-yellow}): 연한 노란색</li>
-<li>**Tint Yellow Bold** ({colors.card-tint-yellow-bold}): 강조된 기능 배너를 위한 굵은 노란색("주문형 도우미에게 문의하세요")</li>
-<li>**틴트 크림** ({colors.card-tint-cream}): 크림 틴트</li>
-<li>**틴트 그레이**({colors.card-tint-gray}): 중립 표면</li>
+<li><strong>틴트 피치</strong> ({colors.card-tint-peach}): 페일 피치</li>
+<li><strong>틴트 로즈</strong>({colors.card-tint-rose}): 페일 로즈 핑크</li>
+<li><strong>틴트 민트</strong> ({colors.card-tint-mint}): 페일 민트 그린</li>
+<li><strong>틴트 라벤더</strong> ({colors.card-tint-lavender}): 페일 라벤더</li>
+<li><strong>틴트 스카이</strong>({colors.card-tint-sky}): 옅은 하늘색</li>
+<li><strong>틴트 옐로우</strong>({colors.card-tint-yellow}): 연한 노란색</li>
+<li><strong>Tint Yellow Bold</strong> ({colors.card-tint-yellow-bold}): 강조된 기능 배너를 위한 굵은 노란색("주문형 도우미에게 문의하세요")</li>
+<li><strong>틴트 크림</strong> ({colors.card-tint-cream}): 크림 틴트</li>
+<li><strong>틴트 그레이</strong>({colors.card-tint-gray}): 중립 표면</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스 흰색**({colors.canvas}): 페이지 배경 및 기본 카드 표면</li>
-<li>**표면**({colors.surface}): 미묘한 섹션 배경, 검색 알약 나머지, 주요 가격 책정 계층</li>
-<li>**부드러운 표면**({colors.surface-soft}): 더 조용한 섹션 분할</li>
-<li>**가는 선** ({colors.hairline}): 1px 테두리 및 기본 구분선</li>
-<li>**헤어라인 소프트**({colors.hairline-soft}): 조용한 칸막이</li>
-<li>**가는 선 강력** ({colors.hairline-strong}): 입력에 대한 1px 테두리가 더 강력함</li>
+<li><strong>캔버스 흰색</strong>({colors.canvas}): 페이지 배경 및 기본 카드 표면</li>
+<li><strong>표면</strong>({colors.surface}): 미묘한 섹션 배경, 검색 알약 나머지, 주요 가격 책정 계층</li>
+<li><strong>부드러운 표면</strong>({colors.surface-soft}): 더 조용한 섹션 분할</li>
+<li><strong>가는 선</strong> ({colors.hairline}): 1px 테두리 및 기본 구분선</li>
+<li><strong>헤어라인 소프트</strong>({colors.hairline-soft}): 조용한 칸막이</li>
+<li><strong>가는 선 강력</strong> ({colors.hairline-strong}): 입력에 대한 1px 테두리가 더 강력함</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크 깊이**({colors.ink-deep}): 강조를 위한 순수 검정색</li>
-<li>**잉크**({colors.ink}): 기본 헤드라인 및 본문 텍스트</li>
-<li>**차콜** ({colors.charcoal}): 바디 강조(노션의 시그니처 따뜻한 차콜)</li>
-<li>**슬레이트**({colors.slate}): 보조 텍스트</li>
-<li>**스틸**({colors.steel}): 3차, 바닥글 링크</li>
-<li>**스톤** ({colors.stone}): 음소거된 라벨</li>
-<li>**음소거됨**({colors.muted}): 비활성화됨, 자리 표시자</li>
-<li>**어두운 곳**({colors.on-dark}): 어두운 표면의 흰색 텍스트</li>
-<li>**어두운 음소거 시**({colors.on-dark-muted}): 불투명도가 감소된 흰색</li>
+<li><strong>잉크 깊이</strong>({colors.ink-deep}): 강조를 위한 순수 검정색</li>
+<li><strong>잉크</strong>({colors.ink}): 기본 헤드라인 및 본문 텍스트</li>
+<li><strong>차콜</strong> ({colors.charcoal}): 바디 강조(노션의 시그니처 따뜻한 차콜)</li>
+<li><strong>슬레이트</strong>({colors.slate}): 보조 텍스트</li>
+<li><strong>스틸</strong>({colors.steel}): 3차, 바닥글 링크</li>
+<li><strong>스톤</strong> ({colors.stone}): 음소거된 라벨</li>
+<li><strong>음소거됨</strong>({colors.muted}): 비활성화됨, 자리 표시자</li>
+<li><strong>어두운 곳</strong>({colors.on-dark}): 어두운 표면의 흰색 텍스트</li>
+<li><strong>어두운 음소거 시</strong>({colors.on-dark-muted}): 불투명도가 감소된 흰색</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**성공** ({colors.semantic-success}): 녹색 확인</li>
-<li>**경고** ({colors.semantic-warning}): 중간 우선순위 경고(주황색)</li>
-<li>**오류**({colors.semantic-error}): 유효성 검사 오류(빨간색)</li>
+<li><strong>성공</strong> ({colors.semantic-success}): 녹색 확인</li>
+<li><strong>경고</strong> ({colors.semantic-warning}): 중간 우선순위 경고(주황색)</li>
+<li><strong>오류</strong>({colors.semantic-error}): 유효성 검사 오류(빨간색)</li>
 </ul>
-<h3 class="md-h3">타이포그래피___HTMLTAG _409___
+<h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>**Notion Sans**(기본): Notion의 사용자 정의 Inter-based 변수 서체입니다. 폴백: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif. 모든 UI 표면에 사용되는 인본주의적 기하학적 문자입니다.</p>
+<p><strong>Notion Sans</strong>(기본): Notion의 사용자 정의 Inter-based 변수 서체입니다. 폴백: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif. 모든 UI 표면에 사용되는 인본주의적 기하학적 문자입니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 80px | 600 | 1.05 | -2px | 영웅("야근을 만나다") |</p>
-<p>| _`` | 56px | 600 | 1.10 | -1픽셀 | 섹션 오프너 |</p>
-<p>| _`` | 48px | 600 | 1.15 | -0.5px | 페이지 수준 헤드라인("무료로 사용해 보기") |</p>
-<p>| _`` | 36px | 600 | 1.20 | -0.5px | 하위 섹션 헤드라인("연중무휴 24시간 작업 진행") |</p>
-<p>| _`` | 28px | 600 | 1.25 | 0 | 카드 제목 |</p>
-<p>| _`` | 22px | 600 | 1.30 | 0 | 기능 타일 제목 |</p>
-<p>| _`` | 18px | 600 | 1.40 | 0 | FAQ 질문 |</p>
-<p>| _`` | 18px | 400 | 1.50 | 0 | 영웅 부제 |</p>
-<p>| _`` | 16px | 400 | 1.55 | 0 | 기본 본문 텍스트 |</p>
-<p>| _`` | 16px | 500 | 1.55 | 0 | 본문 강조 |</p>
-<p>| _`` | 14px | 400 | 1.50 | 0 | 보조 본문 |</p>
-<p>| _`` | 14px | 500 | 1.50 | 0 | 활성 사이드바, 버튼 라벨 |</p>
-<p>| _`` | 13px | 600 | 1.40 | 0 | 배지 라벨 |</p>
-<p>| _`` | 14px | 500 | 1.30 | 0 | 버튼 라벨 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.hero-display}</code></td><td>80px</td><td>600</td><td>1.05</td><td>-2px</td><td>영웅("야근을 만나다")</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>56px</td><td>600</td><td>1.10</td><td>-1픽셀</td><td>섹션 오프너</td></tr><tr><td>_<code>{typography.heading-1}</code></td><td>48px</td><td>600</td><td>1.15</td><td>-0.5px</td><td>페이지 수준 헤드라인("무료로 사용해 보기")</td></tr><tr><td>_<code>{typography.heading-2}</code></td><td>36px</td><td>600</td><td>1.20</td><td>-0.5px</td><td>하위 섹션 헤드라인("연중무휴 24시간 작업 진행")</td></tr><tr><td>_<code>{typography.heading-3}</code></td><td>28px</td><td>600</td><td>1.25</td><td>0</td><td>카드 제목</td></tr><tr><td>_<code>{typography.heading-4}</code></td><td>22px</td><td>600</td><td>1.30</td><td>0</td><td>기능 타일 제목</td></tr><tr><td>_<code>{typography.heading-5}</code></td><td>18px</td><td>600</td><td>1.40</td><td>0</td><td>FAQ 질문</td></tr><tr><td>_<code>{typography.subtitle}</code></td><td>18px</td><td>400</td><td>1.50</td><td>0</td><td>영웅 부제</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>기본 본문 텍스트</td></tr><tr><td>_<code>{typography.body-md-medium}</code></td><td>16px</td><td>500</td><td>1.55</td><td>0</td><td>본문 강조</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>보조 본문</td></tr><tr><td>_<code>{typography.body-sm-medium}</code></td><td>14px</td><td>500</td><td>1.50</td><td>0</td><td>활성 사이드바, 버튼 라벨</td></tr><tr><td>_<code>{typography.caption-bold}</code></td><td>13px</td><td>600</td><td>1.40</td><td>0</td><td>배지 라벨</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>14px</td><td>500</td><td>1.30</td><td>0</td><td>버튼 라벨</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li>80px 디스플레이에서 빡빡한 영웅 선도(1.05)</li>
@@ -791,10 +745,10 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 4px(8px 기본 증분)</li>
-<li>**토큰**: ``(4px) ~ ``(120px)</li>
-<li>**섹션 리듬**: 마케팅 페이지에서는 ``(96px)을 사용합니다. 가격이 ``(64px)</li>으로 인하됩니다.
-</ul>
+<li><strong>기본 단위</strong>: 4px(8px 기본 증분)</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code>(4px) ~ <code>{spacing.hero}</code>(120px)</li>
+<li><strong>섹션 리듬</strong>: 마케팅 페이지에서는 <code>{spacing.section-lg}</code>(96px)을 사용합니다. 가격이 <code>{spacing.section}</code>(64px)으로 인하됩니다.
+</li></ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
 <li>_1280px 최대 너비(32px 거터 포함)</li>
@@ -804,13 +758,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>마케팅 표면은 기능 카드 밴드 사이에 넉넉한 호흡 공간을 사용합니다. Hero의 작업공간 모형 카드는 깊은 그림자로 전체 너비를 처리합니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0(플랫) | 그림자가 없습니다. _`` 테두리 | 기본 카드, 테이블 행 |</p>
-<p>| 1(미묘함) | _`rgba(15, 15, 15, 0.04) 0px 1px 2px 0px` | 마우스 오버 타일 |</p>
-<p>| 2 (카드) | _`rgba(15, 15, 15, 0.08) 0px 4px 12px 0px` | 기능 카드 |</p>
-<p>| 3 (모형) | _`rgba(15, 15, 15, 0.20) 0px 24px 48px -8px` | 히어로 작업공간 모형 카드 |</p>
-<p>| 4(모달) | _`rgba(15, 15, 15, 0.16) 0px 16px 48px -8px` | 모달, 드롭다운 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자가 없습니다. _<code>{colors.hairline}</code> 테두리</td><td>기본 카드, 테이블 행</td></tr><tr><td>1(미묘함)</td><td>_<code>rgba(15, 15, 15, 0.04) 0px 1px 2px 0px</code></td><td>마우스 오버 타일</td></tr><tr><td>2 (카드)</td><td>_<code>rgba(15, 15, 15, 0.08) 0px 4px 12px 0px</code></td><td>기능 카드</td></tr><tr><td>3 (모형)</td><td>_<code>rgba(15, 15, 15, 0.20) 0px 24px 48px -8px</code></td><td>히어로 작업공간 모형 카드</td></tr><tr><td>4(모달)</td><td>_<code>rgba(15, 15, 15, 0.16) 0px 16px 48px -8px</code></td><td>모달, 드롭다운</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
 <li>Hero 작업 공간 모형 카드는 깊은 확산 그림자(레벨 3)를 사용합니다. — 해군 밴드에 비해 상당한 높이</li>
@@ -819,209 +767,200 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">테두리 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 태그 칩 |</p>
-<p>| _`` | 6픽셀 | 배지 입력 |</p>
-<p>| _`` | 8픽셀 | 버튼, 입력, 검색 알약 |</p>
-<p>| _`` | 12px | 카드, 가격 책정 계층, 에이전트 타일, 작업 공간 모형 |</p>
-<p>| _`` | 16px | 더 큰 기능 패널 |</p>
-<p>| _`` | 20픽셀 | 주요 제품 쇼케이스 |</p>
-<p>| _`` | 24px | 더 큰 기능 카드 |</p>
-<p>| _`` | 9999px | 상태 배지, 알약 탭(일반 버튼 아님) |</p>
-<p>Notion의 기하학은 냉정한 편집입니다. — ``(8px) 버튼은 모든 곳에 알약 버튼을 사용하는 브랜드와 구별됩니다.</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>태그 칩</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>배지 입력</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>버튼, 입력, 검색 알약</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>카드, 가격 책정 계층, 에이전트 타일, 작업 공간 모형</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>더 큰 기능 패널</td></tr><tr><td>_<code>{rounded.xxl}</code></td><td>20픽셀</td><td>주요 제품 쇼케이스</td></tr><tr><td>_<code>{rounded.xxxl}</code></td><td>24px</td><td>더 큰 기능 카드</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>상태 배지, 알약 탭(일반 버튼 아님)</td></tr></tbody></table>
+<p>Notion의 기하학은 냉정한 편집입니다. — <code>{rounded.md}</code>(8px) 버튼은 모든 곳에 알약 버튼을 사용하는 브랜드와 구별됩니다.</p>
 <h3 class="md-h3">구성요소</h3>
 <p>> 마우스 오버 금지 정책에 따라 마우스 오버 상태는 문서화되지 않습니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 시그니처 보라색 직사각형 기본 CTA, 주요 액션.</p>
+<p><strong><code>button-primary</code></strong> — 시그니처 보라색 직사각형 기본 CTA, 주요 액션.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 18px`, 반올림 ``.</li>
-<li>누른 상태 `button-primary-pressed`는 ``으로 깊어집니다.</li>
-<li>비활성화 상태에서는 `` 배경을 사용합니다.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 18px</code>, 반올림 <code>{rounded.md}</code>.</li>
+<li>누른 상태 <code>button-primary-pressed</code>는 <code>{colors.primary-pressed}</code>으로 깊어집니다.</li>
+<li>비활성화 상태에서는 <code>{colors.hairline}</code> 배경을 사용합니다.</li>
 </ul>
-<p>**`button-dark`** — 밝은 배경의 검은색 직사각형 CTA.</p>
+<p><strong><code>button-dark</code></strong> — 밝은 배경의 검은색 직사각형 CTA.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 18px`, 반올림 ``.</li>
+<li>배경 <code>{colors.ink-deep}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 18px</code>, 반올림 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-secondary`** — 보조 작업을 위한 윤곽선이 있는 직사각형("데모 요청").</p>
+<p><strong><code>button-secondary</code></strong> — 보조 작업을 위한 윤곽선이 있는 직사각형("데모 요청").</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `10px 18px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline-strong}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 18px</code>, 둥근 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-on-dark`** — 다크 히어로 밴드의 흰색 버튼.</p>
+<p><strong><code>button-on-dark</code></strong> — 다크 히어로 밴드의 흰색 버튼.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 18px`, 반올림 ``.</li>
+<li>배경 <code>{colors.on-dark}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 18px</code>, 반올림 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-secondary-on-dark`** — 어두운 부분에 윤곽선이 있는 버튼.</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — 어두운 부분에 윤곽선이 있는 버튼.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `10px 18px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.on-dark}</code>, 테두리 <code>1px solid {colors.on-dark-muted}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 18px</code>, 둥근 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-ghost`** — 더 조용한 고스트 버튼.</p>
+<p><strong><code>button-ghost</code></strong> — 더 조용한 고스트 버튼.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `8px 12px`, 반올림 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>8px 12px</code>, 반올림 <code>{rounded.sm}</code>.</li>
 </ul>
-<p>**`button-link`** — 인라인 파란색 텍스트 링크(기본 보라색 아님).</p>
+<p><strong><code>button-link</code></strong> — 인라인 파란색 텍스트 링크(기본 보라색 아님).</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `0`.___HTMLTAG_58 8___
+<li>배경 투명, 텍스트 <code>{colors.link-blue}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>0</code>.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-base`** — 표준 콘텐츠 카드.</p>
+<p><strong><code>card-base</code></strong> — 표준 콘텐츠 카드.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — 패딩이 더 큰 기능 카드.</p>
+<p><strong><code>card-feature</code></strong> — 패딩이 더 큰 기능 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature-yellow-bold`** — 강조가 높은 콘텐츠를 위한 굵은 노란색 기능 배너("주문형 도우미에게 문의하세요").</p>
+<p><strong><code>card-feature-yellow-bold</code></strong> — 강조가 높은 콘텐츠를 위한 굵은 노란색 기능 배너("주문형 도우미에게 문의하세요").</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.card-tint-yellow-bold}</code>, 텍스트 <code>{colors.charcoal}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-feature-peach`** + **`card-feature-rose`** + **`card-feature-mint`** + **`card-feature-sky`** + **`card-feature-lavender`** + **`card-feature-yellow`** + **`card-feature-cream`** — 파스텔 색상의 기능 카드.</p>
+<p><strong><code>card-feature-peach</code></strong> + <strong><code>card-feature-rose</code></strong> + <strong><code>card-feature-mint</code></strong> + <strong><code>card-feature-sky</code></strong> + <strong><code>card-feature-lavender</code></strong> + <strong><code>card-feature-yellow</code></strong> + <strong><code>card-feature-cream</code></strong> — 파스텔 색상의 기능 카드.</p>
 <ul>
-<li>각 변형은 해당 `card-tint-*` 색상을 배경, 텍스트 ``, 반올림 ``, 패딩 ``으로 사용합니다.</li>
+<li>각 변형은 해당 <code>card-tint-*</code> 색상을 배경, 텍스트 <code>{colors.charcoal}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>으로 사용합니다.</li>
 </ul>
-<p>**`card-agent-tile`** — 상담원 보조 타일.</p>
+<p><strong><code>card-agent-tile</code></strong> — 상담원 보조 타일.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-template`** — 템플릿 썸네일 카드.</p>
+<p><strong><code>card-template</code></strong> — 템플릿 썸네일 카드.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-startup-perk`** — 시작 프로그램 혜택 그리드 항목.</p>
+<p><strong><code>card-startup-perk</code></strong> — 시작 프로그램 혜택 그리드 항목.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card`** — 표준 가격 등급 카드.</p>
+<p><strong><code>pricing-card</code></strong> — 표준 가격 등급 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card-featured`** — 주요 가격 책정 계층(플러스 또는 비즈니스 — 보라색 테두리).</p>
+<p><strong><code>pricing-card-featured</code></strong> — 주요 가격 책정 계층(플러스 또는 비즈니스 — 보라색 테두리).</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `2px solid `.</li>
+<li>배경 <code>{colors.surface}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>2px solid {colors.primary}</code>.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 텍스트 필드.</p>
+<p><strong><code>text-input</code></strong> — 표준 텍스트 필드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 테두리 `1px solid `, 둥근 ``, 패딩 ` `, 높이 44px.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline-strong}</code>, 둥근 <code>{rounded.md}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>, 높이 44px.</li>
 </ul>
-<p>**`text-input-focused`** — 활성화된 상태.</p>
+<p><strong><code>text-input-focused</code></strong> — 활성화된 상태.</p>
 <ul>
-<li>경계는 `2px solid `(보라색)으로 전환됩니다.</li>
+<li>경계는 <code>2px solid {colors.primary}</code>(보라색)으로 전환됩니다.</li>
 </ul>
-<p>**`search-pill`** — 검색창.</p>
+<p><strong><code>search-pill</code></strong> — 검색창.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 높이 44px, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md}</code>, 반올림 <code>{rounded.md}</code>, 높이 44px, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">탭</h4>
-<p>**`pill-tab`** + **`pill-tab-active`** — 최상위 수준 전환을 위한 알약 스타일 탭 탐색</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — 최상위 수준 전환을 위한 알약 스타일 탭 탐색</p>
 <ul>
-<li>비활성: 텍스트 ``, 테두리 `1px solid `, 패딩 ` `, 반올림 ``.</li>
-<li>활성: 배경 ``, 텍스트 ``.</li>
+<li>비활성: 텍스트 <code>{colors.steel}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 패딩 <code>{spacing.xs} {spacing.md}</code>, 반올림 <code>{rounded.full}</code>.</li>
+<li>활성: 배경 <code>{colors.ink-deep}</code>, 텍스트 <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — 밑줄 스타일 탭 탐색.</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 밑줄 스타일 탭 탐색.</p>
 <ul>
-<li>비활성: 텍스트 ``, 테두리 없음. 활성: 텍스트 ``, ``.</li>의 2px 하단 테두리
-</ul>
+<li>비활성: 텍스트 <code>{colors.steel}</code>, 테두리 없음. 활성: 텍스트 <code>{colors.ink}</code>, <code>{colors.ink}</code>.의 2px 하단 테두리
+</li></ul>
 <h4 class="md-h4">배지 및 상태</h4>
-<p>**`badge-purple`** — 보라색 상태 배지(기본 CTA와 일치).</p>
+<p><strong><code>badge-purple</code></strong> — 보라색 상태 배지(기본 CTA와 일치).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-pink`** — 핑크색 액센트 배지.</p>
+<p><strong><code>badge-pink</code></strong> — 핑크색 액센트 배지.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.brand-pink}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-orange`** — 주황색 액센트 배지.</p>
+<p><strong><code>badge-orange</code></strong> — 주황색 액센트 배지.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.brand-orange}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-tag-purple`** — 부드러운 보라색 기능 태그 칩.</p>
+<p><strong><code>badge-tag-purple</code></strong> — 부드러운 보라색 기능 태그 칩.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.card-tint-lavender}</code>, 텍스트 <code>{colors.brand-purple-800}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-tag-orange`** — 부드러운 주황색 기능 태그.</p>
+<p><strong><code>badge-tag-orange</code></strong> — 부드러운 주황색 기능 태그.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.card-tint-peach}</code>, 텍스트 <code>{colors.brand-orange-deep}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-tag-green`** — 소프트 민트 기능 태그.</p>
+<p><strong><code>badge-tag-green</code></strong> — 소프트 민트 기능 태그.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.card-tint-mint}</code>, 텍스트 <code>{colors.brand-green}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-popular`** — "가장 인기 있는" 등급 표시기.</p>
+<p><strong><code>badge-popular</code></strong> — "가장 인기 있는" 등급 표시기.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 상단 탐색 위의 밝은 표면 프로모션 스트립</p>
+<p><strong><code>promo-banner</code></strong> — 상단 탐색 위의 밝은 표면 프로모션 스트립</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 ` `. ("개발자 여러분: 5월 13일에 새로운 개발자 플랫폼을 먼저 살펴보세요.")</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>. ("개발자 여러분: 5월 13일에 새로운 개발자 플랫폼을 먼저 살펴보세요.")</li>
 </ul>
 <h4 class="md-h4">테이블</h4>
-<p>**`comparison-table`** — 가격 기능 비교표.</p>
+<p><strong><code>comparison-table</code></strong> — 가격 기능 비교표.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 반올림 <code>{rounded.md}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`comparison-row`** — 개별 기능 행.</p>
+<p><strong><code>comparison-row</code></strong> — 개별 기능 행.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.md} {spacing.lg}</code>, 하단 테두리 <code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">문서 구성요소</h4>
-<p>**`workspace-mockup-card`** — 히어로 밴드("Ramp HQ" 칸반 보드)에 내장된 Notion 작업 공간 UI 모형.</p>
+<p><strong><code>workspace-mockup-card</code></strong> — 히어로 밴드("Ramp HQ" 칸반 보드)에 내장된 Notion 작업 공간 UI 모형.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 테두리 `1px solid `, 깊은 그림자 `rgba(15, 15, 15, 0.20) 0px 24px 48px -8px`. 실제 Notion 제품 UI 모형을 전달합니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 깊은 그림자 <code>rgba(15, 15, 15, 0.20) 0px 24px 48px -8px</code>. 실제 Notion 제품 UI 모형을 전달합니다.</li>
 </ul>
-<p>**`testimonial-card`** — 고객 추천 카드.</p>
+<p><strong><code>testimonial-card</code></strong> — 고객 추천 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`logo-wall-item`** — 고객 로고 워드마크 셀.</p>
+<p><strong><code>logo-wall-item</code></strong> — 고객 로고 워드마크 셀.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md-medium}</code>, 패딩 <code>{spacing.lg}</code>.</li>
 </ul>
-<p>**`faq-accordion-item`** — FAQ 패널.</p>
+<p><strong><code>faq-accordion-item</code></strong> — FAQ 패널.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.md}</code>, 패딩 <code>{spacing.xl}</code>, 하단 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`stat-row`** — 막대 차트 시각화가 포함된 통계 스트립("생산성 향상. 도구 수가 적습니다.").</p>
+<p><strong><code>stat-row</code></strong> — 막대 차트 시각화가 포함된 통계 스트립("생산성 향상. 도구 수가 적습니다.").</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.ink}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.section-sm}</code>.</li>
 </ul>
-<p>**`cta-banner-light`** — 밝은 표면 CTA 배너.</p>
+<p><strong><code>cta-banner-light</code></strong> — 밝은 표면 CTA 배너.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.ink}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.section}</code>.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**상단 탐색(마케팅)** — 고정된 흰색 막대.</p>
+<p><strong>상단 탐색(마케팅)</strong> — 고정된 흰색 막대.</p>
 <ul>
-<li>배경 ``, 높이 ~64px, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 높이 ~64px, 하단 테두리 <code>1px solid {colors.hairline}</code>.</li>
 <li>왼쪽: Notion "N" 로고 + "제품/AI/솔루션/리소스/기업/가격/데모 요청" 링크.</li>
 <li>오른쪽: "Notion 무료로 받기" 보라색 버튼 + "로그인" 링크.</li>
 </ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>**`hero-band-dark`** — 작업 공간 모형과 장식용 점/와이어가 내장된 딥 네이비 영웅 밴드.</p>
+<p><strong><code>hero-band-dark</code></strong> — 작업 공간 모형과 장식용 점/와이어가 내장된 딥 네이비 영웅 밴드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ``.</li>
-<li>레이아웃: 중앙 정렬 헤드라인 ``, 부제, 버튼 행(`button-primary` 보라색 + `button-secondary-on-dark`), 아래 `workspace-mockup-card`.</li>
+<li>배경 <code>{colors.brand-navy}</code>, 텍스트 <code>{colors.on-dark}</code>, 패딩 <code>{spacing.hero}</code>.</li>
+<li>레이아웃: 중앙 정렬 헤드라인 <code>{typography.hero-display}</code>, 부제, 버튼 행(<code>button-primary</code> 보라색 + <code>button-secondary-on-dark</code>), 아래 <code>workspace-mockup-card</code>.</li>
 <li>대기적인 장식: 히어로 콘텐츠 주위에 흩어져 있는 다채로운 스티커 메모 점과 메쉬 와이어 일러스트레이션(문자 그대로의 패턴 채우기가 아님 - SVG/일러스트를 통해 페이지별로 처리됨).</li>
 </ul>
-<p>**`footer-region`** — 다중 열 간단한 바닥글.</p>
+<p><strong><code>footer-region</code></strong> — 다중 열 간단한 바닥글.</p>
 <ul>
-<li>배경 ``, 패딩 ` `, 위쪽 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 패딩 <code>{spacing.section} {spacing.xxl}</code>, 위쪽 테두리 <code>1px solid {colors.hairline}</code>.</li>
 <li>6열 링크 그리드(제품/다운로드/리소스/개념/회사/법률).</li>
 </ul>
-<p>**`footer-link`** — 개별 바닥글 링크.</p>
+<p><strong><code>footer-link</code></strong> — 개별 바닥글 링크.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ` 0`.</li>
+<li>배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 패딩 <code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>``(보라색)을 모든 표면에서 주요 CTA로 사용하세요. 이는 브랜드를 인식할 수 있는 신호입니다</li>
+<li><code>{colors.primary}</code>(보라색)을 모든 표면에서 주요 CTA로 사용하세요. 이는 브랜드를 인식할 수 있는 신호입니다</li>
 <li>딥 네이비 히어로 밴드({colors.brand-navy})를 보라색 버튼 + 장식 점착 메모장과 페어링하세요</li>
 <li>파스텔 피처카드 틴트(복숭아, 장미, 민트, 라벤더, 하늘, 노랑)를 아낌없이 사용하세요</li>
-<li>강조된 '어시스턴트에게 물어보기' 스타일 배너 카드에는 `` 사용</li>
-<li>버튼에 ``(8px)을 일관되게 적용 — Notion은 알약이 아닌 직사각형을 사용합니다</li>
-<li>모든 카드 계열에 ``(12px) 적용</li>
+<li>강조된 '어시스턴트에게 물어보기' 스타일 배너 카드에는 <code>{colors.card-tint-yellow-bold}</code> 사용</li>
+<li>버튼에 <code>{rounded.md}</code>(8px)을 일관되게 적용 — Notion은 알약이 아닌 직사각형을 사용합니다</li>
+<li>모든 카드 계열에 <code>{rounded.lg}</code>(12px) 적용</li>
 <li>모든 UI 표면에서 Notion-Sans를 유지합니다</li>
 <li>히어로밴드의 작업공간 모형 카드를 사용하여 실제 제품 UI를 보여주세요</li>
 </ul>
@@ -1031,17 +970,11 @@ footer a:hover{color:var(--text)}
 <li>알약 모양의 버튼을 사용하지 마세요. Notion의 기하학은 직사각형입니다</li>
 <li>링크 파란색({colors.link-blue})과 기본 보라색({colors.primary})을 혼합하지 마세요. 서로 다른 역할이 있습니다</li>
 <li>평평한 문서 카드에는 두꺼운 그림자를 적용하지 마세요</li>
-<li>Notion-Sans를 일반 Inter</li>으로 교체하지 마세요.
-</ul>
+<li>Notion-Sans를 일반 Inter으로 교체하지 마세요.
+</li></ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일(소형) | _< 480px | Single column. Hero 36px. Pricing 1-up. |</p>
-<p>| 모바일(대형) | 480 – 767px | 기능 카드 2개. 영웅 48px. |</p>
-<p>| 태블릿 | 768 – 1023px | 2열 특성 그리드. 영웅 56px. |</p>
-<p>| 데스크탑 | 1024 – 1279px | 4계층 가격 카드 행. 영웅 72px. |</p>
-<p>| 와이드 데스크탑 | ≥ 1280px | 전체 80px 영웅 프리젠테이션. |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일(소형)</td><td>_&lt; 480px</td><td>Single column. Hero 36px. Pricing 1-up.</td></tr><tr><td>모바일(대형)</td><td>480 – 767px</td><td>기능 카드 2개. 영웅 48px.</td></tr><tr><td>태블릿</td><td>768 – 1023px</td><td>2열 특성 그리드. 영웅 56px.</td></tr><tr><td>데스크탑</td><td>1024 – 1279px</td><td>4계층 가격 카드 행. 영웅 72px.</td></tr><tr><td>와이드 데스크탑</td><td>≥ 1280px</td><td>전체 80px 영웅 프리젠테이션.</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>버튼은 40~44픽셀 유효 높이로 렌더링됩니다</li>
@@ -1050,13 +983,13 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**프로모션 배너**는 전체 너비로 유지됩니다. < 480px</li>에서 잘립니다.
-<li>**1024px 미만의 상단 탐색**은 햄버거로 접힙니다.</li>
-<li>**히어로 밴드**: 작업 공간 모형 카드가 모바일의 텍스트/버튼 아래로 이동합니다</li>
-<li>**가격 책정 등급**: 4열 → 2열 태블릿 → 1열 모바일</li>
-<li>**기능 카드**: 3업 데스크톱 → 2업 태블릿 → 1업 모바일</li>
-<li>**히어로 타이포그래피**: 80px → 56px → 48px → 36px</li>
-<li>**바닥글**: 6열 데스크톱 → 3열 태블릿 → 아코디언 모바일</li>
+<li><strong>프로모션 배너</strong>는 전체 너비로 유지됩니다. &lt; 480px에서 잘립니다.
+</li><li><strong>1024px 미만의 상단 탐색</strong>은 햄버거로 접힙니다.</li>
+<li><strong>히어로 밴드</strong>: 작업 공간 모형 카드가 모바일의 텍스트/버튼 아래로 이동합니다</li>
+<li><strong>가격 책정 등급</strong>: 4열 → 2열 태블릿 → 1열 모바일</li>
+<li><strong>기능 카드</strong>: 3업 데스크톱 → 2업 태블릿 → 1업 모바일</li>
+<li><strong>히어로 타이포그래피</strong>: 80px → 56px → 48px → 36px</li>
+<li><strong>바닥글</strong>: 6열 데스크톱 → 3열 태블릿 → 아코디언 모바일</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
@@ -1067,11 +1000,11 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요</p>
 <p>2. 구성요소 이름 및 토큰을 직접 참조</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md` 실행</p>
-<p>4. 새 변형을 별도의 `components:` 항목</p>으로 추가합니다.
-<p>5. 본문</p>의 기본값은 ``입니다.
-<p>6. _``(보라색)을 기본 CTA로 유지합니다. 인라인 링크의 ``과 구별됩니다</p>
-<p>7. 버튼(직사각형)에는 ``, 카드에는 ``, 알약 탭/배지에만 ``을 사용하세요.</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code> 실행</p>
+<p>4. 새 변형을 별도의 <code>components:</code> 항목</p>으로 추가합니다.
+<p>5. 본문</p>의 기본값은 <code>{typography.body-md}</code>입니다.
+<p>6. _<code>{colors.primary}</code>(보라색)을 기본 CTA로 유지합니다. 인라인 링크의 <code>{colors.link-blue}</code>과 구별됩니다</p>
+<p>7. 버튼(직사각형)에는 <code>{rounded.md}</code>, 카드에는 <code>{rounded.lg}</code>, 알약 탭/배지에만 <code>{rounded.full}</code>을 사용하세요.</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
 <li>히어로 밴드 너머에는 표시되지 않는 특정 다크 모드 토큰 값</li>
@@ -1080,13 +1013,13 @@ footer a:hover{color:var(--text)}
 <li>파스텔-색조 매핑(기능이 어떤 색조를 사용하는지)은 관찰 기반입니다. 실제 브랜드 라이브러리에는 더 많은 항목이 있을 수 있습니다</li>
 </ul></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
-<p>Notion は、自信に満ちたイラストを豊富に使ったブランド ボイスを通じて、オールインワン ワークスペースとしての地位を確立しています。ホームページは、濃いネイビーのヒーロー バンド ({colors.brand-navy}) を中心に表示された **「夜勤に会う。」** で始まり、見出しの周りに散りばめられたブランド カラーの付箋のドットとメッシュ ワイヤーのイラストで装飾されています。シグネチャ **紫色の錠剤のプライマリ CTA** ({colors.primary})「Notion を無料で入手」がビジュアルの中心に位置し、輪郭が描かれた「デモをリクエスト」のセカンダリ CTA と組み合わされています。ボタンの下には、実際の Notion ワークスペース UI モックアップ カード (「Ramp HQ」カンバン ボード) が、深い拡散ドロップ シャドウでヒーロー バンドから抜け出ています。</p>
-<p>ヒーローの下で、ページは特徴的な一連の機能セクションを循環します。つまり、赤/青/緑/紫/青緑のステータス アイコンが付いた高密度の付箋紙「24 時間 365 日仕事を進め続ける」パネル。 **太字の黄色** ({colors.card-tint-yellow-bold}) 「オンデマンド アシスタントに質問する」バナー カードの両側に、アシスタント UI のモックアップを示すオレンジ/ローズ/ミントのパステル タイルが配置されています。そして、ブランドカラーのモックアップを備えた「すべての作品をまとめて」3 列グリッド (スカイブルーのチュートリアル カード、明るい Notion カレンダー、茶色/錆びた証言のスレート)。価格設定ページには、4 つの階層 (Free / Plus / Business / Enterprise) が水平に表示され、1 つの階層 (紫色の枠線) とその下に詳細な機能比較表が表示されます。</p>
-<p>_このシステムは、すべての UI サーフェスで Notion-Sans 書体 (Inter ベース) を使用します。これは、カラフルなイラストと自然に組み合わされる人文主義的な幾何学的な文字です。ボタンは__CODEBCK_942___ (8px) の長方形であり、錠剤ではありません。Notion の地味な長方形のジオメトリは、錠剤を普遍的に使用する競合他社とは区別されます。カードは__CODEBCK_943___ (12px) を一貫して使用します。</p>
-<p>**主な特徴:**</p>
+<p>Notion は、自信に満ちたイラストを豊富に使ったブランド ボイスを通じて、オールインワン ワークスペースとしての地位を確立しています。ホームページは、濃いネイビーのヒーロー バンド ({colors.brand-navy}) を中心に表示された <strong>「夜勤に会う。」</strong> で始まり、見出しの周りに散りばめられたブランド カラーの付箋のドットとメッシュ ワイヤーのイラストで装飾されています。シグネチャ <strong>紫色の錠剤のプライマリ CTA</strong> ({colors.primary})「Notion を無料で入手」がビジュアルの中心に位置し、輪郭が描かれた「デモをリクエスト」のセカンダリ CTA と組み合わされています。ボタンの下には、実際の Notion ワークスペース UI モックアップ カード (「Ramp HQ」カンバン ボード) が、深い拡散ドロップ シャドウでヒーロー バンドから抜け出ています。</p>
+<p>ヒーローの下で、ページは特徴的な一連の機能セクションを循環します。つまり、赤/青/緑/紫/青緑のステータス アイコンが付いた高密度の付箋紙「24 時間 365 日仕事を進め続ける」パネル。 <strong>太字の黄色</strong> ({colors.card-tint-yellow-bold}) 「オンデマンド アシスタントに質問する」バナー カードの両側に、アシスタント UI のモックアップを示すオレンジ/ローズ/ミントのパステル タイルが配置されています。そして、ブランドカラーのモックアップを備えた「すべての作品をまとめて」3 列グリッド (スカイブルーのチュートリアル カード、明るい Notion カレンダー、茶色/錆びた証言のスレート)。価格設定ページには、4 つの階層 (Free / Plus / Business / Enterprise) が水平に表示され、1 つの階層 (紫色の枠線) とその下に詳細な機能比較表が表示されます。</p>
+<p>_このシステムは、すべての UI サーフェスで Notion-Sans 書体 (Inter ベース) を使用します。これは、カラフルなイラストと自然に組み合わされる人文主義的な幾何学的な文字です。ボタンは<code>{rounded.md}</code> (8px) の長方形であり、錠剤ではありません。Notion の地味な長方形のジオメトリは、錠剤を普遍的に使用する競合他社とは区別されます。カードは<code>{rounded.lg}</code> (12px) を一貫して使用します。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
 <li>付箋ドットを散りばめたディープネイビーのヒーローバンド({colors.brand-navy})+メッシュワイヤーの装飾イラスト</li>
-<li>**署名紫色の錠剤** ({colors.primary}) プライマリ CTA — Notion の認識可能な「Notion を無料で入手」ボタンの色</li>
+<li><strong>署名紫色の錠剤</strong> ({colors.primary}) プライマリ CTA — Notion の認識可能な「Notion を無料で入手」ボタンの色</li>
 <li>Real Notion ワークスペース UI モックアップ カードが深いドロップ シャドウでヒーローに埋め込まれています</li>
 <li>強調度の高いコンテンツ セクション用の太字の黄色の機能バナー ({colors.card-tint-yellow-bold})</li>
 <li>ライブ製品データベースのプロパティをエコーするパステル フィーチャー カード パレット (ピーチ、ローズ、ミント、ラベンダー、スカイ、イエロー)</li>
@@ -1099,88 +1032,73 @@ footer a:hover{color:var(--text)}
 <p>> ソース ページ: notion.com/ (ホームページ)、/enterprise、/product/ai、/product/agents、/startups、/pricing。トークンの適用範囲は 6 ページすべてで同一でした。</p>
 <h4 class="md-h4">ブランドと主要</h4>
 <ul>
-<li>**Notion パープル** ({colors.primary}): CTA の特徴的なプライマリ カラー — 紛れもない「Notion を無料で入手」のピル ボタン。 主要な CTA のみに予約されています。</li>
-<li>**紫色の押下** ({colors.primary-pressed}): 押された状態のバリアント</li>
-<li>**パープルディープ** ({colors.primary-deep}): 強調のためのより深いバリアント</li>
-<li>**ブランド ネイビー** ({colors.brand-navy}): ヒーロー バンドの背景 — 深いネイビー</li>
-<li>**ブランド ネイビー ディープ** ({colors.brand-navy-deep}): プロモーション バナー用の濃いネイビー</li>
-<li>**ブランド ネイビー ミッド** ({colors.brand-navy-mid}): ミッドスペクトル ネイビー</li>
-<li>**リンク青** ({colors.link-blue}): インライン テキスト リンク青 (プライマリ CTA ではありません)</li>
-<li>**押された状態のリンク青** ({colors.link-blue-pressed}): 押された状態のリンク青</li>
+<li><strong>Notion パープル</strong> ({colors.primary}): CTA の特徴的なプライマリ カラー — 紛れもない「Notion を無料で入手」のピル ボタン。 主要な CTA のみに予約されています。</li>
+<li><strong>紫色の押下</strong> ({colors.primary-pressed}): 押された状態のバリアント</li>
+<li><strong>パープルディープ</strong> ({colors.primary-deep}): 強調のためのより深いバリアント</li>
+<li><strong>ブランド ネイビー</strong> ({colors.brand-navy}): ヒーロー バンドの背景 — 深いネイビー</li>
+<li><strong>ブランド ネイビー ディープ</strong> ({colors.brand-navy-deep}): プロモーション バナー用の濃いネイビー</li>
+<li><strong>ブランド ネイビー ミッド</strong> ({colors.brand-navy-mid}): ミッドスペクトル ネイビー</li>
+<li><strong>リンク青</strong> ({colors.link-blue}): インライン テキスト リンク青 (プライマリ CTA ではありません)</li>
+<li><strong>押された状態のリンク青</strong> ({colors.link-blue-pressed}): 押された状態のリンク青</li>
 </ul>
 <h4 class="md-h4">ブランド カラー スペクトル (ライブ製品データベース プロパティをエコー)</h4>
 <ul>
-<li>**ブランド ピンク** ({colors.brand-pink}): ピンクのアクセント</li>
-<li>**ブランド ピンク ディープ** ({colors.brand-pink-deep}): 濃いピンク</li>
-<li>**ブランド オレンジ** ({colors.brand-orange}): オレンジのアクセント</li>
-<li>**ブランド オレンジ ディープ** ({colors.brand-orange-deep}): より深いオレンジ ラスト</li>
-<li>**ブランドパープル** ({colors.brand-purple}): パープルのアクセントバリエーション</li>
-<li>**ブランド パープル 300** ({colors.brand-purple-300}): ライトパープル</li>
-<li>**ブランド パープル 800** ({colors.brand-purple-800}): タグ テキストの濃い紫</li>
-<li>**ブランド ティール** ({colors.brand-teal}): ティール アクセント</li>
-<li>**ブランド グリーン** ({colors.brand-green}): 明るいグリーン</li>
-<li>**ブランドイエロー** ({colors.brand-yellow}): ソフトイエロー</li>
-<li>**ブランド ブラウン** ({colors.brand-brown}): 「素朴な」色合いのブランド ブラウン</li>
+<li><strong>ブランド ピンク</strong> ({colors.brand-pink}): ピンクのアクセント</li>
+<li><strong>ブランド ピンク ディープ</strong> ({colors.brand-pink-deep}): 濃いピンク</li>
+<li><strong>ブランド オレンジ</strong> ({colors.brand-orange}): オレンジのアクセント</li>
+<li><strong>ブランド オレンジ ディープ</strong> ({colors.brand-orange-deep}): より深いオレンジ ラスト</li>
+<li><strong>ブランドパープル</strong> ({colors.brand-purple}): パープルのアクセントバリエーション</li>
+<li><strong>ブランド パープル 300</strong> ({colors.brand-purple-300}): ライトパープル</li>
+<li><strong>ブランド パープル 800</strong> ({colors.brand-purple-800}): タグ テキストの濃い紫</li>
+<li><strong>ブランド ティール</strong> ({colors.brand-teal}): ティール アクセント</li>
+<li><strong>ブランド グリーン</strong> ({colors.brand-green}): 明るいグリーン</li>
+<li><strong>ブランドイエロー</strong> ({colors.brand-yellow}): ソフトイエロー</li>
+<li><strong>ブランド ブラウン</strong> ({colors.brand-brown}): 「素朴な」色合いのブランド ブラウン</li>
 </ul>
 <h4 class="md-h4">カードの色合い (パステルのフィーチャーカード背景)</h4>
 <ul>
-<li>**ティント ピーチ** ({colors.card-tint-peach}): ペール ピーチ</li>
-<li>**ティント ローズ** ({colors.card-tint-rose}): 淡いローズピンク</li>
-<li>**ティントミント** ({colors.card-tint-mint}): ペールミントグリーン</li>
-<li>**ティント ラベンダー** ({colors.card-tint-lavender}): ペール ラベンダー</li>
-<li>**ティント スカイ** ({colors.card-tint-sky}): 淡いスカイブルー</li>
-<li>**ティントイエロー** ({colors.card-tint-yellow}): 淡い黄色</li>
-<li>**濃淡黄色太字** ({colors.card-tint-yellow-bold}): 強調機能バナー用の太字黄色 (「オンデマンド アシスタントに質問する」)</li>
-<li>**ティント クリーム** ({colors.card-tint-cream}): クリーム ティント</li>
-<li>**ティント グレー** ({colors.card-tint-gray}): ニュートラルな表面</li>
+<li><strong>ティント ピーチ</strong> ({colors.card-tint-peach}): ペール ピーチ</li>
+<li><strong>ティント ローズ</strong> ({colors.card-tint-rose}): 淡いローズピンク</li>
+<li><strong>ティントミント</strong> ({colors.card-tint-mint}): ペールミントグリーン</li>
+<li><strong>ティント ラベンダー</strong> ({colors.card-tint-lavender}): ペール ラベンダー</li>
+<li><strong>ティント スカイ</strong> ({colors.card-tint-sky}): 淡いスカイブルー</li>
+<li><strong>ティントイエロー</strong> ({colors.card-tint-yellow}): 淡い黄色</li>
+<li><strong>濃淡黄色太字</strong> ({colors.card-tint-yellow-bold}): 強調機能バナー用の太字黄色 (「オンデマンド アシスタントに質問する」)</li>
+<li><strong>ティント クリーム</strong> ({colors.card-tint-cream}): クリーム ティント</li>
+<li><strong>ティント グレー</strong> ({colors.card-tint-gray}): ニュートラルな表面</li>
 </ul>
 <h4 class="md-h4">表面</h4>
 <ul>
-<li>**キャンバス ホワイト** ({colors.canvas}): ページの背景と主要なカード表面</li>
-<li>**表面** ({colors.surface}): 微妙なセクションの背景、検索ピルの残り、注目の価格帯</li>
-<li>**Surface Soft** ({colors.surface-soft}): より静かなセクション分割</li>
-<li>**ヘアライン** ({colors.hairline}): 1 ピクセルの境界線と主分割線</li>
-<li>**ヘアライン ソフト** ({colors.hairline-soft}): 静かな仕切り</li>
-<li>**強いヘアライン** ({colors.hairline-strong}): 入力の 1 ピクセルの境界線を強化</li>
+<li><strong>キャンバス ホワイト</strong> ({colors.canvas}): ページの背景と主要なカード表面</li>
+<li><strong>表面</strong> ({colors.surface}): 微妙なセクションの背景、検索ピルの残り、注目の価格帯</li>
+<li><strong>Surface Soft</strong> ({colors.surface-soft}): より静かなセクション分割</li>
+<li><strong>ヘアライン</strong> ({colors.hairline}): 1 ピクセルの境界線と主分割線</li>
+<li><strong>ヘアライン ソフト</strong> ({colors.hairline-soft}): 静かな仕切り</li>
+<li><strong>強いヘアライン</strong> ({colors.hairline-strong}): 入力の 1 ピクセルの境界線を強化</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インクディープ** ({colors.ink-deep}): 強調のための純粋な黒</li>
-<li>**インク** ({colors.ink}): 主要な見出しと本文</li>
-<li>**炭** ({colors.charcoal}): ボディ強調 (Notion の特徴である温かい炭)</li>
-<li>**スレート** ({colors.slate}): 二次テキスト</li>
-<li>**スチール** ({colors.steel}): 三次、フッター リンク</li>
-<li>**ストーン** ({colors.stone}): ミュートされたラベル</li>
-<li>**ミュート** ({colors.muted}): 無効、プレースホルダー</li>
-<li>**ダーク上** ({colors.on-dark}): 暗い表面に白いテキスト</li>
-<li>**ダークミュート時** ({colors.on-dark-muted}): 不透明度を下げた白</li>
+<li><strong>インクディープ</strong> ({colors.ink-deep}): 強調のための純粋な黒</li>
+<li><strong>インク</strong> ({colors.ink}): 主要な見出しと本文</li>
+<li><strong>炭</strong> ({colors.charcoal}): ボディ強調 (Notion の特徴である温かい炭)</li>
+<li><strong>スレート</strong> ({colors.slate}): 二次テキスト</li>
+<li><strong>スチール</strong> ({colors.steel}): 三次、フッター リンク</li>
+<li><strong>ストーン</strong> ({colors.stone}): ミュートされたラベル</li>
+<li><strong>ミュート</strong> ({colors.muted}): 無効、プレースホルダー</li>
+<li><strong>ダーク上</strong> ({colors.on-dark}): 暗い表面に白いテキスト</li>
+<li><strong>ダークミュート時</strong> ({colors.on-dark-muted}): 不透明度を下げた白</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**成功** ({colors.semantic-success}): 緑色の確認</li>
-<li>**警告** ({colors.semantic-warning}): 中優先度のアラート (オレンジ)</li>
-<li>**エラー** ({colors.semantic-error}): 検証エラー (赤)</li>
+<li><strong>成功</strong> ({colors.semantic-success}): 緑色の確認</li>
+<li><strong>警告</strong> ({colors.semantic-warning}): 中優先度のアラート (オレンジ)</li>
+<li><strong>エラー</strong> ({colors.semantic-error}): 検証エラー (赤)</li>
 </ul>
-<h3 class="md-h3">タイポグラフィ___HTMLTAG _409___
+<h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>**Notion Sans** (プライマリ): Notion のカスタム Inter ベース変数書体。 フォールバック: Inter、-apple-system、system-ui、「Segoe UI」、Helvetica、sans-serif。すべての UI サーフェスで使用される人文主義的な幾何学模様のキャラクター。</p>
+<p><strong>Notion Sans</strong> (プライマリ): Notion のカスタム Inter ベース変数書体。 フォールバック: Inter、-apple-system、system-ui、「Segoe UI」、Helvetica、sans-serif。すべての UI サーフェスで使用される人文主義的な幾何学模様のキャラクター。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 80ピクセル | 600 | 1.05 | -2ピクセル |ヒーロー (「夜勤に会う」) |</p>
-<p>| `` | 56ピクセル | 600 | 1.10 | -1ピクセル |セクション オープナー |</p>
-<p>| `` | 48ピクセル | 600 | 1.15 | -0.5ピクセル |ページレベルの見出し (「無料で試す」) |</p>
-<p>| `` | 36ピクセル | 600 | 1.20 | -0.5ピクセル |サブセクションの見出し (「24 時間年中無休で仕事を進め続ける」) |</p>
-<p>| `` | 28ピクセル | 600 | 1.25 | 0 |カードのタイトル |</p>
-<p>| `` | 22ピクセル | 600 | 1.30 | 0 |特集タイルのタイトル |</p>
-<p>| `` | 18ピクセル | 600 | 1.40 | 0 |よくある質問 |</p>
-<p>| `` | 18ピクセル | 400 | 1.50 | 0 |ヒーローのサブタイトル |</p>
-<p>| `` | 16ピクセル | 400 | 1.55 | 0 |主要な本文テキスト |</p>
-<p>| `` | 16ピクセル | 500 | 1.55 | 0 |体の強調 |</p>
-<p>| `` | 14ピクセル | 400 | 1.50 | 0 |二次本文 |</p>
-<p>| `` | 14ピクセル | 500 | 1.50 | 0 |アクティブなサイドバー、ボタンのラベル |</p>
-<p>| `` | 13ピクセル | 600 | 1.40 | 0 |バッジのラベル |</p>
-<p>| `` | 14ピクセル | 500 | 1.30 | 0 |ボタンのラベル |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.hero-display}</code></td><td>80ピクセル</td><td>600</td><td>1.05</td><td>-2ピクセル</td><td>ヒーロー (「夜勤に会う」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>600</td><td>1.10</td><td>-1ピクセル</td><td>セクション オープナー</td></tr><tr><td><code>{typography.heading-1}</code></td><td>48ピクセル</td><td>600</td><td>1.15</td><td>-0.5ピクセル</td><td>ページレベルの見出し (「無料で試す」)</td></tr><tr><td><code>{typography.heading-2}</code></td><td>36ピクセル</td><td>600</td><td>1.20</td><td>-0.5ピクセル</td><td>サブセクションの見出し (「24 時間年中無休で仕事を進め続ける」)</td></tr><tr><td><code>{typography.heading-3}</code></td><td>28ピクセル</td><td>600</td><td>1.25</td><td>0</td><td>カードのタイトル</td></tr><tr><td><code>{typography.heading-4}</code></td><td>22ピクセル</td><td>600</td><td>1.30</td><td>0</td><td>特集タイルのタイトル</td></tr><tr><td><code>{typography.heading-5}</code></td><td>18ピクセル</td><td>600</td><td>1.40</td><td>0</td><td>よくある質問</td></tr><tr><td><code>{typography.subtitle}</code></td><td>18ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>ヒーローのサブタイトル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>主要な本文テキスト</td></tr><tr><td><code>{typography.body-md-medium}</code></td><td>16ピクセル</td><td>500</td><td>1.55</td><td>0</td><td>体の強調</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>二次本文</td></tr><tr><td><code>{typography.body-sm-medium}</code></td><td>14ピクセル</td><td>500</td><td>1.50</td><td>0</td><td>アクティブなサイドバー、ボタンのラベル</td></tr><tr><td><code>{typography.caption-bold}</code></td><td>13ピクセル</td><td>600</td><td>1.40</td><td>0</td><td>バッジのラベル</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>500</td><td>1.30</td><td>0</td><td>ボタンのラベル</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
 <li>80 ピクセル表示でのタイトなヒーロー リード (1.05)</li>
@@ -1191,10 +1109,10 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位**: 4px (主増分 8px)</li>
-<li>**トークン**: `` (4px) ～ `` (120px)</li>
-<li>**セクションのリズム**: マーケティング ページでは `` (96 ピクセル) を使用します。価格が__CODEBCK_961___ (64px)</li>に引き下げられました
-</ul>
+<li><strong>基本単位</strong>: 4px (主増分 8px)</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> (4px) ～ <code>{spacing.hero}</code> (120px)</li>
+<li><strong>セクションのリズム</strong>: マーケティング ページでは <code>{spacing.section-lg}</code> (96 ピクセル) を使用します。価格が<code>{spacing.section}</code> (64px)に引き下げられました
+</li></ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
 <li>最大幅 1280 ピクセル、余白 32 ピクセル</li>
@@ -1204,13 +1122,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>_マーケティング サーフェイスでは、フィーチャー カード バンド間に十分なスペースを確保しています。 ヒーローのワークスペース モックアップ カードは、深いドロップ シャドウで全幅処理されます。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 (フラット) |影はありません。 `` 境界線 |デフォルトのカード、テーブルの行 |</p>
-<p>| 1 (微妙) | `rgba(15, 15, 15, 0.04) 0px 1px 2px 0px` |カーソルを合わせて高くしたタイル |</p>
-<p>| 2 (カード) | `rgba(15, 15, 15, 0.08) 0px 4px 12px 0px` |フィーチャー カード |</p>
-<p>| 3 (モックアップ) | `rgba(15, 15, 15, 0.20) 0px 24px 48px -8px` |ヒーロー ワークスペース モックアップ カード |</p>
-<p>| 4 (モーダル) | `rgba(15, 15, 15, 0.16) 0px 16px 48px -8px` |モーダル、ドロップダウン |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影はありません。 <code>{colors.hairline}</code> 境界線</td><td>デフォルトのカード、テーブルの行</td></tr><tr><td>1 (微妙)</td><td><code>rgba(15, 15, 15, 0.04) 0px 1px 2px 0px</code></td><td>カーソルを合わせて高くしたタイル</td></tr><tr><td>2 (カード)</td><td><code>rgba(15, 15, 15, 0.08) 0px 4px 12px 0px</code></td><td>フィーチャー カード</td></tr><tr><td>3 (モックアップ)</td><td><code>rgba(15, 15, 15, 0.20) 0px 24px 48px -8px</code></td><td>ヒーロー ワークスペース モックアップ カード</td></tr><tr><td>4 (モーダル)</td><td><code>rgba(15, 15, 15, 0.16) 0px 16px 48px -8px</code></td><td>モーダル、ドロップダウン</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ_</h4>
 <ul>
 <li>ヒーロー ワークスペース モックアップ カードは深い拡散ドロップ シャドウ (レベル 3) を使用しています - ネイビー バンドに対して大幅な標高</li>
@@ -1219,209 +1131,200 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |タグチップ |</p>
-<p>| `` | 6ピクセル |タイプバッジ |</p>
-<p>| `` | 8ピクセル |ボタン、入力、検索ピル |</p>
-<p>| `` | 12ピクセル |カード、価格帯、エージェント タイル、ワークスペース モックアップ |</p>
-<p>| `` | 16ピクセル |大きな機能パネル |</p>
-<p>| `` | 20ピクセル |注目の製品ショーケース |</p>
-<p>| `` | 24ピクセル |大きな機能カード |</p>
-<p>| `` | 9999ピクセル |ステータス バッジ、ピルタブ (通常のボタンではありません) |</p>
-<p>Notion のジオメトリは地味な編集です — `` (8 ピクセル) ボタンは、どこにでもあるピルボタンのブランドとは区別されます。</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>タグチップ</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>タイプバッジ</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>ボタン、入力、検索ピル</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>カード、価格帯、エージェント タイル、ワークスペース モックアップ</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>大きな機能パネル</td></tr><tr><td><code>{rounded.xxl}</code></td><td>20ピクセル</td><td>注目の製品ショーケース</td></tr><tr><td><code>{rounded.xxxl}</code></td><td>24ピクセル</td><td>大きな機能カード</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>ステータス バッジ、ピルタブ (通常のボタンではありません)</td></tr></tbody></table>
+<p>Notion のジオメトリは地味な編集です — <code>{rounded.md}</code> (8 ピクセル) ボタンは、どこにでもあるピルボタンのブランドとは区別されます。</p>
 <h3 class="md-h3">コンポーネント</h3>
 <p>> ホバー禁止ポリシーにより、ホバー状態は文書化されません。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 署名の紫色の長方形のプライマリ CTA、主要なアクション。</p>
+<p><strong><code>button-primary</code></strong> — 署名の紫色の長方形のプライマリ CTA、主要なアクション。</p>
 <ul>
-<li>背景__CODEBCK_977___、テキスト__CODEBCK_978___、タイポグラフィ__CODEBCK_979___、パディング__CODEBCK_980___、丸め__CODEBCK_981___.</li>
-<li>押された状態__CODEBCK_982___は__CODEBCK_983___まで深くなります。</li>
-<li>無効状態では `` 背景が使用されます。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 18px</code>、丸め<code>{rounded.md}</code>.</li>
+<li>押された状態<code>button-primary-pressed</code>は<code>{colors.primary-pressed}</code>まで深くなります。</li>
+<li>無効状態では <code>{colors.hairline}</code> 背景が使用されます。</li>
 </ul>
-<p>**`button-dark`** — 明るい背景に黒い長方形の CTA。</p>
+<p><strong><code>button-dark</code></strong> — 明るい背景に黒い長方形の CTA。</p>
 <ul>
-<li>背景__CODEBCK_986___、テキスト__CODEBCK_987___、タイポグラフィ__CODEBCK_988___、パディング__CODEBCK_989___、丸め__CODEBCK_990___.</li>
+<li>背景<code>{colors.ink-deep}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 18px</code>、丸め<code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-secondary`** — 二次アクション (「デモをリクエスト」) 用の輪郭を描かれた長方形。</p>
+<p><strong><code>button-secondary</code></strong> — 二次アクション (「デモをリクエスト」) 用の輪郭を描かれた長方形。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_992___、境界線__CODEBCK_993___、タイポグラフィ__CODEBCK_994___、パディング__CODEBCK_995___、角丸__CODEBCK_996___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline-strong}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 18px</code>、角丸<code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-on-dark`** — ダーク ヒーロー バンドの白いボタン。</p>
+<p><strong><code>button-on-dark</code></strong> — ダーク ヒーロー バンドの白いボタン。</p>
 <ul>
-<li>背景__CODEBCK_998___、テキスト__CODEBCK_999___、タイポグラフィ__CODEBCK_1000___、パディング__CODEBCK_1001___、丸め__CODEBCK_1002___.</li>
+<li>背景<code>{colors.on-dark}</code>、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 18px</code>、丸め<code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-secondary-on-dark`** — 暗い色の輪郭付きのボタン。</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — 暗い色の輪郭付きのボタン。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1004___、境界線__CODEBCK_1005___、タイポグラフィ__CODEBCK_1006___、パディング__CODEBCK_1007___、丸め__CODEBCK_1008___.</li>
+<li>背景透明、テキスト<code>{colors.on-dark}</code>、境界線<code>1px solid {colors.on-dark-muted}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 18px</code>、丸め<code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-ghost`** — 静かなゴースト ボタン。</p>
+<p><strong><code>button-ghost</code></strong> — 静かなゴースト ボタン。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1010___、タイポグラフィ__CODEBCK_1011___、パディング__CODEBCK_1012___、丸め__CODEBCK_1013___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>8px 12px</code>、丸め<code>{rounded.sm}</code>.</li>
 </ul>
-<p>**`button-link`** — インラインの青色のテキスト リンク (プライマリの紫色ではありません)。</p>
+<p><strong><code>button-link</code></strong> — インラインの青色のテキスト リンク (プライマリの紫色ではありません)。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1015___、タイポグラフィ__CODEBCK_1016___、パディング__CODEBCK_1017___.___HTMLTAG_58 8___
+<li>背景透明、テキスト<code>{colors.link-blue}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、パディング<code>0</code>.</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`card-base`** — 標準コンテンツ カード。</p>
+<p><strong><code>card-base</code></strong> — 標準コンテンツ カード。</p>
 <ul>
-<li>背景__CODEBCK_1019___、角丸__CODEBCK_1020___、パディング__CODEBCK_1021___、境界線__CODEBCK_1022___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — パディングが大きいフィーチャー カード。</p>
+<p><strong><code>card-feature</code></strong> — パディングが大きいフィーチャー カード。</p>
 <ul>
-<li>背景__CODEBCK_1024___、角丸__CODEBCK_1025___、パディング__CODEBCK_1026___、境界線__CODEBCK_1027___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>_**`card-feature-yellow-bold`** — 強調度の高いコンテンツ用の太字の黄色の機能バナー (「オンデマンド アシスタントに質問する」)。</p>
+<p><strong><code>card-feature-yellow-bold</code></strong> — 強調度の高いコンテンツ用の太字の黄色の機能バナー (「オンデマンド アシスタントに質問する」)。</p>
 <ul>
-<li>背景__CODEBCK_1029___、テキスト__CODEBCK_1030___、丸め__CODEBCK_1031___、パディング__CODEBCK_1032___.</li>
+<li>背景<code>{colors.card-tint-yellow-bold}</code>、テキスト<code>{colors.charcoal}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-feature-peach`** + **`card-feature-rose`** + **`card-feature-mint`** + **`card-feature-sky`** + **`card-feature-lavender`** + **`card-feature-yellow`** + **_`card-feature-cream`** — パステルカラーのフィーチャー カード。</p>
+<p><strong><code>card-feature-peach</code></strong> + <strong><code>card-feature-rose</code></strong> + <strong><code>card-feature-mint</code></strong> + <strong><code>card-feature-sky</code></strong> + <strong><code>card-feature-lavender</code></strong> + <strong><code>card-feature-yellow</code></strong> + <strong>_<code>card-feature-cream</code></strong> — パステルカラーのフィーチャー カード。</p>
 <ul>
-<li>各バリアントは、背景として対応する__CODEBCK_1040___色、テキスト__CODEBCK_1041___、丸められた__CODEBCK_1042___、パディング__CODEBCK_1043___.</li>を使用します。
+<li>各バリアントは、背景として対応する<code>card-tint-*</code>色、テキスト<code>{colors.charcoal}</code>、丸められた<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>.を使用します。
+</li></ul>
+<p><strong><code>card-agent-tile</code></strong> — エージェント アシスタント タイル。</p>
+<ul>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-agent-tile`** — エージェント アシスタント タイル。</p>
+<p><strong><code>card-template</code></strong> — テンプレート サムネイル カード。</p>
 <ul>
-<li>背景__CODEBCK_1045___、角丸__CODEBCK_1046___、パディング__CODEBCK_1047___、境界線__CODEBCK_1048___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-template`** — テンプレート サムネイル カード。</p>
+<p><strong><code>card-startup-perk</code></strong> — スタートアップ プログラム特典グリッド項目。</p>
 <ul>
-<li>背景__CODEBCK_1050___、角丸__CODEBCK_1051___、パディング__CODEBCK_1052___、境界線__CODEBCK_1053___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>_**`card-startup-perk`** — スタートアップ プログラム特典グリッド項目。</p>
+<p><strong><code>pricing-card</code></strong> — 標準価格帯カード。</p>
 <ul>
-<li>背景__CODEBCK_1055___、角丸__CODEBCK_1056___、パディング__CODEBCK_1057___、境界線__CODEBCK_1058___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card`** — 標準価格帯カード。</p>
+<p><strong><code>pricing-card-featured</code></strong> — 注目の価格帯 (Plus または Business — 紫枠)。</p>
 <ul>
-<li>背景__CODEBCK_1060___、角丸__CODEBCK_1061___、パディング__CODEBCK_1062___、境界線__CODEBCK_1063___.</li>
-</ul>
-<p>**`pricing-card-featured`** — 注目の価格帯 (Plus または Business — 紫枠)。</p>
-<ul>
-<li>背景__CODEBCK_1065___、角丸__CODEBCK_1066___、パディング__CODEBCK_1067___、境界線__CODEBCK_1068___.</li>
+<li>背景<code>{colors.surface}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>2px solid {colors.primary}</code>.</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** — 標準のテキスト フィールド。</p>
+<p><strong><code>text-input</code></strong> — 標準のテキスト フィールド。</p>
 <ul>
-<li>背景__CODEBCK_1070___、テキスト__CODEBCK_1071___、境界線__CODEBCK_1072___、角丸__CODEBCK_1073___、パディング__CODEBCK_1074___、高さ44ピクセル</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline-strong}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.sm} {spacing.md}</code>、高さ44ピクセル</li>
 </ul>
-<p>**`text-input-focused`** — アクティブ化された状態。</p>
+<p><strong><code>text-input-focused</code></strong> — アクティブ化された状態。</p>
 <ul>
-<li>境界線が__CODEBCK_1076___ (紫)に切り替わります。</li>
+<li>境界線が<code>2px solid {colors.primary}</code> (紫)に切り替わります。</li>
 </ul>
-<p>**`search-pill`** — 検索バー。</p>
+<p><strong><code>search-pill</code></strong> — 検索バー。</p>
 <ul>
-<li>背景__CODEBCK_1078___、テキスト__CODEBCK_1079___、タイポグラフィ__CODEBCK_1080___、角丸__CODEBCK_1081___、高さ44ピクセル、境界線__CODEBCK_1082___.</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-md}</code>、角丸<code>{rounded.md}</code>、高さ44ピクセル、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">タブ</h4>
-<p>_**`pill-tab`** + **`pill-tab-active`** — トップレベル切り替え用のピル スタイルのタブ ナビゲーション。</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — トップレベル切り替え用のピル スタイルのタブ ナビゲーション。</p>
 <ul>
-<li>非アクティブ: テキスト__CODEBCK_1085___、境界線__CODEBCK_1086___、パディング__CODEBCK_1087___、丸め__CODEBCK_1088___.</li>
-<li>アクティブ: 背景__CODEBCK_1089___、テキスト__CODEBCK_1090___.</li>
+<li>非アクティブ: テキスト<code>{colors.steel}</code>、境界線<code>1px solid {colors.hairline}</code>、パディング<code>{spacing.xs} {spacing.md}</code>、丸め<code>{rounded.full}</code>.</li>
+<li>アクティブ: 背景<code>{colors.ink-deep}</code>、テキスト<code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — 下線スタイルのタブ ナビゲーション。</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 下線スタイルのタブ ナビゲーション。</p>
 <ul>
-<li>非アクティブ: テキスト__CODEBCK_1093___、境界線なし。 アクティブ: テキスト ``、__CODEBCK_1095___ の 2 ピクセルの下枠。</li>
+<li>非アクティブ: テキスト<code>{colors.steel}</code>、境界線なし。 アクティブ: テキスト <code>{colors.ink}</code>、<code>{colors.ink}</code> の 2 ピクセルの下枠。</li>
 </ul>
 <h4 class="md-h4">バッジとステータス</h4>
-<p>**`badge-purple`** — 紫色のステータス バッジ (プライマリ CTA と一致)。</p>
+<p><strong><code>badge-purple</code></strong> — 紫色のステータス バッジ (プライマリ CTA と一致)。</p>
 <ul>
-<li>背景__CODEBCK_1097___、テキスト__CODEBCK_1098___、タイポグラフィ__CODEBCK_1099___、角丸__CODEBCK_1100___、パディング__CODEBCK_1101___.</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-pink`** — ピンクのアクセント バッジ。</p>
+<p><strong><code>badge-pink</code></strong> — ピンクのアクセント バッジ。</p>
 <ul>
-<li>背景__CODEBCK_1103___、テキスト__CODEBCK_1104___、タイポグラフィ__CODEBCK_1105___、角丸__CODEBCK_1106___、パディング__CODEBCK_1107___.</li>
+<li>背景<code>{colors.brand-pink}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-orange`** — オレンジ色のアクセント バッジ。</p>
+<p><strong><code>badge-orange</code></strong> — オレンジ色のアクセント バッジ。</p>
 <ul>
-<li>背景__CODEBCK_1109___、テキスト__CODEBCK_1110___、タイポグラフィ__CODEBCK_1111___、角丸__CODEBCK_1112___、パディング__CODEBCK_1113___.</li>
+<li>背景<code>{colors.brand-orange}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-tag-purple`** — ソフトパープルの機能タグ チップ。</p>
+<p><strong><code>badge-tag-purple</code></strong> — ソフトパープルの機能タグ チップ。</p>
 <ul>
-<li>背景__CODEBCK_1115___、テキスト__CODEBCK_1116___、タイポグラフィ__CODEBCK_1117___、角丸__CODEBCK_1118___、パディング__CODEBCK_1119___.</li>
+<li>背景<code>{colors.card-tint-lavender}</code>、テキスト<code>{colors.brand-purple-800}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-tag-orange`** — ソフトオレンジ色の機能タグ。</p>
+<p><strong><code>badge-tag-orange</code></strong> — ソフトオレンジ色の機能タグ。</p>
 <ul>
-<li>背景__CODEBCK_1121___、テキスト__CODEBCK_1122___、タイポグラフィ__CODEBCK_1123___、角丸__CODEBCK_1124___、パディング__CODEBCK_1125___.</li>
+<li>背景<code>{colors.card-tint-peach}</code>、テキスト<code>{colors.brand-orange-deep}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-tag-green`** — ソフトミント機能タグ。</p>
+<p><strong><code>badge-tag-green</code></strong> — ソフトミント機能タグ。</p>
 <ul>
-<li>背景__CODEBCK_1127___、テキスト__CODEBCK_1128___、タイポグラフィ__CODEBCK_1129___、角丸__CODEBCK_1130___、パディング__CODEBCK_1131___.</li>
+<li>背景<code>{colors.card-tint-mint}</code>、テキスト<code>{colors.brand-green}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-popular`** — 「最も人気のある」層のインジケーター。</p>
+<p><strong><code>badge-popular</code></strong> — 「最も人気のある」層のインジケーター。</p>
 <ul>
-<li>背景__CODEBCK_1133___、テキスト__CODEBCK_1134___、タイポグラフィ__CODEBCK_1135___、角丸__CODEBCK_1136___、パディング__CODEBCK_1137___.</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 上部ナビゲーションの上の明るい表面のプロモーション ストリップ</p>
+<p><strong><code>promo-banner</code></strong> — 上部ナビゲーションの上の明るい表面のプロモーション ストリップ</p>
 <ul>
-<li>背景__CODEBCK_1139___、テキスト__CODEBCK_1140___、タイポグラフィ__CODEBCK_1141___、パディング__CODEBCK_1142___。 (「開発者: 5 月 13 日に新しい開発者プラットフォームを初めてご覧ください。」)</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、パディング<code>{spacing.sm} {spacing.md}</code>。 (「開発者: 5 月 13 日に新しい開発者プラットフォームを初めてご覧ください。」)</li>
 </ul>
 <h4 class="md-h4">テーブル</h4>
-<p>**`comparison-table`** — 価格機能の比較表。</p>
+<p><strong><code>comparison-table</code></strong> — 価格機能の比較表。</p>
 <ul>
-<li>背景__CODEBCK_1144___、テキスト__CODEBCK_1145___、タイポグラフィ__CODEBCK_1146___、角丸__CODEBCK_1147___、境界線__CODEBCK_1148___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm}</code>、角丸<code>{rounded.md}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`comparison-row`** — 個別の機能行。</p>
+<p><strong><code>comparison-row</code></strong> — 個別の機能行。</p>
 <ul>
-<li>背景__CODEBCK_1150___、テキスト__CODEBCK_1151___、パディング__CODEBCK_1152___、下枠__CODEBCK_1153___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.md} {spacing.lg}</code>、下枠<code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">ドキュメント コンポーネント</h4>
-<p>**`workspace-mockup-card`** — ヒーロー バンド (「Ramp HQ」カンバン ボード) 上の Embedded Notion ワークスペース UI モックアップ。</p>
+<p><strong><code>workspace-mockup-card</code></strong> — ヒーロー バンド (「Ramp HQ」カンバン ボード) 上の Embedded Notion ワークスペース UI モックアップ。</p>
 <ul>
-<li>背景__CODEBCK_1155___、丸い__CODEBCK_1156___、境界線__CODEBCK_1157___、濃い影__CODEBCK_1158___。実際の Notion 製品 UI モックを搭載しています。</li>
+<li>背景<code>{colors.canvas}</code>、丸い<code>{rounded.lg}</code>、境界線<code>1px solid {colors.hairline}</code>、濃い影<code>rgba(15, 15, 15, 0.20) 0px 24px 48px -8px</code>。実際の Notion 製品 UI モックを搭載しています。</li>
 </ul>
-<p>_**`testimonial-card`** — お客様の声カード。</p>
+<p><strong><code>testimonial-card</code></strong> — お客様の声カード。</p>
 <ul>
-<li>背景__CODEBCK_1160___、角丸__CODEBCK_1161___、パディング__CODEBCK_1162___、境界線__CODEBCK_1163___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`logo-wall-item`** — 顧客ロゴのワードマーク セル。</p>
+<p><strong><code>logo-wall-item</code></strong> — 顧客ロゴのワードマーク セル。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1165___、タイポグラフィ__CODEBCK_1166___、パディング__CODEBCK_1167___.</li>
+<li>背景透明、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-md-medium}</code>、パディング<code>{spacing.lg}</code>.</li>
 </ul>
-<p>**`faq-accordion-item`** — FAQ パネル。</p>
+<p><strong><code>faq-accordion-item</code></strong> — FAQ パネル。</p>
 <ul>
-<li>背景__CODEBCK_1169___、角丸__CODEBCK_1170___、パディング__CODEBCK_1171___、下枠__CODEBCK_1172___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.xl}</code>、下枠<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`stat-row`** — 棒グラフの視覚化を備えた統計ストリップ (「生産性の向上。 ツールが少なくなります。").</p>
+<p><strong><code>stat-row</code></strong> — 棒グラフの視覚化を備えた統計ストリップ (「生産性の向上。 ツールが少なくなります。").</p>
 <ul>
-<li>背景__CODEBCK_1174___、テキスト__CODEBCK_1175___、丸め__CODEBCK_1176___、パディング__CODEBCK_1177___.</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.ink}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.section-sm}</code>.</li>
 </ul>
-<p>**`cta-banner-light`** — ライト サーフェス CTA バナー。</p>
+<p><strong><code>cta-banner-light</code></strong> — ライト サーフェス CTA バナー。</p>
 <ul>
-<li>背景__CODEBCK_1179___、テキスト__CODEBCK_1180___、丸め__CODEBCK_1181___、パディング__CODEBCK_1182___.</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.ink}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.section}</code>.</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**トップ ナビゲーション (マーケティング)** — スティッキーな白いバー。</p>
+<p><strong>トップ ナビゲーション (マーケティング)</strong> — スティッキーな白いバー。</p>
 <ul>
-<li>背景__CODEBCK_1183___、高さ~64ピクセル、下枠__CODEBCK_1184___.</li>
+<li>背景<code>{colors.canvas}</code>、高さ~64ピクセル、下枠<code>1px solid {colors.hairline}</code>.</li>
 <li>左: Notion「N」ロゴ + 「製品 / AI / ソリューション / リソース / エンタープライズ / 価格設定 / デモのリクエスト」リンク。</li>
 <li>右: 「Notion を無料で入手」紫色のボタン + 「ログイン」リンク。</li>
 </ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>_**`hero-band-dark`** — 埋め込まれたワークスペースのモックアップと装飾的なドット/ワイヤーを備えたディープネイビーのヒーローバンド。</p>
+<p><strong><code>hero-band-dark</code></strong> — 埋め込まれたワークスペースのモックアップと装飾的なドット/ワイヤーを備えたディープネイビーのヒーローバンド。</p>
 <ul>
-<li>背景__CODEBCK_1186___、テキスト__CODEBCK_1187___、パディング__CODEBCK_1188___.</li>
-<li>レイアウト: 中央に見出し__CODEBCK_1189___、サブタイトル、ボタン行(`button-primary`紫色+__CODEBCK_1191___)、下に__CODEBCK_1192___。</li>
+<li>背景<code>{colors.brand-navy}</code>、テキスト<code>{colors.on-dark}</code>、パディング<code>{spacing.hero}</code>.</li>
+<li>レイアウト: 中央に見出し<code>{typography.hero-display}</code>、サブタイトル、ボタン行(<code>button-primary</code>紫色+<code>button-secondary-on-dark</code>)、下に<code>workspace-mockup-card</code>。</li>
 <li>雰囲気の装飾: ヒーロー コンテンツの周囲に散らばったカラフルな付箋のドットとメッシュ ワイヤーのイラスト (文字通りのパターン塗りつぶしではなく、SVG/イラストを介してページごとに処理されます)。</li>
 </ul>
-<p>**`footer-region`** — 複数列のライト フッター。</p>
+<p><strong><code>footer-region</code></strong> — 複数列のライト フッター。</p>
 <ul>
-<li>背景__CODEBCK_1194___、パディング__CODEBCK_1195___、上枠__CODEBCK_1196___.</li>
+<li>背景<code>{colors.canvas}</code>、パディング<code>{spacing.section} {spacing.xxl}</code>、上枠<code>1px solid {colors.hairline}</code>.</li>
 <li>6 列のリンク グリッド (製品 / ダウンロード / リソース / 概念 / 会社 / 法務)。</li>
 </ul>
-<p>_**`footer-link`** — 個別のフッター リンク。</p>
+<p><strong><code>footer-link</code></strong> — 個別のフッター リンク。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1198___、タイポグラフィ__CODEBCK_1199___、パディング__CODEBCK_1200___.</li>
+<li>背景透明、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-sm}</code>、パディング<code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">_実行</h4>
 <ul>
-<li>__CODEBCK_1201___ (紫) をすべての面で主要な CTA として使用します。これはブランドの認識可能なシグナルです</li>
+<li><code>{colors.primary}</code> (紫) をすべての面で主要な CTA として使用します。これはブランドの認識可能なシグナルです</li>
 <li>ディープ ネイビーのヒーロー バンド ({colors.brand-navy}) と紫色のボタン + 装飾的な付箋ドットを組み合わせます</li>
 <li>パステル フィーチャー カードの色合い (ピーチ、ローズ、ミント、ラベンダー、スカイ、イエロー) を惜しみなく使用</li>
-<li>「アシスタントに質問する」スタイルのバナー カードを強調する場合は__CODEBCK_1202___を使用してください</li>
-<li>__CODEBCK_1203___ (8px) をボタンに一貫して適用します — Notion は錠剤ではなく長方形を使用します</li>
-<li>__CODEBCK_1204___ (12px) をすべてのカード ファミリに適用</li>
+<li>「アシスタントに質問する」スタイルのバナー カードを強調する場合は<code>{colors.card-tint-yellow-bold}</code>を使用してください</li>
+<li><code>{rounded.md}</code> (8px) をボタンに一貫して適用します — Notion は錠剤ではなく長方形を使用します</li>
+<li><code>{rounded.lg}</code> (12px) をすべてのカード ファミリに適用</li>
 <li>すべての UI サーフェスで Notion-San を維持</li>
 <li>ヒーロー バンドでワークスペース モックアップ カードを使用して、実際の製品 UI を表示</li>
 </ul>
@@ -1431,17 +1334,11 @@ footer a:hover{color:var(--text)}
 <li>錠剤の形のボタンは使用しないでください。 Notion のジオメトリは長方形で地味です</li>
 <li>リンクブルー ({colors.link-blue}) とプライマリパープル ({colors.primary}) を混合しないでください。これらには異なる役割があります</li>
 <li>平らなドキュメント カードには濃い影を適用しないでください</li>
-<li>Notion-Sans を汎用 Inter</li> に置き換えないでください
-</ul>
+<li>Notion-Sans を汎用 Inter に置き換えないでください
+</li></ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル（小） | < 480px | Single column. Hero 36px. Pricing 1-up. |</p>
-<p>|モバイル（大） | 480 – 767ピクセル |フィーチャーカードは2アップ。ヒーロー48ピクセル。 |</p>
-<p>|タブレット | 768 – 1023ピクセル | 2 列のフィーチャ グリッド。ヒーロー56ピクセル。 |</p>
-<p>|デスクトップ | 1024 – 1279ピクセル | 4 層の価格カードの行。ヒーロー72ピクセル。 |</p>
-<p>|ワイドデスクトップ | ≥ 1280 ピクセル |フル 80 ピクセルのヒーロー プレゼンテーション。 |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル（小）</td><td>&lt; 480px</td><td>Single column. Hero 36px. Pricing 1-up.</td></tr><tr><td>モバイル（大）</td><td>480 – 767ピクセル</td><td>フィーチャーカードは2アップ。ヒーロー48ピクセル。</td></tr><tr><td>タブレット</td><td>768 – 1023ピクセル</td><td>2 列のフィーチャ グリッド。ヒーロー56ピクセル。</td></tr><tr><td>デスクトップ</td><td>1024 – 1279ピクセル</td><td>4 層の価格カードの行。ヒーロー72ピクセル。</td></tr><tr><td>ワイドデスクトップ</td><td>≥ 1280 ピクセル</td><td>フル 80 ピクセルのヒーロー プレゼンテーション。</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>ボタンは 40 ～ 44 ピクセルの有効高さでレンダリングされます</li>
@@ -1450,13 +1347,13 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**プロモーション バナー** は全幅のままです。 < 480px</li> で切り捨てられます
-<li>**1024 ピクセル未満のトップ ナビゲーション** はハンバーガーに折りたたまれます</li>
-<li>**ヒーロー バンド**: モバイルのテキスト/ボタンの下にワークスペースのモックアップ カードが移動</li>
-<li>**価格階層**: 4 列 → 2 列タブレット → 1 列モバイル</li>
-<li>**機能カード**: 3-up デスクトップ → 2-up タブレット → 1-up モバイル</li>
-<li>**ヒーローのタイポグラフィ**: 80px → 56px → 48px → 36px</li>
-<li>**フッター**: 6 列デスクトップ → 3 列タブレット → アコーディオン モバイル</li>
+<li><strong>プロモーション バナー</strong> は全幅のままです。 &lt; 480px で切り捨てられます
+</li><li><strong>1024 ピクセル未満のトップ ナビゲーション</strong> はハンバーガーに折りたたまれます</li>
+<li><strong>ヒーロー バンド</strong>: モバイルのテキスト/ボタンの下にワークスペースのモックアップ カードが移動</li>
+<li><strong>価格階層</strong>: 4 列 → 2 列タブレット → 1 列モバイル</li>
+<li><strong>機能カード</strong>: 3-up デスクトップ → 2-up タブレット → 1-up モバイル</li>
+<li><strong>ヒーローのタイポグラフィ</strong>: 80px → 56px → 48px → 36px</li>
+<li><strong>フッター</strong>: 6 列デスクトップ → 3 列タブレット → アコーディオン モバイル</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -1467,11 +1364,11 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに注目</p>
 <p>2.コンポーネント名とトークンを直接参照</p>
-<p>3. </p> を編集した後、__CODEBCK_1205___ を実行します
-<p>4.新しいバリアントを個別の `components:` エントリ</p> として追加します
-<p>5.本文</p>のデフォルトは__CODEBCK_1207___
-<p>6. `` (紫) をプライマリ CTA として維持します。インライン リンク</p> の `` とは区別します。
-<p>7.ボタン (長方形) には ``、カードには ``、ピルタブ/バッジのみには `` を使用してください</p>
+<p>3. </p> を編集した後、<code>npx @google/design.md lint DESIGN.md</code> を実行します
+<p>4.新しいバリアントを個別の <code>components:</code> エントリ</p> として追加します
+<p>5.本文</p>のデフォルトは<code>{typography.body-md}</code>
+<p>6. <code>{colors.primary}</code> (紫) をプライマリ CTA として維持します。インライン リンク</p> の <code>{colors.link-blue}</code> とは区別します。
+<p>7.ボタン (長方形) には <code>{rounded.md}</code>、カードには <code>{rounded.lg}</code>、ピルタブ/バッジのみには <code>{rounded.full}</code> を使用してください</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
 <li>特定のダークモード トークンの値はヒーロー バンド以外には表面化していない</li>
@@ -1487,10 +1384,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Notion's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Notion's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Notion's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="framer">Framer Design System</a></li>
@@ -1498,7 +1393,7 @@ footer a:hover{color:var(--text)}
     <li><a href="cal">Cal Design System</a></li>
     <li><a href="airbnb">Airbnb Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -1521,8 +1416,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Notion", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Notion에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Notionへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -1551,8 +1446,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

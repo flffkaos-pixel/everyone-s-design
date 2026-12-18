@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/cohere" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/cohere" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/cohere" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/cohere" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/cohere" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -284,7 +289,7 @@ footer a:hover{color:var(--text)}
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
 <p>Cohere の現在の Web プレゼンスは、編集が抑制された地味なエンタープライズ AI コマンド センターのように感じられます。ホームページは、白いキャンバス上の巨大な活版印刷の宣言で始まり、写真、暗い色の製品モックアップ、トラストのロゴ、広々とした空きスペースを使用して、AI インフラストラクチャが投機的ではなく制御されていると感じさせます。製品ページでは色調が逆転して濃い緑と黒、または濃いネイビーの帯になりますが、ブログやリサーチのページは、大きなフィルター、薄いルール、密集したリスト、淡い技術背景など、出版システムの明瞭さを目指しています。</p>
 <p>このシステムを特徴づけているのは、厳格な白黒の UI と、触覚的なブランド イメージの爆発的な組み合わせです。このサイトでは、通常のインターフェイスで装飾的なクロムを避けています。色は、写真、抽象的な 3D メディア、サンゴのブログ分類チップ、青色の研究リンク、暗い製品環境を通じて得られます。カードは丸いけど可愛くない。 活字は大きく、タイトで、精神的にはほぼ等幅であり、マーケティング、製品、編集面全体にわたって研究室のようなリズムを生み出しています。</p>
-<p>**主な特徴:**</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
 <li>非常に狭い行高とネガティブ トラッキングを備えた記念碑的な表示見出し。</li>
 <li>白いエディトリアル キャンバスに、ディープ グリーン、ダーク ネイビー、画像主導の CTA バンドが割り込まれています。</li>
@@ -297,61 +302,48 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>**Cohere Black** (``): アナウンス バー、最高コントラストのテキスト、およびグローバル ブランド アンカー。</li>
-<li>**ニアブラック プライマリ** (``): プライマリ CTA ボタン、ダーク フッター、ディープ UI カード。</li>
-<li>**ディープ エンタープライズ グリーン** (``): 北およびコマンド スタイルのダーク セクション向けの製品ヒーロー バンド。</li>
-<li>**ダークネイビー** (``): 金融サービスおよびセキュリティ指向のソリューションバンド。</li>
-<li>**アクション ブルー** (``): 編集リンク、ページネーション、二次アクションの強調。</li>
-<li>**コーラル** (``): ブログ カテゴリ チップ、分類概要、およびウォーム プロダクト マーカー。</li>
-<li>**ソフト コーラル** (``): 淡いチップの境界線とセグメント化された記事ラベルの詳細。</li>
+<li><strong>Cohere Black</strong> (<code>#000000</code>): アナウンス バー、最高コントラストのテキスト、およびグローバル ブランド アンカー。</li>
+<li><strong>ニアブラック プライマリ</strong> (<code>#17171c</code>): プライマリ CTA ボタン、ダーク フッター、ディープ UI カード。</li>
+<li><strong>ディープ エンタープライズ グリーン</strong> (<code>#003c33</code>): 北およびコマンド スタイルのダーク セクション向けの製品ヒーロー バンド。</li>
+<li><strong>ダークネイビー</strong> (<code>#071829</code>): 金融サービスおよびセキュリティ指向のソリューションバンド。</li>
+<li><strong>アクション ブルー</strong> (<code>#1863dc</code>): 編集リンク、ページネーション、二次アクションの強調。</li>
+<li><strong>コーラル</strong> (<code>#ff7759</code>): ブログ カテゴリ チップ、分類概要、およびウォーム プロダクト マーカー。</li>
+<li><strong>ソフト コーラル</strong> (<code>#ffad9b</code>): 淡いチップの境界線とセグメント化された記事ラベルの詳細。</li>
 </ul>
 <h4 class="md-h4">表面と背景</h4>
 <ul>
-<li>**キャンバス ホワイト** (``): 主要なページの背景とフォーム/カードの表面。</li>
-<li>**ソフト ストーン** (``): 製品カード、紹介プレースホルダー、温かみのあるニュートラルな表面ブロック。</li>
-<li>**ペール グリーン ウォッシュ** (``): 積み重ねられたダーク機能パネルの背後にある北ページ セクションの背景。</li>
-<li>**ペール ブルー ウォッシュ** (``): 抽象的な 3D 画像の背後にあるブログ CTA の表面。</li>
-<li>**カード枠** (``): 最も柔らかいカード収容ライン。</li>
+<li><strong>キャンバス ホワイト</strong> (<code>#ffffff</code>): 主要なページの背景とフォーム/カードの表面。</li>
+<li><strong>ソフト ストーン</strong> (<code>#eeece7</code>): 製品カード、紹介プレースホルダー、温かみのあるニュートラルな表面ブロック。</li>
+<li><strong>ペール グリーン ウォッシュ</strong> (<code>#edfce9</code>): 積み重ねられたダーク機能パネルの背後にある北ページ セクションの背景。</li>
+<li><strong>ペール ブルー ウォッシュ</strong> (<code>#f1f5ff</code>): 抽象的な 3D 画像の背後にあるブログ CTA の表面。</li>
+<li><strong>カード枠</strong> (<code>#f2f2f2</code>): 最も柔らかいカード収容ライン。</li>
 </ul>
 <h4 class="md-h4">テキストとルール</h4>
 <ul>
-<li>**インク** (``): 明るい背景上のデフォルトの本文テキストとほとんどのリンク テキスト。</li>
-<li>**ミュート スレート** (``): フッター リンク、日付、メタデータ、および強調解除されたラベル。</li>
-<li>**スレート** (``): 区切り記号と三次テキストを研究します。</li>
-<li>**ヘアライン** (``): 標準のリスト ルールとセクション区切り。</li>
-<li>**ボーダー ライト** (``): 二次分割線とユーティリティ ルール。</li>
+<li><strong>インク</strong> (<code>#212121</code>): 明るい背景上のデフォルトの本文テキストとほとんどのリンク テキスト。</li>
+<li><strong>ミュート スレート</strong> (<code>#93939f</code>): フッター リンク、日付、メタデータ、および強調解除されたラベル。</li>
+<li><strong>スレート</strong> (<code>#75758a</code>): 区切り記号と三次テキストを研究します。</li>
+<li><strong>ヘアライン</strong> (<code>#d9d9dd</code>): 標準のリスト ルールとセクション区切り。</li>
+<li><strong>ボーダー ライト</strong> (<code>#e5e7eb</code>): 二次分割線とユーティリティ ルール。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**フォーカス ブルー** (``): キーボードのフォーカスとリングの色。</li>
-<li>**フォーム フォーカス バイオレット** (``): テキスト入力のフォーカス境界線。</li>
-<li>**エラー赤** (``): 検証のような状態に関連付けられたリング/シャドウの色が抽出されました。</li>
+<li><strong>フォーカス ブルー</strong> (<code>#4c6ee6</code>): キーボードのフォーカスとリングの色。</li>
+<li><strong>フォーム フォーカス バイオレット</strong> (<code>#9b60aa</code>): テキスト入力のフォーカス境界線。</li>
+<li><strong>エラー赤</strong> (<code>#b30000</code>): 検証のような状態に関連付けられたリング/シャドウの色が抽出されました。</li>
 </ul>
 <h4 class="md-h4">グラデーション システム_</h4>
 <p>Cohere は、汎用 UI 塗りつぶしとしてグラデーションを使用しません。 グラデーションとカラー フィールドはメディア主導です。抽象的な 3D ヒーロー画像、深い青のオープンサイエンス粒子フィールド、赤とオレンジの製品ビデオ ポスター、そして濃い緑から黒の製品環境です。 UI の表面を平らに保ちます。大きなメディア パネルと CTA 画像バンド用に豊富なグラデーションを確保します。</p>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
 <ul>
-<li>**表示**: `CohereText`、__CODEBCK_414___、__CODEBCK_415___、__CODEBCK_416___、__CODEBCK_417___ にフォールバックします。</li>
-<li>**本体/UI**: `Unica77 Cohere Web`、__CODEBCK_419___、__CODEBCK_420___、__CODEBCK_421___、__CODEBCK_422___ にフォールバックします。</li>
-<li>_**技術ラベル**: `CohereMono`、__CODEBCK_424___、__CODEBCK_425___、__CODEBCK_426___ にフォールバックします。</li>
-<li>**アイコン**: Cohereはカスタムアイコンフォントと細い線の幾何学的なイラストを使用します。</li>
+<li><strong>表示</strong>: <code>CohereText</code>、<code>Space Grotesk</code>、<code>Inter</code>、<code>ui-sans-serif</code>、<code>system-ui</code> にフォールバックします。</li>
+<li><strong>本体/UI</strong>: <code>Unica77 Cohere Web</code>、<code>Inter</code>、<code>Arial</code>、<code>ui-sans-serif</code>、<code>system-ui</code> にフォールバックします。</li>
+<li><strong>技術ラベル</strong>: <code>CohereMono</code>、<code>Arial</code>、<code>ui-sans-serif</code>、<code>system-ui</code> にフォールバックします。</li>
+<li><strong>アイコン</strong>: Cohereはカスタムアイコンフォントと細い線の幾何学的なイラストを使用します。</li>
 </ul>
 <h4 class="md-h4">階層</h4>
-<p>|役割 |フォント |サイズ |重量 |行の高さ |文字間隔 |注 |</p>
-<p>|---|---|---:|---:|---:|---:|---|</p>
-<p>|ヒーローディスプレイ |コヒアテキスト | 96ピクセル | 400 | 1.00 | -1.92ピクセル |ホームページ宣言スケール。 |</p>
-<p>|製品展示 |コヒアテキスト | 72ピクセル | 400 | 1.00 | -1.44ピクセル |製品と研究のヒーローの見出し。 |</p>
-<p>|セクション表示 |ユニカ77 | 60ピクセル | 400 | 1.00 | -1.2ピクセル |製品ページの大きな見出し。 |</p>
-<p>|セクション見出し |ユニカ77 | 48ピクセル | 400 | 1.20 | -0.48ピクセル |ヒーローと CTA の見出しを分割します。 |</p>
-<p>|カードの見出し |ユニカ77 | 32ピクセル | 400 | 1.20 | -0.32ピクセル |フィーチャーカードとリストセクションのタイトル。 |</p>
-<p>|機能の見出し |ユニカ77 | 24ピクセル | 400 | 1.30 | 0 |カード、フィルター、記事のタイトル。 |</p>
-<p>|ボディ大 |ユニカ77 | 18ピクセル | 400 | 1.40 | 0 |リードテキストと大きな段落。 |</p>
-<p>|本文 |ユニカ77 | 16ピクセル | 400 | 1.50 | 0 |デフォルトのコピーとリンクのテキスト。 |</p>
-<p>|ボタン |ユニカ77 | 14ピクセル | 500 | 1.71 | 0 |コンパクトなCTAラベル。 |</p>
-<p>|キャプション |ユニカ77 | 14ピクセル | 400 | 1.40 | 0 |メタデータと小さな説明テキスト。 |</p>
-<p>|モノレーベル |コヒレモノ | 14ピクセル | 400 | 1.40 | 0.28ピクセル |大文字の技術ラベル。 |</p>
-<p>|マイクロ |ユニカ77 | 12ピクセル | 400 | 1.40 | 0 |フッター、ナビゲーション マイクロコピー、および小さなリンク。 |</p>
+<table class="md-table"><thead><tr><th>役割</th><th>フォント</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>注</th></tr></thead><tbody><tr><td>---</td><td>---</td><td>---:</td><td>---:</td><td>---:</td><td>---:</td><td>---</td></tr><tr><td>ヒーローディスプレイ</td><td>コヒアテキスト</td><td>96ピクセル</td><td>400</td><td>1.00</td><td>-1.92ピクセル</td><td>ホームページ宣言スケール。</td></tr><tr><td>製品展示</td><td>コヒアテキスト</td><td>72ピクセル</td><td>400</td><td>1.00</td><td>-1.44ピクセル</td><td>製品と研究のヒーローの見出し。</td></tr><tr><td>セクション表示</td><td>ユニカ77</td><td>60ピクセル</td><td>400</td><td>1.00</td><td>-1.2ピクセル</td><td>製品ページの大きな見出し。</td></tr><tr><td>セクション見出し</td><td>ユニカ77</td><td>48ピクセル</td><td>400</td><td>1.20</td><td>-0.48ピクセル</td><td>ヒーローと CTA の見出しを分割します。</td></tr><tr><td>カードの見出し</td><td>ユニカ77</td><td>32ピクセル</td><td>400</td><td>1.20</td><td>-0.32ピクセル</td><td>フィーチャーカードとリストセクションのタイトル。</td></tr><tr><td>機能の見出し</td><td>ユニカ77</td><td>24ピクセル</td><td>400</td><td>1.30</td><td>0</td><td>カード、フィルター、記事のタイトル。</td></tr><tr><td>ボディ大</td><td>ユニカ77</td><td>18ピクセル</td><td>400</td><td>1.40</td><td>0</td><td>リードテキストと大きな段落。</td></tr><tr><td>本文</td><td>ユニカ77</td><td>16ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>デフォルトのコピーとリンクのテキスト。</td></tr><tr><td>ボタン</td><td>ユニカ77</td><td>14ピクセル</td><td>500</td><td>1.71</td><td>0</td><td>コンパクトなCTAラベル。</td></tr><tr><td>キャプション</td><td>ユニカ77</td><td>14ピクセル</td><td>400</td><td>1.40</td><td>0</td><td>メタデータと小さな説明テキスト。</td></tr><tr><td>モノレーベル</td><td>コヒレモノ</td><td>14ピクセル</td><td>400</td><td>1.40</td><td>0.28ピクセル</td><td>大文字の技術ラベル。</td></tr><tr><td>マイクロ</td><td>ユニカ77</td><td>12ピクセル</td><td>400</td><td>1.40</td><td>0</td><td>フッター、ナビゲーション マイクロコピー、および小さなリンク。</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
 <li>大規模なタイプは控えめに使用してください。 Cohere ページには、多くの場合、特大の見出しが 1 つあり、その後は 16 ピクセルから 24 ピクセルの抑制された UI コピーに落ち着きます。</li>
@@ -362,7 +354,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
-<p>システムは、多くの 1 回限りの位置合わせ値を持つ 8 ピクセル ベースを使用します: `2px`、__CODEBCK_428___、__CODEBCK_429___、__CODEBCK_430___、__CODEBCK_431___、__CODEBCK_432___、__CODEBCK_433___、 `22px`、__CODEBCK_435___、__CODEBCK_436___、__CODEBCK_437___、__CODEBCK_438___、__CODEBCK_439___、__CODEBCK_440___、__CODEBCK_441___、__CODEBCK_442___、および`80px`.</p>
+<p>システムは、多くの 1 回限りの位置合わせ値を持つ 8 ピクセル ベースを使用します: <code>2px</code>、<code>6px</code>、<code>8px</code>、<code>10px</code>、<code>12px</code>、<code>16px</code>、<code>20px</code>、 <code>22px</code>、<code>24px</code>、<code>28px</code>、<code>32px</code>、<code>36px</code>、<code>40px</code>、<code>56px</code>、<code>60px</code>、<code>64px</code>、および<code>80px</code>.</p>
 <p>_大きなセクションは、劇的な垂直方向の呼吸スペースに依存します。ホーム ページでは、ヒーロー メディアのはるか下にトラスト ロゴ ストリップが配置されます。製品ページは多くの場合、空の空白のフィールド内に暗いパネルがあり、最後近くでのみ密なフォームまたはフッターに移行します。</p>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
@@ -374,56 +366,43 @@ footer a:hover{color:var(--text)}
 <li>フォームは、暗いセクションまたは石のセクションの背景に丸い白いカード内の 2 列の入力行を使用します。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>_Cohere は信頼シグナルとして空白を使用します。ブランドの主張、顧客の証明、製品の証明、CTA が大きな空白の間隔で区切られています。高密度コンテンツは、研究論文の行、ブログ カード グリッド、お問い合わせフォーム フィールドなど、情報アーキテクチャに役立つ場所にのみ表示されます。</p>
+<p>Cohere は信頼シグナルとして空白を使用します。ブランドの主張、顧客の証明、製品の証明、CTA が大きな空白の間隔で区切られています。高密度コンテンツは、研究論文の行、ブログ カード グリッド、お問い合わせフォーム フィールドなど、情報アーキテクチャに役立つ場所にのみ表示されます。</p>
 <h3 class="md-h3">標高と深さ</h3>
 <p>Cohere はほぼフラットです。 奥行きは、ドロップ シャドウではなく、表面の変化、メディアのコントラスト、丸い角、細い境界線から生まれます。</p>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|フラット |影なし、白または暗いフィールド |ヒーロー コピー、リサーチ リスト、編集面 |</p>
-<p>|ボーダー付き | 1px ``、__CODEBCK_445___、または暗い半透明ルール |行、フォーム、淡いカード、フッター入力を調査する |</p>
-<p>|メディアリフト |コントラストのあるセクションの色の上に丸みを帯びた画像またはビデオ |ヒーロー写真カード、製品ビデオ、CTA 画像 |</p>
-<p>|ダークプロダクトフィールド |ディープグリーンまたはネイビーの全幅バンド |コマンド、北、金融サービス、セキュリティセクション |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット</td><td>影なし、白または暗いフィールド</td><td>ヒーロー コピー、リサーチ リスト、編集面</td></tr><tr><td>ボーダー付き</td><td>1px <code>#d9d9dd</code>、<code>#e5e7eb</code>、または暗い半透明ルール</td><td>行、フォーム、淡いカード、フッター入力を調査する</td></tr><tr><td>メディアリフト</td><td>コントラストのあるセクションの色の上に丸みを帯びた画像またはビデオ</td><td>ヒーロー写真カード、製品ビデオ、CTA 画像</td></tr><tr><td>ダークプロダクトフィールド</td><td>ディープグリーンまたはネイビーの全幅バンド</td><td>コマンド、北、金融サービス、セキュリティセクション</td></tr></tbody></table>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">半径スケール</h4>
-<p>|トークン |値 |役割 |</p>
-<p>|---|---:|---|</p>
-<p>| `xs` | 4ピクセル |小さな画像、検索フィールド、記事のサムネイル、ユーティリティ要素 |</p>
-<p>| `sm` | 8ピクセル |ブログチップ、カード、小さなメディア、ダイアログ |</p>
-<p>| `md` | 16ピクセル |中型の商品カードとグループ化されたブロック |</p>
-<p>| `lg` | 22ピクセル |署名メディア カードとソフト プレースホルダー半径 |</p>
-<p>| `xl` | 30ピクセル |リサーチ/トピック フィルターの丸薬 |</p>
-<p>| `pill` | 32ピクセル |プライマリ CTA ボタン |</p>
-<p>| `full` | 9999ピクセル |丸いステータス要素と完全に丸薬の形をしたコントロール |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>役割</th></tr></thead><tbody><tr><td>---</td><td>---:</td><td>---</td></tr><tr><td><code>xs</code></td><td>4ピクセル</td><td>小さな画像、検索フィールド、記事のサムネイル、ユーティリティ要素</td></tr><tr><td><code>sm</code></td><td>8ピクセル</td><td>ブログチップ、カード、小さなメディア、ダイアログ</td></tr><tr><td><code>md</code></td><td>16ピクセル</td><td>中型の商品カードとグループ化されたブロック</td></tr><tr><td><code>lg</code></td><td>22ピクセル</td><td>署名メディア カードとソフト プレースホルダー半径</td></tr><tr><td><code>xl</code></td><td>30ピクセル</td><td>リサーチ/トピック フィルターの丸薬</td></tr><tr><td><code>pill</code></td><td>32ピクセル</td><td>プライマリ CTA ボタン</td></tr><tr><td><code>full</code></td><td>9999ピクセル</td><td>丸いステータス要素と完全に丸薬の形をしたコントロール</td></tr></tbody></table>
 <h4 class="md-h4">画像処理</h4>
 <p>CTA バンドを除き、画像はテキストの装飾的な背景ではありません。製品ビデオ、企業写真、記事のサムネイル、抽象的な 3D レンダリングなど、ほとんどの画像は角が見える丸いカードとして配置されます。主な半径は 8 ピクセルと 22 ピクセルです。</p>
 <h3 class="md-h3">コンポーネント</h3>
-<h4 class="md-h4">_**`button-primary`**</h4>
+<h4 class="md-h4"><strong><code>button-primary</code></strong></h4>
 <p>_表面のコントラストに応じて、黒または白に近い錠剤 CTA。 14px-16px Unica77、12px 24px パディング、および 32px ピル半径を使用します。これは、「デモをリクエスト」、「送信」、およびヒーロー CTA の主要なアクション スタイルです。</p>
-<h4 class="md-h4">**`button-secondary`**</h4>
+<h4 class="md-h4"><strong><code>button-secondary</code></strong></h4>
 <p>テキストのみのアクション リンク。通常は下線が引かれているかルールに沿って配置され、背景は塗りつぶされません。 「製品を探す」、「プレイグラウンドを試す」、ニュースレターの登録、および二次的なヒーロー アクションに使用されます。</p>
-<h4 class="md-h4">_**`button-pill-outline`**</h4>
+<h4 class="md-h4"><strong><code>button-pill-outline</code></strong></h4>
 <p>_透明な塗りつぶし、1 ピクセルの暗い境界線、および 30 ピクセルの半径を持つアウトラインの錠剤コントロール。リサーチ フィルター、トピック タグ、軽量分類コントロールに使用されます。</p>
-<h4 class="md-h4">**`announcement-bar`**</h4>
+<h4 class="md-h4"><strong><code>announcement-bar</code></strong></h4>
 <p>ナビゲーション上の全幅の黒い帯、高さ 36 ピクセル、下線付きの「詳細」リンクと右端に閉じるコントロールを備えた中央のマイクロコピー。</p>
-<h4 class="md-h4">**`hero-photo-card`**</h4>
+<h4 class="md-h4"><strong><code>hero-photo-card</code></strong></h4>
 <p>ホーム ヒーロー ページとソリューション ページで使用される丸いメディア カード。写真や抽象的な画像を、オーバーレイされたダーク エージェント コンソール モジュールと組み合わせます。通常、半径は大きなカードでは 22 ピクセル、小さなサムネイルでは 8 ピクセルです。</p>
-<h4 class="md-h4">**`agent-console-card`**</h4>
+<h4 class="md-h4"><strong><code>agent-console-card</code></strong></h4>
 <p>エージェント名、ステータス チップ、統合バッジ、プロンプト フィールド、生成された応答カードを示すダーク製品モックアップ パネル。背景は黒に近く、テキストは白または落ち着いた色で、小さなアクセント チップには製品の色が使用されています。</p>
-<h4 class="md-h4">_**`trust-logo-strip`**</h4>
+<h4 class="md-h4"><strong><code>trust-logo-strip</code></strong></h4>
 <p>モノクロの顧客ロゴの行の上にある中央揃えのコピー。 意図的に静かにしています。カードや枠線はなく、大きな水平方向の間隔と、背景に応じて黒または白のロゴだけが表示されます。</p>
-<h4 class="md-h4">**`capability-card`**</h4>
+<h4 class="md-h4"><strong><code>capability-card</code></strong></h4>
 <p>細い線の幾何学的なイラスト、24 ピクセルの見出し、本文コピー、およびテキスト リンクを含むコンテンツ ブロック。明るい背景では、カードには完全なボックス化ではなく、トップ ルールまたは微妙な画像とカードの関係のみが含まれることがよくあります。</p>
-<h4 class="md-h4">**`dark-feature-band`**</h4>
+<h4 class="md-h4"><strong><code>dark-feature-band</code></strong></h4>
 <p>_製品の機能、セキュリティに関する主張、および機能の内訳に使用される深緑色または紺色の全幅セクション。テキストが白になります。カードでは、暗い半透明の表面、淡い境界線、抽象的な線のイラストが使用されます。</p>
-<h4 class="md-h4">**`product-card`**</h4>
+<h4 class="md-h4"><strong><code>product-card</code></strong></h4>
 <p>製品/モデルの概要に使用されるウォーム ストーン カード。通常、デスクトップでは 3 列で、半径 8 ピクセル、十分なパディング、小さなピル ボタン、区切り線、チェックマークの箇条書き行が含まれます。</p>
-<h4 class="md-h4">**`blog-filter-chip`**</h4>
+<h4 class="md-h4"><strong><code>blog-filter-chip</code></strong></h4>
 <p>ブログのインデックスで使用される大きなサンゴ分類チップ。アクティブチップは反転して濃い色のテキストで埋め尽くされます。非アクティブなチップは、サンゴの輪郭と淡い塗りつぶしを使用します。タイポグラフィは一般的なフィルタに比べて大きすぎるため、分類法はヒーロー レベルのコントロールになっています。</p>
-<h4 class="md-h4">**`research-table`**</h4>
+<h4 class="md-h4"><strong><code>research-table</code></strong></h4>
 <p>タイトルが左、トピックが中央、日付が右のルールで区切られた出版物リスト。行は高く、白く、境界線で囲まれています。上記のフィルタでは、多くのコンパクトな輪郭を描いた丸薬が使用されています。</p>
-<h4 class="md-h4">_**`contact-form-card`**</h4>
+<h4 class="md-h4"><strong><code>contact-form-card</code></strong></h4>
 <p>_ダークグリーンまたは温かみのある石のセクションに合わせた、丸みを帯びた白いフォームパネル。入力は、細い灰色の境界線、12 ピクセルから 16 ピクセルのパディング、およびコンパクトなラベル/プレースホルダーを備えた長方形です。送信では、プライマリ CTA と同じほぼ黒の錠剤スタイルが使用されます。</p>
-<h4 class="md-h4">**`footer-newsletter`**</h4>
+<h4 class="md-h4"><strong><code>footer-newsletter</code></strong></h4>
 <p>_サンゴ色の「AI は高速に移動」ラベル、白い見出し、ミュートされた法的マイクロコピー、単一行の電子メール フィールド、矢印の送信マーカーが付いた暗いフッターのサブスクリプション ブロック。 フッター列では、白いセクション ラベルとミュートされたリンクが使用されます。</p>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
@@ -448,14 +427,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---:|---|</p>
-<p>|小型モバイル | <425px | Single-column cards, compact nav, reduced hero headline scale |</p>
-<p>|モバイル | 425-640ピクセル |ヒーロー メディア スタック、カード グリッドが 1 列になり、行スタックを形成 |</p>
-<p>|大型モバイル | 640-768ピクセル |大きなメディア カードを使用した幅の広い 1 列レイアウト |</p>
-<p>|タブレット | 768-1024ピクセル | 2 列のカードが始まり、ナビゲーションの間隔が狭くなります |</p>
-<p>|デスクトップ | 1024-1440ピクセル |フルナビゲーション、3 列のカード グリッド、分割ヒーロー構成 |</p>
-<p>|大型デスクトップ | 1440-2560ピクセル |広いコンテナと大きな空の垂直間隔 |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>---</td><td>---:</td><td>---</td></tr><tr><td>小型モバイル</td><td>&lt;425px</td><td>Single-column cards, compact nav, reduced hero headline scale</td></tr><tr><td>モバイル</td><td>425-640ピクセル</td><td>ヒーロー メディア スタック、カード グリッドが 1 列になり、行スタックを形成</td></tr><tr><td>大型モバイル</td><td>640-768ピクセル</td><td>大きなメディア カードを使用した幅の広い 1 列レイアウト</td></tr><tr><td>タブレット</td><td>768-1024ピクセル</td><td>2 列のカードが始まり、ナビゲーションの間隔が狭くなります</td></tr><tr><td>デスクトップ</td><td>1024-1440ピクセル</td><td>フルナビゲーション、3 列のカード グリッド、分割ヒーロー構成</td></tr><tr><td>大型デスクトップ</td><td>1440-2560ピクセル</td><td>広いコンテナと大きな空の垂直間隔</td></tr></tbody></table>
 <h4 class="md-h4">_タッチターゲット_</h4>
 <p>プライマリ CTA とピルは、12 ピクセルから 24 ピクセルのパディングとピルの半径を通じて快適なタッチ サイズを実現します。リサーチ フィルター チップとブログ カテゴリ チップは標準タグより大きいため、タッチ デバイスで高密度の分類サーフェスを使用できます。</p>
 <h4 class="md-h4">戦略の崩壊</h4>
@@ -468,9 +440,9 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">_反復ガイド</h3>
 <p>1.白いキャンバスまたは全幅のダークグリーン/ネイビーのバンドから始めます。スクリーンショットに特定の CTA/フォーム セクションが表示されていない限り、ページの背景を中間調にすることは避けてください。</p>
-<p>2.単一の最も優先度の高いアクションには `button-primary` を使用し、コンパニオン アクションには `button-secondary` を使用します。</p>
-<p>3. ページに視覚的なエネルギーが必要な場合は、__CODEBCK_469___ または `agent-console-card` を使用します。発明されたダッシュボード データを避けてください。</p>
-<p>4.エディトリアル ページの場合は、一般的なマーケティング カードの代わりに、__CODEBCK_471___、__CODEBCK_472___、__CODEBCK_473___ を組み合わせます。</p>
+<p>2.単一の最も優先度の高いアクションには <code>button-primary</code> を使用し、コンパニオン アクションには <code>button-secondary</code> を使用します。</p>
+<p>3. ページに視覚的なエネルギーが必要な場合は、<code>hero-photo-card</code> または <code>agent-console-card</code> を使用します。発明されたダッシュボード データを避けてください。</p>
+<p>4.エディトリアル ページの場合は、一般的なマーケティング カードの代わりに、<code>blog-filter-chip</code>、<code>button-pill-outline</code>、<code>research-table</code> を組み合わせます。</p>
 <p>5.コンポーネントのサンプルを構造的に正直に保ちます。プレースホルダーの製品フレームは、発明された製品コンテンツよりも優れています。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
@@ -486,10 +458,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Design Approach</h3>
     <p>Cohere's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Cohere from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Cohere's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Cohere from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Cohere's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Cohere from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/claude">Claude Design System</a></li>
@@ -497,7 +467,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/mistral.ai">Mistral Design System</a></li>
     <li><a href="/ja/companies/lovable">Lovable Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -520,8 +490,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Cohere", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Cohere에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Cohereへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -550,8 +520,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

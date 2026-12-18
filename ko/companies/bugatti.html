@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/bugatti" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/bugatti" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/bugatti" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/bugatti" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/bugatti" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Bugatti 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An austere luxury-automotive interface that uses near-pure black canvas, white uppercase letterspaced display, and full-bleed automotive photography as the only voltage. The system runs three custom Bugatti typefaces — Bugatti Display, Bugatti Text Regular, and Bugatti Monospace — and combines them at modest weights with wide tracking to feel European-engineered, hyper-minimal, and quietly expensi" data-ko="거의 순수한 검정색 캔버스, 흰색 대문자 문자 간격 디스플레이 및 풀 블리드 자동차 사진을 유일한 전압으로 사용하는 엄격한 럭셔리 자동차 인터페이스입니다. 이 시스템은 부가티 디스플레이, 부가티 텍스트 레귤러, 부가티 모노스페이스 등 세 가지 맞춤형 부가티 서체를 실행하며 적당한 무게와 넓은 트래킹을 결합하여 유럽식 엔지니어링, 초소형, 조용히 비싼 느낌을 줍니다. 강조 색상도, 장식 요소도, 크롬도 없고 사진, 타이포그래피, 브랜드 워드마크만 있습니다." data-ja="ほぼ純粋な黒いキャンバス、白い大文字の文字間隔のディスプレイ、およびフルブリードの自動車写真を唯一の電圧として使用する、厳格な高級自動車インターフェイス。このシステムは、Bugatti Display、Bugatti Text Regular、Bugatti Monospace の 3 つのカスタム Bugatti 書体を実行し、これらを適度なウェイトでワイド トラッキングと組み合わせて、ヨーロッパで設計され、超ミニマルで静かに高価であると感じさせます。アクセントカラー、装飾要素、クロムは一切なく、あるのは写真、タイポグラフィー、ブランドのワードマークだけです。">거의 순수한 검정색 캔버스, 흰색 대문자 문자 간격 디스플레이 및 풀 블리드 자동차 사진을 유일한 전압으로 사용하는 엄격한 럭셔리 자동차 인터페이스입니다. 이 시스템은 부가티 디스플레이, 부가티 텍스트 레귤러, 부가티 모노스페이스 등 세 가지 맞춤형 부가티 서체를 실행하며 적당한 무게와 넓은 트래킹을 결합하여 유럽식 엔지니어링, 초소형, 조용히 비싼 느낌을 줍니다. 강조 색상도, 장식 요소도, 크롬도 없고 사진, 타이포그래피, 브랜드 워드마크만 있습니다.</p>
+    <p class="desc-text" data-lang-content data-en="An austere luxury-automotive interface that uses near-pure black canvas, white uppercase letterspaced display, and full-bleed automotive photography as the only voltage." data-ko="거의 순수한 검정색 캔버스, 흰색 대문자 문자 간격 디스플레이 및 풀 블리드 자동차 사진을 유일한 전압으로 사용하는 엄격한 럭셔리 자동차 인터페이스입니다. 이 시스템은 부가티 디스플레이, 부가티 텍스트 레귤러, 부가티 모노스페이스 등 세 가지 맞춤형 부가티 서체를 실행하며 적당한 무게와 넓은 트래킹을 결합하여 유럽식 엔지니어링, 초소형, 조용히 비싼 느낌을 줍니다. 강조 색상도, 장식 요소도, 크롬도 없고 사진, 타이포그래피, 브랜드 워드마크만 있습니다." data-ja="ほぼ純粋な黒いキャンバス、白い大文字の文字間隔のディスプレイ、およびフルブリードの自動車写真を唯一の電圧として使用する、厳格な高級自動車インターフェイス。このシステムは、Bugatti Display、Bugatti Text Regular、Bugatti Monospace の 3 つのカスタム Bugatti 書体を実行し、これらを適度なウェイトでワイド トラッキングと組み合わせて、ヨーロッパで設計され、超ミニマルで静かに高価であると感じさせます。アクセントカラー、装飾要素、クロムは一切なく、あるのは写真、タイポグラフィー、ブランドのワードマークだけです。">거의 순수한 검정색 캔버스, 흰색 대문자 문자 간격 디스플레이 및 풀 블리드 자동차 사진을 유일한 전압으로 사용하는 엄격한 럭셔리 자동차 인터페이스입니다. 이 시스템은 부가티 디스플레이, 부가티 텍스트 레귤러, 부가티 모노스페이스 등 세 가지 맞춤형 부가티 서체를 실행하며 적당한 무게와 넓은 트래킹을 결합하여 유럽식 엔지니어링, 초소형, 조용히 비싼 느낌을 줍니다. 강조 색상도, 장식 요소도, 크롬도 없고 사진, 타이포그래피, 브랜드 워드마크만 있습니다.</p>
   </div>
 </header>
 
@@ -276,163 +281,141 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
-<p>Bugatti의 마케팅 표면은 고급 자동차 분야에서 가장 엄격한 인터페이스입니다. 흰색 대문자 **문자 간격** 디스플레이 유형과 풀 블리드 자동차 사진을 포함하는 거의 순수한 검정색 캔버스(`` — #000000)입니다. 시스템에는 강조 색상, 표면 카드 장식, 그림자, 그라데이션, 크롬이 없으며 **사진, 타이포그래피 및 브랜드 워드마크**만 있습니다. 이 카테고리의 다른 모든 고급 자동차 사이트(BMW M, Aston Martin, Lamborghini)는 특정 형태의 강조 색상이나 시그니처 요소를 사용합니다. 부가티는 아무것도 사용하지 않습니다. 빈 공간, 사진, 그리고 정확하게 추적된 부가티 디스플레이 헤드라인이 바로 브랜드입니다.</p>
-<p>시스템은 **세 가지 맞춤형 Bugatti 서체**를 실행합니다. **Bugatti 디스플레이**(디스플레이 헤드라인, "BUGATTI" 워드마크, 넓은 자간이 있는 모두 대문자), **Bugatti Text Regular**(본문 단락, 세리프 텍스트 서체), **Bugatti Monospace**(버튼 라벨, 탐색, 캡션, 날짜 - 정밀도와 가공된 느낌이 중요한 모든 위치). 분할은 의도적이며 깨지지 않습니다. 버튼에 Bugatti 텍스트를 사용하지 말고 단락에 Bugatti Monospace를 사용하지 마십시오.</p>
-<p>디스플레이 크기는 가중치 400(일반)을 사용하며 굵게 표시되지 않습니다. 시각적 강조는 무게가 아닌 **크기 및 추적**에서 비롯됩니다. 워드마크의 문자 간격은 6px입니다. 디스플레이 헤드라인 2-4px; 대문자 라벨 2-2.5px. 긴밀한 추적은 브랜드 위반입니다. 넓은 간격은 다른 어떤 럭셔리 브랜드도 따라올 수 없는 "엔지니어링 정밀성" 느낌을 만들어냅니다.</p>
-<p>**주요 특성:**</p>
+<p>Bugatti의 마케팅 표면은 고급 자동차 분야에서 가장 엄격한 인터페이스입니다. 흰색 대문자 <strong>문자 간격</strong> 디스플레이 유형과 풀 블리드 자동차 사진을 포함하는 거의 순수한 검정색 캔버스(<code>{colors.canvas}</code> — #000000)입니다. 시스템에는 강조 색상, 표면 카드 장식, 그림자, 그라데이션, 크롬이 없으며 <strong>사진, 타이포그래피 및 브랜드 워드마크</strong>만 있습니다. 이 카테고리의 다른 모든 고급 자동차 사이트(BMW M, Aston Martin, Lamborghini)는 특정 형태의 강조 색상이나 시그니처 요소를 사용합니다. 부가티는 아무것도 사용하지 않습니다. 빈 공간, 사진, 그리고 정확하게 추적된 부가티 디스플레이 헤드라인이 바로 브랜드입니다.</p>
+<p>시스템은 <strong>세 가지 맞춤형 Bugatti 서체</strong>를 실행합니다. <strong>Bugatti 디스플레이</strong>(디스플레이 헤드라인, "BUGATTI" 워드마크, 넓은 자간이 있는 모두 대문자), <strong>Bugatti Text Regular</strong>(본문 단락, 세리프 텍스트 서체), <strong>Bugatti Monospace</strong>(버튼 라벨, 탐색, 캡션, 날짜 - 정밀도와 가공된 느낌이 중요한 모든 위치). 분할은 의도적이며 깨지지 않습니다. 버튼에 Bugatti 텍스트를 사용하지 말고 단락에 Bugatti Monospace를 사용하지 마십시오.</p>
+<p>디스플레이 크기는 가중치 400(일반)을 사용하며 굵게 표시되지 않습니다. 시각적 강조는 무게가 아닌 <strong>크기 및 추적</strong>에서 비롯됩니다. 워드마크의 문자 간격은 6px입니다. 디스플레이 헤드라인 2-4px; 대문자 라벨 2-2.5px. 긴밀한 추적은 브랜드 위반입니다. 넓은 간격은 다른 어떤 럭셔리 브랜드도 따라올 수 없는 "엔지니어링 정밀성" 느낌을 만들어냅니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>순흑색 캔버스(`` — #000000)에 흰색 문자가 포함되어 있습니다. 시스템에 조명 모드가 없습니다.</li>
-<li>세 가지 맞춤 Bugatti 서체: **디스플레이**(대문자 헤드라인 + 워드마크), **텍스트 일반**(본문 세리프), **고정폭**(버튼, 캡션, 탐색).</li>
+<li>순흑색 캔버스(<code>{colors.canvas}</code> — #000000)에 흰색 문자가 포함되어 있습니다. 시스템에 조명 모드가 없습니다.</li>
+<li>세 가지 맞춤 Bugatti 서체: <strong>디스플레이</strong>(대문자 헤드라인 + 워드마크), <strong>텍스트 일반</strong>(본문 세리프), <strong>고정폭</strong>(버튼, 캡션, 탐색).</li>
 <li>모든 디스플레이 헤드라인은 넓은 문자 간격(2-4px)을 갖춘 대문자입니다. 본문 문구는 표준 추적에서 문장 단위로 유지됩니다.</li>
-<li>액센트 색상이 없습니다. 사이트의 유일한 비단색 색상은 ``(#c3d9f3)입니다. 이는 인라인 앵커 링크에 사용되는 채도가 낮은 담청색이며 이 색도 거의 나타나지 않습니다.</li>
-<li>버튼은 **투명한 배경**과 1px 흰색 윤곽선이 있는 알약 모양(``)입니다. Bugatti는 기본 CTA가 완전히 투명한 유일한 고급 자동차 브랜드입니다.</li>
-<li>사진은 유일한 깊이 요소입니다. 그림자가 없습니다. 그라데이션이 없습니다. 카드 표면이 없습니다. Surface 카드는 최대 ``(#141414)입니다. 검은색 톤과 거의 다르지 않습니다.</li>
-<li>섹션 리듬은 넉넉합니다. 주요 밴드 간 ``(120px)은 대부분의 마케팅 사이트보다 깁니다. Bugatti의 페이지는 대부분 최소한의 텍스트 밀도로 사진으로 구성되어 있기 때문입니다.</li>
+<li>액센트 색상이 없습니다. 사이트의 유일한 비단색 색상은 <code>{colors.link}</code>(#c3d9f3)입니다. 이는 인라인 앵커 링크에 사용되는 채도가 낮은 담청색이며 이 색도 거의 나타나지 않습니다.</li>
+<li>버튼은 <strong>투명한 배경</strong>과 1px 흰색 윤곽선이 있는 알약 모양(<code>{rounded.pill}</code>)입니다. Bugatti는 기본 CTA가 완전히 투명한 유일한 고급 자동차 브랜드입니다.</li>
+<li>사진은 유일한 깊이 요소입니다. 그림자가 없습니다. 그라데이션이 없습니다. 카드 표면이 없습니다. Surface 카드는 최대 <code>{colors.surface-card}</code>(#141414)입니다. 검은색 톤과 거의 다르지 않습니다.</li>
+<li>섹션 리듬은 넉넉합니다. 주요 밴드 간 <code>{spacing.section}</code>(120px)은 대부분의 마케팅 사이트보다 깁니다. Bugatti의 페이지는 대부분 최소한의 텍스트 밀도로 사진으로 구성되어 있기 때문입니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**기본** (`` — #ffffff): 단일 브랜드 색상입니다. 검정색 캔버스에 흰색 활자와 흰색 CTA 윤곽선이 있습니다.</li>
-<li>**링크** (`` — #c3d9f3): 시스템의 유일한 비단색 색상 — 인라인 앵커 링크에 사용되는 채도가 낮은 담청색이며 포커스 상태에서는 거의 사용되지 않습니다. Bugatti의 브랜드 규율은 매우 엄격하여 이 단일 토큰은 본질적으로 흑백 이외의 전체 반음계 어휘입니다.</li>
+<li><strong>기본</strong> (<code>{colors.primary}</code> — #ffffff): 단일 브랜드 색상입니다. 검정색 캔버스에 흰색 활자와 흰색 CTA 윤곽선이 있습니다.</li>
+<li><strong>링크</strong> (<code>{colors.link}</code> — #c3d9f3): 시스템의 유일한 비단색 색상 — 인라인 앵커 링크에 사용되는 채도가 낮은 담청색이며 포커스 상태에서는 거의 사용되지 않습니다. Bugatti의 브랜드 규율은 매우 엄격하여 이 단일 토큰은 본질적으로 흑백 이외의 전체 반음계 어휘입니다.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스** (`` — #000000): 모든 표면의 기본 페이지 바닥입니다. 퓨어 블랙.</li>
-<li>**표면 부드러움**(`` — #0d0d0d): 사양 테이블 행과 밀집된 데이터 섹션에 사용되는 검은색 톤과 거의 다르지 않습니다.</li>
-<li>**표면 카드** (`` — #141414): 카드(경력 설명선, 뉴스룸 기사 컨테이너, 비정기 콘텐츠 카드). 카드 표면도 거의 검은색으로 유지됩니다. 대비 점프가 없습니다.</li>
-<li>**Surface Elevated** (`` — #1f1f1f): 검은색에서 한 단계 더 나아간 것으로, 드물게 밀집된 페이지의 중첩된 카드에 사용됩니다.</li>
-<li>**가는 선** (`` — #262626): 1px 구분선 톤입니다. 눈에 보이지만 조용합니다. 표 행, 본문 섹션 사이, 카드 윤곽선 주위에 사용됩니다.</li>
-<li>**가는 선 강함** (`` — #3a3a3a): 입력 필드 아래쪽에 사용되는 더 무거운 구분선(입력 필드에는 테두리가 없으며 밑줄 가는 선만 있음).</li>
+<li><strong>캔버스</strong> (<code>{colors.canvas}</code> — #000000): 모든 표면의 기본 페이지 바닥입니다. 퓨어 블랙.</li>
+<li><strong>표면 부드러움</strong>(<code>{colors.surface-soft}</code> — #0d0d0d): 사양 테이블 행과 밀집된 데이터 섹션에 사용되는 검은색 톤과 거의 다르지 않습니다.</li>
+<li><strong>표면 카드</strong> (<code>{colors.surface-card}</code> — #141414): 카드(경력 설명선, 뉴스룸 기사 컨테이너, 비정기 콘텐츠 카드). 카드 표면도 거의 검은색으로 유지됩니다. 대비 점프가 없습니다.</li>
+<li><strong>Surface Elevated</strong> (<code>{colors.surface-elevated}</code> — #1f1f1f): 검은색에서 한 단계 더 나아간 것으로, 드물게 밀집된 페이지의 중첩된 카드에 사용됩니다.</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — #262626): 1px 구분선 톤입니다. 눈에 보이지만 조용합니다. 표 행, 본문 섹션 사이, 카드 윤곽선 주위에 사용됩니다.</li>
+<li><strong>가는 선 강함</strong> (<code>{colors.hairline-strong}</code> — #3a3a3a): 입력 필드 아래쪽에 사용되는 더 무거운 구분선(입력 필드에는 테두리가 없으며 밑줄 가는 선만 있음).</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크/어두운 부분**(`` — #ffffff): 어두운 캔버스의 모든 헤드라인과 기본 텍스트.</li>
-<li>**본문** (`` — #cccccc): 기본 실행 텍스트 색상(순백색보다 약간 더 차가운 색상). 본문 단락에 사용됩니다.</li>
-<li>**본문 강함** (`` — #e6e6e6): 강조된 본문/리드 단락.</li>
-<li>**음소거됨**(`` — #999999): 바닥글 링크, 날짜, 캡션, 보조 메타데이터. Dembrandt의 빈도 분석은 이를 팔레트-2(카운트 6, 중간 신뢰도)로 확인합니다.</li>
-<li>**음소거 소프트**(`` — #666666): 매우 보조적인 텍스트에 대해 음소거된 두 번째 계층입니다(법적 고지 사항, 저작권 표시).</li>
+<li><strong>잉크/어두운 부분</strong>(<code>{colors.on-dark}</code> — #ffffff): 어두운 캔버스의 모든 헤드라인과 기본 텍스트.</li>
+<li><strong>본문</strong> (<code>{colors.body}</code> — #cccccc): 기본 실행 텍스트 색상(순백색보다 약간 더 차가운 색상). 본문 단락에 사용됩니다.</li>
+<li><strong>본문 강함</strong> (<code>{colors.body-strong}</code> — #e6e6e6): 강조된 본문/리드 단락.</li>
+<li><strong>음소거됨</strong>(<code>{colors.muted}</code> — #999999): 바닥글 링크, 날짜, 캡션, 보조 메타데이터. Dembrandt의 빈도 분석은 이를 팔레트-2(카운트 6, 중간 신뢰도)로 확인합니다.</li>
+<li><strong>음소거 소프트</strong>(<code>{colors.muted-soft}</code> — #666666): 매우 보조적인 텍스트에 대해 음소거된 두 번째 계층입니다(법적 고지 사항, 저작권 표시).</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**경고** (`` — #d4a017): 기술 경고 설명(사양, 리콜 공지)용으로 예약되어 있습니다. 마케팅 표면에는 거의 나타나지 않습니다.</li>
-<li>**성공** (`` — #5fa657): 주문 확인 상태(마케팅 페이지에서는 드물게).</li>
+<li><strong>경고</strong> (<code>{colors.warning}</code> — #d4a017): 기술 경고 설명(사양, 리콜 공지)용으로 예약되어 있습니다. 마케팅 표면에는 거의 나타나지 않습니다.</li>
+<li><strong>성공</strong> (<code>{colors.success}</code> — #5fa657): 주문 확인 상태(마케팅 페이지에서는 드물게).</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>시스템은 **세 가지 맞춤 Bugatti 서체**를 엄격한 삼위일체로 실행합니다.</p>
-<p>1. **Bugatti 디스플레이** — 모든 디스플레이 헤드라인(h1, h2, h3), "BUGATTI" 워드마크, 모델 명판. 대문자, 넓은 추적. 시각적 강조를 위한 기본값입니다.</p>
-<p>2. **Bugatti Text Regular** — 본문 문구, 리드 단락, 모델 설명 실행에만 사용되는 세리프 텍스트 서체입니다. 표준 문장 대소문자, 띄어쓰기 없음.</p>
-<p>3. **Bugatti Monospace** — 버튼 라벨, 탐색, 캡션, 날짜, 고정폭 정밀도 컨텍스트. 2~2.5px 추적에서는 항상 대문자입니다.</p>
+<p>시스템은 <strong>세 가지 맞춤 Bugatti 서체</strong>를 엄격한 삼위일체로 실행합니다.</p>
+<p>1. <strong>Bugatti 디스플레이</strong> — 모든 디스플레이 헤드라인(h1, h2, h3), "BUGATTI" 워드마크, 모델 명판. 대문자, 넓은 추적. 시각적 강조를 위한 기본값입니다.</p>
+<p>2. <strong>Bugatti Text Regular</strong> — 본문 문구, 리드 단락, 모델 설명 실행에만 사용되는 세리프 텍스트 서체입니다. 표준 문장 대소문자, 띄어쓰기 없음.</p>
+<p>3. <strong>Bugatti Monospace</strong> — 버튼 라벨, 탐색, 캡션, 날짜, 고정폭 정밀도 컨텍스트. 2~2.5px 추적에서는 항상 대문자입니다.</p>
 <p>분할은 기능적이며 절대적입니다. 버튼의 부가티 디스플레이는 "가공된 정밀함"의 목소리를 깨뜨립니다. 한 단락에서 Bugatti Monospace는 "엔지니어링된 우아함"의 목소리를 깨뜨립니다. 버튼에 있는 부가티 텍스트는 상상조차 할 수 없습니다.</p>
-<p>대체 스택은 Bugatti 디스플레이의 경우 `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`, Bugatti Text Regular의 경우 `Garamond, "Times New Roman", serif`, Bugatti Monospace의 경우 `ui-monospace, "SF Mono", "Cascadia Mono", monospace`을 수행합니다.</p>
+<p>대체 스택은 Bugatti 디스플레이의 경우 <code>-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code>, Bugatti Text Regular의 경우 <code>Garamond, &quot;Times New Roman&quot;, serif</code>, Bugatti Monospace의 경우 <code>ui-monospace, &quot;SF Mono&quot;, &quot;Cascadia Mono&quot;, monospace</code>을 수행합니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 64px | 400 | 1.1 | 4픽셀 | 영웅 h1("THE BUGATTI F.K.P. HOMMAGE", "TOURBILLON") — Bugatti 디스플레이, 대문자, 와이드 트랙 |</p>
-<p>| _`` | 48px | 400 | 1.15 | 3픽셀 | 섹션 헤드 — Bugatti 디스플레이, 대문자 |</p>
-<p>| _`` | 32px | 400 | 1.2 | 2픽셀 | 하위 섹션 제목, 모델 이름 — Bugatti 디스플레이 |</p>
-<p>| _`` | 24px | 400 | 1.3 | 1.5픽셀 | 카드 제목 — 부가티 디스플레이 |</p>
-<p>| _`` | 14px | 400 | 1.0 | 6픽셀 | 상단 탐색 메뉴의 "BUGATTI" 브랜드 워드마크 — Bugatti 디스플레이, 시스템에서 가장 광범위한 추적 |</p>
-<p>| _`` | 20픽셀 | 400 | 1.3 | 1픽셀 | 경력 목록 제목, 소개 단락 — Bugatti 디스플레이 |</p>
-<p>| _`` | 16px | 400 | 1.3 | 1.5픽셀 | 중간 계층 헤드라인, 콜아웃 카드 |</p>
-<p>| _`` | 11px | 400 | 1.4 | 2픽셀 | 사진 캡션, 메타데이터, "EXPLORE OUR OPPORTUNITIES" — Bugatti Monospace, 대문자 |</p>
-<p>| _`` | 16px | 400 | 1.5 | 0 | 기본 본문 — Bugatti Text Regular(세리프체), 문장 케이스, 추적 없음 |</p>
-<p>| _`` | 14px | 400 | 1.5 | 0 | 바닥글 본문, 작은 글씨로 된 법률 — Bugatti Text Regular |</p>
-<p>| _`` | 14px | 400 | 1.0 | 2.5픽셀 | 모든 버튼 라벨 — Bugatti Monospace, 대문자, 2.5px 추적 |</p>
-<p>| _`` | 12px | 400 | 1.4 | 2픽셀 | 상단 탐색 메뉴 항목("MENU", "STORE") — Bugatti Monospace |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xl}</code></td><td>64px</td><td>400</td><td>1.1</td><td>4픽셀</td><td>영웅 h1("THE BUGATTI F.K.P. HOMMAGE", "TOURBILLON") — Bugatti 디스플레이, 대문자, 와이드 트랙</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>48px</td><td>400</td><td>1.15</td><td>3픽셀</td><td>섹션 헤드 — Bugatti 디스플레이, 대문자</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>32px</td><td>400</td><td>1.2</td><td>2픽셀</td><td>하위 섹션 제목, 모델 이름 — Bugatti 디스플레이</td></tr><tr><td>_<code>{typography.display-sm}</code></td><td>24px</td><td>400</td><td>1.3</td><td>1.5픽셀</td><td>카드 제목 — 부가티 디스플레이</td></tr><tr><td>_<code>{typography.wordmark}</code></td><td>14px</td><td>400</td><td>1.0</td><td>6픽셀</td><td>상단 탐색 메뉴의 "BUGATTI" 브랜드 워드마크 — Bugatti 디스플레이, 시스템에서 가장 광범위한 추적</td></tr><tr><td>_<code>{typography.title-md}</code></td><td>20픽셀</td><td>400</td><td>1.3</td><td>1픽셀</td><td>경력 목록 제목, 소개 단락 — Bugatti 디스플레이</td></tr><tr><td>_<code>{typography.title-sm}</code></td><td>16px</td><td>400</td><td>1.3</td><td>1.5픽셀</td><td>중간 계층 헤드라인, 콜아웃 카드</td></tr><tr><td>_<code>{typography.caption-uppercase}</code></td><td>11px</td><td>400</td><td>1.4</td><td>2픽셀</td><td>사진 캡션, 메타데이터, "EXPLORE OUR OPPORTUNITIES" — Bugatti Monospace, 대문자</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>기본 본문 — Bugatti Text Regular(세리프체), 문장 케이스, 추적 없음</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.5</td><td>0</td><td>바닥글 본문, 작은 글씨로 된 법률 — Bugatti Text Regular</td></tr><tr><td>_<code>{typography.button}</code></td><td>14px</td><td>400</td><td>1.0</td><td>2.5픽셀</td><td>모든 버튼 라벨 — Bugatti Monospace, 대문자, 2.5px 추적</td></tr><tr><td>_<code>{typography.nav-link}</code></td><td>12px</td><td>400</td><td>1.4</td><td>2픽셀</td><td>상단 탐색 메뉴 항목("MENU", "STORE") — Bugatti Monospace</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <p>시스템은 절대 굵은 글씨체를 사용하지 않습니다. 모든 Bugatti 서체는 두께 400(일반)으로 설정되어 있습니다. 시각적 강조 출처:</p>
-<p>1. **크기** — 64px 영웅과 16px 본문은 4× 계층 구조입니다__HTMLTAG_261___
-<p>2. **문자 간격** — 6px 워드마크 대 0px 본문</p>
-<p>3. **대소문자** — 대문자 표시와 문장 대소문자 비교</p>
-<p>4. **패밀리 대비** — 디스플레이 vs 텍스트 일반 vs 고정폭</p>
+<p>1. <strong>크기</strong> — 64px 영웅과 16px 본문은 4× 계층 구조입니다</p>
+<p>2. <strong>문자 간격</strong> — 6px 워드마크 대 0px 본문</p>
+<p>3. <strong>대소문자</strong> — 대문자 표시와 문장 대소문자 비교</p>
+<p>4. <strong>패밀리 대비</strong> — 디스플레이 vs 텍스트 일반 vs 고정폭</p>
 <p>무게 700으로 어디에서든 "겸손한 엔지니어링" 느낌을 깨고 부가티를 일반적인 럭셔리 템플릿처럼 읽게 만들 것입니다.</p>
 <p>세리프 Bugatti Text Regular는 이 브랜드를 올산 럭셔리 군중(BMW, Aston Martin, Lamborghini 모두 산세리프 바디 유형 사용)과 차별화합니다. Bugatti의 세리프체 음성은 문학적이고 사려 깊으며 느리게 읽는 산문을 나타냅니다. 이것이 브랜드 편집 철학입니다.</p>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
 <p>Bugatti Display, Bugatti Text Regular 및 Bugatti Monospace를 사용할 수 없는 경우 가장 가까운 오픈 소스 대체품은 다음과 같습니다.</p>
 <ul>
-<li>**Bugatti 디스플레이** → **Saira Condensed** (변수, 가중치 400) +0.05em 문자 간격</li>
-<li>**Bugatti Text Regular** → **Cormorant Garamond**(일반) 또는 **EB Garamond**</li>
-<li>**Bugatti Monospace** → **JetBrains Mono** 또는 **IBM Plex Mono**(일반 중량)</li>
+<li><strong>Bugatti 디스플레이</strong> → <strong>Saira Condensed</strong> (변수, 가중치 400) +0.05em 문자 간격</li>
+<li><strong>Bugatti Text Regular</strong> → <strong>Cormorant Garamond</strong>(일반) 또는 <strong>EB Garamond</strong></li>
+<li><strong>Bugatti Monospace</strong> → <strong>JetBrains Mono</strong> 또는 <strong>IBM Plex Mono</strong>(일반 중량)</li>
 </ul>
 <p>대체는 3군 분할을 유지하며 이는 정확한 서체 일치보다 더 중요합니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위:** 4px.</li>
-<li>**토큰:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 40px · `` 64px · `` 120px.</li>
-<li>**섹션 패딩:** ``(120px) — Bugatti의 밴드는 대부분 최소한의 텍스트를 사용한 사진이기 때문에 대부분의 마케팅 사이트보다 깁니다. 빈 공간에 자동차가 자리잡고 있습니다.</li>
-<li>**카드 내부 패딩:** 뉴스룸 및 콘텐츠 카드용 ``(24px); ``(16px) - 경력 콜아웃 카드용; ``(64px)는 히어로 사진 밴드 내부에 있습니다.</li>
-<li>**홈통:** 2-up 그리드의 카드 사이에 ``(40px) - Bugatti의 그리드가 드물기 때문에 일반적인 것보다 넓습니다.</li>
+<li><strong>기본 단위:</strong> 4px.</li>
+<li><strong>토큰:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 40px · <code>{spacing.xxl}</code> 64px · <code>{spacing.section}</code> 120px.</li>
+<li><strong>섹션 패딩:</strong> <code>{spacing.section}</code>(120px) — Bugatti의 밴드는 대부분 최소한의 텍스트를 사용한 사진이기 때문에 대부분의 마케팅 사이트보다 깁니다. 빈 공간에 자동차가 자리잡고 있습니다.</li>
+<li><strong>카드 내부 패딩:</strong> 뉴스룸 및 콘텐츠 카드용 <code>{spacing.lg}</code>(24px); <code>{spacing.md}</code>(16px) - 경력 콜아웃 카드용; <code>{spacing.xxl}</code>(64px)는 히어로 사진 밴드 내부에 있습니다.</li>
+<li><strong>홈통:</strong> 2-up 그리드의 카드 사이에 <code>{spacing.xl}</code>(40px) - Bugatti의 그리드가 드물기 때문에 일반적인 것보다 넓습니다.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
-<li>**최대 콘텐츠 너비:** 중앙 중심 ~1280픽셀. 영웅 사진 밴드는 최대 폭 없이 전체 너비로 블리딩됩니다.</li>
-<li>**편집 본문:** 단일 12열 그리드; 사진 밴드는 풀 블리드입니다.</li>
-<li>**뉴스룸 레이아웃:** 데스크톱의 2업 기사 그리드, 태블릿+모바일의 1업 기사.</li>
-<li>**채용 목록:** 행 간격 80px의 단일 열.</li>
+<li><strong>최대 콘텐츠 너비:</strong> 중앙 중심 ~1280픽셀. 영웅 사진 밴드는 최대 폭 없이 전체 너비로 블리딩됩니다.</li>
+<li><strong>편집 본문:</strong> 단일 12열 그리드; 사진 밴드는 풀 블리드입니다.</li>
+<li><strong>뉴스룸 레이아웃:</strong> 데스크톱의 2업 기사 그리드, 태블릿+모바일의 1업 기사.</li>
+<li><strong>채용 목록:</strong> 행 간격 80px의 단일 열.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
 <p>Bugatti는 어떤 고급 자동차 경쟁업체보다 공백을 더 적극적으로 사용합니다. 홈페이지 히어로는 대부분 사진 + 거대한 공백 + 단일 문장 + 단일 버튼입니다. 사진 아래의 빈 검은색 공간은 의도적인 것입니다. 이는 자동차가 숨을 쉴 수 있도록 하기 위한 것입니다. "더 많은 콘텐츠에 맞추기" 위해 공백을 압축하는 것은 브랜드의 기본 계약을 깨뜨립니다. 즉, 적을수록 좋습니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 플랫 | 그림자 없음, 테두리 없음 | 본문, 상단 탐색, 바닥글, 사진 밴드 |</p>
-<p>| 부드러운 헤어라인 | 1px `` 테두리 | 섹션 구분선, 표 행 |</p>
-<p>| 카드 표면 | `` 배경 — 그림자 없음 | 경력 설명선, 뉴스룸 기사 컨테이너 |</p>
-<p>| 사진 깊이 | 가장자리에서 가장자리까지 자르기를 사용한 풀 블리드 사진 | 히어로 밴드, 모델 쇼케이스 — 크롬이 아닌 피사체 + 렌즈를 통한 깊이 |</p>
-<p>시스템은 그림자, 유리 형태, 그라데이션을 사용하지 않습니다. 깊이는 전적으로 사진(조명, 렌즈, 피사체 구도)과 검은색 캔버스와 최소 높이의 ``.</p> 사이의 대비에서 비롯됩니다.
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>플랫</td><td>그림자 없음, 테두리 없음</td><td>본문, 상단 탐색, 바닥글, 사진 밴드</td></tr><tr><td>부드러운 헤어라인</td><td>1px <code>{colors.hairline}</code> 테두리</td><td>섹션 구분선, 표 행</td></tr><tr><td>카드 표면</td><td><code>{colors.surface-card}</code> 배경 — 그림자 없음</td><td>경력 설명선, 뉴스룸 기사 컨테이너</td></tr><tr><td>사진 깊이</td><td>가장자리에서 가장자리까지 자르기를 사용한 풀 블리드 사진</td><td>히어로 밴드, 모델 쇼케이스 — 크롬이 아닌 피사체 + 렌즈를 통한 깊이</td></tr></tbody></table>
+<p>시스템은 그림자, 유리 형태, 그라데이션을 사용하지 않습니다. 깊이는 전적으로 사진(조명, 렌즈, 피사체 구도)과 검은색 캔버스와 최소 높이의 <code>{colors.surface-card}</code>.</p> 사이의 대비에서 비롯됩니다.
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
 <li>없음. 부가티는 단 하나의 장식 요소도 없는 유일한 고급 자동차 브랜드입니다. 마케팅 사이트의 워드마크 자체 외부에는 스트라이프, 배지, 헤리티지 엠블럼이 없습니다.</li>
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 0픽셀 | 모든 카드, 사진 컨테이너, 입력, 사양 셀 - 주요 반경 |</p>
-<p>| _`` | 9999px | 모든 버튼(시스템에서 유일하게 둥근 요소) |</p>
-<p>| _`` | 9999px / 50% | 원형 아이콘 버튼, 아바타 표면 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>모든 카드, 사진 컨테이너, 입력, 사양 셀 - 주요 반경</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>모든 버튼(시스템에서 유일하게 둥근 요소)</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px / 50%</td><td>원형 아이콘 버튼, 아바타 표면</td></tr></tbody></table>
 <p>반경 계층 구조는 바이너리입니다. 알약 모양의 버튼을 제외한 모든 항목은 직사각형입니다. 4px도 없고, 8px도 없고, 그 사이에 12px도 없습니다. "엔지니어링"이라기보다는 "설계"된 것처럼 느껴질 것입니다.</p>
 <h4 class="md-h4">사진 기하학</h4>
-<p>영웅 사진은 반올림 없이 전체 너비를 채웁니다. 그리드 내부의 사진 카드는 ``(0px) 모서리, 가장자리 간 이미지를 유지합니다. 모델 디테일 샷은 16:9 이상의 영화 종횡비를 사용합니다. 뉴스룸 썸네일은 모서리가 0px인 16:9를 사용합니다. 마케팅 사이트 어디에도 아바타나 둥근 사진 자르기가 없습니다.</p>
+<p>영웅 사진은 반올림 없이 전체 너비를 채웁니다. 그리드 내부의 사진 카드는 <code>{rounded.none}</code>(0px) 모서리, 가장자리 간 이미지를 유지합니다. 모델 디테일 샷은 16:9 이상의 영화 종횡비를 사용합니다. 뉴스룸 썸네일은 모서리가 0px인 16:9를 사용합니다. 마케팅 사이트 어디에도 아바타나 둥근 사진 자르기가 없습니다.</p>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">상단 탐색</h4>
-<p>_**`top-nav`** — 모든 페이지 상단의 영웅 사진 위에 오버레이되는 56px 높이의 투명한 탐색 모음입니다. 채우기도 없고 테두리도 없습니다. 왼쪽에는 "MENU", 중앙에 있는 **워드마크 디스플레이**(6px 추적 기능이 있는 14px Bugatti 디스플레이의 "BUGATTI"), 오른쪽에는 작은 가방 아이콘과 함께 "STORE"가 있습니다. ``(Bugatti Monospace, 12px, 2px 추적, 대문자)의 모든 라벨.</p>
-<p>**`wordmark-display`** — "BUGATTI" 워드마크 자체입니다. Bugatti 디스플레이는 14px, 무게는 400, 문자 간격은 6px입니다. 시스템에서 가장 넓은 추적. 모든 중단점에서 탐색 모음 중앙에 위치합니다.</p>
+<p><strong><code>top-nav</code></strong> — 모든 페이지 상단의 영웅 사진 위에 오버레이되는 56px 높이의 투명한 탐색 모음입니다. 채우기도 없고 테두리도 없습니다. 왼쪽에는 "MENU", 중앙에 있는 <strong>워드마크 디스플레이</strong>(6px 추적 기능이 있는 14px Bugatti 디스플레이의 "BUGATTI"), 오른쪽에는 작은 가방 아이콘과 함께 "STORE"가 있습니다. <code>{typography.nav-link}</code>(Bugatti Monospace, 12px, 2px 추적, 대문자)의 모든 라벨.</p>
+<p><strong><code>wordmark-display</code></strong> — "BUGATTI" 워드마크 자체입니다. Bugatti 디스플레이는 14px, 무게는 400, 문자 간격은 6px입니다. 시스템에서 가장 넓은 추적. 모든 중단점에서 탐색 모음 중앙에 위치합니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 서명 기본 CTA입니다. 배경 **투명**, 텍스트 ``(흰색), 1px 흰색 윤곽선, 둥근 ``(9999px), 패딩 14px × 32px, 높이 44px. 유형 `` — Bugatti Monospace, 대문자, 14px, 2.5px 추적. 투명한 채우기는 Bugatti에만 적용됩니다. 다른 모든 고급 자동차 브랜드는 텍스트 이동 버튼으로 채워지거나 윤곽이 그려지는 버튼을 사용합니다. 부가티의 투명한 알약은 버튼입니다.</p>
-<p>_**`button-icon`** — 원형 아이콘 버튼(회전식 화살표, 공유, 언어 전환기). 40 × 40px, 투명한 배경, 흰색 윤곽선 1px, 둥근 ``. 기본 버튼과 동일한 윤곽선만 처리됩니다.</p>
-<p>**`text-link`** — ``(#c3d9f3, 시스템에서 유일한 비단색 색상)의 인라인 본문 링크입니다. 기본적으로 밑줄이 그어져 있습니다. 유형은 ``(Bugatti Text Regular, serif)를 상속합니다.</p>
+<p><strong><code>button-primary</code></strong> — 서명 기본 CTA입니다. 배경 <strong>투명</strong>, 텍스트 <code>{colors.on-dark}</code>(흰색), 1px 흰색 윤곽선, 둥근 <code>{rounded.pill}</code>(9999px), 패딩 14px × 32px, 높이 44px. 유형 <code>{typography.button}</code> — Bugatti Monospace, 대문자, 14px, 2.5px 추적. 투명한 채우기는 Bugatti에만 적용됩니다. 다른 모든 고급 자동차 브랜드는 텍스트 이동 버튼으로 채워지거나 윤곽이 그려지는 버튼을 사용합니다. 부가티의 투명한 알약은 버튼입니다.</p>
+<p><strong><code>button-icon</code></strong> — 원형 아이콘 버튼(회전식 화살표, 공유, 언어 전환기). 40 × 40px, 투명한 배경, 흰색 윤곽선 1px, 둥근 <code>{rounded.full}</code>. 기본 버튼과 동일한 윤곽선만 처리됩니다.</p>
+<p><strong><code>text-link</code></strong> — <code>{colors.link}</code>(#c3d9f3, 시스템에서 유일한 비단색 색상)의 인라인 본문 링크입니다. 기본적으로 밑줄이 그어져 있습니다. 유형은 <code>{typography.body-md}</code>(Bugatti Text Regular, serif)를 상속합니다.</p>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`hero-photo-band`** — 풀 블리드 자동차 사진이 포함된 전폭 검정색 밴드. ``의 h1은 상단 근처의 사진 위에 중앙 정렬되어 있으며 종종 헤드라인 아래에 작은 Bugatti Monospace 캡션(``)과 더 아래쪽에 단일 ``과 쌍을 이룹니다. 사진 높이에 따라 세로 패딩 96px-200px.</p>
-<p>_**`career-callout-card`** — 모집 프롬프트("새로운 모험을 할 준비가 되셨습니까?")와 함께 홈페이지의 영웅 사진 위에 떠 있는 작은 오른쪽 정렬 카드입니다. 배경 ``, 반올림 ``(0px), 패딩 ``(16px), 너비 320px. 상단, 본문 라인 및 `` 링크("EXPLORE OUR OPPORTUNITIES")에 작은 미리보기 이미지가 있습니다.</p>
-<p>**`model-photo-card`** — 모델 쇼케이스에 사용됩니다(뚜르비옹 페이지, 모델 라인업 그리드). 배경 ``(카드 표면 없음 — 검정색 사진만 있음), 둥근 ``. 위: 모델의 16:9 또는 21:9 히어로 샷. 아래: ``(32px Bugatti 디스플레이, 2px 추적)의 모델 이름, ``(11px Bugatti Monospace)의 짧은 사양 줄, ``("DISCOVER").</p>
-<p>_**`newsroom-article-card`** — 뉴스룸 페이지(newsroom.bugatti.com)에서 사용됩니다. 가는선 테두리가 있는 배경 ``, 둥근 ``, 패딩 ``(24px). 16:9 썸네일, ``("12. NOVEMBER 2025"), `` 헤드라인, ``(Bugatti Text Regular serif)에서 발췌한 본문을 포함합니다.</p>
-<p>**`career-listing-row`** — 채용 페이지 채용 정보 목록의 각 행입니다. 투명한 배경, 세로 패딩 24px, 행 사이의 가는 선 구분선. 왼쪽에 ``(Bugatti 디스플레이 20px)의 직위; 오른쪽 ``의 위치 + 부서; 맨 오른쪽에 갈매기형 화살표(→)가 있습니다.</p>
-<p>**`spec-cell`** — 모델 세부 정보 페이지에 차량 기술 사양이 표시됩니다(Tourbillon 엔진 사양). 셀 사이에 가는 선 구분선이 있는 투명한 배경(카드 내부 셀 사이 아님) 각 사양은 상단의 ``에 값을 표시하고 아래의 ``에 라벨을 표시합니다. 세로 24px 패딩.</p>
+<p><strong><code>hero-photo-band</code></strong> — 풀 블리드 자동차 사진이 포함된 전폭 검정색 밴드. <code>{typography.display-xl}</code>의 h1은 상단 근처의 사진 위에 중앙 정렬되어 있으며 종종 헤드라인 아래에 작은 Bugatti Monospace 캡션(<code>{typography.caption-uppercase}</code>)과 더 아래쪽에 단일 <code>{component.button-primary}</code>과 쌍을 이룹니다. 사진 높이에 따라 세로 패딩 96px-200px.</p>
+<p><strong><code>career-callout-card</code></strong> — 모집 프롬프트("새로운 모험을 할 준비가 되셨습니까?")와 함께 홈페이지의 영웅 사진 위에 떠 있는 작은 오른쪽 정렬 카드입니다. 배경 <code>{colors.surface-card}</code>, 반올림 <code>{rounded.none}</code>(0px), 패딩 <code>{spacing.md}</code>(16px), 너비 320px. 상단, 본문 라인 및 <code>{typography.caption-uppercase}</code> 링크("EXPLORE OUR OPPORTUNITIES")에 작은 미리보기 이미지가 있습니다.</p>
+<p><strong><code>model-photo-card</code></strong> — 모델 쇼케이스에 사용됩니다(뚜르비옹 페이지, 모델 라인업 그리드). 배경 <code>{colors.canvas}</code>(카드 표면 없음 — 검정색 사진만 있음), 둥근 <code>{rounded.none}</code>. 위: 모델의 16:9 또는 21:9 히어로 샷. 아래: <code>{typography.display-md}</code>(32px Bugatti 디스플레이, 2px 추적)의 모델 이름, <code>{typography.caption-uppercase}</code>(11px Bugatti Monospace)의 짧은 사양 줄, <code>{component.text-link}</code>("DISCOVER").</p>
+<p><strong><code>newsroom-article-card</code></strong> — 뉴스룸 페이지(newsroom.bugatti.com)에서 사용됩니다. 가는선 테두리가 있는 배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.none}</code>, 패딩 <code>{spacing.lg}</code>(24px). 16:9 썸네일, <code>{component.date-pill}</code>("12. NOVEMBER 2025"), <code>{typography.title-md}</code> 헤드라인, <code>{typography.body-md}</code>(Bugatti Text Regular serif)에서 발췌한 본문을 포함합니다.</p>
+<p><strong><code>career-listing-row</code></strong> — 채용 페이지 채용 정보 목록의 각 행입니다. 투명한 배경, 세로 패딩 24px, 행 사이의 가는 선 구분선. 왼쪽에 <code>{typography.title-md}</code>(Bugatti 디스플레이 20px)의 직위; 오른쪽 <code>{typography.caption-uppercase}</code>의 위치 + 부서; 맨 오른쪽에 갈매기형 화살표(→)가 있습니다.</p>
+<p><strong><code>spec-cell</code></strong> — 모델 세부 정보 페이지에 차량 기술 사양이 표시됩니다(Tourbillon 엔진 사양). 셀 사이에 가는 선 구분선이 있는 투명한 배경(카드 내부 셀 사이 아님) 각 사양은 상단의 <code>{typography.title-md}</code>에 값을 표시하고 아래의 <code>{typography.caption-uppercase}</code>에 라벨을 표시합니다. 세로 24px 패딩.</p>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>_**`text-input`** — 어두운 캔버스에 표준 텍스트 입력. 배경 **투명**, 텍스트 ``, 가는 선이 강한 아래쪽 테두리만 1px(상단, 왼쪽, 오른쪽 테두리 없음), 패딩 12px × 0px, 높이 44px. _``(Bugatti 텍스트 일반)을 입력하세요. ``의 자리 표시자입니다. 초점을 맞추면 아래쪽 테두리가 흰색으로 두꺼워집니다.</p>
+<p><strong><code>text-input</code></strong> — 어두운 캔버스에 표준 텍스트 입력. 배경 <strong>투명</strong>, 텍스트 <code>{colors.on-dark}</code>, 가는 선이 강한 아래쪽 테두리만 1px(상단, 왼쪽, 오른쪽 테두리 없음), 패딩 12px × 0px, 높이 44px. _<code>{typography.body-md}</code>(Bugatti 텍스트 일반)을 입력하세요. <code>{colors.muted}</code>의 자리 표시자입니다. 초점을 맞추면 아래쪽 테두리가 흰색으로 두꺼워집니다.</p>
 <h4 class="md-h4">태그 및 캡션</h4>
-<p>_**`caption-overlay`** — 사진 오버레이 캡션(예: "OEYRON과 그 비전 있는 창조자에게 경의를 표함"). ``(Bugatti Monospace, 11px, 2px 추적, 흰색)의 사진 위에 중앙 또는 왼쪽 정렬됩니다.</p>
-<p>**`category-tag`** + **`date-pill`** — 둘 다 ``, 색상 ``의 투명한 인라인 레이블로 렌더링됩니다. 배경 채우기도 없고 테두리도 없습니다. "태그"는 유형 자체입니다.</p>
+<p><strong><code>caption-overlay</code></strong> — 사진 오버레이 캡션(예: "OEYRON과 그 비전 있는 창조자에게 경의를 표함"). <code>{typography.caption-uppercase}</code>(Bugatti Monospace, 11px, 2px 추적, 흰색)의 사진 위에 중앙 또는 왼쪽 정렬됩니다.</p>
+<p><strong><code>category-tag</code></strong> + <strong><code>date-pill</code></strong> — 둘 다 <code>{typography.caption-uppercase}</code>, 색상 <code>{colors.muted}</code>의 투명한 인라인 레이블로 렌더링됩니다. 배경 채우기도 없고 테두리도 없습니다. "태그"는 유형 자체입니다.</p>
 <h4 class="md-h4">CTA/바닥글</h4>
-<p>_**`cta-band-photo`** — 빠른 속도로 달리는 Bugatti 자동차의 풀 블리드 사진과 `` + 아래 ``의 중앙 헤드라인이 포함된 프리풋터 "Discover Bugatti" 밴드입니다. 수직 패딩 80px. 풀블리드 사진을 통해 영웅의 편집적 중력을 물려받습니다.</p>
-<p>**`footer`** — 모든 페이지를 닫는 검은색 바닥글입니다. 배경 ``, 텍스트 ``. Bugatti/모델/유산/연결을 다루는 데스크탑의 4열 링크 목록입니다. 수직 패딩 64px. 맨 아래 행에는 ``(Bugatti Text Regular)의 저작권 줄이 있습니다. 워드마크는 맨 아래 중앙에 정렬되어 있습니다. 바닥글은 절대 반전되지 않습니다.</p>
+<p><strong><code>cta-band-photo</code></strong> — 빠른 속도로 달리는 Bugatti 자동차의 풀 블리드 사진과 <code>{typography.display-md}</code> + 아래 <code>{component.button-primary}</code>의 중앙 헤드라인이 포함된 프리풋터 "Discover Bugatti" 밴드입니다. 수직 패딩 80px. 풀블리드 사진을 통해 영웅의 편집적 중력을 물려받습니다.</p>
+<p><strong><code>footer</code></strong> — 모든 페이지를 닫는 검은색 바닥글입니다. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.muted}</code>. Bugatti/모델/유산/연결을 다루는 데스크탑의 4열 링크 목록입니다. 수직 패딩 64px. 맨 아래 행에는 <code>{typography.body-sm}</code>(Bugatti Text Regular)의 저작권 줄이 있습니다. 워드마크는 맨 아래 중앙에 정렬되어 있습니다. 바닥글은 절대 반전되지 않습니다.</p>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하라</h4>
 <ul>
 <li>풀 블리드 자동차 사진으로 모든 페이지를 고정하세요. 자동차는 브랜드 전압입니다. 크롬이 완전히 뒤로 물러납니다.</li>
 <li>모든 디스플레이 헤드라인을 대문자 Bugatti 디스플레이로 유지하고 문자 간격을 2~4px로 유지하세요. 워드마크의 크기는 6px입니다.</li>
 <li>헤드라인에는 Bugatti 디스플레이를 사용하고 본문에는 Bugatti Text Regular(serif!)를 사용하고 버튼 + 캡션 + 탐색에는 Bugatti Monospace를 사용합니다. 삼위일체는 깨지지 않습니다.</li>
-<li>1px 흰색 윤곽선으로 ``을 투명하게 유지하세요. 투명한 알약이 브랜드 버튼입니다.</li>
+<li>1px 흰색 윤곽선으로 <code>{component.button-primary}</code>을 투명하게 유지하세요. 투명한 알약이 브랜드 버튼입니다.</li>
 <li>어디서나 무게 400을 사용하세요. 굵은 글씨는 브랜드 보이스를 깨뜨립니다. 시스템에는 굵은 글씨 역할이 없습니다.</li>
-<li>주요 편집 밴드 사이에는 ``(120px)을 사용하세요. 공백은 브랜드의 일부입니다.</li>
-<li>인라인 앵커 링크 전용 ``(#c3d9f3)을 예약하세요. 시스템의 유일한 비단색 색상입니다.</li>
+<li>주요 편집 밴드 사이에는 <code>{spacing.section}</code>(120px)을 사용하세요. 공백은 브랜드의 일부입니다.</li>
+<li>인라인 앵커 링크 전용 <code>{colors.link}</code>(#c3d9f3)을 예약하세요. 시스템의 유일한 비단색 색상입니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
-<li>`` 외부에 강조 색상을 도입하지 마세요. 부가티의 브랜드 원칙은 완전한 흑백 + 사진입니다. 브랜드 블루 또는 브랜드 레드를 추가하면 계약이 위반됩니다.</li>
+<li><code>{colors.link}</code> 외부에 강조 색상을 도입하지 마세요. 부가티의 브랜드 원칙은 완전한 흑백 + 사진입니다. 브랜드 블루 또는 브랜드 레드를 추가하면 계약이 위반됩니다.</li>
 <li>어떤 유형도 굵게 표시하지 마세요. 시스템에는 굵은 두께가 없습니다. 모든 서체는 400으로 유지됩니다.</li>
 <li>기본 버튼을 채우지 마세요. 투명 + 윤곽선만. 단색의 흰색 버튼은 브랜드가 아닌 것으로 읽혀집니다.</li>
 <li>섹션 사이의 공백을 압축하지 마세요. 120px 리듬은 편집 속도의 일부입니다.</li>
@@ -442,26 +425,21 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일 | _< 768px | Hamburger nav; hero h1 64→32px; career callout card hides; photo bands stay full-bleed; footer 4 cols → 1 |</p>
-<p>| 태블릿 | 768~1024px | 상단 탐색은 최소화됩니다(MENU + 워드마크 + STORE). 2업 뉴스룸 그리드; 경력 행 전체 너비 |</p>
-<p>| 데스크탑 | 1024~1440px | 전체 최소 상단 탐색; 2업 뉴스룸 그리드; 사양 테이블 4업 |</p>
-<p>| 와이드 | > 1440px | 더 많은 호흡 공간을 갖춘 데스크탑과 동일합니다. 최대 콘텐츠 1280px |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>_&lt; 768px</td><td>Hamburger nav; hero h1 64→32px; career callout card hides; photo bands stay full-bleed; footer 4 cols → 1</td></tr><tr><td>태블릿</td><td>768~1024px</td><td>상단 탐색은 최소화됩니다(MENU + 워드마크 + STORE). 2업 뉴스룸 그리드; 경력 행 전체 너비</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>전체 최소 상단 탐색; 2업 뉴스룸 그리드; 사양 테이블 4업</td></tr><tr><td>와이드</td><td>> 1440px</td><td>더 많은 호흡 공간을 갖춘 데스크탑과 동일합니다. 최대 콘텐츠 1280px</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
-<li>``는 최소 44 × 44px로 렌더링됩니다(WCAG AAA와 일치).</li>
-<li>``은(는) 정확히 40 × 40px입니다.</li>
-<li>`` 높이는 44픽셀입니다.</li>
+<li><code>{component.button-primary}</code>는 최소 44 × 44px로 렌더링됩니다(WCAG AAA와 일치).</li>
+<li><code>{component.button-icon}</code>은(는) 정확히 40 × 40px입니다.</li>
+<li><code>{component.text-input}</code> 높이는 44픽셀입니다.</li>
 <li>채용 목록 행에는 24px 세로 패딩이 있습니다. 유효 탭 영역은 주변 간격과 44px 이상을 충족합니다.</li>
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
 <li>상단 탐색은 모든 중단점(MENU 라벨 + 워드마크 + STORE 라벨)에서 최소화됩니다. 모바일에서는 라벨이 햄버거 뒤에 숨겨져 있지만 워드마크는 중앙에 유지됩니다.</li>
 <li>영웅 사진은 모든 중단점에서 풀 블리드 상태로 유지됩니다. 사진 자르기 조정 - 데스크톱에서는 더 넓게 자르고 모바일에서는 세로로 자르기.</li>
-<li>홈페이지의 채용 콜아웃 카드는 < 768px (it's a desktop-only floating element).</li>에 숨겨져 있습니다.
-<li>2업 뉴스룸 그리드가 < 768px.</li>에서 1업으로 축소됩니다.
-<li>Spec 셀은 4-up에서 2-up, 1-up으로 리플로우됩니다. 값은 열 수에 관계없이 동일한 표시 크기로 유지됩니다.</li>
+<li>홈페이지의 채용 콜아웃 카드는 &lt; 768px (it's a desktop-only floating element).에 숨겨져 있습니다.
+</li><li>2업 뉴스룸 그리드가 &lt; 768px.에서 1업으로 축소됩니다.
+</li><li>Spec 셀은 4-up에서 2-up, 1-up으로 리플로우됩니다. 값은 열 수에 관계없이 동일한 표시 크기로 유지됩니다.</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
@@ -469,19 +447,19 @@ footer a:hover{color:var(--text)}
 <li>뉴스룸 축소판은 16:9 비율과 0px 모서리를 유지합니다.</li>
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
-<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 키(``, ``)를 참조합니다.</p>
-<p>2. 새 구성 요소의 기본값은 ``(0px)입니다. `` 및 ``에서만 알약/전체 반경을 사용합니다.</p>
-<p>3. 변형은 `components:`.</p>에 별도의 항목으로 존재합니다.
-<p>4. 어디서나 ``을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
+<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 키(<code>{component.hero-photo-band}</code>, <code>{component.career-callout-card}</code>)를 참조합니다.</p>
+<p>2. 새 구성 요소의 기본값은 <code>{rounded.none}</code>(0px)입니다. <code>{component.button-primary}</code> 및 <code>{component.button-icon}</code>에서만 알약/전체 반경을 사용합니다.</p>
+<p>3. 변형은 <code>components:</code>.</p>에 별도의 항목으로 존재합니다.
+<p>4. 어디서나 <code>{token.refs}</code>을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
 <p>5. 문서에 마우스를 올리지 마세요. 기본 및 활성/누름 상태만 해당됩니다.</p>
 <p>6. 디스플레이 헤드라인은 2~4px 추적으로 대문자 Bugatti Display 400을 유지합니다. 본문은 문장-케이스 부가티 텍스트 레귤러(세리프)로 유지됩니다. 버튼 라벨은 Bugatti Monospace 2.5px 추적을 유지합니다. 삼위일체는 흐려지지 않습니다.</p>
 <p>7. 강조가 의심스러울 때: 더 큰 활자보다 더 큰 사진을 찍으세요.</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
-<li>dembrandt 주파수 분석기는 루트 수준에서 3가지 색상만 캡처했습니다(``, ``, ``). 흰색 텍스트(#ffffff)와 어두운 표면 톤(``, ``, ``)은 스크린샷에서 추론되었습니다. Bugatti의 페이지는 너무 단색이어서 주파수 기반 분석기가 본문 텍스트나 표면 톤을 별도의 팔레트 항목으로 표시하지 않았습니다.</li>
+<li>dembrandt 주파수 분석기는 루트 수준에서 3가지 색상만 캡처했습니다(<code>#000000</code>, <code>#999999</code>, <code>#c3d9f3</code>). 흰색 텍스트(#ffffff)와 어두운 표면 톤(<code>#0d0d0d</code>, <code>#141414</code>, <code>#1f1f1f</code>)은 스크린샷에서 추론되었습니다. Bugatti의 페이지는 너무 단색이어서 주파수 기반 분석기가 본문 텍스트나 표면 톤을 별도의 팔레트 항목으로 표시하지 않았습니다.</li>
 <li>세 가지 Bugatti 서체(디스플레이, 텍스트 일반, 고정폭)는 Bugatti에 라이선스가 부여되었으며 웹 글꼴로 공개적으로 사용할 수 없습니다. 대체 항목은 타이포그래피 섹션에 문서화되어 있습니다.</li>
 <li>애니메이션 및 전환 타이밍(사진 캐러셀 전환, 메뉴 마우스 오버 공개, 구성 애니메이션)은 범위에 포함되지 않습니다.</li>
-<li>밑줄만 있는 __CODEBCK_661___ 이외의 양식 유효성 검사 상태는 추출되지 않습니다. 오류/성공 상태는 분석된 표면이 아닌 일반 표준에서 추론됩니다.</li>
+<li>밑줄만 있는 <code>{component.text-input}</code> 이외의 양식 유효성 검사 상태는 추출되지 않습니다. 오류/성공 상태는 분석된 표면이 아닌 일반 표준에서 추론됩니다.</li>
 <li>구성기 표면(사용자 정의 페인트/인테리어 선택기가 있는 차량 제작 페이지)이 분석된 URL 세트에 없었습니다. 견본 그리드, 사용자 정의 컨트롤 및 가격 요약 카드는 여기에 설명되어 있지 않습니다.</li>
 <li>독일어 뉴스룸(newsroom.bugatti.com/de)은 영어 Bugatti.com 표면과 시스템을 공유합니다. 디자인 시스템 수준의 차이는 관찰되지 않고 언어 현지화만 가능합니다.</li>
 <li>캡처된 스크린샷에서 희박한 최소 페이지로 렌더링된 실제 Tourbillon 페이지는 지연 로드된 콘텐츠 또는 정적 스크린샷에서 완전히 렌더링되지 않는 대화형 구성기 스타일 UI를 제안합니다. 엔진 사양 레이아웃은 캡처된 사양 셀 토큰을 통해 정보를 얻은 일반 고급 자동차 패턴으로 문서화됩니다.</li>
@@ -495,17 +473,15 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Industry Context</h3>
     <p>In the landscape of modern digital products, Bugatti's design system stands out for its distinctive visual identity. Compared to peers, Bugatti invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
-    <h3 class="md-h3">Industry Context</h3>
-    <p>In the landscape of modern digital products, Bugatti's design system stands out for its distinctive visual identity. Compared to peers, Bugatti invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
-    <h3 class="md-h3">Industry Context</h3>
-    <p>In the landscape of modern digital products, Bugatti's design system stands out for its distinctive visual identity. Compared to peers, Bugatti invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/tesla">Tesla Design System</a></li>
     <li><a href="/ko/companies/renault">Renault Design System</a></li>
     </ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -528,8 +504,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Bugatti", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Bugatti에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Bugattiへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -558,8 +534,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

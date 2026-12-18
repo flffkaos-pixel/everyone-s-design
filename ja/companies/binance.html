@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/binance" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/binance" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/binance" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/binance" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/binance" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Binance デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A confident financial-platform interface anchored on a deep near-black canvas, where Binance&#x27;s iconic yellow (#FCD535) carries every primary CTA, brand accent, and value-claim moment. Type runs Binance&#x27;s custom BinanceNova / BinancePlex stack at modest weights — the system trusts size and yellow voltage over bold weight. Marketing and product surfaces default to the dark theme; transactional surfa" data-ko="바이낸스의 상징적인 노란색(#FCD535)이 모든 주요 CTA, 브랜드 강조 및 가치 주장 순간을 전달하는 검은색에 가까운 캔버스에 고정된 자신감 있는 금융 플랫폼 인터페이스입니다. Type은 Binance의 맞춤형 BinanceNova / BinancePlex 스택을 적당한 무게로 실행합니다. 시스템은 굵은 무게보다 크기와 노란색 전압을 신뢰합니다. 마케팅 및 제품 표면은 기본적으로 어두운 테마로 설정됩니다. 거래 표면(암호화폐 구매, 입금, 교환)은 동일한 노란색 CTA와 회색-파란색 헤어라인을 공유하는 밝은 테마로 전환됩니다. 가격 방향 신호를 위해 두 모드를 통해 녹색(위) 및 빨간색(아래) 액센트 스레드를 거래합니다." data-ja="黒に近い深みのあるキャンバスにしっかりと固定された金融プラットフォームのインターフェイスで、Binance の象徴的な黄色 (#FCD535) が主要な CTA、ブランドのアクセント、価値を主張する瞬間をすべて伝えています。 Type は、Binance のカスタム BinanceNova / BinancePlex スタックを適度な重みで実行します。システムは、大胆な重みよりもサイズと黄色の電圧を信頼します。マーケティングおよび製品の表面はデフォルトでダークテーマになります。トランザクション サーフェス (暗号通貨の購入、入金、交換) は、同じ黄色の CTA と灰青色のヘアラインを共有する明るいテーマに切り替わります。取引の緑 (上昇) と赤 (下降) のアクセントは、価格方向のシグナルとして両方のモードを通過します。">黒に近い深みのあるキャンバスにしっかりと固定された金融プラットフォームのインターフェイスで、Binance の象徴的な黄色 (#FCD535) が主要な CTA、ブランドのアクセント、価値を主張する瞬間をすべて伝えています。 Type は、Binance のカスタム BinanceNova / BinancePlex スタックを適度な重みで実行します。システムは、大胆な重みよりもサイズと黄色の電圧を信頼します。マーケティングおよび製品の表面はデフォルトでダークテーマになります。トランザクション サーフェス (暗号通貨の購入、入金、交換) は、同じ黄色の CTA と灰青色のヘアラインを共有する明るいテーマに切り替わります。取引の緑 (上昇) と赤 (下降) のアクセントは、価格方向のシグナルとして両方のモードを通過します。</p>
+    <p class="desc-text" data-lang-content data-en="A confident financial-platform interface anchored on a deep near-black canvas, where Binance&#x27;s iconic yellow (#FCD535) carries every primary CTA, brand accent, and value-claim moment. Type runs Binance&#x27;s custom BinanceNova / BinancePlex stack at modest weights — the system trusts size and yellow voltage over bold weight." data-ko="바이낸스의 상징적인 노란색(#FCD535)이 모든 주요 CTA, 브랜드 강조 및 가치 주장 순간을 전달하는 검은색에 가까운 캔버스에 고정된 자신감 있는 금융 플랫폼 인터페이스입니다. Type은 Binance의 맞춤형 BinanceNova / BinancePlex 스택을 적당한 무게로 실행합니다. 시스템은 굵은 무게보다 크기와 노란색 전압을 신뢰합니다. 마케팅 및 제품 표면은 기본적으로 어두운 테마로 설정됩니다. 거래 표면(암호화폐 구매, 입금, 교환)은 동일한 노란색 CTA와 회색-파란색 헤어라인을 공유하는 밝은 테마로 전환됩니다. 가격 방향 신호를 위해 두 모드를 통해 녹색(위) 및 빨간색(아래) 액센트 스레드를 거래합니다." data-ja="黒に近い深みのあるキャンバスにしっかりと固定された金融プラットフォームのインターフェイスで、Binance の象徴的な黄色 (#FCD535) が主要な CTA、ブランドのアクセント、価値を主張する瞬間をすべて伝えています。 Type は、Binance のカスタム BinanceNova / BinancePlex スタックを適度な重みで実行します。システムは、大胆な重みよりもサイズと黄色の電圧を信頼します。マーケティングおよび製品の表面はデフォルトでダークテーマになります。トランザクション サーフェス (暗号通貨の購入、入金、交換) は、同じ黄色の CTA と灰青色のヘアラインを共有する明るいテーマに切り替わります。取引の緑 (上昇) と赤 (下降) のアクセントは、価格方向のシグナルとして両方のモードを通過します。">黒に近い深みのあるキャンバスにしっかりと固定された金融プラットフォームのインターフェイスで、Binance の象徴的な黄色 (#FCD535) が主要な CTA、ブランドのアクセント、価値を主張する瞬間をすべて伝えています。 Type は、Binance のカスタム BinanceNova / BinancePlex スタックを適度な重みで実行します。システムは、大胆な重みよりもサイズと黄色の電圧を信頼します。マーケティングおよび製品の表面はデフォルトでダークテーマになります。トランザクション サーフェス (暗号通貨の購入、入金、交換) は、同じ黄色の CTA と灰青色のヘアラインを共有する明るいテーマに切り替わります。取引の緑 (上昇) と赤 (下降) のアクセントは、価格方向のシグナルとして両方のモードを通過します。</p>
   </div>
 </header>
 
@@ -280,70 +285,70 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>Binance は、権威とエネルギーの両方を感じたい金融取引プラットフォームのように見えます。基本的な雰囲気は、**黒に近い深みのあるキャンバス** (`` — #0b0e11) に白の活字と単一のユビキタスなアクセント: **バイナンス イエロー** (`` — #FCD535) です。その黄色は、ブランドの重労働のほぼすべてを行っています。すべての主要なCTA、すべての価値主張の見出し（「FUNDS ARE SAFU」）、すべての「サインアップ」錠剤、すべての注目の階層指標、そしてワードマークそのものが含まれています。ブランドのセカンドカラーはありません。システムは黄色の電圧を信頼してブランドの機能を実行し、それを実行します。</p>
-<p>Type は、Binance のカスタム **BinanceNova** (表示 + 本体) および **BinancePlex** (数値/財務表示) スタックを実行します。 BinanceNova には、見出し、セクション タイトル、本文コピーが表示されます。 BinancePlex は、価格ティッカー、大きな統計数値 (取引量、ユーザー数、賞金総額) など、数値が「表形式で信頼できる」と思われたいあらゆる場所に表示されます。どちらも適度なウェイトで実行されます。ディスプレイ サイズは 600 ～ 700 のウェイトを使用します (取引プラットフォームでは一目でわかる数字が必要なため、通常のマーケティングよりも大胆です)、本体は 400 のままです。</p>
-<p>この製品は **マルチテーマ** です。マーケティング面 (ホームページ、スマートマネー、先物アリーナ) はデフォルトでダーク色に設定されていますが、トランザクション面 (仮想通貨の購入、入金、出金) は明るいテーマに切り替わります。同じ黄色の CTA と灰青色のヘアライン (`` — #eaecef) が両方を通過し、キャンバス、表面、テキストのトーンのみが反転します。 **緑色** (`` — #0ecb81) と **赤色** (`` — #f6465d) の取引は、両方のモードのテーブル、チャート、価格ティッカーで価格の方向性を示します。</p>
-<p>_**主な特徴:**</p>
+<p>Binance は、権威とエネルギーの両方を感じたい金融取引プラットフォームのように見えます。基本的な雰囲気は、<strong>黒に近い深みのあるキャンバス</strong> (<code>{colors.canvas-dark}</code> — #0b0e11) に白の活字と単一のユビキタスなアクセント: <strong>バイナンス イエロー</strong> (<code>{colors.primary}</code> — #FCD535) です。その黄色は、ブランドの重労働のほぼすべてを行っています。すべての主要なCTA、すべての価値主張の見出し（「FUNDS ARE SAFU」）、すべての「サインアップ」錠剤、すべての注目の階層指標、そしてワードマークそのものが含まれています。ブランドのセカンドカラーはありません。システムは黄色の電圧を信頼してブランドの機能を実行し、それを実行します。</p>
+<p>Type は、Binance のカスタム <strong>BinanceNova</strong> (表示 + 本体) および <strong>BinancePlex</strong> (数値/財務表示) スタックを実行します。 BinanceNova には、見出し、セクション タイトル、本文コピーが表示されます。 BinancePlex は、価格ティッカー、大きな統計数値 (取引量、ユーザー数、賞金総額) など、数値が「表形式で信頼できる」と思われたいあらゆる場所に表示されます。どちらも適度なウェイトで実行されます。ディスプレイ サイズは 600 ～ 700 のウェイトを使用します (取引プラットフォームでは一目でわかる数字が必要なため、通常のマーケティングよりも大胆です)、本体は 400 のままです。</p>
+<p>この製品は <strong>マルチテーマ</strong> です。マーケティング面 (ホームページ、スマートマネー、先物アリーナ) はデフォルトでダーク色に設定されていますが、トランザクション面 (仮想通貨の購入、入金、出金) は明るいテーマに切り替わります。同じ黄色の CTA と灰青色のヘアライン (<code>{colors.hairline-on-light}</code> — #eaecef) が両方を通過し、キャンバス、表面、テキストのトーンのみが反転します。 <strong>緑色</strong> (<code>{colors.trading-up}</code> — #0ecb81) と <strong>赤色</strong> (<code>{colors.trading-down}</code> — #f6465d) の取引は、両方のモードのテーブル、チャート、価格ティッカーで価格の方向性を示します。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>単一のアクセント カラー: `` (#FCD535) は、主要 CTA、ヒーロー見出し、ブランド マーク、バッジなど、すべてのブランド ボルテージを実現します。強調のためにダークではほとんど使用されず、トランザクション ダイアログで遍在的に使用されます。</li>
-<li>カスタム タイプ スタック: `BinanceNova` (表示 + 本文) および `BinancePlex` (数値、価格、財務データ)。表の一貫性を保つために、大きな統計数値は常に BinancePlex でレンダリングされます。</li>
-<li>マルチテーマ: マーケティング ページのデフォルトはダーク (``);トランザクション ページがライトを反転します (``)。黄色の CTA と取引の緑/赤は両方で共有されます。</li>
-<li>暗い本文に明るいフッター: ホームページでは、その上の本文が暗い場合でもフッターに__CODEBCK_709___ (#fafafa) が使用されます。これは、ページを視覚的に閉じるための意図的な反転です。</li>
-<li>取引セマンティクス: 価格変更の場合は緑が上/赤が下 (`` / ``)、バッジの背景ではなくテキストの色として適用されます。</li>
-<li>カードの表面: `` (#1e2329) ダークでのエレベート カードの場合。 `` ライト上のカード用。グラデーション サーフェスや雰囲気のある背景はなく、全体にフラットなカラー ブロックが使用されています。</li>
-<li>境界線の半径は小から中です: 主ボタンの場合は `` (6 ピクセル)、入力とコンテンツ カードの場合は `` (8 ピクセル)、エレベート カード コンテナーの場合は `` (12 ピクセル)、目立つ機能 CTA の場合は `` です。</li>
-<li>_間隔は 4 倍のスケールに従います。主要な編集バンドは `` (80 ピクセル) に配置されます。製品ページにはより高密度のレイアウトが必要なため、一般的なマーケティング専用サイトよりもわずかに狭いです。</li>
+<li>単一のアクセント カラー: <code>{colors.primary}</code> (#FCD535) は、主要 CTA、ヒーロー見出し、ブランド マーク、バッジなど、すべてのブランド ボルテージを実現します。強調のためにダークではほとんど使用されず、トランザクション ダイアログで遍在的に使用されます。</li>
+<li>カスタム タイプ スタック: <code>BinanceNova</code> (表示 + 本文) および <code>BinancePlex</code> (数値、価格、財務データ)。表の一貫性を保つために、大きな統計数値は常に BinancePlex でレンダリングされます。</li>
+<li>マルチテーマ: マーケティング ページのデフォルトはダーク (<code>{colors.canvas-dark}</code>);トランザクション ページがライトを反転します (<code>{colors.canvas-light}</code>)。黄色の CTA と取引の緑/赤は両方で共有されます。</li>
+<li>暗い本文に明るいフッター: ホームページでは、その上の本文が暗い場合でもフッターに<code>{colors.surface-soft-light}</code> (#fafafa) が使用されます。これは、ページを視覚的に閉じるための意図的な反転です。</li>
+<li>取引セマンティクス: 価格変更の場合は緑が上/赤が下 (<code>{colors.trading-up}</code> / <code>{colors.trading-down}</code>)、バッジの背景ではなくテキストの色として適用されます。</li>
+<li>カードの表面: <code>{colors.surface-card-dark}</code> (#1e2329) ダークでのエレベート カードの場合。 <code>{colors.canvas-light}</code> ライト上のカード用。グラデーション サーフェスや雰囲気のある背景はなく、全体にフラットなカラー ブロックが使用されています。</li>
+<li>境界線の半径は小から中です: 主ボタンの場合は <code>{rounded.md}</code> (6 ピクセル)、入力とコンテンツ カードの場合は <code>{rounded.lg}</code> (8 ピクセル)、エレベート カード コンテナーの場合は <code>{rounded.xl}</code> (12 ピクセル)、目立つ機能 CTA の場合は <code>{rounded.pill}</code> です。</li>
+<li>_間隔は 4 倍のスケールに従います。主要な編集バンドは <code>{spacing.section}</code> (80 ピクセル) に配置されます。製品ページにはより高密度のレイアウトが必要なため、一般的なマーケティング専用サイトよりもわずかに狭いです。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**バイナンス イエロー** (`` — #FCD535): ブランドの単一カラー。 主要な CTA 背景、ワードマーク、ブランド主張の見出し (「FUNDS ARE SAFU」)、トラストバッジ (「取引高 No.1」)、__CODEBCK_720___ の大きな統計数値、およびインライン リンクに使用されます。</li>
-<li>_**Binance Yellow Active** (`` — #f0b90b): プレス/ホバーダークのバリアント。やや彩度の高い黄色。</li>
-<li>**Binance Yellow Disabled** (`` — #3a3a1f): 暗いキャンバス上の無効な CTA で使用される彩度の低い濃い黄色。</li>
-<li>**アクセント ターコイズ** (`` — #2dbdb6): 暗い表面上の Smart Money の「今すぐチェック」CTA で非常に控えめに使用される小さな二次アクセント。システムカラーではなく、単一製品のアクセントとして扱います。</li>
+<li><strong>バイナンス イエロー</strong> (<code>{colors.primary}</code> — #FCD535): ブランドの単一カラー。 主要な CTA 背景、ワードマーク、ブランド主張の見出し (「FUNDS ARE SAFU」)、トラストバッジ (「取引高 No.1」)、<code>{component.stat-callout-card}</code> の大きな統計数値、およびインライン リンクに使用されます。</li>
+<li><strong>Binance Yellow Active</strong> (<code>{colors.primary-active}</code> — #f0b90b): プレス/ホバーダークのバリアント。やや彩度の高い黄色。</li>
+<li><strong>Binance Yellow Disabled</strong> (<code>{colors.primary-disabled}</code> — #3a3a1f): 暗いキャンバス上の無効な CTA で使用される彩度の低い濃い黄色。</li>
+<li><strong>アクセント ターコイズ</strong> (<code>{colors.accent-turquoise}</code> — #2dbdb6): 暗い表面上の Smart Money の「今すぐチェック」CTA で非常に控えめに使用される小さな二次アクセント。システムカラーではなく、単一製品のアクセントとして扱います。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <p>システムには、製品コンテキストにマップする 2 つのキャンバス モードがあります:</p>
-<p>**ダーク モード (マーケティングのデフォルト):**</p>
+<p><strong>ダーク モード (マーケティングのデフォルト):</strong></p>
 <ul>
-<li>**キャンバス ダーク** (`` — #0b0e11): プライマリ ページ フロア。わずかに温かみのある黒に近い色ですが、決して純粋な黒ではありません。</li>
-<li>**サーフェス カード ダーク** (`` — #1e2329): カード、ナビゲーション ドロップダウン、ダーク キャンバス上の 2 番目のボタン、マーケット テーブル。</li>
-<li>**Surface Elevated Dark** (`` — #2b3139): 1 段階明るくなり、ネストされたカード、ホバーされたナビゲーション項目、グラフの背景パネルに使用されます。</li>
+<li><strong>キャンバス ダーク</strong> (<code>{colors.canvas-dark}</code> — #0b0e11): プライマリ ページ フロア。わずかに温かみのある黒に近い色ですが、決して純粋な黒ではありません。</li>
+<li><strong>サーフェス カード ダーク</strong> (<code>{colors.surface-card-dark}</code> — #1e2329): カード、ナビゲーション ドロップダウン、ダーク キャンバス上の 2 番目のボタン、マーケット テーブル。</li>
+<li><strong>Surface Elevated Dark</strong> (<code>{colors.surface-elevated-dark}</code> — #2b3139): 1 段階明るくなり、ネストされたカード、ホバーされたナビゲーション項目、グラフの背景パネルに使用されます。</li>
 </ul>
-<p>**ライト モード (トランザクション):**</p>
+<p><strong>ライト モード (トランザクション):</strong></p>
 <ul>
-<li>**キャンバス ライト** (`` — #ffffff): トランザクション ページのページ フロア (仮想通貨の購入、入金フォーム、アカウント ダイアログ)。</li>
-<li>**サーフェス ソフト ライト** (`` — #fafafa): フッター サーフェスと無効な状態。</li>
-<li>**表面の強い光** (`` — #f5f5f5): ミュートされたコンテキストでのフォーム入力の背景。</li>
+<li><strong>キャンバス ライト</strong> (<code>{colors.canvas-light}</code> — #ffffff): トランザクション ページのページ フロア (仮想通貨の購入、入金フォーム、アカウント ダイアログ)。</li>
+<li><strong>サーフェス ソフト ライト</strong> (<code>{colors.surface-soft-light}</code> — #fafafa): フッター サーフェスと無効な状態。</li>
+<li><strong>表面の強い光</strong> (<code>{colors.surface-strong-light}</code> — #f5f5f5): ミュートされたコンテキストでのフォーム入力の背景。</li>
 </ul>
 <h4 class="md-h4">ヘアラインと境界線</h4>
 <ul>
-<li>_**ライト上のヘアライン** (`` — #eaecef): ライト サーフェス上の 1 ピクセルの境界トーン。 Dembrandt の頻度分析では、これが最も多くのトークン (1022 回発生) であることが確認されています — Binance はヘアラインを多用しています。</li>
-<li>**ダークのヘアライン** (`` — #2b3139): 暗い表面上の 1 ピクセルの境界線のトーン。 `` と同じ 16 進数 — 境界線はインク ラインではなく、表面の段差のように感じられます。</li>
-<li>**強い境界線** (`` — #cdd1d6): 無効になっている二次ボタンに使用される濃い境界線のトーン。</li>
+<li><strong>ライト上のヘアライン</strong> (<code>{colors.hairline-on-light}</code> — #eaecef): ライト サーフェス上の 1 ピクセルの境界トーン。 Dembrandt の頻度分析では、これが最も多くのトークン (1022 回発生) であることが確認されています — Binance はヘアラインを多用しています。</li>
+<li><strong>ダークのヘアライン</strong> (<code>{colors.hairline-on-dark}</code> — #2b3139): 暗い表面上の 1 ピクセルの境界線のトーン。 <code>{colors.surface-elevated-dark}</code> と同じ 16 進数 — 境界線はインク ラインではなく、表面の段差のように感じられます。</li>
+<li><strong>強い境界線</strong> (<code>{colors.border-strong}</code> — #cdd1d6): 無効になっている二次ボタンに使用される濃い境界線のトーン。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — #181a20): 明るい表面上で最も強力なテキスト。トランザクション ページに見出しを表示します。</li>
-<li>**暗い色の本文** (`` — #eaecef): 暗いキャンバス上のデフォルトの実行テキスト — 意図的に真っ白ではなく、少し冷たくなっています。</li>
-<li>**ライト上の本文** (`` — #181a20): インクと同じ — ライトモードの本文テキストはインク トークンを再利用します。</li>
-<li>**ミュート** (`` — #707a8a): フッター リンク、パンくずリスト、キャプション、表の列ヘッダー。 明るいキャンバスと暗いキャンバスの両方で動作します。</li>
-<li>**ミュート ストロング** (`` — #929aa5): 強調されたラベルの 2 番目のレベルのミュート。</li>
-<li>**プライマリ上** (`` — #181a20): 黄色のプライマリ CTA に黒いテキスト。</li>
-<li>**オンダーク** (`` — #ffffff): 暗いキャンバス上の高コントラストの見出し用の純白。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — #181a20): 明るい表面上で最も強力なテキスト。トランザクション ページに見出しを表示します。</li>
+<li><strong>暗い色の本文</strong> (<code>{colors.body}</code> — #eaecef): 暗いキャンバス上のデフォルトの実行テキスト — 意図的に真っ白ではなく、少し冷たくなっています。</li>
+<li><strong>ライト上の本文</strong> (<code>{colors.body-on-light}</code> — #181a20): インクと同じ — ライトモードの本文テキストはインク トークンを再利用します。</li>
+<li><strong>ミュート</strong> (<code>{colors.muted}</code> — #707a8a): フッター リンク、パンくずリスト、キャプション、表の列ヘッダー。 明るいキャンバスと暗いキャンバスの両方で動作します。</li>
+<li><strong>ミュート ストロング</strong> (<code>{colors.muted-strong}</code> — #929aa5): 強調されたラベルの 2 番目のレベルのミュート。</li>
+<li><strong>プライマリ上</strong> (<code>{colors.on-primary}</code> — #181a20): 黄色のプライマリ CTA に黒いテキスト。</li>
+<li><strong>オンダーク</strong> (<code>{colors.on-dark}</code> — #ffffff): 暗いキャンバス上の高コントラストの見出し用の純白。</li>
 </ul>
 <h4 class="md-h4">取引セマンティクス</h4>
 <ul>
-<li>**下取り** (`` — #0ecb81): 価格上昇の緑色。表、グラフ、およびインライン ティッカー矢印のテキストの色として使用されます。決してボタンの背景として使用しないでください。</li>
-<li>**下値取引** (`` — #f6465d): 赤の価格下落。トレードアップと同じ使用ルール。</li>
+<li><strong>下取り</strong> (<code>{colors.trading-up}</code> — #0ecb81): 価格上昇の緑色。表、グラフ、およびインライン ティッカー矢印のテキストの色として使用されます。決してボタンの背景として使用しないでください。</li>
+<li><strong>下値取引</strong> (<code>{colors.trading-down}</code> — #f6465d): 赤の価格下落。トレードアップと同じ使用ルール。</li>
 </ul>
 <h4 class="md-h4">情報 / フォーカス</h4>
 <ul>
-<li>**情報** (`` — #3b82f6): インライン情報バッジとフォーカス リング ベース。 dembrandt によって表面化された Tailwind `--tw-ring-color` トークン — 入力フォーカスで使用されます。</li>
+<li><strong>情報</strong> (<code>{colors.info}</code> — #3b82f6): インライン情報バッジとフォーカス リング ベース。 dembrandt によって表面化された Tailwind <code>--tw-ring-color</code> トークン — 入力フォーカスで使用されます。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>システムは表示と本文に **BinanceNova** を実行し、数値/財務データには **BinancePlex** を実行します。どちらもライセンスを取得したBinanceカスタム書体です。 フォールバック スタックは `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`.</p> を歩きます
+<p>システムは表示と本文に <strong>BinanceNova</strong> を実行し、数値/財務データには <strong>BinancePlex</strong> を実行します。どちらもライセンスを取得したBinanceカスタム書体です。 フォールバック スタックは <code>-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code>.</p> を歩きます
 <p>この分割は機能的なものであり、装飾的なものではありません:</p>
 <ul>
 <li>BinanceNova → 編集タイプ (見出し、段落、ボタン ラベル、ナビゲーション)</li>
@@ -351,156 +356,121 @@ footer a:hover{color:var(--text)}
 </ul>
 <p>_これらを混合することはオプションではありません。価格ティッカー上の BinanceNova は取引プラットフォームの性格を失うことになります。段落上の BinancePlex は等幅のように冷たく感じられます。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 64ピクセル | 700 | 1.1 | -1ピクセル |ホームページ h1 (「316,258,026 人のユーザーが私たちを信頼しています」) |</p>
-<p>| `` | 48ピクセル | 700 | 1.1 | -0.5ピクセル |ブランド主張の見出し (「FUNDS ARE SAFU」)、賞金総額のヒーロー (「Futures Masters Arena」) |</p>
-<p>| `` | 40ピクセル | 600 | 1.15 | -0.3ピクセル |ロングスクロール ページのセクション ヘッド |</p>
-<p>| `` | 32ピクセル | 600 | 1.2 | 0 | CTA バンドの見出し (「Binance での安全な低手数料取引」) |</p>
-<p>| `` | 24ピクセル | 600 | 1.3 | 0 |サブセクションのタイトル |</p>
-<p>| `` | 20ピクセル | 600 | 1.35 | 0 | QR プロモーション カード、フィーチャー カード タイトル |</p>
-<p>| `` | 16ピクセル | 600 | 1.4 | 0 |信頼バッジ、FAQ 行、ステップ ラベル |</p>
-<p>| `` | 40ピクセル | 700 | 1.1 | -0.3ピクセル |大きな統計数字 (15,000 BTC、$429,423,449) — BinancePlex |</p>
-<p>| `` | 16ピクセル | 500 | 1.4 | 0 |マーケットテーブル価格、テーブルセル — BinancePlex |</p>
-<p>| `` | 14ピクセル | 500 | 1.4 | 0 |インライン価格、変化率 — BinancePlex |</p>
-<p>| `` | 14ピクセル | 400 | 1.5 | 0 |デフォルトのランニングテキスト — BinanceNova |</p>
-<p>| `` | 13ピクセル | 400 | 1.5 | 0 | Cookie 同意テキスト、フッター本文 |</p>
-<p>| `` | 12ピクセル | 500 | 1.4 | 0 |小さなメタ ラベル |</p>
-<p>| `` | 14ピクセル | 600 | 1 | 0 |標準 CTA ボタン ラベル |</p>
-<p>| `` | 14ピクセル | 500 | 1.4 | 0 |トップのナビゲーション メニュー項目 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.hero-display}</code></td><td>64ピクセル</td><td>700</td><td>1.1</td><td>-1ピクセル</td><td>ホームページ h1 (「316,258,026 人のユーザーが私たちを信頼しています」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48ピクセル</td><td>700</td><td>1.1</td><td>-0.5ピクセル</td><td>ブランド主張の見出し (「FUNDS ARE SAFU」)、賞金総額のヒーロー (「Futures Masters Arena」)</td></tr><tr><td><code>{typography.display-md}</code></td><td>40ピクセル</td><td>600</td><td>1.15</td><td>-0.3ピクセル</td><td>ロングスクロール ページのセクション ヘッド</td></tr><tr><td><code>{typography.display-sm}</code></td><td>32ピクセル</td><td>600</td><td>1.2</td><td>0</td><td>CTA バンドの見出し (「Binance での安全な低手数料取引」)</td></tr><tr><td><code>{typography.title-lg}</code></td><td>24ピクセル</td><td>600</td><td>1.3</td><td>0</td><td>サブセクションのタイトル</td></tr><tr><td><code>{typography.title-md}</code></td><td>20ピクセル</td><td>600</td><td>1.35</td><td>0</td><td>QR プロモーション カード、フィーチャー カード タイトル</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>信頼バッジ、FAQ 行、ステップ ラベル</td></tr><tr><td><code>{typography.number-display}</code></td><td>40ピクセル</td><td>700</td><td>1.1</td><td>-0.3ピクセル</td><td>大きな統計数字 (15,000 BTC、$429,423,449) — BinancePlex</td></tr><tr><td><code>{typography.number-md}</code></td><td>16ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>マーケットテーブル価格、テーブルセル — BinancePlex</td></tr><tr><td><code>{typography.number-sm}</code></td><td>14ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>インライン価格、変化率 — BinancePlex</td></tr><tr><td><code>{typography.body-md}</code></td><td>14ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>デフォルトのランニングテキスト — BinanceNova</td></tr><tr><td><code>{typography.body-sm}</code></td><td>13ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>Cookie 同意テキスト、フッター本文</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>小さなメタ ラベル</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>600</td><td>1</td><td>0</td><td>標準 CTA ボタン ラベル</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>トップのナビゲーション メニュー項目</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <p>表示サイズでは重量 700 が使用されます。これは、ほとんどのマーケティング システムよりも重いです。これは取引プラットフォームにとって当然のことです。数字は一目でわかる必要があり、ヘッドラインはチャートの視覚化や高密度のデータテーブルと競合する必要があります。システムは、Airtable や Stripe のように表示ウェイトを 400 に緩和しません。</p>
-<p>`` およびそれより小さい数値のバリアントは、周囲のボディタイプが BinanceNova を使用している場合でも、常に **BinancePlex** を使用します。価格、出来高、統計カウンターは、コンテキストに関係なく BinancePlex でレンダリングされます。これは、システムの「信頼できる番号」の声です。</p>
+<p><code>{typography.number-display}</code> およびそれより小さい数値のバリアントは、周囲のボディタイプが BinanceNova を使用している場合でも、常に <strong>BinancePlex</strong> を使用します。価格、出来高、統計カウンターは、コンテキストに関係なく BinancePlex でレンダリングされます。これは、システムの「信頼できる番号」の声です。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>BinanceNova と BinancePlex が利用できない場合は、**Inter** が BinanceNova に最も近いオープンソース代替品であり、**JetBrains Mono** または **IBM Plex Sans** が BinancePlex に最も近い代替品です (表形式の等空間忠実度が人文主義的なプロポーションよりも重要かどうかによって異なります)。 BinanceNova のより厳しいキャップの高さに合わせて、表示見出しの行の高さを最大 3% 低く調整します。</p>
+<p>BinanceNova と BinancePlex が利用できない場合は、<strong>Inter</strong> が BinanceNova に最も近いオープンソース代替品であり、<strong>JetBrains Mono</strong> または <strong>IBM Plex Sans</strong> が BinancePlex に最も近い代替品です (表形式の等空間忠実度が人文主義的なプロポーションよりも重要かどうかによって異なります)。 BinanceNova のより厳しいキャップの高さに合わせて、表示見出しの行の高さを最大 3% 低く調整します。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位:** 4px.</li>
-<li>_**トークン:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 80px.</li>
-<li>**セクション パディング (垂直):** `` (80 ピクセル) — Binance ページではマーケティング バンドと密集した製品表面 (マーケット テーブル、FAQ アコーディオン) が混在しているため、広々としたマーケティング サイト (96 ピクセル) よりわずかにタイトです。</li>
-<li>**カード内部パディング:** コンテンツ カードおよびマーケット テーブルの場合は `` (24 ピクセル)。 `` (32px) QR プロモーション カードおよび CTA バンド用。 `` (16px) トラストバッジとテーブル行用。</li>
-<li>**余白:** `` (24 ピクセル) 3 アップ グリッドのカード間。 `` (16 ピクセル) フッター列の余白と密集した FAQ リスト内。</li>
+<li><strong>基本単位:</strong> 4px.</li>
+<li><strong>トークン:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 80px.</li>
+<li><strong>セクション パディング (垂直):</strong> <code>{spacing.section}</code> (80 ピクセル) — Binance ページではマーケティング バンドと密集した製品表面 (マーケット テーブル、FAQ アコーディオン) が混在しているため、広々としたマーケティング サイト (96 ピクセル) よりわずかにタイトです。</li>
+<li><strong>カード内部パディング:</strong> コンテンツ カードおよびマーケット テーブルの場合は <code>{spacing.lg}</code> (24 ピクセル)。 <code>{spacing.xl}</code> (32px) QR プロモーション カードおよび CTA バンド用。 <code>{spacing.md}</code> (16px) トラストバッジとテーブル行用。</li>
+<li><strong>余白:</strong> <code>{spacing.lg}</code> (24 ピクセル) 3 アップ グリッドのカード間。 <code>{spacing.md}</code> (16 ピクセル) フッター列の余白と密集した FAQ リスト内。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>_**コンテンツの最大幅:** マーケティング ページを中心に ~1280 ピクセル。水平方向の密度が重要となる製品表面 (市場、スマートマネー テーブル) では最大 1440 ピクセル。</li>
-<li>**編集本文:** 単一の 12 列グリッド。製品ページでは、8/4 分割 (メイン パネル + サイド レール) がよく使用されます。</li>
-<li>**市場テーブル:** 5 列ヘッダー (ペア / 最終価格 / 24 時間変動 / 24 時間出来高 / アクション)、最初の列にはコイン アイコン + シンボルのペアが表示されます。</li>
-<li>**フッター:** デスクトップでは 6 列のリンク リスト、タブレットでは 2 列、モバイルでは 1 列に折り返されます。</li>
+<li><strong>コンテンツの最大幅:</strong> マーケティング ページを中心に ~1280 ピクセル。水平方向の密度が重要となる製品表面 (市場、スマートマネー テーブル) では最大 1440 ピクセル。</li>
+<li><strong>編集本文:</strong> 単一の 12 列グリッド。製品ページでは、8/4 分割 (メイン パネル + サイド レール) がよく使用されます。</li>
+<li><strong>市場テーブル:</strong> 5 列ヘッダー (ペア / 最終価格 / 24 時間変動 / 24 時間出来高 / アクション)、最初の列にはコイン アイコン + シンボルのペアが表示されます。</li>
+<li><strong>フッター:</strong> デスクトップでは 6 列のリンク リスト、タブレットでは 2 列、モバイルでは 1 列に折り返されます。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>Binance は、一般的なマーケティング サイトよりも密度が高く、長いスクロール ページには、ヒーロー バンドとマーケット テーブル、FAQ アコーディオン、特集グリッドが混在しており、その間にあまり隙間がありません。システムは、空白ではなく、コントラスト (黄色と暗いキャンバス、緑と赤の価格セル) を信頼して視覚的な分離作業を実行します。空白が表示される箇所は常に均一です — `` すべての主要バンド間で。</p>
+<p>Binance は、一般的なマーケティング サイトよりも密度が高く、長いスクロール ページには、ヒーロー バンドとマーケット テーブル、FAQ アコーディオン、特集グリッドが混在しており、その間にあまり隙間がありません。システムは、空白ではなく、コントラスト (黄色と暗いキャンバス、緑と赤の価格セル) を信頼して視覚的な分離作業を実行します。空白が表示される箇所は常に均一です — <code>{spacing.section}</code> すべての主要バンド間で。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|フラット |影も境界線もありません |本文セクション、トップナビゲーション、ヒーローバンド、フッター |</p>
-<p>|柔らかいヘアライン | 1px `` または `` |入力、表の区切り記号、FAQ の行区切り記号、二次ボタン |</p>
-<p>|カード表面 | `` 背景が暗いキャンバス、__CODEBCK_780___ が明るい背景 - 影なし |すべての昇格カード (マーケット テーブル カード、QR プロモ カード、フィーチャー フォト カード、トラスト バッジ) |</p>
-<p>|微妙なドロップシャドウ |カードが画像の上にある場合にのみ表示されるかすかな影 |取引ページの暗号金額購入カードで控えめに使用 |</p>
-<p>|フォーカスリング | `0 0 0 2px ` 50% アルファ |入力 + ボタンのキーボード フォーカス状態 |</p>
-<p>立面図の哲学は、**カラーブロック分離を備えた平面**です。 Binance は、重いドロップ シャドウやグラスモーフィズムを使用しません。奥行きは、__CODEBCK_782___ と `` (明確な標高境界として読み取られる 12 段階の明るさのジャンプ) の間のコントラストから生まれます。</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット</td><td>影も境界線もありません</td><td>本文セクション、トップナビゲーション、ヒーローバンド、フッター</td></tr><tr><td>柔らかいヘアライン</td><td>1px <code>{colors.hairline-on-dark}</code> または <code>{colors.hairline-on-light}</code></td><td>入力、表の区切り記号、FAQ の行区切り記号、二次ボタン</td></tr><tr><td>カード表面</td><td><code>{colors.surface-card-dark}</code> 背景が暗いキャンバス、<code>{colors.canvas-light}</code> が明るい背景 - 影なし</td><td>すべての昇格カード (マーケット テーブル カード、QR プロモ カード、フィーチャー フォト カード、トラスト バッジ)</td></tr><tr><td>微妙なドロップシャドウ</td><td>カードが画像の上にある場合にのみ表示されるかすかな影</td><td>取引ページの暗号金額購入カードで控えめに使用</td></tr><tr><td>フォーカスリング</td><td><code>0 0 0 2px {colors.info-ring}</code> 50% アルファ</td><td>入力 + ボタンのキーボード フォーカス状態</td></tr></tbody></table>
+<p>立面図の哲学は、<strong>カラーブロック分離を備えた平面</strong>です。 Binance は、重いドロップ シャドウやグラスモーフィズムを使用しません。奥行きは、<code>{colors.canvas-dark}</code> と <code>{colors.surface-card-dark}</code> (明確な標高境界として読み取られる 12 段階の明るさのジャンプ) の間のコントラストから生まれます。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
-<li>**フューチャーズ アリーナのヒーローの黄色→暗い垂直グラデーション背景**: `` が `` にフェードダウンします。 これは、製品発売/イベントのヒーロー サーフェスに使用される単一ページの処理であり、システム全体の署名ではありません。</li>
-<li>**コイン スタックのイラスト** 大きな統計ブロック (3D レンダリングされた暗号コイン、トロフィー アイコン) の側面にあります。これらはトークンではなくイラストです。デザイン システムの表面ではなくコンテンツとして扱います。</li>
+<li><strong>フューチャーズ アリーナのヒーローの黄色→暗い垂直グラデーション背景</strong>: <code>{colors.primary}</code> が <code>{colors.canvas-dark}</code> にフェードダウンします。 これは、製品発売/イベントのヒーロー サーフェスに使用される単一ページの処理であり、システム全体の署名ではありません。</li>
+<li><strong>コイン スタックのイラスト</strong> 大きな統計ブロック (3D レンダリングされた暗号コイン、トロフィー アイコン) の側面にあります。これらはトークンではなくイラストです。デザイン システムの表面ではなくコンテンツとして扱います。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 2ピクセル |ほとんど役に立たない - 非常に小さなバッジ用に予約 |</p>
-<p>| `` | 4ピクセル |小さなインライン ボタン (購読、インラインでのトレードアップ / トレードダウン) |</p>
-<p>| `` | 6ピクセル |標準 CTA ボタン、主ボタン、主入力フィールド |</p>
-<p>| `` | 8ピクセル |検索入力、コンテンツ カード、信頼バッジ、サブカード |</p>
-<p>| `` | 12ピクセル |高度なカード コンテナ (マーケット テーブル カード、QR プロモーション カード、CTA バンド) |</p>
-<p>| `` | 9999ピクセル |著名な機能 CTA (暗い先物アリーナでの「サインアップ」錠剤「今すぐ参加」) |</p>
-<p>| `` | 9999ピクセル / 50% |コインアイコン、アバター |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>2ピクセル</td><td>ほとんど役に立たない - 非常に小さなバッジ用に予約</td></tr><tr><td><code>{rounded.sm}</code></td><td>4ピクセル</td><td>小さなインライン ボタン (購読、インラインでのトレードアップ / トレードダウン)</td></tr><tr><td><code>{rounded.md}</code></td><td>6ピクセル</td><td>標準 CTA ボタン、主ボタン、主入力フィールド</td></tr><tr><td><code>{rounded.lg}</code></td><td>8ピクセル</td><td>検索入力、コンテンツ カード、信頼バッジ、サブカード</td></tr><tr><td><code>{rounded.xl}</code></td><td>12ピクセル</td><td>高度なカード コンテナ (マーケット テーブル カード、QR プロモーション カード、CTA バンド)</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>著名な機能 CTA (暗い先物アリーナでの「サインアップ」錠剤「今すぐ参加」)</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル / 50%</td><td>コインアイコン、アバター</td></tr></tbody></table>
 <p>Binance の半径階層は、一般的なマーケティング システムよりも厳しく、ほとんどのサーフェスは 6 ～ 12 ピクセルに収まります。ピル半径は、「これはページの先頭のアクションである」ことを示すために使用される意図的な例外です。</p>
 <h4 class="md-h4">写真と図像</h4>
 <ul>
 <li>コイン アイコンは、24×24 または 32×32 の丸いグリフとしてレンダリングされます (多くの場合、円形の輪郭の半径 50% + 内側のコインのブランド カラー)。</li>
 <li>3D レンダリングされたコイン スタックとトロフィーのイラストは、フラット アイコンではなく、床にわずかな影が付いたフルカラーのイラストです。</li>
-<li>写真コンテンツ (アプリを使用している人々のセクション) は `` (12 ピクセル) の隅まで切り取られ、モバイルでは全面が表示されます。</li>
+<li>写真コンテンツ (アプリを使用している人々のセクション) は <code>{rounded.xl}</code> (12 ピクセル) の隅まで切り取られ、モバイルでは全面が表示されます。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">トップナビゲーション_</h4>
-<p>**`top-nav-dark`** — 暗いキャンバス上のマーケティング トップ ナビゲーション。高さ 64 ピクセル、__CODEBCK_795___ 背景。左側に黄色の Binance ワードマーク、プライマリ水平メニュー (仮想通貨の購入、市場、取引、先物、獲得、スクエア、スマート マネー、キャンペーン)、言語セレクターを備えた右側のクラスター、明暗切り替え、「ログイン」テキスト リンク、「サインアップ」__CODEBCK_796___ が表示されます。ワードマークは、「BINANCE」タイプに `` を使用します。</p>
-<p>**`top-nav-light`** — ライト キャンバス上のトランザクションのトップ ナビゲーション (暗号通貨の購入、入金ページ)。同じレイアウトですが、__CODEBCK_799___ 背景と `` メニュー項目。</p>
+<p><strong><code>top-nav-dark</code></strong> — 暗いキャンバス上のマーケティング トップ ナビゲーション。高さ 64 ピクセル、<code>{colors.canvas-dark}</code> 背景。左側に黄色の Binance ワードマーク、プライマリ水平メニュー (仮想通貨の購入、市場、取引、先物、獲得、スクエア、スマート マネー、キャンペーン)、言語セレクターを備えた右側のクラスター、明暗切り替え、「ログイン」テキスト リンク、「サインアップ」<code>{component.button-primary}</code> が表示されます。ワードマークは、「BINANCE」タイプに <code>{colors.primary}</code> を使用します。</p>
+<p><strong><code>top-nav-light</code></strong> — ライト キャンバス上のトランザクションのトップ ナビゲーション (暗号通貨の購入、入金ページ)。同じレイアウトですが、<code>{colors.canvas-light}</code> 背景と <code>{colors.ink}</code> メニュー項目。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 署名のプライマリ CTA。背景 ``、テキスト `` (黄色に黒 - システムの象徴的な組み合わせ)、タイプ ``、パディング 12 ピクセル × 24 ピクセル、高さ 40 ピクセル、丸みを帯びた `` (6 ピクセル)。プレス状態: `button-primary-active` が `` (#f0b90b) に変わります。無効な状態: `button-primary-disabled` は彩度を下げて `` にします。</p>
-<p>_**`button-primary-pill`** — ページのトップのサインアップの瞬間や製品発表のヒーロー (Futures Arena「今すぐ参加」) に使用されるプライマリ CTA のより大きな錠剤のバリエーション。同じ黄色と黒の組み合わせ、パディング 14px × 32px、丸みを帯びた `` (9999px)。使用は慎重に行ってください。錠剤は「これが行動です」という合図です。</p>
-<p>**`button-secondary-on-dark`** — あまり強調されないアクションのために `` よりも使用されます。 背景__CODEBCK_814___、テキスト__CODEBCK_815___、角丸__CODEBCK_816___.</p>
-<p>**`button-secondary-on-light`** — ライトキャンバスと同等。背景__CODEBCK_818___、__CODEBCK_819___ 1ピクセルの境界線、テキスト__CODEBCK_820___.</p>
-<p>**`button-tertiary-text`** — 背景のないインライン テキスト ボタン。上部ナビゲーションの「ログイン」およびインラインの「続きを読む」リンクに使用されます。</p>
-<p>**`button-trading-up`** — 価格上昇シグナル (買い/ロングアクション) で使用される緑色の点灯ボタン。背景__CODEBCK_823___、テキスト__CODEBCK_824___、角丸__CODEBCK_825___ (4px)、パディング8px × 20px。 `` は高密度の取引インターフェイスに表示されるため、</p> よりも小さく、タイトです。
-<p>_**`button-trading-down`** — 売り/売りアクションの対称的な赤色のバリアント。同じ形状、背景 ``.</p>
-<p>**`button-subscribe`** — トップ トレーダーに登録するために Smart Money トレーダー テーブルで使用されるコンパクトな黄色の CTA。プライマリ CTA よりも高さが低く (28 ピクセル)、パディングがタイトです。テーブルの密な行の中に収まります。同じ黄色と黒の組み合わせ。</p>
-<p>**`text-link`** — `` のインライン本文リンク (暗い場合は黄色、明るい場合も黄色)。デフォルトでは下線はありません。型は__CODEBCK_832___.</p>を継承します。
+<p><strong><code>button-primary</code></strong> — 署名のプライマリ CTA。背景 <code>{colors.primary}</code>、テキスト <code>{colors.on-primary}</code> (黄色に黒 - システムの象徴的な組み合わせ)、タイプ <code>{typography.button}</code>、パディング 12 ピクセル × 24 ピクセル、高さ 40 ピクセル、丸みを帯びた <code>{rounded.md}</code> (6 ピクセル)。プレス状態: <code>button-primary-active</code> が <code>{colors.primary-active}</code> (#f0b90b) に変わります。無効な状態: <code>button-primary-disabled</code> は彩度を下げて <code>{colors.primary-disabled}</code> にします。</p>
+<p><strong><code>button-primary-pill</code></strong> — ページのトップのサインアップの瞬間や製品発表のヒーロー (Futures Arena「今すぐ参加」) に使用されるプライマリ CTA のより大きな錠剤のバリエーション。同じ黄色と黒の組み合わせ、パディング 14px × 32px、丸みを帯びた <code>{rounded.pill}</code> (9999px)。使用は慎重に行ってください。錠剤は「これが行動です」という合図です。</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — あまり強調されないアクションのために <code>{colors.canvas-dark}</code> よりも使用されます。 背景<code>{colors.surface-card-dark}</code>、テキスト<code>{colors.on-dark}</code>、角丸<code>{rounded.md}</code>.</p>
+<p><strong><code>button-secondary-on-light</code></strong> — ライトキャンバスと同等。背景<code>{colors.canvas-light}</code>、<code>{colors.hairline-on-light}</code> 1ピクセルの境界線、テキスト<code>{colors.ink}</code>.</p>
+<p><strong><code>button-tertiary-text</code></strong> — 背景のないインライン テキスト ボタン。上部ナビゲーションの「ログイン」およびインラインの「続きを読む」リンクに使用されます。</p>
+<p><strong><code>button-trading-up</code></strong> — 価格上昇シグナル (買い/ロングアクション) で使用される緑色の点灯ボタン。背景<code>{colors.trading-up}</code>、テキスト<code>{colors.on-dark}</code>、角丸<code>{rounded.sm}</code> (4px)、パディング8px × 20px。 <code>{component.button-primary}</code> は高密度の取引インターフェイスに表示されるため、</p> よりも小さく、タイトです。
+<p><strong><code>button-trading-down</code></strong> — 売り/売りアクションの対称的な赤色のバリアント。同じ形状、背景 <code>{colors.trading-down}</code>.</p>
+<p><strong><code>button-subscribe</code></strong> — トップ トレーダーに登録するために Smart Money トレーダー テーブルで使用されるコンパクトな黄色の CTA。プライマリ CTA よりも高さが低く (28 ピクセル)、パディングがタイトです。テーブルの密な行の中に収まります。同じ黄色と黒の組み合わせ。</p>
+<p><strong><code>text-link</code></strong> — <code>{colors.primary}</code> のインライン本文リンク (暗い場合は黄色、明るい場合も黄色)。デフォルトでは下線はありません。型は<code>{typography.body-md}</code>.</p>を継承します。
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>_**`hero-band-dark`** — ホームページの h1 + サブヘッドライン + デュアル CTA ペアを運ぶ全幅のダーク バンド。背景__CODEBCK_834___、パディング__CODEBCK_835___ (80ピクセル)。 h1 (「316,258,026 ユーザーが信頼しています」) は、64 ピクセル / 700 で `` を使用します。これは、システム最大のタイプ ロールです。</p>
-<p>**`stat-callout-card`** — インラインの黄色の統計数値 (15,000 BTC、7,488,223、$429,423,449)。 BinancePlex で透明な背景、テキスト ``、__CODEBCK_839___ と入力します。表面のあるカードではなく、フラットなレイアウト ブロックとして使用されます。黄色のテキストだけが視覚的な重みを持ちます。</p>
-<p>**`trust-badge`** — 「No.1 カスタマー サービス」/「No.1 取引量」を主張する小さなダーク カード。背景__CODEBCK_841___、角丸__CODEBCK_842___ (8px)、パディング16px × 20px。黄色の数字または単語のバッジ (「No.1」) が短いラベルの隣にあります。</p>
-<p>_**`markets-table-card`** — ホームページの右側の市場テーブル。背景__CODEBCK_844___、角丸__CODEBCK_845___ (12ピクセル)、パディング__CODEBCK_846___ (24ピクセル)。タブ行 (人気/新規上場/上位上昇者) があり、その後、最終価格、24 時間変化率、アクション ボタンを含むコイン ペアの 5 列の行が表示されます。各行は__CODEBCK_847___.</p>を使用します
-<p>_**`markets-row`** — マーケット テーブル内の 1 行。透明な背景、12 ピクセルの垂直パディング、行間のヘアライン区切り。コインアイコン (32×32) + 左側のシンボル。 `` (BinancePlex) の最終価格; 24 時間方向ごとにセルの色を変更します (`` または ``)。 「詳細を表示」の右揃え山形アイコン。</p>
-<p>_**`price-up-cell`** / **`price-down-cell`** — 価格変更の色付きテキストセル。透明な背景、テキスト `` または ``、BinancePlex に `` と入力します。方向を示す小さな三角形の矢印と常に組み合わせてください。</p>
-<p>**`feature-photo-card`** — 「外出先で取引」セクションの写真ストリップ — Binance アプリを使用している人々を示す 3 枚のライフスタイル写真。背景__CODEBCK_858___、角丸__CODEBCK_859___。写真は端から端までトリミングされ、画像の周囲に内部パディングはありません。</p>
-<p>**`qr-promo-card`** — 「外出先でいつでもどこでも取引。」 QRコード付きカード。背景__CODEBCK_861___、角丸__CODEBCK_862___、パディング__CODEBCK_863___ (32ピクセル)。 `` の h2、本文の段落、アプリ ストアのバッジ (iOS / Android)、および中央揃えの QR コードが含まれます。</p>
-<p>_**`funds-safu-band`** — 黄色の見出しの「FUNDS ARE SAFU」バンド。背景は__CODEBCK_866___のままですが、見出しは__CODEBCK_868___で__CODEBCK_867___を使用します。見出しの下には、3 つの大きな `` という数字がバンドを表しています: 合計 BTC 準備金、ユーザーが支援した資金、回収された資金。</p>
-<p>_**`faq-row`** — 単一の FAQ アコーディオン行。透明な背景、垂直方向に 20 ピクセルのパディング、行間のヘアライン区切り。クローズ済みの状態: `` の質問 + 右側の山型アイコン。オープン状態: ``.</p> の質問 + 回答本文
-<p>**`cta-band-dark`** — 「Binance での安全な低手数料取引」プレフッター CTA バンド。背景 `` (キャンバスから 1 段上にある)、丸い ``、パディング `` (48 ピクセル)。 `` に h2 を運び、__CODEBCK_878___ を右揃えで運びます。</p>
+<p><strong><code>hero-band-dark</code></strong> — ホームページの h1 + サブヘッドライン + デュアル CTA ペアを運ぶ全幅のダーク バンド。背景<code>{colors.canvas-dark}</code>、パディング<code>{spacing.section}</code> (80ピクセル)。 h1 (「316,258,026 ユーザーが信頼しています」) は、64 ピクセル / 700 で <code>{typography.hero-display}</code> を使用します。これは、システム最大のタイプ ロールです。</p>
+<p><strong><code>stat-callout-card</code></strong> — インラインの黄色の統計数値 (15,000 BTC、7,488,223、$429,423,449)。 BinancePlex で透明な背景、テキスト <code>{colors.primary}</code>、<code>{typography.number-display}</code> と入力します。表面のあるカードではなく、フラットなレイアウト ブロックとして使用されます。黄色のテキストだけが視覚的な重みを持ちます。</p>
+<p><strong><code>trust-badge</code></strong> — 「No.1 カスタマー サービス」/「No.1 取引量」を主張する小さなダーク カード。背景<code>{colors.surface-card-dark}</code>、角丸<code>{rounded.lg}</code> (8px)、パディング16px × 20px。黄色の数字または単語のバッジ (「No.1」) が短いラベルの隣にあります。</p>
+<p><strong><code>markets-table-card</code></strong> — ホームページの右側の市場テーブル。背景<code>{colors.surface-card-dark}</code>、角丸<code>{rounded.xl}</code> (12ピクセル)、パディング<code>{spacing.lg}</code> (24ピクセル)。タブ行 (人気/新規上場/上位上昇者) があり、その後、最終価格、24 時間変化率、アクション ボタンを含むコイン ペアの 5 列の行が表示されます。各行は<code>{component.markets-row}</code>.</p>を使用します
+<p><strong><code>markets-row</code></strong> — マーケット テーブル内の 1 行。透明な背景、12 ピクセルの垂直パディング、行間のヘアライン区切り。コインアイコン (32×32) + 左側のシンボル。 <code>{typography.number-md}</code> (BinancePlex) の最終価格; 24 時間方向ごとにセルの色を変更します (<code>{component.price-up-cell}</code> または <code>{component.price-down-cell}</code>)。 「詳細を表示」の右揃え山形アイコン。</p>
+<p><strong><code>price-up-cell</code></strong> / <strong><code>price-down-cell</code></strong> — 価格変更の色付きテキストセル。透明な背景、テキスト <code>{colors.trading-up}</code> または <code>{colors.trading-down}</code>、BinancePlex に <code>{typography.number-md}</code> と入力します。方向を示す小さな三角形の矢印と常に組み合わせてください。</p>
+<p><strong><code>feature-photo-card</code></strong> — 「外出先で取引」セクションの写真ストリップ — Binance アプリを使用している人々を示す 3 枚のライフスタイル写真。背景<code>{colors.surface-card-dark}</code>、角丸<code>{rounded.xl}</code>。写真は端から端までトリミングされ、画像の周囲に内部パディングはありません。</p>
+<p><strong><code>qr-promo-card</code></strong> — 「外出先でいつでもどこでも取引。」 QRコード付きカード。背景<code>{colors.surface-card-dark}</code>、角丸<code>{rounded.xl}</code>、パディング<code>{spacing.xl}</code> (32ピクセル)。 <code>{typography.title-md}</code> の h2、本文の段落、アプリ ストアのバッジ (iOS / Android)、および中央揃えの QR コードが含まれます。</p>
+<p><strong><code>funds-safu-band</code></strong> — 黄色の見出しの「FUNDS ARE SAFU」バンド。背景は<code>{colors.canvas-dark}</code>のままですが、見出しは<code>{colors.primary}</code>で<code>{typography.display-lg}</code>を使用します。見出しの下には、3 つの大きな <code>{component.stat-callout-card}</code> という数字がバンドを表しています: 合計 BTC 準備金、ユーザーが支援した資金、回収された資金。</p>
+<p><strong><code>faq-row</code></strong> — 単一の FAQ アコーディオン行。透明な背景、垂直方向に 20 ピクセルのパディング、行間のヘアライン区切り。クローズ済みの状態: <code>{typography.title-sm}</code> の質問 + 右側の山型アイコン。オープン状態: <code>{typography.body-md}</code>.</p> の質問 + 回答本文
+<p><strong><code>cta-band-dark</code></strong> — 「Binance での安全な低手数料取引」プレフッター CTA バンド。背景 <code>{colors.surface-card-dark}</code> (キャンバスから 1 段上にある)、丸い <code>{rounded.xl}</code>、パディング <code>{spacing.xxl}</code> (48 ピクセル)。 <code>{typography.display-sm}</code> に h2 を運び、<code>{component.button-primary}</code> を右揃えで運びます。</p>
 <h4 class="md-h4">ライトモード トランザクション コンポーネント</h4>
-<p>**`buy-crypto-amount-card`** — BTC の購入ページの右側のレール カード。背景__CODEBCK_880___、角丸__CODEBCK_881___ (8ピクセル)、パディング__CODEBCK_882___ (24ピクセル)。 `` (BinancePlex) で編集可能な金額入力、通貨セレクター、および「続行」/「注文の確認」用の黄色の `` が表示されます。</p>
-<p>**`steps-card`** — 「仮想通貨の購入方法」の 3 枚構成カード (金額を入力 → 注文を確認 → 仮想通貨を受け取る)。背景__CODEBCK_886___、丸め__CODEBCK_887___、パディング__CODEBCK_888___。各カードには、小さな番号のアイコン、__CODEBCK_889___ ステップ名、本文の説明が付いています。</p>
-<p>**`price-chart-card`** — BTC 価格チャートを含む「Bitcoin Markets」カード。背景__CODEBCK_891___、角丸__CODEBCK_892___。一番上の行はペアセレクター ($79,065.04、+0.45%);メインエリアは__CODEBCK_893___および__CODEBCK_894___のローソク足/折れ線グラフです。一番下の行にはタイムフレームセレクター (24H / 1W / 1M / 3M / 1Y / ALL) が表示されます。</p>
-<p>**`conversion-cell`** — BTC ↔ USD 変換テーブルの 1 行。透明な背景、テキスト ``、入力 ``。左側にペアラベル (BTC、USDT など)。右側は米ドル相当。</p>
+<p><strong><code>buy-crypto-amount-card</code></strong> — BTC の購入ページの右側のレール カード。背景<code>{colors.canvas-light}</code>、角丸<code>{rounded.lg}</code> (8ピクセル)、パディング<code>{spacing.lg}</code> (24ピクセル)。 <code>{typography.number-display}</code> (BinancePlex) で編集可能な金額入力、通貨セレクター、および「続行」/「注文の確認」用の黄色の <code>{component.button-primary}</code> が表示されます。</p>
+<p><strong><code>steps-card</code></strong> — 「仮想通貨の購入方法」の 3 枚構成カード (金額を入力 → 注文を確認 → 仮想通貨を受け取る)。背景<code>{colors.canvas-light}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code>。各カードには、小さな番号のアイコン、<code>{typography.title-sm}</code> ステップ名、本文の説明が付いています。</p>
+<p><strong><code>price-chart-card</code></strong> — BTC 価格チャートを含む「Bitcoin Markets」カード。背景<code>{colors.canvas-light}</code>、角丸<code>{rounded.lg}</code>。一番上の行はペアセレクター ($79,065.04、+0.45%);メインエリアは<code>{colors.trading-up}</code>および<code>{colors.trading-down}</code>のローソク足/折れ線グラフです。一番下の行にはタイムフレームセレクター (24H / 1W / 1M / 3M / 1Y / ALL) が表示されます。</p>
+<p><strong><code>conversion-cell</code></strong> — BTC ↔ USD 変換テーブルの 1 行。透明な背景、テキスト <code>{colors.body-on-light}</code>、入力 <code>{typography.body-md}</code>。左側にペアラベル (BTC、USDT など)。右側は米ドル相当。</p>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`search-input-on-dark`** — ホームページのヒーローに入力された「通貨の検索」。背景 ``、テキスト ``、角丸 `` (8px)、パディング 10px × 16px、高さ 40px。右側に黄色の__CODEBCK_902___ (「サインアップ」) が表示されます。</p>
-<p>**`text-input-on-light`** — トランザクション ページの標準入力。背景 ``、1 ピクセル `` 境界線、丸みを帯びた `` (6 ピクセル)、パディング 10 ピクセル × 16 ピクセル、高さ 40 ピクセル。フォーカス状態はフォーカス リングのシャドウを継承します。</p>
-<p>**`cookie-consent-card`** — ホームページに表示される Cookie バナー カード。背景__CODEBCK_908___、角丸__CODEBCK_909___、パディング__CODEBCK_910___ (16ピクセル)。本文テキストは `` (13px / 400) で、3 つの積み重ねられたボタン オプション (Cookie を受け入れて続行 / 追加の Cookie を拒否 / Cookie の管理) を備えています。</p>
+<p><strong><code>search-input-on-dark</code></strong> — ホームページのヒーローに入力された「通貨の検索」。背景 <code>{colors.surface-card-dark}</code>、テキスト <code>{colors.on-dark}</code>、角丸 <code>{rounded.lg}</code> (8px)、パディング 10px × 16px、高さ 40px。右側に黄色の<code>{component.button-primary-pill}</code> (「サインアップ」) が表示されます。</p>
+<p><strong><code>text-input-on-light</code></strong> — トランザクション ページの標準入力。背景 <code>{colors.canvas-light}</code>、1 ピクセル <code>{colors.hairline-on-light}</code> 境界線、丸みを帯びた <code>{rounded.md}</code> (6 ピクセル)、パディング 10 ピクセル × 16 ピクセル、高さ 40 ピクセル。フォーカス状態はフォーカス リングのシャドウを継承します。</p>
+<p><strong><code>cookie-consent-card</code></strong> — ホームページに表示される Cookie バナー カード。背景<code>{colors.canvas-light}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.md}</code> (16ピクセル)。本文テキストは <code>{typography.body-sm}</code> (13px / 400) で、3 つの積み重ねられたボタン オプション (Cookie を受け入れて続行 / 追加の Cookie を拒否 / Cookie の管理) を備えています。</p>
 <h4 class="md-h4">スマート マネー サブシステム</h4>
-<p>_**`trader-row`** — /smart-money のトップ トレーダー テーブルの 1 行。透明な背景、垂直方向に 12 ピクセルのパディング、行間のヘアライン区切り。左側にアバター + トレーダー名 + プライベート/パブリック バッジ。 ROI %、AUM、発行日の列。黄色 `` 右側。</p>
+<p><strong><code>trader-row</code></strong> — /smart-money のトップ トレーダー テーブルの 1 行。透明な背景、垂直方向に 12 ピクセルのパディング、行間のヘアライン区切り。左側にアバター + トレーダー名 + プライベート/パブリック バッジ。 ROI %、AUM、発行日の列。黄色 <code>{component.button-subscribe}</code> 右側。</p>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**`arena-hero-gradient`** — Futures Arena の製品発表のヒーロー。 `` の賞金総額ヘッドライン (4,000,000 USDT) を中心とした、上部の `` から下部の `` までの垂直グラデーション。 `` (「今すぐ参加」) が見出しの下にあります。製品発売イベントの表面でのみ使用されます。他のヒーローに一般化しないでください。</p>
+<p><strong><code>arena-hero-gradient</code></strong> — Futures Arena の製品発表のヒーロー。 <code>{colors.primary}</code> の賞金総額ヘッドライン (4,000,000 USDT) を中心とした、上部の <code>{colors.canvas-dark}</code> から下部の <code>{typography.display-lg}</code> までの垂直グラデーション。 <code>{component.button-primary-pill}</code> (「今すぐ参加」) が見出しの下にあります。製品発売イベントの表面でのみ使用されます。他のヒーローに一般化しないでください。</p>
 <h4 class="md-h4">フッター</h4>
-<p>_**`footer-light`** — すべてのページ (暗いキャンバス ページを含む) を閉じる明るい灰色のフッター。背景__CODEBCK_920___ (#fafafa)、テキスト__CODEBCK_921___。デスクトップ上の 6 列のリンク リスト。コミュニティ / 会社概要 / 製品 / ビジネス / サービス / 学習の各列が含まれます。垂直パディング64ピクセル。暗いページに意図的に明るいフッターを配置することは、Binance の最も特徴的なレイアウト選択の 1 つです。視覚的に「マーケティング リセット」の表面でページを閉じます。</p>
+<p><strong><code>footer-light</code></strong> — すべてのページ (暗いキャンバス ページを含む) を閉じる明るい灰色のフッター。背景<code>{colors.surface-soft-light}</code> (#fafafa)、テキスト<code>{colors.body-on-light}</code>。デスクトップ上の 6 列のリンク リスト。コミュニティ / 会社概要 / 製品 / ビジネス / サービス / 学習の各列が含まれます。垂直パディング64ピクセル。暗いページに意図的に明るいフッターを配置することは、Binance の最も特徴的なレイアウト選択の 1 つです。視覚的に「マーケティング リセット」の表面でページを閉じます。</p>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_922___ (Binance Yellow) は、主要なアクション、ブランド主張の見出し、ワードマーク用に予約してください。二次的または装飾的な目的には決して使用しないでください。黄色の希少性がそれを強力にします。</li>
-<li>__CODEBCK_923___ (黄色と黒のテキスト) を、ダーク モードとライト モードの両方で共通のプライマリ CTA として保持します。同じボタンが `` と `` で同じように表示されます。</li>
-<li>__CODEBCK_926___ (緑) および `` (赤) は、明示的な買い/売りまたはロング/ショート アクションにのみ使用してください。これらは価格方向の意味を持っているため、一般的な「確認」または「キャンセル」には決して使用しないでください。</li>
+<li><code>{colors.primary}</code> (Binance Yellow) は、主要なアクション、ブランド主張の見出し、ワードマーク用に予約してください。二次的または装飾的な目的には決して使用しないでください。黄色の希少性がそれを強力にします。</li>
+<li><code>{component.button-primary}</code> (黄色と黒のテキスト) を、ダーク モードとライト モードの両方で共通のプライマリ CTA として保持します。同じボタンが <code>{colors.canvas-dark}</code> と <code>{colors.canvas-light}</code> で同じように表示されます。</li>
+<li><code>{component.button-trading-up}</code> (緑) および <code>{component.button-trading-down}</code> (赤) は、明示的な買い/売りまたはロング/ショート アクションにのみ使用してください。これらは価格方向の意味を持っているため、一般的な「確認」または「キャンセル」には決して使用しないでください。</li>
 <li>_すべての番号に BinancePlex を使用します。価格、出来高、パーセンテージ、統計カウンター - すべて BinancePlex。 BinanceNova をナンバーティッカーに混ぜると、取引プラットフォームの性格が壊れます。</li>
 <li>表面の目的に応じてキャンバス モードを選択します: マーケティング / 製品ショーケース / 取引ダッシュボードの場合はダーク。トランザクションダイアログ (購入/入金/出金/フォーム送信) 用のライトです。</li>
-<li>__CODEBCK_928___ (80 ピクセル) を使用してすべての編集バンドを固定します。 Binance は、広々としたマーケティング サイトよりも密度が高く、80 ピクセルが適切なリズムです。</li>
+<li><code>{spacing.section}</code> (80 ピクセル) を使用してすべての編集バンドを固定します。 Binance は、広々としたマーケティング サイトよりも密度が高く、80 ピクセルが適切なリズムです。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
-<li>_2番目のブランドカラーを導入しないでください。このシステムには 1 つのアクセント (``) があり、拡張するとブランド アイデンティティが薄れます。 Smart Money のターコイズは、システム トークンではなく、単一製品の実験です。</li>
+<li>_2番目のブランドカラーを導入しないでください。このシステムには 1 つのアクセント (<code>{colors.primary}</code>) があり、拡張するとブランド アイデンティティが薄れます。 Smart Money のターコイズは、システム トークンではなく、単一製品の実験です。</li>
 <li>本文テキストや大きな表面の塗りつぶしには黄色を使用しないでください。これは、焦点となる CTA と見出しのみを対象としています。</li>
-<li>_`` / `` をカードの背景の塗りつぶしとして使用しないでください。これらは価格方向のシグナルであり、テキストの色または小さなバッジの塗りつぶしとして表現されます。決してカードの表面として表現されるものではありません。</li>
-<li>表示の重みを軽くしないでください。 `` と `` は意図的にウェイト 700 です。取引プラットフォームではなく、デザイン ポートフォリオとして 400 読み取りになります。</li>
+<li>_<code>{colors.trading-up}</code> / <code>{colors.trading-down}</code> をカードの背景の塗りつぶしとして使用しないでください。これらは価格方向のシグナルであり、テキストの色または小さなバッジの塗りつぶしとして表現されます。決してカードの表面として表現されるものではありません。</li>
+<li>表示の重みを軽くしないでください。 <code>{typography.hero-display}</code> と <code>{typography.display-lg}</code> は意図的にウェイト 700 です。取引プラットフォームではなく、デザイン ポートフォリオとして 400 読み取りになります。</li>
 <li>キャンバスに大気のグラデーション (メッシュ、オーロラ、グロー効果) を追加しないでください。 Binance はカラーブロックのコントラストを信頼しています。雰囲気に深みを加えると、取引プラットフォームの雰囲気が濁ります。</li>
-<li>`` のテキストの色を反転しないでください。 黄色地に黒はシステムの特徴です。黄色地に白い文字はコントラストとブランド認識を失います。</li>
+<li><code>{component.button-primary}</code> のテキストの色を反転しないでください。 黄色地に黒はシステムの特徴です。黄色地に白い文字はコントラストとブランド認識を失います。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 768px | Top nav collapses to hamburger; hero h1 drops from 64px to ~36px; markets table converts to a horizontally-scrollable card list; demo grids drop to 1-up; footer 6 columns wrap to 2 |</p>
-<p>|タブレット | 768–1024ピクセル |上部のナビゲーションは水平のままですが、狭くなり、二次メニュー項目は「その他」ドロップダウンの後ろに隠れます。マーケットテーブル2アップ。価格/機能グリッド 2-up |</p>
-<p>|デスクトップ | 1024–1440ピクセル |すべての主要メニュー項目を備えた完全なトップナビゲーション。 5 列の市場テーブル。 8/4 分割の取引ダッシュボード (チャート + サイド レール) |</p>
-<p>|ワイド | > 1440ピクセル |デスクトップと同じですが、より外側に呼吸するスペースがあります。コンテンツの最大幅は、サーフェスに応じて 1280 ～ 1440 ピクセルに制限されます |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 768px</td><td>Top nav collapses to hamburger; hero h1 drops from 64px to ~36px; markets table converts to a horizontally-scrollable card list; demo grids drop to 1-up; footer 6 columns wrap to 2</td></tr><tr><td>タブレット</td><td>768–1024ピクセル</td><td>上部のナビゲーションは水平のままですが、狭くなり、二次メニュー項目は「その他」ドロップダウンの後ろに隠れます。マーケットテーブル2アップ。価格/機能グリッド 2-up</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>すべての主要メニュー項目を備えた完全なトップナビゲーション。 5 列の市場テーブル。 8/4 分割の取引ダッシュボード (チャート + サイド レール)</td></tr><tr><td>ワイド</td><td>> 1440ピクセル</td><td>デスクトップと同じですが、より外側に呼吸するスペースがあります。コンテンツの最大幅は、サーフェスに応じて 1280 ～ 1440 ピクセルに制限されます</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
-<li>プライマリ CTA は、最小 40 × 40 ピクセル (`` 高さ + パディング) でレンダリングされます。周囲のスペースと合わせて WCAG AAA の 44 × 44 を満たします。</li>
+<li>プライマリ CTA は、最小 40 × 40 ピクセル (<code>{component.button-primary}</code> 高さ + パディング) でレンダリングされます。周囲のスペースと合わせて WCAG AAA の 44 × 44 を満たします。</li>
 <li>購読/インライン アクション ボタンは 28 × 28 で、理想よりも密度が高いですが、業界の取引プラットフォームの標準に一致しています。</li>
 <li>マーケット テーブルのコイン アイコンは 32 × 32 ピクセルで、44 ピクセル以上の有効ターゲットに対して行全体をタップできます。</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>< 768px; the menu opens as a full-screen sheet with the same yellow accent CTAs anchored to the bottom of the sheet.</li> で上部のナビゲーションが折りたたまれてハンバーガーになります
-<li>マーケット テーブルは、モバイル上でコイン ペアごとに水平スクロール可能な 1 枚のカードにリフローされます。</li>
+<li>&lt; 768px; the menu opens as a full-screen sheet with the same yellow accent CTAs anchored to the bottom of the sheet. で上部のナビゲーションが折りたたまれてハンバーガーになります
+</li><li>マーケット テーブルは、モバイル上でコイン ペアごとに水平スクロール可能な 1 枚のカードにリフローされます。</li>
 <li>ヒーローの統計数値 (「3 億 1,600 万人のユーザー」) は、折り返されるのではなく比例して縮小します — Binance の最大の主張は、常に 1 つのブロックとして読み取られる必要があります。</li>
 <li>モバイルでは別の「取引」タブを使用すると、取引ダッシュボードがチャート+サイドレールからチャートのみに切り替わります。</li>
 <li>ライト フッターはすべてのブレークポイントでフルブリードのままであり、別のダーク バリアントに折りたたまれません。</li>
@@ -512,19 +482,19 @@ footer a:hover{color:var(--text)}
 <li>3D コイン スタックのイラストは、切り取られることなく均一に拡大縮小される固定アスペクト比のアセットです。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キーを直接参照します (``、__CODEBCK_937___)。</p>
+<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キーを直接参照します (<code>{component.button-primary}</code>、<code>{component.markets-row}</code>)。</p>
 <p>2.新しいコンポーネントを追加するときは、最初に、それがダーク モード (マーケティング/製品) で動作するかライト モード (トランザクション) で動作するかを決定します。どちらにも同じコンポーネントが表面のトーンを反転して表示されます。</p>
-<p>3.既存のコンポーネントのバリアント (`-active`、__CODEBCK_939___) は、__CODEBCK_940___ の個別のエントリとして存在します。ネストされた状態オブジェクトとしては存在しません。</p>
-<p>4.散文で色、半径、タイポグラフィの役割、または間隔の値が言及されている場合は、どこでも `` を使用してください。</p>
+<p>3.既存のコンポーネントのバリアント (<code>-active</code>、<code>-disabled</code>) は、<code>components:</code> の個別のエントリとして存在します。ネストされた状態オブジェクトとしては存在しません。</p>
+<p>4.散文で色、半径、タイポグラフィの役割、または間隔の値が言及されている場合は、どこでも <code>{token.refs}</code> を使用してください。</p>
 <p>5.決してホバーを文書化しないでください。システムは、デフォルト状態とアクティブ/押された状態のみを文書化します。</p>
 <p>6. Numbers は常に BinancePlex を使用します。コピーは常に BinanceNova を使用します。これらを混在させるとシステム違反となります。</p>
 <p>7. 取引の緑/赤は意味的な価格トークンです。「成功」または「エラー」の一般的な状態に再利用しないでください。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
-<li>デムブラント周波数アナライザーは、__CODEBCK_942___ (明るいヘアライン、カウント 1022) を最高周波数トークンとしてキャプチャしました。ブランドを定義する__CODEBCK_943___ (#FCD535) は、アクセントとしてほとんど使用されないため、出現頻度ははるかに低くなります。そのシステムの役割はスクリーンショットで確認する必要がありました。</li>
+<li>デムブラント周波数アナライザーは、<code>#eaecef</code> (明るいヘアライン、カウント 1022) を最高周波数トークンとしてキャプチャしました。ブランドを定義する<code>{colors.primary}</code> (#FCD535) は、アクセントとしてほとんど使用されないため、出現頻度ははるかに低くなります。そのシステムの役割はスクリーンショットで確認する必要がありました。</li>
 <li>BinanceNova および BinancePlex の重み軸の値は、可変フォント トークンとして形式化されていません。スクリーンショットで観察された静的な重みのみが文書化されています。</li>
 <li>アニメーションと遷移のタイミング (チャートの再描画、価格変更のフラッシュ) は対象外です。</li>
-<li>_`` を超えるフォーム検証状態はデフォルトでは抽出されません。エラー/成功の入力バリアントを確認するには、サインアップまたは注文確認フローが必要です。</li>
+<li>_<code>{component.text-input-on-light}</code> を超えるフォーム検証状態はデフォルトでは抽出されません。エラー/成功の入力バリアントを確認するには、サインアップまたは注文確認フローが必要です。</li>
 <li>_取引ダッシュボード画面 (スポット / 先物 / マージン) は、分析された URL セットに含まれていませんでした。オーダーブック、ローソク足チャートの構成、ポジション管理カードについてはここでは説明しません。</li>
 <li>明るいテーマと暗いテーマの切り替え動作 (ユーザー設定によってトランザクション ページを強制的に暗くできるかどうか) は製品の動作であり、マーケティング画面から抽出されたものではありません。</li>
 </ul></div>
@@ -536,10 +506,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Visual Identity & Brand Recognition</h3>
     <p>What makes Binance's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#FCD535</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
-    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
-    <p>What makes Binance's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#FCD535</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
-    <h3 class="md-h3">Visual Identity & Brand Recognition</h3>
-    <p>What makes Binance's design system memorable is not any single element but the cohesive interaction of its parts. The <strong>#FCD535</strong> brand color, the consistent use of system font across touchpoints, and the predictable component patterns create a recognizable visual language that users come to trust. This kind of systematic brand building is what distinguishes professionally managed design systems from ad-hoc visual decisions. It signals to users that the same care applied to the visual surface extends to the underlying product quality.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/stripe">Stripe Design System</a></li>
@@ -547,7 +515,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/coinbase">Coinbase Design System</a></li>
     <li><a href="/ja/companies/kraken">Kraken Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -570,8 +538,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Binance", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Binance에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Binanceへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -600,8 +568,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

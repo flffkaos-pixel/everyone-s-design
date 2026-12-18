@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>ClickHouse Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A high-performance database interface anchored on near-pure black canvas with electric yellow as the brand voltage. White typography in confident sans, yellow CTAs, and yellow-text stat numbers carry the brand voice across every page. Code blocks and product UI fragments embed directly in dark cards. The yellow + black pairing (and yellow used scarcely as accent) is the system&#x27;s signature — brand " data-ko="브랜드 전압인 일렉트릭 옐로우를 사용하여 거의 순수한 검정색 캔버스에 고정된 고성능 데이터베이스 인터페이스입니다. 자신감 넘치는 산세의 흰색 타이포그래피, 노란색 CTA, 노란색 텍스트 통계 번호는 모든 페이지에서 브랜드 목소리를 전달합니다. 코드 블록 및 제품 UI 조각은 어두운 카드에 직접 포함됩니다. 노란색 + 검정색 조합(악센트로 거의 사용되지 않는 노란색)은 시스템의 시그니처로, 분위기 있는 장식이 없는 브랜드 아이덴티티입니다." data-ja="ブランドボルテージとしてエレクトリックイエローを使用した、ほぼ純粋な黒のキャンバスに固定された高性能データベースインターフェイス。自信に満ちた sans の白いタイポグラフィ、黄色の CTA、黄色のテキストの統計数字が、すべてのページにブランドの声を伝えます。コード ブロックと製品 UI フラグメントはダーク カードに直接埋め込まれます。黄色と黒の組み合わせ (そして黄色はアクセントとしてほとんど使用されていません) がこのシステムの特徴であり、雰囲気のある装飾のないブランド アイデンティティです。">A high-performance database interface anchored on near-pure black canvas with electric yellow as the brand voltage. White typography in confident sans, yellow CTAs, and yellow-text stat numbers carry the brand voice across every page. Code blocks and product UI fragments embed directly in dark cards. The yellow + black pairing (and yellow used scarcely as accent) is the system&#x27;s signature — brand </p>
+    <p class="desc-text" data-lang-content data-en="A high-performance database interface anchored on near-pure black canvas with electric yellow as the brand voltage. White typography in confident sans, yellow CTAs, and yellow-text stat numbers carry the brand voice across every page. Code blocks and product UI fragments embed directly in dark cards." data-ko="브랜드 전압인 일렉트릭 옐로우를 사용하여 거의 순수한 검정색 캔버스에 고정된 고성능 데이터베이스 인터페이스입니다. 자신감 넘치는 산세의 흰색 타이포그래피, 노란색 CTA, 노란색 텍스트 통계 번호는 모든 페이지에서 브랜드 목소리를 전달합니다. 코드 블록 및 제품 UI 조각은 어두운 카드에 직접 포함됩니다. 노란색 + 검정색 조합(악센트로 거의 사용되지 않는 노란색)은 시스템의 시그니처로, 분위기 있는 장식이 없는 브랜드 아이덴티티입니다." data-ja="ブランドボルテージとしてエレクトリックイエローを使用した、ほぼ純粋な黒のキャンバスに固定された高性能データベースインターフェイス。自信に満ちた sans の白いタイポグラフィ、黄色の CTA、黄色のテキストの統計数字が、すべてのページにブランドの声を伝えます。コード ブロックと製品 UI フラグメントはダーク カードに直接埋め込まれます。黄色と黒の組み合わせ (そして黄色はアクセントとしてほとんど使用されていません) がこのシステムの特徴であり、雰囲気のある装飾のないブランド アイデンティティです。">A high-performance database interface anchored on near-pure black canvas with electric yellow as the brand voltage. White typography in confident sans, yellow CTAs, and yellow-text stat numbers carry the brand voice across every page. Code blocks and product UI fragments embed directly in dark cards.</p>
   </div>
 </header>
 
@@ -278,104 +283,83 @@ footer a:hover{color:var(--text)}
   <h2 data-lang="design_philosophy">Design Philosophy</h2>
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
-<p>ClickHouse&#x27;s marketing surface is the highest-contrast interface in the database / data-platform category. The base atmosphere is **near-pure black canvas** (`{colors.canvas}` — #0a0a0a) with **electric yellow** (`{colors.primary}` — #faff69) as the singular brand voltage. The yellow handles every primary CTA, every stat-callout number, every &quot;GET STARTED&quot; badge — used scarcely on individual elements but generously on full-bleed yellow CTA cards. White typography in confident weight-700 sans-serif anchors the editorial body.</p>
-<p>The yellow + black pairing is what makes ClickHouse instantly recognizable. Where Snowflake uses cool blue gradients and Databricks uses red + slate, ClickHouse leans hard into one electric yellow that does all the brand work. Code blocks, terminal output, and product UI fragments embed directly in dark `{colors.surface-card}` (#1a1a1a) cards across every page.</p>
-<p>Type voice runs **Inter** at confident weights — 700 for display headlines (with negative letter-spacing -1 to -2.5px), 600 for sub-titles and buttons, 400 for body. The system has no display-serif counter-voice; everything is one geometric humanist sans, scaled and weighted for hierarchy.</p>
-<p>**Key Characteristics:**</p>
+<p>ClickHouse&#x27;s marketing surface is the highest-contrast interface in the database / data-platform category. The base atmosphere is <strong>near-pure black canvas</strong> (<code>{colors.canvas}</code> — #0a0a0a) with <strong>electric yellow</strong> (<code>{colors.primary}</code> — #faff69) as the singular brand voltage. The yellow handles every primary CTA, every stat-callout number, every &quot;GET STARTED&quot; badge — used scarcely on individual elements but generously on full-bleed yellow CTA cards. White typography in confident weight-700 sans-serif anchors the editorial body.</p>
+<p>The yellow + black pairing is what makes ClickHouse instantly recognizable. Where Snowflake uses cool blue gradients and Databricks uses red + slate, ClickHouse leans hard into one electric yellow that does all the brand work. Code blocks, terminal output, and product UI fragments embed directly in dark <code>{colors.surface-card}</code> (#1a1a1a) cards across every page.</p>
+<p>Type voice runs <strong>Inter</strong> at confident weights — 700 for display headlines (with negative letter-spacing -1 to -2.5px), 600 for sub-titles and buttons, 400 for body. The system has no display-serif counter-voice; everything is one geometric humanist sans, scaled and weighted for hierarchy.</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
-<li>Near-pure black canvas (`{colors.canvas}` — #0a0a0a) with white type. The system has no light-mode marketing surface.</li>
-<li>Electric yellow primary (`{colors.primary}` — #faff69). Used on primary CTAs, large stat-callout numbers (&quot;2.8k+&quot;, &quot;74k+&quot;), and full-bleed yellow CTA bands.</li>
+<li>Near-pure black canvas (<code>{colors.canvas}</code> — #0a0a0a) with white type. The system has no light-mode marketing surface.</li>
+<li>Electric yellow primary (<code>{colors.primary}</code> — #faff69). Used on primary CTAs, large stat-callout numbers (&quot;2.8k+&quot;, &quot;74k+&quot;), and full-bleed yellow CTA bands.</li>
 <li>Inter at weight 700 for display, weight 600 for sub-titles + buttons, weight 400 for body. No serif counterpoint.</li>
-<li>Dark surface cards (`{colors.surface-card}` — #1a1a1a) for feature cards, code windows, and product mockups. Cards barely lighter than canvas — color-block contrast is subtle.</li>
-<li>Code blocks render in JetBrains Mono inside `{colors.surface-card}`. SQL syntax-highlighted in muted blues / yellows / grays.</li>
+<li>Dark surface cards (<code>{colors.surface-card}</code> — #1a1a1a) for feature cards, code windows, and product mockups. Cards barely lighter than canvas — color-block contrast is subtle.</li>
+<li>Code blocks render in JetBrains Mono inside <code>{colors.surface-card}</code>. SQL syntax-highlighted in muted blues / yellows / grays.</li>
 <li>Stat numbers in yellow + sans-700 + huge size carry the credibility moment (&quot;779+&quot;, &quot;2.8k+&quot;, &quot;47k+&quot; community / contributor / star counts).</li>
-<li>Border radius is hierarchical: `{rounded.md}` (8px) for buttons, `{rounded.lg}` (12px) for content cards. No pill except in tag badges.</li>
-<li>Section rhythm `{spacing.section}` (96px) between major editorial bands.</li>
+<li>Border radius is hierarchical: <code>{rounded.md}</code> (8px) for buttons, <code>{rounded.lg}</code> (12px) for content cards. No pill except in tag badges.</li>
+<li>Section rhythm <code>{spacing.section}</code> (96px) between major editorial bands.</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
-<li>**Primary (Electric Yellow)** (`{colors.primary}` — #faff69): The signature brand color. All primary CTA backgrounds, large stat-callout numbers, full-bleed yellow CTA cards. The yellow is the brand.</li>
-<li>**Primary Active** (`{colors.primary-active}` — #e6eb52): Press / hover-darker variant.</li>
-<li>**Primary Disabled** (`{colors.primary-disabled}` — #3a3a1f): Desaturated dark-yellow on dark canvas.</li>
+<li><strong>Primary (Electric Yellow)</strong> (<code>{colors.primary}</code> — #faff69): The signature brand color. All primary CTA backgrounds, large stat-callout numbers, full-bleed yellow CTA cards. The yellow is the brand.</li>
+<li><strong>Primary Active</strong> (<code>{colors.primary-active}</code> — #e6eb52): Press / hover-darker variant.</li>
+<li><strong>Primary Disabled</strong> (<code>{colors.primary-disabled}</code> — #3a3a1f): Desaturated dark-yellow on dark canvas.</li>
 </ul>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Canvas** (`{colors.canvas}` — #0a0a0a): The default page floor. Near-pure black.</li>
-<li>**Surface Soft** (`{colors.surface-soft}` — #121212): Section dividers, very-soft band tints.</li>
-<li>**Surface Card** (`{colors.surface-card}` — #1a1a1a): Feature cards, code windows, product mockups, pricing tier cards.</li>
-<li>**Surface Elevated** (`{colors.surface-elevated}` — #242424): Nested cards inside larger dark cards.</li>
-<li>**Surface Yellow Band** (`{colors.surface-yellow-band}` — #faff69): The yellow CTA card / band fill — same hex as primary.</li>
-<li>**Hairline** (`{colors.hairline}` — #2a2a2a): 1px borders on cards.</li>
-<li>**Hairline Strong** (`{colors.hairline-strong}` — #3a3a3a): Heavier divider on input underlines and emphasis.</li>
+<li><strong>Canvas</strong> (<code>{colors.canvas}</code> — #0a0a0a): The default page floor. Near-pure black.</li>
+<li><strong>Surface Soft</strong> (<code>{colors.surface-soft}</code> — #121212): Section dividers, very-soft band tints.</li>
+<li><strong>Surface Card</strong> (<code>{colors.surface-card}</code> — #1a1a1a): Feature cards, code windows, product mockups, pricing tier cards.</li>
+<li><strong>Surface Elevated</strong> (<code>{colors.surface-elevated}</code> — #242424): Nested cards inside larger dark cards.</li>
+<li><strong>Surface Yellow Band</strong> (<code>{colors.surface-yellow-band}</code> — #faff69): The yellow CTA card / band fill — same hex as primary.</li>
+<li><strong>Hairline</strong> (<code>{colors.hairline}</code> — #2a2a2a): 1px borders on cards.</li>
+<li><strong>Hairline Strong</strong> (<code>{colors.hairline-strong}</code> — #3a3a3a): Heavier divider on input underlines and emphasis.</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**Ink / On Dark** (`{colors.on-dark}` — #ffffff): All headline and primary text.</li>
-<li>**Body** (`{colors.body}` — #cccccc): Default running-text color.</li>
-<li>**Body Strong** (`{colors.body-strong}` — #e6e6e6): Emphasized paragraphs.</li>
-<li>**Muted** (`{colors.muted}` — #888888): Footer links, captions, breadcrumbs.</li>
-<li>**Muted Soft** (`{colors.muted-soft}` — #5a5a5a): Tertiary text — fine print.</li>
-<li>**On Primary / On Yellow** (`{colors.on-primary}` / `{colors.on-yellow}` — #0a0a0a): Black text on yellow CTAs and yellow CTA bands. The high-contrast yellow + black combo is the brand action signal.</li>
+<li><strong>Ink / On Dark</strong> (<code>{colors.on-dark}</code> — #ffffff): All headline and primary text.</li>
+<li><strong>Body</strong> (<code>{colors.body}</code> — #cccccc): Default running-text color.</li>
+<li><strong>Body Strong</strong> (<code>{colors.body-strong}</code> — #e6e6e6): Emphasized paragraphs.</li>
+<li><strong>Muted</strong> (<code>{colors.muted}</code> — #888888): Footer links, captions, breadcrumbs.</li>
+<li><strong>Muted Soft</strong> (<code>{colors.muted-soft}</code> — #5a5a5a): Tertiary text — fine print.</li>
+<li><strong>On Primary / On Yellow</strong> (<code>{colors.on-primary}</code> / <code>{colors.on-yellow}</code> — #0a0a0a): Black text on yellow CTAs and yellow CTA bands. The high-contrast yellow + black combo is the brand action signal.</li>
 </ul>
 <h4 class="md-h4">Semantic / Accent</h4>
 <ul>
-<li>**Accent Emerald** (`{colors.accent-emerald}` — #22c55e): Success states, &quot;active&quot; status indicators in product UI.</li>
-<li>**Accent Rose** (`{colors.accent-rose}` — #ef4444): Error states, &quot;down&quot; indicators.</li>
-<li>**Accent Blue** (`{colors.accent-blue}` — #3b82f6): Info states, code-syntax highlighting.</li>
+<li><strong>Accent Emerald</strong> (<code>{colors.accent-emerald}</code> — #22c55e): Success states, &quot;active&quot; status indicators in product UI.</li>
+<li><strong>Accent Rose</strong> (<code>{colors.accent-rose}</code> — #ef4444): Error states, &quot;down&quot; indicators.</li>
+<li><strong>Accent Blue</strong> (<code>{colors.accent-blue}</code> — #3b82f6): Info states, code-syntax highlighting.</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
-<p>The system runs **Inter** for everything — display, body, navigation, buttons, captions. **JetBrains Mono** handles code blocks. The fallback stack walks `-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif`.</p>
+<p>The system runs <strong>Inter</strong> for everything — display, body, navigation, buttons, captions. <strong>JetBrains Mono</strong> handles code blocks. The fallback stack walks <code>-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code>.</p>
 <p>The single-family approach is deliberate: Inter at weight 700 + 600 + 400 covers the entire hierarchy without needing a serif or display counter-voice. The geometric humanist character of Inter at confident bold weight gives ClickHouse a precise, engineered feel that matches the database&#x27;s performance-first positioning.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.display-xl}` | 72px | 700 | 1.05 | -2.5px | Homepage h1 (&quot;The leading database for AI&quot;) |</p>
-<p>| `{typography.display-lg}` | 56px | 700 | 1.1 | -2px | Section heads |</p>
-<p>| `{typography.display-md}` | 40px | 700 | 1.15 | -1.5px | Sub-section heads, CTA-band heads |</p>
-<p>| `{typography.display-sm}` | 32px | 700 | 1.2 | -1px | Card titles, pricing tier prices |</p>
-<p>| `{typography.title-lg}` | 24px | 700 | 1.3 | -0.3px | Pricing plan names, larger feature titles |</p>
-<p>| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | Card titles, intro paragraphs |</p>
-<p>| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | Small card titles, list labels |</p>
-<p>| `{typography.stat-display}` | 56px | 700 | 1.0 | -1.5px | Stat callouts (&quot;779+&quot;, &quot;47k+&quot;) — ALWAYS yellow |</p>
-<p>| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | Default running-text |</p>
-<p>| `{typography.body-sm}` | 14px | 400 | 1.55 | 0 | Footer body, fine-print |</p>
-<p>| `{typography.caption}` | 13px | 500 | 1.4 | 0 | Badge labels, captions |</p>
-<p>| `{typography.caption-uppercase}` | 12px | 600 | 1.4 | 1.5px | Section labels, &quot;NEW&quot; badges |</p>
-<p>| `{typography.code}` | 14px | 400 | 1.55 | 0 | Code blocks — JetBrains Mono |</p>
-<p>| `{typography.button}` | 14px | 600 | 1.0 | 0 | Standard button labels |</p>
-<p>| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | Top-nav menu items |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>72px</td><td>700</td><td>1.05</td><td>-2.5px</td><td>Homepage h1 (&quot;The leading database for AI&quot;)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56px</td><td>700</td><td>1.1</td><td>-2px</td><td>Section heads</td></tr><tr><td><code>{typography.display-md}</code></td><td>40px</td><td>700</td><td>1.15</td><td>-1.5px</td><td>Sub-section heads, CTA-band heads</td></tr><tr><td><code>{typography.display-sm}</code></td><td>32px</td><td>700</td><td>1.2</td><td>-1px</td><td>Card titles, pricing tier prices</td></tr><tr><td><code>{typography.title-lg}</code></td><td>24px</td><td>700</td><td>1.3</td><td>-0.3px</td><td>Pricing plan names, larger feature titles</td></tr><tr><td><code>{typography.title-md}</code></td><td>18px</td><td>600</td><td>1.4</td><td>0</td><td>Card titles, intro paragraphs</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16px</td><td>600</td><td>1.4</td><td>0</td><td>Small card titles, list labels</td></tr><tr><td><code>{typography.stat-display}</code></td><td>56px</td><td>700</td><td>1.0</td><td>-1.5px</td><td>Stat callouts (&quot;779+&quot;, &quot;47k+&quot;) — ALWAYS yellow</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>Default running-text</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.55</td><td>0</td><td>Footer body, fine-print</td></tr><tr><td><code>{typography.caption}</code></td><td>13px</td><td>500</td><td>1.4</td><td>0</td><td>Badge labels, captions</td></tr><tr><td><code>{typography.caption-uppercase}</code></td><td>12px</td><td>600</td><td>1.4</td><td>1.5px</td><td>Section labels, &quot;NEW&quot; badges</td></tr><tr><td><code>{typography.code}</code></td><td>14px</td><td>400</td><td>1.55</td><td>0</td><td>Code blocks — JetBrains Mono</td></tr><tr><td><code>{typography.button}</code></td><td>14px</td><td>600</td><td>1.0</td><td>0</td><td>Standard button labels</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14px</td><td>500</td><td>1.4</td><td>0</td><td>Top-nav menu items</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
 <p>Display weights stay at 700 across all sizes. Negative letter-spacing (-1 to -2.5px) is essential — Inter at weight 700 without negative tracking reads as too wide / Apple-marketing. The tightened tracking gives ClickHouse the precise, engineered feel.</p>
 <p>Body and labels stay at weights 400 / 500 / 600. The hierarchy is built on size + weight, not on family contrast.</p>
 <h4 class="md-h4">Note on Font Substitutes</h4>
-<p>Inter is open-source and the documented choice. **Söhne** is a close commercial alternative if licensed. **Geist** is another modern alternative.</p>
+<p>Inter is open-source and the documented choice. <strong>Söhne</strong> is a close commercial alternative if licensed. <strong>Geist</strong> is another modern alternative.</p>
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit:** 4px.</li>
-<li>**Tokens:** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.</li>
-<li>**Section padding:** `{spacing.section}` (96px) between major bands.</li>
-<li>**Card internal padding:** `{spacing.xl}` (32px) for feature cards, pricing tiers; `{spacing.lg}` (24px) for code-window cards and event cards.</li>
+<li><strong>Base unit:</strong> 4px.</li>
+<li><strong>Tokens:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>Section padding:</strong> <code>{spacing.section}</code> (96px) between major bands.</li>
+<li><strong>Card internal padding:</strong> <code>{spacing.xl}</code> (32px) for feature cards, pricing tiers; <code>{spacing.lg}</code> (24px) for code-window cards and event cards.</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
-<li>**Max content width:** ~1280px centered.</li>
-<li>**Editorial body:** Single 12-column grid; hero often uses 7/5 split (h1 left, code mockup right).</li>
-<li>**Feature card grids:** 3-up at desktop, 2-up at tablet, 1-up at mobile.</li>
-<li>**Pricing grid:** 3-4 up at desktop, 1-up at mobile.</li>
+<li><strong>Max content width:</strong> ~1280px centered.</li>
+<li><strong>Editorial body:</strong> Single 12-column grid; hero often uses 7/5 split (h1 left, code mockup right).</li>
+<li><strong>Feature card grids:</strong> 3-up at desktop, 2-up at tablet, 1-up at mobile.</li>
+<li><strong>Pricing grid:</strong> 3-4 up at desktop, 1-up at mobile.</li>
 </ul>
 <h4 class="md-h4">Whitespace Philosophy</h4>
 <p>ClickHouse uses dense, slightly-compressed whitespace appropriate for a developer-tooling brand — generous enough to read editorially, tight enough to feel &quot;engineering-grade&quot; rather than &quot;marketing-soft.&quot; Section rhythm at 96px is standard; card internal padding stays at 32px for feature cards.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| Flat | No shadow, no border | Body sections, top nav, hero |</p>
-<p>| Soft hairline | 1px `{colors.hairline}` border | Code-window cards, content cards |</p>
-<p>| Surface card | `{colors.surface-card}` background — no shadow | Feature cards, pricing tiers, event cards |</p>
-<p>| Yellow band | `{colors.primary}` background — no shadow | Full-bleed yellow CTA cards / bands |</p>
-<p>The system uses no drop shadows. Depth comes from the contrast between black canvas and `{colors.surface-card}` (a barely-lighter-than-canvas tone) — the contrast is subtle, more like an &quot;engineering-grade dim panel&quot; than an &quot;elevated card.&quot;</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>Flat</td><td>No shadow, no border</td><td>Body sections, top nav, hero</td></tr><tr><td>Soft hairline</td><td>1px <code>{colors.hairline}</code> border</td><td>Code-window cards, content cards</td></tr><tr><td>Surface card</td><td><code>{colors.surface-card}</code> background — no shadow</td><td>Feature cards, pricing tiers, event cards</td></tr><tr><td>Yellow band</td><td><code>{colors.primary}</code> background — no shadow</td><td>Full-bleed yellow CTA cards / bands</td></tr></tbody></table>
+<p>The system uses no drop shadows. Depth comes from the contrast between black canvas and <code>{colors.surface-card}</code> (a barely-lighter-than-canvas tone) — the contrast is subtle, more like an &quot;engineering-grade dim panel&quot; than an &quot;elevated card.&quot;</p>
 <h4 class="md-h4">Decorative Depth</h4>
 <ul>
 <li>Code-window cards carry their own internal product chrome — line numbers, syntax highlighting, status bars at the bottom — adding visual density without external shadows.</li>
@@ -383,55 +367,48 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.xs}` | 4px | Reserved for badge accents |</p>
-<p>| `{rounded.sm}` | 6px | Small inline buttons |</p>
-<p>| `{rounded.md}` | 8px | Standard CTA buttons, text inputs |</p>
-<p>| `{rounded.lg}` | 12px | Content cards, code-window cards, pricing tiers |</p>
-<p>| `{rounded.pill}` | 9999px | Badge pills |</p>
-<p>| `{rounded.full}` | 9999px / 50% | Avatars, icon buttons |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4px</td><td>Reserved for badge accents</td></tr><tr><td><code>{rounded.sm}</code></td><td>6px</td><td>Small inline buttons</td></tr><tr><td><code>{rounded.md}</code></td><td>8px</td><td>Standard CTA buttons, text inputs</td></tr><tr><td><code>{rounded.lg}</code></td><td>12px</td><td>Content cards, code-window cards, pricing tiers</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999px</td><td>Badge pills</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px / 50%</td><td>Avatars, icon buttons</td></tr></tbody></table>
 <h3 class="md-h3">Components</h3>
 <h4 class="md-h4">Top Navigation</h4>
-<p>**`top-nav`** — Black nav bar pinned to top. 64px tall, `{colors.canvas}` background. Carries the ClickHouse logo + wordmark at left, primary horizontal menu (Product, Use Cases, Pricing, Resources, Customers) center-left, right-side cluster with &quot;Sign in&quot; + &quot;Get Started&quot; `{component.button-primary}` (yellow). Menu items in `{typography.nav-link}` (Inter 14px / 500).</p>
+<p><strong><code>top-nav</code></strong> — Black nav bar pinned to top. 64px tall, <code>{colors.canvas}</code> background. Carries the ClickHouse logo + wordmark at left, primary horizontal menu (Product, Use Cases, Pricing, Resources, Customers) center-left, right-side cluster with &quot;Sign in&quot; + &quot;Get Started&quot; <code>{component.button-primary}</code> (yellow). Menu items in <code>{typography.nav-link}</code> (Inter 14px / 500).</p>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-primary`** — The signature yellow CTA. Background `{colors.primary}` (#faff69), text `{colors.on-primary}` (black), type `{typography.button}` (Inter 14px / 600), padding 12px × 20px, height 40px, rounded `{rounded.md}` (8px). The yellow + black combination is iconic.</p>
-<p>**`button-secondary`** — Dark surface card button. Background `{colors.surface-card}`, text `{colors.on-dark}`, same shape as primary.</p>
-<p>**`button-text-link`** — Inline text button, no background. Used for &quot;Sign in&quot; and inline link CTAs.</p>
-<p>**`text-link`** — Inline body links in `{colors.primary}` (yellow on dark). Underlined.</p>
-<p>**`button-icon-circular`** — 36 × 36 circular icon button on dark.</p>
+<p><strong><code>button-primary</code></strong> — The signature yellow CTA. Background <code>{colors.primary}</code> (#faff69), text <code>{colors.on-primary}</code> (black), type <code>{typography.button}</code> (Inter 14px / 600), padding 12px × 20px, height 40px, rounded <code>{rounded.md}</code> (8px). The yellow + black combination is iconic.</p>
+<p><strong><code>button-secondary</code></strong> — Dark surface card button. Background <code>{colors.surface-card}</code>, text <code>{colors.on-dark}</code>, same shape as primary.</p>
+<p><strong><code>button-text-link</code></strong> — Inline text button, no background. Used for &quot;Sign in&quot; and inline link CTAs.</p>
+<p><strong><code>text-link</code></strong> — Inline body links in <code>{colors.primary}</code> (yellow on dark). Underlined.</p>
+<p><strong><code>button-icon-circular</code></strong> — 36 × 36 circular icon button on dark.</p>
 <h4 class="md-h4">Cards &amp; Containers</h4>
-<p>**`hero-band`** — Black-canvas hero with 7-5 grid: h1 + sub-headline + button row on the left, code-window or product mockup on the right. Vertical padding `{spacing.section}` (96px).</p>
-<p>**`hero-stat-card`** — Yellow stat-display numbers (&quot;779+&quot;, &quot;47k+&quot;) inline on the canvas. No card surface — just yellow text in `{typography.stat-display}` (56px / 700).</p>
-<p>**`feature-card-yellow`** — Full-bleed yellow card (&quot;Built for every modern data challenge&quot;). Background `{colors.primary}`, text `{colors.on-yellow}` (black), rounded `{rounded.lg}` (12px), padding `{spacing.xl}` (32px). The yellow card IS the visual emphasis.</p>
-<p>**`feature-card-dark`** — Standard dark feature card. Background `{colors.surface-card}`, text `{colors.on-dark}`, rounded `{rounded.lg}`, padding `{spacing.xl}` (32px).</p>
-<p>**`code-window-card`** — Dark card showing a SQL code block. Background `{colors.surface-card}`, code in JetBrains Mono with syntax highlighting, rounded `{rounded.lg}`, padding `{spacing.lg}` (24px). Often the hero&#x27;s right-side artifact on developer-focused pages.</p>
-<p>**`product-mockup-card`** — Card showing actual ClickHouse product UI (query editor, dashboard, monitoring panel). Same shape as `{component.feature-card-dark}` but with embedded product chrome inside.</p>
-<p>**`pricing-tier-card`** — Standard tier card. Background `{colors.surface-card}`, rounded `{rounded.lg}`, padding `{spacing.xl}` (32px).</p>
-<p>**`pricing-tier-card-featured`** — The featured tier flips to `{colors.primary}` (yellow). The yellow surface IS the featured signal.</p>
-<p>**`stat-callout`** — Inline yellow stat numbers (&quot;779+&quot;, &quot;2.8k+&quot;, &quot;47k+&quot;). Transparent background, text `{colors.primary}`, type `{typography.stat-display}`. Used as a flat layout block, not a card with surface.</p>
-<p>**`events-card`** — Used on /company/events. Dark card with event title, date in `{typography.caption-uppercase}`, location, and a &quot;Register&quot; CTA. Rounded `{rounded.lg}`, padding `{spacing.lg}`.</p>
-<p>**`customer-logo-strip`** — Horizontal monochrome customer-logo strip. Background `{colors.canvas}`, logos in `{colors.muted}`, vertical padding `{spacing.xl}` (32px).</p>
+<p><strong><code>hero-band</code></strong> — Black-canvas hero with 7-5 grid: h1 + sub-headline + button row on the left, code-window or product mockup on the right. Vertical padding <code>{spacing.section}</code> (96px).</p>
+<p><strong><code>hero-stat-card</code></strong> — Yellow stat-display numbers (&quot;779+&quot;, &quot;47k+&quot;) inline on the canvas. No card surface — just yellow text in <code>{typography.stat-display}</code> (56px / 700).</p>
+<p><strong><code>feature-card-yellow</code></strong> — Full-bleed yellow card (&quot;Built for every modern data challenge&quot;). Background <code>{colors.primary}</code>, text <code>{colors.on-yellow}</code> (black), rounded <code>{rounded.lg}</code> (12px), padding <code>{spacing.xl}</code> (32px). The yellow card IS the visual emphasis.</p>
+<p><strong><code>feature-card-dark</code></strong> — Standard dark feature card. Background <code>{colors.surface-card}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code> (32px).</p>
+<p><strong><code>code-window-card</code></strong> — Dark card showing a SQL code block. Background <code>{colors.surface-card}</code>, code in JetBrains Mono with syntax highlighting, rounded <code>{rounded.lg}</code>, padding <code>{spacing.lg}</code> (24px). Often the hero&#x27;s right-side artifact on developer-focused pages.</p>
+<p><strong><code>product-mockup-card</code></strong> — Card showing actual ClickHouse product UI (query editor, dashboard, monitoring panel). Same shape as <code>{component.feature-card-dark}</code> but with embedded product chrome inside.</p>
+<p><strong><code>pricing-tier-card</code></strong> — Standard tier card. Background <code>{colors.surface-card}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code> (32px).</p>
+<p><strong><code>pricing-tier-card-featured</code></strong> — The featured tier flips to <code>{colors.primary}</code> (yellow). The yellow surface IS the featured signal.</p>
+<p><strong><code>stat-callout</code></strong> — Inline yellow stat numbers (&quot;779+&quot;, &quot;2.8k+&quot;, &quot;47k+&quot;). Transparent background, text <code>{colors.primary}</code>, type <code>{typography.stat-display}</code>. Used as a flat layout block, not a card with surface.</p>
+<p><strong><code>events-card</code></strong> — Used on /company/events. Dark card with event title, date in <code>{typography.caption-uppercase}</code>, location, and a &quot;Register&quot; CTA. Rounded <code>{rounded.lg}</code>, padding <code>{spacing.lg}</code>.</p>
+<p><strong><code>customer-logo-strip</code></strong> — Horizontal monochrome customer-logo strip. Background <code>{colors.canvas}</code>, logos in <code>{colors.muted}</code>, vertical padding <code>{spacing.xl}</code> (32px).</p>
 <h4 class="md-h4">Inputs &amp; Forms</h4>
-<p>**`text-input`** — Dark text input. Background `{colors.surface-card}`, text `{colors.on-dark}`, rounded `{rounded.md}` (8px), padding 10px × 14px, height 40px.</p>
-<p>**`text-input-focused`** — Border thickens to `{colors.primary}` (yellow) for emphasis.</p>
+<p><strong><code>text-input</code></strong> — Dark text input. Background <code>{colors.surface-card}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.md}</code> (8px), padding 10px × 14px, height 40px.</p>
+<p><strong><code>text-input-focused</code></strong> — Border thickens to <code>{colors.primary}</code> (yellow) for emphasis.</p>
 <h4 class="md-h4">Tags / Badges</h4>
-<p>**`badge-pill`** — Small dark pill label. Background `{colors.surface-card}`, text `{colors.on-dark}`, type `{typography.caption}`, rounded `{rounded.pill}`.</p>
-<p>**`badge-yellow`** — Yellow pill for &quot;NEW&quot;, &quot;GET STARTED&quot; emphasis. Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.caption-uppercase}`, rounded `{rounded.pill}`.</p>
+<p><strong><code>badge-pill</code></strong> — Small dark pill label. Background <code>{colors.surface-card}</code>, text <code>{colors.on-dark}</code>, type <code>{typography.caption}</code>, rounded <code>{rounded.pill}</code>.</p>
+<p><strong><code>badge-yellow</code></strong> — Yellow pill for &quot;NEW&quot;, &quot;GET STARTED&quot; emphasis. Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.caption-uppercase}</code>, rounded <code>{rounded.pill}</code>.</p>
 <h4 class="md-h4">Tab / Filter</h4>
-<p>**`category-tab`** + **`category-tab-active`** — Dark tab navigation. Inactive: transparent + muted text. Active: surface-card background + on-dark text. Padding 8px × 14px, rounded `{rounded.md}`.</p>
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — Dark tab navigation. Inactive: transparent + muted text. Active: surface-card background + on-dark text. Padding 8px × 14px, rounded <code>{rounded.md}</code>.</p>
 <h4 class="md-h4">CTA / Footer</h4>
-<p>**`cta-band-yellow`** — A pre-footer &quot;Deploy your way&quot; CTA band. Full yellow fill, black type, rounded `{rounded.lg}`, padding 64px. Carries an h2 in `{typography.display-md}` and a CTA — usually a black-button on the yellow surface.</p>
-<p>**`footer`** — Black footer that closes every page. Background `{colors.canvas}`, text `{colors.muted}`. 4-column link list at desktop covering Product / Use Cases / Resources / Company. Vertical padding 64px. The ClickHouse wordmark sits at the top in `{colors.on-dark}`.</p>
+<p><strong><code>cta-band-yellow</code></strong> — A pre-footer &quot;Deploy your way&quot; CTA band. Full yellow fill, black type, rounded <code>{rounded.lg}</code>, padding 64px. Carries an h2 in <code>{typography.display-md}</code> and a CTA — usually a black-button on the yellow surface.</p>
+<p><strong><code>footer</code></strong> — Black footer that closes every page. Background <code>{colors.canvas}</code>, text <code>{colors.muted}</code>. 4-column link list at desktop covering Product / Use Cases / Resources / Company. Vertical padding 64px. The ClickHouse wordmark sits at the top in <code>{colors.on-dark}</code>.</p>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
 <li>Anchor every page on the black canvas. The yellow + black pairing is the brand voltage.</li>
-<li>Reserve `{colors.primary}` (yellow) for primary CTAs, stat-callout numbers, and full-bleed yellow CTA bands. The yellow&#x27;s scarcity at the element level + abundance at the band level is what makes it powerful.</li>
+<li>Reserve <code>{colors.primary}</code> (yellow) for primary CTAs, stat-callout numbers, and full-bleed yellow CTA bands. The yellow&#x27;s scarcity at the element level + abundance at the band level is what makes it powerful.</li>
 <li>Use Inter at weight 700 for every display headline, with -1 to -2.5px letter-spacing.</li>
-<li>Show actual SQL code blocks inside `{component.code-window-card}` — ClickHouse is a database; show the query, don&#x27;t paint marketing illustrations of queries.</li>
-<li>Use `{component.stat-callout}` numbers to establish credibility (community size, contributors, performance benchmarks). The yellow stat numbers are signature.</li>
-<li>Anchor every band with `{spacing.section}` (96px) vertical rhythm.</li>
+<li>Show actual SQL code blocks inside <code>{component.code-window-card}</code> — ClickHouse is a database; show the query, don&#x27;t paint marketing illustrations of queries.</li>
+<li>Use <code>{component.stat-callout}</code> numbers to establish credibility (community size, contributors, performance benchmarks). The yellow stat numbers are signature.</li>
+<li>Anchor every band with <code>{spacing.section}</code> (96px) vertical rhythm.</li>
 </ul>
 <h4 class="md-h4">Don&#x27;t</h4>
 <ul>
@@ -445,17 +422,12 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| Mobile | &lt; 768px | Hamburger nav; hero h1 72→36px; code-window-card stacks below; feature grids 1-up; pricing 1-up |</p>
-<p>| Tablet | 768–1024px | Top nav tightens; feature cards 2-up; pricing 2-up |</p>
-<p>| Desktop | 1024–1440px | Full top-nav; 3-up feature cards; 3-4 up pricing tiers |</p>
-<p>| Wide | &gt; 1440px | Same as desktop with more breathing room; max content 1280px |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Mobile</td><td>&lt; 768px</td><td>Hamburger nav; hero h1 72→36px; code-window-card stacks below; feature grids 1-up; pricing 1-up</td></tr><tr><td>Tablet</td><td>768–1024px</td><td>Top nav tightens; feature cards 2-up; pricing 2-up</td></tr><tr><td>Desktop</td><td>1024–1440px</td><td>Full top-nav; 3-up feature cards; 3-4 up pricing tiers</td></tr><tr><td>Wide</td><td>&gt; 1440px</td><td>Same as desktop with more breathing room; max content 1280px</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
 <ul>
-<li>`{component.button-primary}` at minimum 40 × 40px.</li>
-<li>`{component.button-icon-circular}` at exactly 36 × 36 — slightly under WCAG 44, visually centered.</li>
-<li>`{component.text-input}` height is 40px.</li>
+<li><code>{component.button-primary}</code> at minimum 40 × 40px.</li>
+<li><code>{component.button-icon-circular}</code> at exactly 36 × 36 — slightly under WCAG 44, visually centered.</li>
+<li><code>{component.text-input}</code> height is 40px.</li>
 </ul>
 <h4 class="md-h4">Collapsing Strategy</h4>
 <ul>
@@ -471,9 +443,9 @@ footer a:hover{color:var(--text)}
 <li>Customer logos in monochrome strip retain native widths; row wraps on mobile.</li>
 </ul>
 <h3 class="md-h3">Iteration Guide</h3>
-<p>1. Focus on ONE component at a time. Reference its YAML key (`{component.code-window-card}`, `{component.pricing-tier-card-featured}`).</p>
-<p>2. Variants of an existing component (`-active`, `-disabled`, `-focused`) live as separate entries.</p>
-<p>3. Use `{token.refs}` everywhere — never inline hex.</p>
+<p>1. Focus on ONE component at a time. Reference its YAML key (<code>{component.code-window-card}</code>, <code>{component.pricing-tier-card-featured}</code>).</p>
+<p>2. Variants of an existing component (<code>-active</code>, <code>-disabled</code>, <code>-focused</code>) live as separate entries.</p>
+<p>3. Use <code>{token.refs}</code> everywhere — never inline hex.</p>
 <p>4. Never document hover. Default and Active/Pressed states only.</p>
 <p>5. Display headlines stay Inter 700 with negative letter-spacing. Body stays Inter 400.</p>
 <p>6. The yellow + black pairing is the brand contract. Don&#x27;t soften with secondary accents.</p>
@@ -483,109 +455,88 @@ footer a:hover{color:var(--text)}
 <li>The exact yellow hex (#faff69) was sampled from the screenshot; ClickHouse may publish an official brand color slightly differently.</li>
 <li>Inter weight axis values beyond 400 / 500 / 600 / 700 are not formalized — only the static weights observed are documented.</li>
 <li>Animation and transition timings (code typewriter effects, stat counter animations) are not in scope.</li>
-<li>Form validation states beyond `{component.text-input-focused}` are not extracted.</li>
+<li>Form validation states beyond <code>{component.text-input-focused}</code> are not extracted.</li>
 <li>The actual ClickHouse Cloud product surface (query console, monitoring dashboards, table browser) shares some tokens with the marketing site but adds many product-specific components that are out of scope.</li>
 <li>The customer logo strip&#x27;s exact opacity / treatment varies — the muted gray is approximate.</li>
 </ul></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
-<p>ClickHouse의 마케팅 표면은 데이터베이스/데이터 플랫폼 카테고리에서 가장 대비가 높은 인터페이스입니다. 기본 분위기는 **순수한 블랙 캔버스**(`` — #0a0a0a)이며, **일렉트릭 옐로우**(`` — #faff69)는 단일 브랜드 전압입니다. 노란색은 모든 기본 CTA, 모든 통계 콜아웃 번호, 모든 "시작하기" 배지를 처리합니다. 개별 요소에는 거의 사용되지 않지만 전체 노란색 CTA 카드에는 넉넉하게 사용됩니다. 자신감 넘치는 700 산세리프체의 흰색 타이포그래피가 편집 본문을 고정시킵니다.</p>
-<p>노란색 + 검정색 조합으로 ClickHouse를 즉시 알아볼 수 있습니다. Snowflake는 멋진 파란색 그라데이션을 사용하고 Databricks는 빨간색 + 슬레이트를 사용하는 반면 ClickHouse는 모든 브랜드 작업을 수행하는 하나의 전기 노란색을 사용합니다. 코드 블록, 터미널 출력 및 제품 UI 조각은 모든 페이지의 어두운 ``(#1a1a1a) 카드에 직접 포함됩니다.</p>
-<p>Type 음성은 확실한 가중치로 **Inter**를 실행합니다. 디스플레이 헤드라인의 경우 700(음수 문자 간격 -1 ~ -2.5px), 부제목 및 버튼의 경우 600, 본문의 경우 400입니다. 시스템에는 디스플레이-세리프 반대 음성이 없습니다. 모든 것이 하나의 기하학적 인본주의적 산세이며, 계층 구조에 따라 크기와 가중치가 적용됩니다.</p>
-<p>**주요 특성:**</p>
+<p>ClickHouse의 마케팅 표면은 데이터베이스/데이터 플랫폼 카테고리에서 가장 대비가 높은 인터페이스입니다. 기본 분위기는 <strong>순수한 블랙 캔버스</strong>(<code>{colors.canvas}</code> — #0a0a0a)이며, <strong>일렉트릭 옐로우</strong>(<code>{colors.primary}</code> — #faff69)는 단일 브랜드 전압입니다. 노란색은 모든 기본 CTA, 모든 통계 콜아웃 번호, 모든 "시작하기" 배지를 처리합니다. 개별 요소에는 거의 사용되지 않지만 전체 노란색 CTA 카드에는 넉넉하게 사용됩니다. 자신감 넘치는 700 산세리프체의 흰색 타이포그래피가 편집 본문을 고정시킵니다.</p>
+<p>노란색 + 검정색 조합으로 ClickHouse를 즉시 알아볼 수 있습니다. Snowflake는 멋진 파란색 그라데이션을 사용하고 Databricks는 빨간색 + 슬레이트를 사용하는 반면 ClickHouse는 모든 브랜드 작업을 수행하는 하나의 전기 노란색을 사용합니다. 코드 블록, 터미널 출력 및 제품 UI 조각은 모든 페이지의 어두운 <code>{colors.surface-card}</code>(#1a1a1a) 카드에 직접 포함됩니다.</p>
+<p>Type 음성은 확실한 가중치로 <strong>Inter</strong>를 실행합니다. 디스플레이 헤드라인의 경우 700(음수 문자 간격 -1 ~ -2.5px), 부제목 및 버튼의 경우 600, 본문의 경우 400입니다. 시스템에는 디스플레이-세리프 반대 음성이 없습니다. 모든 것이 하나의 기하학적 인본주의적 산세이며, 계층 구조에 따라 크기와 가중치가 적용됩니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>순수한 검정색 캔버스(`` — #0a0a0a)에 흰색 문자가 포함되어 있습니다. 시스템에는 라이트 모드 마케팅 화면이 없습니다.</li>
-<li>전기 노란색 기본(`` — #faff69). 기본 CTA, 큰 통계 설명선 번호('2.8k+', '74k+') 및 전체 노란색 CTA 밴드에 사용됩니다.</li>
+<li>순수한 검정색 캔버스(<code>{colors.canvas}</code> — #0a0a0a)에 흰색 문자가 포함되어 있습니다. 시스템에는 라이트 모드 마케팅 화면이 없습니다.</li>
+<li>전기 노란색 기본(<code>{colors.primary}</code> — #faff69). 기본 CTA, 큰 통계 설명선 번호('2.8k+', '74k+') 및 전체 노란색 CTA 밴드에 사용됩니다.</li>
 <li>디스플레이의 무게는 700, 자막 + 버튼의 무게는 600, 본문의 무게는 400입니다. 세리프 대위법이 없습니다.</li>
-<li>기능 카드, 코드 창 및 제품 모형을 위한 어두운 표면 카드(`` — #1a1a1a). 카드는 캔버스보다 거의 가볍습니다. 색상 블록 대비가 미묘합니다.</li>
-<li>코드 블록은 `` 내부의 JetBrains Mono에서 렌더링됩니다. 음소거된 파란색/노란색/회색으로 강조 표시된 SQL 구문입니다.</li>
+<li>기능 카드, 코드 창 및 제품 모형을 위한 어두운 표면 카드(<code>{colors.surface-card}</code> — #1a1a1a). 카드는 캔버스보다 거의 가볍습니다. 색상 블록 대비가 미묘합니다.</li>
+<li>코드 블록은 <code>{colors.surface-card}</code> 내부의 JetBrains Mono에서 렌더링됩니다. 음소거된 파란색/노란색/회색으로 강조 표시된 SQL 구문입니다.</li>
 <li>노란색 통계 번호 + sans-700 + 거대한 크기는 신뢰성을 전달합니다("779+", "2.8k+", "47k+" 커뮤니티/기고자/별 개수).</li>
-<li>테두리 반경은 계층적입니다. 버튼의 경우 ``(8px), 콘텐츠 카드의 경우 ``(12px)입니다. 태그 배지 외에는 알약이 없습니다.</li>
-<li>주요 편집 밴드 간 섹션 리듬 ``(96px).</li>
+<li>테두리 반경은 계층적입니다. 버튼의 경우 <code>{rounded.md}</code>(8px), 콘텐츠 카드의 경우 <code>{rounded.lg}</code>(12px)입니다. 태그 배지 외에는 알약이 없습니다.</li>
+<li>주요 편집 밴드 간 섹션 리듬 <code>{spacing.section}</code>(96px).</li>
 </ul>
 <h3 class="md-h3">색상</h3>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**기본(전기 노란색)** (`` — #faff69): 시그니처 브랜드 색상입니다. 모든 기본 CTA 배경, 큰 통계 설명선 번호, 전체 노란색 CTA 카드. 노란색이 브랜드입니다.</li>
-<li>**기본 활성**(`` — #e6eb52): 누르기/호버-더 어두운 변형.</li>
-<li>**기본 비활성화**(`` — #3a3a1f): 어두운 캔버스에 채도가 낮은 진한 노란색.</li>
+<li><strong>기본(전기 노란색)</strong> (<code>{colors.primary}</code> — #faff69): 시그니처 브랜드 색상입니다. 모든 기본 CTA 배경, 큰 통계 설명선 번호, 전체 노란색 CTA 카드. 노란색이 브랜드입니다.</li>
+<li><strong>기본 활성</strong>(<code>{colors.primary-active}</code> — #e6eb52): 누르기/호버-더 어두운 변형.</li>
+<li><strong>기본 비활성화</strong>(<code>{colors.primary-disabled}</code> — #3a3a1f): 어두운 캔버스에 채도가 낮은 진한 노란색.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스** (`` — #0a0a0a): 기본 페이지 바닥입니다. 거의 순수한 검정색입니다.</li>
-<li>**부드러운 표면**(`` — #121212): 섹션 구분선, 매우 부드러운 밴드 색조.</li>
-<li>**표면 카드**(`` — #1a1a1a): 기능 카드, 코드 창, 제품 모형, 가격 책정 계층 카드.</li>
-<li>**높은 표면**(`` — #242424): 더 크고 어두운 카드 안에 중첩된 카드입니다.</li>
-<li>**표면 노란색 밴드** (`` — #faff69): 노란색 CTA 카드/밴드 채우기 — 기본과 동일한 16진수입니다.</li>
-<li>**가는 선** (`` — #2a2a2a): 카드의 1px 테두리.</li>
-<li>**가는 선 강함** (`` — #3a3a3a): 입력 밑줄과 강조에 대한 더 무거운 구분선.</li>
+<li><strong>캔버스</strong> (<code>{colors.canvas}</code> — #0a0a0a): 기본 페이지 바닥입니다. 거의 순수한 검정색입니다.</li>
+<li><strong>부드러운 표면</strong>(<code>{colors.surface-soft}</code> — #121212): 섹션 구분선, 매우 부드러운 밴드 색조.</li>
+<li><strong>표면 카드</strong>(<code>{colors.surface-card}</code> — #1a1a1a): 기능 카드, 코드 창, 제품 모형, 가격 책정 계층 카드.</li>
+<li><strong>높은 표면</strong>(<code>{colors.surface-elevated}</code> — #242424): 더 크고 어두운 카드 안에 중첩된 카드입니다.</li>
+<li><strong>표면 노란색 밴드</strong> (<code>{colors.surface-yellow-band}</code> — #faff69): 노란색 CTA 카드/밴드 채우기 — 기본과 동일한 16진수입니다.</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — #2a2a2a): 카드의 1px 테두리.</li>
+<li><strong>가는 선 강함</strong> (<code>{colors.hairline-strong}</code> — #3a3a3a): 입력 밑줄과 강조에 대한 더 무거운 구분선.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크/어두운 색**(`` — #ffffff): 모든 헤드라인 및 기본 텍스트.</li>
-<li>**본문**(`` — #cccccc): 기본 실행 텍스트 색상.</li>
-<li>**Body Strong** (`` — #e6e6e6): 강조된 단락.</li>
-<li>**음소거됨**(`` — #888888): 바닥글 링크, 캡션, 탐색경로.</li>
-<li>**음소거 소프트**(`` — #5a5a5a): 3차 텍스트 — 작은 글씨.</li>
-<li>**기본/노란색**(`` / `` — #0a0a0a): 노란색 CTA 및 노란색 CTA 밴드의 검정색 텍스트. 고대비 노란색 + 검정색 조합은 브랜드 행동 신호입니다.</li>
+<li><strong>잉크/어두운 색</strong>(<code>{colors.on-dark}</code> — #ffffff): 모든 헤드라인 및 기본 텍스트.</li>
+<li><strong>본문</strong>(<code>{colors.body}</code> — #cccccc): 기본 실행 텍스트 색상.</li>
+<li><strong>Body Strong</strong> (<code>{colors.body-strong}</code> — #e6e6e6): 강조된 단락.</li>
+<li><strong>음소거됨</strong>(<code>{colors.muted}</code> — #888888): 바닥글 링크, 캡션, 탐색경로.</li>
+<li><strong>음소거 소프트</strong>(<code>{colors.muted-soft}</code> — #5a5a5a): 3차 텍스트 — 작은 글씨.</li>
+<li><strong>기본/노란색</strong>(<code>{colors.on-primary}</code> / <code>{colors.on-yellow}</code> — #0a0a0a): 노란색 CTA 및 노란색 CTA 밴드의 검정색 텍스트. 고대비 노란색 + 검정색 조합은 브랜드 행동 신호입니다.</li>
 </ul>
 <h4 class="md-h4">의미/악센트</h4>
 <ul>
-<li>**액센트 에메랄드**(`` — #22c55e): 성공 상태, 제품 UI의 "활성" 상태 표시기.</li>
-<li>**액센트 로즈**(`` — #ef4444): 오류 상태, "다운" 표시기.</li>
-<li>**액센트 블루**(`` — #3b82f6): 정보 상태, 코드 구문 강조.</li>
+<li><strong>액센트 에메랄드</strong>(<code>{colors.accent-emerald}</code> — #22c55e): 성공 상태, 제품 UI의 "활성" 상태 표시기.</li>
+<li><strong>액센트 로즈</strong>(<code>{colors.accent-rose}</code> — #ef4444): 오류 상태, "다운" 표시기.</li>
+<li><strong>액센트 블루</strong>(<code>{colors.accent-blue}</code> — #3b82f6): 정보 상태, 코드 구문 강조.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>시스템은 디스플레이, 본문, 탐색, 버튼, 캡션 등 모든 항목에 대해 **Inter**를 실행합니다. **JetBrains Mono**는 코드 블록을 처리합니다. 대체 스택이 `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`.</p> 이동합니다.
+<p>시스템은 디스플레이, 본문, 탐색, 버튼, 캡션 등 모든 항목에 대해 <strong>Inter</strong>를 실행합니다. <strong>JetBrains Mono</strong>는 코드 블록을 처리합니다. 대체 스택이 <code>-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code>.</p> 이동합니다.
 <p>단일 패밀리 접근 방식은 의도적입니다. 가중치 700 + 600 + 400의 Inter는 세리프나 반대 목소리를 표시할 필요 없이 전체 계층 구조를 포괄합니다. 자신감 있고 대담한 무게감을 지닌 Inter의 기하학적 인본주의적 캐릭터는 ClickHouse에 데이터베이스의 성능 우선 포지셔닝과 일치하는 정확하고 공학적인 느낌을 줍니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 72px | 700 | 1.05 | -2.5px | 홈페이지 h1 ("AI를 위한 선도적인 데이터베이스") |</p>
-<p>| _`` | 56px | 700 | 1.1 | -2px | 섹션 헤드 |</p>
-<p>| _`` | 40px | 700 | 1.15 | -1.5px | 하위 섹션 헤드, CTA 밴드 헤드 |</p>
-<p>| _`` | 32px | 700 | 1.2 | -1픽셀 | 카드 제목, 가격 등급 가격 |</p>
-<p>| _`` | 24px | 700 | 1.3 | -0.3px | 가격 계획 이름, 더 큰 기능 제목 |</p>
-<p>| _`` | 18px | 600 | 1.4 | 0 | 카드 제목, 소개 단락 |</p>
-<p>| _`` | 16px | 600 | 1.4 | 0 | 작은 카드 제목, 목록 라벨 |</p>
-<p>| _`` | 56px | 700 | 1.0 | -1.5px | 통계 콜아웃("779+", "47k+") — 항상 노란색 |</p>
-<p>| _`` | 16px | 400 | 1.55 | 0 | 기본 실행 텍스트 |</p>
-<p>| _`` | 14px | 400 | 1.55 | 0 | 바닥글 본문, 작은 글씨 |</p>
-<p>| _`` | 13px | 500 | 1.4 | 0 | 배지 라벨, 캡션 |</p>
-<p>| _`` | 12px | 600 | 1.4 | 1.5픽셀 | 섹션 라벨, 'NEW' 배지 |</p>
-<p>| _`` | 14px | 400 | 1.55 | 0 | 코드 블록 — JetBrains Mono |</p>
-<p>| _`` | 14px | 600 | 1.0 | 0 | 표준 버튼 라벨 |</p>
-<p>| _`` | 14px | 500 | 1.4 | 0 | 상단 탐색 메뉴 항목 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xl}</code></td><td>72px</td><td>700</td><td>1.05</td><td>-2.5px</td><td>홈페이지 h1 ("AI를 위한 선도적인 데이터베이스")</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>56px</td><td>700</td><td>1.1</td><td>-2px</td><td>섹션 헤드</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>40px</td><td>700</td><td>1.15</td><td>-1.5px</td><td>하위 섹션 헤드, CTA 밴드 헤드</td></tr><tr><td>_<code>{typography.display-sm}</code></td><td>32px</td><td>700</td><td>1.2</td><td>-1픽셀</td><td>카드 제목, 가격 등급 가격</td></tr><tr><td>_<code>{typography.title-lg}</code></td><td>24px</td><td>700</td><td>1.3</td><td>-0.3px</td><td>가격 계획 이름, 더 큰 기능 제목</td></tr><tr><td>_<code>{typography.title-md}</code></td><td>18px</td><td>600</td><td>1.4</td><td>0</td><td>카드 제목, 소개 단락</td></tr><tr><td>_<code>{typography.title-sm}</code></td><td>16px</td><td>600</td><td>1.4</td><td>0</td><td>작은 카드 제목, 목록 라벨</td></tr><tr><td>_<code>{typography.stat-display}</code></td><td>56px</td><td>700</td><td>1.0</td><td>-1.5px</td><td>통계 콜아웃("779+", "47k+") — 항상 노란색</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>기본 실행 텍스트</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.55</td><td>0</td><td>바닥글 본문, 작은 글씨</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>500</td><td>1.4</td><td>0</td><td>배지 라벨, 캡션</td></tr><tr><td>_<code>{typography.caption-uppercase}</code></td><td>12px</td><td>600</td><td>1.4</td><td>1.5픽셀</td><td>섹션 라벨, 'NEW' 배지</td></tr><tr><td>_<code>{typography.code}</code></td><td>14px</td><td>400</td><td>1.55</td><td>0</td><td>코드 블록 — JetBrains Mono</td></tr><tr><td>_<code>{typography.button}</code></td><td>14px</td><td>600</td><td>1.0</td><td>0</td><td>표준 버튼 라벨</td></tr><tr><td>_<code>{typography.nav-link}</code></td><td>14px</td><td>500</td><td>1.4</td><td>0</td><td>상단 탐색 메뉴 항목</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <p>디스플레이 가중치는 모든 크기에서 700으로 유지됩니다. 음수 문자 간격(-1 ~ -2.5px)은 필수입니다. 음수 추적이 없는 Inter의 무게 700은 너무 넓습니다/Apple 마케팅으로 읽힙니다. 강화된 추적 기능은 ClickHouse에 정확하고 공학적인 느낌을 줍니다.</p>
 <p>본문과 라벨의 가중치는 400/500/600입니다. 계층 구조는 계열 대비가 아닌 크기 + 무게를 기준으로 구성됩니다.</p>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>Inter는 오픈 소스이며 문서화된 선택입니다. **Söhne**은 라이선스가 있는 경우 상업적인 대안이 됩니다. **Geist**는 또 다른 현대적인 대안입니다.</p>
+<p>Inter는 오픈 소스이며 문서화된 선택입니다. <strong>Söhne</strong>은 라이선스가 있는 경우 상업적인 대안이 됩니다. <strong>Geist</strong>는 또 다른 현대적인 대안입니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위:** 4px.</li>
-<li>**토큰:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**섹션 패딩:** ``(96px) 주요 밴드 사이.</li>
-<li>**카드 내부 패딩:** 기능 카드, 가격 등급의 경우 ``(32px); ``(24px) 코드 창 카드 및 이벤트 카드용.</li>
+<li><strong>기본 단위:</strong> 4px.</li>
+<li><strong>토큰:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>섹션 패딩:</strong> <code>{spacing.section}</code>(96px) 주요 밴드 사이.</li>
+<li><strong>카드 내부 패딩:</strong> 기능 카드, 가격 등급의 경우 <code>{spacing.xl}</code>(32px); <code>{spacing.lg}</code>(24px) 코드 창 카드 및 이벤트 카드용.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
-<li>**최대 콘텐츠 너비:** 중앙 중심 ~1280px.</li>
-<li>**편집 본문:** 단일 12열 그리드; Hero는 종종 7/5 분할(왼쪽 h1, 오른쪽 코드 모형)을 사용합니다.</li>
-<li>**기능 카드 그리드:** 데스크톱에서 3업, 태블릿에서 2업, 모바일에서 1업.</li>
-<li>**가격표:** 데스크톱에서는 3~4위, 모바일에서는 1위입니다.</li>
+<li><strong>최대 콘텐츠 너비:</strong> 중앙 중심 ~1280px.</li>
+<li><strong>편집 본문:</strong> 단일 12열 그리드; Hero는 종종 7/5 분할(왼쪽 h1, 오른쪽 코드 모형)을 사용합니다.</li>
+<li><strong>기능 카드 그리드:</strong> 데스크톱에서 3업, 태블릿에서 2업, 모바일에서 1업.</li>
+<li><strong>가격표:</strong> 데스크톱에서는 3~4위, 모바일에서는 1위입니다.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
 <p>ClickHouse는 개발자 도구 브랜드에 적합한 조밀하고 약간 압축된 공백을 사용합니다. 이는 편집 내용을 읽을 수 있을 만큼 넉넉하고 "소프트 마케팅"보다는 "엔지니어링 수준"을 느낄 수 있을 만큼 촘촘합니다. 96px의 섹션 리듬이 표준입니다. 기능 카드의 경우 카드 내부 패딩은 32px로 유지됩니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | Use |</p>
-<p>|---|---|---|</p>
-<p>| 플랫 | 그림자 없음, 테두리 없음 | 본문 섹션, 상단 탐색, 히어로 |</p>
-<p>| 부드러운 헤어라인 | 1px `` 테두리 | 코드 창 카드, 콘텐츠 카드 |</p>
-<p>| 표면 카드 | `` 배경 - 그림자 없음 | 기능 카드, 가격 책정 계층, 이벤트 카드 |</p>
-<p>| 노란색 밴드 | `` 배경 — 그림자 없음 | 풀블리드 노란색 CTA 카드/밴드 |</p>
-<p>시스템은 그림자를 사용하지 않습니다. 깊이는 검은색 캔버스와 ``(캔버스보다 거의 가벼운 톤) 사이의 대비에서 비롯됩니다. 대비는 미묘하여 '높은 카드'라기보다는 '엔지니어링 수준의 희미한 패널'에 더 가깝습니다.</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>Use</th></tr></thead><tbody><tr><td>플랫</td><td>그림자 없음, 테두리 없음</td><td>본문 섹션, 상단 탐색, 히어로</td></tr><tr><td>부드러운 헤어라인</td><td>1px <code>{colors.hairline}</code> 테두리</td><td>코드 창 카드, 콘텐츠 카드</td></tr><tr><td>표면 카드</td><td><code>{colors.surface-card}</code> 배경 - 그림자 없음</td><td>기능 카드, 가격 책정 계층, 이벤트 카드</td></tr><tr><td>노란색 밴드</td><td><code>{colors.primary}</code> 배경 — 그림자 없음</td><td>풀블리드 노란색 CTA 카드/밴드</td></tr></tbody></table>
+<p>시스템은 그림자를 사용하지 않습니다. 깊이는 검은색 캔버스와 <code>{colors.surface-card}</code>(캔버스보다 거의 가벼운 톤) 사이의 대비에서 비롯됩니다. 대비는 미묘하여 '높은 카드'라기보다는 '엔지니어링 수준의 희미한 패널'에 더 가깝습니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
 <li>코드 창 카드에는 자체 내부 제품 크롬(줄 번호, 구문 강조, 하단 상태 표시줄)이 있어 외부 그림자 없이 시각적 밀도를 추가합니다.</li>
@@ -593,55 +544,48 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 배지 악센트용으로 예약됨 |</p>
-<p>| _`` | 6픽셀 | 작은 인라인 버튼 |</p>
-<p>| _`` | 8픽셀 | 표준 CTA 버튼, 텍스트 입력 |</p>
-<p>| _`` | 12px | 콘텐츠 카드, 코드 창 카드, 가격 책정 계층 |</p>
-<p>| _`` | 9999px | 배지 알약 |</p>
-<p>| _`` | 9999px / 50% | 아바타, 아이콘 버튼 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>배지 악센트용으로 예약됨</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>작은 인라인 버튼</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>표준 CTA 버튼, 텍스트 입력</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>콘텐츠 카드, 코드 창 카드, 가격 책정 계층</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>배지 알약</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px / 50%</td><td>아바타, 아이콘 버튼</td></tr></tbody></table>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">상단 탐색</h4>
-<p>**`top-nav`** — 상단에 고정된 검은색 탐색 모음. 높이 64px, `` 배경. 왼쪽에 ClickHouse 로고 + 워드마크가 있고, 기본 수평 메뉴(제품, 사용 사례, 가격, 리소스, 고객)는 중앙 왼쪽, 오른쪽 클러스터에는 "로그인" + "시작하기" ``(노란색)이 있습니다. ``(Inter 14px / 500).</p>의 메뉴 항목
+<p><strong><code>top-nav</code></strong> — 상단에 고정된 검은색 탐색 모음. 높이 64px, <code>{colors.canvas}</code> 배경. 왼쪽에 ClickHouse 로고 + 워드마크가 있고, 기본 수평 메뉴(제품, 사용 사례, 가격, 리소스, 고객)는 중앙 왼쪽, 오른쪽 클러스터에는 "로그인" + "시작하기" <code>{component.button-primary}</code>(노란색)이 있습니다. <code>{typography.nav-link}</code>(Inter 14px / 500).</p>의 메뉴 항목
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 시그니처 노란색 CTA입니다. 배경 ``(#faff69), 텍스트 ``(검은색), 유형 ``(Inter 14px/600), 패딩 12px × 20px, 높이 40px, 반올림 ``(8px). 노란색 + 검정색 조합이 상징적입니다.</p>
-<p>**`button-secondary`** — 어두운 표면 카드 버튼. 배경 ``, 텍스트 ``, 기본과 동일한 모양.</p>
-<p>**`button-text-link`** — 인라인 텍스트 버튼, 배경 없음. "로그인" 및 인라인 링크 CTA에 사용됩니다.</p>
-<p>**`text-link`** — ``의 인라인 본문 링크(어두운 바탕에 노란색). 밑줄이 그어져 있습니다.</p>
-<p>**`button-icon-circular`** — 어두운 색상의 36 × 36 원형 아이콘 버튼.</p>
+<p><strong><code>button-primary</code></strong> — 시그니처 노란색 CTA입니다. 배경 <code>{colors.primary}</code>(#faff69), 텍스트 <code>{colors.on-primary}</code>(검은색), 유형 <code>{typography.button}</code>(Inter 14px/600), 패딩 12px × 20px, 높이 40px, 반올림 <code>{rounded.md}</code>(8px). 노란색 + 검정색 조합이 상징적입니다.</p>
+<p><strong><code>button-secondary</code></strong> — 어두운 표면 카드 버튼. 배경 <code>{colors.surface-card}</code>, 텍스트 <code>{colors.on-dark}</code>, 기본과 동일한 모양.</p>
+<p><strong><code>button-text-link</code></strong> — 인라인 텍스트 버튼, 배경 없음. "로그인" 및 인라인 링크 CTA에 사용됩니다.</p>
+<p><strong><code>text-link</code></strong> — <code>{colors.primary}</code>의 인라인 본문 링크(어두운 바탕에 노란색). 밑줄이 그어져 있습니다.</p>
+<p><strong><code>button-icon-circular</code></strong> — 어두운 색상의 36 × 36 원형 아이콘 버튼.</p>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>_**`hero-band`** — 7-5 그리드가 있는 검은색 캔버스 히어로: h1 + 하위 헤드라인 + 왼쪽의 버튼 행, 오른쪽의 코드 창 또는 제품 모형. 수직 패딩 `` (96px).</p>
-<p>_**`hero-stat-card`** — 캔버스에 노란색 통계 표시 숫자("779+", "47k+")가 인라인으로 표시됩니다. 카드 표면 없음 - ``(56px / 700).</p>의 노란색 텍스트만 있음
-<p>**`feature-card-yellow`** — 풀 블리드 옐로 카드("모든 최신 데이터 문제를 위해 제작됨"). 배경 ``, 텍스트 ``(검은색), 둥근 ``(12px), 패딩 ``(32px). 노란색 카드는 시각적 강조점입니다.</p>
-<p>**`feature-card-dark`** — 표준 다크 기능 카드. 배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``(32px).</p>
-<p>**`code-window-card`** — SQL 코드 블록을 표시하는 어두운 카드입니다. 배경 ``, 구문 강조가 포함된 JetBrains Mono의 코드, 반올림 ``, 패딩 ``(24px). 개발자 중심 페이지에서 영웅의 오른쪽 아티팩트가 나타나는 경우가 많습니다.</p>
-<p>_**`product-mockup-card`** — 실제 ClickHouse 제품 UI(쿼리 편집기, 대시보드, 모니터링 패널)를 보여주는 카드입니다. ``과 모양은 동일하지만 내부에 제품 크롬이 내장되어 있습니다.</p>
-<p>**`pricing-tier-card`** — 표준 등급 카드. 배경 ``, 둥근 ``, 패딩 ``(32px).</p>
-<p>_**`pricing-tier-card-featured`** — 추천 계층이 ``(노란색)으로 변경됩니다. 노란색 표면은 주요 신호입니다.</p>
-<p>_**`stat-callout`** — 인라인 노란색 통계 번호("779+", "2.8k+", "47k+"). 투명한 배경, 텍스트 ``, ``을 입력하세요. 표면이 있는 카드가 아닌 평면 레이아웃 블록으로 사용됩니다.</p>
-<p>**`events-card`** — /company/events에 사용됩니다. 이벤트 제목, 날짜(``), 위치, '등록' CTA가 포함된 어두운 카드입니다. 반올림 ``, 패딩 ``.</p>
-<p>**`customer-logo-strip`** — 가로 흑백 고객 로고 스트립. 배경 ``, 로고 ``, 세로 패딩 ``(32px).</p>
+<p><strong><code>hero-band</code></strong> — 7-5 그리드가 있는 검은색 캔버스 히어로: h1 + 하위 헤드라인 + 왼쪽의 버튼 행, 오른쪽의 코드 창 또는 제품 모형. 수직 패딩 <code>{spacing.section}</code> (96px).</p>
+<p><strong><code>hero-stat-card</code></strong> — 캔버스에 노란색 통계 표시 숫자("779+", "47k+")가 인라인으로 표시됩니다. 카드 표면 없음 - <code>{typography.stat-display}</code>(56px / 700).</p>의 노란색 텍스트만 있음
+<p><strong><code>feature-card-yellow</code></strong> — 풀 블리드 옐로 카드("모든 최신 데이터 문제를 위해 제작됨"). 배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-yellow}</code>(검은색), 둥근 <code>{rounded.lg}</code>(12px), 패딩 <code>{spacing.xl}</code>(32px). 노란색 카드는 시각적 강조점입니다.</p>
+<p><strong><code>feature-card-dark</code></strong> — 표준 다크 기능 카드. 배경 <code>{colors.surface-card}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>(32px).</p>
+<p><strong><code>code-window-card</code></strong> — SQL 코드 블록을 표시하는 어두운 카드입니다. 배경 <code>{colors.surface-card}</code>, 구문 강조가 포함된 JetBrains Mono의 코드, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>(24px). 개발자 중심 페이지에서 영웅의 오른쪽 아티팩트가 나타나는 경우가 많습니다.</p>
+<p><strong><code>product-mockup-card</code></strong> — 실제 ClickHouse 제품 UI(쿼리 편집기, 대시보드, 모니터링 패널)를 보여주는 카드입니다. <code>{component.feature-card-dark}</code>과 모양은 동일하지만 내부에 제품 크롬이 내장되어 있습니다.</p>
+<p><strong><code>pricing-tier-card</code></strong> — 표준 등급 카드. 배경 <code>{colors.surface-card}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>(32px).</p>
+<p><strong><code>pricing-tier-card-featured</code></strong> — 추천 계층이 <code>{colors.primary}</code>(노란색)으로 변경됩니다. 노란색 표면은 주요 신호입니다.</p>
+<p><strong><code>stat-callout</code></strong> — 인라인 노란색 통계 번호("779+", "2.8k+", "47k+"). 투명한 배경, 텍스트 <code>{colors.primary}</code>, <code>{typography.stat-display}</code>을 입력하세요. 표면이 있는 카드가 아닌 평면 레이아웃 블록으로 사용됩니다.</p>
+<p><strong><code>events-card</code></strong> — /company/events에 사용됩니다. 이벤트 제목, 날짜(<code>{typography.caption-uppercase}</code>), 위치, '등록' CTA가 포함된 어두운 카드입니다. 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>.</p>
+<p><strong><code>customer-logo-strip</code></strong> — 가로 흑백 고객 로고 스트립. 배경 <code>{colors.canvas}</code>, 로고 <code>{colors.muted}</code>, 세로 패딩 <code>{spacing.xl}</code>(32px).</p>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 어두운 텍스트 입력. 배경 ``, 텍스트 ``, 반올림 ``(8px), 패딩 10px × 14px, 높이 40px.</p>
-<p>**`text-input-focused`** — 강조를 위해 테두리가 ``(노란색)으로 두꺼워집니다.</p>
+<p><strong><code>text-input</code></strong> — 어두운 텍스트 입력. 배경 <code>{colors.surface-card}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.md}</code>(8px), 패딩 10px × 14px, 높이 40px.</p>
+<p><strong><code>text-input-focused</code></strong> — 강조를 위해 테두리가 <code>{colors.primary}</code>(노란색)으로 두꺼워집니다.</p>
 <h4 class="md-h4">태그/배지</h4>
-<p>_**`badge-pill`** — 작고 어두운 알약 라벨. 배경 ``, 텍스트 ``, 유형 ``, 반올림 ``.</p>
-<p>**`badge-yellow`** — "NEW", "GET STARTED" 강조를 의미하는 노란색 알약입니다. 배경 ``, 텍스트 ``, 유형 ``, 반올림 ``.</p>
+<p><strong><code>badge-pill</code></strong> — 작고 어두운 알약 라벨. 배경 <code>{colors.surface-card}</code>, 텍스트 <code>{colors.on-dark}</code>, 유형 <code>{typography.caption}</code>, 반올림 <code>{rounded.pill}</code>.</p>
+<p><strong><code>badge-yellow</code></strong> — "NEW", "GET STARTED" 강조를 의미하는 노란색 알약입니다. 배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.caption-uppercase}</code>, 반올림 <code>{rounded.pill}</code>.</p>
 <h4 class="md-h4">탭/필터</h4>
-<p>**`category-tab`** + **`category-tab-active`** — 어두운 탭 탐색. 비활성: 투명 + 음소거된 텍스트. 활성: 표면 카드 배경 + 어두운 텍스트. 패딩 8px × 14px, 반올림 ``.</p>
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — 어두운 탭 탐색. 비활성: 투명 + 음소거된 텍스트. 활성: 표면 카드 배경 + 어두운 텍스트. 패딩 8px × 14px, 반올림 <code>{rounded.md}</code>.</p>
 <h4 class="md-h4">CTA/바닥글</h4>
-<p>**`cta-band-yellow`** — 바닥글 앞부분의 '자신만의 방식으로 배포' CTA 밴드입니다. 전체 노란색 채우기, 검정색 유형, 둥근 ``, 패딩 64px. ``에 h2와 CTA를 전달합니다. 일반적으로 노란색 표면에 검은색 버튼이 있습니다.</p>
-<p>**`footer`** — 모든 페이지를 닫는 검은색 바닥글입니다. 배경 ``, 텍스트 ``. 제품/사용 사례/자원/회사를 다루는 데스크탑의 4열 링크 목록입니다. 수직 패딩 64px. ClickHouse 워드마크는 ``.</p>의 상단에 있습니다.
+<p><strong><code>cta-band-yellow</code></strong> — 바닥글 앞부분의 '자신만의 방식으로 배포' CTA 밴드입니다. 전체 노란색 채우기, 검정색 유형, 둥근 <code>{rounded.lg}</code>, 패딩 64px. <code>{typography.display-md}</code>에 h2와 CTA를 전달합니다. 일반적으로 노란색 표면에 검은색 버튼이 있습니다.</p>
+<p><strong><code>footer</code></strong> — 모든 페이지를 닫는 검은색 바닥글입니다. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.muted}</code>. 제품/사용 사례/자원/회사를 다루는 데스크탑의 4열 링크 목록입니다. 수직 패딩 64px. ClickHouse 워드마크는 <code>{colors.on-dark}</code>.</p>의 상단에 있습니다.
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하세요</h4>
 <ul>
 <li>모든 페이지를 검은색 캔버스에 고정하세요. 노란색 + 검정색 페어링은 브랜드 전압입니다.</li>
-<li>기본 CTA, 통계 콜아웃 번호 및 풀 블리드 노란색 CTA 밴드용으로 ``(노란색)을 예약하세요. 노란색은 요소 수준에서는 희소하고 밴드 수준에서는 풍부하기 때문에 강력합니다.</li>
+<li>기본 CTA, 통계 콜아웃 번호 및 풀 블리드 노란색 CTA 밴드용으로 <code>{colors.primary}</code>(노란색)을 예약하세요. 노란색은 요소 수준에서는 희소하고 밴드 수준에서는 풍부하기 때문에 강력합니다.</li>
 <li>모든 디스플레이 헤드라인에 대해 가중치 700의 Inter를 사용하고 문자 간격은 -1~-2.5px입니다.</li>
-<li>내부에 실제 SQL 코드 블록 표시 `` — ClickHouse는 데이터베이스입니다. 검색어를 표시하고 검색어에 대한 마케팅 예시를 그리지 마십시오.</li>
-<li>신뢰도를 구축하려면 `` 숫자를 사용하세요(커뮤니티 규모, 기여자, 성능 벤치마크). 노란색 통계 번호는 서명입니다.</li>
-<li>``(96px) 수직 리듬으로 모든 밴드를 고정하세요.</li>
+<li>내부에 실제 SQL 코드 블록 표시 <code>{component.code-window-card}</code> — ClickHouse는 데이터베이스입니다. 검색어를 표시하고 검색어에 대한 마케팅 예시를 그리지 마십시오.</li>
+<li>신뢰도를 구축하려면 <code>{component.stat-callout}</code> 숫자를 사용하세요(커뮤니티 규모, 기여자, 성능 벤치마크). 노란색 통계 번호는 서명입니다.</li>
+<li><code>{spacing.section}</code>(96px) 수직 리듬으로 모든 밴드를 고정하세요.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
@@ -655,22 +599,17 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일 | _< 768px | Hamburger nav; hero h1 72→36px; code-window-card stacks below; feature grids 1-up; pricing 1-up |</p>
-<p>| 태블릿 | 768~1024px | 상단 탐색이 강화됩니다. 기능 카드 2개; 2업 가격 |</p>
-<p>| 데스크탑 | 1024~1440px | 전체 상단 탐색; 3업 기능 카드; 3~4단계 가격 책정 |</p>
-<p>| 와이드 | > 1440px | 더 많은 호흡 공간을 갖춘 데스크탑과 동일합니다. 최대 콘텐츠 1280px |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>_&lt; 768px</td><td>Hamburger nav; hero h1 72→36px; code-window-card stacks below; feature grids 1-up; pricing 1-up</td></tr><tr><td>태블릿</td><td>768~1024px</td><td>상단 탐색이 강화됩니다. 기능 카드 2개; 2업 가격</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>전체 상단 탐색; 3업 기능 카드; 3~4단계 가격 책정</td></tr><tr><td>와이드</td><td>> 1440px</td><td>더 많은 호흡 공간을 갖춘 데스크탑과 동일합니다. 최대 콘텐츠 1280px</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
-<li>`` 최소 40 × 40px.</li>
-<li>`` 정확히 36 × 36 — WCAG 44보다 약간 아래, 시각적으로 중앙에 위치.</li>
-<li>`` 높이는 40픽셀입니다.</li>
+<li><code>{component.button-primary}</code> 최소 40 × 40px.</li>
+<li><code>{component.button-icon-circular}</code> 정확히 36 × 36 — WCAG 44보다 약간 아래, 시각적으로 중앙에 위치.</li>
+<li><code>{component.text-input}</code> 높이는 40픽셀입니다.</li>
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>상단 탐색 메뉴가 < 768px.</li>의 햄버거로 접힙니다.
-<li>Hero 7-5 그리드 → 모바일의 단일 열.</li>
+<li>상단 탐색 메뉴가 &lt; 768px.의 햄버거로 접힙니다.
+</li><li>Hero 7-5 그리드 → 모바일의 단일 열.</li>
 <li>기능 카드 그리드는 크기를 조정하는 대신 열을 줄입니다.</li>
 <li>코드 창 카드는 글꼴 크기를 유지합니다. 모바일에서 카드 내부의 가로 스크롤입니다.</li>
 <li>가격 등급 카드 축소 4 → 2 → 1; 추천 계층 노란색은 뚜렷하게 유지됩니다.</li>
@@ -681,9 +620,9 @@ footer a:hover{color:var(--text)}
 <li>단색 스트립의 고객 로고는 기본 너비를 유지합니다. 모바일에서는 행이 줄바꿈됩니다.</li>
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
-<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 키(``, ``)를 참조합니다.</p>
-<p>2. 기존 구성 요소의 변형(`-active`, `-disabled`, `-focused`)은 별도의 항목으로 표시됩니다.</p>
-<p>3. 어디에서나 __CODEBCK_709___을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
+<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 키(<code>{component.code-window-card}</code>, <code>{component.pricing-tier-card-featured}</code>)를 참조합니다.</p>
+<p>2. 기존 구성 요소의 변형(<code>-active</code>, <code>-disabled</code>, <code>-focused</code>)은 별도의 항목으로 표시됩니다.</p>
+<p>3. 어디에서나 <code>{token.refs}</code>을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
 <p>4. 문서에 마우스를 올리지 마세요. 기본 및 활성/누름 상태만 해당됩니다.</p>
 <p>5. 디스플레이 헤드라인은 음수 문자 간격으로 Inter 700을 유지합니다. 바디 스테이 인터 400.</p>
 <p>6. 노란색 + 검정색 페어링은 브랜드 계약입니다. 보조 악센트로 부드럽게 표현하지 마세요.</p>
@@ -693,109 +632,88 @@ footer a:hover{color:var(--text)}
 <li>정확한 노란색 16진수(#faff69)는 스크린샷에서 샘플링되었습니다. ClickHouse는 공식 브랜드 색상을 약간 다르게 게시할 수 있습니다.</li>
 <li>400/500/600/700을 초과하는 중량 축 간 값은 공식화되지 않습니다. 관찰된 정적 중량만 문서화됩니다.</li>
 <li>애니메이션 및 전환 타이밍(코드 타자기 효과, 통계 카운터 애니메이션)은 범위에 포함되지 않습니다.</li>
-<li>`` 이후의 양식 유효성 검사 상태는 추출되지 않습니다.</li>
+<li><code>{component.text-input-focused}</code> 이후의 양식 유효성 검사 상태는 추출되지 않습니다.</li>
 <li>실제 ClickHouse Cloud 제품 표면(쿼리 콘솔, 모니터링 대시보드, 테이블 브라우저)은 마케팅 사이트와 일부 토큰을 공유하지만 범위를 벗어나는 많은 제품별 구성 요소를 추가합니다.</li>
 <li>고객 로고 스트립의 정확한 불투명도/처리는 다양합니다. 음소거된 회색은 대략적인 것입니다.</li>
 </ul></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
-<p>ClickHouse のマーケティング サーフェスは、データベース/データ プラットフォーム カテゴリで最もコントラストの高いインターフェイスです。基本的な雰囲気は、**ほぼ純粋な黒のキャンバス** (`` — #0a0a0a) で、**エレクトリック イエロー** (`` — #faff69) が特異なブランド ボルテージです。黄色は、すべての主要な CTA、すべての統計コールアウト番号、すべての「GET STARTED」バッジを処理します。個々の要素ではほとんど使用されませんが、フルブリードの黄色の CTA カードでは惜しみなく使用されます。自信に満ちたウェイト 700 サンセリフの白いタイポグラフィーが編集本文を強調しています。</p>
-<p>_黄色と黒の組み合わせにより、ClickHouse はすぐに認識できます。 Snowflake がクールな青のグラデーションを使用し、Databricks が赤 + スレートを使用しているのに対し、ClickHouse はブランドのすべての仕事を行う 1 つの電気的な黄色に重点を置いています。コード ブロック、ターミナル出力、および製品 UI フラグメントは、すべてのページにわたってダーク `` (#1a1a1a) カードに直接埋め込まれます。</p>
-<p>タイプ音声は、信頼できる重みで **Inter** を実行します。表示見出し (負の文字間隔 -1 ～ -2.5px) に 700、サブタイトルとボタンに 600、本文に 400。このシステムにはディスプレイセリフのカウンターボイスはありません。すべてが 1 つの幾何学的ヒューマニストであり、階層に合わせてスケールおよび重み付けされています。</p>
-<p>**主な特徴:**</p>
+<p>ClickHouse のマーケティング サーフェスは、データベース/データ プラットフォーム カテゴリで最もコントラストの高いインターフェイスです。基本的な雰囲気は、<strong>ほぼ純粋な黒のキャンバス</strong> (<code>{colors.canvas}</code> — #0a0a0a) で、<strong>エレクトリック イエロー</strong> (<code>{colors.primary}</code> — #faff69) が特異なブランド ボルテージです。黄色は、すべての主要な CTA、すべての統計コールアウト番号、すべての「GET STARTED」バッジを処理します。個々の要素ではほとんど使用されませんが、フルブリードの黄色の CTA カードでは惜しみなく使用されます。自信に満ちたウェイト 700 サンセリフの白いタイポグラフィーが編集本文を強調しています。</p>
+<p>_黄色と黒の組み合わせにより、ClickHouse はすぐに認識できます。 Snowflake がクールな青のグラデーションを使用し、Databricks が赤 + スレートを使用しているのに対し、ClickHouse はブランドのすべての仕事を行う 1 つの電気的な黄色に重点を置いています。コード ブロック、ターミナル出力、および製品 UI フラグメントは、すべてのページにわたってダーク <code>{colors.surface-card}</code> (#1a1a1a) カードに直接埋め込まれます。</p>
+<p>タイプ音声は、信頼できる重みで <strong>Inter</strong> を実行します。表示見出し (負の文字間隔 -1 ～ -2.5px) に 700、サブタイトルとボタンに 600、本文に 400。このシステムにはディスプレイセリフのカウンターボイスはありません。すべてが 1 つの幾何学的ヒューマニストであり、階層に合わせてスケールおよび重み付けされています。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>ほぼ純黒のキャンバス (`` — #0a0a0a) と白のタイプ。このシステムにはライトモードのマーケティング面はありません。</li>
-<li>エレクトリックイエローの原色 (`` — #faff69)。プライマリ CTA、大きな統計コールアウト番号 (「2.8k+」、「74k+」)、およびフルブリードの黄色の CTA バンドで使用されます。</li>
+<li>ほぼ純黒のキャンバス (<code>{colors.canvas}</code> — #0a0a0a) と白のタイプ。このシステムにはライトモードのマーケティング面はありません。</li>
+<li>エレクトリックイエローの原色 (<code>{colors.primary}</code> — #faff69)。プライマリ CTA、大きな統計コールアウト番号 (「2.8k+」、「74k+」)、およびフルブリードの黄色の CTA バンドで使用されます。</li>
 <li>_ディスプレイのウェイト 700、字幕 + ボタンのウェイト 600、本文のウェイト 400 のインター。セリフの対位法はありません。</li>
-<li>フィーチャー カード、コード ウィンドウ、製品モックアップ用のダーク サーフェス カード (_`` — #1a1a1a)。カードはキャンバスよりかろうじて軽い - カラーブロックのコントラストは微妙です。</li>
-<li>_コード ブロックは__CODEBCK_557___ 内の JetBrains Mono でレンダリングされます。 SQL 構文は、落ち着いた青/黄色/灰色で強調表示されます。</li>
+<li>フィーチャー カード、コード ウィンドウ、製品モックアップ用のダーク サーフェス カード (_<code>{colors.surface-card}</code> — #1a1a1a)。カードはキャンバスよりかろうじて軽い - カラーブロックのコントラストは微妙です。</li>
+<li>_コード ブロックは<code>{colors.surface-card}</code> 内の JetBrains Mono でレンダリングされます。 SQL 構文は、落ち着いた青/黄色/灰色で強調表示されます。</li>
 <li>黄色 + sans-700 + 巨大なサイズの統計数字は、信頼性の瞬間を表します (「779+」、「2.8k+」、「47k+」コミュニティ / 貢献者 / スターの数)。</li>
-<li>境界線の半径は階層的です: ボタンの場合は `` (8 ピクセル)、コンテンツ カードの場合は `` (12 ピクセル)。タグバッジ以外の錠剤は使用できません。</li>
-<li>主要な編集バンド間のセクション リズム `` (96 ピクセル)。</li>
+<li>境界線の半径は階層的です: ボタンの場合は <code>{rounded.md}</code> (8 ピクセル)、コンテンツ カードの場合は <code>{rounded.lg}</code> (12 ピクセル)。タグバッジ以外の錠剤は使用できません。</li>
+<li>主要な編集バンド間のセクション リズム <code>{spacing.section}</code> (96 ピクセル)。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>**プライマリー (エレクトリックイエロー)** (`` — #faff69): ブランドの特徴的なカラー。すべての主要な CTA 背景、大きな統計コールアウト番号、フルブリードの黄色の CTA カード。黄色はブランドです。</li>
-<li>**プライマリアクティブ** (`` — #e6eb52): プレス/ホバー暗いバージョン。</li>
-<li>**プライマリ無効** (`` — #3a3a1f): 暗いキャンバス上の彩度の低い濃い黄色。</li>
+<li><strong>プライマリー (エレクトリックイエロー)</strong> (<code>{colors.primary}</code> — #faff69): ブランドの特徴的なカラー。すべての主要な CTA 背景、大きな統計コールアウト番号、フルブリードの黄色の CTA カード。黄色はブランドです。</li>
+<li><strong>プライマリアクティブ</strong> (<code>{colors.primary-active}</code> — #e6eb52): プレス/ホバー暗いバージョン。</li>
+<li><strong>プライマリ無効</strong> (<code>{colors.primary-disabled}</code> — #3a3a1f): 暗いキャンバス上の彩度の低い濃い黄色。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — #0a0a0a): デフォルトのページフロア。 ほぼ純粋な黒。</li>
-<li>**Surface Soft** (`` — #121212): セクション分割線、非常にソフトなバンドの色合い。</li>
-<li>**サーフェス カード** (`` — #1a1a1a): フィーチャー カード、コード ウィンドウ、製品モックアップ、価格帯カード。</li>
-<li>**表面昇格** (`` — #242424): 大きなダーク カード内にネストされたカード。</li>
-<li>**表面の黄色のバンド** (`` — #faff69): 黄色の CTA カード/バンド塗りつぶし — プライマリと同じヘックス。</li>
-<li>**ヘアライン** (`` — #2a2a2a): カード上の 1 ピクセルの境界線。</li>
-<li>_**ヘアライン ストロング** (`` — #3a3a3a): 入力の下線と強調の分割線が太くなっています。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — #0a0a0a): デフォルトのページフロア。 ほぼ純粋な黒。</li>
+<li><strong>Surface Soft</strong> (<code>{colors.surface-soft}</code> — #121212): セクション分割線、非常にソフトなバンドの色合い。</li>
+<li><strong>サーフェス カード</strong> (<code>{colors.surface-card}</code> — #1a1a1a): フィーチャー カード、コード ウィンドウ、製品モックアップ、価格帯カード。</li>
+<li><strong>表面昇格</strong> (<code>{colors.surface-elevated}</code> — #242424): 大きなダーク カード内にネストされたカード。</li>
+<li><strong>表面の黄色のバンド</strong> (<code>{colors.surface-yellow-band}</code> — #faff69): 黄色の CTA カード/バンド塗りつぶし — プライマリと同じヘックス。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — #2a2a2a): カード上の 1 ピクセルの境界線。</li>
+<li><strong>ヘアライン ストロング</strong> (<code>{colors.hairline-strong}</code> — #3a3a3a): 入力の下線と強調の分割線が太くなっています。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク / ダーク色** (`` — #ffffff): すべての見出しと主要テキスト。</li>
-<li>**本文** (`` — #cccccc): デフォルトの実行テキストの色。</li>
-<li>**強固な本文** (`` — #e6e6e6): 段落を強調しました。</li>
-<li>**ミュート** (`` — #888888): フッター リンク、キャプション、パンくずリスト。</li>
-<li>**ミュート ソフト** (`` — #5a5a5a): 三次テキスト — 細字。</li>
-<li>**プライマリ上 / 黄色** (`` / `` — #0a0a0a): 黄色の CTA および黄色の CTA バンドに黒いテキスト。ハイコントラストの黄色と黒の組み合わせは、ブランド アクションのシグナルです。</li>
+<li><strong>インク / ダーク色</strong> (<code>{colors.on-dark}</code> — #ffffff): すべての見出しと主要テキスト。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — #cccccc): デフォルトの実行テキストの色。</li>
+<li><strong>強固な本文</strong> (<code>{colors.body-strong}</code> — #e6e6e6): 段落を強調しました。</li>
+<li><strong>ミュート</strong> (<code>{colors.muted}</code> — #888888): フッター リンク、キャプション、パンくずリスト。</li>
+<li><strong>ミュート ソフト</strong> (<code>{colors.muted-soft}</code> — #5a5a5a): 三次テキスト — 細字。</li>
+<li><strong>プライマリ上 / 黄色</strong> (<code>{colors.on-primary}</code> / <code>{colors.on-yellow}</code> — #0a0a0a): 黄色の CTA および黄色の CTA バンドに黒いテキスト。ハイコントラストの黄色と黒の組み合わせは、ブランド アクションのシグナルです。</li>
 </ul>
 <h4 class="md-h4">セマンティック / アクセント</h4>
 <ul>
-<li>**アクセント エメラルド** (`` — #22c55e): 成功状態、製品 UI の「アクティブ」ステータス インジケーター。</li>
-<li>**アクセント ローズ** (`` — #ef4444): エラー状態、「ダウン」インジケーター。</li>
-<li>**アクセント ブルー** (`` — #3b82f6): 情報の状態、コード構文の強調表示。</li>
+<li><strong>アクセント エメラルド</strong> (<code>{colors.accent-emerald}</code> — #22c55e): 成功状態、製品 UI の「アクティブ」ステータス インジケーター。</li>
+<li><strong>アクセント ローズ</strong> (<code>{colors.accent-rose}</code> — #ef4444): エラー状態、「ダウン」インジケーター。</li>
+<li><strong>アクセント ブルー</strong> (<code>{colors.accent-blue}</code> — #3b82f6): 情報の状態、コード構文の強調表示。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>_システムは、ディスプレイ、本文、ナビゲーション、ボタン、キャプションなど、すべてに対して **Inter** を実行します。 **JetBrains Mono** はコード ブロックを処理します。フォールバック スタックは `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`.</p> を歩きます
+<p>_システムは、ディスプレイ、本文、ナビゲーション、ボタン、キャプションなど、すべてに対して <strong>Inter</strong> を実行します。 <strong>JetBrains Mono</strong> はコード ブロックを処理します。フォールバック スタックは <code>-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code>.</p> を歩きます
 <p>_シングルファミリー アプローチは意図的です。Inter のウェイト 700 + 600 + 400 は、セリフやディスプレイの反対声を必要とせずに階層全体をカバーします。 自信に満ちた大胆な重みを備えた Inter の幾何学的なヒューマニストの特徴が、ClickHouse に、データベースのパフォーマンス優先の位置づけに一致する正確で設計された感触を与えています。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 72ピクセル | 700 | 1.05 | -2.5ピクセル |ホームページ h1 (「AI の主要なデータベース」) |</p>
-<p>| `` | 56ピクセル | 700 | 1.1 | -2ピクセル |セクションヘッド |</p>
-<p>| `` | 40ピクセル | 700 | 1.15 | -1.5ピクセル |サブセクションの責任者、CTA バンドの責任者 |</p>
-<p>| `` | 32ピクセル | 700 | 1.2 | -1ピクセル |カード タイトル、価格帯の価格 |</p>
-<p>| `` | 24ピクセル | 700 | 1.3 | -0.3ピクセル |価格プラン名、大きな機能タイトル |</p>
-<p>| `` | 18ピクセル | 600 | 1.4 | 0 |カードのタイトル、紹介文 |</p>
-<p>| `` | 16ピクセル | 600 | 1.4 | 0 |小さなカード タイトル、リスト ラベル |</p>
-<p>| `` | 56ピクセル | 700 | 1.0 | -1.5ピクセル |統計コールアウト (「779+」、「47k+」) — 常に黄色 |</p>
-<p>| `` | 16ピクセル | 400 | 1.55 | 0 |デフォルトの実行テキスト |</p>
-<p>| `` | 14ピクセル | 400 | 1.55 | 0 |フッター本文、細字 |</p>
-<p>| `` | 13ピクセル | 500 | 1.4 | 0 |バッジのラベル、キャプション |</p>
-<p>| `` | 12ピクセル | 600 | 1.4 | 1.5ピクセル |セクション ラベル、「NEW」バッジ |</p>
-<p>| `` | 14ピクセル | 400 | 1.55 | 0 |コードブロック — JetBrains Mono |</p>
-<p>| `` | 14ピクセル | 600 | 1.0 | 0 |標準のボタン ラベル |</p>
-<p>| `` | 14ピクセル | 500 | 1.4 | 0 |トップナビゲーション メニュー項目 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>72ピクセル</td><td>700</td><td>1.05</td><td>-2.5ピクセル</td><td>ホームページ h1 (「AI の主要なデータベース」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>700</td><td>1.1</td><td>-2ピクセル</td><td>セクションヘッド</td></tr><tr><td><code>{typography.display-md}</code></td><td>40ピクセル</td><td>700</td><td>1.15</td><td>-1.5ピクセル</td><td>サブセクションの責任者、CTA バンドの責任者</td></tr><tr><td><code>{typography.display-sm}</code></td><td>32ピクセル</td><td>700</td><td>1.2</td><td>-1ピクセル</td><td>カード タイトル、価格帯の価格</td></tr><tr><td><code>{typography.title-lg}</code></td><td>24ピクセル</td><td>700</td><td>1.3</td><td>-0.3ピクセル</td><td>価格プラン名、大きな機能タイトル</td></tr><tr><td><code>{typography.title-md}</code></td><td>18ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>カードのタイトル、紹介文</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>小さなカード タイトル、リスト ラベル</td></tr><tr><td><code>{typography.stat-display}</code></td><td>56ピクセル</td><td>700</td><td>1.0</td><td>-1.5ピクセル</td><td>統計コールアウト (「779+」、「47k+」) — 常に黄色</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>デフォルトの実行テキスト</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>フッター本文、細字</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>バッジのラベル、キャプション</td></tr><tr><td><code>{typography.caption-uppercase}</code></td><td>12ピクセル</td><td>600</td><td>1.4</td><td>1.5ピクセル</td><td>セクション ラベル、「NEW」バッジ</td></tr><tr><td><code>{typography.code}</code></td><td>14ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>コードブロック — JetBrains Mono</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>600</td><td>1.0</td><td>0</td><td>標準のボタン ラベル</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>トップナビゲーション メニュー項目</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <p>_表示ウェイトはすべてのサイズで 700 のままです。負の文字間隔 (-1 ～ -2.5px) が重要です。負のトラッキングなしのウェイト 700 のインテルは広すぎると読み取られます / Apple マーケティング。強化されたトラッキングにより、ClickHouse に正確でエンジニアリングされた感触が与えられます。</p>
 <p>ボディとラベルはウェイト 400 / 500 / 600 のままです。階層は、ファミリーのコントラストではなく、サイズとウェイトに基づいて構築されます。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>Inter はオープンソースであり、文書化された選択肢です。 **Söhne** は、ライセンスがあれば商用に近い代替品です。 **Geist** は、もう 1 つの現代的な代替案です。</p>
+<p>Inter はオープンソースであり、文書化された選択肢です。 <strong>Söhne</strong> は、ライセンスがあれば商用に近い代替品です。 <strong>Geist</strong> は、もう 1 つの現代的な代替案です。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位:** 4px.</li>
-<li>_**トークン:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**セクション パディング:** メジャー バンド間の_`` (96 ピクセル)。</li>
-<li>**カードの内部パディング:** フィーチャー カード、価格帯の場合は `` (32 ピクセル)。コード ウィンドウ カードおよびイベント カードの場合は `` (24 ピクセル)。</li>
+<li><strong>基本単位:</strong> 4px.</li>
+<li><strong>トークン:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>セクション パディング:</strong> メジャー バンド間の_<code>{spacing.section}</code> (96 ピクセル)。</li>
+<li><strong>カードの内部パディング:</strong> フィーチャー カード、価格帯の場合は <code>{spacing.xl}</code> (32 ピクセル)。コード ウィンドウ カードおよびイベント カードの場合は <code>{spacing.lg}</code> (24 ピクセル)。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**コンテンツの最大幅:** 中央に最大 1280 ピクセル。</li>
-<li>_**編集本文:** 単一の 12 列グリッド。ヒーローは 7/5 分割 (左に h1、右にコード モックアップ) をよく使用します。</li>
-<li>**フィーチャー カード グリッド:** デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
-<li>**価格グリッド:** デスクトップでは 3 ～ 4 アップ、モバイルでは 1 アップ。</li>
+<li><strong>コンテンツの最大幅:</strong> 中央に最大 1280 ピクセル。</li>
+<li><strong>編集本文:</strong> 単一の 12 列グリッド。ヒーローは 7/5 分割 (左に h1、右にコード モックアップ) をよく使用します。</li>
+<li><strong>フィーチャー カード グリッド:</strong> デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
+<li><strong>価格グリッド:</strong> デスクトップでは 3 ～ 4 アップ、モバイルでは 1 アップ。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>ClickHouse は、開発者ツール ブランドに適した、高密度でわずかに圧縮されたホワイトスペースを使用しています。編集的に読むのに十分な広さと、「マーケティング ソフト」ではなく「エンジニアリング グレード」と感じるのに十分なタイトさがあります。 96pxのセクションリズムが標準です。フィーチャー カードのカード内部パディングは 32 ピクセルのままです。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|フラット |影も境界線もありません |本文セクション、トップ ナビゲーション、ヒーロー |</p>
-<p>|柔らかいヘアライン | 1px `` 境界線 |コード ウィンドウ カード、コンテンツ カード |</p>
-<p>|表面カード | `` 背景 — 影なし |機能カード、価格帯、イベント カード |</p>
-<p>|黄色のバンド | `` 背景 - 影なし |フルブリードの黄色の CTA カード/バンド |</p>
-<p>システムではドロップ シャドウを使用しません。奥行きは、黒いキャンバスと `` (キャンバスよりもわずかに明るいトーン) とのコントラストから生まれます。コントラストは微妙で、「高貴なカード」というよりも「エンジニアリング グレードの薄暗いパネル」に似ています。</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット</td><td>影も境界線もありません</td><td>本文セクション、トップ ナビゲーション、ヒーロー</td></tr><tr><td>柔らかいヘアライン</td><td>1px <code>{colors.hairline}</code> 境界線</td><td>コード ウィンドウ カード、コンテンツ カード</td></tr><tr><td>表面カード</td><td><code>{colors.surface-card}</code> 背景 — 影なし</td><td>機能カード、価格帯、イベント カード</td></tr><tr><td>黄色のバンド</td><td><code>{colors.primary}</code> 背景 - 影なし</td><td>フルブリードの黄色の CTA カード/バンド</td></tr></tbody></table>
+<p>システムではドロップ シャドウを使用しません。奥行きは、黒いキャンバスと <code>{colors.surface-card}</code> (キャンバスよりもわずかに明るいトーン) とのコントラストから生まれます。コントラストは微妙で、「高貴なカード」というよりも「エンジニアリング グレードの薄暗いパネル」に似ています。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
 <li>コード ウィンドウ カードには、行番号、構文の強調表示、下部のステータス バーなど、独自の内部製品クロームが組み込まれており、外部の影のない視覚的な密度が追加されます。</li>
@@ -803,55 +721,48 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |バッジのアクセント用に予約 |</p>
-<p>| `` | 6ピクセル |小さなインライン ボタン |</p>
-<p>| `` | 8ピクセル |標準 CTA ボタン、テキスト入力 |</p>
-<p>| `` | 12ピクセル |コンテンツ カード、コード ウィンドウ カード、価格帯 |</p>
-<p>| `` | 9999ピクセル |バッジの錠剤 |</p>
-<p>| `` | 9999ピクセル / 50% |アバター、アイコン ボタン |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>バッジのアクセント用に予約</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>小さなインライン ボタン</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>標準 CTA ボタン、テキスト入力</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>コンテンツ カード、コード ウィンドウ カード、価格帯</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>バッジの錠剤</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル / 50%</td><td>アバター、アイコン ボタン</td></tr></tbody></table>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">トップナビゲーション</h4>
-<p>**`top-nav`** — 上部に固定された黒いナビゲーション バー。高さ 64 ピクセル、__CODEBCK_619___ 背景。 左側に ClickHouse のロゴとワードマークが表示され、メインの水平メニュー (製品、ユースケース、価格設定、リソース、顧客) が中央左、右側のクラスターに「サインイン」 + 「開始」__CODEBCK_620___ (黄色) が表示されます。 `` (Inter 14px / 500).</p> のメニュー項目
+<p><strong><code>top-nav</code></strong> — 上部に固定された黒いナビゲーション バー。高さ 64 ピクセル、<code>{colors.canvas}</code> 背景。 左側に ClickHouse のロゴとワードマークが表示され、メインの水平メニュー (製品、ユースケース、価格設定、リソース、顧客) が中央左、右側のクラスターに「サインイン」 + 「開始」<code>{component.button-primary}</code> (黄色) が表示されます。 <code>{typography.nav-link}</code> (Inter 14px / 500).</p> のメニュー項目
 <h4 class="md-h4">ボタン</h4>
-<p>_**`button-primary`** — 黄色の署名 CTA。背景 `` (#faff69)、テキスト `` (黒)、タイプ `` (インター 14px / 600)、パディング 12px × 20px、高さ 40px、丸め `` (8px)。黄色と黒の組み合わせは象徴的です。</p>
-<p>**`button-secondary`** — ダーク表面のカード ボタン。背景__CODEBCK_628___、テキスト__CODEBCK_629___、プライマリと同じ形状。</p>
-<p>_**`button-text-link`** — インライン テキスト ボタン、背景なし。 「サインイン」およびインライン リンク CTA に使用されます。</p>
-<p>**`text-link`** — `` のインライン本文リンク (濃い色に黄色)。下線付き。</p>
-<p>**`button-icon-circular`** — 暗い場所にある 36 × 36 の円形アイコン ボタン。</p>
+<p><strong><code>button-primary</code></strong> — 黄色の署名 CTA。背景 <code>{colors.primary}</code> (#faff69)、テキスト <code>{colors.on-primary}</code> (黒)、タイプ <code>{typography.button}</code> (インター 14px / 600)、パディング 12px × 20px、高さ 40px、丸め <code>{rounded.md}</code> (8px)。黄色と黒の組み合わせは象徴的です。</p>
+<p><strong><code>button-secondary</code></strong> — ダーク表面のカード ボタン。背景<code>{colors.surface-card}</code>、テキスト<code>{colors.on-dark}</code>、プライマリと同じ形状。</p>
+<p><strong><code>button-text-link</code></strong> — インライン テキスト ボタン、背景なし。 「サインイン」およびインライン リンク CTA に使用されます。</p>
+<p><strong><code>text-link</code></strong> — <code>{colors.primary}</code> のインライン本文リンク (濃い色に黄色)。下線付き。</p>
+<p><strong><code>button-icon-circular</code></strong> — 暗い場所にある 36 × 36 の円形アイコン ボタン。</p>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>_**`hero-band`** — 7 ～ 5 グリッドの黒いキャンバスのヒーロー: 左側に h1 + 小見出し + ボタンの行、右側にコード ウィンドウまたは製品モックアップ。垂直パディング `` (96px).</p>
-<p>**`hero-stat-card`** — 黄色の統計表示数値 (「779+」、「47k+」) がキャンバス上にインラインで表示されます。カード表面なし - `` (56px / 700) の黄色のテキストのみ。</p>
-<p>**`feature-card-yellow`** — 全面的なイエローカード (「最新のデータのあらゆる課題に対応する構築」)。背景__CODEBCK_639___、テキスト__CODEBCK_640___ (黒)、角丸__CODEBCK_641___ (12ピクセル)、パディング__CODEBCK_642___ (32ピクセル)。イエローカードは視覚的な強調です。</p>
-<p>_**`feature-card-dark`** — 標準のダーク機能カード。背景__CODEBCK_644___、テキスト__CODEBCK_645___、丸め__CODEBCK_646___、パディング__CODEBCK_647___ (32px).</p>
-<p>_**`code-window-card`** — SQL コード ブロックを示すダーク カード。背景__CODEBCK_649___、構文強調表示付きのJetBrains Monoのコード、丸められた__CODEBCK_650___、パディング__CODEBCK_651___ (24ピクセル)。多くの場合、開発者向けページのヒーローの右側のアーティファクト。</p>
-<p>**`product-mockup-card`** — 実際の ClickHouse 製品 UI (クエリ エディター、ダッシュボード、監視パネル) を示すカード。 `` と同じ形状ですが、内部に製品クロムが埋め込まれています。</p>
-<p>_**`pricing-tier-card`** — 標準層カード。背景__CODEBCK_655___、角丸__CODEBCK_656___、パディング__CODEBCK_657___ (32ピクセル).</p>
-<p>**`pricing-tier-card-featured`** — 注目の層が `` (黄色) に切り替わります。黄色の表面は注目の信号です。</p>
-<p>**`stat-callout`** — インラインの黄色の統計数値 (「779+」、「2.8k+」、「47k+」)。透明な背景、テキスト ``、__CODEBCK_662___ と入力します。表面のあるカードではなく、フラット レイアウト ブロックとして使用されます。</p>
-<p>**`events-card`** — /company/events で使用されます。イベントのタイトル、__CODEBCK_664___ の日付、場所、および「登録」CTA が記載されたダーク カード。丸め__CODEBCK_665___、パディング__CODEBCK_666___.</p>
-<p>_**`customer-logo-strip`** — 水平方向のモノクロの顧客ロゴ ストリップ。背景__CODEBCK_668___、ロゴ__CODEBCK_669___、垂直パディング__CODEBCK_670___ (32ピクセル).</p>
+<p><strong><code>hero-band</code></strong> — 7 ～ 5 グリッドの黒いキャンバスのヒーロー: 左側に h1 + 小見出し + ボタンの行、右側にコード ウィンドウまたは製品モックアップ。垂直パディング <code>{spacing.section}</code> (96px).</p>
+<p><strong><code>hero-stat-card</code></strong> — 黄色の統計表示数値 (「779+」、「47k+」) がキャンバス上にインラインで表示されます。カード表面なし - <code>{typography.stat-display}</code> (56px / 700) の黄色のテキストのみ。</p>
+<p><strong><code>feature-card-yellow</code></strong> — 全面的なイエローカード (「最新のデータのあらゆる課題に対応する構築」)。背景<code>{colors.primary}</code>、テキスト<code>{colors.on-yellow}</code> (黒)、角丸<code>{rounded.lg}</code> (12ピクセル)、パディング<code>{spacing.xl}</code> (32ピクセル)。イエローカードは視覚的な強調です。</p>
+<p><strong><code>feature-card-dark</code></strong> — 標準のダーク機能カード。背景<code>{colors.surface-card}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code> (32px).</p>
+<p><strong><code>code-window-card</code></strong> — SQL コード ブロックを示すダーク カード。背景<code>{colors.surface-card}</code>、構文強調表示付きのJetBrains Monoのコード、丸められた<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。多くの場合、開発者向けページのヒーローの右側のアーティファクト。</p>
+<p><strong><code>product-mockup-card</code></strong> — 実際の ClickHouse 製品 UI (クエリ エディター、ダッシュボード、監視パネル) を示すカード。 <code>{component.feature-card-dark}</code> と同じ形状ですが、内部に製品クロムが埋め込まれています。</p>
+<p><strong><code>pricing-tier-card</code></strong> — 標準層カード。背景<code>{colors.surface-card}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code> (32ピクセル).</p>
+<p><strong><code>pricing-tier-card-featured</code></strong> — 注目の層が <code>{colors.primary}</code> (黄色) に切り替わります。黄色の表面は注目の信号です。</p>
+<p><strong><code>stat-callout</code></strong> — インラインの黄色の統計数値 (「779+」、「2.8k+」、「47k+」)。透明な背景、テキスト <code>{colors.primary}</code>、<code>{typography.stat-display}</code> と入力します。表面のあるカードではなく、フラット レイアウト ブロックとして使用されます。</p>
+<p><strong><code>events-card</code></strong> — /company/events で使用されます。イベントのタイトル、<code>{typography.caption-uppercase}</code> の日付、場所、および「登録」CTA が記載されたダーク カード。丸め<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code>.</p>
+<p><strong><code>customer-logo-strip</code></strong> — 水平方向のモノクロの顧客ロゴ ストリップ。背景<code>{colors.canvas}</code>、ロゴ<code>{colors.muted}</code>、垂直パディング<code>{spacing.xl}</code> (32ピクセル).</p>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** — ダークテキスト入力。 背景 ``、テキスト ``、角丸 `` (8px)、パディング 10px × 14px、高さ 40px.</p>
-<p>_**`text-input-focused`** — 強調するために境界線が__CODEBCK_676___ (黄色)に太くなります。</p>
+<p><strong><code>text-input</code></strong> — ダークテキスト入力。 背景 <code>{colors.surface-card}</code>、テキスト <code>{colors.on-dark}</code>、角丸 <code>{rounded.md}</code> (8px)、パディング 10px × 14px、高さ 40px.</p>
+<p><strong><code>text-input-focused</code></strong> — 強調するために境界線が<code>{colors.primary}</code> (黄色)に太くなります。</p>
 <h4 class="md-h4">タグ/バッジ</h4>
-<p>**`badge-pill`** — 小さな暗い錠剤のラベル。背景__CODEBCK_678___、テキスト__CODEBCK_679___、タイプ__CODEBCK_680___、丸め__CODEBCK_681___.</p>
-<p>_**`badge-yellow`** — 「新規」、「始めましょう」を強調する黄色の錠剤。背景__CODEBCK_683___、テキスト__CODEBCK_684___、タイプ__CODEBCK_685___、丸め__CODEBCK_686___.</p>
+<p><strong><code>badge-pill</code></strong> — 小さな暗い錠剤のラベル。背景<code>{colors.surface-card}</code>、テキスト<code>{colors.on-dark}</code>、タイプ<code>{typography.caption}</code>、丸め<code>{rounded.pill}</code>.</p>
+<p><strong><code>badge-yellow</code></strong> — 「新規」、「始めましょう」を強調する黄色の錠剤。背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、タイプ<code>{typography.caption-uppercase}</code>、丸め<code>{rounded.pill}</code>.</p>
 <h4 class="md-h4">タブ/フィルター</h4>
-<p>**`category-tab`** + **`category-tab-active`** — ダークタブのナビゲーション。非アクティブ: 透明 + ミュートされたテキスト。アクティブ: 表面カードの背景 + ダークテキスト。パディング 8 ピクセル × 14 ピクセル、角丸 ``.</p>
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — ダークタブのナビゲーション。非アクティブ: 透明 + ミュートされたテキスト。アクティブ: 表面カードの背景 + ダークテキスト。パディング 8 ピクセル × 14 ピクセル、角丸 <code>{rounded.md}</code>.</p>
 <h4 class="md-h4">CTA / フッター</h4>
-<p>**`cta-band-yellow`** — プレフッターの「自分のやり方で展開」CTA バンド。完全な黄色の塗りつぶし、黒のタイプ、丸みを帯びた__CODEBCK_691___、パディング64ピクセル。 `` に h2 と CTA が表示されます。通常は黄色の表面にある黒いボタンです。</p>
-<p>_**`footer`** — すべてのページを閉じる黒いフッター。背景__CODEBCK_694___、テキスト__CODEBCK_695___。デスクトップ上の製品/ユースケース/リソース/会社をカバーする 4 列のリンク リスト。垂直パディング64ピクセル。 ClickHouse のワードマークは、__CODEBCK_696___.</p> の上部にあります。
+<p><strong><code>cta-band-yellow</code></strong> — プレフッターの「自分のやり方で展開」CTA バンド。完全な黄色の塗りつぶし、黒のタイプ、丸みを帯びた<code>{rounded.lg}</code>、パディング64ピクセル。 <code>{typography.display-md}</code> に h2 と CTA が表示されます。通常は黄色の表面にある黒いボタンです。</p>
+<p><strong><code>footer</code></strong> — すべてのページを閉じる黒いフッター。背景<code>{colors.canvas}</code>、テキスト<code>{colors.muted}</code>。デスクトップ上の製品/ユースケース/リソース/会社をカバーする 4 列のリンク リスト。垂直パディング64ピクセル。 ClickHouse のワードマークは、<code>{colors.on-dark}</code>.</p> の上部にあります。
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
 <li>すべてのページを黒いキャンバスに固定します。黄色と黒の組み合わせがブランドボルテージです。</li>
-<li>__CODEBCK_697___ (黄色) は、プライマリ CTA、統計コールアウト番号、およびフルブリードの黄色の CTA バンド用に予約します。元素レベルでの黄色の希少性とバンド レベルでの豊富さが黄色を強力にします。</li>
+<li><code>{colors.primary}</code> (黄色) は、プライマリ CTA、統計コールアウト番号、およびフルブリードの黄色の CTA バンド用に予約します。元素レベルでの黄色の希少性とバンド レベルでの豊富さが黄色を強力にします。</li>
 <li>すべての表示見出しに Inter を重み 700 で使用し、文字間隔は -1 ～ -2.5 ピクセルです。</li>
-<li>__CODEBCK_698___ 内の実際の SQL コード ブロックを表示 — ClickHouse はデータベースです。クエリを表示します。クエリのマーケティング用イラストを描かないでください。</li>
-<li>__`` の数値を使用して信頼性を確立します (コミュニティの規模、貢献者、パフォーマンス ベンチマーク)。黄色の統計数値は署名です。</li>
-<li>__CODEBCK_700___ (96 ピクセル) の垂直リズムで各バンドをアンカーします。</li>
+<li><code>{component.code-window-card}</code> 内の実際の SQL コード ブロックを表示 — ClickHouse はデータベースです。クエリを表示します。クエリのマーケティング用イラストを描かないでください。</li>
+<li>__<code>{component.stat-callout}</code> の数値を使用して信頼性を確立します (コミュニティの規模、貢献者、パフォーマンス ベンチマーク)。黄色の統計数値は署名です。</li>
+<li><code>{spacing.section}</code> (96 ピクセル) の垂直リズムで各バンドをアンカーします。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
@@ -860,27 +771,22 @@ footer a:hover{color:var(--text)}
 <li>本文テキストや、意図的なイエロー カード以外の大きな表面の塗りつぶしに黄色を使用しないでください。</li>
 <li>小さなバッジ以外に丸いボタンや錠剤を使用しないでください。標準のボタンの半径は 8 ピクセル (MD) です。</li>
 <li>連続する 2 つのバンドで同じサーフェス モードを繰り返さないでください。黒のキャンバス → ダーク機能カード → 黄色の CTA カード → 黒のキャンバス → コード ウィンドウ カード。</li>
-<li>_SQL コードのモックアップを抽象的なイラストに置き換えないでください。 コードはマーケティング電圧です。</li>
+<li>SQL コードのモックアップを抽象的なイラストに置き換えないでください。 コードはマーケティング電圧です。</li>
 <li>システムがすでにエンコードしているものを超えてホバー状態のスタイルを追加しないでください。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 768px | Hamburger nav; hero h1 72→36px; code-window-card stacks below; feature grids 1-up; pricing 1-up |</p>
-<p>|タブレット | 768–1024ピクセル |上部のナビゲーションが引き締められます。フィーチャーカード 2 アップ。価格設定 2 アップ |</p>
-<p>|デスクトップ | 1024–1440ピクセル |完全なトップナビゲーション。 3アップのフィーチャーカード。 3 ～ 4 つ上の価格帯 |</p>
-<p>|ワイド | > 1440ピクセル |デスクトップと同じですが、より広いスペースを備えています。最大コンテンツ 1280px |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 768px</td><td>Hamburger nav; hero h1 72→36px; code-window-card stacks below; feature grids 1-up; pricing 1-up</td></tr><tr><td>タブレット</td><td>768–1024ピクセル</td><td>上部のナビゲーションが引き締められます。フィーチャーカード 2 アップ。価格設定 2 アップ</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>完全なトップナビゲーション。 3アップのフィーチャーカード。 3 ～ 4 つ上の価格帯</td></tr><tr><td>ワイド</td><td>> 1440ピクセル</td><td>デスクトップと同じですが、より広いスペースを備えています。最大コンテンツ 1280px</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット_</h4>
 <ul>
-<li>`` 少なくとも 40 × 40 ピクセル</li>
-<li>``、正確に 36 × 36 — WCAG 44 よりわずかに下、視覚的に中央に配置されます。</li>
-<li>`` 高さは 40 ピクセルです。</li>
+<li><code>{component.button-primary}</code> 少なくとも 40 × 40 ピクセル</li>
+<li><code>{component.button-icon-circular}</code>、正確に 36 × 36 — WCAG 44 よりわずかに下、視覚的に中央に配置されます。</li>
+<li><code>{component.text-input}</code> 高さは 40 ピクセルです。</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>__HTMLTAG_501___ で上部のナビゲーションが折りたたまれてハンバーガーになります
-<li>ヒーロー 7-5 グリッド → モバイルでは単一列。</li>
+<li>&lt; 768px. で上部のナビゲーションが折りたたまれてハンバーガーになります
+</li><li>ヒーロー 7-5 グリッド → モバイルでは単一列。</li>
 <li>フィーチャー カード グリッドは、拡大縮小ではなく列を削減します。</li>
 <li>コード ウィンドウ カードはフォント サイズを保持します。モバイルではカード内を水平スクロールします。</li>
 <li>_価格帯カードは 4 → 2 → 1 に崩壊します。注目の層の黄色は目立つままです。</li>
@@ -891,9 +797,9 @@ footer a:hover{color:var(--text)}
 <li>モノクロ ストリップの顧客ロゴはネイティブの幅を維持します。モバイルでは行が折り返されます。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キー (``、__CODEBCK_705___) を参照します。</p>
-<p>2.既存のコンポーネントのバリアント (`-active`、__CODEBCK_707___、__CODEBCK_708___) は、別個のエントリとして存在します。</p>
-<p>3.どこでも `` を使用します。16 進数をインライン化しないでください。</p>
+<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キー (<code>{component.code-window-card}</code>、<code>{component.pricing-tier-card-featured}</code>) を参照します。</p>
+<p>2.既存のコンポーネントのバリアント (<code>-active</code>、<code>-disabled</code>、<code>-focused</code>) は、別個のエントリとして存在します。</p>
+<p>3.どこでも <code>{token.refs}</code> を使用します。16 進数をインライン化しないでください。</p>
 <p>4.決してホバーを文書化しないでください。デフォルトおよびアクティブ/押された状態のみ。</p>
 <p>5.見出しは Inter 700 のままで、負の文字間隔で表示されます。ボディは Inter 400 のままです。</p>
 <p>6.黄色と黒の組み合わせはブランド契約です。二次アクセントを使用して和らげないでください。</p>
@@ -903,7 +809,7 @@ footer a:hover{color:var(--text)}
 <li>正確な黄色の 16 進数 (#faff69) はスクリーンショットからサンプリングされました。 ClickHouse では、公式のブランド カラーが若干異なる形で公開される場合があります。</li>
 <li>400 / 500 / 600 / 700 を超える内部ウェイト軸値は正式化されていません。観測された静的なウェイトのみが文書化されています。</li>
 <li>アニメーションと遷移のタイミング (コード タイプライター効果、ステータス カウンター アニメーション) は範囲外です。</li>
-<li>__CODEBCK_710___ を超えるフォーム検証状態は抽出されません。</li>
+<li><code>{component.text-input-focused}</code> を超えるフォーム検証状態は抽出されません。</li>
 <li>_実際の ClickHouse Cloud 製品サーフェス (クエリ コンソール、モニタリング ダッシュボード、テーブル ブラウザ) は、マーケティング サイトと一部のトークンを共有しますが、範囲外の多くの製品固有のコンポーネントが追加されます。</li>
 <li>顧客のロゴ ストリップの正確な不透明度/処理はさまざまです。落ち着いたグレーはおおよその値です。</li>
 </ul></div>
@@ -915,10 +821,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Typography & Readability</h3>
     <p>Clickhouse selects <strong>system font</strong> as its primary typeface, a choice that reflects a focus on readability and cross-platform consistency. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Clickhouse's user experience.</p>
-    <h3 class="md-h3">Typography & Readability</h3>
-    <p>Clickhouse selects <strong>system font</strong> as its primary typeface, a choice that reflects a focus on readability and cross-platform consistency. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Clickhouse's user experience.</p>
-    <h3 class="md-h3">Typography & Readability</h3>
-    <p>Clickhouse selects <strong>system font</strong> as its primary typeface, a choice that reflects a focus on readability and cross-platform consistency. In practice, this type system supports clear information hierarchy across devices. The combination of generous line heights, precise letter-spacing, and well-calibrated font weights ensures that content remains legible at every breakpoint — a fundamental quality that underpins Clickhouse's user experience.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="cal">Cal Design System</a></li>
@@ -926,7 +830,7 @@ footer a:hover{color:var(--text)}
     <li><a href="airbnb">Airbnb Design System</a></li>
     <li><a href="framer">Framer Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -949,8 +853,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to ClickHouse", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "ClickHouse에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "ClickHouseへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -979,8 +883,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

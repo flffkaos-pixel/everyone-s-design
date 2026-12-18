@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Sentry Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Sentri&#x27;s design language — a developer-tools brand built on a deep purple-violet midnight canvas, electric lime accents, and a slightly subversive illustrated personality. The system pairs a custom display sans (chunky, playful, near-condensed) with the open Rubik family for UI copy and Monaco for code, then leans on dark-on-light pricing surfaces, sticker-style masco" data-ko="Sentri의 디자인 언어에 대한 영감을 받은 해석입니다. 진한 보라색-보라색 미드나잇 캔버스, 일렉트릭 라임 액센트, 약간 파괴적인 일러스트레이션 성격을 바탕으로 구축된 개발자 도구 브랜드입니다. 이 시스템은 사용자 정의 디스플레이 산세(두툼하고 장난스럽고 거의 응축된)를 UI 복사용 개방형 Rubik 제품군 및 코드용 Monaco와 결합한 다음 어두운 색의 가격 책정 표면, 스티커 스타일 마스코트 및 검정색-보라색 버튼이 극성에 대한 기본 동작으로 읽히는 단색 CTA 계층 구조를 사용합니다." data-ja="Sentri のデザイン言語をインスピレーションを得て解釈したものです。この開発者ツール ブランドは、深い紫がかったバイオレットのミッドナイト キャンバス、エレクトリック ライムのアクセント、そして少し破壊的なイラストの個性をベースに構築されています。このシステムは、UI コピー用のオープンな Rubik ファミリーとコード用の Monaco をサンズなしのカスタム ディスプレイ (分厚く、遊び心があり、ほぼ凝縮されたもの) と組み合わせ、次に、ダークオンライトの価格設定画面、ステッカー スタイルのマスコット、および黒と紫のボタンがどちらの極性に対しても主要なアクションとして読み取られる単色の CTA 階層に頼っています。">An inspired interpretation of Sentri&#x27;s design language — a developer-tools brand built on a deep purple-violet midnight canvas, electric lime accents, and a slightly subversive illustrated personality. The system pairs a custom display sans (chunky, playful, near-condensed) with the open Rubik family for UI copy and Monaco for code, then leans on dark-on-light pricing surfaces, sticker-style masco</p>
+    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Sentri&#x27;s design language — a developer-tools brand built on a deep purple-violet midnight canvas, electric lime accents, and a slightly subversive illustrated personality." data-ko="Sentri의 디자인 언어에 대한 영감을 받은 해석입니다. 진한 보라색-보라색 미드나잇 캔버스, 일렉트릭 라임 액센트, 약간 파괴적인 일러스트레이션 성격을 바탕으로 구축된 개발자 도구 브랜드입니다. 이 시스템은 사용자 정의 디스플레이 산세(두툼하고 장난스럽고 거의 응축된)를 UI 복사용 개방형 Rubik 제품군 및 코드용 Monaco와 결합한 다음 어두운 색의 가격 책정 표면, 스티커 스타일 마스코트 및 검정색-보라색 버튼이 극성에 대한 기본 동작으로 읽히는 단색 CTA 계층 구조를 사용합니다." data-ja="Sentri のデザイン言語をインスピレーションを得て解釈したものです。この開発者ツール ブランドは、深い紫がかったバイオレットのミッドナイト キャンバス、エレクトリック ライムのアクセント、そして少し破壊的なイラストの個性をベースに構築されています。このシステムは、UI コピー用のオープンな Rubik ファミリーとコード用の Monaco をサンズなしのカスタム ディスプレイ (分厚く、遊び心があり、ほぼ凝縮されたもの) と組み合わせ、次に、ダークオンライトの価格設定画面、ステッカー スタイルのマスコット、および黒と紫のボタンがどちらの極性に対しても主要なアクションとして読み取られる単色の CTA 階層に頼っています。">An inspired interpretation of Sentri's design language — a developer-tools brand built on a deep purple-violet midnight canvas, electric lime accents, and a slightly subversive illustrated personality.</p>
   </div>
 </header>
 
@@ -278,93 +283,76 @@ footer a:hover{color:var(--text)}
   <h2 data-lang="design_philosophy">Design Philosophy</h2>
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
-<p>Sentri&#x27;s design language reads like a debugging console wearing a leather jacket. The home and product surfaces sit on a near-black violet midnight (`{colors.surface-canvas-dark}` / `{colors.surface-night}`), strewn with starfield textures and floating sticker-style mascots — astronauts, monsters, traffic cones — that puncture the seriousness of an observability product. Headlines run in a chunky proprietary display sans where the most important keywords are wrapped in lime-green highlight chips (`{colors.accent-lime}`), as if the copy itself has been marked up by a developer redlining their own console output.</p>
-<p>The palette is deliberately narrow: deep midnight as the dominant canvas, electric lime as the primary attention-grabber, hot pink (`{colors.accent-pink}`) as a secondary punctuation, and a violet-mid (`{colors.accent-violet-mid}`) for tag chips and hairline strokes. White appears in two roles — as text on dark, and as the canvas for pricing, contact, and content-heavy pages where developers need to scan dense tables. The &quot;single primary CTA&quot; is visually inverted depending on context: filled black-violet (`{colors.primary}`) with white type on light surfaces, or filled white with dark type on dark surfaces. The button always reads as the strongest UI affordance regardless of polarity.</p>
+<p>Sentri&#x27;s design language reads like a debugging console wearing a leather jacket. The home and product surfaces sit on a near-black violet midnight (<code>{colors.surface-canvas-dark}</code> / <code>{colors.surface-night}</code>), strewn with starfield textures and floating sticker-style mascots — astronauts, monsters, traffic cones — that puncture the seriousness of an observability product. Headlines run in a chunky proprietary display sans where the most important keywords are wrapped in lime-green highlight chips (<code>{colors.accent-lime}</code>), as if the copy itself has been marked up by a developer redlining their own console output.</p>
+<p>The palette is deliberately narrow: deep midnight as the dominant canvas, electric lime as the primary attention-grabber, hot pink (<code>{colors.accent-pink}</code>) as a secondary punctuation, and a violet-mid (<code>{colors.accent-violet-mid}</code>) for tag chips and hairline strokes. White appears in two roles — as text on dark, and as the canvas for pricing, contact, and content-heavy pages where developers need to scan dense tables. The &quot;single primary CTA&quot; is visually inverted depending on context: filled black-violet (<code>{colors.primary}</code>) with white type on light surfaces, or filled white with dark type on dark surfaces. The button always reads as the strongest UI affordance regardless of polarity.</p>
 <p>Typography splits cleanly between three families: a custom display sans for hero and section openers (chunky, near-condensed, slightly playful), Rubik for every UI text role (body, captions, eyebrow caps, button labels), and Monaco for code. Buttons and eyebrows almost always run in uppercase with a 0.2px tracking lift to give them the snap of console output.</p>
-<p>**Key Characteristics:**</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
-<li>Two-polarity canvas system: deep violet midnight (`{colors.surface-canvas-dark}`) for marketing hero and product feature pages, white (`{colors.surface-canvas-light}`) for pricing, contact, and dense reference content — the system never tries to blur the two.</li>
-<li>Lime keyword highlight (`{colors.accent-lime}`) treated as a typographic device, not a color swatch — it wraps single words inside the display headline to act as a syntax highlight on the reading flow.</li>
+<li>Two-polarity canvas system: deep violet midnight (<code>{colors.surface-canvas-dark}</code>) for marketing hero and product feature pages, white (<code>{colors.surface-canvas-light}</code>) for pricing, contact, and dense reference content — the system never tries to blur the two.</li>
+<li>Lime keyword highlight (<code>{colors.accent-lime}</code>) treated as a typographic device, not a color swatch — it wraps single words inside the display headline to act as a syntax highlight on the reading flow.</li>
 <li>Sticker illustration system: floating mascot characters with hand-drawn outlines, appearing at section junctions, never inside cards — they create rhythm and personality between dense info blocks.</li>
-<li>Uppercase eyebrow + button caps in `{typography.button-cap}` and `{typography.eyebrow}`, with a consistent 0.2px tracking lift, give the brand its &quot;developer console&quot; cadence.</li>
-<li>Single-primary CTA hierarchy: every page has one filled button reading either `{colors.primary}` on light or `{colors.on-primary}` on dark; outlined and ghost variants are downgraded.</li>
-<li>Card surfaces follow the canvas: dark sections nest dark cards (`{colors.ink-deep}` with subtle hairline) and light sections nest white cards with `{colors.hairline-cloud}` borders — chrome stays consistent, only the polarity flips.</li>
-<li>A pricing-page color rhythm of cream-white tiers with one dark inverted &quot;featured&quot; tier (`{colors.surface-night}`), avoiding the typical accent-bordered featured pattern.</li>
+<li>Uppercase eyebrow + button caps in <code>{typography.button-cap}</code> and <code>{typography.eyebrow}</code>, with a consistent 0.2px tracking lift, give the brand its &quot;developer console&quot; cadence.</li>
+<li>Single-primary CTA hierarchy: every page has one filled button reading either <code>{colors.primary}</code> on light or <code>{colors.on-primary}</code> on dark; outlined and ghost variants are downgraded.</li>
+<li>Card surfaces follow the canvas: dark sections nest dark cards (<code>{colors.ink-deep}</code> with subtle hairline) and light sections nest white cards with <code>{colors.hairline-cloud}</code> borders — chrome stays consistent, only the polarity flips.</li>
+<li>A pricing-page color rhythm of cream-white tiers with one dark inverted &quot;featured&quot; tier (<code>{colors.surface-night}</code>), avoiding the typical accent-bordered featured pattern.</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
-<p>&gt; **Source pages:** home (`/welcome/`), product/error-monitoring, contact/enterprise, pricing.</p>
+<p>&gt; <strong>Source pages:</strong> home (<code>/welcome/</code>), product/error-monitoring, contact/enterprise, pricing.</p>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
-<li>**Midnight Violet** (`{colors.primary}` — `#150f23`): The system&#x27;s primary action color and the deepest surface tone. Used for filled primary buttons on light surfaces, code-block backgrounds, and the strongest dark cards.</li>
-<li>**Ink Violet** (`{colors.ink-deep}` — `#1f1633`): Slightly lifted from primary, this is the marketing hero canvas and the default body-text color on light surfaces — a single token doing double duty as background and ink.</li>
-<li>**Electric Lime** (`{colors.accent-lime}` — `#c2ef4e`): The signature highlight color. Wrapped around individual headline keywords as a syntax-highlight chip (`{rounded.xs}` corner, no padding-y, 12px padding-x). Also used as the squiggly footer divider stroke. Never a button background.</li>
-<li>**Hot Pink** (`{colors.accent-pink}` — `#fa7faa`): Secondary punctuation color used for sticker outlines, chart points, and supporting accents — never on buttons, never on type at body size.</li>
-<li>**Violet Link** (`{colors.accent-violet}` — `#6a5fc1`): Inline link color when emphasis is needed beyond underline.</li>
-<li>**Deep Violet** (`{colors.accent-violet-deep}` — `#422082`): The select-dropdown fill on contact forms; also used on spotlight cards inside dark sections.</li>
-<li>**Mid Violet** (`{colors.accent-violet-mid}` — `#79628c`): Tag-chip fill and faint accent on dark surfaces.</li>
+<li><strong>Midnight Violet</strong> (<code>{colors.primary}</code> — <code>#150f23</code>): The system&#x27;s primary action color and the deepest surface tone. Used for filled primary buttons on light surfaces, code-block backgrounds, and the strongest dark cards.</li>
+<li><strong>Ink Violet</strong> (<code>{colors.ink-deep}</code> — <code>#1f1633</code>): Slightly lifted from primary, this is the marketing hero canvas and the default body-text color on light surfaces — a single token doing double duty as background and ink.</li>
+<li><strong>Electric Lime</strong> (<code>{colors.accent-lime}</code> — <code>#c2ef4e</code>): The signature highlight color. Wrapped around individual headline keywords as a syntax-highlight chip (<code>{rounded.xs}</code> corner, no padding-y, 12px padding-x). Also used as the squiggly footer divider stroke. Never a button background.</li>
+<li><strong>Hot Pink</strong> (<code>{colors.accent-pink}</code> — <code>#fa7faa</code>): Secondary punctuation color used for sticker outlines, chart points, and supporting accents — never on buttons, never on type at body size.</li>
+<li><strong>Violet Link</strong> (<code>{colors.accent-violet}</code> — <code>#6a5fc1</code>): Inline link color when emphasis is needed beyond underline.</li>
+<li><strong>Deep Violet</strong> (<code>{colors.accent-violet-deep}</code> — <code>#422082</code>): The select-dropdown fill on contact forms; also used on spotlight cards inside dark sections.</li>
+<li><strong>Mid Violet</strong> (<code>{colors.accent-violet-mid}</code> — <code>#79628c</code>): Tag-chip fill and faint accent on dark surfaces.</li>
 </ul>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Dark Canvas** (`{colors.surface-canvas-dark}` — `#1f1633`): Hero, product, and feature-page background. Carries the deepest atmospheric weight.</li>
-<li>**Night** (`{colors.surface-night}` — `#150f23`): Cards on dark canvas, code blocks, and the &quot;featured&quot; pricing tier.</li>
-<li>**Light Canvas** (`{colors.surface-canvas-light}` — `#ffffff`): Pricing, contact, and dense-reference page background.</li>
-<li>**Surface Press Light** (`{colors.surface-press-light}` — `#f0f0f0`) and **Press Stronger** (`{colors.surface-press-stronger}` — `#efefef`): The pressed/active fill of inverted buttons on dark surfaces.</li>
-<li>**Hairline Violet** (`{colors.hairline-violet}` — `#362d59`): 1px borders on dark cards.</li>
-<li>**Hairline Cool** (`{colors.hairline-cool}` — `#cfcfdb`): 1px borders on text inputs and form fields.</li>
-<li>**Hairline Cloud** (`{colors.hairline-cloud}` — `#e5e7eb`): Pricing-table dividers and pricing-card borders on light canvas.</li>
+<li><strong>Dark Canvas</strong> (<code>{colors.surface-canvas-dark}</code> — <code>#1f1633</code>): Hero, product, and feature-page background. Carries the deepest atmospheric weight.</li>
+<li><strong>Night</strong> (<code>{colors.surface-night}</code> — <code>#150f23</code>): Cards on dark canvas, code blocks, and the &quot;featured&quot; pricing tier.</li>
+<li><strong>Light Canvas</strong> (<code>{colors.surface-canvas-light}</code> — <code>#ffffff</code>): Pricing, contact, and dense-reference page background.</li>
+<li><strong>Surface Press Light</strong> (<code>{colors.surface-press-light}</code> — <code>#f0f0f0</code>) and <strong>Press Stronger</strong> (<code>{colors.surface-press-stronger}</code> — <code>#efefef</code>): The pressed/active fill of inverted buttons on dark surfaces.</li>
+<li><strong>Hairline Violet</strong> (<code>{colors.hairline-violet}</code> — <code>#362d59</code>): 1px borders on dark cards.</li>
+<li><strong>Hairline Cool</strong> (<code>{colors.hairline-cool}</code> — <code>#cfcfdb</code>): 1px borders on text inputs and form fields.</li>
+<li><strong>Hairline Cloud</strong> (<code>{colors.hairline-cloud}</code> — <code>#e5e7eb</code>): Pricing-table dividers and pricing-card borders on light canvas.</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**On Primary** (`{colors.on-primary}` — `#ffffff`): All text on dark canvas, all CTA labels on filled dark buttons.</li>
-<li>**Ink** (`{colors.ink}` — `#1f1633`): Body text on light canvas; identical hex to the dark canvas, repurposed as type.</li>
-<li>**Ink Press** (`{colors.ink-press}` — `#1a1a1a`): Reserved for the pressed/active state of inverted buttons.</li>
-<li>**On Dark Muted** (`{colors.on-dark-muted}` — `rgba(255,255,255,0.72)`): Secondary text, captions, and table cell values on dark canvas.</li>
-<li>**On Dark Faint** (`{colors.on-dark-faint}` — `rgba(255,255,255,0.18)`): Translucent surface-on-dark — used for ghost button fills and dimmed nav items.</li>
+<li><strong>On Primary</strong> (<code>{colors.on-primary}</code> — <code>#ffffff</code>): All text on dark canvas, all CTA labels on filled dark buttons.</li>
+<li><strong>Ink</strong> (<code>{colors.ink}</code> — <code>#1f1633</code>): Body text on light canvas; identical hex to the dark canvas, repurposed as type.</li>
+<li><strong>Ink Press</strong> (<code>{colors.ink-press}</code> — <code>#1a1a1a</code>): Reserved for the pressed/active state of inverted buttons.</li>
+<li><strong>On Dark Muted</strong> (<code>{colors.on-dark-muted}</code> — <code>rgba(255,255,255,0.72)</code>): Secondary text, captions, and table cell values on dark canvas.</li>
+<li><strong>On Dark Faint</strong> (<code>{colors.on-dark-faint}</code> — <code>rgba(255,255,255,0.18)</code>): Translucent surface-on-dark — used for ghost button fills and dimmed nav items.</li>
 </ul>
 <h4 class="md-h4">Semantic</h4>
 <ul>
-<li>**Focus Ring** (`{colors.ring-focus}` — `rgba(59,130,246,0.5)`): Translucent blue focus ring — the only blue in the system, reserved for keyboard focus on form fields.</li>
+<li><strong>Focus Ring</strong> (<code>{colors.ring-focus}</code> — <code>rgba(59,130,246,0.5)</code>): Translucent blue focus ring — the only blue in the system, reserved for keyboard focus on form fields.</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
-<p>The display tier is a proprietary geometric sans with chunky, near-condensed proportions and a slightly subversive personality (closing apertures, optical-stress letterforms). When unavailable, fall back to **Rubik** at heavier weights for visual continuity.</p>
-<p>The UI tier is **Rubik** — an open-source Hebrew/Latin sans on Google Fonts — with system fallbacks (`-apple-system, system-ui, Segoe UI, Helvetica, Arial`). Rubik handles every body, caption, button, and eyebrow role.</p>
-<p>The code tier is **Monaco** with Menlo and Ubuntu Mono fallbacks — used in code blocks, install snippets, and inline tokens.</p>
+<p>The display tier is a proprietary geometric sans with chunky, near-condensed proportions and a slightly subversive personality (closing apertures, optical-stress letterforms). When unavailable, fall back to <strong>Rubik</strong> at heavier weights for visual continuity.</p>
+<p>The UI tier is <strong>Rubik</strong> — an open-source Hebrew/Latin sans on Google Fonts — with system fallbacks (<code>-apple-system, system-ui, Segoe UI, Helvetica, Arial</code>). Rubik handles every body, caption, button, and eyebrow role.</p>
+<p>The code tier is <strong>Monaco</strong> with Menlo and Ubuntu Mono fallbacks — used in code blocks, install snippets, and inline tokens.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.display-hero}` | 88px | 700 | 1.2 | 0 | Marketing hero headline (single line of attention) |</p>
-<p>| `{typography.display-large}` | 60px | 500 | 1.1 | 0 | Section openers on dark surfaces |</p>
-<p>| `{typography.heading-xl}` | 30px | 500 | 1.2 | 0 | Page titles on light surfaces (e.g., &quot;Pricing plans for dev teams of all sizes&quot;) |</p>
-<p>| `{typography.heading-lg}` | 27px | 500 | 1.25 | 0 | Sub-section headings, large card titles |</p>
-<p>| `{typography.heading-md}` | 24px | 500 | 1.25 | 0 | Card titles, in-page section headings |</p>
-<p>| `{typography.heading-sm}` | 20px | 600 | 1.25 | 0 | Compact card title, list-group title |</p>
-<p>| `{typography.body-lg}` | 16px | 400 | 2.0 | 0 | Marketing-paragraph body — the airy, two-line-leading variant used in hero subtext |</p>
-<p>| `{typography.body-strong}` | 16px | 600 | 1.5 | 0 | Emphasized body run, lead sentence |</p>
-<p>| `{typography.body-md}` | 16px | 500 | 1.5 | 0 | Default UI body, table cells, form labels |</p>
-<p>| `{typography.eyebrow}` | 15px | 500 | 1.4 | 0 | Section eyebrow above large headings, all-caps |</p>
-<p>| `{typography.button-cap}` | 14px | 700 | 1.14 | 0.2px | Filled button labels (uppercase) |</p>
-<p>| `{typography.button-cap-light}` | 14px | 500 | 1.29 | 0.2px | Ghost / outline button labels (uppercase) |</p>
-<p>| `{typography.caption}` | 14px | 400 | 1.43 | 0 | Footer text, fine print, helper copy |</p>
-<p>| `{typography.micro-cap}` | 10px | 600 | 1.8 | 0.25px | Status labels, badge text, micro-eyebrow |</p>
-<p>| `{typography.code}` | 16px | 400 | 1.5 | 0 | Code block content |</p>
-<p>| `{typography.code-strong}` | 16px | 700 | 1.5 | 0 | Highlighted code keyword |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.display-hero}</code></td><td>88px</td><td>700</td><td>1.2</td><td>0</td><td>Marketing hero headline (single line of attention)</td></tr><tr><td><code>{typography.display-large}</code></td><td>60px</td><td>500</td><td>1.1</td><td>0</td><td>Section openers on dark surfaces</td></tr><tr><td><code>{typography.heading-xl}</code></td><td>30px</td><td>500</td><td>1.2</td><td>0</td><td>Page titles on light surfaces (e.g., &quot;Pricing plans for dev teams of all sizes&quot;)</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>27px</td><td>500</td><td>1.25</td><td>0</td><td>Sub-section headings, large card titles</td></tr><tr><td><code>{typography.heading-md}</code></td><td>24px</td><td>500</td><td>1.25</td><td>0</td><td>Card titles, in-page section headings</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>20px</td><td>600</td><td>1.25</td><td>0</td><td>Compact card title, list-group title</td></tr><tr><td><code>{typography.body-lg}</code></td><td>16px</td><td>400</td><td>2.0</td><td>0</td><td>Marketing-paragraph body — the airy, two-line-leading variant used in hero subtext</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16px</td><td>600</td><td>1.5</td><td>0</td><td>Emphasized body run, lead sentence</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>500</td><td>1.5</td><td>0</td><td>Default UI body, table cells, form labels</td></tr><tr><td><code>{typography.eyebrow}</code></td><td>15px</td><td>500</td><td>1.4</td><td>0</td><td>Section eyebrow above large headings, all-caps</td></tr><tr><td><code>{typography.button-cap}</code></td><td>14px</td><td>700</td><td>1.14</td><td>0.2px</td><td>Filled button labels (uppercase)</td></tr><tr><td><code>{typography.button-cap-light}</code></td><td>14px</td><td>500</td><td>1.29</td><td>0.2px</td><td>Ghost / outline button labels (uppercase)</td></tr><tr><td><code>{typography.caption}</code></td><td>14px</td><td>400</td><td>1.43</td><td>0</td><td>Footer text, fine print, helper copy</td></tr><tr><td><code>{typography.micro-cap}</code></td><td>10px</td><td>600</td><td>1.8</td><td>0.25px</td><td>Status labels, badge text, micro-eyebrow</td></tr><tr><td><code>{typography.code}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>Code block content</td></tr><tr><td><code>{typography.code-strong}</code></td><td>16px</td><td>700</td><td>1.5</td><td>0</td><td>Highlighted code keyword</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
 <ul>
-<li>**Two leading worlds.** Marketing copy uses 2.0 line-height on `{typography.body-lg}` — extremely airy, generous breathing room. Functional UI copy uses 1.5 line-height on `{typography.body-md}` — denser, closer to console output. The choice is deliberate: marketing reads like prose, the product reads like a log.</li>
-<li>**Caps with tracking.** All button labels and eyebrows are uppercase with 0.2px tracking. This is the brand&#x27;s typographic signature — a console-prompt cadence applied to UI affordances.</li>
-<li>**Headlines as syntax.** The hero display is structured so a single keyword can be wrapped in a `{colors.accent-lime}` highlight chip without disrupting the reading order. Treat the lime chip as a glyph-level decoration, not a separate component.</li>
+<li><strong>Two leading worlds.</strong> Marketing copy uses 2.0 line-height on <code>{typography.body-lg}</code> — extremely airy, generous breathing room. Functional UI copy uses 1.5 line-height on <code>{typography.body-md}</code> — denser, closer to console output. The choice is deliberate: marketing reads like prose, the product reads like a log.</li>
+<li><strong>Caps with tracking.</strong> All button labels and eyebrows are uppercase with 0.2px tracking. This is the brand&#x27;s typographic signature — a console-prompt cadence applied to UI affordances.</li>
+<li><strong>Headlines as syntax.</strong> The hero display is structured so a single keyword can be wrapped in a <code>{colors.accent-lime}</code> highlight chip without disrupting the reading order. Treat the lime chip as a glyph-level decoration, not a separate component.</li>
 </ul>
 <h4 class="md-h4">Note on Font Substitutes</h4>
-<p>Rubik is open-source on Google Fonts and is the safe default for everything except the hero display. For the proprietary display sans, suitable open substitutes are **Space Grotesk** (heavier weights), **Archivo** (semi-condensed weights), or **Hubot Sans** with optical-size axis at heavier ends — all carry the same chunky, near-condensed silhouette. Adjust line-height down by 0.05 when substituting, since the proprietary face has tighter leading at large sizes.</p>
+<p>Rubik is open-source on Google Fonts and is the safe default for everything except the hero display. For the proprietary display sans, suitable open substitutes are <strong>Space Grotesk</strong> (heavier weights), <strong>Archivo</strong> (semi-condensed weights), or <strong>Hubot Sans</strong> with optical-size axis at heavier ends — all carry the same chunky, near-condensed silhouette. Adjust line-height down by 0.05 when substituting, since the proprietary face has tighter leading at large sizes.</p>
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit**: 8px</li>
-<li>**Tokens**: `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.section}` 96px</li>
-<li>**Section padding**: `{spacing.section}` 96px between major page bands on desktop, collapsing to `{spacing.xxl}` 32px–48px on mobile.</li>
-<li>**Card internal padding**: `{spacing.xxl}` 32px on pricing cards and large feature cards; `{spacing.lg}` 16px on compact tag/badge groups.</li>
-<li>**Form field padding**: `{spacing.sm}` 8px vertical, `{spacing.md}` 12px horizontal — matches the text-input token directly.</li>
+<li><strong>Base unit</strong>: 8px</li>
+<li><strong>Tokens</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.section}</code> 96px</li>
+<li><strong>Section padding</strong>: <code>{spacing.section}</code> 96px between major page bands on desktop, collapsing to <code>{spacing.xxl}</code> 32px–48px on mobile.</li>
+<li><strong>Card internal padding</strong>: <code>{spacing.xxl}</code> 32px on pricing cards and large feature cards; <code>{spacing.lg}</code> 16px on compact tag/badge groups.</li>
+<li><strong>Form field padding</strong>: <code>{spacing.sm}</code> 8px vertical, <code>{spacing.md}</code> 12px horizontal — matches the text-input token directly.</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
@@ -374,143 +362,121 @@ footer a:hover{color:var(--text)}
 <li>Breakpoints stair-step at 1440 → 1152 → 992 → 768 → 640 → 576 — see Responsive Behavior.</li>
 </ul>
 <h4 class="md-h4">Whitespace Philosophy</h4>
-<p>The dark canvas absorbs whitespace differently from light. On dark surfaces the brand stretches `{spacing.section}` generously between bands so floating mascots and starfield textures have room to breathe. On light surfaces (pricing, contact) the whitespace tightens — content density takes priority because users are scanning, comparing, and acting. Rule of thumb: hero and feature surfaces are spacious, transactional surfaces are dense.</p>
+<p>The dark canvas absorbs whitespace differently from light. On dark surfaces the brand stretches <code>{spacing.section}</code> generously between bands so floating mascots and starfield textures have room to breathe. On light surfaces (pricing, contact) the whitespace tightens — content density takes priority because users are scanning, comparing, and acting. Rule of thumb: hero and feature surfaces are spacious, transactional surfaces are dense.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| 0 | Flat on canvas, no shadow | Default surface, dark or light |</p>
-<p>| 1 | `box-shadow: rgba(0,0,0,0.08) 0 2px 8px 0` | Inverted buttons on dark canvas (light fill lifting off dark surface) |</p>
-<p>| 2 | `box-shadow: rgba(0,0,0,0.1) 0 10px 15px -3px, rgba(0,0,0,0.1) 0 4px 6px -4px` | Floating cards on light canvas, modals |</p>
-<p>| 3 | `box-shadow: rgb(21,15,35) 0 0 8px 6px` | Glow halo around primary CTA on dark hero — the dark color itself becomes the shadow, creating a vignette of canvas around the button |</p>
-<p>| 4 | `box-shadow: rgba(0,0,0,0.18) 0 0.5rem 1.5rem` | Pressed inverted button on dark canvas |</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>0</td><td>Flat on canvas, no shadow</td><td>Default surface, dark or light</td></tr><tr><td>1</td><td><code>box-shadow: rgba(0,0,0,0.08) 0 2px 8px 0</code></td><td>Inverted buttons on dark canvas (light fill lifting off dark surface)</td></tr><tr><td>2</td><td><code>box-shadow: rgba(0,0,0,0.1) 0 10px 15px -3px, rgba(0,0,0,0.1) 0 4px 6px -4px</code></td><td>Floating cards on light canvas, modals</td></tr><tr><td>3</td><td><code>box-shadow: rgb(21,15,35) 0 0 8px 6px</code></td><td>Glow halo around primary CTA on dark hero — the dark color itself becomes the shadow, creating a vignette of canvas around the button</td></tr><tr><td>4</td><td><code>box-shadow: rgba(0,0,0,0.18) 0 0.5rem 1.5rem</code></td><td>Pressed inverted button on dark canvas</td></tr></tbody></table>
 <h4 class="md-h4">Decorative Depth</h4>
-<p>Sentri&#x27;s depth doesn&#x27;t come from drop shadows — it comes from the **starfield texture** on the hero canvas (subtle white-on-violet pinpricks at low opacity), the **floating sticker mascots** (drawn with hand-rendered outlines and saturated fills, layered above the canvas with no shadow), and the **lime squiggly divider** above the footer. These illustrative elements do the work that shadow stacks do in flatter design systems — they tell the eye where one section ends and another begins.</p>
+<p>Sentri&#x27;s depth doesn&#x27;t come from drop shadows — it comes from the <strong>starfield texture</strong> on the hero canvas (subtle white-on-violet pinpricks at low opacity), the <strong>floating sticker mascots</strong> (drawn with hand-rendered outlines and saturated fills, layered above the canvas with no shadow), and the <strong>lime squiggly divider</strong> above the footer. These illustrative elements do the work that shadow stacks do in flatter design systems — they tell the eye where one section ends and another begins.</p>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.xs}` | 4px | Badges, status pills, lime keyword highlight chips |</p>
-<p>| `{rounded.sm}` | 6px | Text inputs, search boxes |</p>
-<p>| `{rounded.md}` | 8px | Primary and inverted buttons, code blocks, select dropdowns |</p>
-<p>| `{rounded.lg}` | 10px | Generic divs, container blocks |</p>
-<p>| `{rounded.xl}` | 12px | Pricing cards, feature cards, navigation pill chrome |</p>
-<p>| `{rounded.xxl}` | 18px | Image containers, large hero illustrations |</p>
-<p>| `{rounded.full}` | 9999px | Avatars, circular icon buttons |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4px</td><td>Badges, status pills, lime keyword highlight chips</td></tr><tr><td><code>{rounded.sm}</code></td><td>6px</td><td>Text inputs, search boxes</td></tr><tr><td><code>{rounded.md}</code></td><td>8px</td><td>Primary and inverted buttons, code blocks, select dropdowns</td></tr><tr><td><code>{rounded.lg}</code></td><td>10px</td><td>Generic divs, container blocks</td></tr><tr><td><code>{rounded.xl}</code></td><td>12px</td><td>Pricing cards, feature cards, navigation pill chrome</td></tr><tr><td><code>{rounded.xxl}</code></td><td>18px</td><td>Image containers, large hero illustrations</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>Avatars, circular icon buttons</td></tr></tbody></table>
 <h4 class="md-h4">Photography Geometry</h4>
-<p>The site doesn&#x27;t use traditional photography — it uses **illustrated stickers and product UI screenshots** in roughly equivalent geometric roles. Product UI mocks sit inside `{rounded.xxl}` 18px containers, often tilted slightly off-axis, against the dark canvas with no border. Sticker mascots have no container at all — they are layered directly on canvas, often overlapping section boundaries to break the grid. Avatar treatments (in customer-logo strips) are simple greyscale wordmarks, not photos.</p>
+<p>The site doesn&#x27;t use traditional photography — it uses <strong>illustrated stickers and product UI screenshots</strong> in roughly equivalent geometric roles. Product UI mocks sit inside <code>{rounded.xxl}</code> 18px containers, often tilted slightly off-axis, against the dark canvas with no border. Sticker mascots have no container at all — they are layered directly on canvas, often overlapping section boundaries to break the grid. Avatar treatments (in customer-logo strips) are simple greyscale wordmarks, not photos.</p>
 <h3 class="md-h3">Components</h3>
-<p>&gt; **No hover states documented.** Every spec below shows only Default and Pressed/Active states. Variants are formal entries in the front-matter `components:` block.</p>
+<p>&gt; <strong>No hover states documented.</strong> Every spec below shows only Default and Pressed/Active states. Variants are formal entries in the front-matter <code>components:</code> block.</p>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-primary`** — the dominant CTA across light surfaces.</p>
+<p><strong><code>button-primary</code></strong> — the dominant CTA across light surfaces.</p>
 <ul>
-<li>Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button-cap}` (uppercase, 14px / 700, 0.2px tracking), padding `{spacing.md} {spacing.lg}` (12px 16px), rounded `{rounded.md}`. On dark hero surfaces, add the level-3 glow halo for emphasis.</li>
-<li>Pressed state lives in `button-primary-pressed`: background flips to `{colors.surface-press-stronger}`, text to `{colors.ink-press}`. The button effectively swaps polarities on press.</li>
+<li>Background <code>{colors.primary}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.button-cap}</code> (uppercase, 14px / 700, 0.2px tracking), padding <code>{spacing.md} {spacing.lg}</code> (12px 16px), rounded <code>{rounded.md}</code>. On dark hero surfaces, add the level-3 glow halo for emphasis.</li>
+<li>Pressed state lives in <code>button-primary-pressed</code>: background flips to <code>{colors.surface-press-stronger}</code>, text to <code>{colors.ink-press}</code>. The button effectively swaps polarities on press.</li>
 </ul>
-<p>**`button-inverted`** — the dominant CTA on dark canvas; visually identical hierarchy, polarity-flipped.</p>
+<p><strong><code>button-inverted</code></strong> — the dominant CTA on dark canvas; visually identical hierarchy, polarity-flipped.</p>
 <ul>
-<li>Background `{colors.on-primary}` (white), text `{colors.ink-deep}`, same `{typography.button-cap}`, rounded `{rounded.md}`.</li>
-<li>Pressed in `button-inverted-pressed`: background drops to `{colors.surface-press-light}`, text to `{colors.ink-press}`.</li>
+<li>Background <code>{colors.on-primary}</code> (white), text <code>{colors.ink-deep}</code>, same <code>{typography.button-cap}</code>, rounded <code>{rounded.md}</code>.</li>
+<li>Pressed in <code>button-inverted-pressed</code>: background drops to <code>{colors.surface-press-light}</code>, text to <code>{colors.ink-press}</code>.</li>
 </ul>
-<p>**`button-ghost-on-dark`** — secondary CTA on dark canvas (e.g., &quot;Get Demo&quot; beside &quot;Get Started&quot;).</p>
+<p><strong><code>button-ghost-on-dark</code></strong> — secondary CTA on dark canvas (e.g., &quot;Get Demo&quot; beside &quot;Get Started&quot;).</p>
 <ul>
-<li>Translucent fill `{colors.on-dark-faint}`, text `{colors.on-primary}`, type `{typography.button-cap}`, padding `{spacing.sm}` (8px), rounded `{rounded.xl}`. The translucent fill lets the canvas texture show through.</li>
+<li>Translucent fill <code>{colors.on-dark-faint}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.button-cap}</code>, padding <code>{spacing.sm}</code> (8px), rounded <code>{rounded.xl}</code>. The translucent fill lets the canvas texture show through.</li>
 </ul>
-<p>**`button-violet-token`** — pill-shaped tag/category button used inline in product navs.</p>
+<p><strong><code>button-violet-token</code></strong> — pill-shaped tag/category button used inline in product navs.</p>
 <ul>
-<li>Background `{colors.accent-violet-mid}`, text `{colors.on-primary}`, type `{typography.button-cap-light}`, padding `{spacing.sm} {spacing.lg}` (8px 16px), rounded `{rounded.xl}`, 1px hairline border in a slightly deeper violet.</li>
+<li>Background <code>{colors.accent-violet-mid}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.button-cap-light}</code>, padding <code>{spacing.sm} {spacing.lg}</code> (8px 16px), rounded <code>{rounded.xl}</code>, 1px hairline border in a slightly deeper violet.</li>
 </ul>
-<p>**`button-disabled`**</p>
+<p><strong><code>button-disabled</code></strong></p>
 <ul>
-<li>Background `{colors.hairline-cloud}`, text `{colors.on-dark-muted}`, otherwise identical to `button-primary`.</li>
+<li>Background <code>{colors.hairline-cloud}</code>, text <code>{colors.on-dark-muted}</code>, otherwise identical to <code>button-primary</code>.</li>
 </ul>
 <h4 class="md-h4">Cards &amp; Containers</h4>
-<p>**`card-pricing`** — the standard tier card on the pricing page.</p>
+<p><strong><code>card-pricing</code></strong> — the standard tier card on the pricing page.</p>
 <ul>
-<li>Background `{colors.surface-canvas-light}`, text `{colors.ink-deep}`, padding `{spacing.xxl}` 32px, rounded `{rounded.xl}` 12px, 1px `{colors.hairline-cloud}` border. Headline at top in `{typography.heading-md}`, price in `{typography.display-large}`, feature list in `{typography.body-md}`, primary CTA pinned to the bottom of the card.</li>
+<li>Background <code>{colors.surface-canvas-light}</code>, text <code>{colors.ink-deep}</code>, padding <code>{spacing.xxl}</code> 32px, rounded <code>{rounded.xl}</code> 12px, 1px <code>{colors.hairline-cloud}</code> border. Headline at top in <code>{typography.heading-md}</code>, price in <code>{typography.display-large}</code>, feature list in <code>{typography.body-md}</code>, primary CTA pinned to the bottom of the card.</li>
 </ul>
-<p>**`card-pricing-featured`** — the dark inverted &quot;featured&quot; tier (Sentri uses the Business tier as the featured one).</p>
+<p><strong><code>card-pricing-featured</code></strong> — the dark inverted &quot;featured&quot; tier (Sentri uses the Business tier as the featured one).</p>
 <ul>
-<li>Background `{colors.surface-night}`, text `{colors.on-primary}`, otherwise identical structure to `card-pricing`. The inversion (rather than an accent-bordered light card) is the brand&#x27;s distinctive choice — the featured tier reads as the brand&#x27;s voice, not as a marketing decoration.</li>
+<li>Background <code>{colors.surface-night}</code>, text <code>{colors.on-primary}</code>, otherwise identical structure to <code>card-pricing</code>. The inversion (rather than an accent-bordered light card) is the brand&#x27;s distinctive choice — the featured tier reads as the brand&#x27;s voice, not as a marketing decoration.</li>
 </ul>
-<p>**`card-feature-dark`** — large feature-band card on dark surfaces, used to anchor product feature explanations.</p>
+<p><strong><code>card-feature-dark</code></strong> — large feature-band card on dark surfaces, used to anchor product feature explanations.</p>
 <ul>
-<li>Background `{colors.ink-deep}`, text `{colors.on-primary}`, padding `{spacing.xxl}` 32px, rounded `{rounded.xxl}` 18px. Often holds a UI mock plus a 27px headline plus 16px body.</li>
+<li>Background <code>{colors.ink-deep}</code>, text <code>{colors.on-primary}</code>, padding <code>{spacing.xxl}</code> 32px, rounded <code>{rounded.xxl}</code> 18px. Often holds a UI mock plus a 27px headline plus 16px body.</li>
 </ul>
-<p>**`card-spotlight-violet`** — accent feature card with deeper violet fill, used for &quot;Sentry-only&quot; capability bands.</p>
+<p><strong><code>card-spotlight-violet</code></strong> — accent feature card with deeper violet fill, used for &quot;Sentry-only&quot; capability bands.</p>
 <ul>
-<li>Background `{colors.accent-violet-deep}`, text `{colors.on-primary}`, padding `{spacing.xxl}`, rounded `{rounded.xxl}`. The deep violet reads as a feature highlight without breaking out of the brand&#x27;s purple family.</li>
+<li>Background <code>{colors.accent-violet-deep}</code>, text <code>{colors.on-primary}</code>, padding <code>{spacing.xxl}</code>, rounded <code>{rounded.xxl}</code>. The deep violet reads as a feature highlight without breaking out of the brand&#x27;s purple family.</li>
 </ul>
-<p>**`code-block`** — code/install snippets.</p>
+<p><strong><code>code-block</code></strong> — code/install snippets.</p>
 <ul>
-<li>Background `{colors.surface-night}`, text `{colors.on-primary}` rendered in `{typography.code}`. Padding `{spacing.lg}` 16px, rounded `{rounded.md}`. On dark canvas the code block is barely lifted from canvas — only the slightly deeper fill differentiates it.</li>
+<li>Background <code>{colors.surface-night}</code>, text <code>{colors.on-primary}</code> rendered in <code>{typography.code}</code>. Padding <code>{spacing.lg}</code> 16px, rounded <code>{rounded.md}</code>. On dark canvas the code block is barely lifted from canvas — only the slightly deeper fill differentiates it.</li>
 </ul>
 <h4 class="md-h4">Inputs &amp; Forms</h4>
-<p>**`text-input`** — the contact-form first/last/email/etc. fields.</p>
+<p><strong><code>text-input</code></strong> — the contact-form first/last/email/etc. fields.</p>
 <ul>
-<li>Background `{colors.surface-canvas-light}`, text `{colors.ink-deep}`, type `{typography.body-md}`, padding `{spacing.sm} {spacing.md}` (8px 12px), rounded `{rounded.sm}` 6px, 1px `{colors.hairline-cool}` border.</li>
-<li>Focus state in `text-input-focused`: same fill, but adds an inset shadow `rgba(0,0,0,0.15) 0 2px 10px inset` to suggest depth pressed inward.</li>
+<li>Background <code>{colors.surface-canvas-light}</code>, text <code>{colors.ink-deep}</code>, type <code>{typography.body-md}</code>, padding <code>{spacing.sm} {spacing.md}</code> (8px 12px), rounded <code>{rounded.sm}</code> 6px, 1px <code>{colors.hairline-cool}</code> border.</li>
+<li>Focus state in <code>text-input-focused</code>: same fill, but adds an inset shadow <code>rgba(0,0,0,0.15) 0 2px 10px inset</code> to suggest depth pressed inward.</li>
 </ul>
-<p>**`select-violet`** — the dropdown variant used inside dark contact panels.</p>
+<p><strong><code>select-violet</code></strong> — the dropdown variant used inside dark contact panels.</p>
 <ul>
-<li>Background `{colors.accent-violet-deep}`, text `{colors.on-primary}`, type `{typography.body-md}`, padding `{spacing.sm} {spacing.lg}`, rounded `{rounded.md}`. Distinctive because it doesn&#x27;t mimic a plain text input — it reads as a deliberate brand surface.</li>
+<li>Background <code>{colors.accent-violet-deep}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.body-md}</code>, padding <code>{spacing.sm} {spacing.lg}</code>, rounded <code>{rounded.md}</code>. Distinctive because it doesn&#x27;t mimic a plain text input — it reads as a deliberate brand surface.</li>
 </ul>
 <h4 class="md-h4">Navigation</h4>
-<p>**`nav-bar-light`** — the standard top nav across light pages (pricing, contact, docs).</p>
+<p><strong><code>nav-bar-light</code></strong> — the standard top nav across light pages (pricing, contact, docs).</p>
 <ul>
-<li>Background `{colors.surface-canvas-light}`, text `{colors.ink-deep}`, type `{typography.body-md}`. Logo wordmark on the left at ~145×32px, primary nav items mid-bar with dropdown carets, and a `Get Demo` ghost + `Get Started` filled `button-primary` pair on the right. Padding `{spacing.lg} {spacing.xl}` (16px 24px).</li>
+<li>Background <code>{colors.surface-canvas-light}</code>, text <code>{colors.ink-deep}</code>, type <code>{typography.body-md}</code>. Logo wordmark on the left at ~145×32px, primary nav items mid-bar with dropdown carets, and a <code>Get Demo</code> ghost + <code>Get Started</code> filled <code>button-primary</code> pair on the right. Padding <code>{spacing.lg} {spacing.xl}</code> (16px 24px).</li>
 </ul>
-<p>**Top Nav (dark variant)** — used on the home page; same structure but inverted polarity, sitting on `{colors.surface-canvas-dark}`. The right-side button becomes `button-inverted`.</p>
-<p>**Mobile nav** — collapses to a hamburger toggle below the 768px breakpoint; dropdown carets become full-width accordion items.</p>
+<p><strong>Top Nav (dark variant)</strong> — used on the home page; same structure but inverted polarity, sitting on <code>{colors.surface-canvas-dark}</code>. The right-side button becomes <code>button-inverted</code>.</p>
+<p><strong>Mobile nav</strong> — collapses to a hamburger toggle below the 768px breakpoint; dropdown carets become full-width accordion items.</p>
 <h4 class="md-h4">Pills, Badges, and Highlight Chips</h4>
-<p>**`pill-neutral-dark`** — small status / category pill on dark surfaces.</p>
+<p><strong><code>pill-neutral-dark</code></strong> — small status / category pill on dark surfaces.</p>
 <ul>
-<li>Background `{colors.surface-night}`, text `{colors.on-primary}`, type `{typography.caption}` 12px, padding `{spacing.xs} {spacing.sm}` (4px 8px), rounded `{rounded.xs}` 4px.</li>
+<li>Background <code>{colors.surface-night}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.caption}</code> 12px, padding <code>{spacing.xs} {spacing.sm}</code> (4px 8px), rounded <code>{rounded.xs}</code> 4px.</li>
 </ul>
-<p>**`chip-lime-keyword`** — the signature inline highlight wrapping single words inside the hero display headline.</p>
+<p><strong><code>chip-lime-keyword</code></strong> — the signature inline highlight wrapping single words inside the hero display headline.</p>
 <ul>
-<li>Background `{colors.accent-lime}`, text `{colors.ink-deep}`, type matches the surrounding `{typography.display-hero}`, rounded `{rounded.xs}` 4px, padding `0 {spacing.md}` (12px horizontal, 0 vertical so the chip hugs the cap-height).</li>
+<li>Background <code>{colors.accent-lime}</code>, text <code>{colors.ink-deep}</code>, type matches the surrounding <code>{typography.display-hero}</code>, rounded <code>{rounded.xs}</code> 4px, padding <code>0 {spacing.md}</code> (12px horizontal, 0 vertical so the chip hugs the cap-height).</li>
 </ul>
 <h4 class="md-h4">Signature Components</h4>
-<p>**Sticker Mascot Layer** — illustrated characters (astronauts, cartoon monsters, traffic cones, debugging avatars) drawn with hand-rendered outlines and saturated `{colors.accent-pink}` / `{colors.accent-lime}` fills. Mascots are placed at section junctions, often overlapping section boundaries by 30–40% of their height, with no container or shadow. They function as decorative section markers and brand personality carriers — never inside cards, never as buttons.</p>
-<p>**Lime Squiggly Footer Divider** — a hand-drawn `{colors.accent-lime}` squiggle line, ~3px stroke, sitting above the footer at full container width. Replaces what would otherwise be a 1px hairline divider with a personality-laden flourish.</p>
-<p>**Starfield Hero Texture** — a faint white-on-violet pinprick pattern overlaid on the hero canvas at very low opacity. Adds atmospheric depth to the dark canvas without visible decoration. Implemented as a background image, not as repeating CSS.</p>
-<p>**Window-Chrome UI Mock** — product UI screenshots framed in `{rounded.xxl}` containers, often tilted ±2–3 degrees off axis, positioned overlapping section boundaries on the dark feature pages. The chrome itself is just a rounded image with a subtle hairline; the content is the actual product UI.</p>
-<p>**`link-on-dark`** — inline links in body copy on dark surfaces. Default text is `{colors.on-primary}` rendered in `{typography.body-md}` with a persistent underline; the underline is the entire affordance, no color change. Sits flush in copy with no padding, no rounded corners beyond the inherited `{rounded.xs}`.</p>
-<p>**`link-on-light`** — inline links in body copy on light surfaces. Same shape contract as `link-on-dark`, but text is `{colors.ink-deep}`. Used across pricing, contact, and docs surfaces.</p>
-<p>**`footer-light`** — site-wide footer on the light-canvas template (pricing, contact, docs).</p>
+<p><strong>Sticker Mascot Layer</strong> — illustrated characters (astronauts, cartoon monsters, traffic cones, debugging avatars) drawn with hand-rendered outlines and saturated <code>{colors.accent-pink}</code> / <code>{colors.accent-lime}</code> fills. Mascots are placed at section junctions, often overlapping section boundaries by 30–40% of their height, with no container or shadow. They function as decorative section markers and brand personality carriers — never inside cards, never as buttons.</p>
+<p><strong>Lime Squiggly Footer Divider</strong> — a hand-drawn <code>{colors.accent-lime}</code> squiggle line, ~3px stroke, sitting above the footer at full container width. Replaces what would otherwise be a 1px hairline divider with a personality-laden flourish.</p>
+<p><strong>Starfield Hero Texture</strong> — a faint white-on-violet pinprick pattern overlaid on the hero canvas at very low opacity. Adds atmospheric depth to the dark canvas without visible decoration. Implemented as a background image, not as repeating CSS.</p>
+<p><strong>Window-Chrome UI Mock</strong> — product UI screenshots framed in <code>{rounded.xxl}</code> containers, often tilted ±2–3 degrees off axis, positioned overlapping section boundaries on the dark feature pages. The chrome itself is just a rounded image with a subtle hairline; the content is the actual product UI.</p>
+<p><strong><code>link-on-dark</code></strong> — inline links in body copy on dark surfaces. Default text is <code>{colors.on-primary}</code> rendered in <code>{typography.body-md}</code> with a persistent underline; the underline is the entire affordance, no color change. Sits flush in copy with no padding, no rounded corners beyond the inherited <code>{rounded.xs}</code>.</p>
+<p><strong><code>link-on-light</code></strong> — inline links in body copy on light surfaces. Same shape contract as <code>link-on-dark</code>, but text is <code>{colors.ink-deep}</code>. Used across pricing, contact, and docs surfaces.</p>
+<p><strong><code>footer-light</code></strong> — site-wide footer on the light-canvas template (pricing, contact, docs).</p>
 <ul>
-<li>Background `{colors.surface-canvas-light}`, text `{colors.ink-deep}`, type `{typography.caption}`, padding `{spacing.xxl} {spacing.xl}` (32px 24px). Topped by the lime squiggly divider — see Signature Components. Holds three to four columns of link groups, social icons in a horizontal strip at the bottom right, and a small legal/copyright row at the very bottom in `{typography.caption}`.</li>
+<li>Background <code>{colors.surface-canvas-light}</code>, text <code>{colors.ink-deep}</code>, type <code>{typography.caption}</code>, padding <code>{spacing.xxl} {spacing.xl}</code> (32px 24px). Topped by the lime squiggly divider — see Signature Components. Holds three to four columns of link groups, social icons in a horizontal strip at the bottom right, and a small legal/copyright row at the very bottom in <code>{typography.caption}</code>.</li>
 </ul>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>Reserve `{colors.accent-lime}` for keyword-highlight chips inside display headlines and the footer squiggle divider — never use it as a button background, never as body text.</li>
-<li>Pair every `button-primary` with `{typography.button-cap}` in uppercase with 0.2px tracking — the cadence is part of the brand, not a stylistic option.</li>
-<li>Treat the dark canvas (`{colors.surface-canvas-dark}`) and light canvas (`{colors.surface-canvas-light}`) as two complete worlds — let one own marketing/feature pages and the other own transactional pages, with no half-measures.</li>
+<li>Reserve <code>{colors.accent-lime}</code> for keyword-highlight chips inside display headlines and the footer squiggle divider — never use it as a button background, never as body text.</li>
+<li>Pair every <code>button-primary</code> with <code>{typography.button-cap}</code> in uppercase with 0.2px tracking — the cadence is part of the brand, not a stylistic option.</li>
+<li>Treat the dark canvas (<code>{colors.surface-canvas-dark}</code>) and light canvas (<code>{colors.surface-canvas-light}</code>) as two complete worlds — let one own marketing/feature pages and the other own transactional pages, with no half-measures.</li>
 <li>Use sticker mascots to break section boundaries — let them overlap, tilt, and float; constraining them inside cards drains their personality.</li>
-<li>Use `card-pricing-featured` (dark inverted tier) instead of an accent-bordered light tier for the featured pricing column.</li>
+<li>Use <code>card-pricing-featured</code> (dark inverted tier) instead of an accent-bordered light tier for the featured pricing column.</li>
 <li>Default body line-height to 1.5 on functional UI surfaces and 2.0 on marketing surfaces — the difference is intentional.</li>
 </ul>
 <h4 class="md-h4">Don&#x27;t</h4>
 <ul>
-<li>Don&#x27;t introduce additional accent colors beyond `{colors.accent-lime}` and `{colors.accent-pink}` — adding teal, orange, or yellow dilutes the violet-and-lime signature.</li>
+<li>Don&#x27;t introduce additional accent colors beyond <code>{colors.accent-lime}</code> and <code>{colors.accent-pink}</code> — adding teal, orange, or yellow dilutes the violet-and-lime signature.</li>
 <li>Don&#x27;t apply drop shadows to cards on dark canvas — depth comes from texture and illustration, not from light-on-dark shadows that would muddy the violet.</li>
-<li>Don&#x27;t use `{typography.display-hero}` (88px) for anything except the marketing hero — even sub-pages cap at `{typography.display-large}` (60px).</li>
-<li>Don&#x27;t put body text in `{colors.accent-lime}` — it&#x27;s a chip color, not a type color, and breaks contrast at body sizes.</li>
-<li>Don&#x27;t soften the `{colors.primary}` button to a brand-violet — the near-black is the point; it reads as the most authoritative action regardless of canvas polarity.</li>
+<li>Don&#x27;t use <code>{typography.display-hero}</code> (88px) for anything except the marketing hero — even sub-pages cap at <code>{typography.display-large}</code> (60px).</li>
+<li>Don&#x27;t put body text in <code>{colors.accent-lime}</code> — it&#x27;s a chip color, not a type color, and breaks contrast at body sizes.</li>
+<li>Don&#x27;t soften the <code>{colors.primary}</code> button to a brand-violet — the near-black is the point; it reads as the most authoritative action regardless of canvas polarity.</li>
 <li>Don&#x27;t put illustrated mascots inside cards or constrained containers — their job is to break grid, not occupy it.</li>
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| 4K / Wide | ≥ 1440px | Full 4-tier pricing row, hero illustration sits beside headline at full scale |</p>
-<p>| Desktop | 1152–1440px | Default content max-width sits at 1152px, all 4-tier patterns hold |</p>
-<p>| Laptop | 992–1151px | Pricing collapses to 2-up rows, nav remains horizontal |</p>
-<p>| Tablet | 768–991px | 2-column feature grids collapse to 1-up; nav still horizontal but compresses |</p>
-<p>| Mobile Large | 640–767px | Hamburger nav appears; hero display drops from 88px to ~56px |</p>
-<p>| Mobile | 576–639px | Single-column everything; section padding collapses from 96px to 32–48px |</p>
-<p>| Small Mobile | 1–575px | Compact mode; sticker mascots drop in size or hide entirely to preserve content priority |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>4K / Wide</td><td>≥ 1440px</td><td>Full 4-tier pricing row, hero illustration sits beside headline at full scale</td></tr><tr><td>Desktop</td><td>1152–1440px</td><td>Default content max-width sits at 1152px, all 4-tier patterns hold</td></tr><tr><td>Laptop</td><td>992–1151px</td><td>Pricing collapses to 2-up rows, nav remains horizontal</td></tr><tr><td>Tablet</td><td>768–991px</td><td>2-column feature grids collapse to 1-up; nav still horizontal but compresses</td></tr><tr><td>Mobile Large</td><td>640–767px</td><td>Hamburger nav appears; hero display drops from 88px to ~56px</td></tr><tr><td>Mobile</td><td>576–639px</td><td>Single-column everything; section padding collapses from 96px to 32–48px</td></tr><tr><td>Small Mobile</td><td>1–575px</td><td>Compact mode; sticker mascots drop in size or hide entirely to preserve content priority</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
 <ul>
 <li>Primary buttons hit a minimum 44×44px on mobile (12px vertical padding × 16px font + line-height = ~44px). Maintains WCAG AAA touch-target spec.</li>
@@ -519,11 +485,11 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">Collapsing Strategy</h4>
 <ul>
-<li>**Hero display headline** drops from 88px → 60px → 48px across the breakpoint stair; the lime keyword chip preserves padding and corner radius at every step.</li>
-<li>**Pricing tiers** stair-step from 4-up → 2-up → 1-up. The featured dark tier always remains visually distinguished — it never loses its inversion at any breakpoint.</li>
-<li>**Sticker mascots** are progressively de-emphasized: at desktop they overlap section boundaries; at tablet they shift to inline within section padding; at small mobile most are hidden via `display: none` to keep the content scan-able.</li>
-<li>**Top nav** collapses to a hamburger below 768px; the dropdown menu uses the same canvas polarity as the page (dark on hero, light on pricing).</li>
-<li>**Code blocks** preserve 16px Monaco at every breakpoint — they never scale down — but switch to horizontal scroll on overflow rather than wrap.</li>
+<li><strong>Hero display headline</strong> drops from 88px → 60px → 48px across the breakpoint stair; the lime keyword chip preserves padding and corner radius at every step.</li>
+<li><strong>Pricing tiers</strong> stair-step from 4-up → 2-up → 1-up. The featured dark tier always remains visually distinguished — it never loses its inversion at any breakpoint.</li>
+<li><strong>Sticker mascots</strong> are progressively de-emphasized: at desktop they overlap section boundaries; at tablet they shift to inline within section padding; at small mobile most are hidden via <code>display: none</code> to keep the content scan-able.</li>
+<li><strong>Top nav</strong> collapses to a hamburger below 768px; the dropdown menu uses the same canvas polarity as the page (dark on hero, light on pricing).</li>
+<li><strong>Code blocks</strong> preserve 16px Monaco at every breakpoint — they never scale down — but switch to horizontal scroll on overflow rather than wrap.</li>
 </ul>
 <h4 class="md-h4">Image Behavior</h4>
 <ul>
@@ -533,100 +499,83 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Iteration Guide</h3>
 <p>1. Focus on ONE component at a time. Don&#x27;t rebuild the system — extend it.</p>
-<p>2. Reference component names and tokens directly (`{colors.accent-lime}`, `{button-primary}-pressed`, `{rounded.xxl}`) — do not paraphrase.</p>
-<p>3. Run `npx @google/design.md lint DESIGN.md` after edits — `broken-ref`, `contrast-ratio`, and `orphaned-tokens` warnings flag issues automatically.</p>
-<p>4. Add new variants as separate component entries (`-pressed`, `-disabled`, `-focused`) — do not bury them inside prose.</p>
-<p>5. Default to `{typography.body-md}` for product UI body and `{typography.body-lg}` for marketing prose — the leading difference is intentional and load-bearing.</p>
-<p>6. Keep `{colors.accent-lime}` scarce — one lime element per viewport. The signature only works because it&#x27;s rare.</p>
-<p>7. When polarizing a new surface, choose one canvas (`{colors.surface-canvas-dark}` or `{colors.surface-canvas-light}`) and commit to it; don&#x27;t blend the two on a single page band.</p></div>
+<p>2. Reference component names and tokens directly (<code>{colors.accent-lime}</code>, <code>{button-primary}-pressed</code>, <code>{rounded.xxl}</code>) — do not paraphrase.</p>
+<p>3. Run <code>npx @google/design.md lint DESIGN.md</code> after edits — <code>broken-ref</code>, <code>contrast-ratio</code>, and <code>orphaned-tokens</code> warnings flag issues automatically.</p>
+<p>4. Add new variants as separate component entries (<code>-pressed</code>, <code>-disabled</code>, <code>-focused</code>) — do not bury them inside prose.</p>
+<p>5. Default to <code>{typography.body-md}</code> for product UI body and <code>{typography.body-lg}</code> for marketing prose — the leading difference is intentional and load-bearing.</p>
+<p>6. Keep <code>{colors.accent-lime}</code> scarce — one lime element per viewport. The signature only works because it&#x27;s rare.</p>
+<p>7. When polarizing a new surface, choose one canvas (<code>{colors.surface-canvas-dark}</code> or <code>{colors.surface-canvas-light}</code>) and commit to it; don&#x27;t blend the two on a single page band.</p></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
-<p>Sentri의 디자인 언어는 가죽 자켓을 입은 디버깅 콘솔처럼 읽혀집니다. 집과 제품 표면은 검은 보라색에 가까운 자정(`` / ``) 위에 자리잡고 있으며, 별빛 질감과 떠다니는 스티커 스타일의 마스코트(우주 비행사, 괴물, 교통 원뿔)로 가득 차 있어 관찰 가능성 제품의 심각성을 돋보이게 합니다. 헤드라인은 가장 중요한 키워드가 연두색 하이라이트 칩(``)으로 래핑된 두툼한 독점 디스플레이에서 실행됩니다. 마치 개발자가 자체 콘솔 출력을 수정하여 복사본 자체를 마크업한 것처럼 보입니다.</p>
-<p>팔레트는 의도적으로 좁습니다. 깊은 자정을 주요 캔버스로, 일렉트릭 라임을 주요 관심 끌기, 핫 핑크(``)를 보조 구두점으로, 보라색 중간(``)을 태그 칩 및 헤어라인 스트로크로 사용합니다. 흰색은 두 가지 역할로 나타납니다. 하나는 어두운 부분의 텍스트이고 다른 하나는 가격 책정, 연락처, 개발자가 조밀한 표를 스캔해야 하는 콘텐츠가 많은 페이지의 캔버스입니다. "단일 기본 CTA"는 상황에 따라 시각적으로 반전됩니다. 밝은 표면에서는 검은색-보라색(``)으로 채워지고 밝은 표면에서는 흰색 문자로 채워지고, 어두운 표면에서는 흰색으로 어두운 문자로 채워집니다. 버튼은 극성에 관계없이 항상 가장 강력한 UI 어포던스로 읽혀집니다.</p>
+<p>Sentri의 디자인 언어는 가죽 자켓을 입은 디버깅 콘솔처럼 읽혀집니다. 집과 제품 표면은 검은 보라색에 가까운 자정(<code>{colors.surface-canvas-dark}</code> / <code>{colors.surface-night}</code>) 위에 자리잡고 있으며, 별빛 질감과 떠다니는 스티커 스타일의 마스코트(우주 비행사, 괴물, 교통 원뿔)로 가득 차 있어 관찰 가능성 제품의 심각성을 돋보이게 합니다. 헤드라인은 가장 중요한 키워드가 연두색 하이라이트 칩(<code>{colors.accent-lime}</code>)으로 래핑된 두툼한 독점 디스플레이에서 실행됩니다. 마치 개발자가 자체 콘솔 출력을 수정하여 복사본 자체를 마크업한 것처럼 보입니다.</p>
+<p>팔레트는 의도적으로 좁습니다. 깊은 자정을 주요 캔버스로, 일렉트릭 라임을 주요 관심 끌기, 핫 핑크(<code>{colors.accent-pink}</code>)를 보조 구두점으로, 보라색 중간(<code>{colors.accent-violet-mid}</code>)을 태그 칩 및 헤어라인 스트로크로 사용합니다. 흰색은 두 가지 역할로 나타납니다. 하나는 어두운 부분의 텍스트이고 다른 하나는 가격 책정, 연락처, 개발자가 조밀한 표를 스캔해야 하는 콘텐츠가 많은 페이지의 캔버스입니다. "단일 기본 CTA"는 상황에 따라 시각적으로 반전됩니다. 밝은 표면에서는 검은색-보라색(<code>{colors.primary}</code>)으로 채워지고 밝은 표면에서는 흰색 문자로 채워지고, 어두운 표면에서는 흰색으로 어두운 문자로 채워집니다. 버튼은 극성에 관계없이 항상 가장 강력한 UI 어포던스로 읽혀집니다.</p>
 <p>타이포그래피는 영웅 및 섹션 오프너(두툼하고 거의 압축되어 있으며 약간 장난스러운)를 위한 사용자 정의 디스플레이, 모든 UI 텍스트 역할(본문, 캡션, 눈썹 캡, 버튼 레이블)을 위한 Rubik, 코드를 위한 Monaco의 세 가지 제품군으로 깔끔하게 나뉩니다. 버튼과 눈썹은 콘솔 출력의 스냅을 제공하기 위해 거의 항상 0.2px 추적 리프트를 사용하여 대문자로 실행됩니다.</p>
-<p>**주요 특성:**</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>2극성 캔버스 시스템: 마케팅 히어로 및 제품 기능 페이지를 위한 진한 보라색 미드나잇(``), 가격, 연락처 및 밀집된 참조 콘텐츠를 위한 흰색(``) — 시스템은 두 가지를 흐리게 하지 않습니다.</li>
-<li>Lime 키워드 강조 표시(``)는 색상 견본이 아닌 인쇄 장치로 처리됩니다. 이는 읽기 흐름에서 구문 강조 표시 역할을 하기 위해 디스플레이 헤드라인 내부에 단일 단어를 래핑합니다.</li>
+<li>2극성 캔버스 시스템: 마케팅 히어로 및 제품 기능 페이지를 위한 진한 보라색 미드나잇(<code>{colors.surface-canvas-dark}</code>), 가격, 연락처 및 밀집된 참조 콘텐츠를 위한 흰색(<code>{colors.surface-canvas-light}</code>) — 시스템은 두 가지를 흐리게 하지 않습니다.</li>
+<li>Lime 키워드 강조 표시(<code>{colors.accent-lime}</code>)는 색상 견본이 아닌 인쇄 장치로 처리됩니다. 이는 읽기 흐름에서 구문 강조 표시 역할을 하기 위해 디스플레이 헤드라인 내부에 단일 단어를 래핑합니다.</li>
 <li>스티커 일러스트레이션 시스템: 손으로 그린 윤곽선이 있는 떠다니는 마스코트 캐릭터는 섹션 교차점에 나타나며 카드 내부에는 나타나지 않습니다. 밀도 있는 정보 블록 사이에 리듬과 개성을 만듭니다.</li>
-<li>_`` 및 ``의 대문자 눈썹 + 버튼 캡은 일관된 0.2px 추적 상승을 통해 브랜드에 "개발자 콘솔" 흐름을 제공합니다.</li>
-<li>단일 기본 CTA 계층 구조: 모든 페이지에는 밝은 곳에서는 ``, 어두운 곳에서는 ``을 읽는 하나의 채워진 버튼이 있습니다. 윤곽선 및 고스트 변형이 다운그레이드되었습니다.</li>
-<li>카드 표면은 캔버스를 따릅니다. 어두운 섹션은 어두운 카드(은은한 헤어라인이 있는``)를 중첩하고 밝은 섹션은 `` 테두리가 있는 흰색 카드를 중첩합니다. 크롬은 일관성을 유지하고 극성만 반전됩니다.</li>
-<li>하나의 어두운 반전 "특징" 계층(``)이 있는 크림색 흰색 계층의 가격 책정 페이지 색상 리듬으로 일반적인 악센트 테두리 기능 패턴을 피합니다.</li>
+<li>_<code>{typography.button-cap}</code> 및 <code>{typography.eyebrow}</code>의 대문자 눈썹 + 버튼 캡은 일관된 0.2px 추적 상승을 통해 브랜드에 "개발자 콘솔" 흐름을 제공합니다.</li>
+<li>단일 기본 CTA 계층 구조: 모든 페이지에는 밝은 곳에서는 <code>{colors.primary}</code>, 어두운 곳에서는 <code>{colors.on-primary}</code>을 읽는 하나의 채워진 버튼이 있습니다. 윤곽선 및 고스트 변형이 다운그레이드되었습니다.</li>
+<li>카드 표면은 캔버스를 따릅니다. 어두운 섹션은 어두운 카드(은은한 헤어라인이 있는<code>{colors.ink-deep}</code>)를 중첩하고 밝은 섹션은 <code>{colors.hairline-cloud}</code> 테두리가 있는 흰색 카드를 중첩합니다. 크롬은 일관성을 유지하고 극성만 반전됩니다.</li>
+<li>하나의 어두운 반전 "특징" 계층(<code>{colors.surface-night}</code>)이 있는 크림색 흰색 계층의 가격 책정 페이지 색상 리듬으로 일반적인 악센트 테두리 기능 패턴을 피합니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> **소스 페이지:** 홈(`/welcome/`), 제품/오류 모니터링, 연락처/기업, 가격.</p>
+<p>> <strong>소스 페이지:</strong> 홈(<code>/welcome/</code>), 제품/오류 모니터링, 연락처/기업, 가격.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**미드나잇 바이올렛** (`` — ``): 시스템의 기본 동작 색상과 가장 깊은 표면 톤입니다. 밝은 표면, 코드 블록 배경 및 가장 강한 어두운 카드의 채워진 기본 버튼에 사용됩니다.</li>
-<li>**잉크 바이올렛** (`` — ``): 기본에서 약간 올라간 마케팅 히어로 캔버스이자 밝은 표면의 기본 본문 텍스트 색상입니다. 배경과 잉크의 이중 역할을 수행하는 단일 토큰입니다.</li>
-<li>**전기 라임**(`` — ``): 시그니처 하이라이트 색상입니다. 구문 강조 칩(`` 모서리, 패딩 없음-y, 12px 패딩-x)으로 개별 헤드라인 키워드를 둘러쌉니다. 구불구불한 바닥글 구분선 스트로크로도 사용됩니다. 버튼 배경은 절대 사용하지 마세요.</li>
-<li>**핫 핑크** (`` — ``): 스티커 윤곽선, 차트 포인트 및 지원 악센트에 사용되는 보조 구두점 색상 — 버튼에는 사용되지 않으며 본문 크기의 문자에는 사용되지 않습니다.</li>
-<li>**보라색 링크** (`` — ``): 밑줄 이상으로 강조가 필요한 경우 인라인 링크 색상입니다.</li>
-<li>**딥 바이올렛** (`` — ``): 연락처 양식의 선택 드롭다운 채우기. 어두운 섹션 내부의 스포트라이트 카드에도 사용됩니다.</li>
-<li>**중간 보라색**(`` — ``): 태그칩 채우기 및 어두운 표면의 희미한 액센트.</li>
+<li><strong>미드나잇 바이올렛</strong> (<code>{colors.primary}</code> — <code>#150f23</code>): 시스템의 기본 동작 색상과 가장 깊은 표면 톤입니다. 밝은 표면, 코드 블록 배경 및 가장 강한 어두운 카드의 채워진 기본 버튼에 사용됩니다.</li>
+<li><strong>잉크 바이올렛</strong> (<code>{colors.ink-deep}</code> — <code>#1f1633</code>): 기본에서 약간 올라간 마케팅 히어로 캔버스이자 밝은 표면의 기본 본문 텍스트 색상입니다. 배경과 잉크의 이중 역할을 수행하는 단일 토큰입니다.</li>
+<li><strong>전기 라임</strong>(<code>{colors.accent-lime}</code> — <code>#c2ef4e</code>): 시그니처 하이라이트 색상입니다. 구문 강조 칩(<code>{rounded.xs}</code> 모서리, 패딩 없음-y, 12px 패딩-x)으로 개별 헤드라인 키워드를 둘러쌉니다. 구불구불한 바닥글 구분선 스트로크로도 사용됩니다. 버튼 배경은 절대 사용하지 마세요.</li>
+<li><strong>핫 핑크</strong> (<code>{colors.accent-pink}</code> — <code>#fa7faa</code>): 스티커 윤곽선, 차트 포인트 및 지원 악센트에 사용되는 보조 구두점 색상 — 버튼에는 사용되지 않으며 본문 크기의 문자에는 사용되지 않습니다.</li>
+<li><strong>보라색 링크</strong> (<code>{colors.accent-violet}</code> — <code>#6a5fc1</code>): 밑줄 이상으로 강조가 필요한 경우 인라인 링크 색상입니다.</li>
+<li><strong>딥 바이올렛</strong> (<code>{colors.accent-violet-deep}</code> — <code>#422082</code>): 연락처 양식의 선택 드롭다운 채우기. 어두운 섹션 내부의 스포트라이트 카드에도 사용됩니다.</li>
+<li><strong>중간 보라색</strong>(<code>{colors.accent-violet-mid}</code> — <code>#79628c</code>): 태그칩 채우기 및 어두운 표면의 희미한 액센트.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**다크 캔버스**(`` — ``): 영웅, 제품 및 기능 페이지 배경. 가장 깊은 대기의 무게를 운반합니다.</li>
-<li>**밤**(`` — ``): 어두운 캔버스의 카드, 코드 블록 및 '추천' 가격 책정 계층.</li>
-<li>**라이트 캔버스**(`` — ``): 가격, 연락처 및 조밀한 참조 페이지 배경.</li>
-<li>**Surface Press Light**(`` — ``) 및 **Press Stronger**(`` — ``): 어두운 표면에서 반전된 버튼의 눌림/활성 채우기.</li>
-<li>**헤어라인 바이올렛** (`` — ``): 어두운 카드에 1px 테두리.</li>
-<li>**헤어라인 쿨**(`` — ``): 텍스트 입력 및 양식 필드의 1px 테두리.</li>
-<li>**헤어라인 클라우드**(`` — ``): 가벼운 캔버스에 가격표 구분선 및 가격표 테두리가 있습니다.</li>
+<li><strong>다크 캔버스</strong>(<code>{colors.surface-canvas-dark}</code> — <code>#1f1633</code>): 영웅, 제품 및 기능 페이지 배경. 가장 깊은 대기의 무게를 운반합니다.</li>
+<li><strong>밤</strong>(<code>{colors.surface-night}</code> — <code>#150f23</code>): 어두운 캔버스의 카드, 코드 블록 및 '추천' 가격 책정 계층.</li>
+<li><strong>라이트 캔버스</strong>(<code>{colors.surface-canvas-light}</code> — <code>#ffffff</code>): 가격, 연락처 및 조밀한 참조 페이지 배경.</li>
+<li><strong>Surface Press Light</strong>(<code>{colors.surface-press-light}</code> — <code>#f0f0f0</code>) 및 <strong>Press Stronger</strong>(<code>{colors.surface-press-stronger}</code> — <code>#efefef</code>): 어두운 표면에서 반전된 버튼의 눌림/활성 채우기.</li>
+<li><strong>헤어라인 바이올렛</strong> (<code>{colors.hairline-violet}</code> — <code>#362d59</code>): 어두운 카드에 1px 테두리.</li>
+<li><strong>헤어라인 쿨</strong>(<code>{colors.hairline-cool}</code> — <code>#cfcfdb</code>): 텍스트 입력 및 양식 필드의 1px 테두리.</li>
+<li><strong>헤어라인 클라우드</strong>(<code>{colors.hairline-cloud}</code> — <code>#e5e7eb</code>): 가벼운 캔버스에 가격표 구분선 및 가격표 테두리가 있습니다.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**기본**(`` — ``): 어두운 캔버스의 모든 텍스트, 채워진 어두운 버튼의 모든 CTA 라벨.</li>
-<li>**잉크** (`` — ``): 밝은 캔버스의 본문 텍스트. 어두운 캔버스와 동일한 16진수이며 유형으로 용도가 변경되었습니다.</li>
-<li>**잉크 누르기**(`` — ``): 반전된 버튼의 눌림/활성 상태용으로 예약되어 있습니다.</li>
-<li>**어두운 음소거 시**(`` — `rgba(255,255,255,0.72)`): 어두운 캔버스의 보조 텍스트, 캡션 및 표 셀 값.</li>
-<li>**어두운 희미함**(`` — `rgba(255,255,255,0.18)`): 반투명 표면-어두운 — 고스트 버튼 채우기 및 흐리게 표시된 탐색 항목에 사용됩니다.</li>
+<li><strong>기본</strong>(<code>{colors.on-primary}</code> — <code>#ffffff</code>): 어두운 캔버스의 모든 텍스트, 채워진 어두운 버튼의 모든 CTA 라벨.</li>
+<li><strong>잉크</strong> (<code>{colors.ink}</code> — <code>#1f1633</code>): 밝은 캔버스의 본문 텍스트. 어두운 캔버스와 동일한 16진수이며 유형으로 용도가 변경되었습니다.</li>
+<li><strong>잉크 누르기</strong>(<code>{colors.ink-press}</code> — <code>#1a1a1a</code>): 반전된 버튼의 눌림/활성 상태용으로 예약되어 있습니다.</li>
+<li><strong>어두운 음소거 시</strong>(<code>{colors.on-dark-muted}</code> — <code>rgba(255,255,255,0.72)</code>): 어두운 캔버스의 보조 텍스트, 캡션 및 표 셀 값.</li>
+<li><strong>어두운 희미함</strong>(<code>{colors.on-dark-faint}</code> — <code>rgba(255,255,255,0.18)</code>): 반투명 표면-어두운 — 고스트 버튼 채우기 및 흐리게 표시된 탐색 항목에 사용됩니다.</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**초점 링** (`` — `rgba(59,130,246,0.5)`): 반투명 파란색 초점 링 — 시스템의 유일한 파란색이며 양식 필드의 키보드 초점용으로 예약되어 있습니다.</li>
+<li><strong>초점 링</strong> (<code>{colors.ring-focus}</code> — <code>rgba(59,130,246,0.5)</code>): 반투명 파란색 초점 링 — 시스템의 유일한 파란색이며 양식 필드의 키보드 초점용으로 예약되어 있습니다.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>디스플레이 계층은 두툼하고 거의 응축된 비율과 약간 파괴적인 성격(닫힌 조리개, 광학적 스트레스 문자 형식)을 갖춘 독점적인 기하학적 산세입니다. 사용할 수 없는 경우 시각적 연속성을 위해 더 높은 가중치로 **Rubik**으로 대체합니다.</p>
-<p>UI 계층은 시스템 폴백(`-apple-system, system-ui, Segoe UI, Helvetica, Arial`)이 포함된 Google Fonts의 오픈 소스 히브리어/라틴어 산세인 **Rubik**입니다. Rubik은 모든 신체, 캡션, 버튼 및 눈썹 역할을 처리합니다.</p>
-<p>코드 계층은 Menlo 및 Ubuntu Mono 폴백이 포함된 **Monaco**입니다. 이는 코드 블록, 설치 조각 및 인라인 토큰에 사용됩니다.</p>
+<p>디스플레이 계층은 두툼하고 거의 응축된 비율과 약간 파괴적인 성격(닫힌 조리개, 광학적 스트레스 문자 형식)을 갖춘 독점적인 기하학적 산세입니다. 사용할 수 없는 경우 시각적 연속성을 위해 더 높은 가중치로 <strong>Rubik</strong>으로 대체합니다.</p>
+<p>UI 계층은 시스템 폴백(<code>-apple-system, system-ui, Segoe UI, Helvetica, Arial</code>)이 포함된 Google Fonts의 오픈 소스 히브리어/라틴어 산세인 <strong>Rubik</strong>입니다. Rubik은 모든 신체, 캡션, 버튼 및 눈썹 역할을 처리합니다.</p>
+<p>코드 계층은 Menlo 및 Ubuntu Mono 폴백이 포함된 <strong>Monaco</strong>입니다. 이는 코드 블록, 설치 조각 및 인라인 토큰에 사용됩니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 88px | 700 | 1.2 | 0 | 마케팅 히어로 헤드라인(한 줄의 관심) |</p>
-<p>| _`` | 60px | 500 | 1.1 | 0 | 어두운 표면의 섹션 오프너 |</p>
-<p>| _`` | 30px | 500 | 1.2 | 0 | 밝은 표면의 페이지 제목(예: "모든 규모의 개발팀을 위한 가격 계획") |</p>
-<p>| _`` | 27px | 500 | 1.25 | 0 | 하위 섹션 제목, 큰 카드 제목 |</p>
-<p>| _`` | 24px | 500 | 1.25 | 0 | 카드 제목, 페이지 내 섹션 제목 |</p>
-<p>| _`` | 20픽셀 | 600 | 1.25 | 0 | 컴팩트 카드 제목, 목록 그룹 제목 |</p>
-<p>| _`` | 16px | 400 | 2.0 | 0 | 마케팅 단락 본문 — 주요 하위 텍스트에 사용되는 경쾌한 두 줄짜리 변형 |</p>
-<p>| _`` | 16px | 600 | 1.5 | 0 | 강조된 바디런, 선두문장 |</p>
-<p>| _`` | 16px | 500 | 1.5 | 0 | 기본 UI 본문, 표 셀, 양식 레이블 |</p>
-<p>| _`` | 15px | 500 | 1.4 | 0 | 큰 제목 위 섹션 눈썹, 모두 대문자 |</p>
-<p>| _`` | 14px | 700 | 1.14 | 0.2px | 채워진 버튼 라벨(대문자) |</p>
-<p>| _`` | 14px | 500 | 1.29 | 0.2px | 고스트/윤곽선 버튼 라벨(대문자) |</p>
-<p>| _`` | 14px | 400 | 1.43 | 0 | 바닥글 텍스트, 작은 글씨, 도우미 사본 |</p>
-<p>| _`` | 10픽셀 | 600 | 1.8 | 0.25px | 상태 라벨, 배지 텍스트, 미세 눈썹 |</p>
-<p>| _`` | 16px | 400 | 1.5 | 0 | 코드 블록 콘텐츠 |</p>
-<p>| _`` | 16px | 700 | 1.5 | 0 | 강조표시된 코드 키워드 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-hero}</code></td><td>88px</td><td>700</td><td>1.2</td><td>0</td><td>마케팅 히어로 헤드라인(한 줄의 관심)</td></tr><tr><td>_<code>{typography.display-large}</code></td><td>60px</td><td>500</td><td>1.1</td><td>0</td><td>어두운 표면의 섹션 오프너</td></tr><tr><td>_<code>{typography.heading-xl}</code></td><td>30px</td><td>500</td><td>1.2</td><td>0</td><td>밝은 표면의 페이지 제목(예: "모든 규모의 개발팀을 위한 가격 계획")</td></tr><tr><td>_<code>{typography.heading-lg}</code></td><td>27px</td><td>500</td><td>1.25</td><td>0</td><td>하위 섹션 제목, 큰 카드 제목</td></tr><tr><td>_<code>{typography.heading-md}</code></td><td>24px</td><td>500</td><td>1.25</td><td>0</td><td>카드 제목, 페이지 내 섹션 제목</td></tr><tr><td>_<code>{typography.heading-sm}</code></td><td>20픽셀</td><td>600</td><td>1.25</td><td>0</td><td>컴팩트 카드 제목, 목록 그룹 제목</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>16px</td><td>400</td><td>2.0</td><td>0</td><td>마케팅 단락 본문 — 주요 하위 텍스트에 사용되는 경쾌한 두 줄짜리 변형</td></tr><tr><td>_<code>{typography.body-strong}</code></td><td>16px</td><td>600</td><td>1.5</td><td>0</td><td>강조된 바디런, 선두문장</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>500</td><td>1.5</td><td>0</td><td>기본 UI 본문, 표 셀, 양식 레이블</td></tr><tr><td>_<code>{typography.eyebrow}</code></td><td>15px</td><td>500</td><td>1.4</td><td>0</td><td>큰 제목 위 섹션 눈썹, 모두 대문자</td></tr><tr><td>_<code>{typography.button-cap}</code></td><td>14px</td><td>700</td><td>1.14</td><td>0.2px</td><td>채워진 버튼 라벨(대문자)</td></tr><tr><td>_<code>{typography.button-cap-light}</code></td><td>14px</td><td>500</td><td>1.29</td><td>0.2px</td><td>고스트/윤곽선 버튼 라벨(대문자)</td></tr><tr><td>_<code>{typography.caption}</code></td><td>14px</td><td>400</td><td>1.43</td><td>0</td><td>바닥글 텍스트, 작은 글씨, 도우미 사본</td></tr><tr><td>_<code>{typography.micro-cap}</code></td><td>10픽셀</td><td>600</td><td>1.8</td><td>0.25px</td><td>상태 라벨, 배지 텍스트, 미세 눈썹</td></tr><tr><td>_<code>{typography.code}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>코드 블록 콘텐츠</td></tr><tr><td>_<code>{typography.code-strong}</code></td><td>16px</td><td>700</td><td>1.5</td><td>0</td><td>강조표시된 코드 키워드</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**두 가지 주요 세계.** 마케팅 카피는 ``에서 2.0 줄 높이를 사용합니다. — 매우 통풍이 잘 되고 넉넉한 호흡 공간입니다. 기능적 UI 복사는 ``에서 1.5 줄 높이를 사용합니다. — 더 조밀하고 콘솔 출력에 더 가깝습니다. 선택은 의도적입니다. 마케팅은 산문처럼 읽히고, 제품은 일지처럼 읽혀집니다.</li>
-<li>**추적 기능이 있는 대문자.** 모든 버튼 라벨과 눈썹은 0.2px 추적 기능을 갖춘 대문자입니다. 이는 브랜드의 타이포그래피 시그니처로서 UI 어포던스에 적용되는 콘솔 프롬프트 흐름입니다.</li>
-<li>**구문으로서의 헤드라인.** 히어로 디스플레이는 읽기 순서를 방해하지 않고 단일 키워드를 `` 하이라이트 칩에 래핑할 수 있도록 구조화되어 있습니다. 라임 칩을 별도의 구성 요소가 아닌 글리프 수준 장식으로 처리하세요.</li>
+<li><strong>두 가지 주요 세계.</strong> 마케팅 카피는 <code>{typography.body-lg}</code>에서 2.0 줄 높이를 사용합니다. — 매우 통풍이 잘 되고 넉넉한 호흡 공간입니다. 기능적 UI 복사는 <code>{typography.body-md}</code>에서 1.5 줄 높이를 사용합니다. — 더 조밀하고 콘솔 출력에 더 가깝습니다. 선택은 의도적입니다. 마케팅은 산문처럼 읽히고, 제품은 일지처럼 읽혀집니다.</li>
+<li><strong>추적 기능이 있는 대문자.</strong> 모든 버튼 라벨과 눈썹은 0.2px 추적 기능을 갖춘 대문자입니다. 이는 브랜드의 타이포그래피 시그니처로서 UI 어포던스에 적용되는 콘솔 프롬프트 흐름입니다.</li>
+<li><strong>구문으로서의 헤드라인.</strong> 히어로 디스플레이는 읽기 순서를 방해하지 않고 단일 키워드를 <code>{colors.accent-lime}</code> 하이라이트 칩에 래핑할 수 있도록 구조화되어 있습니다. 라임 칩을 별도의 구성 요소가 아닌 글리프 수준 장식으로 처리하세요.</li>
 </ul>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>Rubik은 Google Fonts의 오픈 소스이며 히어로 디스플레이를 제외한 모든 항목에 대한 안전한 기본값입니다. 독점적인 디스플레이 산의 경우 적합한 개방형 대체품은 **Space Grotesk**(더 무거운 무게), **Archivo**(반압축 무게) 또는 더 무거운 끝에 광학 크기 축이 있는 **Hubot Sans**입니다. 모두 동일한 두툼하고 거의 응축된 실루엣을 갖습니다. 대체할 때 선 높이를 0.05만큼 낮추십시오. 독점 면이 큰 크기에서 더 촘촘한 행간을 갖기 때문입니다.</p>
+<p>Rubik은 Google Fonts의 오픈 소스이며 히어로 디스플레이를 제외한 모든 항목에 대한 안전한 기본값입니다. 독점적인 디스플레이 산의 경우 적합한 개방형 대체품은 <strong>Space Grotesk</strong>(더 무거운 무게), <strong>Archivo</strong>(반압축 무게) 또는 더 무거운 끝에 광학 크기 축이 있는 <strong>Hubot Sans</strong>입니다. 모두 동일한 두툼하고 거의 응축된 실루엣을 갖습니다. 대체할 때 선 높이를 0.05만큼 낮추십시오. 독점 면이 큰 크기에서 더 촘촘한 행간을 갖기 때문입니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 8px</li>
-<li>**토큰**: `` 2px · `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 96px</li>
-<li>**섹션 패딩**: `` 데스크탑의 주요 페이지 밴드 사이 96픽셀, 모바일에서는 `` 32px-48px로 축소됩니다.</li>
-<li>**카드 내부 패딩**: `` 가격 카드 및 대형 기능 카드의 경우 32px; `` 컴팩트 태그/배지 그룹의 경우 16px.</li>
-<li>**양식 필드 패딩**: `` 8px 세로, `` 12px 가로 — 텍스트 입력 토큰과 직접 일치합니다.</li>
+<li><strong>기본 단위</strong>: 8px</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.section}</code> 96px</li>
+<li><strong>섹션 패딩</strong>: <code>{spacing.section}</code> 데스크탑의 주요 페이지 밴드 사이 96픽셀, 모바일에서는 <code>{spacing.xxl}</code> 32px-48px로 축소됩니다.</li>
+<li><strong>카드 내부 패딩</strong>: <code>{spacing.xxl}</code> 가격 카드 및 대형 기능 카드의 경우 32px; <code>{spacing.lg}</code> 컴팩트 태그/배지 그룹의 경우 16px.</li>
+<li><strong>양식 필드 패딩</strong>: <code>{spacing.sm}</code> 8px 세로, <code>{spacing.md}</code> 12px 가로 — 텍스트 입력 토큰과 직접 일치합니다.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
@@ -636,143 +585,121 @@ footer a:hover{color:var(--text)}
 <li>계단식 중단점은 1440 → 1152 → 992 → 768 → 640 → 576 — 반응 행동을 참조하세요.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
-<p>어두운 캔버스는 빛과 다르게 공백을 흡수합니다. 어두운 표면에서는 브랜드가 밴드 사이에 ``을 넉넉하게 늘려서 떠다니는 마스코트와 별빛 텍스처가 숨을 쉴 수 있는 공간을 확보합니다. 가벼운 표면(가격, 접촉)에서는 공백이 촘촘해집니다. 사용자가 검색하고, 비교하고, 행동하기 때문에 콘텐츠 밀도가 우선시됩니다. 경험 법칙: 히어로 및 기능 표면은 넓고 트랜잭션 표면은 조밀합니다.</p>
+<p>어두운 캔버스는 빛과 다르게 공백을 흡수합니다. 어두운 표면에서는 브랜드가 밴드 사이에 <code>{spacing.section}</code>을 넉넉하게 늘려서 떠다니는 마스코트와 별빛 텍스처가 숨을 쉴 수 있는 공간을 확보합니다. 가벼운 표면(가격, 접촉)에서는 공백이 촘촘해집니다. 사용자가 검색하고, 비교하고, 행동하기 때문에 콘텐츠 밀도가 우선시됩니다. 경험 법칙: 히어로 및 기능 표면은 넓고 트랜잭션 표면은 조밀합니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0 | 캔버스 위에 평평하고 그림자가 없습니다 | 기본 표면, 어두움 또는 밝음 |</p>
-<p>| 1 | _`box-shadow: rgba(0,0,0,0.08) 0 2px 8px 0` | 어두운 캔버스의 반전된 버튼(어두운 표면을 가볍게 채우는 것) |</p>
-<p>| 2 | _`box-shadow: rgba(0,0,0,0.1) 0 10px 15px -3px, rgba(0,0,0,0.1) 0 4px 6px -4px` | 가벼운 캔버스에 떠 있는 카드, 모달 |</p>
-<p>| 3 | _`box-shadow: rgb(21,15,35) 0 0 8px 6px` | 어두운 영웅의 기본 CTA 주위에 빛나는 후광 — 어두운 색상 자체가 그림자가 되어 버튼 주위에 캔버스 비네트를 만듭니다 |</p>
-<p>| 4 | _`box-shadow: rgba(0,0,0,0.18) 0 0.5rem 1.5rem` | 어두운 캔버스에서 반전 버튼을 눌렀습니다 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0</td><td>캔버스 위에 평평하고 그림자가 없습니다</td><td>기본 표면, 어두움 또는 밝음</td></tr><tr><td>1</td><td>_<code>box-shadow: rgba(0,0,0,0.08) 0 2px 8px 0</code></td><td>어두운 캔버스의 반전된 버튼(어두운 표면을 가볍게 채우는 것)</td></tr><tr><td>2</td><td>_<code>box-shadow: rgba(0,0,0,0.1) 0 10px 15px -3px, rgba(0,0,0,0.1) 0 4px 6px -4px</code></td><td>가벼운 캔버스에 떠 있는 카드, 모달</td></tr><tr><td>3</td><td>_<code>box-shadow: rgb(21,15,35) 0 0 8px 6px</code></td><td>어두운 영웅의 기본 CTA 주위에 빛나는 후광 — 어두운 색상 자체가 그림자가 되어 버튼 주위에 캔버스 비네트를 만듭니다</td></tr><tr><td>4</td><td>_<code>box-shadow: rgba(0,0,0,0.18) 0 0.5rem 1.5rem</code></td><td>어두운 캔버스에서 반전 버튼을 눌렀습니다</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
-<p>Sentri의 깊이는 그림자에서 나오는 것이 아닙니다. 이는 히어로 캔버스의 **별 필드 텍스처**(낮은 불투명도의 미묘한 흰색-보라색 핀 프릭), **떠다니는 스티커 마스코트**(손으로 렌더링한 윤곽선과 채도가 높은 채우기로 그려지고, 그림자 없이 캔버스 위에 겹쳐짐) 및 바닥글 위의 **석회 구불구불한 구분선**에서 나옵니다. 이러한 설명 요소는 평면 디자인 시스템에서 섀도우 스택이 수행하는 작업을 수행합니다. 즉, 한 섹션이 끝나고 다른 섹션이 시작되는 위치를 눈에 알려줍니다.</p>
+<p>Sentri의 깊이는 그림자에서 나오는 것이 아닙니다. 이는 히어로 캔버스의 <strong>별 필드 텍스처</strong>(낮은 불투명도의 미묘한 흰색-보라색 핀 프릭), <strong>떠다니는 스티커 마스코트</strong>(손으로 렌더링한 윤곽선과 채도가 높은 채우기로 그려지고, 그림자 없이 캔버스 위에 겹쳐짐) 및 바닥글 위의 <strong>석회 구불구불한 구분선</strong>에서 나옵니다. 이러한 설명 요소는 평면 디자인 시스템에서 섀도우 스택이 수행하는 작업을 수행합니다. 즉, 한 섹션이 끝나고 다른 섹션이 시작되는 위치를 눈에 알려줍니다.</p>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 배지, 상태 알약, 라임 키워드 강조 칩 |</p>
-<p>| _`` | 6픽셀 | 텍스트 입력, 검색창 |</p>
-<p>| _`` | 8픽셀 | 기본 및 반전 버튼, 코드 블록, 선택 드롭다운 |</p>
-<p>| _`` | 10픽셀 | 일반 div, 컨테이너 블록 |</p>
-<p>| _`` | 12px | 가격 카드, 기능 카드, 탐색 알약 크롬 |</p>
-<p>| _`` | 18px | 이미지 컨테이너, 대형 히어로 일러스트레이션 |</p>
-<p>| _`` | 9999px | 아바타, 원형 아이콘 버튼 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>배지, 상태 알약, 라임 키워드 강조 칩</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>텍스트 입력, 검색창</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>기본 및 반전 버튼, 코드 블록, 선택 드롭다운</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>10픽셀</td><td>일반 div, 컨테이너 블록</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>12px</td><td>가격 카드, 기능 카드, 탐색 알약 크롬</td></tr><tr><td>_<code>{rounded.xxl}</code></td><td>18px</td><td>이미지 컨테이너, 대형 히어로 일러스트레이션</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>아바타, 원형 아이콘 버튼</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
-<p>이 사이트는 전통적인 사진을 사용하지 않습니다. 대략 동일한 기하학적 역할로 **그림 스티커 및 제품 UI 스크린샷**을 사용합니다. 제품 UI 모형은 `` 18px 컨테이너 안에 있으며, 테두리가 없는 어두운 캔버스를 기준으로 종종 약간 축에서 벗어나 기울어져 있습니다. 스티커 마스코트에는 컨테이너가 전혀 없습니다. 캔버스에 직접 레이어되어 있으며 종종 섹션 경계가 겹쳐서 그리드를 깨뜨립니다. 아바타 처리(고객 로고 스트립)는 사진이 아닌 단순한 회색조 워드마크입니다.</p>
+<p>이 사이트는 전통적인 사진을 사용하지 않습니다. 대략 동일한 기하학적 역할로 <strong>그림 스티커 및 제품 UI 스크린샷</strong>을 사용합니다. 제품 UI 모형은 <code>{rounded.xxl}</code> 18px 컨테이너 안에 있으며, 테두리가 없는 어두운 캔버스를 기준으로 종종 약간 축에서 벗어나 기울어져 있습니다. 스티커 마스코트에는 컨테이너가 전혀 없습니다. 캔버스에 직접 레이어되어 있으며 종종 섹션 경계가 겹쳐서 그리드를 깨뜨립니다. 아바타 처리(고객 로고 스트립)는 사진이 아닌 단순한 회색조 워드마크입니다.</p>
 <h3 class="md-h3">구성요소</h3>
-<p>> **호버 상태가 문서화되지 않았습니다.** 아래의 모든 사양에는 기본 및 누름/활성 상태만 표시됩니다. 변형은 머리말 `components:` 블록의 공식 항목입니다.</p>
+<p>> <strong>호버 상태가 문서화되지 않았습니다.</strong> 아래의 모든 사양에는 기본 및 누름/활성 상태만 표시됩니다. 변형은 머리말 <code>components:</code> 블록의 공식 항목입니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 밝은 표면 전체에서 지배적인 CTA입니다.</p>
+<p><strong><code>button-primary</code></strong> — 밝은 표면 전체에서 지배적인 CTA입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``(대문자, 14px / 700, 0.2px 추적), 패딩 ` `(12px 16px), 반올림 ``. 어두운 히어로 표면에 레벨 3 글로우 후광을 추가하여 강조하세요.</li>
-<li>누른 상태는 `button-primary-pressed`에 적용됩니다. 배경은 ``로, 텍스트는 ``으로 전환됩니다. 버튼을 누르면 극성이 효과적으로 전환됩니다.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button-cap}</code>(대문자, 14px / 700, 0.2px 추적), 패딩 <code>{spacing.md} {spacing.lg}</code>(12px 16px), 반올림 <code>{rounded.md}</code>. 어두운 히어로 표면에 레벨 3 글로우 후광을 추가하여 강조하세요.</li>
+<li>누른 상태는 <code>button-primary-pressed</code>에 적용됩니다. 배경은 <code>{colors.surface-press-stronger}</code>로, 텍스트는 <code>{colors.ink-press}</code>으로 전환됩니다. 버튼을 누르면 극성이 효과적으로 전환됩니다.</li>
 </ul>
-<p>_**`button-inverted`** — 어두운 캔버스에서 주요 CTA입니다. 시각적으로 동일한 계층 구조, 극성이 반전됨.</p>
+<p><strong><code>button-inverted</code></strong> — 어두운 캔버스에서 주요 CTA입니다. 시각적으로 동일한 계층 구조, 극성이 반전됨.</p>
 <ul>
-<li>배경 ``(흰색), 텍스트 ``, 동일 ``, 반올림 ``.</li>
-<li>눌렀을 때 `button-inverted-pressed`: 배경이 ``로, 텍스트가 ``로 떨어집니다.</li>
+<li>배경 <code>{colors.on-primary}</code>(흰색), 텍스트 <code>{colors.ink-deep}</code>, 동일 <code>{typography.button-cap}</code>, 반올림 <code>{rounded.md}</code>.</li>
+<li>눌렀을 때 <code>button-inverted-pressed</code>: 배경이 <code>{colors.surface-press-light}</code>로, 텍스트가 <code>{colors.ink-press}</code>로 떨어집니다.</li>
 </ul>
-<p>**`button-ghost-on-dark`** — 어두운 캔버스의 보조 CTA(예: "시작하기" 옆에 "데모 받기").</p>
+<p><strong><code>button-ghost-on-dark</code></strong> — 어두운 캔버스의 보조 CTA(예: "시작하기" 옆에 "데모 받기").</p>
 <ul>
-<li>반투명 채우기 ``, 텍스트 ``, 유형 ``, 패딩 ``(8px), 반올림 ``. 반투명 채우기를 사용하면 캔버스 질감이 비쳐보일 수 있습니다.</li>
+<li>반투명 채우기 <code>{colors.on-dark-faint}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button-cap}</code>, 패딩 <code>{spacing.sm}</code>(8px), 반올림 <code>{rounded.xl}</code>. 반투명 채우기를 사용하면 캔버스 질감이 비쳐보일 수 있습니다.</li>
 </ul>
-<p>**`button-violet-token`** — 제품 탐색 창에서 인라인으로 사용되는 알약 모양의 태그/카테고리 버튼.</p>
+<p><strong><code>button-violet-token</code></strong> — 제품 탐색 창에서 인라인으로 사용되는 알약 모양의 태그/카테고리 버튼.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(8px 16px), 둥근 ``, 약간 더 깊은 보라색의 1px 가는선 테두리.</li>
+<li>배경 <code>{colors.accent-violet-mid}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button-cap-light}</code>, 패딩 <code>{spacing.sm} {spacing.lg}</code>(8px 16px), 둥근 <code>{rounded.xl}</code>, 약간 더 깊은 보라색의 1px 가는선 테두리.</li>
 </ul>
-<p>**`button-disabled`**</p>
+<p><strong><code>button-disabled</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 ``, 그 외에는 `button-primary`.</li>과 동일
-</ul>
+<li>배경 <code>{colors.hairline-cloud}</code>, 텍스트 <code>{colors.on-dark-muted}</code>, 그 외에는 <code>button-primary</code>.과 동일
+</li></ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-pricing`** — 가격 페이지의 표준 등급 카드.</p>
+<p><strong><code>card-pricing</code></strong> — 가격 페이지의 표준 등급 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 `` 32px, 둥근 `` 12px, 1px `` 테두리. 상단의 헤드라인은 ``, 가격은 ``, 기능 목록은 ``, 기본 CTA는 카드 하단에 고정되어 있습니다.</li>
+<li>배경 <code>{colors.surface-canvas-light}</code>, 텍스트 <code>{colors.ink-deep}</code>, 패딩 <code>{spacing.xxl}</code> 32px, 둥근 <code>{rounded.xl}</code> 12px, 1px <code>{colors.hairline-cloud}</code> 테두리. 상단의 헤드라인은 <code>{typography.heading-md}</code>, 가격은 <code>{typography.display-large}</code>, 기능 목록은 <code>{typography.body-md}</code>, 기본 CTA는 카드 하단에 고정되어 있습니다.</li>
 </ul>
-<p>**`card-pricing-featured`** — 어두운 반전 "추천" 계층(Sentri는 비즈니스 계층을 주요 계층으로 사용합니다).</p>
+<p><strong><code>card-pricing-featured</code></strong> — 어두운 반전 "추천" 계층(Sentri는 비즈니스 계층을 주요 계층으로 사용합니다).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 그 외에는 `card-pricing`과 구조가 동일합니다. 악센트 테두리가 있는 라이트 카드가 아닌 반전은 브랜드의 독특한 선택입니다. 추천 계층은 마케팅 장식이 아닌 브랜드의 목소리로 읽혀집니다.</li>
+<li>배경 <code>{colors.surface-night}</code>, 텍스트 <code>{colors.on-primary}</code>, 그 외에는 <code>card-pricing</code>과 구조가 동일합니다. 악센트 테두리가 있는 라이트 카드가 아닌 반전은 브랜드의 독특한 선택입니다. 추천 계층은 마케팅 장식이 아닌 브랜드의 목소리로 읽혀집니다.</li>
 </ul>
-<p>**`card-feature-dark`** — 제품 기능 설명을 고정하는 데 사용되는 어두운 표면의 대형 기능 밴드 카드.</p>
+<p><strong><code>card-feature-dark</code></strong> — 제품 기능 설명을 고정하는 데 사용되는 어두운 표면의 대형 기능 밴드 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 `` 32px, 반올림 `` 18px. 종종 UI 모형과 27px 헤드라인, 16px 본문을 보유합니다.</li>
+<li>배경 <code>{colors.ink-deep}</code>, 텍스트 <code>{colors.on-primary}</code>, 패딩 <code>{spacing.xxl}</code> 32px, 반올림 <code>{rounded.xxl}</code> 18px. 종종 UI 모형과 27px 헤드라인, 16px 본문을 보유합니다.</li>
 </ul>
-<p>**`card-spotlight-violet`** — "보초 전용" 기능 밴드에 사용되는 더 깊은 보라색 채우기가 있는 악센트 기능 카드.</p>
+<p><strong><code>card-spotlight-violet</code></strong> — "보초 전용" 기능 밴드에 사용되는 더 깊은 보라색 채우기가 있는 악센트 기능 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ``, 반올림 ``. 딥 바이올렛은 브랜드의 퍼플 계열을 벗어나지 않으면서도 특징적인 하이라이트로 읽혀집니다.</li>
+<li>배경 <code>{colors.accent-violet-deep}</code>, 텍스트 <code>{colors.on-primary}</code>, 패딩 <code>{spacing.xxl}</code>, 반올림 <code>{rounded.xxl}</code>. 딥 바이올렛은 브랜드의 퍼플 계열을 벗어나지 않으면서도 특징적인 하이라이트로 읽혀집니다.</li>
 </ul>
-<p>**`code-block`** — 코드/설치 조각.</p>
+<p><strong><code>code-block</code></strong> — 코드/설치 조각.</p>
 <ul>
-<li>배경 ``, ``에서 렌더링된 텍스트 ``. 패딩 `` 16px, 반올림 ``. 어두운 캔버스에서는 코드 블록이 캔버스에서 거의 들어 올려지지 않습니다. 단지 약간 더 깊은 채우기만으로 구별됩니다.</li>
+<li>배경 <code>{colors.surface-night}</code>, <code>{colors.on-primary}</code>에서 렌더링된 텍스트 <code>{typography.code}</code>. 패딩 <code>{spacing.lg}</code> 16px, 반올림 <code>{rounded.md}</code>. 어두운 캔버스에서는 코드 블록이 캔버스에서 거의 들어 올려지지 않습니다. 단지 약간 더 깊은 채우기만으로 구별됩니다.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>_**`text-input`** — 연락 양식의 이름/성/이메일 등. 필드.</p>
+<p><strong><code>text-input</code></strong> — 연락 양식의 이름/성/이메일 등. 필드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(8px 12px), 반올림 `` 6px, 1px `` 테두리.</li>
-<li> `text-input-focused`의 초점 상태: 동일한 채우기이지만 안쪽으로 눌려진 깊이를 제안하기 위해 삽입 그림자 `rgba(0,0,0,0.15) 0 2px 10px inset`를 추가합니다.</li>
+<li>배경 <code>{colors.surface-canvas-light}</code>, 텍스트 <code>{colors.ink-deep}</code>, 유형 <code>{typography.body-md}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>(8px 12px), 반올림 <code>{rounded.sm}</code> 6px, 1px <code>{colors.hairline-cool}</code> 테두리.</li>
+<li> <code>text-input-focused</code>의 초점 상태: 동일한 채우기이지만 안쪽으로 눌려진 깊이를 제안하기 위해 삽입 그림자 <code>rgba(0,0,0,0.15) 0 2px 10px inset</code>를 추가합니다.</li>
 </ul>
-<p>**`select-violet`** — 어두운 접촉 패널 내부에 사용되는 드롭다운 변형입니다.</p>
+<p><strong><code>select-violet</code></strong> — 어두운 접촉 패널 내부에 사용되는 드롭다운 변형입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `, 반올림 ``. 일반 텍스트 입력을 모방하지 않고 고의적인 브랜드 표면으로 읽힌다는 점에서 독특합니다.</li>
+<li>배경 <code>{colors.accent-violet-deep}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.body-md}</code>, 패딩 <code>{spacing.sm} {spacing.lg}</code>, 반올림 <code>{rounded.md}</code>. 일반 텍스트 입력을 모방하지 않고 고의적인 브랜드 표면으로 읽힌다는 점에서 독특합니다.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**`nav-bar-light`** — 라이트 페이지(가격, 연락처, 문서) 전체의 표준 상단 탐색입니다.</p>
+<p><strong><code>nav-bar-light</code></strong> — 라이트 페이지(가격, 연락처, 문서) 전체의 표준 상단 탐색입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``. 왼쪽 ~145×32픽셀의 로고 워드마크, 드롭다운 캐럿이 있는 기본 탐색 항목 중간 표시줄, 오른쪽의 `Get Demo` 고스트 + `Get Started` 채워진 `button-primary` 쌍입니다. 패딩 ` `(16px 24px).</li>
+<li>배경 <code>{colors.surface-canvas-light}</code>, 텍스트 <code>{colors.ink-deep}</code>, 유형 <code>{typography.body-md}</code>. 왼쪽 ~145×32픽셀의 로고 워드마크, 드롭다운 캐럿이 있는 기본 탐색 항목 중간 표시줄, 오른쪽의 <code>Get Demo</code> 고스트 + <code>Get Started</code> 채워진 <code>button-primary</code> 쌍입니다. 패딩 <code>{spacing.lg} {spacing.xl}</code>(16px 24px).</li>
 </ul>
-<p>**상단 탐색(어두운 변형)** — 홈 페이지에 사용됩니다. 구조는 동일하지만 극성이 반전되어 ``에 위치합니다. 오른쪽 버튼은 `button-inverted`.</p>이 됩니다.
-<p>**모바일 탐색** — 768px 중단점 아래의 햄버거 토글로 축소됩니다. 드롭다운 캐럿은 전체 너비 아코디언 항목이 됩니다.</p>
+<p><strong>상단 탐색(어두운 변형)</strong> — 홈 페이지에 사용됩니다. 구조는 동일하지만 극성이 반전되어 <code>{colors.surface-canvas-dark}</code>에 위치합니다. 오른쪽 버튼은 <code>button-inverted</code>.</p>이 됩니다.
+<p><strong>모바일 탐색</strong> — 768px 중단점 아래의 햄버거 토글로 축소됩니다. 드롭다운 캐럿은 전체 너비 아코디언 항목이 됩니다.</p>
 <h4 class="md-h4">알약, 배지 및 하이라이트 칩</h4>
-<p>**`pill-neutral-dark`** — 어두운 표면의 작은 상태/범주 알약.</p>
+<p><strong><code>pill-neutral-dark</code></strong> — 어두운 표면의 작은 상태/범주 알약.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 `` 12px, 패딩 ` `(4px 8px), 반올림 `` 4px.</li>
+<li>배경 <code>{colors.surface-night}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.caption}</code> 12px, 패딩 <code>{spacing.xs} {spacing.sm}</code>(4px 8px), 반올림 <code>{rounded.xs}</code> 4px.</li>
 </ul>
-<p>_**`chip-lime-keyword`** — 히어로 디스플레이 헤드라인 내부에 단일 단어를 래핑하는 시그니처 인라인 강조표시입니다.</p>
+<p><strong><code>chip-lime-keyword</code></strong> — 히어로 디스플레이 헤드라인 내부에 단일 단어를 래핑하는 시그니처 인라인 강조표시입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형이 주변 ``, 반올림 `` 4px, 패딩 `0 `(가로 12px, 세로 0이므로 칩이 캡 높이).</li>
+<li>배경 <code>{colors.accent-lime}</code>, 텍스트 <code>{colors.ink-deep}</code>, 유형이 주변 <code>{typography.display-hero}</code>, 반올림 <code>{rounded.xs}</code> 4px, 패딩 <code>0 {spacing.md}</code>(가로 12px, 세로 0이므로 칩이 캡 높이).</li>
 </ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>**스티커 마스코트 레이어** — 손으로 렌더링한 윤곽선과 채도가 높은 `` / `` 채우기로 그려진 그림 문자(우주 비행사, 만화 괴물, 신호등 원뿔, 디버깅 아바타)입니다. 마스코트는 섹션 교차점에 배치되며, 컨테이너나 그림자 없이 높이의 30~40%까지 섹션 경계와 겹치는 경우가 많습니다. 장식적인 섹션 표시와 브랜드 개성 전달자의 역할을 하며 결코 카드 내부나 버튼 역할을 하지 않습니다.</p>
-<p>**라임 구불구불한 바닥글 구분선** — 손으로 그린 `` 구불구불한 선, 최대 3px 획, 전체 컨테이너 너비로 바닥글 위에 위치합니다. 1px 헤어라인 구분선을 개성 넘치는 장식으로 대체합니다.</p>
-<p>**스타필드 히어로 텍스처** — 매우 낮은 불투명도로 히어로 캔버스에 오버레이된 보라색 바탕에 흰색의 희미한 핀프릭 패턴입니다. 눈에 띄는 장식 없이 어두운 캔버스에 분위기 있는 깊이를 더합니다. 반복되는 CSS가 아닌 배경 이미지로 구현되었습니다.</p>
-<p>**Window-Chrome UI 모의** — `` 컨테이너에 프레임된 제품 UI 스크린샷, 종종 축에서 ±2~3도 기울어져 있고 어두운 기능 페이지에서 섹션 경계가 겹치는 위치에 배치됩니다. 크롬 자체는 미묘한 헤어라인이 있는 둥근 이미지일 뿐입니다. 콘텐츠는 실제 제품 UI입니다.</p>
-<p>_**`link-on-dark`** — 어두운 표면의 본문 문구에 인라인 링크가 있습니다. 기본 텍스트는 지속적인 밑줄이 있는 ``에서 렌더링된 ``입니다. 밑줄은 전체 어포던스이며 색상은 변경되지 않습니다. 상속된 ``.</p> 외에 패딩이 없고 둥근 모서리가 없는 사본에 수평으로 배치됩니다.
-<p>**`link-on-light`** — 밝은 표면의 본문 문구에 있는 인라인 링크입니다. `link-on-dark`과 동일한 모양 계약이지만 텍스트는 ``입니다. 가격, 연락처, 문서 전반에 걸쳐 사용됩니다.</p>
-<p>**`footer-light`** — 라이트 캔버스 템플릿의 사이트 전체 바닥글(가격, 연락처, 문서).</p>
+<p><strong>스티커 마스코트 레이어</strong> — 손으로 렌더링한 윤곽선과 채도가 높은 <code>{colors.accent-pink}</code> / <code>{colors.accent-lime}</code> 채우기로 그려진 그림 문자(우주 비행사, 만화 괴물, 신호등 원뿔, 디버깅 아바타)입니다. 마스코트는 섹션 교차점에 배치되며, 컨테이너나 그림자 없이 높이의 30~40%까지 섹션 경계와 겹치는 경우가 많습니다. 장식적인 섹션 표시와 브랜드 개성 전달자의 역할을 하며 결코 카드 내부나 버튼 역할을 하지 않습니다.</p>
+<p><strong>라임 구불구불한 바닥글 구분선</strong> — 손으로 그린 <code>{colors.accent-lime}</code> 구불구불한 선, 최대 3px 획, 전체 컨테이너 너비로 바닥글 위에 위치합니다. 1px 헤어라인 구분선을 개성 넘치는 장식으로 대체합니다.</p>
+<p><strong>스타필드 히어로 텍스처</strong> — 매우 낮은 불투명도로 히어로 캔버스에 오버레이된 보라색 바탕에 흰색의 희미한 핀프릭 패턴입니다. 눈에 띄는 장식 없이 어두운 캔버스에 분위기 있는 깊이를 더합니다. 반복되는 CSS가 아닌 배경 이미지로 구현되었습니다.</p>
+<p><strong>Window-Chrome UI 모의</strong> — <code>{rounded.xxl}</code> 컨테이너에 프레임된 제품 UI 스크린샷, 종종 축에서 ±2~3도 기울어져 있고 어두운 기능 페이지에서 섹션 경계가 겹치는 위치에 배치됩니다. 크롬 자체는 미묘한 헤어라인이 있는 둥근 이미지일 뿐입니다. 콘텐츠는 실제 제품 UI입니다.</p>
+<p><strong><code>link-on-dark</code></strong> — 어두운 표면의 본문 문구에 인라인 링크가 있습니다. 기본 텍스트는 지속적인 밑줄이 있는 <code>{colors.on-primary}</code>에서 렌더링된 <code>{typography.body-md}</code>입니다. 밑줄은 전체 어포던스이며 색상은 변경되지 않습니다. 상속된 <code>{rounded.xs}</code>.</p> 외에 패딩이 없고 둥근 모서리가 없는 사본에 수평으로 배치됩니다.
+<p><strong><code>link-on-light</code></strong> — 밝은 표면의 본문 문구에 있는 인라인 링크입니다. <code>link-on-dark</code>과 동일한 모양 계약이지만 텍스트는 <code>{colors.ink-deep}</code>입니다. 가격, 연락처, 문서 전반에 걸쳐 사용됩니다.</p>
+<p><strong><code>footer-light</code></strong> — 라이트 캔버스 템플릿의 사이트 전체 바닥글(가격, 연락처, 문서).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(32px 24px). 라임 구불구불한 칸막이가 얹혀 있습니다. 시그니처 구성 요소를 참조하세요. 3~4개의 링크 그룹 열, 오른쪽 하단의 가로 스트립에 소셜 아이콘, ``의 맨 아래에 작은 법적/저작권 행이 있습니다.</li>
+<li>배경 <code>{colors.surface-canvas-light}</code>, 텍스트 <code>{colors.ink-deep}</code>, 유형 <code>{typography.caption}</code>, 패딩 <code>{spacing.xxl} {spacing.xl}</code>(32px 24px). 라임 구불구불한 칸막이가 얹혀 있습니다. 시그니처 구성 요소를 참조하세요. 3~4개의 링크 그룹 열, 오른쪽 하단의 가로 스트립에 소셜 아이콘, <code>{typography.caption}</code>의 맨 아래에 작은 법적/저작권 행이 있습니다.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하세요</h4>
 <ul>
-<li>디스플레이 헤드라인 및 바닥글 물결선 구분선 내부의 키워드 강조 칩을 위해 ``을 예약하세요. 절대 버튼 배경이나 본문 텍스트로 사용하지 마세요.</li>
-<li>모든 `button-primary`을 0.2px 추적을 사용하여 대문자로 된 ``과 페어링합니다. 흐름은 스타일 옵션이 아니라 브랜드의 일부입니다.</li>
-<li>어두운 캔버스(``)와 밝은 캔버스(``)를 두 개의 완전한 세계로 처리하십시오. 하나는 마케팅/기능 페이지를, 다른 하나는 거래 페이지를 소유하게 하십시오.</li>
+<li>디스플레이 헤드라인 및 바닥글 물결선 구분선 내부의 키워드 강조 칩을 위해 <code>{colors.accent-lime}</code>을 예약하세요. 절대 버튼 배경이나 본문 텍스트로 사용하지 마세요.</li>
+<li>모든 <code>button-primary</code>을 0.2px 추적을 사용하여 대문자로 된 <code>{typography.button-cap}</code>과 페어링합니다. 흐름은 스타일 옵션이 아니라 브랜드의 일부입니다.</li>
+<li>어두운 캔버스(<code>{colors.surface-canvas-dark}</code>)와 밝은 캔버스(<code>{colors.surface-canvas-light}</code>)를 두 개의 완전한 세계로 처리하십시오. 하나는 마케팅/기능 페이지를, 다른 하나는 거래 페이지를 소유하게 하십시오.</li>
 <li>섹션 경계를 허무려면 스티커 마스코트를 사용하세요. 겹치고, 기울어지고, 뜨게 하세요. 카드 안에 제한하면 개성이 고갈됩니다.</li>
-<li>특집 가격 열에 액센트 테두리가 있는 밝은 계층 대신 `card-pricing-featured`(어두운 반전 계층)을 사용하세요.</li>
+<li>특집 가격 열에 액센트 테두리가 있는 밝은 계층 대신 <code>card-pricing-featured</code>(어두운 반전 계층)을 사용하세요.</li>
 <li>기능적 UI 표면에서는 기본 본문 줄 높이가 1.5이고 마케팅 표면에서는 2.0입니다. 차이점은 의도적인 것입니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
-<li>`` 및 `` 이외의 강조 색상을 추가하지 마세요. 청록색, 주황색 또는 노란색을 추가하면 보라색과 라임색 시그니처가 희석됩니다.</li>
+<li><code>{colors.accent-lime}</code> 및 <code>{colors.accent-pink}</code> 이외의 강조 색상을 추가하지 마세요. 청록색, 주황색 또는 노란색을 추가하면 보라색과 라임색 시그니처가 희석됩니다.</li>
 <li>어두운 캔버스의 카드에는 그림자를 적용하지 마십시오. 깊이는 질감과 일러스트레이션에서 나오는 것이지 보라색을 흐릿하게 만드는 어두운 바탕에 밝은 그림자에서 나오는 것이 아닙니다.</li>
-<li>마케팅 영웅을 제외한 어떤 것에도 ``(88px)을 사용하지 마십시오. 하위 페이지도 ``(60px)으로 제한됩니다.</li>
-<li>본문 텍스트를 ``에 넣지 마세요. 문자 색상이 아닌 칩 색상이며 본문 크기에 따라 대비가 깨집니다.</li>
-<li>`` 버튼을 보라색으로 부드럽게 만들지 마세요. 검은색에 가까운 것이 포인트입니다. 캔버스 극성에 관계없이 가장 권위 있는 작업으로 읽혀집니다.</li>
+<li>마케팅 영웅을 제외한 어떤 것에도 <code>{typography.display-hero}</code>(88px)을 사용하지 마십시오. 하위 페이지도 <code>{typography.display-large}</code>(60px)으로 제한됩니다.</li>
+<li>본문 텍스트를 <code>{colors.accent-lime}</code>에 넣지 마세요. 문자 색상이 아닌 칩 색상이며 본문 크기에 따라 대비가 깨집니다.</li>
+<li><code>{colors.primary}</code> 버튼을 보라색으로 부드럽게 만들지 마세요. 검은색에 가까운 것이 포인트입니다. 캔버스 극성에 관계없이 가장 권위 있는 작업으로 읽혀집니다.</li>
 <li>그림이 있는 마스코트를 카드나 제한된 용기 안에 넣지 마세요. 마스코트의 임무는 그리드를 차지하는 것이 아니라 부수는 것입니다.</li>
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 4K/와이드 | ≥ 1440px | 전체 4계층 가격 행, 주요 일러스트레이션이 헤드라인 옆에 전체 크기로 표시됨 |</p>
-<p>| 데스크탑 | 1152~1440px | 기본 콘텐츠 최대 너비는 1152px이며 모든 4계층 패턴은 |</p>을 유지합니다.
-<p>| 노트북 | 992~1151px | 가격은 2개 행으로 축소되고 탐색은 가로로 유지됩니다 |</p>
-<p>| 태블릿 | 768~991px | 2열 기능 그리드는 1업으로 축소됩니다. 탐색은 여전히 수평이지만 압축됩니다 |</p>
-<p>| 모바일 대형 | 640~767px | 햄버거 네비게이션이 나타납니다. 히어로 디스플레이가 88px에서 ~56px로 떨어짐 |</p>
-<p>| 모바일 | 576~639px | 단일 열의 모든 것; 섹션 패딩이 96px에서 32~48px로 축소됨 |</p>
-<p>| 소형 모바일 | 1~575px | 컴팩트 모드; 콘텐츠 우선순위를 유지하기 위해 스티커 마스코트의 크기가 줄어들거나 완전히 숨겨집니다 |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>4K/와이드</td><td>≥ 1440px</td><td>전체 4계층 가격 행, 주요 일러스트레이션이 헤드라인 옆에 전체 크기로 표시됨</td></tr><tr><td>데스크탑</td><td>1152~1440px</td><td>기본 콘텐츠 최대 너비는 1152px이며 모든 4계층 패턴은</td></tr><tr><td>노트북</td><td>992~1151px</td><td>가격은 2개 행으로 축소되고 탐색은 가로로 유지됩니다</td></tr><tr><td>태블릿</td><td>768~991px</td><td>2열 기능 그리드는 1업으로 축소됩니다. 탐색은 여전히 수평이지만 압축됩니다</td></tr><tr><td>모바일 대형</td><td>640~767px</td><td>햄버거 네비게이션이 나타납니다. 히어로 디스플레이가 88px에서 ~56px로 떨어짐</td></tr><tr><td>모바일</td><td>576~639px</td><td>단일 열의 모든 것; 섹션 패딩이 96px에서 32~48px로 축소됨</td></tr><tr><td>소형 모바일</td><td>1~575px</td><td>컴팩트 모드; 콘텐츠 우선순위를 유지하기 위해 스티커 마스코트의 크기가 줄어들거나 완전히 숨겨집니다</td></tr></tbody></table><p>을 유지합니다.</p>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>기본 버튼은 모바일에서 최소 44×44픽셀에 도달합니다(12픽셀 수직 패딩 × 16픽셀 글꼴 + 줄 높이 = ~44픽셀). WCAG AAA 터치 타겟 사양을 유지합니다.</li>
@@ -781,11 +708,11 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**영웅 디스플레이 헤드라인**은 중단점 계단 전체에서 88px → 60px → 48px에서 떨어집니다. 라임 키워드 칩은 모든 단계에서 패딩과 코너 반경을 유지합니다.</li>
-<li>**가격 책정 계층** 4개 → 2개 → 1개 단계로 구성됩니다. 주요 다크 계층은 항상 시각적으로 구별되는 상태를 유지하며 어떤 중단점에서도 반전을 잃지 않습니다.</li>
-<li>**스티커 마스코트**는 점차적으로 덜 강조됩니다. 데스크톱에서는 섹션 경계와 겹칩니다. 태블릿에서는 섹션 패딩 내에서 인라인으로 이동합니다. 소형 모바일에서는 콘텐츠를 스캔할 수 있도록 대부분 `display: none`을 통해 숨겨져 있습니다.</li>
-<li>**상단 탐색**은 768px 미만의 햄버거로 축소됩니다. 드롭다운 메뉴는 페이지와 동일한 캔버스 극성을 사용합니다(히어로는 어둡게, 가격은 밝게).</li>
-<li>**코드 블록**은 모든 중단점에서 16px Monaco를 유지하며 절대 축소되지 않습니다. 하지만 오버플로 시 줄 바꿈 대신 가로 스크롤로 전환합니다.</li>
+<li><strong>영웅 디스플레이 헤드라인</strong>은 중단점 계단 전체에서 88px → 60px → 48px에서 떨어집니다. 라임 키워드 칩은 모든 단계에서 패딩과 코너 반경을 유지합니다.</li>
+<li><strong>가격 책정 계층</strong> 4개 → 2개 → 1개 단계로 구성됩니다. 주요 다크 계층은 항상 시각적으로 구별되는 상태를 유지하며 어떤 중단점에서도 반전을 잃지 않습니다.</li>
+<li><strong>스티커 마스코트</strong>는 점차적으로 덜 강조됩니다. 데스크톱에서는 섹션 경계와 겹칩니다. 태블릿에서는 섹션 패딩 내에서 인라인으로 이동합니다. 소형 모바일에서는 콘텐츠를 스캔할 수 있도록 대부분 <code>display: none</code>을 통해 숨겨져 있습니다.</li>
+<li><strong>상단 탐색</strong>은 768px 미만의 햄버거로 축소됩니다. 드롭다운 메뉴는 페이지와 동일한 캔버스 극성을 사용합니다(히어로는 어둡게, 가격은 밝게).</li>
+<li><strong>코드 블록</strong>은 모든 중단점에서 16px Monaco를 유지하며 절대 축소되지 않습니다. 하지만 오버플로 시 줄 바꿈 대신 가로 스크롤로 전환합니다.</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
@@ -795,100 +722,83 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성 요소에만 집중하세요. 시스템을 재구축하지 말고 확장하세요.</p>
-<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(``, `-pressed`, ``). 다른 말로 표현하지 마세요.</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md` 실행 — `broken-ref`, `contrast-ratio` 및 `orphaned-tokens` 경고 플래그는 자동으로 문제를 표시합니다.</p>
-<p>4. 새 변형을 별도의 구성요소 항목(`-pressed`, `-disabled`, `-focused`)으로 추가합니다. 산문 안에 묻어두지 마세요.</p>
-<p>5. 제품 UI 본문의 경우 기본값은 ``, 마케팅 문구의 경우 ``입니다. 주요 차이점은 의도적이며 부하를 견디는 것입니다.</p>
-<p>6. ``을 부족하게 유지하세요. 뷰포트당 하나의 라임 요소를 사용하세요. 서명은 드물기 때문에 작동합니다.</p>
-<p>7. 새 표면을 편광할 때 하나의 캔버스(`` 또는 ``)를 선택하고 커밋합니다. 단일 페이지 밴드에 두 가지를 혼합하지 마십시오.</p></div>
+<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.accent-lime}</code>, <code>{button-primary}-pressed</code>, <code>{rounded.xxl}</code>). 다른 말로 표현하지 마세요.</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code> 실행 — <code>broken-ref</code>, <code>contrast-ratio</code> 및 <code>orphaned-tokens</code> 경고 플래그는 자동으로 문제를 표시합니다.</p>
+<p>4. 새 변형을 별도의 구성요소 항목(<code>-pressed</code>, <code>-disabled</code>, <code>-focused</code>)으로 추가합니다. 산문 안에 묻어두지 마세요.</p>
+<p>5. 제품 UI 본문의 경우 기본값은 <code>{typography.body-md}</code>, 마케팅 문구의 경우 <code>{typography.body-lg}</code>입니다. 주요 차이점은 의도적이며 부하를 견디는 것입니다.</p>
+<p>6. <code>{colors.accent-lime}</code>을 부족하게 유지하세요. 뷰포트당 하나의 라임 요소를 사용하세요. 서명은 드물기 때문에 작동합니다.</p>
+<p>7. 새 표면을 편광할 때 하나의 캔버스(<code>{colors.surface-canvas-dark}</code> 또는 <code>{colors.surface-canvas-light}</code>)를 선택하고 커밋합니다. 단일 페이지 밴드에 두 가지를 혼합하지 마십시오.</p></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
-<p>_Sentri のデザイン言語は、革のジャケットを着たデバッグ コンソールのように見えます。ホームと製品の表面は、黒に近い紫色の真夜中 (`` / ``) に置かれ、スターフィールドのテクスチャと浮遊するステッカー スタイルのマスコット (宇宙飛行士、モンスター、トラフィック コーン) が散りばめられており、可観測性製品の真剣さを表現しています。見出しは分厚い独自のディスプレイで実行され、最も重要なキーワードがライムグリーンのハイライトチップ (``) で囲まれていません。あたかも開発者が独自のコンソール出力をレッドラインしてコピー自体をマークアップしているかのようです。</p>
-<p>パレットは意図的に狭くなっています。主なキャンバスとして深い真夜中、主に注目を集めるものとしてエレクトリック ライム、二次句読点としてホット ピンク (``)、タグ チップとヘアライン ストローク用にバイオレットミッド (``) を使用しています。白は 2 つの役割で表示されます。暗い色のテキストとして、もう 1 つは価格設定、連絡先、および開発者が高密度の表をスキャンする必要があるコンテンツの多いページのキャンバスとしてです。 「単一のプライマリ CTA」は、コンテキストに応じて視覚的に反転されます。つまり、明るいサーフェスでは白のタイプで塗りつぶされた黒紫 (``)、または暗いサーフェスでは白で塗りつぶされた暗いタイプになります。ボタンは、極性に関係なく常に最も強い UI アフォーダンスとして読み取られます。</p>
+<p>Sentri のデザイン言語は、革のジャケットを着たデバッグ コンソールのように見えます。ホームと製品の表面は、黒に近い紫色の真夜中 (<code>{colors.surface-canvas-dark}</code> / <code>{colors.surface-night}</code>) に置かれ、スターフィールドのテクスチャと浮遊するステッカー スタイルのマスコット (宇宙飛行士、モンスター、トラフィック コーン) が散りばめられており、可観測性製品の真剣さを表現しています。見出しは分厚い独自のディスプレイで実行され、最も重要なキーワードがライムグリーンのハイライトチップ (<code>{colors.accent-lime}</code>) で囲まれていません。あたかも開発者が独自のコンソール出力をレッドラインしてコピー自体をマークアップしているかのようです。</p>
+<p>パレットは意図的に狭くなっています。主なキャンバスとして深い真夜中、主に注目を集めるものとしてエレクトリック ライム、二次句読点としてホット ピンク (<code>{colors.accent-pink}</code>)、タグ チップとヘアライン ストローク用にバイオレットミッド (<code>{colors.accent-violet-mid}</code>) を使用しています。白は 2 つの役割で表示されます。暗い色のテキストとして、もう 1 つは価格設定、連絡先、および開発者が高密度の表をスキャンする必要があるコンテンツの多いページのキャンバスとしてです。 「単一のプライマリ CTA」は、コンテキストに応じて視覚的に反転されます。つまり、明るいサーフェスでは白のタイプで塗りつぶされた黒紫 (<code>{colors.primary}</code>)、または暗いサーフェスでは白で塗りつぶされた暗いタイプになります。ボタンは、極性に関係なく常に最も強い UI アフォーダンスとして読み取られます。</p>
 <p>タイポグラフィは 3 つのファミリーにきれいに分割されています。ヒーローとセクション オープナーのないカスタム表示 (分厚く、ほぼ凝縮されており、少し遊び心がある)、すべての UI テキストの役割 (本文、キャプション、眉キャップ、ボタン ラベル) の Rubik、およびコードの Monaco です。ボタンと眉毛は、ほとんどの場合、コンソール出力のスナップを与えるために 0.2 ピクセルのトラッキング リフトで大文字で実行されます。</p>
-<p>**主な特徴:**</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>2 極性キャンバス システム: マーケティング ヒーロー ページと製品特集ページには濃い紫色の真夜中 (``)、価格設定、連絡先、および密集した参照コンテンツには白 (``) — システムはこの 2 つをぼかそうとすることはありません。</li>
-<li>Lime キーワード ハイライト (``) は、色見本ではなく活版印刷デバイスとして扱われます。表示見出し内に 1 つの単語をラップして、読み取りフローの構文ハイライトとして機能します。</li>
+<li>2 極性キャンバス システム: マーケティング ヒーロー ページと製品特集ページには濃い紫色の真夜中 (<code>{colors.surface-canvas-dark}</code>)、価格設定、連絡先、および密集した参照コンテンツには白 (<code>{colors.surface-canvas-light}</code>) — システムはこの 2 つをぼかそうとすることはありません。</li>
+<li>Lime キーワード ハイライト (<code>{colors.accent-lime}</code>) は、色見本ではなく活版印刷デバイスとして扱われます。表示見出し内に 1 つの単語をラップして、読み取りフローの構文ハイライトとして機能します。</li>
 <li>ステッカー イラスト システム: 手描きの輪郭を持つ浮遊マスコット キャラクター。セクションの接合部に表示され、カードの内側には表示されません。これらは、密集した情報ブロックの間にリズムと個性を生み出します。</li>
-<li>__CODEBCK_686___ および `` の大文字の眉毛 + ボタン キャップは、一貫した 0.2 ピクセルのトラッキング リフトにより、ブランドに「開発者コンソール」のリズムを与えます。</li>
-<li>単一プライマリ CTA 階層: すべてのページに 1 つの塗りつぶされたボタンがあり、明るい場合は ``、暗い場合は `` のいずれかが表示されます。アウトライン化されたバリアントとゴースト バリアントはダウングレードされます。</li>
-<li>カードの表面はキャンバスに従います。暗いセクションは暗いカード (``、微妙なヘアライン付き) をネストし、明るいセクションは `` の境界線を持つ白いカードをネストします。クロムは一貫性を保ち、極性が反転するだけです。</li>
-<li>価格ページのカラー リズムは、濃い色の反転「目玉」層 (``) が 1 つあるクリームホワイトの層で構成されており、典型的なアクセントボーダーの注目パターンを避けています。</li>
+<li><code>{typography.button-cap}</code> および <code>{typography.eyebrow}</code> の大文字の眉毛 + ボタン キャップは、一貫した 0.2 ピクセルのトラッキング リフトにより、ブランドに「開発者コンソール」のリズムを与えます。</li>
+<li>単一プライマリ CTA 階層: すべてのページに 1 つの塗りつぶされたボタンがあり、明るい場合は <code>{colors.primary}</code>、暗い場合は <code>{colors.on-primary}</code> のいずれかが表示されます。アウトライン化されたバリアントとゴースト バリアントはダウングレードされます。</li>
+<li>カードの表面はキャンバスに従います。暗いセクションは暗いカード (<code>{colors.ink-deep}</code>、微妙なヘアライン付き) をネストし、明るいセクションは <code>{colors.hairline-cloud}</code> の境界線を持つ白いカードをネストします。クロムは一貫性を保ち、極性が反転するだけです。</li>
+<li>価格ページのカラー リズムは、濃い色の反転「目玉」層 (<code>{colors.surface-night}</code>) が 1 つあるクリームホワイトの層で構成されており、典型的なアクセントボーダーの注目パターンを避けています。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> **ソース ページ:** ホーム (`/welcome/`)、製品/エラー監視、連絡先/企業、価格。</p>
+<p>> <strong>ソース ページ:</strong> ホーム (<code>/welcome/</code>)、製品/エラー監視、連絡先/企業、価格。</p>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>**ミッドナイト バイオレット** (`` — ``): システムの主要なアクション カラーであり、最も深い表面トーン。 明るい表面、コードブロックの背景、最も強い暗いカード上の塗りつぶされた主ボタンに使用されます。</li>
-<li>**インク バイオレット** (`` — ``): プライマリからわずかに引き上げられたもので、これはマーケティング ヒーロー キャンバスであり、ライト サーフェス上のデフォルトの本文テキストの色です。単一のトークンが背景とインクの 2 つの役割を果たします。</li>
-<li>**エレクトリック ライム** (`` — ``): 代表的なハイライト カラー。個々の見出しキーワードを構文ハイライト チップとしてラップします (`` コーナー、パディングなし、y、12px パディング x)。波線状のフッター分割線のストロークとしても使用されます。ボタンの背景は決して使用しないでください。</li>
-<li>**ホット ピンク** (`` — ``): ステッカーのアウトライン、チャート ポイント、サポート アクセントに使用される 2 番目の句読点の色。ボタンやボディ サイズのタイプには決して使用されません。</li>
-<li>**紫色のリンク** (`` — ``): 下線を超えて強調が必要な場合のインライン リンクの色。</li>
-<li>**ディープバイオレット** (`` — ``): 連絡先フォームの選択ドロップダウン入力。暗いセクション内のスポットライト カードでも使用されます。</li>
-<li>**ミッドバイオレット** (`` — ``): タグチップの塗りつぶしと暗い表面のかすかなアクセント。</li>
+<li><strong>ミッドナイト バイオレット</strong> (<code>{colors.primary}</code> — <code>#150f23</code>): システムの主要なアクション カラーであり、最も深い表面トーン。 明るい表面、コードブロックの背景、最も強い暗いカード上の塗りつぶされた主ボタンに使用されます。</li>
+<li><strong>インク バイオレット</strong> (<code>{colors.ink-deep}</code> — <code>#1f1633</code>): プライマリからわずかに引き上げられたもので、これはマーケティング ヒーロー キャンバスであり、ライト サーフェス上のデフォルトの本文テキストの色です。単一のトークンが背景とインクの 2 つの役割を果たします。</li>
+<li><strong>エレクトリック ライム</strong> (<code>{colors.accent-lime}</code> — <code>#c2ef4e</code>): 代表的なハイライト カラー。個々の見出しキーワードを構文ハイライト チップとしてラップします (<code>{rounded.xs}</code> コーナー、パディングなし、y、12px パディング x)。波線状のフッター分割線のストロークとしても使用されます。ボタンの背景は決して使用しないでください。</li>
+<li><strong>ホット ピンク</strong> (<code>{colors.accent-pink}</code> — <code>#fa7faa</code>): ステッカーのアウトライン、チャート ポイント、サポート アクセントに使用される 2 番目の句読点の色。ボタンやボディ サイズのタイプには決して使用されません。</li>
+<li><strong>紫色のリンク</strong> (<code>{colors.accent-violet}</code> — <code>#6a5fc1</code>): 下線を超えて強調が必要な場合のインライン リンクの色。</li>
+<li><strong>ディープバイオレット</strong> (<code>{colors.accent-violet-deep}</code> — <code>#422082</code>): 連絡先フォームの選択ドロップダウン入力。暗いセクション内のスポットライト カードでも使用されます。</li>
+<li><strong>ミッドバイオレット</strong> (<code>{colors.accent-violet-mid}</code> — <code>#79628c</code>): タグチップの塗りつぶしと暗い表面のかすかなアクセント。</li>
 </ul>
 <h4 class="md-h4">表面</h4>
 <ul>
-<li>**ダーク キャンバス** (`` — ``): ヒーロー、製品、および特集ページの背景。 最も深い大気の重量を運びます。</li>
-<li>**夜** (`` — ``): ダーク キャンバス上のカード、コード ブロック、および「注目の」価格帯。</li>
-<li>**ライト キャンバス** (`` — ``): 価格、連絡先、および詳細な参照ページの背景。</li>
-<li>**軽く表面を押す** (`` — ``) および **強く押す** (`` — ``): 暗い表面上の反転ボタンの押された/アクティブな塗りつぶし。</li>
-<li>**ヘアライン バイオレット** (`` — ``): ダーク カードの境界線は 1 ピクセルです。</li>
-<li>**ヘアライン クール** (`` — ``): テキスト入力とフォーム フィールドの 1 ピクセルの境界線。</li>
-<li>**ヘアライン クラウド** (`` — ``): ライト キャンバス上の価格表の仕切りと価格カードの境界線。</li>
+<li><strong>ダーク キャンバス</strong> (<code>{colors.surface-canvas-dark}</code> — <code>#1f1633</code>): ヒーロー、製品、および特集ページの背景。 最も深い大気の重量を運びます。</li>
+<li><strong>夜</strong> (<code>{colors.surface-night}</code> — <code>#150f23</code>): ダーク キャンバス上のカード、コード ブロック、および「注目の」価格帯。</li>
+<li><strong>ライト キャンバス</strong> (<code>{colors.surface-canvas-light}</code> — <code>#ffffff</code>): 価格、連絡先、および詳細な参照ページの背景。</li>
+<li><strong>軽く表面を押す</strong> (<code>{colors.surface-press-light}</code> — <code>#f0f0f0</code>) および <strong>強く押す</strong> (<code>{colors.surface-press-stronger}</code> — <code>#efefef</code>): 暗い表面上の反転ボタンの押された/アクティブな塗りつぶし。</li>
+<li><strong>ヘアライン バイオレット</strong> (<code>{colors.hairline-violet}</code> — <code>#362d59</code>): ダーク カードの境界線は 1 ピクセルです。</li>
+<li><strong>ヘアライン クール</strong> (<code>{colors.hairline-cool}</code> — <code>#cfcfdb</code>): テキスト入力とフォーム フィールドの 1 ピクセルの境界線。</li>
+<li><strong>ヘアライン クラウド</strong> (<code>{colors.hairline-cloud}</code> — <code>#e5e7eb</code>): ライト キャンバス上の価格表の仕切りと価格カードの境界線。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**プライマリ** (`` — ``): すべてのテキストは暗いキャンバス上にあり、すべての CTA ラベルは塗りつぶされた暗いボタン上にあります。</li>
-<li>**インク** (`` — ``): ライト キャンバス上の本文テキスト。ダーク キャンバスと同一のヘックス。タイプとして再利用されます。</li>
-<li>**インク プレス** (`` — ``): 反転ボタンの押下/アクティブ状態用に予約されています。</li>
-<li>**ダークミュート時** (`` — `rgba(255,255,255,0.72)`): ダークキャンバス上の二次テキスト、キャプション、表のセル値。</li>
-<li>**暗いかすかな状態** (`` — `rgba(255,255,255,0.18)`): 暗いときの半透明のサーフェス — ゴースト ボタンの塗りつぶしと薄暗くなったナビゲーション項目に使用されます。</li>
+<li><strong>プライマリ</strong> (<code>{colors.on-primary}</code> — <code>#ffffff</code>): すべてのテキストは暗いキャンバス上にあり、すべての CTA ラベルは塗りつぶされた暗いボタン上にあります。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#1f1633</code>): ライト キャンバス上の本文テキスト。ダーク キャンバスと同一のヘックス。タイプとして再利用されます。</li>
+<li><strong>インク プレス</strong> (<code>{colors.ink-press}</code> — <code>#1a1a1a</code>): 反転ボタンの押下/アクティブ状態用に予約されています。</li>
+<li><strong>ダークミュート時</strong> (<code>{colors.on-dark-muted}</code> — <code>rgba(255,255,255,0.72)</code>): ダークキャンバス上の二次テキスト、キャプション、表のセル値。</li>
+<li><strong>暗いかすかな状態</strong> (<code>{colors.on-dark-faint}</code> — <code>rgba(255,255,255,0.18)</code>): 暗いときの半透明のサーフェス — ゴースト ボタンの塗りつぶしと薄暗くなったナビゲーション項目に使用されます。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**フォーカス リング** (`` — `rgba(59,130,246,0.5)`): 半透明の青色のフォーカス リング — システム内で唯一の青色で、フォーム フィールドのキーボード フォーカス用に予約されています。</li>
+<li><strong>フォーカス リング</strong> (<code>{colors.ring-focus}</code> — <code>rgba(59,130,246,0.5)</code>): 半透明の青色のフォーカス リング — システム内で唯一の青色で、フォーム フィールドのキーボード フォーカス用に予約されています。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>ディスプレイ層は、分厚い、ほぼ凝縮されたプロポーションと、わずかに破壊的な性格 (閉じた開口部、光学的ストレスの文字形) を備えた独自の幾何学的形状です。使用できない場合は、視覚的な連続性を保つために、より重いウェイトの **Rubik** に戻ります。</p>
-<p>UI 層は **Rubik** です。Google Fonts を使用しないオープンソースのヘブライ語/ラテン語であり、システム フォールバック (`-apple-system, system-ui, Segoe UI, Helvetica, Arial`) を備えています。 Rubik は、ボディ、キャプション、ボタン、眉毛のすべての役割を処理します。</p>
-<p>コード層は **Monaco** で、Menlo および Ubuntu Mono フォールバックを備えています。コード ブロック、インストール スニペット、インライン トークンで使用されます。</p>
+<p>ディスプレイ層は、分厚い、ほぼ凝縮されたプロポーションと、わずかに破壊的な性格 (閉じた開口部、光学的ストレスの文字形) を備えた独自の幾何学的形状です。使用できない場合は、視覚的な連続性を保つために、より重いウェイトの <strong>Rubik</strong> に戻ります。</p>
+<p>UI 層は <strong>Rubik</strong> です。Google Fonts を使用しないオープンソースのヘブライ語/ラテン語であり、システム フォールバック (<code>-apple-system, system-ui, Segoe UI, Helvetica, Arial</code>) を備えています。 Rubik は、ボディ、キャプション、ボタン、眉毛のすべての役割を処理します。</p>
+<p>コード層は <strong>Monaco</strong> で、Menlo および Ubuntu Mono フォールバックを備えています。コード ブロック、インストール スニペット、インライン トークンで使用されます。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 88ピクセル | 700 | 1.2 | 0 |マーケティング ヒーローの見出し (注目を集める 1 行) |</p>
-<p>| `` | 60ピクセル | 500 | 1.1 | 0 |暗い表面上のセクション オープナー |</p>
-<p>| `` | 30ピクセル | 500 | 1.2 | 0 |ライト サーフェス上のページ タイトル (例: 「あらゆる規模の開発チーム向けの価格プラン」) |</p>
-<p>| `` | 27ピクセル | 500 | 1.25 | 0 |サブセクションの見出し、大きなカード タイトル |</p>
-<p>| `` | 24ピクセル | 500 | 1.25 | 0 |カード タイトル、ページ内のセクション見出し |</p>
-<p>| `` | 20ピクセル | 600 | 1.25 | 0 |コンパクト カード タイトル、リスト グループ タイトル |</p>
-<p>| `` | 16ピクセル | 400 | 2.0 | 0 |マーケティング段落の本文 — ヒーローのサブテキストで使用される、先頭が 2 行の風通しの良いバリアント |</p>
-<p>| `` | 16ピクセル | 600 | 1.5 | 0 |強調された本文、リード文 |</p>
-<p>| `` | 16ピクセル | 500 | 1.5 | 0 |デフォルトの UI 本体、テーブルセル、フォームラベル |</p>
-<p>| `` | 15ピクセル | 500 | 1.4 | 0 |大きな見出しの上のセクション眉毛、すべて大文字 |</p>
-<p>| `` | 14ピクセル | 700 | 1.14 | 0.2ピクセル |塗りつぶされたボタンのラベル (大文字) |</p>
-<p>| `` | 14ピクセル | 500 | 1.29 | 0.2ピクセル |ゴースト/アウトライン ボタン ラベル (大文字) |</p>
-<p>| `` | 14ピクセル | 400 | 1.43 | 0 |フッター テキスト、細字、ヘルパー コピー |</p>
-<p>| `` | 10ピクセル | 600 | 1.8 | 0.25ピクセル |ステータス ラベル、バッジ テキスト、マイクロアイブロウ |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0 |コード ブロックのコンテンツ |</p>
-<p>| `` | 16ピクセル | 700 | 1.5 | 0 |ハイライトされたコード キーワード |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-hero}</code></td><td>88ピクセル</td><td>700</td><td>1.2</td><td>0</td><td>マーケティング ヒーローの見出し (注目を集める 1 行)</td></tr><tr><td><code>{typography.display-large}</code></td><td>60ピクセル</td><td>500</td><td>1.1</td><td>0</td><td>暗い表面上のセクション オープナー</td></tr><tr><td><code>{typography.heading-xl}</code></td><td>30ピクセル</td><td>500</td><td>1.2</td><td>0</td><td>ライト サーフェス上のページ タイトル (例: 「あらゆる規模の開発チーム向けの価格プラン」)</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>27ピクセル</td><td>500</td><td>1.25</td><td>0</td><td>サブセクションの見出し、大きなカード タイトル</td></tr><tr><td><code>{typography.heading-md}</code></td><td>24ピクセル</td><td>500</td><td>1.25</td><td>0</td><td>カード タイトル、ページ内のセクション見出し</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>20ピクセル</td><td>600</td><td>1.25</td><td>0</td><td>コンパクト カード タイトル、リスト グループ タイトル</td></tr><tr><td><code>{typography.body-lg}</code></td><td>16ピクセル</td><td>400</td><td>2.0</td><td>0</td><td>マーケティング段落の本文 — ヒーローのサブテキストで使用される、先頭が 2 行の風通しの良いバリアント</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16ピクセル</td><td>600</td><td>1.5</td><td>0</td><td>強調された本文、リード文</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>500</td><td>1.5</td><td>0</td><td>デフォルトの UI 本体、テーブルセル、フォームラベル</td></tr><tr><td><code>{typography.eyebrow}</code></td><td>15ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>大きな見出しの上のセクション眉毛、すべて大文字</td></tr><tr><td><code>{typography.button-cap}</code></td><td>14ピクセル</td><td>700</td><td>1.14</td><td>0.2ピクセル</td><td>塗りつぶされたボタンのラベル (大文字)</td></tr><tr><td><code>{typography.button-cap-light}</code></td><td>14ピクセル</td><td>500</td><td>1.29</td><td>0.2ピクセル</td><td>ゴースト/アウトライン ボタン ラベル (大文字)</td></tr><tr><td><code>{typography.caption}</code></td><td>14ピクセル</td><td>400</td><td>1.43</td><td>0</td><td>フッター テキスト、細字、ヘルパー コピー</td></tr><tr><td><code>{typography.micro-cap}</code></td><td>10ピクセル</td><td>600</td><td>1.8</td><td>0.25ピクセル</td><td>ステータス ラベル、バッジ テキスト、マイクロアイブロウ</td></tr><tr><td><code>{typography.code}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>コード ブロックのコンテンツ</td></tr><tr><td><code>{typography.code-strong}</code></td><td>16ピクセル</td><td>700</td><td>1.5</td><td>0</td><td>ハイライトされたコード キーワード</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>_**2 つの主要な世界。** マーケティング コピーは `` で 2.0 行の高さを使用しています。これは非常に風通しが良く、ゆったりとした呼吸スペースです。機能的な UI のコピーは、__CODEBCK_755___ で 1.5 行の高さを使用します。これはより高密度で、コンソール出力に近くなります。この選択は意図的です。マーケティングは散文のように読み取れ、製品はログのように読み取れます。</li>
-<li>**トラッキング付きのキャップ。** すべてのボタンのラベルと眉は大文字で、0.2 ピクセルのトラッキングが付いています。これはブランドのタイポグラフィーの特徴であり、UI アフォーダンスに適用されるコンソール プロンプトのリズムです。</li>
-<li>**構文としての見出し。** ヒーロー表示は、読み上げる順序を乱すことなく、単一のキーワードを `` ハイライト チップで囲むことができるように構造化されています。ライム チップを別個のコンポーネントではなく、グリフ レベルの装飾として扱います。</li>
+<li><strong>2 つの主要な世界。</strong> マーケティング コピーは <code>{typography.body-lg}</code> で 2.0 行の高さを使用しています。これは非常に風通しが良く、ゆったりとした呼吸スペースです。機能的な UI のコピーは、<code>{typography.body-md}</code> で 1.5 行の高さを使用します。これはより高密度で、コンソール出力に近くなります。この選択は意図的です。マーケティングは散文のように読み取れ、製品はログのように読み取れます。</li>
+<li><strong>トラッキング付きのキャップ。</strong> すべてのボタンのラベルと眉は大文字で、0.2 ピクセルのトラッキングが付いています。これはブランドのタイポグラフィーの特徴であり、UI アフォーダンスに適用されるコンソール プロンプトのリズムです。</li>
+<li><strong>構文としての見出し。</strong> ヒーロー表示は、読み上げる順序を乱すことなく、単一のキーワードを <code>{colors.accent-lime}</code> ハイライト チップで囲むことができるように構造化されています。ライム チップを別個のコンポーネントではなく、グリフ レベルの装飾として扱います。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>Rubik は Google Fonts のオープンソースであり、ヒーロー表示を除くすべての安全なデフォルトです。独自のディスプレイがない場合、適切なオープン代替品は **Space Grotesk** (より重い重量)、**Archivo** (半凝縮重量)、またはより重い端に光学サイズの軸を備えた **Hubot Sans** です。すべて同じ分厚い、ほぼ凝縮されたシルエットを持ちます。 独自の面のサイズが大きいとリーディングが狭くなるため、置き換える場合は行の高さを 0.05 下げて調整します。</p>
+<p>Rubik は Google Fonts のオープンソースであり、ヒーロー表示を除くすべての安全なデフォルトです。独自のディスプレイがない場合、適切なオープン代替品は <strong>Space Grotesk</strong> (より重い重量)、<strong>Archivo</strong> (半凝縮重量)、またはより重い端に光学サイズの軸を備えた <strong>Hubot Sans</strong> です。すべて同じ分厚い、ほぼ凝縮されたシルエットを持ちます。 独自の面のサイズが大きいとリーディングが狭くなるため、置き換える場合は行の高さを 0.05 下げて調整します。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**ベースユニット**: 8px</li>
-<li>_**トークン**: `` 2px · `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 96px</li>
-<li>**セクション パディング**: デスクトップでは主要なページ バンド間で `` 96 ピクセル、モバイルでは `` 32 ピクセル～48 ピクセルに折りたたまれます。</li>
-<li>**カードの内部パディング**: 価格カードと大きな機能カードでは `` 32 ピクセル。 `` コンパクト タグ/バッジ グループでは 16 ピクセル。</li>
-<li>**フォームフィールドのパディング**: `` 垂直 8 ピクセル、__CODEBCK_770___ 水平 12 ピクセル — テキスト入力トークンに直接一致します。</li>
+<li><strong>ベースユニット</strong>: 8px</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.section}</code> 96px</li>
+<li><strong>セクション パディング</strong>: デスクトップでは主要なページ バンド間で <code>{spacing.section}</code> 96 ピクセル、モバイルでは <code>{spacing.xxl}</code> 32 ピクセル～48 ピクセルに折りたたまれます。</li>
+<li><strong>カードの内部パディング</strong>: 価格カードと大きな機能カードでは <code>{spacing.xxl}</code> 32 ピクセル。 <code>{spacing.lg}</code> コンパクト タグ/バッジ グループでは 16 ピクセル。</li>
+<li><strong>フォームフィールドのパディング</strong>: <code>{spacing.sm}</code> 垂直 8 ピクセル、<code>{spacing.md}</code> 水平 12 ピクセル — テキスト入力トークンに直接一致します。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
@@ -898,143 +808,121 @@ footer a:hover{color:var(--text)}
 <li>1440 → 1152 → 992 → 768 → 640 → 576 のブレークポイント階段 — 応答動作を参照してください。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>暗いキャンバスは、光とは異なる方法で空白を吸収します。暗い表面では、ブランドはバンドの間に__CODEBCK_771___をたっぷりと伸ばしているため、浮遊するマスコットやスターフィールドのテクスチャには呼吸する余地があります。軽い面 (価格設定、連絡先) では、余白が狭まり、ユーザーはざっと調べ、比較し、行動するため、コンテンツの密度が優先されます。経験則: ヒーローとフィーチャーのサーフェスは広く、トランザクション サーフェスは密集しています。</p>
+<p>暗いキャンバスは、光とは異なる方法で空白を吸収します。暗い表面では、ブランドはバンドの間に<code>{spacing.section}</code>をたっぷりと伸ばしているため、浮遊するマスコットやスターフィールドのテクスチャには呼吸する余地があります。軽い面 (価格設定、連絡先) では、余白が狭まり、ユーザーはざっと調べ、比較し、行動するため、コンテンツの密度が優先されます。経験則: ヒーローとフィーチャーのサーフェスは広く、トランザクション サーフェスは密集しています。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 |キャンバス上に平ら、影なし |デフォルトのサーフェス、暗いまたは明るい |</p>
-<p>| 1 | `box-shadow: rgba(0,0,0,0.08) 0 2px 8px 0` |暗いキャンバス上の反転ボタン (暗い表面を明るい塗りつぶしで浮き上がらせる) |</p>
-<p>| 2 | `box-shadow: rgba(0,0,0,0.1) 0 10px 15px -3px, rgba(0,0,0,0.1) 0 4px 6px -4px` |ライト キャンバス上のフローティング カード、モーダル |</p>
-<p>| 3 | `box-shadow: rgb(21,15,35) 0 0 8px 6px` |ダーク ヒーローのプライマリ CTA の周囲に光るハロー — 暗い色自体が影となり、ボタンの周囲にキャンバスのビネットを作成します |</p>
-<p>| 4 | `box-shadow: rgba(0,0,0,0.18) 0 0.5rem 1.5rem` |暗いキャンバス上の反転ボタンが押されました |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0</td><td>キャンバス上に平ら、影なし</td><td>デフォルトのサーフェス、暗いまたは明るい</td></tr><tr><td>1</td><td><code>box-shadow: rgba(0,0,0,0.08) 0 2px 8px 0</code></td><td>暗いキャンバス上の反転ボタン (暗い表面を明るい塗りつぶしで浮き上がらせる)</td></tr><tr><td>2</td><td><code>box-shadow: rgba(0,0,0,0.1) 0 10px 15px -3px, rgba(0,0,0,0.1) 0 4px 6px -4px</code></td><td>ライト キャンバス上のフローティング カード、モーダル</td></tr><tr><td>3</td><td><code>box-shadow: rgb(21,15,35) 0 0 8px 6px</code></td><td>ダーク ヒーローのプライマリ CTA の周囲に光るハロー — 暗い色自体が影となり、ボタンの周囲にキャンバスのビネットを作成します</td></tr><tr><td>4</td><td><code>box-shadow: rgba(0,0,0,0.18) 0 0.5rem 1.5rem</code></td><td>暗いキャンバス上の反転ボタンが押されました</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ</h4>
-<p>Sentri の深みはドロップ シャドウから来ているのではありません。ヒーロー キャンバス上の **スターフィールド テクスチャ** (不透明度が低く、紫地に微妙な白のピン刺し)、**フローティング ステッカー マスコット** (手作業でレンダリングされた輪郭と飽和した塗りつぶしで描画され、影なしでキャンバス上に重ねられています)、およびフッター上の **ライムの波線の仕切り**から来ています。 これらの例示的な要素は、よりフラットなデザイン システムでシャドウ スタックが行う役割を果たします。これらの要素は、あるセクションがどこで終わり、別のセクションが始まるのかを目に知らせます。</p>
+<p>Sentri の深みはドロップ シャドウから来ているのではありません。ヒーロー キャンバス上の <strong>スターフィールド テクスチャ</strong> (不透明度が低く、紫地に微妙な白のピン刺し)、<strong>フローティング ステッカー マスコット</strong> (手作業でレンダリングされた輪郭と飽和した塗りつぶしで描画され、影なしでキャンバス上に重ねられています)、およびフッター上の <strong>ライムの波線の仕切り</strong>から来ています。 これらの例示的な要素は、よりフラットなデザイン システムでシャドウ スタックが行う役割を果たします。これらの要素は、あるセクションがどこで終わり、別のセクションが始まるのかを目に知らせます。</p>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |バッジ、ステータス ピル、ライム キーワード ハイライト チップ |</p>
-<p>| `` | 6ピクセル |テキスト入力、検索ボックス |</p>
-<p>| `` | 8ピクセル |主ボタンと反転ボタン、コード ブロック、ドロップダウンの選択 |</p>
-<p>| `` | 10ピクセル |汎用 div、コンテナ ブロック |</p>
-<p>| `` | 12ピクセル |価格カード、機能カード、ナビゲーション ピル クロム |</p>
-<p>| `` | 18ピクセル |画像コンテナ、大きなヒーローのイラスト |</p>
-<p>| `` | 9999ピクセル |アバター、円形アイコン ボタン |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>バッジ、ステータス ピル、ライム キーワード ハイライト チップ</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>テキスト入力、検索ボックス</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>主ボタンと反転ボタン、コード ブロック、ドロップダウンの選択</td></tr><tr><td><code>{rounded.lg}</code></td><td>10ピクセル</td><td>汎用 div、コンテナ ブロック</td></tr><tr><td><code>{rounded.xl}</code></td><td>12ピクセル</td><td>価格カード、機能カード、ナビゲーション ピル クロム</td></tr><tr><td><code>{rounded.xxl}</code></td><td>18ピクセル</td><td>画像コンテナ、大きなヒーローのイラスト</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>アバター、円形アイコン ボタン</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
-<p>このサイトでは従来の写真は使用されていません。**イラスト付きのステッカーと製品 UI のスクリーンショット**が、ほぼ同等の幾何学的役割で使用されています。製品 UI モックは、境界線のない暗いキャンバスに対して、__CODEBCK_783___ 18 ピクセルのコンテナー内に配置され、軸からわずかに傾いていることがよくあります。ステッカー マスコットにはコンテナがまったくありません。キャンバス上に直接重ねられ、グリッドを壊すためにセクションの境界と重なることがよくあります。アバター処理 (顧客ロゴ ストリップ内) は、写真ではなく、単純なグレースケールのワードマークです。</p>
+<p>このサイトでは従来の写真は使用されていません。<strong>イラスト付きのステッカーと製品 UI のスクリーンショット</strong>が、ほぼ同等の幾何学的役割で使用されています。製品 UI モックは、境界線のない暗いキャンバスに対して、<code>{rounded.xxl}</code> 18 ピクセルのコンテナー内に配置され、軸からわずかに傾いていることがよくあります。ステッカー マスコットにはコンテナがまったくありません。キャンバス上に直接重ねられ、グリッドを壊すためにセクションの境界と重なることがよくあります。アバター処理 (顧客ロゴ ストリップ内) は、写真ではなく、単純なグレースケールのワードマークです。</p>
 <h3 class="md-h3">コンポーネント</h3>
-<p>> **ホバー状態は文書化されていません。** 以下のすべての仕様には、デフォルト状態と押下/アクティブ状態のみが示されています。バリアントは、前付__CODEBCK_784___ ブロックの正式なエントリです。</p>
+<p>> <strong>ホバー状態は文書化されていません。</strong> 以下のすべての仕様には、デフォルト状態と押下/アクティブ状態のみが示されています。バリアントは、前付<code>components:</code> ブロックの正式なエントリです。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — ライト サーフェス全体での主要な CTA。</p>
+<p><strong><code>button-primary</code></strong> — ライト サーフェス全体での主要な CTA。</p>
 <ul>
-<li>背景__CODEBCK_786___、テキスト__CODEBCK_787___、入力__CODEBCK_788___ (大文字、14px / 700、0.2pxトラッキング)、パディング__CODEBCK_789___ (12px 16px)、丸め__CODEBCK_790___。ダーク ヒーローの表面では、レベル 3 のグロー ハローを追加して強調します。</li>
-<li>押された状態は__CODEBCK_791___にあります:背景が__CODEBCK_792___に反転し、テキストが__CODEBCK_793___に反転します。ボタンを押すと、極性が効果的に切り替わります。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button-cap}</code> (大文字、14px / 700、0.2pxトラッキング)、パディング<code>{spacing.md} {spacing.lg}</code> (12px 16px)、丸め<code>{rounded.md}</code>。ダーク ヒーローの表面では、レベル 3 のグロー ハローを追加して強調します。</li>
+<li>押された状態は<code>button-primary-pressed</code>にあります:背景が<code>{colors.surface-press-stronger}</code>に反転し、テキストが<code>{colors.ink-press}</code>に反転します。ボタンを押すと、極性が効果的に切り替わります。</li>
 </ul>
-<p>**`button-inverted`** — 暗いキャンバスでの主要な CTA。視覚的に同一の階層、極性反転。</p>
+<p><strong><code>button-inverted</code></strong> — 暗いキャンバスでの主要な CTA。視覚的に同一の階層、極性反転。</p>
 <ul>
-<li>背景__CODEBCK_795___(白)、テキスト__CODEBCK_796___、同じ__CODEBCK_797___、丸め__CODEBCK_798___.</li>
-<li>__CODEBCK_799___ で押下: 背景が `` に、テキストが `` に下がります。</li>
+<li>背景<code>{colors.on-primary}</code>(白)、テキスト<code>{colors.ink-deep}</code>、同じ<code>{typography.button-cap}</code>、丸め<code>{rounded.md}</code>.</li>
+<li><code>button-inverted-pressed</code> で押下: 背景が <code>{colors.surface-press-light}</code> に、テキストが <code>{colors.ink-press}</code> に下がります。</li>
 </ul>
-<p>**`button-ghost-on-dark`** — 暗いキャンバス上のセカンダリ CTA (例: 「Get Started」の横の「Get Demo」)。</p>
+<p><strong><code>button-ghost-on-dark</code></strong> — 暗いキャンバス上のセカンダリ CTA (例: 「Get Started」の横の「Get Demo」)。</p>
 <ul>
-<li>半透明の塗りつぶし__CODEBCK_803___、テキスト__CODEBCK_804___、入力__CODEBCK_805___、パディング__CODEBCK_806___ (8px)、丸め__CODEBCK_807___。 半透明の塗りつぶしにより、キャンバスのテクスチャが透けて見えます。</li>
+<li>半透明の塗りつぶし<code>{colors.on-dark-faint}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button-cap}</code>、パディング<code>{spacing.sm}</code> (8px)、丸め<code>{rounded.xl}</code>。 半透明の塗りつぶしにより、キャンバスのテクスチャが透けて見えます。</li>
 </ul>
-<p>**`button-violet-token`** — 製品ナビゲーションでインラインで使用される丸薬の形のタグ/カテゴリ ボタン。</p>
+<p><strong><code>button-violet-token</code></strong> — 製品ナビゲーションでインラインで使用される丸薬の形のタグ/カテゴリ ボタン。</p>
 <ul>
-<li>背景__CODEBCK_809___、テキスト__CODEBCK_810___、入力__CODEBCK_811___、パディング__CODEBCK_812___ (8px 16px)、丸みを帯びた__CODEBCK_813___、やや濃い紫色のヘアライン境界線1px。</li>
+<li>背景<code>{colors.accent-violet-mid}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button-cap-light}</code>、パディング<code>{spacing.sm} {spacing.lg}</code> (8px 16px)、丸みを帯びた<code>{rounded.xl}</code>、やや濃い紫色のヘアライン境界線1px。</li>
 </ul>
-<p>_**`button-disabled`**</p>
+<p><strong><code>button-disabled</code></strong></p>
 <ul>
-<li>背景__CODEBCK_815___、テキスト__CODEBCK_816___、それ以外は__CODEBCK_817___と同一。</li>
+<li>背景<code>{colors.hairline-cloud}</code>、テキスト<code>{colors.on-dark-muted}</code>、それ以外は<code>button-primary</code>と同一。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>_**`card-pricing`** — 価格ページの標準レベルのカード。</p>
+<p><strong><code>card-pricing</code></strong> — 価格ページの標準レベルのカード。</p>
 <ul>
-<li>背景__CODEBCK_819___、テキスト__CODEBCK_820___、パディング__CODEBCK_821___ 32ピクセル、角丸__CODEBCK_822___ 12ピクセル、1ピクセル__CODEBCK_823___の境界線。見出しは__CODEBCK_824___、価格は__CODEBCK_825___、機能リストは__CODEBCK_826___、プライマリCTAはカードの下部に固定されています。</li>
+<li>背景<code>{colors.surface-canvas-light}</code>、テキスト<code>{colors.ink-deep}</code>、パディング<code>{spacing.xxl}</code> 32ピクセル、角丸<code>{rounded.xl}</code> 12ピクセル、1ピクセル<code>{colors.hairline-cloud}</code>の境界線。見出しは<code>{typography.heading-md}</code>、価格は<code>{typography.display-large}</code>、機能リストは<code>{typography.body-md}</code>、プライマリCTAはカードの下部に固定されています。</li>
 </ul>
-<p>**`card-pricing-featured`** — ダーク反転された「注目」層 (Sentri はビジネス層を注目層として使用します)。</p>
+<p><strong><code>card-pricing-featured</code></strong> — ダーク反転された「注目」層 (Sentri はビジネス層を注目層として使用します)。</p>
 <ul>
-<li>背景__CODEBCK_828___、テキスト__CODEBCK_829___、それ以外は__CODEBCK_830___と同一の構造。 (アクセントで縁取りされたライト カードではなく) 反転はブランドの独特の選択です。注目の層はマーケティングの装飾としてではなく、ブランドの声として読み取られます。</li>
+<li>背景<code>{colors.surface-night}</code>、テキスト<code>{colors.on-primary}</code>、それ以外は<code>card-pricing</code>と同一の構造。 (アクセントで縁取りされたライト カードではなく) 反転はブランドの独特の選択です。注目の層はマーケティングの装飾としてではなく、ブランドの声として読み取られます。</li>
 </ul>
-<p>_**`card-feature-dark`** — 暗い表面上の大きな機能バンド カード。製品機能の説明を固定するために使用されます。</p>
+<p><strong><code>card-feature-dark</code></strong> — 暗い表面上の大きな機能バンド カード。製品機能の説明を固定するために使用されます。</p>
 <ul>
-<li>背景__CODEBCK_832___、テキスト__CODEBCK_833___、パディング__CODEBCK_834___ 32ピクセル、丸め__CODEBCK_835___ 18ピクセル。多くの場合、UI モック、27 ピクセルの見出し、16 ピクセルの本文が含まれます。</li>
+<li>背景<code>{colors.ink-deep}</code>、テキスト<code>{colors.on-primary}</code>、パディング<code>{spacing.xxl}</code> 32ピクセル、丸め<code>{rounded.xxl}</code> 18ピクセル。多くの場合、UI モック、27 ピクセルの見出し、16 ピクセルの本文が含まれます。</li>
 </ul>
-<p>_**`card-spotlight-violet`** — 濃い紫色で塗りつぶされたアクセント フィーチャ カード。「セントリー専用」機能バンドに使用されます。</p>
+<p><strong><code>card-spotlight-violet</code></strong> — 濃い紫色で塗りつぶされたアクセント フィーチャ カード。「セントリー専用」機能バンドに使用されます。</p>
 <ul>
-<li>背景__CODEBCK_837___、テキスト__CODEBCK_838___、パディング__CODEBCK_839___、丸め__CODEBCK_840___。深い紫は、ブランドの紫ファミリーから抜け出すことなく、機能のハイライトとして読み取れます。</li>
+<li>背景<code>{colors.accent-violet-deep}</code>、テキスト<code>{colors.on-primary}</code>、パディング<code>{spacing.xxl}</code>、丸め<code>{rounded.xxl}</code>。深い紫は、ブランドの紫ファミリーから抜け出すことなく、機能のハイライトとして読み取れます。</li>
 </ul>
-<p>**`code-block`** — コード/インストール スニペット。</p>
+<p><strong><code>code-block</code></strong> — コード/インストール スニペット。</p>
 <ul>
-<li>背景__CODEBCK_842___、テキスト__CODEBCK_843___は__CODEBCK_844___でレンダリングされます。パディング__CODEBCK_845___ 16ピクセル、四捨五入__CODEBCK_846___。暗いキャンバスでは、コード ブロックはキャンバスからほとんど浮いていません。わずかに深い塗りつぶしだけが区別されます。</li>
+<li>背景<code>{colors.surface-night}</code>、テキスト<code>{colors.on-primary}</code>は<code>{typography.code}</code>でレンダリングされます。パディング<code>{spacing.lg}</code> 16ピクセル、四捨五入<code>{rounded.md}</code>。暗いキャンバスでは、コード ブロックはキャンバスからほとんど浮いていません。わずかに深い塗りつぶしだけが区別されます。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** — お問い合わせフォームの最初/最後/メールアドレスなど。フィールド。</p>
+<p><strong><code>text-input</code></strong> — お問い合わせフォームの最初/最後/メールアドレスなど。フィールド。</p>
 <ul>
-<li>背景__CODEBCK_848___、テキスト__CODEBCK_849___、入力__CODEBCK_850___、パディング__CODEBCK_851___ (8px 12px)、丸め__CODEBCK_852___ 6px、1px ``の境界線。</li>
-<li>__CODEBCK_854___ のフォーカス状態: 同じ塗りつぶしですが、内側に押し込まれた深さを示唆する挿入影 `rgba(0,0,0,0.15) 0 2px 10px inset` を追加します。</li>
+<li>背景<code>{colors.surface-canvas-light}</code>、テキスト<code>{colors.ink-deep}</code>、入力<code>{typography.body-md}</code>、パディング<code>{spacing.sm} {spacing.md}</code> (8px 12px)、丸め<code>{rounded.sm}</code> 6px、1px <code>{colors.hairline-cool}</code>の境界線。</li>
+<li><code>text-input-focused</code> のフォーカス状態: 同じ塗りつぶしですが、内側に押し込まれた深さを示唆する挿入影 <code>rgba(0,0,0,0.15) 0 2px 10px inset</code> を追加します。</li>
 </ul>
-<p>**`select-violet`** — ダーク コンタクト パネル内で使用されるドロップダウン バリアント。</p>
+<p><strong><code>select-violet</code></strong> — ダーク コンタクト パネル内で使用されるドロップダウン バリアント。</p>
 <ul>
-<li>背景__CODEBCK_857___、テキスト__CODEBCK_858___、入力__CODEBCK_859___、パディング__CODEBCK_860___、丸め__CODEBCK_861___。 プレーン テキスト入力を模倣していないことが特徴で、意図的なブランド表面として読み取れます。</li>
+<li>背景<code>{colors.accent-violet-deep}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.body-md}</code>、パディング<code>{spacing.sm} {spacing.lg}</code>、丸め<code>{rounded.md}</code>。 プレーン テキスト入力を模倣していないことが特徴で、意図的なブランド表面として読み取れます。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`nav-bar-light`** — ライト ページ (価格、連絡先、ドキュメント) にわたる標準のトップ ナビゲーション。</p>
+<p><strong><code>nav-bar-light</code></strong> — ライト ページ (価格、連絡先、ドキュメント) にわたる標準のトップ ナビゲーション。</p>
 <ul>
-<li>背景__CODEBCK_863___、テキスト__CODEBCK_864___、入力__CODEBCK_865___。左側に約 145×32 ピクセルのロゴのワードマーク、バーの中央にドロップダウン キャレットのあるプライマリ ナビゲーション項目、右側に__CODEBCK_866___ ゴースト + `Get Started` で塗りつぶされた `button-primary` のペア。パディング ` ` (16 ピクセル 24 ピクセル).</li>
+<li>背景<code>{colors.surface-canvas-light}</code>、テキスト<code>{colors.ink-deep}</code>、入力<code>{typography.body-md}</code>。左側に約 145×32 ピクセルのロゴのワードマーク、バーの中央にドロップダウン キャレットのあるプライマリ ナビゲーション項目、右側に<code>Get Demo</code> ゴースト + <code>Get Started</code> で塗りつぶされた <code>button-primary</code> のペア。パディング <code>{spacing.lg} {spacing.xl}</code> (16 ピクセル 24 ピクセル).</li>
 </ul>
-<p>**トップ ナビゲーション (ダーク バリアント)** — ホーム ページで使用されます。同じ構造ですが極性が反転しており、__CODEBCK_870___ にあります。右側のボタンは `button-inverted`.</p> になります。
-<p>**モバイル ナビゲーション** — 768px ブレークポイントの下でハンバーガー トグルに折りたたまれます。ドロップダウン キャレットは全幅のアコーディオン項目になります。</p>
+<p><strong>トップ ナビゲーション (ダーク バリアント)</strong> — ホーム ページで使用されます。同じ構造ですが極性が反転しており、<code>{colors.surface-canvas-dark}</code> にあります。右側のボタンは <code>button-inverted</code>.</p> になります。
+<p><strong>モバイル ナビゲーション</strong> — 768px ブレークポイントの下でハンバーガー トグルに折りたたまれます。ドロップダウン キャレットは全幅のアコーディオン項目になります。</p>
 <h4 class="md-h4">錠剤、バッジ、およびハイライト チップ</h4>
-<p>_**`pill-neutral-dark`** — 暗い表面上の小さなステータス/カテゴリのピル。</p>
+<p><strong><code>pill-neutral-dark</code></strong> — 暗い表面上の小さなステータス/カテゴリのピル。</p>
 <ul>
-<li>背景__CODEBCK_873___、テキスト__CODEBCK_874___、入力__CODEBCK_875___ 12px、パディング__CODEBCK_876___ (4px 8px)、丸め__CODEBCK_877___ 4px.</li>
+<li>背景<code>{colors.surface-night}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.caption}</code> 12px、パディング<code>{spacing.xs} {spacing.sm}</code> (4px 8px)、丸め<code>{rounded.xs}</code> 4px.</li>
 </ul>
-<p>**`chip-lime-keyword`** — ヒーロー表示見出し内の 1 つの単語をラップする署名のインライン ハイライト。</p>
+<p><strong><code>chip-lime-keyword</code></strong> — ヒーロー表示見出し内の 1 つの単語をラップする署名のインライン ハイライト。</p>
 <ul>
-<li>背景__CODEBCK_879___、テキスト__CODEBCK_880___、タイプは周囲の__CODEBCK_881___、丸め__CODEBCK_882___ 4ピクセル、パディング__CODEBCK_883___(チップがキャップの高さに合わせて水平12ピクセル、垂直0ピクセル)。</li>
+<li>背景<code>{colors.accent-lime}</code>、テキスト<code>{colors.ink-deep}</code>、タイプは周囲の<code>{typography.display-hero}</code>、丸め<code>{rounded.xs}</code> 4ピクセル、パディング<code>0 {spacing.md}</code>(チップがキャップの高さに合わせて水平12ピクセル、垂直0ピクセル)。</li>
 </ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**ステッカー マスコット レイヤー** — 手書きのアウトラインと彩度の高い `` / `` の塗りつぶしで描かれたイラスト付きキャラクター (宇宙飛行士、漫画のモンスター、トラフィック コーン、デバッグ アバター)。マスコットはセクションの接合部に配置され、多くの場合セクションの境界と高さの 30 ～ 40% 重なり、コンテナや影はありません。これらは、装飾的なセクション マーカーおよびブランド パーソナリティの伝達者として機能します。決してカードの中に入れたり、ボタンとして使用したりすることはありません。</p>
-<p>**Lime Squiggly Footer Divider** — 手描きの `` 波線、最大 3 ピクセルのストロークで、コンテナーの全幅でフッターの上に配置されます。本来は 1 ピクセルのヘアラインの区切り線を、個性豊かな華やかさに置き換えます。</p>
-<p>**スターフィールド ヒーロー テクスチャ** — 非常に低い不透明度でヒーロー キャンバスにオーバーレイされた、紫地に白のかすかなピン刺しパターン。目に見える装飾を省き、暗いキャンバスに雰囲気の深みを加えます。繰り返しの CSS としてではなく、背景画像として実装されます。</p>
-<p>**Window-Chrome UI モック** — `` コンテナーでフレーム化された製品 UI スクリーンショット。多くの場合、軸から ±2 ～ 3 度傾いて、暗い機能ページのセクション境界と重なるように配置されています。クロム自体は、微妙なヘアラインを備えた単なる丸いイメージです。コンテンツは実際の製品 UI です。</p>
-<p>**`link-on-dark`** — 暗い表面上のボディ コピーのインライン リンク。デフォルトのテキストは `` で、__CODEBCK_890___ でレンダリングされ、下線が付きます。下線はアフォーダンス全体であり、色の変化はありません。パディングなしで、継承された__CODEBCK_891___.</p>を超える角の丸いコピーを使用せずにコピー内で同一平面上に配置されます。
-<p>_**`link-on-light`** — ライト サーフェス上のボディ コピー内のインライン リンク。 `link-on-dark` と同じ形状の契約ですが、テキストは `` です。 価格設定、連絡先、ドキュメントの各画面で使用されます。</p>
-<p>**`footer-light`** — ライトキャンバス テンプレートのサイト全体のフッター (価格、連絡先、ドキュメント)。</p>
+<p><strong>ステッカー マスコット レイヤー</strong> — 手書きのアウトラインと彩度の高い <code>{colors.accent-pink}</code> / <code>{colors.accent-lime}</code> の塗りつぶしで描かれたイラスト付きキャラクター (宇宙飛行士、漫画のモンスター、トラフィック コーン、デバッグ アバター)。マスコットはセクションの接合部に配置され、多くの場合セクションの境界と高さの 30 ～ 40% 重なり、コンテナや影はありません。これらは、装飾的なセクション マーカーおよびブランド パーソナリティの伝達者として機能します。決してカードの中に入れたり、ボタンとして使用したりすることはありません。</p>
+<p><strong>Lime Squiggly Footer Divider</strong> — 手描きの <code>{colors.accent-lime}</code> 波線、最大 3 ピクセルのストロークで、コンテナーの全幅でフッターの上に配置されます。本来は 1 ピクセルのヘアラインの区切り線を、個性豊かな華やかさに置き換えます。</p>
+<p><strong>スターフィールド ヒーロー テクスチャ</strong> — 非常に低い不透明度でヒーロー キャンバスにオーバーレイされた、紫地に白のかすかなピン刺しパターン。目に見える装飾を省き、暗いキャンバスに雰囲気の深みを加えます。繰り返しの CSS としてではなく、背景画像として実装されます。</p>
+<p><strong>Window-Chrome UI モック</strong> — <code>{rounded.xxl}</code> コンテナーでフレーム化された製品 UI スクリーンショット。多くの場合、軸から ±2 ～ 3 度傾いて、暗い機能ページのセクション境界と重なるように配置されています。クロム自体は、微妙なヘアラインを備えた単なる丸いイメージです。コンテンツは実際の製品 UI です。</p>
+<p><strong><code>link-on-dark</code></strong> — 暗い表面上のボディ コピーのインライン リンク。デフォルトのテキストは <code>{colors.on-primary}</code> で、<code>{typography.body-md}</code> でレンダリングされ、下線が付きます。下線はアフォーダンス全体であり、色の変化はありません。パディングなしで、継承された<code>{rounded.xs}</code>.</p>を超える角の丸いコピーを使用せずにコピー内で同一平面上に配置されます。
+<p><strong><code>link-on-light</code></strong> — ライト サーフェス上のボディ コピー内のインライン リンク。 <code>link-on-dark</code> と同じ形状の契約ですが、テキストは <code>{colors.ink-deep}</code> です。 価格設定、連絡先、ドキュメントの各画面で使用されます。</p>
+<p><strong><code>footer-light</code></strong> — ライトキャンバス テンプレートのサイト全体のフッター (価格、連絡先、ドキュメント)。</p>
 <ul>
-<li>背景__CODEBCK_896___、テキスト__CODEBCK_897___、入力__CODEBCK_898___、パディング__CODEBCK_899___ (32ピクセル 24ピクセル)。上部にはライムの波線の仕切りがあります。「署名コンポーネント」を参照してください。 ``.</li> の 3 ～ 4 列のリンク グループ、右下の水平ストリップにソーシャル アイコン、最下部に小さな法的/著作権行が表示されます。
-</ul>
+<li>背景<code>{colors.surface-canvas-light}</code>、テキスト<code>{colors.ink-deep}</code>、入力<code>{typography.caption}</code>、パディング<code>{spacing.xxl} {spacing.xl}</code> (32ピクセル 24ピクセル)。上部にはライムの波線の仕切りがあります。「署名コンポーネント」を参照してください。 <code>{typography.caption}</code>. の 3 ～ 4 列のリンク グループ、右下の水平ストリップにソーシャル アイコン、最下部に小さな法的/著作権行が表示されます。
+</li></ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">_実行</h4>
 <ul>
-<li>__CODEBCK_901___ は、表示見出しとフッターの波線区切り線内のキーワード ハイライト チップ用に予約してください。ボタンの背景や本文テキストとしては決して使用しないでください。</li>
-<li>すべての__CODEBCK_902___と__CODEBCK_903___を大文字で0.2ピクセル追跡でペアリングします。リズムはブランドの一部であり、スタイルのオプションではありません。</li>
-<li>暗いキャンバス (``) と明るいキャンバス (``) を 2 つの完全な世界として扱います。中途半端な対策はせず、一方をマーケティング/特集ページ、もう一方をトランザクション ページとして所有します。</li>
+<li><code>{colors.accent-lime}</code> は、表示見出しとフッターの波線区切り線内のキーワード ハイライト チップ用に予約してください。ボタンの背景や本文テキストとしては決して使用しないでください。</li>
+<li>すべての<code>button-primary</code>と<code>{typography.button-cap}</code>を大文字で0.2ピクセル追跡でペアリングします。リズムはブランドの一部であり、スタイルのオプションではありません。</li>
+<li>暗いキャンバス (<code>{colors.surface-canvas-dark}</code>) と明るいキャンバス (<code>{colors.surface-canvas-light}</code>) を 2 つの完全な世界として扱います。中途半端な対策はせず、一方をマーケティング/特集ページ、もう一方をトランザクション ページとして所有します。</li>
 <li>ステッカー マスコットを使用してセクションの境界を壊します。境界を重ねたり、傾けたり、浮かせたりできます。それらをカード内に拘束すると、その個性が失われてしまいます。</li>
-<li>注目の価格設定列には、アクセント枠の明るい層の代わりに__CODEBCK_906___ (暗い反転層) を使用してください。</li>
+<li>注目の価格設定列には、アクセント枠の明るい層の代わりに<code>card-pricing-featured</code> (暗い反転層) を使用してください。</li>
 <li>本文の行の高さのデフォルトは、機能 UI サーフェスでは 1.5、マーケティング サーフェスでは 2.0 です。この違いは意図的なものです。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
-<li>_`` および `` を超える追加のアクセント カラーを導入しないでください。ティール、オレンジ、またはイエローを追加すると、紫とライムの特徴が薄れます。</li>
+<li>_<code>{colors.accent-lime}</code> および <code>{colors.accent-pink}</code> を超える追加のアクセント カラーを導入しないでください。ティール、オレンジ、またはイエローを追加すると、紫とライムの特徴が薄れます。</li>
 <li>暗いキャンバス上のカードにドロップ シャドウを適用しないでください。奥行きはテクスチャとイラストから得られ、紫を濁らせるような明るい影と暗い影からではありません。</li>
-<li>マーケティング ヒーロー以外には__CODEBCK_909___ (88 ピクセル) を使用しないでください。サブページであっても__CODEBCK_910___ (60 ピクセル) に制限されます。</li>
-<li>_`` に本文を入れないでください。これはチップの色であり、タイプの色ではなく、本文のサイズでコントラストが損なわれます。</li>
-<li>_`` ボタンをブランドバイオレットに柔らかくしないでください。黒に近い色がポイントです。これは、キャンバスの極性に関係なく、最も権限のあるアクションとして読み取られます。</li>
+<li>マーケティング ヒーロー以外には<code>{typography.display-hero}</code> (88 ピクセル) を使用しないでください。サブページであっても<code>{typography.display-large}</code> (60 ピクセル) に制限されます。</li>
+<li>_<code>{colors.accent-lime}</code> に本文を入れないでください。これはチップの色であり、タイプの色ではなく、本文のサイズでコントラストが損なわれます。</li>
+<li>_<code>{colors.primary}</code> ボタンをブランドバイオレットに柔らかくしないでください。黒に近い色がポイントです。これは、キャンバスの極性に関係なく、最も権限のあるアクションとして読み取られます。</li>
 <li>イラスト入りマスコットをカードや制約のあるコンテナ内に入れないでください。マスコットの仕事はグリッドを壊すことであり、占有することではありません。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>| 4K/ワイド | ≥ 1440 ピクセル |完全な 4 段階の価格設定行。見出しの横にヒーローのイラストが実物大で表示されます |</p>
-<p>|デスクトップ | 1152–1440ピクセル |デフォルトのコンテンツの最大幅は 1152 ピクセルで、4 層パターンはすべて保持されます |</p>
-<p>|ラップトップ | 992–1151ピクセル |価格は 2 行に折りたたまれ、ナビゲーションは水平のまま |</p>
-<p>|タブレット | 768–991ピクセル | 2 列のフィーチャ グリッドは 1 アップに折りたたまれます。ナビゲーションは水平のままですが、圧縮されます |</p>
-<p>|モバイル大 | 640–767ピクセル |ハンバーガーナビが表示されます。ヒーローの表示が 88 ピクセルから ~56 ピクセルに低下します |</p>
-<p>|モバイル | 576–639ピクセル |すべてを単一列にします。セクションのパディングが 96 ピクセルから 32 ～ 48 ピクセルに折りたたまれます |</p>
-<p>|小型モバイル | 1～575ピクセル |コンパクトモード。コンテンツの優先順位を維持するために、ステッカー マスコットのサイズを小さくするか、完全に非表示にします |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>4K/ワイド</td><td>≥ 1440 ピクセル</td><td>完全な 4 段階の価格設定行。見出しの横にヒーローのイラストが実物大で表示されます</td></tr><tr><td>デスクトップ</td><td>1152–1440ピクセル</td><td>デフォルトのコンテンツの最大幅は 1152 ピクセルで、4 層パターンはすべて保持されます</td></tr><tr><td>ラップトップ</td><td>992–1151ピクセル</td><td>価格は 2 行に折りたたまれ、ナビゲーションは水平のまま</td></tr><tr><td>タブレット</td><td>768–991ピクセル</td><td>2 列のフィーチャ グリッドは 1 アップに折りたたまれます。ナビゲーションは水平のままですが、圧縮されます</td></tr><tr><td>モバイル大</td><td>640–767ピクセル</td><td>ハンバーガーナビが表示されます。ヒーローの表示が 88 ピクセルから ~56 ピクセルに低下します</td></tr><tr><td>モバイル</td><td>576–639ピクセル</td><td>すべてを単一列にします。セクションのパディングが 96 ピクセルから 32 ～ 48 ピクセルに折りたたまれます</td></tr><tr><td>小型モバイル</td><td>1～575ピクセル</td><td>コンパクトモード。コンテンツの優先順位を維持するために、ステッカー マスコットのサイズを小さくするか、完全に非表示にします</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット_</h4>
 <ul>
 <li>モバイルではプライマリ ボタンは最小 44×44 ピクセルに達します (垂直パディング 12 ピクセル × フォント 16 ピクセル + 行の高さ = ~44 ピクセル)。 WCAG AAA タッチターゲット仕様を維持します。</li>
@@ -1043,11 +931,11 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**ヒーロー表示の見出し**は、ブレークポイントの階段を越えて 88 ピクセル→ 60 ピクセル→ 48 ピクセルに低下します。ライム キーワード チップは、すべてのステップでパディングと角の半径を保持します。</li>
-<li>**価格階層** 4-up → 2-up → 1-up の階段ステップ。注目のダーク層は常に視覚的に区別され続けます。どのブレークポイントでも反転が失われることはありません。</li>
-<li>**ステッカー マスコット** は徐々に強調されなくなります。デスクトップではセクションの境界と重なっています。タブレットではセクションパディング内でインラインに移行します。小型モバイルでは、コンテンツをスキャン可能に保つために、ほとんどが `display: none` によって非表示になります。</li>
-<li>**トップナビゲーション**は、768 ピクセル未満でハンバーガーに折りたたまれます。ドロップダウン メニューでは、ページと同じキャンバス極性が使用されます (ヒーローは暗く、価格は明るくなります)。</li>
-<li>**コード ブロック** は、すべてのブレークポイントで 16 ピクセルのモナコを保持します。スケールダウンすることはありません。ただし、オーバーフロー時にラップではなく水平スクロールに切り替わります。</li>
+<li><strong>ヒーロー表示の見出し</strong>は、ブレークポイントの階段を越えて 88 ピクセル→ 60 ピクセル→ 48 ピクセルに低下します。ライム キーワード チップは、すべてのステップでパディングと角の半径を保持します。</li>
+<li><strong>価格階層</strong> 4-up → 2-up → 1-up の階段ステップ。注目のダーク層は常に視覚的に区別され続けます。どのブレークポイントでも反転が失われることはありません。</li>
+<li><strong>ステッカー マスコット</strong> は徐々に強調されなくなります。デスクトップではセクションの境界と重なっています。タブレットではセクションパディング内でインラインに移行します。小型モバイルでは、コンテンツをスキャン可能に保つために、ほとんどが <code>display: none</code> によって非表示になります。</li>
+<li><strong>トップナビゲーション</strong>は、768 ピクセル未満でハンバーガーに折りたたまれます。ドロップダウン メニューでは、ページと同じキャンバス極性が使用されます (ヒーローは暗く、価格は明るくなります)。</li>
+<li><strong>コード ブロック</strong> は、すべてのブレークポイントで 16 ピクセルのモナコを保持します。スケールダウンすることはありません。ただし、オーバーフロー時にラップではなく水平スクロールに切り替わります。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -1057,12 +945,12 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに焦点を当てます。システムを再構築するのではなく、拡張してください。</p>
-<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_915___、__CODEBCK_916___) - 言い換えはしないでください。</p>
-<p>3.編集後に `npx @google/design.md lint DESIGN.md` を実行します — `broken-ref`、__CODEBCK_919___、__CODEBCK_920___ の警告は問題に自動的にフラグを立てます。</p>
-<p>4.新しいバリアントを個別のコンポーネント エントリとして追加します (`-pressed`、__CODEBCK_922___、__CODEBCK_923___)。散文の中に埋め込まないでください。</p>
-<p>5.デフォルトは、製品 UI 本文の場合は ``、マーケティング文章の場合は `` です。主な違いは、意図的なものと負荷に耐えるものです。</p>
-<p>6. `` を希少なものにしておきます (ビューポートごとに 1 つのライム要素)。署名が機能するのは、それがまれであるためです。</p>
-<p>7。新しいサーフェスを偏光するときは、1 つのキャンバス (`` または ``) を選択して、それにコミットします。 1 つのページ バンド内で 2 つを混合しないでください。</p></div>
+<p>2.コンポーネント名とトークンを直接参照します (<code>{colors.accent-lime}</code>、<code>{button-primary}-pressed</code>、<code>{rounded.xxl}</code>) - 言い換えはしないでください。</p>
+<p>3.編集後に <code>npx @google/design.md lint DESIGN.md</code> を実行します — <code>broken-ref</code>、<code>contrast-ratio</code>、<code>orphaned-tokens</code> の警告は問題に自動的にフラグを立てます。</p>
+<p>4.新しいバリアントを個別のコンポーネント エントリとして追加します (<code>-pressed</code>、<code>-disabled</code>、<code>-focused</code>)。散文の中に埋め込まないでください。</p>
+<p>5.デフォルトは、製品 UI 本文の場合は <code>{typography.body-md}</code>、マーケティング文章の場合は <code>{typography.body-lg}</code> です。主な違いは、意図的なものと負荷に耐えるものです。</p>
+<p>6. <code>{colors.accent-lime}</code> を希少なものにしておきます (ビューポートごとに 1 つのライム要素)。署名が機能するのは、それがまれであるためです。</p>
+<p>7。新しいサーフェスを偏光するときは、1 つのキャンバス (<code>{colors.surface-canvas-dark}</code> または <code>{colors.surface-canvas-light}</code>) を選択して、それにコミットします。 1 つのページ バンド内で 2 つを混合しないでください。</p></div>
   </div>
 </section>
 
@@ -1071,17 +959,15 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Sentry's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Sentry's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Sentry's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="hashicorp">Hashicorp Design System</a></li>
     <li><a href="ibm">Ibm Design System</a></li>
     <li><a href="mongodb">Mongodb Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -1104,8 +990,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Sentry", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Sentry에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Sentryへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -1134,8 +1020,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

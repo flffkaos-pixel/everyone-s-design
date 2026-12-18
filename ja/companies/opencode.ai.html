@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/opencode.ai" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/opencode.ai" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/opencode.ai" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/opencode.ai" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/opencode.ai" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>OpenCode AI デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A terminal-native marketing system rendered entirely in Berkeley Mono — every word on the page, from the hero headline down to the footer fine print, is monospaced. The page itself reads like a manpage or a static-site README: warm cream canvas (`#fdfcfc`), nearly-black ink (`#201d1d`), 4px-radius rectangles for the few interactive elements, and bracketed `[+]`/`[-]` ASCII markers used as bullets." data-ko="완전히 Berkeley Mono로 렌더링된 터미널 기반 마케팅 시스템 — 주요 제목부터 바닥글 작은 글씨까지 페이지의 모든 단어가 고정 폭입니다. 페이지 자체는 맨페이지나 정적 사이트 README처럼 읽혀집니다. 따뜻한 크림색 캔버스(`#fdfcfc`), 거의 검정에 가까운 잉크(`#201d1d`), 몇 가지 대화형 요소에 대한 4픽셀 반경 직사각형, 글머리 기호로 사용되는 대괄호로 묶인 `[+]`/`[-]` ASCII 마커. 브랜드의 유일한 &quot;시각적 순간&quot;은 검은색 배경, 고정폭 터미널 출력, ASCII 파이프 문자 및 블록 픽셀 ASCII로 렌더링된 워드마크 등 OpenCode TUI 자체를 흉내내는 단일 어두운 영웅 카드입니다. 모든 섹션은 그림자, 그라디언트, 장식 이미지가 없고 시스템 어디에도 고정" data-ja="端末ネイティブのマーケティング システムは完全に Berkeley Mono でレンダリングされ、ヒーローの見出しからフッターの細かい文字に至るまで、ページ上のすべての単語が等幅で表示されます。ページ自体はマンページまたは静的サイトの README のように見えます。温かみのあるクリーム色のキャンバス (`#fdfcfc`)、黒に近いインク (`#201d1d`)、いくつかのインタラクティブ要素用の半径 4 ピクセルの長方形、および箇条書きとして使用される括弧で囲まれた `[+]`/`[-]` ASCII マーカーです。このブランドの唯一の「視覚的瞬間」は、OpenCode TUI 自体を模擬した 1 枚のダーク ヒーロー カードです。黒の背景、等幅のターミナル出力、ASCII パイプ文字、ブロック ピクセル ASCII としてレンダリングされたワードマークです。すべてのセクションはクリー">端末ネイティブのマーケティング システムは完全に Berkeley Mono でレンダリングされ、ヒーローの見出しからフッターの細かい文字に至るまで、ページ上のすべての単語が等幅で表示されます。ページ自体はマンページまたは静的サイトの README のように見えます。温かみのあるクリーム色のキャンバス (`#fdfcfc`)、黒に近いインク (`#201d1d`)、いくつかのインタラクティブ要素用の半径 4 ピクセルの長方形、および箇条書きとして使用される括弧で囲まれた `[+]`/`[-]` ASCII マーカーです。このブランドの唯一の「視覚的瞬間」は、OpenCode TUI 自体を模擬した 1 枚のダーク ヒーロー カードです。黒の背景、等幅のターミナル出力、ASCII パイプ文字、ブロック ピクセル ASCII としてレンダリングされたワードマークです。すべてのセクションはクリー</p>
+    <p class="desc-text" data-lang-content data-en="A terminal-native marketing system rendered entirely in Berkeley Mono — every word on the page, from the hero headline down to the footer fine print, is monospaced. The page itself reads like a manpage or a static-site README: warm cream canvas (#fdfcfc), nearly-black ink (#201d1d), 4px-radius rectangles for the few interactive elements, and bracketed [+]/[-] ASCII markers used as bullets." data-ko="완전히 Berkeley Mono로 렌더링된 터미널 기반 마케팅 시스템 — 주요 제목부터 바닥글 작은 글씨까지 페이지의 모든 단어가 고정 폭입니다. 페이지 자체는 맨페이지나 정적 사이트 README처럼 읽혀집니다. 따뜻한 크림색 캔버스(#fdfcfc), 거의 검정에 가까운 잉크(#201d1d), 몇 가지 대화형 요소에 대한 4픽셀 반경 직사각형, 글머리 기호로 사용되는 대괄호로 묶인 [+]/[-] ASCII 마커. 브랜드의 유일한 &quot;시각적 순간&quot;은 검은색 배경, 고정폭 터미널 출력, ASCII 파이프 문자 및 블록 픽셀 ASCII로 렌더링된 워드마크 등 OpenCode TUI 자체를 흉내내는 단일 어두운 영웅 카드입니다." data-ja="端末ネイティブのマーケティング システムは完全に Berkeley Mono でレンダリングされ、ヒーローの見出しからフッターの細かい文字に至るまで、ページ上のすべての単語が等幅で表示されます。ページ自体はマンページまたは静的サイトの README のように見えます。温かみのあるクリーム色のキャンバス (#fdfcfc)、黒に近いインク (#201d1d)、いくつかのインタラクティブ要素用の半径 4 ピクセルの長方形、および箇条書きとして使用される括弧で囲まれた [+]/[-] ASCII マーカーです。このブランドの唯一の「視覚的瞬間」は、OpenCode TUI 自体を模擬した 1 枚のダーク ヒーロー カードです。黒の背景、等幅のターミナル出力、ASCII パイプ文字、ブロック ピクセル ASCII としてレンダリングされたワードマークです。">端末ネイティブのマーケティング システムは完全に Berkeley Mono でレンダリングされ、ヒーローの見出しからフッターの細かい文字に至るまで、ページ上のすべての単語が等幅で表示されます。ページ自体はマンページまたは静的サイトの README のように見えます。温かみのあるクリーム色のキャンバス (#fdfcfc)、黒に近いインク (#201d1d)、いくつかのインタラクティブ要素用の半径 4 ピクセルの長方形、および箇条書きとして使用される括弧で囲まれた [+]/[-] ASCII マーカーです。このブランドの唯一の「視覚的瞬間」は、OpenCode TUI 自体を模擬した 1 枚のダーク ヒーロー カードです。黒の背景、等幅のターミナル出力、ASCII パイプ文字、ブロック ピクセル ASCII としてレンダリングされたワードマークです。</p>
   </div>
 </header>
 
@@ -282,296 +287,272 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>OpenCode のマーケティング サイトは完全に Berkeley Mono でレンダリングされています。38 ピクセルのヒーローの見出しから 14 ピクセルのフッターの細字まで、ページ上のすべての単語が同じ等幅の面に収まります。視覚的なアイデンティティは、その 1 つのタイポグラフィーの決定から生まれます。ページはマンページまたは静的サイトの README のように見え、括弧で囲まれた `[+]` / `[-]` / `[x]` の ASCII マーカーがアイコンや箇条書きの代わりに使用され、ワー​​ドマークがナビゲーションの上部にブロック ピクセルの ASCII アートとしてレンダリングされます。サンセリフはどこにもなく、表示面も斜体も装飾もありません。このシステムは、フォント 1 つとウェイト 1 つだけで、1990 年代の__CODEBCK_742___ ページを現代の解像度でレンダリングしたものになります。</p>
-<p>クロムは厳格です。温かみのあるクリーム色のキャンバス (`` — `` にかすかな赤みがかった)、黒に近いインク (`` — ``)、および本文、メタデータ、および無効なテキスト用の 4 層のニュートラル グレーのラダーです。カードは隆起した表面としては存在しません。セクションは、ヘアラインで囲まれたテキスト ブロック (`` 1 ピクセル) がキャンバス上に直接置かれ、間に `` (96 ピクセル) の空気が挟まれています。システム全体における単一の「視覚的」瞬間は、OpenCode TUI 自体を模擬するフルブリードのダーク ヒーロー カード (`` — 真に黒に近い) です。__CODEBCK_750___ / `ctrl-p` キーバインド ヒントを含むターミナル フレーム、「Build」コマンド ライン、ピクセル ブロック ASCII タイトルとしてレンダリングされる OpenCode ワードマーク。</p>
-<p>セマンティック パレットは、ブランド マーケティング サイトとしては珍しいものです。完全な Apple ヒューマン インターフェイス ガイドラインのアクセント ランプが同梱されています — `` (Apple Blue ``)、__CODEBCK_754___ (``)、__CODEBCK_756___ (``)、 `` (``) とそのホバー/アクティブ深化 - たとえマーケティング サーフェス自体がこれらの色を構文ハイライトの代用としてダーク ヒーロー TUI モックアップでのみ使用しているとしてもです。より広いパレットは製品内の TUI に属します。マーケティング ページはほとんどモノクロのままです。</p>
-<p>_**主な特徴:**</p>
+<p>OpenCode のマーケティング サイトは完全に Berkeley Mono でレンダリングされています。38 ピクセルのヒーローの見出しから 14 ピクセルのフッターの細字まで、ページ上のすべての単語が同じ等幅の面に収まります。視覚的なアイデンティティは、その 1 つのタイポグラフィーの決定から生まれます。ページはマンページまたは静的サイトの README のように見え、括弧で囲まれた <code>[+]</code> / <code>[-]</code> / <code>[x]</code> の ASCII マーカーがアイコンや箇条書きの代わりに使用され、ワー​​ドマークがナビゲーションの上部にブロック ピクセルの ASCII アートとしてレンダリングされます。サンセリフはどこにもなく、表示面も斜体も装飾もありません。このシステムは、フォント 1 つとウェイト 1 つだけで、1990 年代の<code>whatis</code> ページを現代の解像度でレンダリングしたものになります。</p>
+<p>クロムは厳格です。温かみのあるクリーム色のキャンバス (<code>{colors.canvas}</code> — <code>#fdfcfc</code> にかすかな赤みがかった)、黒に近いインク (<code>{colors.ink}</code> — <code>#201d1d</code>)、および本文、メタデータ、および無効なテキスト用の 4 層のニュートラル グレーのラダーです。カードは隆起した表面としては存在しません。セクションは、ヘアラインで囲まれたテキスト ブロック (<code>{colors.hairline}</code> 1 ピクセル) がキャンバス上に直接置かれ、間に <code>{spacing.section}</code> (96 ピクセル) の空気が挟まれています。システム全体における単一の「視覚的」瞬間は、OpenCode TUI 自体を模擬するフルブリードのダーク ヒーロー カード (<code>{colors.surface-dark}</code> — 真に黒に近い) です。<code>tab</code> / <code>ctrl-p</code> キーバインド ヒントを含むターミナル フレーム、「Build」コマンド ライン、ピクセル ブロック ASCII タイトルとしてレンダリングされる OpenCode ワードマーク。</p>
+<p>セマンティック パレットは、ブランド マーケティング サイトとしては珍しいものです。完全な Apple ヒューマン インターフェイス ガイドラインのアクセント ランプが同梱されています — <code>{colors.accent}</code> (Apple Blue <code>#007aff</code>)、<code>{colors.danger}</code> (<code>#ff3b30</code>)、<code>{colors.warning}</code> (<code>#ff9f0a</code>)、 <code>{colors.success}</code> (<code>#30d158</code>) とそのホバー/アクティブ深化 - たとえマーケティング サーフェス自体がこれらの色を構文ハイライトの代用としてダーク ヒーロー TUI モックアップでのみ使用しているとしてもです。より広いパレットは製品内の TUI に属します。マーケティング ページはほとんどモノクロのままです。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
 <li>すべてのテキスト役割にわたって 100% Berkeley Mono タイポグラフィ — クロムのどこにもサンセリフのフォールバックはありません</li>
-<li>ウォーム クリーム `` (#fdfcfc) をボディの背景としてのみ — セクション間の表面の変更なし</li>
-<li>単一の暗いサーフェス (`` — #201d1d) ヒーロー TUI モックアップ専用</li>
-すべてのインタラクティブ要素の <li>4px 半径 (``)。セクション自体は 1 ピクセルのヘアラインで囲まれた鋭い長方形</li>
-<li>ASCII 括弧マーカー (`[+]`、__CODEBCK_764___、__CODEBCK_765___) 機能リストおよび FAQ 行の箇条書きグリフとして使用</li>
+<li>ウォーム クリーム <code>{colors.canvas}</code> (#fdfcfc) をボディの背景としてのみ — セクション間の表面の変更なし</li>
+<li>単一の暗いサーフェス (<code>{colors.surface-dark}</code> — #201d1d) ヒーロー TUI モックアップ専用
+すべてのインタラクティブ要素の </li><li>4px 半径 (<code>{rounded.sm}</code>)。セクション自体は 1 ピクセルのヘアラインで囲まれた鋭い長方形</li>
+<li>ASCII 括弧マーカー (<code>[+]</code>、<code>[-]</code>、<code>[x]</code>) 機能リストおよび FAQ 行の箇条書きグリフとして使用</li>
 <li>プライマリ ナビゲーションとヒーロー TUI 内のブロックピクセル ASCII ワードマーク - ブランド アイデンティティは独自の ASCII アート</li>
-<li>96px `` 各セクション間のリズム。装飾的な仕切りはありません。細い 1 ピクセルのみ `` ルールでコンテンツ ブロックを分離</li>
+<li>96px <code>{spacing.section}</code> 各セクション間のリズム。装飾的な仕切りはありません。細い 1 ピクセルのみ <code>{colors.hairline}</code> ルールでコンテンツ ブロックを分離</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> **ソース ページ:** `/` (ホーム)、__CODEBCK_769___、__CODEBCK_770___。クロム パレットは 3 つすべてで同一です。</p>
+<p>> <strong>ソース ページ:</strong> <code>/</code> (ホーム)、<code>/zen</code>、<code>/enterprise</code>。クロム パレットは 3 つすべてで同一です。</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**インク** (`` / `` — ``): ブランドの唯一の「色」。見出し、本文テキスト、プライマリ CTA フィル、ナビゲーション リンク、およびすべての実線アイコン。 温かみのあるクリーム色のキャンバスで文字を読みやすくするために、純粋な黒ではなくほぼ黒をブランドカラーとして扱います。</li>
-<li>**インクディープ** (`` — ``): プライマリ CTA の押された状態。キャンバスの温かみのある色調と一致する、ほのかな赤のアンダートーンを持っています。</li>
-<li>**クリーム** (`` — ``): ブランドの象徴的な温かみのある白。すべてのページ本文、すべてのカード表面、主なテキストの色、および暗い色の ASCII ワードマークの塗りつぶしに使用されます。</li>
+<li><strong>インク</strong> (<code>{colors.primary}</code> / <code>{colors.ink}</code> — <code>#201d1d</code>): ブランドの唯一の「色」。見出し、本文テキスト、プライマリ CTA フィル、ナビゲーション リンク、およびすべての実線アイコン。 温かみのあるクリーム色のキャンバスで文字を読みやすくするために、純粋な黒ではなくほぼ黒をブランドカラーとして扱います。</li>
+<li><strong>インクディープ</strong> (<code>{colors.ink-deep}</code> — <code>#0f0000</code>): プライマリ CTA の押された状態。キャンバスの温かみのある色調と一致する、ほのかな赤のアンダートーンを持っています。</li>
+<li><strong>クリーム</strong> (<code>{colors.canvas}</code> — <code>#fdfcfc</code>): ブランドの象徴的な温かみのある白。すべてのページ本文、すべてのカード表面、主なテキストの色、および暗い色の ASCII ワードマークの塗りつぶしに使用されます。</li>
 </ul>
 <h4 class="md-h4">表面</h4>
 <ul>
-<li>**キャンバス クリーム** (`` — ``): すべてのページ本文、すべてのカード。</li>
-<li>**ソフト サーフェス** (`` — ``): テキスト入力のデフォルト背景、紹介の行の塗りつぶし、交互の行の色合い。</li>
-<li>**サーフェス カード** (`` — ``): インストール スニペット ピル、無効なボタン塗りつぶし、わずかに高いセクション行。</li>
-<li>**Surface Dark** (`` — ``): ヒーロー TUI モックアップの背景と、ホームページ上の暗い CTA ピル。 `` と同じ — このブランドは、テキストと暗い表面の両方に黒に近い色を使用しています。</li>
-<li>**Surface Dark Elevated** (`` — ``): ヒーロー TUI モックアップ内のプロンプト行で、ダーク サーフェス自体より 1 ノッチ明るいです。</li>
-<li>**ヘアライン** (`` — `rgba(15,0,0,0.12)`): 1 ピクセルのセクション区切り。半透明の温かみのある色合いが、クリーム色のキャンバスのアンダートーンにマッチします。</li>
-<li>**強いヘアライン** (`` — ``): タブ ストリップの下部ルールと強力なインライン区切り線。</li>
+<li><strong>キャンバス クリーム</strong> (<code>{colors.canvas}</code> — <code>#fdfcfc</code>): すべてのページ本文、すべてのカード。</li>
+<li><strong>ソフト サーフェス</strong> (<code>{colors.surface-soft}</code> — <code>#f8f7f7</code>): テキスト入力のデフォルト背景、紹介の行の塗りつぶし、交互の行の色合い。</li>
+<li><strong>サーフェス カード</strong> (<code>{colors.surface-card}</code> — <code>#f1eeee</code>): インストール スニペット ピル、無効なボタン塗りつぶし、わずかに高いセクション行。</li>
+<li><strong>Surface Dark</strong> (<code>{colors.surface-dark}</code> — <code>#201d1d</code>): ヒーロー TUI モックアップの背景と、ホームページ上の暗い CTA ピル。 <code>{colors.ink}</code> と同じ — このブランドは、テキストと暗い表面の両方に黒に近い色を使用しています。</li>
+<li><strong>Surface Dark Elevated</strong> (<code>{colors.surface-dark-elevated}</code> — <code>#302c2c</code>): ヒーロー TUI モックアップ内のプロンプト行で、ダーク サーフェス自体より 1 ノッチ明るいです。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — <code>rgba(15,0,0,0.12)</code>): 1 ピクセルのセクション区切り。半透明の温かみのある色合いが、クリーム色のキャンバスのアンダートーンにマッチします。</li>
+<li><strong>強いヘアライン</strong> (<code>{colors.hairline-strong}</code> — <code>#646262</code>): タブ ストリップの下部ルールと強力なインライン区切り線。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — ``): 見出し、本文テキスト、プライマリ ナビゲーション リンク、ライト サーフェス上のボタン テキスト。</li>
-<li>**チャコール** (`` — ``): 純粋なインクが重すぎる場合、微妙に柔らかいボディ。</li>
-<li>**本文** (`` — ``): デフォルトの段落テキストと FAQ の回答。</li>
-<li>**ミュート** (`` — ``): タブ ラベル (デフォルト状態)、メタデータ、フッター リンク テキスト、リスト内の二次注釈。</li>
-<li>**ストーン** (`` — ``): 最小強調のユーティリティ テキスト、ブレッドクラム区切り文字。</li>
-<li>**アッシュ** (`` — ``): ダーク TUI モックアップのテキストと二次注釈が無効になり、TUI モックアップの二次色も無効になります。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#201d1d</code>): 見出し、本文テキスト、プライマリ ナビゲーション リンク、ライト サーフェス上のボタン テキスト。</li>
+<li><strong>チャコール</strong> (<code>{colors.charcoal}</code> — <code>#302c2c</code>): 純粋なインクが重すぎる場合、微妙に柔らかいボディ。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — <code>#424245</code>): デフォルトの段落テキストと FAQ の回答。</li>
+<li><strong>ミュート</strong> (<code>{colors.mute}</code> — <code>#646262</code>): タブ ラベル (デフォルト状態)、メタデータ、フッター リンク テキスト、リスト内の二次注釈。</li>
+<li><strong>ストーン</strong> (<code>{colors.stone}</code> — <code>#6e6e73</code>): 最小強調のユーティリティ テキスト、ブレッドクラム区切り文字。</li>
+<li><strong>アッシュ</strong> (<code>{colors.ash}</code> — <code>#9a9898</code>): ダーク TUI モックアップのテキストと二次注釈が無効になり、TUI モックアップの二次色も無効になります。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <p>Apple ヒューマン インターフェイス ガイドラインの完全なセマンティック ランプがシステムに付属しています。 マーケティング ページでは、これらの色は主にヒーロー TUI モックアップ内に構文ハイライトの代用として表示されます。製品内の TUI では、これらは従来の意味を持ちます。</p>
 <ul>
-<li>**アクセント** (`` — ``): 主要な情報信号、製品内のリンクの色、TUI コマンドのハイライト。</li>
-<li>**アクセント ホバー** (`` — ``): 情報リンクが押されました。</li>
-<li>**アクセントアクティブ** (`` — ``): 深く押された情報状態。</li>
-<li>**危険** (`` — ``): 破壊的な確認、エラー状態。</li>
-<li>**デンジャー ホバー** (`` — ``): 押されると破壊的です。</li>
-<li>**危険アクティブ** (`` — ``): 深く押された破壊的。</li>
-<li>**警告** (`` — ``): 注意喚起。</li>
-<li>**ホバー警告** (`` — ``): 注意を押しました。</li>
-<li>**警告アクティブ** (`` — ``): 厳重な注意。</li>
-<li>**成功** (`` — ``): 肯定的な確認、TUI 内の成功インジケーター。</li>
+<li><strong>アクセント</strong> (<code>{colors.accent}</code> — <code>#007aff</code>): 主要な情報信号、製品内のリンクの色、TUI コマンドのハイライト。</li>
+<li><strong>アクセント ホバー</strong> (<code>{colors.accent-hover}</code> — <code>#0056b3</code>): 情報リンクが押されました。</li>
+<li><strong>アクセントアクティブ</strong> (<code>{colors.accent-active}</code> — <code>#004085</code>): 深く押された情報状態。</li>
+<li><strong>危険</strong> (<code>{colors.danger}</code> — <code>#ff3b30</code>): 破壊的な確認、エラー状態。</li>
+<li><strong>デンジャー ホバー</strong> (<code>{colors.danger-hover}</code> — <code>#d70015</code>): 押されると破壊的です。</li>
+<li><strong>危険アクティブ</strong> (<code>{colors.danger-active}</code> — <code>#a50011</code>): 深く押された破壊的。</li>
+<li><strong>警告</strong> (<code>{colors.warning}</code> — <code>#ff9f0a</code>): 注意喚起。</li>
+<li><strong>ホバー警告</strong> (<code>{colors.warning-hover}</code> — <code>#cc7f08</code>): 注意を押しました。</li>
+<li><strong>警告アクティブ</strong> (<code>{colors.warning-active}</code> — <code>#995f06</code>): 厳重な注意。</li>
+<li><strong>成功</strong> (<code>{colors.success}</code> — <code>#30d158</code>): 肯定的な確認、TUI 内の成功インジケーター。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>**Berkeley Mono** は、システム内のすべてのテキストの役割で使用される独自の等幅フェイスです。ウェイトは 400 (レギュラー)、500 (ミディアム)、700 (ボールド) で、長い等幅スタック (IBM Plex Mono → ui-monospace → SFMono- Regular → Menlo → Monaco → Consolas → Liberation Mono → Courier New) を通ってフォールバックします。</p>
+<p><strong>Berkeley Mono</strong> は、システム内のすべてのテキストの役割で使用される独自の等幅フェイスです。ウェイトは 400 (レギュラー)、500 (ミディアム)、700 (ボールド) で、長い等幅スタック (IBM Plex Mono → ui-monospace → SFMono- Regular → Menlo → Monaco → Consolas → Liberation Mono → Courier New) を通ってフォールバックします。</p>
 <p>単一フォントの決定がブランドになります。表示面もボディもなく、イタリック体の代替も、プロポーショナル フォントへのフォールバックもどこにもありません。法的な著作権の列ですら、14 ピクセルの Berkeley Mono が使用されています。これは、マーケティング ツール カテゴリのサイトの中で最も積極的なタイポグラフィの制限です。OpenCode のアイデンティティは、「マーケティング ページはマニュアル ページである」ということです。</p>
 <h4 class="md-h4">階層_</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 38ピクセル | 700 | 1.5 | 0 |ヒーロー見出し (「オープンソース AI コーディング エージェント」) |</p>
-<p>| `` | 16ピクセル | 700 | 1.5 | 0 |セクション ラベル (「OpenCode とは何ですか?」、「FAQ」、「プライバシーを最優先に構築」) |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0 |本文コピー、段落テキスト、リスト行テキスト、インストール スニペット コード |</p>
-<p>| `` | 16ピクセル | 500 | 1.5 | 0 |インライン強調、プライマリ ナビゲーション リンク、タブラベルがアクティブ |</p>
-<p>| `` | 16ピクセル | 500 | 1 | 0 |スペースを必要とせずにレンダリングされたコンパクトなラベル |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0 |本文の散文内のインライン アンカー リンク |</p>
-<p>| `` | 16ピクセル | 500 | 2 | 0 |システム全体のすべてのボタンのラベル |</p>
-<p>| `` | 14ピクセル | 400 | 2 | 0 |フッター リンク テキスト、バッジ ラベル、著作権行、グラフ キャプション |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>38ピクセル</td><td>700</td><td>1.5</td><td>0</td><td>ヒーロー見出し (「オープンソース AI コーディング エージェント」)</td></tr><tr><td><code>{typography.heading-md}</code></td><td>16ピクセル</td><td>700</td><td>1.5</td><td>0</td><td>セクション ラベル (「OpenCode とは何ですか?」、「FAQ」、「プライバシーを最優先に構築」)</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>本文コピー、段落テキスト、リスト行テキスト、インストール スニペット コード</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16ピクセル</td><td>500</td><td>1.5</td><td>0</td><td>インライン強調、プライマリ ナビゲーション リンク、タブラベルがアクティブ</td></tr><tr><td><code>{typography.body-tight}</code></td><td>16ピクセル</td><td>500</td><td>1</td><td>0</td><td>スペースを必要とせずにレンダリングされたコンパクトなラベル</td></tr><tr><td><code>{typography.link-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>本文の散文内のインライン アンカー リンク</td></tr><tr><td><code>{typography.button-md}</code></td><td>16ピクセル</td><td>500</td><td>2</td><td>0</td><td>システム全体のすべてのボタンのラベル</td></tr><tr><td><code>{typography.caption-md}</code></td><td>14ピクセル</td><td>400</td><td>2</td><td>0</td><td>フッター リンク テキスト、バッジ ラベル、著作権行、グラフ キャプション</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <p>階層は、ほぼ完全に 1 つの面のサイズと重量のコントラストから構築されます。表示見出し (38px / 700) と見出しMDラベル (16px / 700) は重みを共有します。違いはサイズだけです。本文とリンクはサイズ、重み、行の高さを共有します。コンテキストのみがそれらを区別します。 ボタンの行の高さは意図的に高く (2.0) されるため、ラベルは半径 4 ピクセルの四角形内で静かに配置されます。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>Berkeley Mono は有料の商用フォントです。本体サイズで最大 3% 以内のメトリクスに近似するオープンソースの代替品:</p>
 <ul>
-<li>**JetBrains Mono** — ストロークのコントラストと X 高さの最も近い一致。重み 400 / 500 / 700 のペア。</li>
-<li>**IBM Plex Mono** — 文書化されたフォント スタック内の公式の二次フォールバック。オープンカウンターが若干多くなりますが、行の高さの動作と一致します。</li>
-<li>**Geist Mono** — 同様の幾何学的構造を備えた現代的な代替品。</li>
+<li><strong>JetBrains Mono</strong> — ストロークのコントラストと X 高さの最も近い一致。重み 400 / 500 / 700 のペア。</li>
+<li><strong>IBM Plex Mono</strong> — 文書化されたフォント スタック内の公式の二次フォールバック。オープンカウンターが若干多くなりますが、行の高さの動作と一致します。</li>
+<li><strong>Geist Mono</strong> — 同様の幾何学的構造を備えた現代的な代替品。</li>
 </ul>
-<p>置換する場合、本文の__CODEBCK_833___とボタンの__CODEBCK_834___を維持することで行の高さの動作が維持されます。ウェイトの調整が必要になることはほとんどありません。</p>
+<p>置換する場合、本文の<code>lineHeight: 1.5</code>とボタンの<code>lineHeight: 2</code>を維持することで行の高さの動作が維持されます。ウェイトの調整が必要になることはほとんどありません。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位:** 8 ピクセル (狭いインライン ギャップには、より細かい 1/2/4 ピクセルのステップが利用可能)。</li>
-<li>**トークン (前付):** `` (1px) · `` (4px) · `` (8px) · `` (12px) · `` (16px) · `` (24 ピクセル) · `` (32 ピクセル) · `` (96 ピクセル).</li>
-<li>**ユニバーサル セクション リズム:** セット内のすべてのページは、主要なコンテンツ ブロック間の垂直方向のギャップとして `` (96 ピクセル) を使用します。これはシステム内で最大の間隔トークンであり、ホーム、__CODEBCK_844___、__CODEBCK_845___ ページ全体の主要なレイアウト キューです。</li>
-<li>**セクションの内部パディング:** セクション内のコンテンツ行は、水平方向のパディングなしで、垂直方向に `` (16 ピクセル) に配置されます。テキストはセクションの左端から水平に始まります。</li>
+<li><strong>基本単位:</strong> 8 ピクセル (狭いインライン ギャップには、より細かい 1/2/4 ピクセルのステップが利用可能)。</li>
+<li><strong>トークン (前付):</strong> <code>{spacing.xxs}</code> (1px) · <code>{spacing.xs}</code> (4px) · <code>{spacing.sm}</code> (8px) · <code>{spacing.md}</code> (12px) · <code>{spacing.lg}</code> (16px) · <code>{spacing.xl}</code> (24 ピクセル) · <code>{spacing.xxl}</code> (32 ピクセル) · <code>{spacing.section}</code> (96 ピクセル).</li>
+<li><strong>ユニバーサル セクション リズム:</strong> セット内のすべてのページは、主要なコンテンツ ブロック間の垂直方向のギャップとして <code>{spacing.section}</code> (96 ピクセル) を使用します。これはシステム内で最大の間隔トークンであり、ホーム、<code>/zen</code>、<code>/enterprise</code> ページ全体の主要なレイアウト キューです。</li>
+<li><strong>セクションの内部パディング:</strong> セクション内のコンテンツ行は、水平方向のパディングなしで、垂直方向に <code>{spacing.lg}</code> (16 ピクセル) に配置されます。テキストはセクションの左端から水平に始まります。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**最大幅:** 本文セクションのコンテンツ列は ~960px。ダーク ヒーローの TUI モックアップは、外側の約 1100 ピクセルのコンテンツ フレーム内にフルブリードされています。</li>
-<li>**2 列分割:** `/enterprise` は、左側のテキスト ブロック (幅約 360 ピクセル) と右揃えのフォーム列 (幅約 480 ピクセル) を組み合わせます。ホーム ページは 1 列で表示されます。</li>
-<li>**フッター:** デスクトップでは 5 段の水平リンク行 (GitHub / Docs / Changelog / Discord / X)、タブレットでは 2 段、モバイルでは 1 段に折りたたまれます。</li>
+<li><strong>最大幅:</strong> 本文セクションのコンテンツ列は ~960px。ダーク ヒーローの TUI モックアップは、外側の約 1100 ピクセルのコンテンツ フレーム内にフルブリードされています。</li>
+<li><strong>2 列分割:</strong> <code>/enterprise</code> は、左側のテキスト ブロック (幅約 360 ピクセル) と右揃えのフォーム列 (幅約 480 ピクセル) を組み合わせます。ホーム ページは 1 列で表示されます。</li>
+<li><strong>フッター:</strong> デスクトップでは 5 段の水平リンク行 (GitHub / Docs / Changelog / Discord / X)、タブレットでは 2 段、モバイルでは 1 段に折りたたまれます。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>空白は構造的かつ寛大です。セクションは 96 ピクセル離れて配置され、間に装飾的な仕切りはありません。_`` 1px ルールが分離の唯一の信号です。セクション内では、コンテンツは列の端に対して同じ高さに保たれ、内部のくぼみはありません。箇条書きでは、インデントベースのレイアウトの代わりに、ASCII 括弧プレフィックス (`[+]` / `[-]`) が使用されます。 その結果、スタイル付きのマーケティング レイアウトではなく、印刷されたコード リストのようなページが作成されます。</p>
+<p>空白は構造的かつ寛大です。セクションは 96 ピクセル離れて配置され、間に装飾的な仕切りはありません。_<code>{colors.hairline}</code> 1px ルールが分離の唯一の信号です。セクション内では、コンテンツは列の端に対して同じ高さに保たれ、内部のくぼみはありません。箇条書きでは、インデントベースのレイアウトの代わりに、ASCII 括弧プレフィックス (<code>[+]</code> / <code>[-]</code>) が使用されます。 その結果、スタイル付きのマーケティング レイアウトではなく、印刷されたコード リストのようなページが作成されます。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 — フラット |境界線も影もありません |本文セクション、リスト行、ヒーロー テキスト ブロック、フッターのデフォルト |</p>
-<p>| 1 — ヘアライン ルール | 1px ソリッド `` (半透明の暖色系) |主要なコンテンツ ブロック間のセクション区切り |</p>
-<p>| 2 — ヘアラインが強い | 1px ソリッド `` |タブ ストリップ下部ルール、リスト内強調分割線 |</p>
-<p>| 3 — 反転ダーク | `` 記入 |ヒーロー TUI モックアップ、ダーク CTA ピル — システムの唯一の「高層」サーフェスは、影ではなく色を使用します |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 — フラット</td><td>境界線も影もありません</td><td>本文セクション、リスト行、ヒーロー テキスト ブロック、フッターのデフォルト</td></tr><tr><td>1 — ヘアライン ルール</td><td>1px ソリッド <code>{colors.hairline}</code> (半透明の暖色系)</td><td>主要なコンテンツ ブロック間のセクション区切り</td></tr><tr><td>2 — ヘアラインが強い</td><td>1px ソリッド <code>{colors.hairline-strong}</code></td><td>タブ ストリップ下部ルール、リスト内強調分割線</td></tr><tr><td>3 — 反転ダーク</td><td><code>{colors.surface-dark}</code> 記入</td><td>ヒーロー TUI モックアップ、ダーク CTA ピル — システムの唯一の「高層」サーフェスは、影ではなく色を使用します</td></tr></tbody></table>
 <p>システムにはドロップ シャドウがありません。何も浮かばず、何も浮かばない。要素を別の要素の「上」として登録する唯一の方法は、ヒーローのモックアップで使用される暗い表面です。</p>
 <h4 class="md-h4">装飾の深さ_</h4>
 <p>深さは、CSS 効果ではなく、タイポグラフィの密度と単一の暗い TUI モックアップによって決まります:</p>
 <ul>
-<li>**ASCII ブロック ピクセル ワードマーク** — 等幅文字セルの 5 行ブロックとしてレンダリングされる OpenCode ブランド名。プライマリ ナビゲーションで使用され、ヒーロー TUI モックアップの目玉として使用されます。</li>
-<li>_**Hero TUI モックアップ** — 擬似ターミナル インターフェイスを含むフルブリード `` 四角形: ASCII ワードマーク、ビルド コマンド ラインを示す `tui-prompt-row`、および下部の `` 内の `tab switch agent` / `ctrl-p commands` キーバインド ヒントエッジ.</li>
-<li>**グラフ タイル** — ホーム ページの「オープン ソース AI コーディング エージェント」統計ブロック内の 3 つの細線 ASCII グラフ。クリーム色のキャンバスに対して `` で抽象的な点線/疎線プロットが表示されます。キャプションは__CODEBCK_860___ (`Fig 1. 150K GitHub Stars`、__CODEBCK_862___、__CODEBCK_863___) の下にあります。</li>
+<li><strong>ASCII ブロック ピクセル ワードマーク</strong> — 等幅文字セルの 5 行ブロックとしてレンダリングされる OpenCode ブランド名。プライマリ ナビゲーションで使用され、ヒーロー TUI モックアップの目玉として使用されます。</li>
+<li><strong>Hero TUI モックアップ</strong> — 擬似ターミナル インターフェイスを含むフルブリード <code>{colors.surface-dark}</code> 四角形: ASCII ワードマーク、ビルド コマンド ラインを示す <code>tui-prompt-row</code>、および下部の  内の <code>tab switch agent</code> / <code>ctrl-p commands</code> キーバインド ヒントエッジ.</li>
+<li><strong>グラフ タイル</strong> — ホーム ページの「オープン ソース AI コーディング エージェント」統計ブロック内の 3 つの細線 ASCII グラフ。クリーム色のキャンバスに対して , <code>{colors.ash}</code><code>{colors.body}</code> で抽象的な点線/疎線プロットが表示されます。キャプションは<code>{typography.caption-md}</code> (<code>Fig 1. 150K GitHub Stars</code>、<code>Fig 2. 850 Contributors</code>、<code>Fig 3. 6.5M Monthly Devs</code>) の下にあります。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 0ピクセル |セクション、ヒーロー TUI モックアップ、プライマリ ナビゲーション、フッター、リスト行 — ボタン以外のすべてのコンテナ |</p>
-<p>| `` | 4ピクセル |すべてのインタラクティブな要素 - プライマリ CTA、セカンダリ CTA、テキスト入力、インストール スニペット、バッジ、プロンプト行 |</p>
-<p>| `` | 9999ピクセル |紹介文内のアバター サークル |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>セクション、ヒーロー TUI モックアップ、プライマリ ナビゲーション、フッター、リスト行 — ボタン以外のすべてのコンテナ</td></tr><tr><td><code>{rounded.sm}</code></td><td>4ピクセル</td><td>すべてのインタラクティブな要素 - プライマリ CTA、セカンダリ CTA、テキスト入力、インストール スニペット、バッジ、プロンプト行</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>紹介文内のアバター サークル</td></tr></tbody></table>
 <p>_半径ボキャブラリは 2 つの値です。インタラクティブ要素の場合は 4px、その他すべての場合は 0px です。お客様の声の行にあるアバター サークルは、システム内で唯一完全に丸みを帯びた要素です。</p>
 <h4 class="md-h4">写真の幾何学</h4>
 <p>写真撮影はありません。視覚要素は次のものに制限されます:</p>
 <ul>
-<li>**ナビゲーションおよびヒーロー TUI モックアップの ASCII ブロック ピクセル ワードマーク**。</li>
-<li>**統計ブロック セクション内のインライン ASCII チャート** — 特定のデータ ポイントのない抽象的な疎線と点線のプロット。</li>
-<li>**__CODEBCK_867___ の紹介行内のアバター ドット** (~32px) — ``.</li> の平らな色の円
-<li>**製品内アイコン** (kbd、A+、⊕、↻、K、Z) は、ビットマップや SVG ではなく、小さな等幅文字グリフとしてレンダリングされます。</li>
+<li><strong>ナビゲーションおよびヒーロー TUI モックアップの ASCII ブロック ピクセル ワードマーク</strong>。</li>
+<li><strong>統計ブロック セクション内のインライン ASCII チャート</strong> — 特定のデータ ポイントのない抽象的な疎線と点線のプロット。</li>
+<li><strong><code>/zen</code> の紹介行内のアバター ドット</strong> (~32px) — <code>{rounded.full}</code>. の平らな色の円
+</li><li><strong>製品内アイコン</strong> (kbd、A+、⊕、↻、K、Z) は、ビットマップや SVG ではなく、小さな等幅文字グリフとしてレンダリングされます。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
-<p>> **システム ポリシーごとにホバー状態は文書化されていません**。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</p>
+<p>> <strong>システム ポリシーごとにホバー状態は文書化されていません</strong>。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — ユニバーサル OpenCode CTA</p>
+<p><strong><code>button-primary</code></strong> — ユニバーサル OpenCode CTA</p>
 <ul>
-<li>背景__CODEBCK_870___、テキスト__CODEBCK_871___、入力__CODEBCK_872___、パディング__CODEBCK_873___、高さ ~36px、丸め__CODEBCK_874___ (4px)。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button-md}</code>、パディング<code>4px 20px</code>、高さ ~36px、丸め<code>{rounded.sm}</code> (4px)。</li>
 <li>「ダウンロード」(トップナビゲーション)、「Zen を始める」、「送信」(企業連絡フォーム)、「購読」(ニュースレターのフッター)、「ドキュメントを読む →」に使用されます。</li>
-<li>押された状態は__CODEBCK_875___にあります — バックグラウンドは__CODEBCK_876___に下がります。</li>
+<li>押された状態は<code>button-primary-active</code>にあります — バックグラウンドは<code>{colors.ink-deep}</code>に下がります。</li>
 </ul>
-<p>**`button-secondary`** — 代替案の概要</p>
+<p><strong><code>button-secondary</code></strong> — 代替案の概要</p>
 <ul>
-<li>背景__CODEBCK_878___、テキスト__CODEBCK_879___、1ピクセルの実線__CODEBCK_880___境界線、タイプ__CODEBCK_881___、パディング__CODEBCK_882___、丸め__CODEBCK_883___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルの実線<code>{colors.hairline-strong}</code>境界線、タイプ<code>{typography.button-md}</code>、パディング<code>4px 20px</code>、丸め<code>{rounded.sm}</code>.</li>
 <li>低強調 CTA — 2 つのアクションがペアになっているプライマリ フィルの横に表示されます。</li>
 </ul>
-<p>**`button-tab`** + **`button-tab-active`** — インストールタブストリップ</p>
+<p><strong><code>button-tab</code></strong> + <strong><code>button-tab-active</code></strong> — インストールタブストリップ</p>
 <ul>
-<li>デフォルト: 透明な背景、テキスト__CODEBCK_886___、タイプ__CODEBCK_887___、パディング__CODEBCK_888___、丸め__CODEBCK_889___.</li>
-<li>アクティブ: 同じ表面、テキスト__CODEBCK_890___、下部の2ピクセル__CODEBCK_891___の下線が選択を示しています。</li>
-<li>ホーム ページのインストール メソッドのタブ ストリップで使用されます (`curl` / `npm` / `bun` / `brew` / `yay`)。</li>
+<li>デフォルト: 透明な背景、テキスト<code>{colors.mute}</code>、タイプ<code>{typography.button-md}</code>、パディング<code>8px 16px</code>、丸め<code>{rounded.none}</code>.</li>
+<li>アクティブ: 同じ表面、テキスト<code>{colors.ink}</code>、下部の2ピクセル<code>{colors.ash}</code>の下線が選択を示しています。</li>
+<li>ホーム ページのインストール メソッドのタブ ストリップで使用されます (<code>curl</code> / <code>npm</code> / <code>bun</code> / <code>brew</code> / <code>yay</code>)。</li>
 </ul>
-<p>**`button-disabled`**</p>
+<p><strong><code>button-disabled</code></strong></p>
 <ul>
-<li>背景__CODEBCK_898___、テキスト__CODEBCK_899___、角丸__CODEBCK_900___.</li>
+<li>背景<code>{colors.surface-card}</code>、テキスト<code>{colors.ash}</code>、角丸<code>{rounded.sm}</code>.</li>
 </ul>
 <h4 class="md-h4">バッジとチップ</h4>
-<p>_**`badge-news`** — ニュース/アナウンス欄の小さな黒いチップ</p>
+<p><strong><code>badge-news</code></strong> — ニュース/アナウンス欄の小さな黒いチップ</p>
 <ul>
-<li>背景__CODEBCK_902___、テキスト__CODEBCK_903___、入力__CODEBCK_904___、パディング__CODEBCK_905___、丸め__CODEBCK_906___.</li>
+<li>背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>、入力<code>{typography.caption-md}</code>、パディング<code>2px 8px</code>、丸め<code>{rounded.sm}</code>.</li>
 <li>ホーム ページのヒーロー ヘッドラインの上に「ニュース」/「ベータ」/「今すぐライブ」タグとしてボディ コピーとインラインで配置されます。</li>
 </ul>
-<p>_**`badge-section-label`** — 括弧で囲まれたセクション ヘッダー</p>
+<p><strong><code>badge-section-label</code></strong> — 括弧で囲まれたセクション ヘッダー</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_908___、タイプ__CODEBCK_909___、丸め__CODEBCK_910___.</li>
-<li>チップ背景のない 1 ピクセル `` ルールの上に、裸の `**Heading**` 行としてレンダリングされます。ただし、テキストの読み方 ("[+]"、"[x]"、__CODEBCK_913___) により、ラベル コンポーネントとして機能します。</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.heading-md}</code>、丸め<code>{rounded.none}</code>.</li>
+<li>チップ背景のない 1 ピクセル  ルールの上に、裸の <code>**Heading**</code> 行としてレンダリングされます。ただし、テキストの読み方 ("[+]"、"[x]"、, <code>{colors.hairline}</code><code>What is OpenCode?</code>) により、ラベル コンポーネントとして機能します。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>_**`text-input`** + **`text-input-focused`**</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong></p>
 <ul>
-<li>デフォルト: 背景__CODEBCK_916___、テキスト__CODEBCK_917___、1ピクセル単色__CODEBCK_918___、タイプ__CODEBCK_919___、パディング__CODEBCK_920___、高さ~40ピクセル、丸め__CODEBCK_921___.</li>
-<li>フォーカスあり: 背景が__CODEBCK_922___に反転し、境界線が1ピクセルの実線__CODEBCK_923___になります(キャンバスのフラットなフォーカス信号 - ハロー、グローなし)。</li>
-<li>__CODEBCK_924___ (氏名、役割、会社名、会社の電子メール、電話番号) のすべての連絡先フォーム フィールドと、ホームページ フッターのニュースレターの電子メール フィールドに使用されます。</li>
+<li>デフォルト: 背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.ink}</code>、1ピクセル単色<code>{colors.hairline}</code>、タイプ<code>{typography.body-md}</code>、パディング<code>8px 12px</code>、高さ~40ピクセル、丸め<code>{rounded.sm}</code>.</li>
+<li>フォーカスあり: 背景が<code>{colors.canvas}</code>に反転し、境界線が1ピクセルの実線<code>{colors.ink}</code>になります(キャンバスのフラットなフォーカス信号 - ハロー、グローなし)。</li>
+<li><code>/enterprise</code> (氏名、役割、会社名、会社の電子メール、電話番号) のすべての連絡先フォーム フィールドと、ホームページ フッターのニュースレターの電子メール フィールドに使用されます。</li>
 </ul>
-<p>_**`textarea`**</p>
+<p><strong><code>textarea</code></strong></p>
 <ul>
-<li>背景__CODEBCK_926___、テキスト__CODEBCK_927___、1ピクセル単色__CODEBCK_928___、タイプ__CODEBCK_929___、パディング__CODEBCK_930___、丸め__CODEBCK_931___.</li>
-<li>「解決しようとしている問題は何ですか?」 `/enterprise`.</li> の複数行のテキストエリア
-</ul>
-<p>**`install-snippet`** — ホームページの署名インストール コード ブロック</p>
+<li>背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.ink}</code>、1ピクセル単色<code>{colors.hairline}</code>、タイプ<code>{typography.body-md}</code>、パディング<code>12px</code>、丸め<code>{rounded.sm}</code>.</li>
+<li>「解決しようとしている問題は何ですか?」 <code>/enterprise</code>. の複数行のテキストエリア
+</li></ul>
+<p><strong><code>install-snippet</code></strong> — ホームページの署名インストール コード ブロック</p>
 <ul>
-<li>背景__CODEBCK_934___ (``)、__CODEBCK_937___でレンダリングされたテキスト__CODEBCK_936___(すでに等幅 — Berkeley Mono)、パディング__CODEBCK_938___、丸め__CODEBCK_939___.</li>
-<li>右端に小さなコピー アイコンが付いたリテラル `curl -fsSL https://opencode.ai/install | bash` コマンドが含まれています。 インストール メソッドのタブ ストリップの下にあります。</li>
+<li>背景<code>{colors.surface-card}</code> (<code>#f1eeee</code>)、<code>{colors.ink}</code>でレンダリングされたテキスト<code>{typography.body-md}</code>(すでに等幅 — Berkeley Mono)、パディング<code>12px 16px</code>、丸め<code>{rounded.sm}</code>.</li>
+<li>右端に小さなコピー アイコンが付いたリテラル <code>curl -fsSL https://opencode.ai/install | bash</code> コマンドが含まれています。 インストール メソッドのタブ ストリップの下にあります。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`hero-tui-mockup`** — ホームページの特徴的な TUI プレビュー</p>
+<p><strong><code>hero-tui-mockup</code></strong> — ホームページの特徴的な TUI プレビュー</p>
 <ul>
-<li>コンテナ: フルブリード__CODEBCK_942___ (黒に近い)、パディング__CODEBCK_943___、丸みを帯びた__CODEBCK_944___.</li>
-<li>コンテンツ (上→下):__CODEBCK_945___ の中央に ASCII ブロックピクセルの「OPENCODE」ワードマーク。 `` は、モデル セレクター テキストを含む「Build」コマンド ラインを示しています。 `` の下部にある `tab switch agent  ctrl-p commands` キーバインド ヒント行。</li>
+<li>コンテナ: フルブリード<code>{colors.surface-dark}</code> (黒に近い)、パディング<code>64px 32px</code>、丸みを帯びた<code>{rounded.none}</code>.</li>
+<li>コンテンツ (上→下):<code>{colors.on-dark}</code> の中央に ASCII ブロックピクセルの「OPENCODE」ワードマーク。  は、モデル セレクター テキストを含む「Build」コマンド ラインを示しています。 <code>{component.tui-prompt-row}</code> の下部にある <code>tab switch agent  ctrl-p commands</code> キーバインド ヒント行。</li>
 </ul>
-<p>**`tui-prompt-row`** — TUI モックアップ内の挿入コマンド ライン</p>
+<p><strong>, <code>{colors.ash}</code><code>tui-prompt-row</code></strong> — TUI モックアップ内の挿入コマンド ライン</p>
 <ul>
-<li>背景__CODEBCK_950___ (``)、__CODEBCK_953___内のテキスト__CODEBCK_952___、パディング__CODEBCK_954___、丸め__CODEBCK_955___.</li>
-<li>先頭の垂直パイプと括弧で囲まれたトークンとしてスタイル設定されたモデル名を使用して、インライン コマンド (`Build  Claude Opus 4.5  OpenCode Zen`) をレンダリングします。
-</ul>
-<p>_**`list-row`** — ASCII 括弧付き箇条書き付きの機能/特典行</p>
+<li>背景<code>{colors.surface-dark-elevated}</code> (<code>#302c2c</code>)、<code>{colors.on-dark}</code>内のテキスト<code>{typography.body-md}</code>、パディング<code>8px 12px</code>、丸め<code>{rounded.sm}</code>.</li>
+<li>先頭の垂直パイプと括弧で囲まれたトークンとしてスタイル設定されたモデル名を使用して、インライン コマンド (<code>Build  Claude Opus 4.5  OpenCode Zen</code>) をレンダリングします。
+</li></ul>
+<p><strong><code>list-row</code></strong> — ASCII 括弧付き箇条書き付きの機能/特典行</p>
 <ul>
-<li>背景__CODEBCK_958___、__CODEBCK_960___内のテキスト__CODEBCK_959___、パディング__CODEBCK_961___.</li>
-<li>各行は、__CODEBCK_962___ / `[-]` / `[x]` ASCII マーカーで始まり、その後に太字のラベルと通常の説明が続きます (例: `[+] LSP enabled    Automatically loads the right LSPs for the IDE`)。括弧マーカーはテキスト コンテンツの一部であり、別個のアイコンではありません。</li>
+<li>背景<code>{colors.canvas}</code>、<code>{colors.body}</code>内のテキスト<code>{typography.body-md}</code>、パディング<code>8px 0</code>.</li>
+<li>各行は、<code>[+]</code> / <code>[-]</code> / <code>[x]</code> ASCII マーカーで始まり、その後に太字のラベルと通常の説明が続きます (例: <code>[+] LSP enabled    Automatically loads the right LSPs for the IDE</code>)。括弧マーカーはテキスト コンテンツの一部であり、別個のアイコンではありません。</li>
 </ul>
-<p>**`faq-row`** — 括弧付きの FAQ エントリ</p>
+<p><strong><code>faq-row</code></strong> — 括弧付きの FAQ エントリ</p>
 <ul>
-<li>背景__CODEBCK_967___、__CODEBCK_969___内のテキスト__CODEBCK_968___、パディング__CODEBCK_970___、1ピクセル__CODEBCK_971___の下部ルール。</li>
-<li>各行の先頭には、展開/折りたたみ状態を示す `+` / `−` ASCII マーカーが付いています。 常にプレーン テキスト行としてレンダリングされます。シェブロン アイコンやアニメーション化されたアコーディオン クロムはありません。</li>
+<li>背景<code>{colors.canvas}</code>、<code>{colors.ink}</code>内のテキスト<code>{typography.body-md}</code>、パディング<code>12px 0</code>、1ピクセル<code>{colors.hairline}</code>の下部ルール。</li>
+<li>各行の先頭には、展開/折りたたみ状態を示す <code>+</code> / <code>−</code> ASCII マーカーが付いています。 常にプレーン テキスト行としてレンダリングされます。シェブロン アイコンやアニメーション化されたアコーディオン クロムはありません。</li>
 </ul>
-<p>_**`testimonial-row`** — `/zen` ピアクオート行</p>
+<p><strong><code>testimonial-row</code></strong> — <code>/zen</code> ピアクオート行</p>
 <ul>
-<li>背景__CODEBCK_976___、__CODEBCK_978___内のテキスト__CODEBCK_977___、パディング__CODEBCK_979___、丸め__CODEBCK_980___.</li>
-<li>レイアウト: 左側に 32 ピクセルのアバター サークル (``)、最初の行の `` に名前 + 役割 + 会社、2 行目の `` `` に引用符を入力します。</li>
+<li>背景<code>{colors.surface-soft}</code>、<code>{colors.body}</code>内のテキスト<code>{typography.body-md}</code>、パディング<code>16px 20px</code>、丸め<code>{rounded.sm}</code>.</li>
+<li>レイアウト: 左側に 32 ピクセルのアバター サークル (<code>{rounded.full}</code>)、最初の行の <code>{typography.body-strong}</code> に名前 + 役割 + 会社、2 行目の <code>{typography.body-md}</code> <code>{colors.body}</code> に引用符を入力します。</li>
 </ul>
-<p>**`chart-tile`** — 統計ブロックの疎線グラフ</p>
+<p><strong><code>chart-tile</code></strong> — 統計ブロックの疎線グラフ</p>
 <ul>
-<li>背景__CODEBCK_986___、__CODEBCK_988___内のテキスト__CODEBCK_987___、丸め__CODEBCK_989___、パディング__CODEBCK_990___.</li>
-<li>_`` の下に__CODEBCK_991____ というキャプションが付いた、インライン SVG/CSS で描画された ASCII スタイルの疎線プロット (点線、抽象的 - 決して特定のデータ ポイントではない) が含まれています。
-</ul>
+<li>背景<code>{colors.canvas}</code>、<code>{colors.body}</code>内のテキスト<code>{typography.caption-md}</code>、丸め<code>{rounded.none}</code>、パディング<code>16px</code>.</li>
+<li>_ の下に<code>Fig N. &lt;stat label&gt;</code> というキャプションが付いた、インライン SVG/CSS で描画された ASCII スタイルの疎線プロット (点線、抽象的 - 決して特定のデータ ポイントではない) が含まれています。
+</li></ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>_**`primary-nav`**</p>
+<p><strong>, <code>{colors.mute}</code><code>primary-nav</code></strong></p>
 <ul>
-<li>背景__CODEBCK_994___、__CODEBCK_996___内のテキスト__CODEBCK_995___、高さ~56ピクセル、四捨五入__CODEBCK_997___、1ピクセル__CODEBCK_998___の下部ルール。</li>
-<li>レイアウト (デスクトップ): 左側にブロック ピクセル ASCII OpenCode ワードマーク (~120×24px)、中央右にナビゲーション リンク クラスター (「GitHub [150K] · Docs · Zen · Go · Enterprise」)、__CODEBCK_999___ 右端に小さなダウンロード グリフのある「ダウンロード」CTA。</li>
+<li>背景<code>{colors.canvas}</code>、<code>{colors.ink}</code>内のテキスト<code>{typography.body-strong}</code>、高さ~56ピクセル、四捨五入<code>{rounded.none}</code>、1ピクセル<code>{colors.hairline}</code>の下部ルール。</li>
+<li>レイアウト (デスクトップ): 左側にブロック ピクセル ASCII OpenCode ワードマーク (~120×24px)、中央右にナビゲーション リンク クラスター (「GitHub [150K] · Docs · Zen · Go · Enterprise」)、<code>{component.button-primary}</code> 右端に小さなダウンロード グリフのある「ダウンロード」CTA。</li>
 </ul>
-<p>**トップナビゲーション (モバイル)**</p>
+<p><strong>トップナビゲーション (モバイル)</strong></p>
 <ul>
-<li>_ASCII ワードマークは左側に残り、ナビゲーション リンクは右側のハンバーガーの引き出しに折りたたまれます。ダウンロード CTA は、すべてのブレークポイントで表示されたままになります。</li>
+<li>ASCII ワードマークは左側に残り、ナビゲーション リンクは右側のハンバーガーの引き出しに折りたたまれます。ダウンロード CTA は、すべてのブレークポイントで表示されたままになります。</li>
 </ul>
 <h4 class="md-h4">フッター</h4>
-<p>**`footer-section`**</p>
+<p><strong><code>footer-section</code></strong></p>
 <ul>
-<li>背景__CODEBCK_1001___、テキスト__CODEBCK_1002___、__CODEBCK_1003___、パディング__CODEBCK_1004___、1ピクセル__CODEBCK_1005___のトップルール。</li>
-<li>上の行: 5 列の水平リンク グリッド (GitHub [150K] · Docs · Changelog · Discord · X)、それぞれは 1px `` 垂直ルールで区切られた中央のセルとしてレンダリングされます。</li>
-<li>下の行: 左側に__CODEBCK_1007___著作権、右側に__CODEBCK_1008___ユーティリティクラスター、すべて__CODEBCK_1009____``.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.body}</code>、<code>{typography.caption-md}</code>、パディング<code>32px 0</code>、1ピクセル<code>{colors.hairline}</code>のトップルール。</li>
+<li>上の行: 5 列の水平リンク グリッド (GitHub [150K] · Docs · Changelog · Discord · X)、それぞれは 1px <code>{colors.hairline}</code> 垂直ルールで区切られた中央のセルとしてレンダリングされます。</li>
+<li>下の行: 左側に<code>©2026 Anomaly</code>著作権、右側に<code>Brand · Privacy · Terms · English ▼</code>ユーティリティクラスター、すべて<code>{typography.caption-md}</code><code>{colors.mute}</code>.</li>
 </ul>
 <h4 class="md-h4">インライン</h4>
-<p>**`link-inline`** — 本文散文アンカー リンク</p>
+<p><strong><code>link-inline</code></strong> — 本文散文アンカー リンク</p>
 <ul>
-<li>`` 下線付きのテキスト。ブランドの唯一のリンク アフォーダンス - 本文段落内のリンクでも、__CODEBCK_1013___ 青ではなくインクの色が使用されます。 Apple Blue は製品内の TUI 用に予約されています。</li>
+<li><code>{colors.ink}</code> 下線付きのテキスト。ブランドの唯一のリンク アフォーダンス - 本文段落内のリンクでも、<code>{colors.accent}</code> 青ではなくインクの色が使用されます。 Apple Blue は製品内の TUI 用に予約されています。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
 <li>Berkeley Mono ですべてのテキストの役割をレンダリングします。単一フォントの決定がアイデンティティ全体を決定します。</li>
-<li>__CODEBCK_1014___ (``) を本文の背景のみにしておきます。灰色のセクション バンドを導入しないでください。</li>
-<li>ASCII ブラケット マーカー (`[+]`、__CODEBCK_1017___、__CODEBCK_1018___、__CODEBCK_1019___、__CODEBCK_1020___) を箇条書き、トグル、セクション グリフとして使用します。これらはブランドの唯一のアイコンです。</li>
-<li>ダーク__CODEBCK_1021___をヒーローの目玉としてランディング ページごとに 1 回だけ固定します。 本文コンテンツに暗い表面を使用しないでください。</li>
-<li>__CODEBCK_1022___ (Apple Blue) と残りのセマンティック ランプを TUI 状態用に予約します。マーケティング Chrome はモノクロのままです。</li>
-<li>すべてのインタラクティブ要素には `` (4px) を使用し、すべてのコンテナには `` (0px) を使用します。</li>
-<li>コンテンツ セクションを `` (96 ピクセル) のリズムでスタックし、その間に 1 ピクセルの `` ルールを設けます。</li>
+<li><code>{colors.canvas}</code> (<code>#fdfcfc</code>) を本文の背景のみにしておきます。灰色のセクション バンドを導入しないでください。</li>
+<li>ASCII ブラケット マーカー (<code>[+]</code>、<code>[-]</code>、<code>[x]</code>、<code>+</code>、<code>−</code>) を箇条書き、トグル、セクション グリフとして使用します。これらはブランドの唯一のアイコンです。</li>
+<li>ダーク<code>{component.hero-tui-mockup}</code>をヒーローの目玉としてランディング ページごとに 1 回だけ固定します。 本文コンテンツに暗い表面を使用しないでください。</li>
+<li><code>{colors.accent}</code> (Apple Blue) と残りのセマンティック ランプを TUI 状態用に予約します。マーケティング Chrome はモノクロのままです。</li>
+<li>すべてのインタラクティブ要素には <code>{rounded.sm}</code> (4px) を使用し、すべてのコンテナには <code>{rounded.none}</code> (0px) を使用します。</li>
+<li>コンテンツ セクションを <code>{spacing.section}</code> (96 ピクセル) のリズムでスタックし、その間に 1 ピクセルの <code>{colors.hairline}</code> ルールを設けます。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
 <li>サンセリフ本文フォント、表示文字、または斜体スタイルを導入しないでください。 Berkeley Mono にはあらゆるものが揃っています。</li>
 <li>ドロップ シャドウ、グラデーション、または雰囲気のある背景を追加しないでください。システムはフラット オン クリームです。</li>
-<li>_ASCII 括弧マーカーを SVG アイコンに置き換えないでください。括弧はアイコンです。</li>
-<li>マーケティング CTA ではセマンティック アクセント ランプ (``、__CODEBCK_1028___、__CODEBCK_1029___、__CODEBCK_1030___) を使用しないでください。これらは製品内の TUI に属します。</li>
-<li>_24 ピクセル以上の内部パディングをカードに埋め込まないでください。リスト行は縦 8 ピクセルに配置されます。 12px.</li> の FAQ 行
-<li>OpenCode ワードマークをベクトル ロゴとしてレンダリングしないでください。常にブロックピクセル ASCII です。</li>
+<li>ASCII 括弧マーカーを SVG アイコンに置き換えないでください。括弧はアイコンです。</li>
+<li>マーケティング CTA ではセマンティック アクセント ランプ (<code>{colors.accent}</code>、<code>{colors.warning}</code>、<code>{colors.danger}</code>、<code>{colors.success}</code>) を使用しないでください。これらは製品内の TUI に属します。</li>
+<li>_24 ピクセル以上の内部パディングをカードに埋め込まないでください。リスト行は縦 8 ピクセルに配置されます。 12px. の FAQ 行
+</li><li>OpenCode ワードマークをベクトル ロゴとしてレンダリングしないでください。常にブロックピクセル ASCII です。</li>
 <li>ヒーロー TUI モックアップを写真やイラストで埋めないでください。これはテキストのみであり、常に偽の端末コマンド ラインが表示されます。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|デスクトップ-大 | 1280ピクセル以上 |デフォルト — 960 ピクセルのコンテンツ列、5 つ上のフッター リンク グリッド |</p>
-<p>|デスクトップ | 1024ピクセル |同じレイアウト。ナビゲーションは水平のまま |</p>
-<p>|タブレット | 850ピクセル |フッターは 2 つのグリッドに折りたたまれます。 `/enterprise` 2 列フォーム スタック |</p>
-<p>|タブレット-ナロー | 768ピクセル |プライマリナビはハンバーガーの引き出しになります。ダウンロード CTA は表示されたままになります |</p>
-<p>|モバイル | 640ピクセル |すべてを単一列にします。ヒーローの表示は 38 ピクセル→ ~28 ピクセルに低下します。セクションのパディングが引き締められます |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>デスクトップ-大</td><td>1280ピクセル以上</td><td>デフォルト — 960 ピクセルのコンテンツ列、5 つ上のフッター リンク グリッド</td></tr><tr><td>デスクトップ</td><td>1024ピクセル</td><td>同じレイアウト。ナビゲーションは水平のまま</td></tr><tr><td>タブレット</td><td>850ピクセル</td><td>フッターは 2 つのグリッドに折りたたまれます。 <code>/enterprise</code> 2 列フォーム スタック</td></tr><tr><td>タブレット-ナロー</td><td>768ピクセル</td><td>プライマリナビはハンバーガーの引き出しになります。ダウンロード CTA は表示されたままになります</td></tr><tr><td>モバイル</td><td>640ピクセル</td><td>すべてを単一列にします。ヒーローの表示は 38 ピクセル→ ~28 ピクセルに低下します。セクションのパディングが引き締められます</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
-<p>すべてのインタラクティブ要素は、高さ約 36 ～ 40 ピクセルの範囲で WCAG AA に適合します。 `` は約 36 ピクセル、水平方向のパディングは 20 ピクセルです。 `` と `` は約 40 ピクセルに収まります。 install-method ストリップ内の `` 行は、ラベルの長さに応じて約 32 ～ 36 ピクセルに収まりますが、インライン パディングを介してタップ可能なセル全体の 44 ピクセルまで拡張されます。フッター リンクは `` (14 ピクセル) を使用しますが、最大 28 ピクセルの行の高さ (caption-md は 2.0) と 8 ピクセルの垂直パディングを受け取り、快適な最大 44 ピクセルのタップ可能な行を実現します。</p>
+<p>すべてのインタラクティブ要素は、高さ約 36 ～ 40 ピクセルの範囲で WCAG AA に適合します。 <code>{component.button-primary}</code> は約 36 ピクセル、水平方向のパディングは 20 ピクセルです。 <code>{component.text-input}</code> と <code>{component.textarea}</code> は約 40 ピクセルに収まります。 install-method ストリップ内の <code>{component.button-tab}</code> 行は、ラベルの長さに応じて約 32 ～ 36 ピクセルに収まりますが、インライン パディングを介してタップ可能なセル全体の 44 ピクセルまで拡張されます。フッター リンクは <code>{typography.caption-md}</code> (14 ピクセル) を使用しますが、最大 28 ピクセルの行の高さ (caption-md は 2.0) と 8 ピクセルの垂直パディングを受け取り、快適な最大 44 ピクセルのタップ可能な行を実現します。</p>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**プライマリ ナビゲーション:** デスクトップの水平クラスター → 768 ピクセルのタブレットの狭いハンバーガー ドロワー。 暗い色の「ダウンロード」CTA は、どの幅でも表示されたままになります。</li>
-<li>**ヒーロー TUI モックアップ:** は、すべてのブレークポイントでフルブリードの暗いサーフェスを維持します。 ASCII ワードマークは比例して拡大縮小され、狭い画面ではキーバインディング ヒントの行が 2 行に折り返される場合があります。</li>
-<li>**スニペット + タブ ストリップをインストール:** デスクトップの固定幅ピル → ラベルがオーバーフローした場合にタブ ストリップを水平スクロールしてモバイルの全幅ピルにします。</li>
-<li>**フッター:** 5 アップの水平リンク グリッド → タブレットで 2 アップ → モバイルで 1 アップ (各リンクは全幅の行になります)。</li>
-<li>_**`/enterprise` 2 列レイアウト:** デスクトップ 50/50 → タブレットはテキスト ブロックの下にフォームを備えた 1 列にスタックされます。</li>
-<li>**セクション パディング:** `` (96 ピクセル) デスクトップ → 64 ピクセル タブレット → 48 ピクセル モバイル。</li>
-<li>**ヒーロー見出し:** デスクトップでは `` (38 ピクセル)、モバイルでは ~28 ピクセルに拡大縮小、行の高さは 1.5 のままです。</li>
+<li><strong>プライマリ ナビゲーション:</strong> デスクトップの水平クラスター → 768 ピクセルのタブレットの狭いハンバーガー ドロワー。 暗い色の「ダウンロード」CTA は、どの幅でも表示されたままになります。</li>
+<li><strong>ヒーロー TUI モックアップ:</strong> は、すべてのブレークポイントでフルブリードの暗いサーフェスを維持します。 ASCII ワードマークは比例して拡大縮小され、狭い画面ではキーバインディング ヒントの行が 2 行に折り返される場合があります。</li>
+<li><strong>スニペット + タブ ストリップをインストール:</strong> デスクトップの固定幅ピル → ラベルがオーバーフローした場合にタブ ストリップを水平スクロールしてモバイルの全幅ピルにします。</li>
+<li><strong>フッター:</strong> 5 アップの水平リンク グリッド → タブレットで 2 アップ → モバイルで 1 アップ (各リンクは全幅の行になります)。</li>
+<li><strong><code>/enterprise</code> 2 列レイアウト:</strong> デスクトップ 50/50 → タブレットはテキスト ブロックの下にフォームを備えた 1 列にスタックされます。</li>
+<li><strong>セクション パディング:</strong> <code>{spacing.section}</code> (96 ピクセル) デスクトップ → 64 ピクセル タブレット → 48 ピクセル モバイル。</li>
+<li><strong>ヒーロー見出し:</strong> デスクトップでは <code>{typography.display-xl}</code> (38 ピクセル)、モバイルでは ~28 ピクセルに拡大縮小、行の高さは 1.5 のままです。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <p>システムには、ファビコンと OG 共有画像以外にラスター画像はありません。すべての視覚要素 (ワードマーク、グラフ、アイコン) はタイプまたはインライン SVG としてレンダリングされ、アスペクト比を考慮せずに拡大縮小されます。</p>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1。一度に 1 つのコンポーネントに焦点を当てます。 YAML エントリを取得し、すべてのプロパティが解決されることを確認します。</p>
-<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_1041___、__CODEBCK_1042___) - 言い換えはしないでください。</p>
-<p>3.編集後に__CODEBCK_1043___を実行します — `broken-ref`、__CODEBCK_1045___、__CODEBCK_1046___の警告フラグが自動的に発行されます。</p>
-<p>4.新しいバリアントを個別のコンポーネント エントリとして追加します (`-active`、__CODEBCK_1048___)。散文の中に埋め込まないでください。</p>
-<p>5.デフォルトの本文は `` です。強調したい場合は、__CODEBCK_1050___ に手を伸ばしてください。 `` はページトップのヒーロー見出し専用に予約してください。</p>
-<p>6. `` は少なくしてください。フルブリードのダーク モックアップは 1 ページにつき 1 つまでにしてください。暗い表面は物語の装置であり、クロム処理ではありません。</p>
+<p>2.コンポーネント名とトークンを直接参照します (<code>{colors.ink}</code>、<code>{component.hero-tui-mockup}</code>、<code>{rounded.sm}</code>) - 言い換えはしないでください。</p>
+<p>3.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行します — <code>broken-ref</code>、<code>contrast-ratio</code>、<code>orphaned-tokens</code>の警告フラグが自動的に発行されます。</p>
+<p>4.新しいバリアントを個別のコンポーネント エントリとして追加します (<code>-active</code>、<code>-disabled</code>)。散文の中に埋め込まないでください。</p>
+<p>5.デフォルトの本文は <code>{typography.body-md}</code> です。強調したい場合は、<code>{typography.body-strong}</code> に手を伸ばしてください。 <code>{typography.display-xl}</code> はページトップのヒーロー見出し専用に予約してください。</p>
+<p>6. <code>{colors.surface-dark}</code> は少なくしてください。フルブリードのダーク モックアップは 1 ページにつき 1 つまでにしてください。暗い表面は物語の装置であり、クロム処理ではありません。</p>
 <p>7.新しいコンポーネントを導入するときは、新しいトークンを追加する前に、既存の ASCII ブラケット + 4px-radius + Berkeley-Mono ボキャブラリーで表現できるかどうかを確認してください。このシステムの強みは、新しいシステムがほとんど必要ないことです。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
-<li>**モバイルのスクリーンショットはキャプチャされません** — レスポンシブな動作は、デスクトップの証拠とブレークポイント スタックから OpenCode のモバイル パターン (ハンバーガー ドロワー、単一列、フッター アコーディオン) を合成します。</li>
-<li>**システム ポリシーによりホバー状態が文書化されていません**。</li>
-<li>**マーケティング ヒーローのモックアップを超える製品内の TUI スクリーンショット**は、キャプチャされたセットには含まれません。実際の `opencode` ターミナル インターフェイス (完全なキーバインド、パネル、ステータス バー) はここでは文書化されていません。</li>
-<li>**`/go` ページ** は抽出されませんでした — Go SDK のマーケティング ページは同じクロムを共有している可能性がありますが、上記に記載されていないコード サンプル ブロックが導入されています。</li>
-<li>**フォーム検証状態のスタイル** (成功/エラーのインライン メッセージ) がキャプチャされたサーフェスに存在しません。</li>
+<li><strong>モバイルのスクリーンショットはキャプチャされません</strong> — レスポンシブな動作は、デスクトップの証拠とブレークポイント スタックから OpenCode のモバイル パターン (ハンバーガー ドロワー、単一列、フッター アコーディオン) を合成します。</li>
+<li><strong>システム ポリシーによりホバー状態が文書化されていません</strong>。</li>
+<li><strong>マーケティング ヒーローのモックアップを超える製品内の TUI スクリーンショット</strong>は、キャプチャされたセットには含まれません。実際の <code>opencode</code> ターミナル インターフェイス (完全なキーバインド、パネル、ステータス バー) はここでは文書化されていません。</li>
+<li><strong><code>/go</code> ページ</strong> は抽出されませんでした — Go SDK のマーケティング ページは同じクロムを共有している可能性がありますが、上記に記載されていないコード サンプル ブロックが導入されています。</li>
+<li><strong>フォーム検証状態のスタイル</strong> (成功/エラーのインライン メッセージ) がキャプチャされたサーフェスに存在しません。</li>
 </ul></div>
   </div>
 </section>
@@ -581,10 +562,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Color Strategy Analysis</h3>
     <p>With <strong>211</strong> documented color tokens, Opencode balances brand consistency with functional hierarchy. The primary palette (#fdfcfc) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Opencode avoids through careful saturation management and deliberate negative space.</p>
-    <h3 class="md-h3">Color Strategy Analysis</h3>
-    <p>With <strong>211</strong> documented color tokens, Opencode balances brand consistency with functional hierarchy. The primary palette (#fdfcfc) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Opencode avoids through careful saturation management and deliberate negative space.</p>
-    <h3 class="md-h3">Color Strategy Analysis</h3>
-    <p>With <strong>211</strong> documented color tokens, Opencode balances brand consistency with functional hierarchy. The primary palette (#fdfcfc) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Opencode avoids through careful saturation management and deliberate negative space.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/ollama">Ollama Design System</a></li>
@@ -592,7 +571,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/webflow">Webflow Design System</a></li>
     <li><a href="/ja/companies/mintlify">Mintlify Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -615,8 +594,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to OpenCode AI", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "OpenCode AI에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "OpenCode AIへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -645,8 +624,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

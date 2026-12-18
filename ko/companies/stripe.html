@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/stripe" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/stripe" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/stripe" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/stripe" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/stripe" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Stripe 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Stripi&#x27;s design language — a financial-infrastructure brand built on a deep navy ink, an electric indigo primary, and a recurring atmospheric gradient mesh that occupies the upper third of nearly every marketing page. The system pairs the proprietary Sohne family at thin (300) weights with negative letter-spacing for editorial-density display headlines, and uses tabul" data-ko="Stripi의 디자인 언어에 대한 영감을 받은 해석입니다. 진한 남색 잉크, 일렉트릭 인디고 원색, 거의 모든 마케팅 페이지의 상단 1/3을 차지하는 반복되는 대기 그라데이션 메시를 기반으로 구축된 금융 인프라 브랜드입니다. 이 시스템은 편집 밀도 표시 헤드라인을 위해 얇은(300) 가중치의 독점 Sohne 제품군과 음수 문자 간격을 결합하고 돈과 숫자가 중요한 경우 표 형식의 체형을 사용합니다. 버튼은 반경이 좁은 알약 모양이고 카드는 흰색에 가까운 표면에 있으며 대시보드 트랙은 친숙한 어두운 앱 쉘로 극성을 바꿉니다." data-ja="Stripi のデザイン言語をインスピレーションを得て解釈したものです。金融インフラストラクチャ ブランドは、濃いネイビーのインク、エレクトリックなインディゴの原色、そしてほぼすべてのマーケティング ページの上部 3 分の 1 を占める、繰り返し現れる大気のグラデーション メッシュに基づいて構築されています。このシステムは、編集密度の表示見出し用に、薄い (300) ウェイトの独自の Sohne ファミリと負の文字間隔を組み合わせ、金額と数値が重要な場合は表形式の図ボディ タイプを使用します。ボタンは半径が狭い錠剤で、カードはほぼ白い表面に配置され、ダッシュボード トラックは極性をおなじみのダークアプリ シェルに切り替えます。">Stripi의 디자인 언어에 대한 영감을 받은 해석입니다. 진한 남색 잉크, 일렉트릭 인디고 원색, 거의 모든 마케팅 페이지의 상단 1/3을 차지하는 반복되는 대기 그라데이션 메시를 기반으로 구축된 금융 인프라 브랜드입니다. 이 시스템은 편집 밀도 표시 헤드라인을 위해 얇은(300) 가중치의 독점 Sohne 제품군과 음수 문자 간격을 결합하고 돈과 숫자가 중요한 경우 표 형식의 체형을 사용합니다. 버튼은 반경이 좁은 알약 모양이고 카드는 흰색에 가까운 표면에 있으며 대시보드 트랙은 친숙한 어두운 앱 쉘로 극성을 바꿉니다.</p>
+    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Stripi&#x27;s design language — a financial-infrastructure brand built on a deep navy ink, an electric indigo primary, and a recurring atmospheric gradient mesh that occupies the upper third of nearly every marketing page." data-ko="Stripi의 디자인 언어에 대한 영감을 받은 해석입니다. 진한 남색 잉크, 일렉트릭 인디고 원색, 거의 모든 마케팅 페이지의 상단 1/3을 차지하는 반복되는 대기 그라데이션 메시를 기반으로 구축된 금융 인프라 브랜드입니다. 이 시스템은 편집 밀도 표시 헤드라인을 위해 얇은(300) 가중치의 독점 Sohne 제품군과 음수 문자 간격을 결합하고 돈과 숫자가 중요한 경우 표 형식의 체형을 사용합니다. 버튼은 반경이 좁은 알약 모양이고 카드는 흰색에 가까운 표면에 있으며 대시보드 트랙은 친숙한 어두운 앱 쉘로 극성을 바꿉니다." data-ja="Stripi のデザイン言語をインスピレーションを得て解釈したものです。金融インフラストラクチャ ブランドは、濃いネイビーのインク、エレクトリックなインディゴの原色、そしてほぼすべてのマーケティング ページの上部 3 分の 1 を占める、繰り返し現れる大気のグラデーション メッシュに基づいて構築されています。このシステムは、編集密度の表示見出し用に、薄い (300) ウェイトの独自の Sohne ファミリと負の文字間隔を組み合わせ、金額と数値が重要な場合は表形式の図ボディ タイプを使用します。ボタンは半径が狭い錠剤で、カードはほぼ白い表面に配置され、ダッシュボード トラックは極性をおなじみのダークアプリ シェルに切り替えます。">Stripi의 디자인 언어에 대한 영감을 받은 해석입니다. 진한 남색 잉크, 일렉트릭 인디고 원색, 거의 모든 마케팅 페이지의 상단 1/3을 차지하는 반복되는 대기 그라데이션 메시를 기반으로 구축된 금융 인프라 브랜드입니다. 이 시스템은 편집 밀도 표시 헤드라인을 위해 얇은(300) 가중치의 독점 Sohne 제품군과 음수 문자 간격을 결합하고 돈과 숫자가 중요한 경우 표 형식의 체형을 사용합니다. 버튼은 반경이 좁은 알약 모양이고 카드는 흰색에 가까운 표면에 있으며 대시보드 트랙은 친숙한 어두운 앱 쉘로 극성을 바꿉니다.</p>
   </div>
 </header>
 
@@ -279,89 +284,73 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
-<p>Stripi의 디자인 언어는 그라디언트 메쉬로 열립니다. 파스텔 크림, 샤베트 오렌지, 라벤더, 일렉트릭 인디고, 루비 핑크의 넓은 수평 밴드가 거의 모든 마케팅 페이지의 상단 3분의 1을 차지하며 브랜드의 분위기를 즉시 알아볼 수 있습니다. 유형 및 제품 UI 모형은 ``(흰색) 위에 떠 있으며 그라데이션은 장식 및 시각적 앵커 역할을 합니다. 페이지의 아래쪽 부분은 ``(거의 착색되지 않은 시원한 황백색)에 대한 기능 설명과 짙은 남색의 가짜 IDE/콘솔 패널로 합성된 대시보드 제품 모형과 함께 흰색으로 돌아옵니다.</p>
-<p>색상 시스템에는 두 가지 주요 역할이 있습니다. **인디고**(`` — ``)는 브랜드의 시그니처 CTA 색상으로, 밴드당 알약이 한 개만 채워져 드물게 사용됩니다. **딥 네이비**(`` — ``)는 범용 본문 텍스트 색상이자 대시보드 모형의 채우기, 주요 가격 책정 계층 및 대시보드 트랙의 다크 앱 표면입니다. 루비(``) 및 마젠타색(``)은 그라디언트 메쉬 내부에 표시되고 제품 UI 모형에서는 강조점으로 표시됩니다. 버튼 색상으로 사용되지 않습니다.</p>
-<p>타이포그래피는 브랜드의 편집 밀도 디스플레이 시그니처인 음수 문자 간격을 사용하여 무게 300의 **Sohne**을 중심으로 제작되었습니다. 디스플레이 크기(32~56px)는 -1.4px~-0.64px 추적을 사용합니다. 신체 크기는 0을 사용합니다. 표 형식 캡션 크기(돈과 숫자가 중요한 경우)는 OpenType `tnum` 기능과 -0.36~-0.42px 추적을 강화합니다. _`ss01` 스타일 세트는 모든 역할에서 활성화됩니다.</p>
-<p>**주요 특성:**</p>
+<p>Stripi의 디자인 언어는 그라디언트 메쉬로 열립니다. 파스텔 크림, 샤베트 오렌지, 라벤더, 일렉트릭 인디고, 루비 핑크의 넓은 수평 밴드가 거의 모든 마케팅 페이지의 상단 3분의 1을 차지하며 브랜드의 분위기를 즉시 알아볼 수 있습니다. 유형 및 제품 UI 모형은 <code>{colors.canvas}</code>(흰색) 위에 떠 있으며 그라데이션은 장식 및 시각적 앵커 역할을 합니다. 페이지의 아래쪽 부분은 <code>{colors.canvas-soft}</code>(거의 착색되지 않은 시원한 황백색)에 대한 기능 설명과 짙은 남색의 가짜 IDE/콘솔 패널로 합성된 대시보드 제품 모형과 함께 흰색으로 돌아옵니다.</p>
+<p>색상 시스템에는 두 가지 주요 역할이 있습니다. <strong>인디고</strong>(<code>{colors.primary}</code> — <code>#533afd</code>)는 브랜드의 시그니처 CTA 색상으로, 밴드당 알약이 한 개만 채워져 드물게 사용됩니다. <strong>딥 네이비</strong>(<code>{colors.ink}</code> — <code>#0d253d</code>)는 범용 본문 텍스트 색상이자 대시보드 모형의 채우기, 주요 가격 책정 계층 및 대시보드 트랙의 다크 앱 표면입니다. 루비(<code>{colors.ruby}</code>) 및 마젠타색(<code>{colors.magenta}</code>)은 그라디언트 메쉬 내부에 표시되고 제품 UI 모형에서는 강조점으로 표시됩니다. 버튼 색상으로 사용되지 않습니다.</p>
+<p>타이포그래피는 브랜드의 편집 밀도 디스플레이 시그니처인 음수 문자 간격을 사용하여 무게 300의 <strong>Sohne</strong>을 중심으로 제작되었습니다. 디스플레이 크기(32~56px)는 -1.4px~-0.64px 추적을 사용합니다. 신체 크기는 0을 사용합니다. 표 형식 캡션 크기(돈과 숫자가 중요한 경우)는 OpenType <code>tnum</code> 기능과 -0.36~-0.42px 추적을 강화합니다. _<code>ss01</code> 스타일 세트는 모든 역할에서 활성화됩니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
 <li>모든 마케팅 영웅의 그라데이션 메쉬 배경 - 페이지 상단 3분의 1을 가로로 가로로 씻어낸 크림/오렌지/라벤더/인디고/루비.</li>
-<li>단일 인디고 CTA 계층: 채워진 `` 알약은 마케팅 화면에서 유일하게 채워진 버튼입니다.</li>
+<li>단일 인디고 CTA 계층: 채워진 <code>{colors.primary}</code> 알약은 마케팅 화면에서 유일하게 채워진 버튼입니다.</li>
 <li>크기에 따라 -1.4px에서 -0.2px까지 네거티브 추적 기능이 있는 얇은(무게 300) 디스플레이 계층입니다.</li>
-<li>돈이나 숫자가 포함된 모든 셀에 대한 표 형식의 체형(`tnum`) — 브랜드의 조용한 금융 데이터 신호.</li>
+<li>돈이나 숫자가 포함된 모든 셀에 대한 표 형식의 체형(<code>tnum</code>) — 브랜드의 조용한 금융 데이터 신호.</li>
 <li>다크 앱 대시보드 트랙: 딥 네이비 제품 UI 모형은 흰색 캔버스 위에 합성되며, 내부에 렌더링된 코드나 대시보드 테이블이 있는 경우가 많습니다.</li>
-<li>알약 모양의 버튼(`` 9999px)과 촘촘한 `8px 16px` 패딩 — 짧고 단호하며 트랜잭션이 가능합니다.</li>
-<li>크림색 밴드 기능 카드(``)는 브랜드의 색채 논리를 깨지 않으면서 파란색/흰색 섹션 사이에 따뜻한 간격을 도입합니다.</li>
+<li>알약 모양의 버튼(<code>{rounded.pill}</code> 9999px)과 촘촘한 <code>8px 16px</code> 패딩 — 짧고 단호하며 트랜잭션이 가능합니다.</li>
+<li>크림색 밴드 기능 카드(<code>{colors.canvas-cream}</code>)는 브랜드의 색채 논리를 깨지 않으면서 파란색/흰색 섹션 사이에 따뜻한 간격을 도입합니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> **소스 페이지:** 홈(`/`), `/payments`, `/pricing`, `dashboard.stripe.com/register/payments`.</p>
+<p>> <strong>소스 페이지:</strong> 홈(<code>/</code>), <code>/payments</code>, <code>/pricing</code>, <code>dashboard.stripe.com/register/payments</code>.</p>
 <h4 class="md-h4">브랜드 및 강조</h4>
 <ul>
-<li>**인디고** (`` — ``): 브랜드의 시그니처 CTA 색상입니다. 채워진 알약 버튼, 링크 강조, 그라데이션 앵커.</li>
-<li>**깊은 인디고** (`` — ``): 그라데이션 중간 정지 및 프레스 상태의 따뜻한 대안으로 사용되는 더 깊은 인디고.</li>
-<li>**인디고 프레스**(`` — ``): 기본의 프레스 상태 리프트.</li>
-<li>**인디고 소프트**(`` — ``): 제품 UI 강조 및 차트 하이라이트에 사용되는 밝은 인디고.</li>
-<li>**진한 인디고**(`` — ``): 소프트 태그 배경으로 사용되는 옅은 남색 채우기.</li>
-<li>**브랜드 다크 900**(`` — ``): 주요 가격 책정 계층 및 대시보드 크롬에 사용되는 딥 네이비 색상입니다.</li>
-<li>**루비** (`` — ``): 그라데이션 악센트 및 차트 강조 표시; 절대 버튼이 아닙니다.</li>
-<li>**자홍색**(`` — ``): 그라디언트 메시의 더 밝은 분홍색 중지점.</li>
-<li>**레몬**(`` — ``): 그라데이션 배경의 따뜻한 셔벗 중지.</li>
+<li><strong>인디고</strong> (<code>{colors.primary}</code> — <code>#533afd</code>): 브랜드의 시그니처 CTA 색상입니다. 채워진 알약 버튼, 링크 강조, 그라데이션 앵커.</li>
+<li><strong>깊은 인디고</strong> (<code>{colors.primary-deep}</code> — <code>#4434d4</code>): 그라데이션 중간 정지 및 프레스 상태의 따뜻한 대안으로 사용되는 더 깊은 인디고.</li>
+<li><strong>인디고 프레스</strong>(<code>{colors.primary-press}</code> — <code>#2e2b8c</code>): 기본의 프레스 상태 리프트.</li>
+<li><strong>인디고 소프트</strong>(<code>{colors.primary-soft}</code> — <code>#665efd</code>): 제품 UI 강조 및 차트 하이라이트에 사용되는 밝은 인디고.</li>
+<li><strong>진한 인디고</strong>(<code>{colors.primary-bg-subdued-hover}</code> — <code>#b9b9f9</code>): 소프트 태그 배경으로 사용되는 옅은 남색 채우기.</li>
+<li><strong>브랜드 다크 900</strong>(<code>{colors.brand-dark-900}</code> — <code>#1c1e54</code>): 주요 가격 책정 계층 및 대시보드 크롬에 사용되는 딥 네이비 색상입니다.</li>
+<li><strong>루비</strong> (<code>{colors.ruby}</code> — <code>#ea2261</code>): 그라데이션 악센트 및 차트 강조 표시; 절대 버튼이 아닙니다.</li>
+<li><strong>자홍색</strong>(<code>{colors.magenta}</code> — <code>#f96bee</code>): 그라디언트 메시의 더 밝은 분홍색 중지점.</li>
+<li><strong>레몬</strong>(<code>{colors.lemon}</code> — <code>#9b6829</code>): 그라데이션 배경의 따뜻한 셔벗 중지.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스** (`` — ``): 기본 페이지 배경.</li>
-<li>**캔버스 소프트**(`` — ``): 그라데이션 히어로 아래의 기능 밴드에 사용되는 차가운 색조의 황백색입니다.</li>
-<li>**캔버스 크림** (`` — ``): 기능 밴드 채우기로 사용되는 따뜻한 크림 — 브랜드의 색채 막간.</li>
-<li>**가는 선** (`` — ``): 카드와 표의 1px 테두리.</li>
-<li>**헤어라인 입력** (`` — ``): 양식 입력에 사용되는 약간 더 멋진 헤어라인.</li>
+<li><strong>캔버스</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): 기본 페이지 배경.</li>
+<li><strong>캔버스 소프트</strong>(<code>{colors.canvas-soft}</code> — <code>#f6f9fc</code>): 그라데이션 히어로 아래의 기능 밴드에 사용되는 차가운 색조의 황백색입니다.</li>
+<li><strong>캔버스 크림</strong> (<code>{colors.canvas-cream}</code> — <code>#f5e9d4</code>): 기능 밴드 채우기로 사용되는 따뜻한 크림 — 브랜드의 색채 막간.</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — <code>#e3e8ee</code>): 카드와 표의 1px 테두리.</li>
+<li><strong>헤어라인 입력</strong> (<code>{colors.hairline-input}</code> — <code>#a8c3de</code>): 양식 입력에 사용되는 약간 더 멋진 헤어라인.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크** (`` — ``): 브랜드 전체의 기본 본문 텍스트 색상입니다. 결코 순수한 검정색이 아닌 짙은 남색입니다.</li>
-<li>**잉크 보조**(`` — ``): 흰색의 보조 텍스트.</li>
-<li>**잉크 음소거**(`` — ``): 도우미 텍스트, 캡션, 테이블 레이블.</li>
-<li>**잉크 음소거 2**(`` — ``): nav.</li>에서 사용되는 잉크 음소거와 거의 동일합니다.
-<li>**기본**(`` — ``): 남색/진한 남색 표면의 텍스트.</li>
+<li><strong>잉크</strong> (<code>{colors.ink}</code> — <code>#0d253d</code>): 브랜드 전체의 기본 본문 텍스트 색상입니다. 결코 순수한 검정색이 아닌 짙은 남색입니다.</li>
+<li><strong>잉크 보조</strong>(<code>{colors.ink-secondary}</code> — <code>#273951</code>): 흰색의 보조 텍스트.</li>
+<li><strong>잉크 음소거</strong>(<code>{colors.ink-mute}</code> — <code>#64748d</code>): 도우미 텍스트, 캡션, 테이블 레이블.</li>
+<li><strong>잉크 음소거 2</strong>(<code>{colors.ink-mute-2}</code> — <code>#61718a</code>): nav.에서 사용되는 잉크 음소거와 거의 동일합니다.
+</li><li><strong>기본</strong>(<code>{colors.on-primary}</code> — <code>#ffffff</code>): 남색/진한 남색 표면의 텍스트.</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <p>브랜드는 마케팅 시스템에서 별도의 의미 색상 팔레트를 사용하지 않습니다. 오류/성공 상태는 특히 대시보드 제품 UI에 표시됩니다.</p>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>디스플레이 및 UI 계층은 무게가 300(얇음) 및 400(일반)인 **Sohne**(독점, Klim Type Foundry에서 라이선스 획득)입니다. 가변 글꼴(`sohne-var`)은 전 세계적으로 활성화된 `font-feature-settings: "ss01"`과 함께 로드됩니다. 스타일 세트는 단층의 `a` 및 브랜드 인쇄 시그니처의 일부인 기타 문자 변형을 대체합니다.</p>
-<p>Sohne을 사용할 수 없는 경우 얇은 무게로 **SF Pro Display**로 대체한 다음 system-ui로 대체합니다. 브랜드 충실도를 최대화하기 위해 디스플레이 크기에 `font-feature-settings: "ss01"` 및 `letter-spacing: -1.4px`이 포함된 가중치 300의 **Inter**(오픈 소스)가 리듬과 거의 유사합니다.</p>
+<p>디스플레이 및 UI 계층은 무게가 300(얇음) 및 400(일반)인 <strong>Sohne</strong>(독점, Klim Type Foundry에서 라이선스 획득)입니다. 가변 글꼴(<code>sohne-var</code>)은 전 세계적으로 활성화된 <code>font-feature-settings: &quot;ss01&quot;</code>과 함께 로드됩니다. 스타일 세트는 단층의 <code>a</code> 및 브랜드 인쇄 시그니처의 일부인 기타 문자 변형을 대체합니다.</p>
+<p>Sohne을 사용할 수 없는 경우 얇은 무게로 <strong>SF Pro Display</strong>로 대체한 다음 system-ui로 대체합니다. 브랜드 충실도를 최대화하기 위해 디스플레이 크기에 <code>font-feature-settings: &quot;ss01&quot;</code> 및 <code>letter-spacing: -1.4px</code>이 포함된 가중치 300의 <strong>Inter</strong>(오픈 소스)가 리듬과 거의 유사합니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 56px | 300 | 1.03 | -1.4px | 영웅 헤드라인 |</p>
-<p>| _`` | 48px | 300 | 1.15 | -0.96px | 섹션 오프너 |</p>
-<p>| _`` | 32px | 300 | 1.1 | -0.64px | 카드 제목/하위 섹션 |</p>
-<p>| _`` | 26px | 300 | 1.12 | -0.26px | 콤팩트 카드 제목 |</p>
-<p>| _`` | 22px | 300 | 1.1 | -0.22px | 가격 책정 계층 이름 |</p>
-<p>| _`` | 20픽셀 | 300 | 1.4 | -0.2px | 섹션 부제목 |</p>
-<p>| _`` | 18px | 300 | 1.4 | 0 | 미니 섹션 라벨 |</p>
-<p>| _`` | 16px | 300 | 1.4 | 0 | 마케팅 담당자 |</p>
-<p>| _`` | 15px | 300 | 1.4 | 0 | 기본 UI 본문 |</p>
-<p>| _`` | 14px | 300 | 1.4 | -0.42px | 돈/숫자 테이블(`tnum` 사용) |</p>
-<p>| _`` | 16px | 400 | 1.0 | 0 | 알약 버튼 라벨 |</p>
-<p>| _`` | 14px | 400 | 1.0 | 0 | 소형 알약 라벨 |</p>
-<p>| _`` | 13px | 400 | 1.4 | -0.39px | 도우미, 테이블 라벨 |</p>
-<p>| _`` | 11px | 300 | 1.4 | 0 | 작은 글씨 |</p>
-<p>| _`` | 10픽셀 | 400 | 1.15 | 0.1픽셀 | 올캡 눈썹 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xxl}</code></td><td>56px</td><td>300</td><td>1.03</td><td>-1.4px</td><td>영웅 헤드라인</td></tr><tr><td>_<code>{typography.display-xl}</code></td><td>48px</td><td>300</td><td>1.15</td><td>-0.96px</td><td>섹션 오프너</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>32px</td><td>300</td><td>1.1</td><td>-0.64px</td><td>카드 제목/하위 섹션</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>26px</td><td>300</td><td>1.12</td><td>-0.26px</td><td>콤팩트 카드 제목</td></tr><tr><td>_<code>{typography.heading-lg}</code></td><td>22px</td><td>300</td><td>1.1</td><td>-0.22px</td><td>가격 책정 계층 이름</td></tr><tr><td>_<code>{typography.heading-md}</code></td><td>20픽셀</td><td>300</td><td>1.4</td><td>-0.2px</td><td>섹션 부제목</td></tr><tr><td>_<code>{typography.heading-sm}</code></td><td>18px</td><td>300</td><td>1.4</td><td>0</td><td>미니 섹션 라벨</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>16px</td><td>300</td><td>1.4</td><td>0</td><td>마케팅 담당자</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>15px</td><td>300</td><td>1.4</td><td>0</td><td>기본 UI 본문</td></tr><tr><td>_<code>{typography.body-tabular}</code></td><td>14px</td><td>300</td><td>1.4</td><td>-0.42px</td><td>돈/숫자 테이블(<code>tnum</code> 사용)</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>16px</td><td>400</td><td>1.0</td><td>0</td><td>알약 버튼 라벨</td></tr><tr><td>_<code>{typography.button-sm}</code></td><td>14px</td><td>400</td><td>1.0</td><td>0</td><td>소형 알약 라벨</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>400</td><td>1.4</td><td>-0.39px</td><td>도우미, 테이블 라벨</td></tr><tr><td>_<code>{typography.micro}</code></td><td>11px</td><td>300</td><td>1.4</td><td>0</td><td>작은 글씨</td></tr><tr><td>_<code>{typography.micro-cap}</code></td><td>10픽셀</td><td>400</td><td>1.15</td><td>0.1픽셀</td><td>올캡 눈썹</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**얇은 무게가 브랜드입니다.** 디스플레이 계층은 항상 가중치 300으로 렌더링됩니다. 400 이상으로 높이면 브랜드의 편집 분위기가 사라집니다.</li>
-<li>**디스플레이의 음수 추적.** 56px에서 -1.4px, 20px에서 -0.2px까지 비례적으로 축소됩니다. 네거티브 추적은 브랜드의 활자체 서명입니다.</li>
-<li>**돈에 대한 표 형식 수치.** 모든 셀 렌더링 통화, 거래 금액 또는 숫자 개수는 `font-feature-settings: "tnum"`과 강화 추적을 사용합니다. 브랜드는 이 세세한 디테일을 통해 조용히 재무적 DNA를 드러냅니다.</li>
-<li>_**`ss01` 전역적으로.** 본문 요소에 `font-feature-settings: "ss01"`을 적용하여 모든 텍스트 역할에 대해 스타일 집합 대체가 활성화되도록 합니다.</li>
+<li><strong>얇은 무게가 브랜드입니다.</strong> 디스플레이 계층은 항상 가중치 300으로 렌더링됩니다. 400 이상으로 높이면 브랜드의 편집 분위기가 사라집니다.</li>
+<li><strong>디스플레이의 음수 추적.</strong> 56px에서 -1.4px, 20px에서 -0.2px까지 비례적으로 축소됩니다. 네거티브 추적은 브랜드의 활자체 서명입니다.</li>
+<li><strong>돈에 대한 표 형식 수치.</strong> 모든 셀 렌더링 통화, 거래 금액 또는 숫자 개수는 <code>font-feature-settings: &quot;tnum&quot;</code>과 강화 추적을 사용합니다. 브랜드는 이 세세한 디테일을 통해 조용히 재무적 DNA를 드러냅니다.</li>
+<li><strong><code>ss01</code> 전역적으로.</strong> 본문 요소에 <code>font-feature-settings: &quot;ss01&quot;</code>을 적용하여 모든 텍스트 역할에 대해 스타일 집합 대체가 활성화되도록 합니다.</li>
 </ul>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>Sohne는 독점적입니다. 디스플레이 계층에 `letter-spacing: -1.4px` 및 `font-feature-settings: "ss01"`와 함께 가중치 300의 **Inter**(Google Fonts를 통한 오픈 소스)를 사용하세요. Inter는 가장 가까운 오픈 소스 아날로그입니다. 신체 크기의 경우 `font-feature-settings: "tnum"`(해당되는 경우)이 있는 300 무게의 Inter가 표준 대체품입니다. Helvetica 또는 system-ui 기본값은 피하세요. 브랜드 요구 사항보다 무겁습니다.</p>
+<p>Sohne는 독점적입니다. 디스플레이 계층에 <code>letter-spacing: -1.4px</code> 및 <code>font-feature-settings: &quot;ss01&quot;</code>와 함께 가중치 300의 <strong>Inter</strong>(Google Fonts를 통한 오픈 소스)를 사용하세요. Inter는 가장 가까운 오픈 소스 아날로그입니다. 신체 크기의 경우 <code>font-feature-settings: &quot;tnum&quot;</code>(해당되는 경우)이 있는 300 무게의 Inter가 표준 대체품입니다. Helvetica 또는 system-ui 기본값은 피하세요. 브랜드 요구 사항보다 무겁습니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 8px(세밀한 작업을 위한 2/4/12 하위 토큰 포함).</li>
-<li>**토큰**: `` 2px · `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 64px.</li>
-<li>**섹션 패딩**: 마케팅 표면에서 64~96px; 대시보드/제품 표면의 32~48픽셀.</li>
-<li>**카드 내부 패딩**: 기능 카드의 경우 32px; 대시보드 모형의 24px.</li>
+<li><strong>기본 단위</strong>: 8px(세밀한 작업을 위한 2/4/12 하위 토큰 포함).</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 64px.</li>
+<li><strong>섹션 패딩</strong>: 마케팅 표면에서 64~96px; 대시보드/제품 표면의 32~48픽셀.</li>
+<li><strong>카드 내부 패딩</strong>: 기능 카드의 경우 32px; 대시보드 모형의 24px.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
@@ -372,117 +361,100 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>그라디언트 메쉬는 페이지의 상단 1/3을 차지합니다. 아래 흰색 캔버스는 넉넉하게 채워져 있습니다. 섹션 간격은 96픽셀에 가까운 경향이 있으며 사용자가 비교하고 행동하는 대시보드/가격 페이지의 콘텐츠는 32픽셀로 좁아집니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0 | 플랫 | 기본 표면 |</p>
-<p>| 1 | _`box-shadow: rgba(0,55,112,0.08) 0 1px 3px` | 흰색 카드 리프트 |</p>
-<p>| 2 | _`box-shadow: rgba(0,55,112,0.08) 0 8px 24px, rgba(0,55,112,0.04) 0 2px 6px` | 플로팅 패널, 대시보드 모형 크롬 |</p>
-<p>| 3 | 그라디언트 메쉬 배경 | 브랜드의 기본 깊이 매체 - 문자 그대로의 그림자가 아닌 분위기 있는 색상 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0</td><td>플랫</td><td>기본 표면</td></tr><tr><td>1</td><td>_<code>box-shadow: rgba(0,55,112,0.08) 0 1px 3px</code></td><td>흰색 카드 리프트</td></tr><tr><td>2</td><td>_<code>box-shadow: rgba(0,55,112,0.08) 0 8px 24px, rgba(0,55,112,0.04) 0 2px 6px</code></td><td>플로팅 패널, 대시보드 모형 크롬</td></tr><tr><td>3</td><td>그라디언트 메쉬 배경</td><td>브랜드의 기본 깊이 매체 - 문자 그대로의 그림자가 아닌 분위기 있는 색상</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <p>그라디언트 메쉬는 깊이 시스템입니다. CSS 그래디언트 대신 계층화된 SVG 또는 큰 배경 이미지로 구현됩니다(실제 메시에는 CSS로 렌더링할 수 없는 유기적 얼룩 모양이 있습니다). 메쉬는 브랜드의 시그니처 리프트를 제공합니다. 문자 그대로의 그림자는 제품 UI 모형용으로 예약되어 있으며 미묘하게 유지됩니다.</p>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 헤어라인 태그, 테이블 크롬 |</p>
-<p>| _`` | 6픽셀 | 양식 입력 |</p>
-<p>| _`` | 8픽셀 | 콤팩트 카드, 알림 |</p>
-<p>| _`` | 12px | 가격 카드, 기능 카드 |</p>
-<p>| _`` | 16px | 대시보드 제품 모형 크롬 |</p>
-<p>| _`` | 9999px | 모든 버튼, 알약 태그 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_, <code>{rounded.xs}</code><code>{rounded.sm}</code></td><td>4픽셀</td><td>헤어라인 태그, 테이블 크롬</td></tr><tr><td>_<code>{rounded.md}</code></td><td>6픽셀</td><td>양식 입력</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>8픽셀</td><td>콤팩트 카드, 알림</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>12px</td><td>가격 카드, 기능 카드</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>16px</td><td>대시보드 제품 모형 크롬</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>9999px</td><td>모든 버튼, 알약 태그</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
-<p>브랜드에서는 사진보다 **제품 UI 모형**을 더 많이 사용합니다. 대시보드 합성은 미묘한 `box-shadow`을 포함하는 `` 12px 컨테이너 내부의 가짜 IDE/터미널/대시보드 크롬으로 렌더링됩니다. 실제 사진은 고객 로고 스트립과 희귀한 사례 연구 카드에 나타납니다. 그림자가 없는 인세트 4:3으로 처리됩니다.</p>
+<p>브랜드에서는 사진보다 <strong>제품 UI 모형</strong>을 더 많이 사용합니다. 대시보드 합성은 미묘한 <code>box-shadow</code>을 포함하는  12px 컨테이너 내부의 가짜 IDE/터미널/대시보드 크롬으로 렌더링됩니다. 실제 사진은 고객 로고 스트립과 희귀한 사례 연구 카드에 나타납니다. 그림자가 없는 인세트 4:3으로 처리됩니다.</p>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary-pill`** — 시스템 전체에 걸쳐 지배적인 CTA입니다.</p>
+<p><strong><code>button-primary-pill</code></strong> — 시스템 전체에 걸쳐 지배적인 CTA입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(8px 16px), 반올림 `` 9999px.</li>
-<li>누른 상태 `button-primary-pill-pressed` 배경이 ``로 전환됩니다.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button-md}</code>, 패딩 <code>{spacing.sm} {spacing.lg}</code>(8px 16px), 반올림 <code>{rounded.pill}</code> 9999px.</li>
+<li>누른 상태 <code>button-primary-pill-pressed</code> 배경이 <code>{colors.primary-press}</code>로 전환됩니다.</li>
 </ul>
-<p>**`button-secondary`** — 개요 스타일 대안.</p>
+<p><strong><code>button-secondary</code></strong> — 개요 스타일 대안.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 1px 실선 `` 테두리, 동일한 알약 형상.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.primary}</code>, 1px 실선 <code>{colors.primary}</code> 테두리, 동일한 알약 형상.</li>
 </ul>
-<p>**`button-on-dark`** — 대시보드/어두운 표면에 사용됩니다.</p>
+<p><strong><code>button-on-dark</code></strong> — 대시보드/어두운 표면에 사용됩니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 동일한 알약 형상.</li>
+<li>배경 <code>{colors.brand-dark-900}</code>, 텍스트 <code>{colors.on-primary}</code>, 동일한 알약 형상.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-feature-light`** — 흰색의 기능 설명 카드.</p>
+<p><strong><code>card-feature-light</code></strong> — 흰색의 기능 설명 카드.</p>
 <ul>
-<li>배경 ``, 패딩 ``, 반올림 `` 12px, 1px `` 테두리, 선택적 레벨 1 그림자.</li>
+<li>배경 <code>{colors.canvas}</code>, 패딩 <code>{spacing.xxl}</code>, 반올림 <code>{rounded.lg}</code> 12px, 1px <code>{colors.hairline}</code> 테두리, 선택적 레벨 1 그림자.</li>
 </ul>
-<p>**`card-pricing`** — 표준 가격 책정 계층.</p>
+<p><strong><code>card-pricing</code></strong> — 표준 가격 책정 계층.</p>
 <ul>
-<li>배경 ``, 패딩 ``, 둥근 ``, 1px `` 테두리. 제목 ``, 가격 ``, 본문 ``, CTA 고정 하단 `button-primary-pill`.</li>
+<li>배경 <code>{colors.canvas}</code>, 패딩 <code>{spacing.xxl}</code>, 둥근 <code>{rounded.lg}</code>, 1px <code>{colors.hairline}</code> 테두리. 제목 <code>{typography.heading-lg}</code>, 가격 <code>{typography.display-md}</code>, 본문 <code>{typography.body-md}</code>, CTA 고정 하단 <code>button-primary-pill</code>.</li>
 </ul>
-<p>**`card-pricing-featured`** — 반전된 어두운 기능 계층.</p>
+<p><strong><code>card-pricing-featured</code></strong> — 반전된 어두운 기능 계층.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 그 외에는 `card-pricing`과 구조가 동일합니다. 딥 네이비 색상은 브랜드의 독특한 추천 계층 선택입니다.</li>
+<li>배경 <code>{colors.brand-dark-900}</code>, 텍스트 <code>{colors.on-primary}</code>, 그 외에는 <code>card-pricing</code>과 구조가 동일합니다. 딥 네이비 색상은 브랜드의 독특한 추천 계층 선택입니다.</li>
 </ul>
-<p>**`card-cream-band`** — 따뜻한 막간 카드.</p>
+<p><strong><code>card-cream-band</code></strong> — 따뜻한 막간 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ``, 반올림 ``. 인디고/화이트 리듬을 따뜻함으로 풀어내는데 사용됩니다.</li>
+<li>배경 <code>{colors.canvas-cream}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.xxl}</code>, 반올림 <code>{rounded.lg}</code>. 인디고/화이트 리듬을 따뜻함으로 풀어내는데 사용됩니다.</li>
 </ul>
-<p>**`card-dashboard-mockup`** — 합성 대시보드/제품 UI 스크린샷.</p>
+<p><strong><code>card-dashboard-mockup</code></strong> — 합성 대시보드/제품 UI 스크린샷.</p>
 <ul>
-<li>배경 ``, 유형 ``(`tnum` 포함), 패딩 `` 24px, 반올림 `` 12px, 레벨 2 그림자. 코드 미리보기 + 대시보드 테이블 + 차트 카드 등 중첩된 미니 모형이 포함되는 경우가 많습니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 유형 <code>{typography.body-tabular}</code>(<code>tnum</code> 포함), 패딩 <code>{spacing.xl}</code> 24px, 반올림 <code>{rounded.lg}</code> 12px, 레벨 2 그림자. 코드 미리보기 + 대시보드 테이블 + 차트 카드 등 중첩된 미니 모형이 포함되는 경우가 많습니다.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 양식 필드.</p>
+<p><strong><code>text-input</code></strong> — 표준 양식 필드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(8px 12px), 반올림 `` 6px, 1px `` 테두리.</li>
-<li>포커스 상태 `text-input-focused`: 테두리가 ``로 교체됩니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.body-md}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>(8px 12px), 반올림 <code>{rounded.sm}</code> 6px, 1px <code>{colors.hairline-input}</code> 테두리.</li>
+<li>포커스 상태 <code>text-input-focused</code>: 테두리가 <code>{colors.primary}</code>로 교체됩니다.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**`nav-bar-on-mesh`** — 그래디언트 히어로 위에 떠 있는 상단 탐색.</p>
+<p><strong><code>nav-bar-on-mesh</code></strong> — 그래디언트 히어로 위에 떠 있는 상단 탐색.</p>
 <ul>
-<li>배경 ``(또는 스크롤에 따라 투명), 텍스트 ``, 패딩 ` `. 왼쪽의 로고 워드마크, 기본 탐색 센터, 오른쪽의 로그인 + 채워진 `button-primary-pill`.</li>
+<li>배경 <code>{colors.canvas}</code>(또는 스크롤에 따라 투명), 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.lg} {spacing.xl}</code>. 왼쪽의 로고 워드마크, 기본 탐색 센터, 오른쪽의 로그인 + 채워진 <code>button-primary-pill</code>.</li>
 </ul>
 <h4 class="md-h4">알약, 태그 및 칩</h4>
-<p>**`pill-tag-soft`** — 차분한 인디고 태그.</p>
+<p><strong><code>pill-tag-soft</code></strong> — 차분한 인디고 태그.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `4px 8px`, 반올림 ``.</li>
+<li>배경 <code>{colors.primary-bg-subdued-hover}</code>, 텍스트 <code>{colors.primary-deep}</code>, 유형 <code>{typography.micro-cap}</code>, 패딩 <code>4px 8px</code>, 반올림 <code>{rounded.pill}</code>.</li>
 </ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>**그라디언트 메쉬 배경** — 파스텔 크림 → 샤베트 오렌지 → 라벤더 → 남색 → 루비 핑크가 페이지 상단 1/3에서 수평으로 흐려지는 것을 멈춥니다. 평면 CSS 그라데이션이 아닌 SVG 또는 큰 배경 이미지로 구현됩니다(실제 메시에는 유기적인 얼룩 모양이 있습니다).</p>
-<p>**합성 대시보드 모형** — 다층 가짜 제품 UI 구성: 왼쪽의 IDE 패널, 대시보드 테이블 중앙, 오른쪽의 차트 카드, 모두 미묘한 레벨 2 그림자가 있는 `` 컨테이너 내부에서 소규모로 렌더링됩니다. 합성물은 브랜드에서 가장 많이 촬영되는 특징입니다.</p>
-<p>**표 형식 화폐 유형** — 화폐, 개수 또는 거래 값을 렌더링하는 모든 숫자는 `font-feature-settings: "tnum"`을 사용합니다. 금융 인프라 플랫폼이라는 브랜드의 조용한 신호입니다.</p>
-<p>**`link-on-light`** — 밝은 표면의 인라인 링크.</p>
+<p><strong>그라디언트 메쉬 배경</strong> — 파스텔 크림 → 샤베트 오렌지 → 라벤더 → 남색 → 루비 핑크가 페이지 상단 1/3에서 수평으로 흐려지는 것을 멈춥니다. 평면 CSS 그라데이션이 아닌 SVG 또는 큰 배경 이미지로 구현됩니다(실제 메시에는 유기적인 얼룩 모양이 있습니다).</p>
+<p><strong>합성 대시보드 모형</strong> — 다층 가짜 제품 UI 구성: 왼쪽의 IDE 패널, 대시보드 테이블 중앙, 오른쪽의 차트 카드, 모두 미묘한 레벨 2 그림자가 있는 <code>{rounded.lg}</code> 컨테이너 내부에서 소규모로 렌더링됩니다. 합성물은 브랜드에서 가장 많이 촬영되는 특징입니다.</p>
+<p><strong>표 형식 화폐 유형</strong> — 화폐, 개수 또는 거래 값을 렌더링하는 모든 숫자는 <code>font-feature-settings: &quot;tnum&quot;</code>을 사용합니다. 금융 인프라 플랫폼이라는 브랜드의 조용한 신호입니다.</p>
+<p><strong><code>link-on-light</code></strong> — 밝은 표면의 인라인 링크.</p>
 <ul>
-<li>텍스트 ``는 ``에서 렌더링되며 기본적으로 밑줄은 없습니다.</li>
+<li>텍스트 <code>{colors.primary}</code>는 <code>{typography.body-md}</code>에서 렌더링되며 기본적으로 밑줄은 없습니다.</li>
 </ul>
-<p>**`footer-light`** — 사이트 전체 바닥글.</p>
+<p><strong><code>footer-light</code></strong> — 사이트 전체 바닥글.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(64px 24px). 4~6개의 링크 그룹 열, 소셜 아이콘 및 작은 법적 행을 포함합니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink-mute}</code>, 유형 <code>{typography.caption}</code>, 패딩 <code>{spacing.huge} {spacing.xl}</code>(64px 24px). 4~6개의 링크 그룹 열, 소셜 아이콘 및 작은 법적 행을 포함합니다.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하세요</h4>
 <ul>
-<li>채워진 CTA 및 인라인 링크 강조를 위해 ``을 예약하세요. 밴드당 하나의 채워진 버튼으로 드물게 표시되어야 합니다.</li>
+<li>채워진 CTA 및 인라인 링크 강조를 위해 <code>{colors.primary}</code>을 예약하세요. 밴드당 하나의 채워진 버튼으로 드물게 표시되어야 합니다.</li>
 <li>모든 마케팅 영웅에게 그라디언트 메시를 적용합니다. 맨 캔버스의 영웅들은 브랜드에 맞지 않는 느낌을 받습니다.</li>
 <li>음수 문자 간격을 사용하여 가중치 300으로 디스플레이 계층을 렌더링합니다. 얇은 추적은 인쇄상의 서명입니다.</li>
-<li>모든 돈/숫자 셀에 `font-feature-settings: "tnum"`을(를) 사용하세요.</li>
-<li>본문 요소에 전역적으로 `font-feature-settings: "ss01"`을 적용합니다.</li>
+<li>모든 돈/숫자 셀에 <code>font-feature-settings: &quot;tnum&quot;</code>을(를) 사용하세요.</li>
+<li>본문 요소에 전역적으로 <code>font-feature-settings: &quot;ss01&quot;</code>을 적용합니다.</li>
 <li>모든 기능 설명을 합성된 제품 UI 모형과 결합합니다. 브랜드 주장은 "실제 제품을 보라" 입니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
 <li>디스플레이 무게를 300 이상으로 높이지 마십시오. 400에서는 브랜드의 편집 분위기가 무너집니다.</li>
 <li>문서화된 그라데이션 중지점(크림/오렌지/라벤더/인디고/루비/마젠타) 외부에 새 강조 색상을 추가하지 마세요.</li>
-<li>남색 ``을 본문 텍스트 색상으로 사용하지 마세요. 이는 본문 크기의 문자 색상이 아니라 CTA 및 링크 색상입니다.</li>
-<li>버튼 패딩을 `8px 16px` 아래로 축소하지 마세요. 꽉 끼는 알약은 브랜드 거래 느낌의 일부입니다.</li>
-<li>__CODEBCK_731___ 없이 머니 셀을 렌더링하지 마세요. 이는 조용한 금융 데이터 서명을 깨뜨립니다.</li>
+<li>남색 <code>{colors.primary}</code>을 본문 텍스트 색상으로 사용하지 마세요. 이는 본문 크기의 문자 색상이 아니라 CTA 및 링크 색상입니다.</li>
+<li>버튼 패딩을 <code>8px 16px</code> 아래로 축소하지 마세요. 꽉 끼는 알약은 브랜드 거래 느낌의 일부입니다.</li>
+<li><code>tnum</code> 없이 머니 셀을 렌더링하지 마세요. 이는 조용한 금융 데이터 서명을 깨뜨립니다.</li>
 <li>알약 모양을 둥근 직사각형 버튼으로 바꾸지 마세요.</li>
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 와이드 | ≥ 1440px | 전체 그래디언트 메쉬 가장자리에서 가장자리까지; 전체 규모의 대시보드 복합 |</p>
-<p>| 데스크탑 | 1024~1440px | 기본 콘텐츠 최대 너비; 가격 4-up |</p>
-<p>| 태블릿 | 768~1023px | 2인용 가격; 대시보드 복합이 2개의 패널로 단순화됨 |</p>
-<p>| 모바일 | _< 768px | Pricing 1-up; hamburger nav; display drops 56 → 36px |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>와이드</td><td>≥ 1440px</td><td>전체 그래디언트 메쉬 가장자리에서 가장자리까지; 전체 규모의 대시보드 복합</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>기본 콘텐츠 최대 너비; 가격 4-up</td></tr><tr><td>태블릿</td><td>768~1023px</td><td>2인용 가격; 대시보드 복합이 2개의 패널로 단순화됨</td></tr><tr><td>모바일</td><td>_&lt; 768px</td><td>Pricing 1-up; hamburger nav; display drops 56 → 36px</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>알약 버튼은 패딩 크기 조정을 통해 모바일에서 ≥ 40×40px에 도달합니다. 작은 화면에서는 WCAG AAA를 유지하기 위해 버튼 크기가 최대 44×44px입니다.</li>
@@ -496,14 +468,14 @@ footer a:hover{color:var(--text)}
 <li>가격 책정 계층은 4단계 → 2단계 → 1단계입니다.</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
-<p>제품 UI 합성은 주요 중단점에서 아트 디렉션 자르기와 함께 `srcset`을 사용합니다. 모바일 작물은 가장 실용적인 내부 패널에 중점을 둡니다. 데스크탑 크롭은 전체 다층 구성을 보여줍니다.</p>
+<p>제품 UI 합성은 주요 중단점에서 아트 디렉션 자르기와 함께 <code>srcset</code>을 사용합니다. 모바일 작물은 가장 실용적인 내부 패널에 중점을 둡니다. 데스크탑 크롭은 전체 다층 구성을 보여줍니다.</p>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요.</p>
-<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(``, `-pressed`, ``).</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md`을 실행합니다.</p>
+<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.primary}</code>, <code>{button-primary-pill}-pressed</code>, <code>{rounded.pill}</code>).</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
 <p>4. 새 변형을 별도의 항목으로 추가합니다.</p>
-<p>5. 기본 본문은 ``(15px)입니다. 돈/숫자 셀에는 _``을(를) 사용하세요.</p>
-<p>6. _`ss01`을 본문에 전체적으로 적용합니다. 숫자 콘텐츠에 요소당 `tnum`을 적용합니다.</p>
+<p>5. 기본 본문은 <code>{typography.body-md}</code>(15px)입니다. 돈/숫자 셀에는 _<code>{typography.body-tabular}</code>을(를) 사용하세요.</p>
+<p>6. _<code>ss01</code>을 본문에 전체적으로 적용합니다. 숫자 콘텐츠에 요소당 <code>tnum</code>을 적용합니다.</p>
 <p>7. 그라디언트 메쉬는 마케팅 영웅에게 있어서 타협할 수 없는 요소입니다. 맨 캔버스 영웅은 브랜드를 무너뜨립니다.</p></div>
     
   </div>
@@ -514,16 +486,14 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Stripe's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Stripe's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Stripe's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/nvidia">Nvidia Design System</a></li>
     <li><a href="/ko/companies/expo">Expo Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -546,8 +516,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Stripe", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Stripe에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Stripeへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -576,8 +546,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

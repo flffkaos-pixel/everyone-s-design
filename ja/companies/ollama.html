@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/ollama" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/ollama" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/ollama" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/ollama" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/ollama" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Ollama デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An almost defiantly minimal documentation-first system that treats the home page like a Markdown README — paper-white canvas, 36px center-aligned heading, a single black pill CTA, an inline terminal install snippet, and a hand-drawn llama mascot as the only ornamental element. No gradient, no hero photography, no marketing pyrotechnics. The chrome is a tiny utility palette of pure black, pure whit" data-ko="홈 페이지를 Markdown README처럼 처리하는 거의 도전적으로 최소한의 문서 중심 시스템 — 종이 흰색 캔버스, 36px 중앙 정렬 제목, 단일 검정색 알약 CTA, 인라인 터미널 설치 스니펫 및 손으로 그린 ​​라마 마스코트가 유일한 장식 요소입니다. 그라데이션도, 영웅 사진도, 마케팅 불꽃놀이도 없습니다. 크롬은 순수한 검정색, 순수한 흰색, 세 가지 중성 회색으로 구성된 작은 유틸리티 팔레트입니다. 모든 대화형 요소는 알약 모양으로 완전히 반올림됩니다(`{rounded.full}`). 타이포그래피는 제목의 경우 SF Pro Rounded이며 본문의 경우 시스템 산세, 코드의 경우 ui-monospace와 쌍을 이룹니다. 가격 책정 계층, FAQ 및 &quot;귀하의 데이터는 귀하의 것입니다&quot;는 모두 얇은" data-ja="ホーム ページを Markdown README のように扱う、ほぼ挑戦的な最小限のドキュメント優先システムです。紙のように白いキャンバス、36 ピクセルの中央揃えの見出し、単一の黒い錠剤 CTA、インライン ターミナルのインストール スニペット、および唯一の装飾要素としての手描きのラマ マスコットです。グラデーションもヒーロー写真もマーケティング用の花火もありません。クロムは、純粋な黒、純粋な白、および 3 つのニュートラル グレーからなる小さなユーティリティ パレットです。すべてのインタラクティブ要素は丸められて丸められます (`{rounded.full}`)。タイポグラフィは、見出しの SF Pro Rounded と、本文の system sans およびコードの ui-monospace の組み合わせです。価格帯、FAQ、および「データはあなたのもののまま」は、すべてが細い枠の">ホーム ページを Markdown README のように扱う、ほぼ挑戦的な最小限のドキュメント優先システムです。紙のように白いキャンバス、36 ピクセルの中央揃えの見出し、単一の黒い錠剤 CTA、インライン ターミナルのインストール スニペット、および唯一の装飾要素としての手描きのラマ マスコットです。グラデーションもヒーロー写真もマーケティング用の花火もありません。クロムは、純粋な黒、純粋な白、および 3 つのニュートラル グレーからなる小さなユーティリティ パレットです。すべてのインタラクティブ要素は丸められて丸められます (`{rounded.full}`)。タイポグラフィは、見出しの SF Pro Rounded と、本文の system sans およびコードの ui-monospace の組み合わせです。価格帯、FAQ、および「データはあなたのもののまま」は、すべてが細い枠の</p>
+    <p class="desc-text" data-lang-content data-en="An almost defiantly minimal documentation-first system that treats the home page like a Markdown README — paper-white canvas, 36px center-aligned heading, a single black pill CTA, an inline terminal install snippet, and a hand-drawn llama mascot as the only ornamental element. No gradient, no hero photography, no marketing pyrotechnics." data-ko="홈 페이지를 Markdown README처럼 처리하는 거의 도전적으로 최소한의 문서 중심 시스템 — 종이 흰색 캔버스, 36px 중앙 정렬 제목, 단일 검정색 알약 CTA, 인라인 터미널 설치 스니펫 및 손으로 그린 ​​라마 마스코트가 유일한 장식 요소입니다. 그라데이션도, 영웅 사진도, 마케팅 불꽃놀이도 없습니다. 크롬은 순수한 검정색, 순수한 흰색, 세 가지 중성 회색으로 구성된 작은 유틸리티 팔레트입니다. 모든 대화형 요소는 알약 모양으로 완전히 반올림됩니다({rounded.full}). 타이포그래피는 제목의 경우 SF Pro Rounded이며 본문의 경우 시스템 산세, 코드의 경우 ui-monospace와 쌍을 이룹니다." data-ja="ホーム ページを Markdown README のように扱う、ほぼ挑戦的な最小限のドキュメント優先システムです。紙のように白いキャンバス、36 ピクセルの中央揃えの見出し、単一の黒い錠剤 CTA、インライン ターミナルのインストール スニペット、および唯一の装飾要素としての手描きのラマ マスコットです。グラデーションもヒーロー写真もマーケティング用の花火もありません。クロムは、純粋な黒、純粋な白、および 3 つのニュートラル グレーからなる小さなユーティリティ パレットです。すべてのインタラクティブ要素は丸められて丸められます ({rounded.full})。タイポグラフィは、見出しの SF Pro Rounded と、本文の system sans およびコードの ui-monospace の組み合わせです。">ホーム ページを Markdown README のように扱う、ほぼ挑戦的な最小限のドキュメント優先システムです。紙のように白いキャンバス、36 ピクセルの中央揃えの見出し、単一の黒い錠剤 CTA、インライン ターミナルのインストール スニペット、および唯一の装飾要素としての手描きのラマ マスコットです。グラデーションもヒーロー写真もマーケティング用の花火もありません。クロムは、純粋な黒、純粋な白、および 3 つのニュートラル グレーからなる小さなユーティリティ パレットです。すべてのインタラクティブ要素は丸められて丸められます ({rounded.full})。タイポグラフィは、見出しの SF Pro Rounded と、本文の system sans およびコードの ui-monospace の組み合わせです。</p>
   </div>
 </header>
 
@@ -282,292 +287,262 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>Ollama のサイトは、AI ツール分野で最も積極的に設計が不十分なマーケティング領域であり、それが重要な点です。このホームページは、慎重にレンダリングされた Markdown README のように見えます。36 ピクセルの中央揃えの見出しが、ソフト グレーの錠剤内のインライン `curl` インストール スニペットの上に配置され、単一の黒い「ダウンロード」CTA、および唯一の装飾として手描きのラマ マスコットが表示されます。それ以外のすべて - 作業を自動化するブロック、「ローカルで開始し、クラウドを拡張する」。価格ペア、「あなたのデータはあなたのものです」保証ストリップ、__CODEBCK_720___ の FAQ ウォール — 散文を運ぶ静かな__CODEBCK_722___ と同じ紙のように白いキャンバス (``) に置かれています。システムはドキュメントであり、ドキュメントはシステムです。</p>
-<p>デザイン哲学は幾何学的です。すべてのインタラクティブな要素は__CODEBCK_723___ (9999ピクセル)、ボタン、検索ピル、インストールスニペットピル、テキスト入力、ターミナル信号機のドットなどに集約されます。ラマ以外には装飾的なドロップ シャドウ、グラデーション、ヒーローのイラストはありません。カード (__CODEBCK_724___ のレアなカード) は、ソフト `` (12 ピクセル) と 1 ピクセルのヘアラインを使用します。システム全体で唯一反転した瞬間は、暗い「最大」価格帯 (白い文字の ``) です。これは、注意深くフラットなレイアウトの中で唯一注目を集める面として機能します。</p>
-<p>タイポグラフィは、SF Pro Rounded (表示見出し、ウェイト 500 ～ 600) と、本文のオペレーティング システムのデフォルトのサンズ (`ui-sans-serif`)、およびコードの `ui-monospace` を組み合わせます。見出し面の丸みは、クロムが持つ唯一の「個性」です。装飾的ではなく、__CODEBCK_729___ ボタンのジオメトリを優しく反映しています。</p>
-<p>**主な特徴:**</p>
+<p>Ollama のサイトは、AI ツール分野で最も積極的に設計が不十分なマーケティング領域であり、それが重要な点です。このホームページは、慎重にレンダリングされた Markdown README のように見えます。36 ピクセルの中央揃えの見出しが、ソフト グレーの錠剤内のインライン <code>curl</code> インストール スニペットの上に配置され、単一の黒い「ダウンロード」CTA、および唯一の装飾として手描きのラマ マスコットが表示されます。それ以外のすべて - 作業を自動化するブロック、「ローカルで開始し、クラウドを拡張する」。価格ペア、「あなたのデータはあなたのものです」保証ストリップ、<code>/pricing</code> の FAQ ウォール — 散文を運ぶ静かな<code>{colors.canvas}</code> と同じ紙のように白いキャンバス (<code>{colors.body}</code>) に置かれています。システムはドキュメントであり、ドキュメントはシステムです。</p>
+<p>デザイン哲学は幾何学的です。すべてのインタラクティブな要素は<code>{rounded.full}</code> (9999ピクセル)、ボタン、検索ピル、インストールスニペットピル、テキスト入力、ターミナル信号機のドットなどに集約されます。ラマ以外には装飾的なドロップ シャドウ、グラデーション、ヒーローのイラストはありません。カード (<code>/pricing</code> のレアなカード) は、ソフト <code>{rounded.lg}</code> (12 ピクセル) と 1 ピクセルのヘアラインを使用します。システム全体で唯一反転した瞬間は、暗い「最大」価格帯 (白い文字の <code>{colors.surface-dark}</code>) です。これは、注意深くフラットなレイアウトの中で唯一注目を集める面として機能します。</p>
+<p>タイポグラフィは、SF Pro Rounded (表示見出し、ウェイト 500 ～ 600) と、本文のオペレーティング システムのデフォルトのサンズ (<code>ui-sans-serif</code>)、およびコードの <code>ui-monospace</code> を組み合わせます。見出し面の丸みは、クロムが持つ唯一の「個性」です。装飾的ではなく、<code>{rounded.full}</code> ボタンのジオメトリを優しく反映しています。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>白紙 `` 端から端まで、表面の切り替えなし — ページ全体が 1 枚の連続したシート</li>
-<li>中央揃えのヒーローと__CODEBCK_731___ SF Pro 丸い見出し、眉なし、ラマの下の小さな「Power OpenClaw with Ollama」の線を超える小見出しなし</li>
-<li>どこでもピル ジオメトリ: すべてのボタンとピル入力は `` です。カードは__CODEBCK_733___を使用します。セクション区切り以外に鋭角なものはありません</li>
-<li>単色 CTA システム: ピュア ブラック `` 錠剤はあらゆるアクションを実行します。価格カード内の「Get Pro」/「Get Max」のみがバリエーション</li>
-<li>インライン `curl` インストール スニペットは、__CODEBCK_736___ を使用して錠剤としてレンダリングされます。最も特徴的な要素であり、ヒーローの見出しの直下にあります</li>
-<li>macOS 信号機ドットとインライン__CODEBCK_737___ の例を含むターミナル モックアップ カード — ホームページの唯一の「製品プレビュー」</li>
-<li>最上位の「Max」プランの反転ダーク__CODEBCK_738___、ページごとに 1 回だけフラット ホワイト リズムを破る</li>
+<li>白紙 <code>{colors.canvas}</code> 端から端まで、表面の切り替えなし — ページ全体が 1 枚の連続したシート</li>
+<li>中央揃えのヒーローと<code>{typography.display-xl}</code> SF Pro 丸い見出し、眉なし、ラマの下の小さな「Power OpenClaw with Ollama」の線を超える小見出しなし</li>
+<li>どこでもピル ジオメトリ: すべてのボタンとピル入力は <code>{rounded.full}</code> です。カードは<code>{rounded.lg}</code>を使用します。セクション区切り以外に鋭角なものはありません</li>
+<li>単色 CTA システム: ピュア ブラック <code>{colors.primary}</code> 錠剤はあらゆるアクションを実行します。価格カード内の「Get Pro」/「Get Max」のみがバリエーション</li>
+<li>インライン <code>curl</code> インストール スニペットは、<code>{typography.code-md}</code> を使用して錠剤としてレンダリングされます。最も特徴的な要素であり、ヒーローの見出しの直下にあります</li>
+<li>macOS 信号機ドットとインライン<code>ollama launch openclaw</code> の例を含むターミナル モックアップ カード — ホームページの唯一の「製品プレビュー」</li>
+<li>最上位の「Max」プランの反転ダーク<code>{component.pricing-card-dark}</code>、ページごとに 1 回だけフラット ホワイト リズムを破る</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> **ソース ページ:** `/` (ホーム) および `/pricing`。 Chrome パレットは両方とも同一であり、コンテンツのみが異なります。</p>
+<p>> <strong>ソース ページ:</strong> <code>/</code> (ホーム) および <code>/pricing</code>。 Chrome パレットは両方とも同一であり、コンテンツのみが異なります。</p>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>**ピュア ブラック** (`` — ``): ブランド。すべてのプライマリ CTA、すべての黒い錠剤、ナビゲーション内のすべてのリンク、すべての固体アイコン。他に「ブランドカラー」はありません。</li>
-<li>**インクディープ** (`` — ``): 主要錠剤のプレス状態の黒 — 純粋より 1 ノッチ低い。</li>
+<li><strong>ピュア ブラック</strong> (<code>{colors.primary}</code> — <code>#000000</code>): ブランド。すべてのプライマリ CTA、すべての黒い錠剤、ナビゲーション内のすべてのリンク、すべての固体アイコン。他に「ブランドカラー」はありません。</li>
+<li><strong>インクディープ</strong> (<code>{colors.ink-deep}</code> — <code>#090909</code>): 主要錠剤のプレス状態の黒 — 純粋より 1 ノッチ低い。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — ``): ページ自体。 システム内のほぼすべてのサーフェス。</li>
-<li>**ソフト サーフェス** (`` — ``): インストール スニペット ピルの背景、検索ピル、セカンダリ チップの背景、必要な場所に交互に行を塗りつぶします。</li>
-<li>**Surface Dark** (`` — ``): ダーク色の「Max」価格設定カードとダーク色の CTA ストリップ。システム内の単一の反転サーフェス。</li>
-<li>**ヘアライン** (`` — ``): 1 ピクセルのカード境界線、フッター上の区切り線、FAQ 行間の区切り線。</li>
-<li>**強いヘアライン** (`` — ``): 追加の分離が必要な場合 (例: 無関係な FAQ グループ間など)、まれにわずかに強い分割線。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): ページ自体。 システム内のほぼすべてのサーフェス。</li>
+<li><strong>ソフト サーフェス</strong> (<code>{colors.surface-soft}</code> — <code>#fafafa</code>): インストール スニペット ピルの背景、検索ピル、セカンダリ チップの背景、必要な場所に交互に行を塗りつぶします。</li>
+<li><strong>Surface Dark</strong> (<code>{colors.surface-dark}</code> — <code>#171717</code>): ダーク色の「Max」価格設定カードとダーク色の CTA ストリップ。システム内の単一の反転サーフェス。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — <code>#e5e5e5</code>): 1 ピクセルのカード境界線、フッター上の区切り線、FAQ 行間の区切り線。</li>
+<li><strong>強いヘアライン</strong> (<code>{colors.hairline-strong}</code> — <code>#d4d4d4</code>): 追加の分離が必要な場合 (例: 無関係な FAQ グループ間など)、まれにわずかに強い分割線。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — ``): すべての見出し、プライマリ ナビゲーション リンク、ライト サーフェス上のボタン テキスト、価格設定カードの価格。</li>
-<li>**Charcoal** (`` — ``): リスト項目のテキストと無効状態のセカンダリ コピー。</li>
-<li>**本体** (`` — ``): 段落コピー、FAQ 回答、フッター リンク テキストのデフォルトの本体色 — 純粋な黒の次にシステムで最も使用されるテキストの色。</li>
-<li>**ミュート** (`` — ``): キャプション テキスト、端末モックアップ内のコマンド ライン「コメント」グレー、最も強調度の低いユーティリティ テキスト。</li>
-<li>**オンダーク** (`` — ``): ``.</li> のプライマリ テキスト
-<li>**ダークミュート時** (`` — `rgba(255,255,255,0.7)`): ダーク「Max」価格カード内のセカンダリ コピー。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#000000</code>): すべての見出し、プライマリ ナビゲーション リンク、ライト サーフェス上のボタン テキスト、価格設定カードの価格。</li>
+<li><strong>Charcoal</strong> (<code>{colors.charcoal}</code> — <code>#525252</code>): リスト項目のテキストと無効状態のセカンダリ コピー。</li>
+<li><strong>本体</strong> (<code>{colors.body}</code> — <code>#737373</code>): 段落コピー、FAQ 回答、フッター リンク テキストのデフォルトの本体色 — 純粋な黒の次にシステムで最も使用されるテキストの色。</li>
+<li><strong>ミュート</strong> (<code>{colors.mute}</code> — <code>#a3a3a3</code>): キャプション テキスト、端末モックアップ内のコマンド ライン「コメント」グレー、最も強調度の低いユーティリティ テキスト。</li>
+<li><strong>オンダーク</strong> (<code>{colors.on-dark}</code> — <code>#ffffff</code>): <code>{colors.surface-dark}</code>. のプライマリ テキスト
+</li><li><strong>ダークミュート時</strong> (<code>{colors.on-dark-mute}</code> — <code>rgba(255,255,255,0.7)</code>): ダーク「Max」価格カード内のセカンダリ コピー。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <p>_このシステムには、公開マーケティング画面に事実上、エラー/成功/警告パレットがありません。検証状態も、破壊的なフローも、バナーもありません。唯一の「意味のある」色は、端末モックアップ内の macOS 端末信号機です:</p>
 <ul>
-<li>**ターミナルレッド** (`` — ``): ウィンドウを閉じるドット。</li>
-<li>**ターミナルイエロー** (`` — ``): ドットを最小化します。</li>
-<li>**ターミナル グリーン** (`` — ``): ズーム ドット。</li>
+<li><strong>ターミナルレッド</strong> (<code>{colors.terminal-red}</code> — <code>#ff5f56</code>): ウィンドウを閉じるドット。</li>
+<li><strong>ターミナルイエロー</strong> (<code>{colors.terminal-yellow}</code> — <code>#ffbd2e</code>): ドットを最小化します。</li>
+<li><strong>ターミナル グリーン</strong> (<code>{colors.terminal-green}</code> — <code>#27c93f</code>): ズーム ドット。</li>
 </ul>
-<p>これらは__CODEBCK_774___内にのみ表示され、他の用途には使用できません。</p>
+<p>これらは<code>{component.terminal-card}</code>内にのみ表示され、他の用途には使用できません。</p>
 <h4 class="md-h4">フォーカス</h4>
 <ul>
-<li>**フォーカス リング** (`` — `rgba(59,130,246,0.5)`): インタラクティブ要素の周囲にある半透明の青いブラウザーのデフォルトのフォーカス リング。システム内で唯一の青色。</li>
+<li><strong>フォーカス リング</strong> (<code>{colors.focus-ring}</code> — <code>rgba(59,130,246,0.5)</code>): インタラクティブ要素の周囲にある半透明の青いブラウザーのデフォルトのフォーカス リング。システム内で唯一の青色。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
 <ul>
-<li>_**SF Pro Rounded** (表示見出し) — Apple の丸みを帯びた幾何学的サン、__CODEBCK_777___ (36 ピクセル) から `` (24 ピクセル) までの見出しにウェイト 500 および 600 で使用されます。 `system-ui` → `-apple-system`.</li> にフォールバックします
-<li>**ui-sans-serif** (本文、リンク、ボタン、キャプション) — オペレーティング システムのデフォルトのサンセリフ。すべての非表示テキストの役割を 12 ～ 20 ピクセルで実行します。 `system-ui` およびプラットフォーム絵文字ファミリー</li> を介してフォールバックします。
-<li>**ui-monospace** (コード、インストール スニペット、コマンド タグ) — OS のデフォルトの等幅。端末モックアップ、インライン `curl` インストール ピル、および任意のインライン `` 形式の内部で使用されます。 SFMono- Regular → Menlo → Monaco → Consolas に戻ります。</li>
+<li><strong>SF Pro Rounded</strong> (表示見出し) — Apple の丸みを帯びた幾何学的サン、<code>{typography.display-xl}</code> (36 ピクセル) から <code>{typography.heading-lg}</code> (24 ピクセル) までの見出しにウェイト 500 および 600 で使用されます。 <code>system-ui</code> → <code>-apple-system</code>. にフォールバックします
+</li><li><strong>ui-sans-serif</strong> (本文、リンク、ボタン、キャプション) — オペレーティング システムのデフォルトのサンセリフ。すべての非表示テキストの役割を 12 ～ 20 ピクセルで実行します。 <code>system-ui</code> およびプラットフォーム絵文字ファミリー を介してフォールバックします。
+</li><li><strong>ui-monospace</strong> (コード、インストール スニペット、コマンド タグ) — OS のデフォルトの等幅。端末モックアップ、インライン <code>curl</code> インストール ピル、および任意のインライン <code>&lt;code&gt;</code> 形式の内部で使用されます。 SFMono- Regular → Menlo → Monaco → Consolas に戻ります。</li>
 </ul>
 <p>SF Pro の丸みを帯びたディスプレイ + ボディを持たないシステム + システムのモノラル コードの組み合わせは、意図的に「純正 Apple」です。デザイン上の決定は、タイポグラフィーの決定を行わないことです。ブランドの表示面は、システムのドキュメントの雰囲気と競合します。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 36ピクセル | 500 | 1.11 | 0 |ヒーロー見出し (「オープン モデルを使用して構築する最も簡単な方法」) |</p>
-<p>| `` | 30ピクセル | 500 | 1.2 | 0 |主要セクションの見出し (「価格」、「よくある質問」) |</p>
-<p>| `` | 24ピクセル | 600 | 1.33 | 0 |本文内のセクションの小見出し (「作業を自動化する」、「ローカルで開始。クラウドを拡張する。」) |</p>
-<p>| `` | 20ピクセル | 500 | 1.4 | 0 |価格帯名 (「Free」、「Pro」、「Max」)、カード タイトル |</p>
-<p>| `` | 18ピクセル | 500 | 1.56 | 0 |よくある質問の質問ラベル、カード内のサブタイトル |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0 |デフォルトの本文、FAQ の回答、段落のコピー |</p>
-<p>| `` | 16ピクセル | 500 | 1.5 | 0 |インライン強調、プライマリ ナビゲーション リンク |</p>
-<p>| `` | 14ピクセル | 400 | 1.43 | 0 |機能箇条書き (「データセンターグレードのハードウェアで大規模なモデルにアクセス」)、フッター リンク |</p>
-<p>| `` | 14ピクセル | 500 | 1.43 | 0 |ボタン ラベル、価格カードの眉毛 (「難しいタスクをより速く解決する」) |</p>
-<p>| `` | 12ピクセル | 400 | 1.33 | 0 |フッターの著作権行、最小のメタ テキスト |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0 |インストール スニペット `curl` 行、ターミナル内コマンド |</p>
-<p>| `` | 14ピクセル | 400 | 1.43 | 0 |ターミナル出力ライン、インライン `` チップ |</p>
-<p>| `` | 14ピクセル | 500 | 1 | 0 |システム全体のすべてのボタンのラベル |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>36ピクセル</td><td>500</td><td>1.11</td><td>0</td><td>ヒーロー見出し (「オープン モデルを使用して構築する最も簡単な方法」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>30ピクセル</td><td>500</td><td>1.2</td><td>0</td><td>主要セクションの見出し (「価格」、「よくある質問」)</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>24ピクセル</td><td>600</td><td>1.33</td><td>0</td><td>本文内のセクションの小見出し (「作業を自動化する」、「ローカルで開始。クラウドを拡張する。」)</td></tr><tr><td><code>{typography.heading-md}</code></td><td>20ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>価格帯名 (「Free」、「Pro」、「Max」)、カード タイトル</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>18ピクセル</td><td>500</td><td>1.56</td><td>0</td><td>よくある質問の質問ラベル、カード内のサブタイトル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>デフォルトの本文、FAQ の回答、段落のコピー</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16ピクセル</td><td>500</td><td>1.5</td><td>0</td><td>インライン強調、プライマリ ナビゲーション リンク</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.43</td><td>0</td><td>機能箇条書き (「データセンターグレードのハードウェアで大規模なモデルにアクセス」)、フッター リンク</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>14ピクセル</td><td>500</td><td>1.43</td><td>0</td><td>ボタン ラベル、価格カードの眉毛 (「難しいタスクをより速く解決する」)</td></tr><tr><td><code>{typography.caption-sm}</code></td><td>12ピクセル</td><td>400</td><td>1.33</td><td>0</td><td>フッターの著作権行、最小のメタ テキスト</td></tr><tr><td><code>{typography.code-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>インストール スニペット <code>curl</code> 行、ターミナル内コマンド</td></tr><tr><td><code>{typography.code-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.43</td><td>0</td><td>ターミナル出力ライン、インライン <code>&lt;code&gt;</code> チップ</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>500</td><td>1</td><td>0</td><td>システム全体のすべてのボタンのラベル</td></tr></tbody></table>
 <h4 class="md-h4">原則_</h4>
 <p>タイポグラフィは、平らな白いキャンバス上で小さいサイズでも読みやすいように作成されています。 SF Pro Rounded の見出し面の柔らかい端子は、ブランド表現のほぼすべてを行っています。 20px 未満のものはすべてオペレーティング システムのデフォルトの sans に折りたたまれ、docs.ollama.com および Ollama CLI 独自のヘルプ テキストがターミナルに表示される方法と同じように表示されます。文字間隔の変化、表示のみのウェイト、斜体はほとんどなく、見出しと本文の比率が緊密に圧縮されている (36 → 30 → 24 → 20 → 16) ため、ページはマーケティング ピラミッドではなく、単一の読みやすい列として読み取れます。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>SF Pro Rounded は Apple ライセンスを取得しており、macOS/iOS でのみ出荷されます。他のシステムでは、__CODEBCK_799___ (プラットフォームに応じて Segoe UI / Roboto / DejaVu Sans) に戻ります。Ollama は、Windows/Linux では見出しの面が若干異なって見えることを明示的に受け入れています。最も近いオープンソースの代替物は **Nunito** (丸みを帯びた幾何学模様、重み 500/600) です。ボディの面の場合、**Inter** は `system-ui` でレンダリングされたメトリクスにほぼ完全に一致します。 コードについては、**JetBrains Mono** または **Fira Code** が `ui-monospace`.</p> の正規のオープンソース代替品です。
+<p>SF Pro Rounded は Apple ライセンスを取得しており、macOS/iOS でのみ出荷されます。他のシステムでは、<code>system-ui</code> (プラットフォームに応じて Segoe UI / Roboto / DejaVu Sans) に戻ります。Ollama は、Windows/Linux では見出しの面が若干異なって見えることを明示的に受け入れています。最も近いオープンソースの代替物は <strong>Nunito</strong> (丸みを帯びた幾何学模様、重み 500/600) です。ボディの面の場合、<strong>Inter</strong> は <code>system-ui</code> でレンダリングされたメトリクスにほぼ完全に一致します。 コードについては、<strong>JetBrains Mono</strong> または <strong>Fira Code</strong> が <code>ui-monospace</code>.</p> の正規のオープンソース代替品です。
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位:** 8 ピクセル (インライン ギャップが狭い場合は、より細かい 2/4/6 ピクセルのステップが利用可能)</li>
-<li>**トークン (前付):** `` (2px) · `` (4px) · `` (8px) · `` (12px) · `` (16px) · `` (24 ピクセル) · `` (32 ピクセル) · `` (88 ピクセル)</li>
-<li>**ユニバーサル セクション リズム:** すべてのページは、主要なコンテンツ ブロック間の垂直ギャップとして `` (88 ピクセル) を使用します (ヒーロー → 自動化 → ローカル/スケール クラウドの開始 → データは自分のもののまま → スタート フッター呼び出し)。これはシステム内で単一の最大の間隔トークンであり、広く使用されています。</li>
-<li>**カードの内部パディング:** 価格カードは全体的に `` (32 ピクセル) に配置されます。 FAQ 行では、水平方向のパディングなしで垂直方向に `` (16 ピクセル) を使用します。</li>
+<li><strong>基本単位:</strong> 8 ピクセル (インライン ギャップが狭い場合は、より細かい 2/4/6 ピクセルのステップが利用可能)</li>
+<li><strong>トークン (前付):</strong> <code>{spacing.xxs}</code> (2px) · <code>{spacing.xs}</code> (4px) · <code>{spacing.sm}</code> (8px) · <code>{spacing.md}</code> (12px) · <code>{spacing.lg}</code> (16px) · <code>{spacing.xl}</code> (24 ピクセル) · <code>{spacing.xxl}</code> (32 ピクセル) · <code>{spacing.section}</code> (88 ピクセル)</li>
+<li><strong>ユニバーサル セクション リズム:</strong> すべてのページは、主要なコンテンツ ブロック間の垂直ギャップとして <code>{spacing.section}</code> (88 ピクセル) を使用します (ヒーロー → 自動化 → ローカル/スケール クラウドの開始 → データは自分のもののまま → スタート フッター呼び出し)。これはシステム内で単一の最大の間隔トークンであり、広く使用されています。</li>
+<li><strong>カードの内部パディング:</strong> 価格カードは全体的に <code>{spacing.xxl}</code> (32 ピクセル) に配置されます。 FAQ 行では、水平方向のパディングなしで垂直方向に <code>{spacing.lg}</code> (16 ピクセル) を使用します。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**最大幅:** ホーム ページのコンテンツ列は約 720 ピクセル (ページ全体が 1 つの狭い読み取り列としてレイアウトされ、特定のセクション内でオプションの 2 列に分割されます)。</li>
-<li>**価格表:** デスクトップでは最大コンテンツ幅が 960 ピクセル以下の 3 枚構成のカード。 768 ピクセル未満で 1 アップに折りたたまれます。</li>
-<li>**作業分割の自動化:** デスクトップ 50/50 左テキスト / 右端末モックアップ。モバイルはテキストの下にターミナルを置いて垂直にスタックされます。</li>
-<li>**FAQ:** 単一列の積み上げ行、720 ピクセルのコンテンツ列内で全幅。</li>
-<li>**フッター:** 小さな本文リンクの 1 行、デスクトップでは中央揃え、狭い画面では 2 行に折り返されます。</li>
+<li><strong>最大幅:</strong> ホーム ページのコンテンツ列は約 720 ピクセル (ページ全体が 1 つの狭い読み取り列としてレイアウトされ、特定のセクション内でオプションの 2 列に分割されます)。</li>
+<li><strong>価格表:</strong> デスクトップでは最大コンテンツ幅が 960 ピクセル以下の 3 枚構成のカード。 768 ピクセル未満で 1 アップに折りたたまれます。</li>
+<li><strong>作業分割の自動化:</strong> デスクトップ 50/50 左テキスト / 右端末モックアップ。モバイルはテキストの下にターミナルを置いて垂直にスタックされます。</li>
+<li><strong>FAQ:</strong> 単一列の積み上げ行、720 ピクセルのコンテンツ列内で全幅。</li>
+<li><strong>フッター:</strong> 小さな本文リンクの 1 行、デスクトップでは中央揃え、狭い画面では 2 行に折り返されます。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>ホワイトスペースはレイアウト全体です。セクションは 88 ピクセルの真っ白な空間で区切られており、装飾的な仕切りや色付きの帯は決してありません。セクション内では、コンテンツは、装飾的なコラム、コールアウト ボックス、持ち上げられたカードのない、タイトな読み取りコラムに配置されます。このサイトはページを長い形式の Markdown ドキュメントとして扱い、セクション間の空気は Markdown ソースの空行に相当します。</p>
 <h3 class="md-h3">標高と深度</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 — フラット |境界線も影もありません |ヒーロー、仕事を自動化、データは自分のもののまま、フッター — ページ全体での主要な扱い |</p>
-<p>| 1 — ヘアラインの境界線 | 1px ソリッド `` |価格カード、FAQ 行区切り、端子モックアップ カード |</p>
-<p>| 2 — 反転ダーク | `` 記入 |ダークな「Max」価格設定カードとダークな CTA ストリップ — システムの唯一の「エレベーテッド」サーフェスでは、影ではなく色が使用されます |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 — フラット</td><td>境界線も影もありません</td><td>ヒーロー、仕事を自動化、データは自分のもののまま、フッター — ページ全体での主要な扱い</td></tr><tr><td>1 — ヘアラインの境界線</td><td>1px ソリッド <code>{colors.hairline}</code></td><td>価格カード、FAQ 行区切り、端子モックアップ カード</td></tr><tr><td>2 — 反転ダーク</td><td><code>{colors.surface-dark}</code> 記入</td><td>ダークな「Max」価格設定カードとダークな CTA ストリップ — システムの唯一の「エレベーテッド」サーフェスでは、影ではなく色が使用されます</td></tr></tbody></table>
 <p>_システムにはドロップ シャドウの標高がまったくありません。何も持ち上げず、何も浮かず、何も重ねません。髪の生え際の境界線を超える唯一の奥行きの手がかりは、注意を引くために最上位の価格カードで使用されている単一の暗い表面です。</p>
 <h4 class="md-h4">装飾の深さ_</h4>
 <p>_このサイトには、伝統的な意味での装飾的な深さは事実上ゼロです。 「深さ」は完全に 2 つの繰り返しデバイスから生まれます:</p>
 <ul>
-<li>**手描きのラマ マスコット** — ヒーローの上部に 1 回、各価格設定カードの上部に 1 回、「データはあなたのものです」セクションの鍵アイコンの横に 1 回表示されます。 これはシステム内の唯一のイラストです。</li>
-<li>**単一の線で描かれた鍵アイコン** — データ プライバシー セクションで使用されます。ストロークのみ、塗りつぶしなし、__CODEBCK_815___.</li> で描画
-</ul>
+<li><strong>手描きのラマ マスコット</strong> — ヒーローの上部に 1 回、各価格設定カードの上部に 1 回、「データはあなたのものです」セクションの鍵アイコンの横に 1 回表示されます。 これはシステム内の唯一のイラストです。</li>
+<li><strong>単一の線で描かれた鍵アイコン</strong> — データ プライバシー セクションで使用されます。ストロークのみ、塗りつぶしなし、<code>{colors.ink}</code>. で描画
+</li></ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 0ピクセル |ナビゲーション、フッター、FAQ 行分割線 - フラットな構造線 |</p>
-<p>| `` | 6ピクセル |インライン コード チップ、コマンド タグ |</p>
-<p>| `` | 8ピクセル |まれな中程度の半径のサーフェス (ドロップダウン パネルなど) |</p>
-<p>| `` | 12ピクセル |価格表、端末モックアップ カード |</p>
-<p>| `` | 9999ピクセル |すべてのボタン、すべてのピル入力、インストール スニペット ピル、検索ピル、信号機のドット |</p>
-<p>主要な形状ボキャブラリーは 2 つの値だけです。すべてのインタラクティブな錠剤 (``) と、システム内のいくつかのカードの 12 ピクセル (``) です。中程度の半径の「ソフト カード」はありません。表面は錠剤か、意図的に柔らかいと読めるほど大きな角を持つ長方形のいずれかです。</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>ナビゲーション、フッター、FAQ 行分割線 - フラットな構造線</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>インライン コード チップ、コマンド タグ</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>まれな中程度の半径のサーフェス (ドロップダウン パネルなど)</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>価格表、端末モックアップ カード</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>すべてのボタン、すべてのピル入力、インストール スニペット ピル、検索ピル、信号機のドット</td></tr></tbody></table>
+<p>主要な形状ボキャブラリーは 2 つの値だけです。すべてのインタラクティブな錠剤 (<code>{rounded.full}</code>) と、システム内のいくつかのカードの 12 ピクセル (<code>{rounded.lg}</code>) です。中程度の半径の「ソフト カード」はありません。表面は錠剤か、意図的に柔らかいと読めるほど大きな角を持つ長方形のいずれかです。</p>
 <h4 class="md-h4">写真の幾何学</h4>
 <p>写真撮影はありません。画像のような要素は次のとおりです:</p>
 <ul>
-<li>**ラマ マスコット** — 手描きの線画、ヒーローでは約 80 ～ 120 ピクセル、価格設定カードの眉毛アイコンとして表示される場合は約 32 ～ 48 ピクセル。</li>
-<li>**鍵アイコン** — プライバシー セクションの一筆書きの線画。</li>
-<li>**macOS 信号機のドット** — 端末モックアップ カード内の 12 ピクセル (``) の 3 つの塗りつぶされた円。</li>
+<li><strong>ラマ マスコット</strong> — 手描きの線画、ヒーローでは約 80 ～ 120 ピクセル、価格設定カードの眉毛アイコンとして表示される場合は約 32 ～ 48 ピクセル。</li>
+<li><strong>鍵アイコン</strong> — プライバシー セクションの一筆書きの線画。</li>
+<li><strong>macOS 信号機のドット</strong> — 端末モックアップ カード内の 12 ピクセル (<code>{rounded.full}</code>) の 3 つの塗りつぶされた円。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
-<p>> **システム ポリシーごとにホバー状態は文書化されていません**。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</p>
+<p>> <strong>システム ポリシーごとにホバー状態は文書化されていません</strong>。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — ユニバーサル Ollama CTA</p>
+<p><strong><code>button-primary</code></strong> — ユニバーサル Ollama CTA</p>
 <ul>
-<li>背景__CODEBCK_825___、テキスト__CODEBCK_826___、入力__CODEBCK_827___、パディング__CODEBCK_828___、高さ__CODEBCK_829___、丸め__CODEBCK_830___.</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button-md}</code>、パディング<code>8px 20px</code>、高さ<code>36px</code>、丸め<code>{rounded.full}</code>.</li>
 <li>「ダウンロード」(上部ナビゲーション)、「サインイン」(上部ナビゲーション、ダウンロードと組み合わせ)、「アカウントの作成」、「Pro を取得」、「Max を取得」など、システム内のすべての主要なアクションに使用されます。</li>
-<li>押された状態は__CODEBCK_831___にあります — バックグラウンドは__CODEBCK_832___に下がります。</li>
+<li>押された状態は<code>button-primary-active</code>にあります — バックグラウンドは<code>{colors.ink-deep}</code>に下がります。</li>
 </ul>
-<p>**`button-secondary`** — ライト キャンバス上のアウトライン代替案</p>
+<p><strong><code>button-secondary</code></strong> — ライト キャンバス上のアウトライン代替案</p>
 <ul>
-<li>背景__CODEBCK_834___、テキスト__CODEBCK_835___、1ピクセル単色__CODEBCK_836___、タイプ__CODEBCK_837___、パディング__CODEBCK_838___、高さ__CODEBCK_839___、丸め__CODEBCK_840___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセル単色<code>{colors.hairline-strong}</code>、タイプ<code>{typography.button-md}</code>、パディング<code>8px 20px</code>、高さ<code>36px</code>、丸め<code>{rounded.full}</code>.</li>
 <li>二次アフォーダンスとして使用 — 例: 上部ナビゲーションの「サインイン」ピルを黒色の「ダウンロード」ピルと組み合わせた場合、コンパクトな形式の「もっとアプリを見る→」矢印リンク。</li>
 </ul>
-<p>_**`button-pill-on-dark`** — 暗い表面に白い錠剤</p>
+<p><strong><code>button-pill-on-dark</code></strong> — 暗い表面に白い錠剤</p>
 <ul>
-<li>背景__CODEBCK_842___、テキスト__CODEBCK_843___、入力__CODEBCK_844___、丸め__CODEBCK_845___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.button-md}</code>、丸め<code>{rounded.full}</code>.</li>
 <li>暗い「Max」価格設定カード内に「Get Max」CTA として配置されます。標準のプライマリを反転して、暗いカード自体が視覚的なアンカーとなり、白い錠剤が CTA として読み取られます。</li>
 </ul>
-<p>**`button-disabled`**</p>
+<p><strong><code>button-disabled</code></strong></p>
 <ul>
-<li>背景__CODEBCK_847___、テキスト__CODEBCK_848___、丸みを帯びた__CODEBCK_849___ - フラットなソフトグレー。</li>
+<li>背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.mute}</code>、丸みを帯びた<code>{rounded.full}</code> - フラットなソフトグレー。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>_**`search-pill`** + **`search-pill-focused`**</p>
+<p><strong><code>search-pill</code></strong> + <strong><code>search-pill-focused</code></strong></p>
 <ul>
-<li>デフォルト: 背景__CODEBCK_852___、テキスト__CODEBCK_853___、入力__CODEBCK_854___、パディング__CODEBCK_855___、高さ__CODEBCK_856___、丸め__CODEBCK_857___。プライマリ ナビゲーションの中央に、小さな拡大鏡アイコンのプレフィックスと「検索モデル」プレースホルダーが付いています。</li>
-<li>フォーカス: 背景が__CODEBCK_858___に反転し、ブラウザのデフォルト__CODEBCK_859___の半透明の青いリングが表示されます。</li>
+<li>デフォルト: 背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-sm}</code>、パディング<code>8px 16px</code>、高さ<code>36px</code>、丸め<code>{rounded.full}</code>。プライマリ ナビゲーションの中央に、小さな拡大鏡アイコンのプレフィックスと「検索モデル」プレースホルダーが付いています。</li>
+<li>フォーカス: 背景が<code>{colors.canvas}</code>に反転し、ブラウザのデフォルト<code>{colors.focus-ring}</code>の半透明の青いリングが表示されます。</li>
 </ul>
-<p>**`text-input`** + **`text-input-focused`**</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong></p>
 <ul>
-<li>デフォルト: 背景__CODEBCK_862___、1ピクセルソリッド__CODEBCK_863___、タイプ__CODEBCK_864___、パディング__CODEBCK_865___、高さ__CODEBCK_866___、丸め__CODEBCK_867___.</li>
+<li>デフォルト: 背景<code>{colors.canvas}</code>、1ピクセルソリッド<code>{colors.hairline}</code>、タイプ<code>{typography.body-md}</code>、パディング<code>8px 16px</code>、高さ<code>40px</code>、丸め<code>{rounded.full}</code>.</li>
 <li>フォーカス: 1 ピクセルのインク境界線 + ブラウザーのデフォルトのフォーカス リング。</li>
 </ul>
-<p>_**`install-snippet`** — シグネチャ インストール ピル</p>
+<p><strong><code>install-snippet</code></strong> — シグネチャ インストール ピル</p>
 <ul>
-<li>背景__CODEBCK_869___、テキスト__CODEBCK_870__``でレンダリング、パディング__CODEBCK_872___、高さ__CODEBCK_873___、丸め__CODEBCK_874___.</li>
-<li>右端に小さなコピー アイコンが付いたリテラルの `curl -fsSL https://ollama.com/install.sh | sh` インストール コマンドが含まれています。 ページの最も目立つ「CTA」としてヒーロー見出しの真下に配置されます。</li>
+<li>背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.ink}</code><code>{typography.code-md}</code>でレンダリング、パディング<code>12px 20px</code>、高さ<code>48px</code>、丸め<code>{rounded.full}</code>.</li>
+<li>右端に小さなコピー アイコンが付いたリテラルの <code>curl -fsSL https://ollama.com/install.sh | sh</code> インストール コマンドが含まれています。 ページの最も目立つ「CTA」としてヒーロー見出しの真下に配置されます。</li>
 </ul>
-<p>**`command-tag`** — 小型インライン コマンド チップ</p>
+<p><strong><code>command-tag</code></strong> — 小型インライン コマンド チップ</p>
 <ul>
-<li>背景__CODEBCK_877___、__CODEBCK_879___内のテキスト__CODEBCK_878___、パディング__CODEBCK_880___、丸め__CODEBCK_881___.</li>
-<li>_`ollama launch openclaw` サンプル チップおよび同様のインライン コマンド デモの「作業の自動化」セクション内で使用されます。</li>
+<li>背景<code>{colors.surface-soft}</code>、<code>{colors.ink}</code>内のテキスト<code>{typography.code-sm}</code>、パディング<code>6px 12px</code>、丸め<code>{rounded.full}</code>.</li>
+<li>_<code>ollama launch openclaw</code> サンプル チップおよび同様のインライン コマンド デモの「作業の自動化」セクション内で使用されます。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`terminal-card`** — ホーム ページの唯一の「製品プレビュー」</p>
+<p><strong><code>terminal-card</code></strong> — ホーム ページの唯一の「製品プレビュー」</p>
 <ul>
-<li>コンテナ: 背景__CODEBCK_884___、1ピクセルのソリッド__CODEBCK_885___、パディング__CODEBCK_886___ (16ピクセル)、丸め__CODEBCK_887___.</li>
-<li>ヘッダー: カードの左上に固定された 3 つの `` ドット (12 ピクセルの赤/黄/緑)。</li>
-<li>_本文: `` でレンダリングされたターミナル出力。__CODEBCK_890___ のコメントと `` のアクティブなコマンドを含みます。</li>
+<li>コンテナ: 背景<code>{colors.canvas}</code>、1ピクセルのソリッド<code>{colors.hairline}</code>、パディング<code>{spacing.lg}</code> (16ピクセル)、丸め<code>{rounded.lg}</code>.</li>
+<li>ヘッダー: カードの左上に固定された 3 つの <code>{component.terminal-traffic-lights}</code> ドット (12 ピクセルの赤/黄/緑)。</li>
+<li>_本文: <code>{typography.code-sm}</code> でレンダリングされたターミナル出力。<code>{colors.mute}</code> のコメントと <code>{colors.ink}</code> のアクティブなコマンドを含みます。</li>
 </ul>
-<p>**`terminal-traffic-lights`**</p>
+<p><strong><code>terminal-traffic-lights</code></strong></p>
 <ul>
-<li>__CODEBCK_893___ にある 3 つの 12 ピクセルの塗りつぶされた円: ``、__CODEBCK_895___、__CODEBCK_896___。ターミナル カード ヘッダー内のドット間のギャップが `` の 3 つの行として配置されます。</li>
+<li><code>{rounded.full}</code> にある 3 つの 12 ピクセルの塗りつぶされた円: <code>{colors.terminal-red}</code>、<code>{colors.terminal-yellow}</code>、<code>{colors.terminal-green}</code>。ターミナル カード ヘッダー内のドット間のギャップが <code>{spacing.xs}</code> の 3 つの行として配置されます。</li>
 </ul>
-<p>**`pricing-card`** — 無料 / Pro レベル</p>
+<p><strong><code>pricing-card</code></strong> — 無料 / Pro レベル</p>
 <ul>
-<li>コンテナ: 背景__CODEBCK_899___、1ピクセルのソリッド__CODEBCK_900___、パディング__CODEBCK_901___ (32ピクセル)、丸め__CODEBCK_902___.</li>
-<li>レイアウト: 上部に小さなラマ マスコット アイコン (~32 ピクセル)、__CODEBCK_903___ のティア名、__CODEBCK_904___ (`$0` / `$20`) の大きな価格、単一 `` CTA、ディバイダー、 `` 「無料のすべてに加えて:」ヘッダー、__CODEBCK_909___ 行のリスト。</li>
+<li>コンテナ: 背景<code>{colors.canvas}</code>、1ピクセルのソリッド<code>{colors.hairline}</code>、パディング<code>{spacing.xxl}</code> (32ピクセル)、丸め<code>{rounded.lg}</code>.</li>
+<li>レイアウト: 上部に小さなラマ マスコット アイコン (~32 ピクセル)、<code>{typography.heading-md}</code> のティア名、<code>{typography.display-lg}</code> (<code>$0</code> / <code>$20</code>) の大きな価格、単一 <code>{component.button-primary}</code> CTA、ディバイダー、 <code>{typography.body-sm-strong}</code> 「無料のすべてに加えて:」ヘッダー、<code>{component.feature-bullet}</code> 行のリスト。</li>
 </ul>
-<p>**`pricing-card-dark`** — 最大階層 (反転)</p>
+<p><strong><code>pricing-card-dark</code></strong> — 最大階層 (反転)</p>
 <ul>
-<li>_`pricing-card` と同じレイアウトですが、__CODEBCK_912___ 背景、__CODEBCK_913___ テキスト、__CODEBCK_914___ セカンダリ テキスト、_`` CTA が含まれています。反転は、システムの単一の「ここを見てください」という合図です。</li>
+<li>_<code>pricing-card</code> と同じレイアウトですが、<code>{colors.surface-dark}</code> 背景、<code>{colors.on-dark}</code> テキスト、<code>{colors.on-dark-mute}</code> セカンダリ テキスト、_<code>{component.button-pill-on-dark}</code> CTA が含まれています。反転は、システムの単一の「ここを見てください」という合図です。</li>
 </ul>
-<p>_**`feature-bullet`** — 価格表アイテム</p>
+<p><strong><code>feature-bullet</code></strong> — 価格表アイテム</p>
 <ul>
-<li>__CODEBCK_918___ のインライン `✓` チェックマークに続いて、__CODEBCK_920___ の `` テキストが続きます。背景や境界線はなく、行の間に``を挟んで行が積み上げられているだけです。</li>
+<li>, <code>✓</code><code>{colors.ink}</code> のインライン <code>{typography.body-sm}</code> チェックマークに続いて、<code>{colors.charcoal}</code> の  テキストが続きます。背景や境界線はなく、行の間に<code>{spacing.sm}</code>を挟んで行が積み上げられているだけです。</li>
 </ul>
-<p>**`faq-row`** — `/pricing` FAQ エントリ</p>
+<p><strong><code>faq-row</code></strong> — <code>/pricing</code> FAQ エントリ</p>
 <ul>
-<li>コンテナ: 背景__CODEBCK_924___、パディング__CODEBCK_925___、1ピクセルの下枠__CODEBCK_926___.</li>
-<li>質問: `` (18px / 500) in ``.</li>
-<li>答え: `` の__CODEBCK_929___ (16px / 400)、質問のすぐ下に__CODEBCK_931___ の隙間があります。常に展開されます。アコーディオンは折りたたまれません。</li>
+<li>コンテナ: 背景<code>{colors.canvas}</code>、パディング<code>16px 0</code>、1ピクセルの下枠<code>{colors.hairline}</code>.</li>
+<li>質問: <code>{typography.heading-sm}</code> (18px / 500) in <code>{colors.ink}</code>.</li>
+<li>答え: <code>{typography.body-md}</code> の<code>{colors.body}</code> (16px / 400)、質問のすぐ下に<code>{spacing.xs}</code> の隙間があります。常に展開されます。アコーディオンは折りたたまれません。</li>
 </ul>
-<p>**`cta-strip-dark`** — 珍しいダーク CTA バンド</p>
+<p><strong><code>cta-strip-dark</code></strong> — 珍しいダーク CTA バンド</p>
 <ul>
-<li>背景__CODEBCK_933___、__CODEBCK_935___内のテキスト__CODEBCK_934___、パディング__CODEBCK_936___、丸め__CODEBCK_937___。セクション間では控えめに使用します。</li>
+<li>背景<code>{colors.surface-dark}</code>、<code>{colors.on-dark}</code>内のテキスト<code>{typography.heading-lg}</code>、パディング<code>24px 32px</code>、丸め<code>{rounded.lg}</code>。セクション間では控えめに使用します。</li>
 </ul>
 <h4 class="md-h4">インライン</h4>
-<p>**`link-inline`** — 本文散文アンカー リンク</p>
+<p><strong><code>link-inline</code></strong> — 本文散文アンカー リンク</p>
 <ul>
-<li>`` 下線付きのテキスト。 デフォルトの装飾は__CODEBCK_940___.</li>です。
+<li><code>{colors.ink}</code> 下線付きのテキスト。 デフォルトの装飾は<code>text-decoration: underline</code>.</li>です。
 </ul>
-<p>**`link-mute`** — 長い散文の二次アンカー</p>
+<p><strong><code>link-mute</code></strong> — 長い散文の二次アンカー</p>
 <ul>
-<li>`` デフォルトで表示される下線付きのテキスト — FAQ の回答 (「[hello@ollama.com](mailto:) を参照」) およびフッターで使用されます。</li>
+<li><code>{colors.body}</code> デフォルトで表示される下線付きのテキスト — FAQ の回答 (「<a href="mailto:hello@ollama.com">hello@ollama.com</a> を参照」) およびフッターで使用されます。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`primary-nav`**</p>
+<p><strong><code>primary-nav</code></strong></p>
 <ul>
-<li>背景__CODEBCK_944___、テキスト__CODEBCK_945___、高さ56ピクセル、タイプ__CODEBCK_946___、丸め__CODEBCK_947___.</li>
-<li>レイアウト (デスクトップ): ラマ アイコン (左) に続いて「モデル · ドキュメント · 価格」テキスト リンク、中央に__CODEBCK_948___、右側に「サインイン」 + 黒 `` 「ダウンロード」のクラスター。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、高さ56ピクセル、タイプ<code>{typography.body-sm-strong}</code>、丸め<code>{rounded.none}</code>.</li>
+<li>レイアウト (デスクトップ): ラマ アイコン (左) に続いて「モデル · ドキュメント · 価格」テキスト リンク、中央に<code>{component.search-pill}</code>、右側に「サインイン」 + 黒 <code>{component.button-primary}</code> 「ダウンロード」のクラスター。</li>
 </ul>
-<p>_**トップナビゲーション (モバイル)**</p>
+<p><strong>トップナビゲーション (モバイル)</strong></p>
 <ul>
-<li>左側にラマのアイコン、右側にハンバーガーの引き出しのトリガー。検索ピルは、トリガーされると全幅に拡大されます。ドロワーには、「モデル、ドキュメント、価格設定、サインイン、ダウンロード」が__CODEBCK_950___行間隔で垂直に積み上げられています。</li>
+<li>左側にラマのアイコン、右側にハンバーガーの引き出しのトリガー。検索ピルは、トリガーされると全幅に拡大されます。ドロワーには、「モデル、ドキュメント、価格設定、サインイン、ダウンロード」が<code>{spacing.lg}</code>行間隔で垂直に積み上げられています。</li>
 </ul>
 <h4 class="md-h4">フッター</h4>
-<p>**`footer-section`**</p>
+<p><strong><code>footer-section</code></strong></p>
 <ul>
-<li>背景__CODEBCK_952___、1ピクセルの上枠__CODEBCK_953___、パディング__CODEBCK_954___、タイプ__CODEBCK_955___ ``.</li>
+<li>背景<code>{colors.canvas}</code>、1ピクセルの上枠<code>{colors.hairline}</code>、パディング<code>32px 24px</code>、タイプ<code>{typography.caption-sm}</code> <code>{colors.body}</code>.</li>
 <li>水平方向に 1 行の小さなリンク: 「ダウンロード、ブログ、ドキュメント、GitHub、Discord、X、連絡先、プライバシー、利用規約」 + 右端に「© 2026 Ollama」の著作権。狭い画面では 2 行に折り返されます。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>ページを Markdown ドキュメントのように扱います。単一の読み取り列、セクション間に十分な `` の空気が含まれ、装飾的な仕切りはありません。</li>
-<li>すべての主要アクションに__CODEBCK_958___ (黒い錠剤) を使用します。緑も青もブランド色を帯びた CTA もありません。</li>
-<li>インタラクティブ要素のデフォルトは__CODEBCK_959___です。カードは__CODEBCK_960___ (12px)を取得しますが、これが唯一の例外です。</li>
-<li>ヒーローの見出しには__CODEBCK_961___ SF Pro Roundedを使用し、その他すべてには__CODEBCK_962___システムを使用しません。中間の表示サイズは避けてください。</li>
-<li>__CODEBCK_963___ (反転した暗い表面) は、1 ページにつき 1 回だけ「ここを見てください」という瞬間のために予約してください。決して 2 回使用しないでください。</li>
-<li>__CODEBCK_966___ / `` を使用して、__CODEBCK_964___ または `` 内でインストール コマンドと CLI の例をレンダリングします。コードは第一級のコンポーネントです。</li>
+<li>ページを Markdown ドキュメントのように扱います。単一の読み取り列、セクション間に十分な <code>{spacing.section}</code> の空気が含まれ、装飾的な仕切りはありません。</li>
+<li>すべての主要アクションに<code>{component.button-primary}</code> (黒い錠剤) を使用します。緑も青もブランド色を帯びた CTA もありません。</li>
+<li>インタラクティブ要素のデフォルトは<code>{rounded.full}</code>です。カードは<code>{rounded.lg}</code> (12px)を取得しますが、これが唯一の例外です。</li>
+<li>ヒーローの見出しには<code>{typography.display-xl}</code> SF Pro Roundedを使用し、その他すべてには<code>{typography.body-md}</code>システムを使用しません。中間の表示サイズは避けてください。</li>
+<li><code>{component.pricing-card-dark}</code> (反転した暗い表面) は、1 ページにつき 1 回だけ「ここを見てください」という瞬間のために予約してください。決して 2 回使用しないでください。</li>
+<li><code>{component.install-snippet}</code> / <code>{component.terminal-card}</code> を使用して、<code>{typography.code-md}</code> または <code>{typography.code-sm}</code> 内でインストール コマンドと CLI の例をレンダリングします。コードは第一級のコンポーネントです。</li>
 <li>ラマ マスコットをシステム内の唯一のイラストにしておきます。ブランドです。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
-<li>グラデーション、ドロップ シャドウ、または雰囲気のある背景を導入しないでください。キャンバスは純粋です ``.</li>
-<li>ブランドカラーを追加しないでください。システムは `` (黒)、__CODEBCK_970___ (白)、__CODEBCK_971___ (グレー) のテキストです。以上です。</li>
-<li>錠剤を柔らかくしたり、カードを尖らせたりしないでください。錠剤は__CODEBCK_972___、カードは__CODEBCK_973___のままです。ボタンに__CODEBCK_974___、カードに__CODEBCK_975___を導入しないでください。</li>
-<li>影のあるカードを持ち上げないでください。 1 ピクセルの `` 境界線を使用するか、__CODEBCK_977___ に反転します。カードの処理はこの 2 つだけです。</li>
-<li>__CODEBCK_978___ をブランドのディスプレイ本体の面に置き換えないでください。システムは、ネイティブ感を得るために__CODEBCK_979___ レンダリングに依存しています。</li>
-<li>長い形式のページをマーケティング クロムで埋めないでください。 FAQ の回答は__CODEBCK_980___ body-md 散文にとどまり、装飾的なコンテナはありません。</li>
+<li>グラデーション、ドロップ シャドウ、または雰囲気のある背景を導入しないでください。キャンバスは純粋です <code>{colors.canvas}</code>.</li>
+<li>ブランドカラーを追加しないでください。システムは <code>{colors.primary}</code> (黒)、<code>{colors.canvas}</code> (白)、<code>{colors.body}</code> (グレー) のテキストです。以上です。</li>
+<li>錠剤を柔らかくしたり、カードを尖らせたりしないでください。錠剤は<code>{rounded.full}</code>、カードは<code>{rounded.lg}</code>のままです。ボタンに<code>{rounded.md}</code>、カードに<code>{rounded.full}</code>を導入しないでください。</li>
+<li>影のあるカードを持ち上げないでください。 1 ピクセルの <code>{colors.hairline}</code> 境界線を使用するか、<code>{colors.surface-dark}</code> に反転します。カードの処理はこの 2 つだけです。</li>
+<li><code>ui-sans-serif</code> をブランドのディスプレイ本体の面に置き換えないでください。システムは、ネイティブ感を得るために<code>system-ui</code> レンダリングに依存しています。</li>
+<li>長い形式のページをマーケティング クロムで埋めないでください。 FAQ の回答は<code>{colors.body}</code> body-md 散文にとどまり、装飾的なコンテナはありません。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|デスクトップ-大 | 1280ピクセル以上 |デフォルトのデスクトップ — 720 ピクセルのコンテンツ列、3 アップの価格グリッド |</p>
-<p>|デスクトップ | 1024ピクセル |同じレイアウト。ナビゲーションは水平のまま |</p>
-<p>|タブレット | 850ピクセル |価格は 3-up から 2-up + 1 に下がります。ナビ検索ピル圧縮 |</p>
-<p>|タブレット-ナロー | 768ピクセル |価格は 1 アップ スタックまで下がります。プライマリ ナビゲーションがハンバーガーになります |</p>
-<p>|モバイル | 640ピクセル |ヒーローの見出しは `` (36 ピクセル) から ~28 ピクセルに減少します。インストールスニペットラップ;セクションのパディングが引き締められます |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>デスクトップ-大</td><td>1280ピクセル以上</td><td>デフォルトのデスクトップ — 720 ピクセルのコンテンツ列、3 アップの価格グリッド</td></tr><tr><td>デスクトップ</td><td>1024ピクセル</td><td>同じレイアウト。ナビゲーションは水平のまま</td></tr><tr><td>タブレット</td><td>850ピクセル</td><td>価格は 3-up から 2-up + 1 に下がります。ナビ検索ピル圧縮</td></tr><tr><td>タブレット-ナロー</td><td>768ピクセル</td><td>価格は 1 アップ スタックまで下がります。プライマリ ナビゲーションがハンバーガーになります</td></tr><tr><td>モバイル</td><td>640ピクセル</td><td>ヒーローの見出しは <code>{typography.display-xl}</code> (36 ピクセル) から ~28 ピクセルに減少します。インストールスニペットラップ;セクションのパディングが引き締められます</td></tr></tbody></table>
 <h4 class="md-h4">_タッチターゲット_</h4>
-<p>すべてのインタラクティブ要素は、高さ 36 ～ 40 ピクセルの範囲で WCAG AA に適合します。 `` と `` は高さ 36 ピクセル、水平方向のパディングが 20 ピクセルで、タップ可能な有効領域は約 36 × 80 ピクセルで、インライン パディングによる 44 × 44 ピクセルの AAA しきい値を超えています。 `` は 40 ピクセルにあります。 `` は高さ 36 ピクセル、パディング 16 ピクセルに配置されます。フッター リンクは `` (12 ピクセル) を使用しますが、最大 32 ～ 36 ピクセルのタップ可能な行に対して最大 12 ピクセルの行の高さと最大 8 ピクセルの垂直パディングを受け取ります。</p>
+<p>すべてのインタラクティブ要素は、高さ 36 ～ 40 ピクセルの範囲で WCAG AA に適合します。 <code>{component.button-primary}</code> と <code>{component.button-secondary}</code> は高さ 36 ピクセル、水平方向のパディングが 20 ピクセルで、タップ可能な有効領域は約 36 × 80 ピクセルで、インライン パディングによる 44 × 44 ピクセルの AAA しきい値を超えています。 <code>{component.text-input}</code> は 40 ピクセルにあります。 <code>{component.search-pill}</code> は高さ 36 ピクセル、パディング 16 ピクセルに配置されます。フッター リンクは <code>{typography.caption-sm}</code> (12 ピクセル) を使用しますが、最大 32 ～ 36 ピクセルのタップ可能な行に対して最大 12 ピクセルの行の高さと最大 8 ピクセルの垂直パディングを受け取ります。</p>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**プライマリ ナビゲーション:** デスクトップの水平方向 → 768 ピクセルのタブレットの狭いハンバーガー ドロワー。黒い「ダウンロード」CTA はどの幅でも表示されます。メニューに折りたたまれることはありません。</li>
-<li>**検索ピル:** デスクトップは幅 360 ピクセルまで固定 → タブレットは 240 ピクセルまで圧縮 → モバイルはタップするとアイコンのみに折りたたまれ、全幅のオーバーレイが表示されます。</li>
-<li>_**価格設定グリッド:** 3-up → 2+1 → 1-up は 850、768 以下でスタックされます。ダーク「Max」カードは、すべてのブレークポイントで反転されたままになります。</li>
-<li>**作業分割の自動化:** デスクトップ 50/50 → タブレットは垂直にスタックされ、端末のモックアップの上にテキストが表示されます。</li>
-<li>**ヒーロー見出し:** デスクトップでは `` (36 ピクセル)、モバイルでは最大 28 ピクセルに拡大縮小し、行の高さは最大 1.15 に保たれます。</li>
-<li>**セクションの間隔:** `` (88 ピクセル) デスクトップ → 64 ピクセルのタブレット → 48 ピクセルのモバイル。</li>
-<li>**インストール スニペット ピル:** 狭い画面では__CODEBCK_989___ テキストを切り捨てるのではなく 2 行目に折り返す。コピーアイコンは右端に固定されたままになります。</li>
+<li><strong>プライマリ ナビゲーション:</strong> デスクトップの水平方向 → 768 ピクセルのタブレットの狭いハンバーガー ドロワー。黒い「ダウンロード」CTA はどの幅でも表示されます。メニューに折りたたまれることはありません。</li>
+<li><strong>検索ピル:</strong> デスクトップは幅 360 ピクセルまで固定 → タブレットは 240 ピクセルまで圧縮 → モバイルはタップするとアイコンのみに折りたたまれ、全幅のオーバーレイが表示されます。</li>
+<li><strong>価格設定グリッド:</strong> 3-up → 2+1 → 1-up は 850、768 以下でスタックされます。ダーク「Max」カードは、すべてのブレークポイントで反転されたままになります。</li>
+<li><strong>作業分割の自動化:</strong> デスクトップ 50/50 → タブレットは垂直にスタックされ、端末のモックアップの上にテキストが表示されます。</li>
+<li><strong>ヒーロー見出し:</strong> デスクトップでは <code>{typography.display-xl}</code> (36 ピクセル)、モバイルでは最大 28 ピクセルに拡大縮小し、行の高さは最大 1.15 に保たれます。</li>
+<li><strong>セクションの間隔:</strong> <code>{spacing.section}</code> (88 ピクセル) デスクトップ → 64 ピクセルのタブレット → 48 ピクセルのモバイル。</li>
+<li><strong>インストール スニペット ピル:</strong> 狭い画面では<code>curl</code> テキストを切り捨てるのではなく 2 行目に折り返す。コピーアイコンは右端に固定されたままになります。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <p>唯一の画像アセットはラマのマスコットです (複数の解像度のラスター PNG: 16/32/48/64/180/192/512px)。ヒーローおよび価格カードでは、応答性に応じて拡大縮小するのではなく、固定ピクセル サイズでレンダリングされます。ブランド資産は、ヒーロー画像ではなくロゴのように扱われます。</p>
 <h3 class="md-h3">_反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに焦点を当てます。前付から YAML エントリを取得し、すべてのプロパティが解決されることを確認します。</p>
-<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_991___、__CODEBCK_992___)。言い換えはしないでください。</p>
-<p>3.編集後に `npx @google/design.md lint DESIGN.md` を実行します — `broken-ref`、__CODEBCK_995___、__CODEBCK_996___ の警告は問題に自動的にフラグを立てます。</p>
-<p>4.新しいバリアントを個別のコンポーネント エントリとして追加します (`-active`、__CODEBCK_998___、__CODEBCK_999___)。散文の中に埋め込まないでください。</p>
-<p>5. デフォルトの本文は `` です。フッター/ユーティリティ テキストについては `` にアクセスしてください。 `` はページトップの見出し専用に予約してください。</p>
-<p>6.ビューポートごとに `` を少なくしてください。黒い丸薬は 1 つのフォールドごとに最大 1 つである必要があります (ナビゲーション、ヒーロー CTA、価格設定カード CTA を合わせて数えます)。デザインの制約はデザインです。</p>
+<p>2.コンポーネント名とトークンを直接参照します (<code>{colors.primary}</code>、<code>{component.button-primary-active}</code>、<code>{rounded.full}</code>)。言い換えはしないでください。</p>
+<p>3.編集後に <code>npx @google/design.md lint DESIGN.md</code> を実行します — <code>broken-ref</code>、<code>contrast-ratio</code>、<code>orphaned-tokens</code> の警告は問題に自動的にフラグを立てます。</p>
+<p>4.新しいバリアントを個別のコンポーネント エントリとして追加します (<code>-active</code>、<code>-disabled</code>、<code>-focused</code>)。散文の中に埋め込まないでください。</p>
+<p>5. デフォルトの本文は <code>{typography.body-md}</code> です。フッター/ユーティリティ テキストについては <code>{typography.body-sm}</code> にアクセスしてください。 <code>{typography.display-xl}</code> はページトップの見出し専用に予約してください。</p>
+<p>6.ビューポートごとに <code>{colors.primary}</code> を少なくしてください。黒い丸薬は 1 つのフォールドごとに最大 1 つである必要があります (ナビゲーション、ヒーロー CTA、価格設定カード CTA を合わせて数えます)。デザインの制約はデザインです。</p>
 <p>7.新しいコンポーネントを導入するときは、新しいトークンを追加する前に、既存のピル + フラット カード + 端末モックアップの語彙で表現できるかどうかを検討してください。このシステムの強みは、新しいシステムがほとんど必要ないことです。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
-<li>**モバイルのスクリーンショットはキャプチャされません** — レスポンシブな動作は、デスクトップの証拠と抽出されたブレークポイント スタックから Ollama の既知のモバイル パターン (ハンバーガー ドロワー、1 アップ価格スタック、インストール スニペット ラップ) を合成します。</li>
-<li>**ホバー状態はシステム ポリシーによって文書化されていません**。</li>
-<li>**検索やインストール スニペット以外のフォーム フィールドのスタイル**はキャプチャされたサーフェスには存在しません。ホーム ページや価格設定ページには長い形式のフォームは表示されません。</li>
-<li>**認証されたクロム** (アカウント ドロップダウン、請求設定、モデル ダッシュボード) がキャプチャされたページにありません。</li>
-<li>**モデル/ドキュメント ページ** はキャプチャされたセットに含まれていません。これらのサーフェスには、このドキュメントでは説明されていないサイドバーとドキュメント タイポグラフィ層が追加される可能性があります。</li>
+<li><strong>モバイルのスクリーンショットはキャプチャされません</strong> — レスポンシブな動作は、デスクトップの証拠と抽出されたブレークポイント スタックから Ollama の既知のモバイル パターン (ハンバーガー ドロワー、1 アップ価格スタック、インストール スニペット ラップ) を合成します。</li>
+<li><strong>ホバー状態はシステム ポリシーによって文書化されていません</strong>。</li>
+<li><strong>検索やインストール スニペット以外のフォーム フィールドのスタイル</strong>はキャプチャされたサーフェスには存在しません。ホーム ページや価格設定ページには長い形式のフォームは表示されません。</li>
+<li><strong>認証されたクロム</strong> (アカウント ドロップダウン、請求設定、モデル ダッシュボード) がキャプチャされたページにありません。</li>
+<li><strong>モデル/ドキュメント ページ</strong> はキャプチャされたセットに含まれていません。これらのサーフェスには、このドキュメントでは説明されていないサイドバーとドキュメント タイポグラフィ層が追加される可能性があります。</li>
 </ul></div>
   </div>
 </section>
@@ -577,10 +552,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Design Approach</h3>
     <p>Ollama's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Ollama from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Ollama's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Ollama from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Ollama's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Ollama from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/cursor">Cursor Design System</a></li>
@@ -588,7 +561,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/supabase">Supabase Design System</a></li>
     <li><a href="/ja/companies/resend">Resend Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -611,8 +584,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Ollama", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Ollama에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Ollamaへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -641,8 +614,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

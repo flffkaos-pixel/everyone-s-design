@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/wired" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/wired" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/wired" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/wired" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/wired" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>WIRED デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Wired&#x27;s design language — a flagship technology-magazine brand whose surface is a strict editorial duet of stark black wordmark on white canvas, anchored by a tall narrow custom display serif for hero headlines, a humanist serif body face for long-form reading, and a clean sans face for metadata; layout reads like a printed magazine ported to the web with very little " data-ko="Wired의 디자인 언어에 대한 영감을 받은 해석 — 표면이 흰색 캔버스에 뚜렷한 검은색 워드마크의 엄격한 편집 이중창으로 되어 있고 영웅 헤드라인을 위한 크고 좁은 맞춤형 디스플레이 세리프체, 긴 형식의 읽기를 위한 인본주의적인 세리프체 페이스, 메타데이터를 위한 깔끔한 산세리프체 페이스로 고정된 표면이 있는 대표적인 기술 잡지 브랜드입니다. 레이아웃은 마케팅 크롬이 거의 없이 웹에 포팅된 인쇄된 잡지처럼 읽힙니다." data-ja="Wired のデザイン言語をインスピレーションを得て解釈したものです。テクノロジー雑誌の主力ブランドです。その表面は、白いキャンバスに真っ黒なワードマークの厳格な編集デュエットであり、ヒーローの見出し用の縦長のカスタム表示セリフ、長文の読み物用の人文主義的なセリフ体、そしてメタデータ用のすっきりとした文字盤によって支えられています。レイアウトは印刷された雑誌を Web に移植したようなもので、マーケティング用のクロムはほとんどありません。">Wired のデザイン言語をインスピレーションを得て解釈したものです。テクノロジー雑誌の主力ブランドです。その表面は、白いキャンバスに真っ黒なワードマークの厳格な編集デュエットであり、ヒーローの見出し用の縦長のカスタム表示セリフ、長文の読み物用の人文主義的なセリフ体、そしてメタデータ用のすっきりとした文字盤によって支えられています。レイアウトは印刷された雑誌を Web に移植したようなもので、マーケティング用のクロムはほとんどありません。</p>
+    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Wired&#x27;s design language — a flagship technology-magazine brand whose surface is a strict editorial duet of stark black wordmark on white canvas, anchored by a tall narrow custom display serif for hero headlines, a humanist serif body face for long-form reading, and a clean sans face for metadata." data-ko="Wired의 디자인 언어에 대한 영감을 받은 해석 — 표면이 흰색 캔버스에 뚜렷한 검은색 워드마크의 엄격한 편집 이중창으로 되어 있고 영웅 헤드라인을 위한 크고 좁은 맞춤형 디스플레이 세리프체, 긴 형식의 읽기를 위한 인본주의적인 세리프체 페이스, 메타데이터를 위한 깔끔한 산세리프체 페이스로 고정된 표면이 있는 대표적인 기술 잡지 브랜드입니다. 레이아웃은 마케팅 크롬이 거의 없이 웹에 포팅된 인쇄된 잡지처럼 읽힙니다." data-ja="Wired のデザイン言語をインスピレーションを得て解釈したものです。テクノロジー雑誌の主力ブランドです。その表面は、白いキャンバスに真っ黒なワードマークの厳格な編集デュエットであり、ヒーローの見出し用の縦長のカスタム表示セリフ、長文の読み物用の人文主義的なセリフ体、そしてメタデータ用のすっきりとした文字盤によって支えられています。レイアウトは印刷された雑誌を Web に移植したようなもので、マーケティング用のクロムはほとんどありません。">Wired のデザイン言語をインスピレーションを得て解釈したものです。テクノロジー雑誌の主力ブランドです。その表面は、白いキャンバスに真っ黒なワードマークの厳格な編集デュエットであり、ヒーローの見出し用の縦長のカスタム表示セリフ、長文の読み物用の人文主義的なセリフ体、そしてメタデータ用のすっきりとした文字盤によって支えられています。レイアウトは印刷された雑誌を Web に移植したようなもので、マーケティング用のクロムはほとんどありません。</p>
   </div>
 </header>
 
@@ -279,84 +284,69 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>_Wired は、Condé Nast 傘下の主力テクノロジー雑誌ブランドです。Web サーフェスは、SaaS マーケティング サイトのふりをすることを拒否しています。このページは紛れもなく編集作品です。白いキャンバス、ブランド独自の `WiredDisplay` (64 ピクセルで使用される細長い高コントラストのセリフ) の厳密な黒のワードマーク、そして画面に移植された印刷された雑誌のグリッドのように読み取れる積み重ねられたストーリー カードです。雰囲気のグラデーション、装飾的なクロム、色のアクセントはありません。白黒のデュエットを超えたブランドの唯一の色は、長文記事内のインライン本文リンクに使用される小さな__CODEBCK_543___ (``) です。</p>
-<p>Type は完全な ID を保持します。 3 つのファミリーがシステムをラダーします: ヒーロー/セクション見出し用の `WiredDisplay` (独自のハイコントラスト セリフ)。 `BreveText` (人文主義的なセリフ) 長い形式の本文と署名欄用。メタデータ、キャプション、眉タグ、ボタン用の `Apercu` (ヒューマニスト サンズ)。この組み合わせは編集グレードです。ナラティブにはセリフ、ナビゲーションと構造ラベルにはサンスを使用します。</p>
-<p>ボタンは正方形です。このブランドは、UI 全体で `` 0 ピクセルのコーナーを使用しています。ニュースレターのサインアップ、ログイン フォーム、「続きを読む」CTA はすべて、鋭い長方形として表示されます。唯一の円形は、ソーシャル シェア アフォーダンスに使用される `button-icon-circular` です。ソフトなドロップシャドウはありません。ブランドでは、必要に応じて、標高にヘアラインの境界線を使用します。</p>
-<p>_**主な特徴:**</p>
+<p>Wired は、Condé Nast 傘下の主力テクノロジー雑誌ブランドです。Web サーフェスは、SaaS マーケティング サイトのふりをすることを拒否しています。このページは紛れもなく編集作品です。白いキャンバス、ブランド独自の <code>WiredDisplay</code> (64 ピクセルで使用される細長い高コントラストのセリフ) の厳密な黒のワードマーク、そして画面に移植された印刷された雑誌のグリッドのように読み取れる積み重ねられたストーリー カードです。雰囲気のグラデーション、装飾的なクロム、色のアクセントはありません。白黒のデュエットを超えたブランドの唯一の色は、長文記事内のインライン本文リンクに使用される小さな<code>{colors.link}</code> (<code>#057dbc</code>) です。</p>
+<p>Type は完全な ID を保持します。 3 つのファミリーがシステムをラダーします: ヒーロー/セクション見出し用の <code>WiredDisplay</code> (独自のハイコントラスト セリフ)。 <code>BreveText</code> (人文主義的なセリフ) 長い形式の本文と署名欄用。メタデータ、キャプション、眉タグ、ボタン用の <code>Apercu</code> (ヒューマニスト サンズ)。この組み合わせは編集グレードです。ナラティブにはセリフ、ナビゲーションと構造ラベルにはサンスを使用します。</p>
+<p>ボタンは正方形です。このブランドは、UI 全体で <code>{rounded.none}</code> 0 ピクセルのコーナーを使用しています。ニュースレターのサインアップ、ログイン フォーム、「続きを読む」CTA はすべて、鋭い長方形として表示されます。唯一の円形は、ソーシャル シェア アフォーダンスに使用される <code>button-icon-circular</code> です。ソフトなドロップシャドウはありません。ブランドでは、必要に応じて、標高にヘアラインの境界線を使用します。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>インラインリンクの青色__CODEBCK_550___を除き、色彩アクセントのない厳密な白黒デュエット。このブランドは印刷された雑誌として読まれます。</li>
-<li>3 面タイポグラフィ システム - 表示用の `WiredDisplay` セリフ、本文用の `BreveText` セリフ、メタデータとボタン用の `Apercu` なし。</li>
-<li>四角ボタン (``) — このブランドは、インタラクティブな要素に決して手を加えません。</li>
-<li>雑誌スタイルのストーリー グリッド: 一番上に大きな特集カード、2 つずつ副次的に配置され、__CODEBCK_555___ 1 ピクセルの区切り線で区切られた署名付きのストーリー行の垂直スタック。</li>
-<li>このブランドの唯一の特徴的な装飾は **マストヘッド バンド**です。これは、ワードマークが中央に配置された細い黒い帯であり、他の装飾はありません。</li>
-<li>ほぼ黒の__CODEBCK_556___ (``) フッター バンド。グラフィックスはなく、テキスト列とワードマークの繰り返しのみです。</li>
+<li>インラインリンクの青色<code>{colors.link}</code>を除き、色彩アクセントのない厳密な白黒デュエット。このブランドは印刷された雑誌として読まれます。</li>
+<li>3 面タイポグラフィ システム - 表示用の <code>WiredDisplay</code> セリフ、本文用の <code>BreveText</code> セリフ、メタデータとボタン用の <code>Apercu</code> なし。</li>
+<li>四角ボタン (<code>{rounded.none}</code>) — このブランドは、インタラクティブな要素に決して手を加えません。</li>
+<li>雑誌スタイルのストーリー グリッド: 一番上に大きな特集カード、2 つずつ副次的に配置され、<code>{colors.hairline}</code> 1 ピクセルの区切り線で区切られた署名付きのストーリー行の垂直スタック。</li>
+<li>このブランドの唯一の特徴的な装飾は <strong>マストヘッド バンド</strong>です。これは、ワードマークが中央に配置された細い黒い帯であり、他の装飾はありません。</li>
+<li>ほぼ黒の<code>{colors.ink}</code> (<code>#000000</code>) フッター バンド。グラフィックスはなく、テキスト列とワードマークの繰り返しのみです。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**インク ブラック** (`` — ``): ブランドの唯一の「アクセント」。ワードマーク、見出し、CTA、フッターの塗りつぶしに使用されます。純粋な黒、決して柔らかくなりません。</li>
+<li><strong>インク ブラック</strong> (<code>{colors.primary}</code> — <code>#000000</code>): ブランドの唯一の「アクセント」。ワードマーク、見出し、CTA、フッターの塗りつぶしに使用されます。純粋な黒、決して柔らかくなりません。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — ``): デフォルトのページの背景。</li>
-<li>**キャンバス ソフト** (`` — ``): コメント セクションの背景と検索結果の行のホバー状態に使用される珍しい色合い (メイン ページのリズムではありません)。</li>
-<li>**ヘアライン** (`` — ``): ストーリー行間の 1 ピクセルの区切り線。 ブランド唯一の「ライン」</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): デフォルトのページの背景。</li>
+<li><strong>キャンバス ソフト</strong> (<code>{colors.canvas-soft}</code> — <code>#f5f5f5</code>): コメント セクションの背景と検索結果の行のホバー状態に使用される珍しい色合い (メイン ページのリズムではありません)。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — <code>#e0e0e0</code>): ストーリー行間の 1 ピクセルの区切り線。 ブランド唯一の「ライン」</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — ``): BreveText のすべての見出し、すべての本文段落。</li>
-<li>**Ink Soft** (`` — ``): キャプションを強く/フッター リンクを強調するために使用される黒に近いバリアント。</li>
-<li>**本文** (`` — ``): 二次メタデータ — 署名欄、タイムスタンプ、サポート本文行。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#000000</code>): BreveText のすべての見出し、すべての本文段落。</li>
+<li><strong>Ink Soft</strong> (<code>{colors.ink-soft}</code> — <code>#1a1a1a</code>): キャプションを強く/フッター リンクを強調するために使用される黒に近いバリアント。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — <code>#757575</code>): 二次メタデータ — 署名欄、タイムスタンプ、サポート本文行。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <p>このブランドは 1 つのインライン リンク色で運営されており、マーケティング画面に個別のエラー/成功/警告パレットはありません。フォーム ページの検証キューでは、インク ブラック + ボディ グレーの階層が使用されます。</p>
 <ul>
-<li>**リンク** (`` — ``): 青色のインライン ボディ リンク。長い形式の記事の本文コピー内でのみ使用され、UI ボタンやナビゲーションでは決して使用されません。</li>
+<li><strong>リンク</strong> (<code>{colors.link}</code> — <code>#057dbc</code>): 青色のインライン ボディ リンク。長い形式の記事の本文コピー内でのみ使用され、UI ボタンやナビゲーションでは決して使用されません。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
 <p>3 つの家族がシステムをはしごする:</p>
-<p>1. **WiredDisplay** — ディスプレイの見出し専用に使用される独自の縦長の高コントラストのセリフ (64 ピクセルのヒーロー、26 ピクセルのサブディスプレイに縮小)。ブランドの最も有名なタイポグラフィーのシグネチャ。</p>
-<p>2. **BreveText** — 長編本文、署名欄、編集キャプションに使用される独自の人文主義的なセリフ。快適な読書密度のために、16 ～ 19 ピクセルの行高さ 1.45 ～ 1.50 で使用されます。</p>
-<p>3. **Apercu** — ナビゲーション、ボタンのラベル、カテゴリの眉毛、メタデータ、キャプションに使用されないヒューマニスト。重み 400 / 700.</p>
+<p>1. <strong>WiredDisplay</strong> — ディスプレイの見出し専用に使用される独自の縦長の高コントラストのセリフ (64 ピクセルのヒーロー、26 ピクセルのサブディスプレイに縮小)。ブランドの最も有名なタイポグラフィーのシグネチャ。</p>
+<p>2. <strong>BreveText</strong> — 長編本文、署名欄、編集キャプションに使用される独自の人文主義的なセリフ。快適な読書密度のために、16 ～ 19 ピクセルの行高さ 1.45 ～ 1.50 で使用されます。</p>
+<p>3. <strong>Apercu</strong> — ナビゲーション、ボタンのラベル、カテゴリの眉毛、メタデータ、キャプションに使用されないヒューマニスト。重み 400 / 700.</p>
 <p>Inter は、埋め込みユーティリティ画面 (コメント セクション、アカウント ページ) の 4 番目のフォールバック画面として読み込まれますが、メインのマーケティング/記事画面には表示されません。</p>
 <h4 class="md-h4">階層_</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 64ピクセル | 400 | 59.5ピクセル | -0.5ピクセル |カバーストーリーの見出し。 |</p>
-<p>| `` | 48ピクセル | 400 | 50.4ピクセル | -0.4ピクセル |主要なセクション/特集の見出し。 |</p>
-<p>| `` | 32ピクセル | 400 | 35.2ピクセル | -0.3ピクセル |ストーリーカードの大型異形。 |</p>
-<p>| `` | 26ピクセル | 400 | 28ピクセル | 0 |長文記事内の見出しをサブ表示します。 |</p>
-<p>| `` | 20ピクセル | 700 | 24ピクセル | -0.28ピクセル | Sans (Apercu) は、カテゴリ コールアウトのマイクロ見出しを表示します。 |</p>
-<p>| `` | 19ピクセル | 400 | 27.93ピクセル | 0.108ピクセル |記事の先頭段落 (BreveText)。 |</p>
-<p>| `` | 16ピクセル | 400 | 24ピクセル | 0.09ピクセル |デフォルトの記事本文 (BreveText)。 |</p>
-<p>| `` | 17ピクセル | 400 | 20ピクセル | 0 |ナビゲーション/メタデータ用の Sans body (Apercu)。 |</p>
-<p>| `` | 17ピクセル | 700 | 22ピクセル | -0.144ピクセル |ボディを持たない大胆なデザイン。 |</p>
-<p>| `` | 14ピクセル | 400 | 18ピクセル | 0.4ピクセル |ボディのないセカンダリ。 |</p>
-<p>| `` | 14ピクセル | 700 | 18ピクセル | 0.4ピクセル |太字のキャプション/ナビゲーションリンク。 |</p>
-<p>| `` | 12.73ピクセル | 700 | 28ピクセル | 0.108ピクセル |記事の署名欄 (BreveText)。 |</p>
-<p>| `` | 12ピクセル | 400 | 16ピクセル | 0 |細かい文字、画像のキャプション。 |</p>
-<p>| `` | 16ピクセル | 700 | 20ピクセル | 0.3ピクセル |ボタンのラベル。 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-hero}</code></td><td>64ピクセル</td><td>400</td><td>59.5ピクセル</td><td>-0.5ピクセル</td><td>カバーストーリーの見出し。</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48ピクセル</td><td>400</td><td>50.4ピクセル</td><td>-0.4ピクセル</td><td>主要なセクション/特集の見出し。</td></tr><tr><td><code>{typography.display-md}</code></td><td>32ピクセル</td><td>400</td><td>35.2ピクセル</td><td>-0.3ピクセル</td><td>ストーリーカードの大型異形。</td></tr><tr><td><code>{typography.display-sm}</code></td><td>26ピクセル</td><td>400</td><td>28ピクセル</td><td>0</td><td>長文記事内の見出しをサブ表示します。</td></tr><tr><td><code>{typography.display-xs}</code></td><td>20ピクセル</td><td>700</td><td>24ピクセル</td><td>-0.28ピクセル</td><td>Sans (Apercu) は、カテゴリ コールアウトのマイクロ見出しを表示します。</td></tr><tr><td><code>{typography.body-serif-lg}</code></td><td>19ピクセル</td><td>400</td><td>27.93ピクセル</td><td>0.108ピクセル</td><td>記事の先頭段落 (BreveText)。</td></tr><tr><td><code>{typography.body-serif-md}</code></td><td>16ピクセル</td><td>400</td><td>24ピクセル</td><td>0.09ピクセル</td><td>デフォルトの記事本文 (BreveText)。</td></tr><tr><td><code>{typography.body-md}</code></td><td>17ピクセル</td><td>400</td><td>20ピクセル</td><td>0</td><td>ナビゲーション/メタデータ用の Sans body (Apercu)。</td></tr><tr><td><code>{typography.body-md-strong}</code></td><td>17ピクセル</td><td>700</td><td>22ピクセル</td><td>-0.144ピクセル</td><td>ボディを持たない大胆なデザイン。</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>18ピクセル</td><td>0.4ピクセル</td><td>ボディのないセカンダリ。</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>14ピクセル</td><td>700</td><td>18ピクセル</td><td>0.4ピクセル</td><td>太字のキャプション/ナビゲーションリンク。</td></tr><tr><td><code>{typography.byline}</code></td><td>12.73ピクセル</td><td>700</td><td>28ピクセル</td><td>0.108ピクセル</td><td>記事の署名欄 (BreveText)。</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>16ピクセル</td><td>0</td><td>細かい文字、画像のキャプション。</td></tr><tr><td><code>{typography.button-md}</code></td><td>16ピクセル</td><td>700</td><td>20ピクセル</td><td>0.3ピクセル</td><td>ボタンのラベル。</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>**セリフは物語を表し、セリフは構造を表します。** セリフフェイスにはボタン ラベルやナビゲーション テキストは含まれません。顔のない部分には記事の本文は含まれません。</li>
-<li>**ディスプレイ ウェイト 400** — 独自の WiredDisplay は、ウェイト 700 以上ではなく、デフォルトのウェイトで薄く、高く、狭いデザインのおかげでエレガントに見えます。</li>
-<li>**署名欄では、BreveText のウェイト 700 を使用し、行の高さは 2.2 に緩和されています。** 垂直方向の呼吸は編集署名の一部です。</li>
+<li><strong>セリフは物語を表し、セリフは構造を表します。</strong> セリフフェイスにはボタン ラベルやナビゲーション テキストは含まれません。顔のない部分には記事の本文は含まれません。</li>
+<li><strong>ディスプレイ ウェイト 400</strong> — 独自の WiredDisplay は、ウェイト 700 以上ではなく、デフォルトのウェイトで薄く、高く、狭いデザインのおかげでエレガントに見えます。</li>
+<li><strong>署名欄では、BreveText のウェイト 700 を使用し、行の高さは 2.2 に緩和されています。</strong> 垂直方向の呼吸は編集署名の一部です。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>_3 つの独自の顔には、正確に代替できるものはありません。最良のオープンソース近似:</p>
 <ul>
-<li>_**WiredDisplay** — *Playfair Display* の大きなディスプレイ サイズでのウェイト 400 は、ブランドの縦横の比率よりも幅が広いものの、高コントラストの Didone の雰囲気を再現しています。</li>
-<li>**BreveText** — *Lora* または *Source Serif Pro* (16 ～ 19 ピクセル)</li>
-<li>**Apercu** — *Inter* または *Manrope* のウェイトは 400 / 700 です。</li>
+<li><strong>WiredDisplay</strong> — <em>Playfair Display</em> の大きなディスプレイ サイズでのウェイト 400 は、ブランドの縦横の比率よりも幅が広いものの、高コントラストの Didone の雰囲気を再現しています。</li>
+<li><strong>BreveText</strong> — <em>Lora</em> または <em>Source Serif Pro</em> (16 ～ 19 ピクセル)</li>
+<li><strong>Apercu</strong> — <em>Inter</em> または <em>Manrope</em> のウェイトは 400 / 700 です。</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位**: 4 ピクセル</li>
-<li>**トークン**: `` 2 px · `` 4 px · `` 8 px · `` 12 px · `` 16 px · `` 20 px · `` 24 ピクセル · `` 32 ピクセル · `` 48 ピクセル.</li>
-<li>**セクション パディング**: ヒーロー/ストーリー グリッドは `` デスクトップ上で上下 48 ピクセルを使用します。</li>
-<li>**ストーリー行のパディング**: `` ストーリーの署名付き行間の縦方向の 16 ピクセル。</li>
+<li><strong>基本単位</strong>: 4 ピクセル</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> 2 px · <code>{spacing.xs}</code> 4 px · <code>{spacing.sm}</code> 8 px · <code>{spacing.md}</code> 12 px · <code>{spacing.lg}</code> 16 px · <code>{spacing.xl}</code> 20 px · <code>{spacing.2xl}</code> 24 ピクセル · <code>{spacing.3xl}</code> 32 ピクセル · <code>{spacing.4xl}</code> 48 ピクセル.</li>
+<li><strong>セクション パディング</strong>: ヒーロー/ストーリー グリッドは <code>{spacing.4xl}</code> デスクトップ上で上下 48 ピクセルを使用します。</li>
+<li><strong>ストーリー行のパディング</strong>: <code>{spacing.lg}</code> ストーリーの署名付き行間の縦方向の 16 ピクセル。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
@@ -365,15 +355,11 @@ footer a:hover{color:var(--text)}
 <li>ストーリー行スタック: ヘアライン区切りのある全幅の 1 列。</li>
 </ul>
 <h4 class="md-h4">レスポンシブ戦略</h4>
-<p>#### ブレークポイント</p>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 768px | Cover hero 64→40 px; all grids 1-up; hamburger nav. |</p>
-<p>|タブレット | 768–1023ピクセル | 2アップの二次ストーリーグリッド。 |</p>
-<p>|デスクトップ | ≥ 1024 ピクセル |フルマガジングリッド。 |</p>
-<p>#### タッチターゲット</p>
-<p>_Button-primary は高さ約 44 ピクセル (垂直方向のパディング 12 + 20 行) をレンダリングします。すべての幅で WCAG AAA。</p>
-<p>#### 戦略の崩壊</p>
+<h4 class="md-h4">ブレークポイント</h4>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 768px</td><td>Cover hero 64→40 px; all grids 1-up; hamburger nav.</td></tr><tr><td>タブレット</td><td>768–1023ピクセル</td><td>2アップの二次ストーリーグリッド。</td></tr><tr><td>デスクトップ</td><td>≥ 1024 ピクセル</td><td>フルマガジングリッド。</td></tr></tbody></table>
+<h4 class="md-h4">タッチターゲット</h4>
+<p>Button-primary は高さ約 44 ピクセル (垂直方向のパディング 12 + 20 行) をレンダリングします。すべての幅で WCAG AAA。</p>
+<h4 class="md-h4">戦略の崩壊</h4>
 <ul>
 <li>Nav: デスクトップでの完全なリンク行 + 購読 CTA。モバイルでのハンバーガー</li>
 <li>_マガジン グリッド: ヒーローは全幅のままです。モバイルでは 2-up のセカンダリが 1-up に減少します。</li>
@@ -386,141 +372,134 @@ footer a:hover{color:var(--text)}
 <li>著者のアバター: 署名欄の横にある小さなインライン円形クロップ。</li>
 </ul>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|レベル 0 — フラット |影も境界線もありません。 |デフォルト — ほぼすべてのサーフェスがこのレベルにあります。 |</p>
-<p>|レベル 1 — ヘアライン | 1 ピクセルの実線__CODEBCK_599___ の境界線。 |ストーリー行の区切り線、入力枠。 |</p>
-<p>|レベル 2 — 太い黒枠 | 2 ピクセルの実線__CODEBCK_600___ の境界線。 |特定のキャンペーンの瞬間に CTA を購読します。 |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>レベル 0 — フラット</td><td>影も境界線もありません。</td><td>デフォルト — ほぼすべてのサーフェスがこのレベルにあります。</td></tr><tr><td>レベル 1 — ヘアライン</td><td>1 ピクセルの実線<code>{colors.hairline}</code> の境界線。</td><td>ストーリー行の区切り線、入力枠。</td></tr><tr><td>レベル 2 — 太い黒枠</td><td>2 ピクセルの実線<code>{colors.ink}</code> の境界線。</td><td>特定のキャンペーンの瞬間に CTA を購読します。</td></tr></tbody></table>
 <p>このブランドではドロップシャドウを使用していません。表面のコントラストとヘアラインの境界線は、すべての視覚的な階層を伝えます。</p>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 0ピクセル |あらゆるインタラクティブな形状 - ボタン、入力、カード。ブランドの象徴的なスクエアジオメトリー。 |</p>
-<p>| `` | 9999ピクセル |円形アイコン コンテナのみ (ソーシャル共有、アカウント アバター)。 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>あらゆるインタラクティブな形状 - ボタン、入力、カード。ブランドの象徴的なスクエアジオメトリー。</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>円形アイコン コンテナのみ (ソーシャル共有、アカウント アバター)。</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
 <ul>
 <li>カバー ストーリー: 16:9 のヒーロー、端から端まで。</li>
 <li>二次ストーリー カード: 4:3 サムネイル。</li>
 <li>記事本文の画像: ネイティブ アスペクト、全列幅。</li>
-<li>署名欄 / アバター: 円形__CODEBCK_603___ 28 ピクセルのクロップ。</li>
+<li>署名欄 / アバター: 円形<code>{rounded.full}</code> 28 ピクセルのクロップ。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 黒い四角い CTA。</p>
+<p><strong><code>button-primary</code></strong> — 黒い四角い CTA。</p>
 <ul>
-<li>背景 ``、テキスト ``、ラベル `` (Apercu 16 px / 700 / 0.3 px トラッキング)、パディング ` `、形状 `` 0 px.</li>
+<li>背景 <code>{colors.primary}</code>、テキスト <code>{colors.on-primary}</code>、ラベル <code>{typography.button-md}</code> (Apercu 16 px / 700 / 0.3 px トラッキング)、パディング <code>{spacing.md} {spacing.xl}</code>、形状 <code>{rounded.none}</code> 0 px.</li>
 </ul>
-<p>**`button-outline`** — 白いアウトラインの CTA。</p>
+<p><strong><code>button-outline</code></strong> — 白いアウトラインの CTA。</p>
 <ul>
-<li>背景__CODEBCK_611___、テキスト__CODEBCK_612___、1ピクセルの実線__CODEBCK_613___枠線、同じタイポグラフィ/パディング/形状。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルの実線<code>{colors.ink}</code>枠線、同じタイポグラフィ/パディング/形状。</li>
 </ul>
-<p>**`button-icon-circular`** — 円形の共有アイコン ボタン。</p>
+<p><strong><code>button-icon-circular</code></strong> — 円形の共有アイコン ボタン。</p>
 <ul>
-<li>背景__CODEBCK_615___、インクアイコン、形状__CODEBCK_616___.</li>
+<li>背景<code>{colors.canvas}</code>、インクアイコン、形状<code>{rounded.full}</code>.</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`story-card-large`** — `` の見出しが付いたカバーストーリー カード。</p>
+<p><strong><code>story-card-large</code></strong> — <code>{typography.display-md}</code> の見出しが付いたカバーストーリー カード。</p>
 <ul>
-<li>背景__CODEBCK_619___、テキスト__CODEBCK_620___、パディング__CODEBCK_621___。枠線なし — カードはキャンバス上に存在し、写真が機能します。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.lg}</code>。枠線なし — カードはキャンバス上に存在し、写真が機能します。</li>
 </ul>
-<p>**`story-card`** — 二次ストーリー カード。</p>
+<p><strong><code>story-card</code></strong> — 二次ストーリー カード。</p>
 <ul>
-<li>背景__CODEBCK_623___、テキスト__CODEBCK_624___、パディング__CODEBCK_625___。上部に写真があり、その下に見出しと本文のリードが表示されていません。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.md}</code>。上部に写真があり、その下に見出しと本文のリードが表示されていません。</li>
 </ul>
-<p>**`story-row`** — 署名付きストーリー リストの行。</p>
+<p><strong><code>story-row</code></strong> — 署名付きストーリー リストの行。</p>
 <ul>
-<li>背景__CODEBCK_627___、テキスト__CODEBCK_628___、1ピクセルの実線__CODEBCK_629___下枠、本文__CODEBCK_630___、パディング__CODEBCK_631___ 0.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルの実線<code>{colors.hairline}</code>下枠、本文<code>{typography.body-md-strong}</code>、パディング<code>{spacing.lg}</code> 0.</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** — 標準テキスト入力。</p>
+<p><strong><code>text-input</code></strong> — 標準テキスト入力。</p>
 <ul>
-<li>背景__CODEBCK_633___、テキスト__CODEBCK_634___、1ピクセルの実線__CODEBCK_635___境界線、本文__CODEBCK_636___、パディング__CODEBCK_637___、形状__CODEBCK_638___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルの実線<code>{colors.ink}</code>境界線、本文<code>{typography.body-md}</code>、パディング<code>{spacing.md} {spacing.lg}</code>、形状<code>{rounded.none}</code>.</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`nav-bar`** — 上部のナビゲーション、デフォルトで明るいです。</p>
+<p><strong><code>nav-bar</code></strong> — 上部のナビゲーション、デフォルトで明るいです。</p>
 <ul>
-<li>背景__CODEBCK_640___、テキスト__CODEBCK_641___、パディング__CODEBCK_642___。 レイアウト: ハンバーガーが左、マストヘッドが中央、購読が右。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.md} {spacing.xl}</code>。 レイアウト: ハンバーガーが左、マストヘッドが中央、購読が右。</li>
 </ul>
-<p>**`nav-link`** — ナビゲーション内の項目をリンクします</p>
+<p><strong><code>nav-link</code></strong> — ナビゲーション内の項目をリンクします</p>
 <ul>
-<li>テキスト ``、__CODEBCK_645___ (Apercu 14 / 700) で設定。</li>
+<li>テキスト <code>{colors.ink}</code>、<code>{typography.body-sm-strong}</code> (Apercu 14 / 700) で設定。</li>
 </ul>
-<p>**`footer`** — 黒いフッター バンド。</p>
+<p><strong><code>footer</code></strong> — 黒いフッター バンド。</p>
 <ul>
-<li>背景__CODEBCK_647___、テキスト__CODEBCK_648___、パディング__CODEBCK_649___。ボディは__CODEBCK_650___ (Apercu 14 / 400)。 ``.</li> のフッター列の眉毛
-</ul>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、パディング<code>{spacing.4xl} {spacing.xl}</code>。ボディは<code>{typography.body-sm}</code> (Apercu 14 / 400)。 <code>{typography.body-sm-strong}</code>. のフッター列の眉毛
+</li></ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**`hero-band`** — カバーストーリーを主催する白人のヒーロー バンド。</p>
+<p><strong><code>hero-band</code></strong> — カバーストーリーを主催する白人のヒーロー バンド。</p>
 <ul>
-<li>背景__CODEBCK_653___、テキスト__CODEBCK_654___、パディング__CODEBCK_655___。 `` (WiredDisplay 64 ピクセル) の見出しをカバーします。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.4xl} {spacing.xl}</code>。 <code>{typography.display-hero}</code> (WiredDisplay 64 ピクセル) の見出しをカバーします。</li>
 </ul>
-<p>**`masthead-band`** — ワードマークが付いた薄い上部バンド。</p>
+<p><strong><code>masthead-band</code></strong> — ワードマークが付いた薄い上部バンド。</p>
 <ul>
-<li>背景__CODEBCK_658___、テキスト__CODEBCK_659___、パディング__CODEBCK_660___。ワードマークは中央に配置されます。セクション ナビゲーション</li> が隣接
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.md} {spacing.xl}</code>。ワードマークは中央に配置されます。セクション ナビゲーション が隣接
+</li></ul>
+<p><strong><code>category-eyebrow</code></strong> — ストーリーの見出しの上にある小さな大文字のカテゴリ ラベル。</p>
+<ul>
+<li>テキスト <code>{colors.ink}</code>、<code>{typography.body-sm-strong}</code> で設定 (Apercu 14 / 700 - ただし、一部のキャンペーンでは CSS 経由ですべて大文字を使用します)。</li>
 </ul>
-<p>**`category-eyebrow`** — ストーリーの見出しの上にある小さな大文字のカテゴリ ラベル。</p>
+<p><strong><code>byline-row</code></strong> — 記事の署名欄。</p>
 <ul>
-<li>テキスト ``、__CODEBCK_663___ で設定 (Apercu 14 / 700 - ただし、一部のキャンペーンでは CSS 経由ですべて大文字を使用します)。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.body}</code>、本文<code>{typography.byline}</code> (BreveText 12.73 / 700 / 行高さ 2.2)。著者のアバター + 名前 + 日付が含まれます。</li>
 </ul>
-<p>**`byline-row`** — 記事の署名欄。</p>
+<p><strong><code>hairline-divider</code></strong> — ストーリー行間の 1 ピクセルの線。</p>
 <ul>
-<li>背景__CODEBCK_665___、テキスト__CODEBCK_666___、本文__CODEBCK_667___ (BreveText 12.73 / 700 / 行高さ 2.2)。著者のアバター + 名前 + 日付が含まれます。</li>
-</ul>
-<p>**`hairline-divider`** — ストーリー行間の 1 ピクセルの線。</p>
-<ul>
-<li>1 ピクセルの実線__CODEBCK_669___.</li>
+<li>1 ピクセルの実線<code>{colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">_例 (説明)</h4>
-<p>> 自動派生キットミラー デモンストレーション サーフェス (`scripts/derive-examples-block.mjs`)。各 `ex-*` エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (`/preview-design`、__CODEBCK_673___) は同じ 10 個のサーフェスを一貫して再スキンします。 `TO_FILL` マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
-<p>**`ex-pricing-tier`** — デフォルトの価格帯カード。ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
+<p>> 自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<p><strong><code>ex-pricing-tier</code></strong> — デフォルトの価格帯カード。ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_677___、__CODEBCK_678___、__CODEBCK_679___、__CODEBCK_680___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>borderColor</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>_**`ex-pricing-tier-featured`** — 注目/ハイライト層 — 極性反転サーフェス (ライト モードでは暗い塗りつぶし + 明るいテキスト、ダーク モードでは明るい塗りつぶし + 暗いテキスト)。</p>
+<p><strong><code>ex-pricing-tier-featured</code></strong> — 注目/ハイライト層 — 極性反転サーフェス (ライト モードでは暗い塗りつぶし + 明るいテキスト、ダーク モードでは明るい塗りつぶし + 暗いテキスト)。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_683___、__CODEBCK_684___、__CODEBCK_685___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>**`ex-product-selector`** — 含まれるもの概要カード — SaaS / B2B 業種向けに再利用されています (文字通りの製品ギャラリーではありません)。</p>
+<p><strong><code>ex-product-selector</code></strong> — 含まれるもの概要カード — SaaS / B2B 業種向けに再利用されています (文字通りの製品ギャラリーではありません)。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_688___、__CODEBCK_689___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>**`ex-cart-drawer`** — サブスクリプションの概要 — SaaS / B2B 用に再利用 (文字通りのカートではなく、アドオンごとの品目)。</p>
+<p><strong><code>ex-cart-drawer</code></strong> — サブスクリプションの概要 — SaaS / B2B 用に再利用 (文字通りのカートではなく、アドオンごとの品目)。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_692___、__CODEBCK_693___、__CODEBCK_694__HTMLTAG_474___
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code>、<code>item-divider</code></li>
 </ul>
-<p>_**`ex-app-shell-row`** — App Shell サンプル内のサイドバーのナビゲーション行。 アクティブな状態では、ブランドのプライマリを指標として使用します。</p>
+<p><strong><code>ex-app-shell-row</code></strong> — App Shell サンプル内のサイドバーのナビゲーション行。 アクティブな状態では、ブランドのプライマリを指標として使用します。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_697___、__CODEBCK_698___、__CODEBCK_699___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>activeIndicator</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>**`ex-data-table-cell`** — デフォルトのデータテーブル th + td chrome。ヘッダーにはモノキャップの眉毛タイポグラフィが使用されています。 body は body-sm を使用します。</p>
+<p><strong><code>ex-data-table-cell</code></strong> — デフォルトのデータテーブル th + td chrome。ヘッダーにはモノキャップの眉毛タイポグラフィが使用されています。 body は body-sm を使用します。</p>
 <ul>
-<li>プロパティ: `headerBackground`、__CODEBCK_702___、__CODEBCK_703___、__CODEBCK_704___、__CODEBCK_705___</li>
+<li>プロパティ: <code>headerBackground</code>、<code>headerTypography</code>、<code>bodyTypography</code>、<code>cellPadding</code>、<code>rowBorder</code></li>
 </ul>
-<p>_**`ex-auth-form-card`** — サインイン/サインアップ カード。テキスト入力プリミティブを内部に備えた機能カード クロムを再利用します。</p>
+<p><strong><code>ex-auth-form-card</code></strong> — サインイン/サインアップ カード。テキスト入力プリミティブを内部に備えた機能カード クロムを再利用します。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_708___、__CODEBCK_709___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>**`ex-modal-card`** — モーダル ダイアログ サーフェス — 影が高くなったフィーチャー カードと同じクロム。</p>
+<p><strong><code>ex-modal-card</code></strong> — モーダル ダイアログ サーフェス — 影が高くなったフィーチャー カードと同じクロム。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_712___、__CODEBCK_713___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>**`ex-empty-state-card`** — 空の状態のイラスト フレーム。</p>
+<p><strong><code>ex-empty-state-card</code></strong> — 空の状態のイラスト フレーム。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_716___、__CODEBCK_717___、__CODEBCK_718___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code>、<code>captionTypography</code></li>
 </ul>
-<p>**`ex-toast`** — トースト通知面 — フィーチャー カードの形状 + 中程度の影。</p>
+<p><strong><code>ex-toast</code></strong> — トースト通知面 — フィーチャー カードの形状 + 中程度の影。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_721___、__CODEBCK_722___、__CODEBCK_723___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code>、<code>typography</code></li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">_実行</h4>
 <ul>
-<li>ワードマーク、すべてのCTA、およびフッターの塗りつぶし用に__CODEBCK_724___黒を予約します。ブランドは、黒と白の厳密なデュエットです。</li>
-<li>__CODEBCK_725___ でヒーロー ヘッドラインを設定します (WiredDisplay 64 px ウェイト 400)。独自のセリフはブランドの活版印刷の署名です。</li>
-<li>すべてのボタンとフォーム入力で `` 0 ピクセルを使用します。このブランドは印刷された雑誌のように読めます。四角い角は交渉の余地がありません。</li>
-<li>_WiredDisplay (セリフ表示) を BreveText (セリフ本文) および Apercu (ラベルなし) とペアリングします。 3 つの顔、3 つの役割。</li>
-<li>__CODEBCK_727___ 1 ピクセルの区切り線を使用してストーリー行をレンダリングします。これはブランドの唯一の標高キューです。</li>
+<li>ワードマーク、すべてのCTA、およびフッターの塗りつぶし用に<code>{colors.primary}</code>黒を予約します。ブランドは、黒と白の厳密なデュエットです。</li>
+<li><code>{typography.display-hero}</code> でヒーロー ヘッドラインを設定します (WiredDisplay 64 px ウェイト 400)。独自のセリフはブランドの活版印刷の署名です。</li>
+<li>すべてのボタンとフォーム入力で <code>{rounded.none}</code> 0 ピクセルを使用します。このブランドは印刷された雑誌のように読めます。四角い角は交渉の余地がありません。</li>
+<li>WiredDisplay (セリフ表示) を BreveText (セリフ本文) および Apercu (ラベルなし) とペアリングします。 3 つの顔、3 つの役割。</li>
+<li><code>{colors.hairline}</code> 1 ピクセルの区切り線を使用してストーリー行をレンダリングします。これはブランドの唯一の標高キューです。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
@@ -538,10 +517,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Design Approach</h3>
     <p>Wired's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Wired from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Wired's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Wired from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Wired's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Wired from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/meta">Meta Design System</a></li>
@@ -549,7 +526,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/theverge">Theverge Design System</a></li>
     <li><a href="/ja/companies/shopify">Shopify Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -572,8 +549,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to WIRED", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "WIRED에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "WIREDへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -602,8 +579,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

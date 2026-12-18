@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>MongoDB Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with bright MongoDB green ({colors.brand-green}) CTAs paired with stark white documentation surfaces. The signature green pill button is unmistakable across product, pricing, learning, and AI use-case surfaces. The system uses Euclid Circular A as its display face, anchors a 3-tier pricing comparison (Free / Flex / Dedi" data-ko="MongoDB는 밝은 MongoDB 녹색({colors.brand-green}) CTA와 순백색 문서 표면이 짝을 이루는 어두운 청록색 히어로 밴드라는 강력한 이중 모드 시각적 정체성을 전달합니다. 시그니처 녹색 알약 버튼은 제품, 가격, 학습 및 AI 사용 사례 전반에 걸쳐 틀림없이 나타납니다. 시스템은 디스플레이 화면으로 Euclid Circular A를 사용하고 3단계 가격 비교(무료/플렉스/전용)를 제공하며 컬러 카테고리 태그가 있는 카드 그리드에 광범위한 코스 카탈로그를 표시합니다. 적용 범위는 홈페이지, Atlas 제품 페이지, Community Edition, MongoDB University, AI 사용 사례 및 가격입니다." data-ja="MongoDB は、強力なデュアルモードのビジュアル アイデンティティを持っています。濃い濃いティールのヒーロー バンドと、明るい MongoDB グリーン ({colors.brand-green}) の CTA が、真っ白なドキュメントの表面と組み合わされています。特徴的な緑色の錠剤ボタンは、製品、価格設定、学習、AI ユースケースのあらゆる面で見間違えようがありません。このシステムは、表示面として Euclid Circular A を使用し、3 段階の価格比較 (無料 / フレックス / 専用) を固定し、色付きのカテゴリ タグが付いたカード グリッドに広範なコース カタログを表示します。対象範囲は、ホームページ、Atlas 製品ページ、Community Edition、MongoDB University、AI の使用例、価格に及びます。">MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with bright MongoDB green ({colors.brand-green}) CTAs paired with stark white documentation surfaces. The signature green pill button is unmistakable across product, pricing, learning, and AI use-case surfaces. The system uses Euclid Circular A as its display face, anchors a 3-tier pricing comparison (Free / Flex / Dedi</p>
+    <p class="desc-text" data-lang-content data-en="MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with bright MongoDB green ({colors.brand-green}) CTAs paired with stark white documentation surfaces. The signature green pill button is unmistakable across product, pricing, learning, and AI use-case surfaces." data-ko="MongoDB는 밝은 MongoDB 녹색({colors.brand-green}) CTA와 순백색 문서 표면이 짝을 이루는 어두운 청록색 히어로 밴드라는 강력한 이중 모드 시각적 정체성을 전달합니다. 시그니처 녹색 알약 버튼은 제품, 가격, 학습 및 AI 사용 사례 전반에 걸쳐 틀림없이 나타납니다. 시스템은 디스플레이 화면으로 Euclid Circular A를 사용하고 3단계 가격 비교(무료/플렉스/전용)를 제공하며 컬러 카테고리 태그가 있는 카드 그리드에 광범위한 코스 카탈로그를 표시합니다. 적용 범위는 홈페이지, Atlas 제품 페이지, Community Edition, MongoDB University, AI 사용 사례 및 가격입니다." data-ja="MongoDB は、強力なデュアルモードのビジュアル アイデンティティを持っています。濃い濃いティールのヒーロー バンドと、明るい MongoDB グリーン ({colors.brand-green}) の CTA が、真っ白なドキュメントの表面と組み合わされています。特徴的な緑色の錠剤ボタンは、製品、価格設定、学習、AI ユースケースのあらゆる面で見間違えようがありません。このシステムは、表示面として Euclid Circular A を使用し、3 段階の価格比較 (無料 / フレックス / 専用) を固定し、色付きのカテゴリ タグが付いたカード グリッドに広範なコース カタログを表示します。対象範囲は、ホームページ、Atlas 製品ページ、Community Edition、MongoDB University、AI の使用例、価格に及びます。">MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with bright MongoDB green ({colors.brand-green}) CTAs paired with stark white documentation surfaces. The signature green pill button is unmistakable across product, pricing, learning, and AI use-case surfaces.</p>
   </div>
 </header>
 
@@ -279,8 +284,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
 <p>MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with the unmistakable bright MongoDB green ({colors.brand-green}) CTA pill paired with stark white documentation and pricing surfaces. The homepage opens with &quot;One data platform. Unlimited AI potential.&quot; headline over a deep navy hero, the green pill sitting at the visual center as the primary CTA. Lower on the page, embedded code mockup cards (terminal-aesthetic) sit on the dark hero band, breaking out into white feature cards below. The pricing page renders a 3-tier comparison (Free / Flex / Dedicated) with a featured tier highlighted in soft mint background and bright green border. The MongoDB University page presents a course catalog grid where each tile carries a colored category tag (orange, purple, green, teal) — these are MongoDB&#x27;s category-encoding accent colors and are the only place outside the brand green where saturated color appears.</p>
-<p>The system uses Euclid Circular A as its display face. The face is contemporary geometric — confident but not overly playful — and pairs naturally with both the developer-tool aesthetic of the database product and the educational positioning of the learning surfaces. Cards use `{rounded.lg}` (12px) corners; buttons use `{rounded.full}` pills universally. The brand-teal palette ({colors.brand-teal-deep}) anchors hero bands, footer, code mockups, and the dark CTA banners.</p>
-<p>**Key Characteristics:**</p>
+<p>The system uses Euclid Circular A as its display face. The face is contemporary geometric — confident but not overly playful — and pairs naturally with both the developer-tool aesthetic of the database product and the educational positioning of the learning surfaces. Cards use <code>{rounded.lg}</code> (12px) corners; buttons use <code>{rounded.full}</code> pills universally. The brand-teal palette ({colors.brand-teal-deep}) anchors hero bands, footer, code mockups, and the dark CTA banners.</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
 <li>Deep navy/teal hero bands ({colors.brand-teal-deep}) with bright MongoDB green ({colors.brand-green}) CTA pills</li>
 <li>Stark white pricing/documentation surfaces with colored category tags for course tiles (purple, orange, green, teal)</li>
@@ -293,71 +298,55 @@ footer a:hover{color:var(--text)}
 <p>&gt; Source pages: mongodb.com/ (homepage), /products/platform/atlas-database (Atlas product), /products/self-managed/community-edition, learn.mongodb.com/ (MongoDB University), /solutions/use-cases/artificial-intelligence (AI), /pricing (3-tier comparison). Token coverage was identical across all six pages.</p>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
-<li>**MongoDB Green** ({colors.brand-green}): The brand&#x27;s most recognizable signal — bright pill-CTA color</li>
-<li>**Green Dark** ({colors.brand-green-dark}): Inline link color, secondary green</li>
-<li>**Green Mid** ({colors.brand-green-mid}): Mid-spectrum green for atmospheric tints</li>
-<li>**Green Soft** ({colors.brand-green-soft}): Pale-mint background tint for success badges and featured pricing tier</li>
-<li>**Brand Teal Deep** ({colors.brand-teal-deep}): Deep navy-teal for hero bands, footer</li>
-<li>**Brand Teal** ({colors.brand-teal}): Mid-spectrum teal</li>
-<li>**Brand Teal Mid** ({colors.brand-teal-mid}): Lighter teal for hero platform cards</li>
+<li><strong>MongoDB Green</strong> ({colors.brand-green}): The brand&#x27;s most recognizable signal — bright pill-CTA color</li>
+<li><strong>Green Dark</strong> ({colors.brand-green-dark}): Inline link color, secondary green</li>
+<li><strong>Green Mid</strong> ({colors.brand-green-mid}): Mid-spectrum green for atmospheric tints</li>
+<li><strong>Green Soft</strong> ({colors.brand-green-soft}): Pale-mint background tint for success badges and featured pricing tier</li>
+<li><strong>Brand Teal Deep</strong> ({colors.brand-teal-deep}): Deep navy-teal for hero bands, footer</li>
+<li><strong>Brand Teal</strong> ({colors.brand-teal}): Mid-spectrum teal</li>
+<li><strong>Brand Teal Mid</strong> ({colors.brand-teal-mid}): Lighter teal for hero platform cards</li>
 </ul>
 <h4 class="md-h4">Category Accent (Course Tags)</h4>
 <ul>
-<li>**Accent Purple** ({colors.accent-purple}): Course tag for &quot;Database &amp; Security&quot;</li>
-<li>**Accent Orange** ({colors.accent-orange}): Course tag for &quot;Search&quot;</li>
-<li>**Accent Pink** ({colors.accent-pink}): Course tag variant</li>
-<li>**Accent Blue** ({colors.accent-blue}): Course tag variant for atlas/cloud topics</li>
+<li><strong>Accent Purple</strong> ({colors.accent-purple}): Course tag for &quot;Database &amp; Security&quot;</li>
+<li><strong>Accent Orange</strong> ({colors.accent-orange}): Course tag for &quot;Search&quot;</li>
+<li><strong>Accent Pink</strong> ({colors.accent-pink}): Course tag variant</li>
+<li><strong>Accent Blue</strong> ({colors.accent-blue}): Course tag variant for atlas/cloud topics</li>
 </ul>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Canvas White** ({colors.canvas}): Page background and primary card surface</li>
-<li>**Canvas Dark** ({colors.canvas-dark}): Code-block backgrounds, dark mockup canvas</li>
-<li>**Surface** ({colors.surface}): Subtle section backgrounds, search-pill rest</li>
-<li>**Surface Soft** ({colors.surface-soft}): Quieter section divisions</li>
-<li>**Surface Feature** ({colors.surface-feature}): Pale mint background for featured pricing tier</li>
-<li>**Hairline** ({colors.hairline}): 1px borders and primary dividers</li>
-<li>**Hairline Soft** ({colors.hairline-soft}): Quieter dividers</li>
-<li>**Hairline Strong** ({colors.hairline-strong}): Stronger 1px border for inputs</li>
-<li>**Hairline Dark** ({colors.hairline-dark}): Border on dark surfaces</li>
+<li><strong>Canvas White</strong> ({colors.canvas}): Page background and primary card surface</li>
+<li><strong>Canvas Dark</strong> ({colors.canvas-dark}): Code-block backgrounds, dark mockup canvas</li>
+<li><strong>Surface</strong> ({colors.surface}): Subtle section backgrounds, search-pill rest</li>
+<li><strong>Surface Soft</strong> ({colors.surface-soft}): Quieter section divisions</li>
+<li><strong>Surface Feature</strong> ({colors.surface-feature}): Pale mint background for featured pricing tier</li>
+<li><strong>Hairline</strong> ({colors.hairline}): 1px borders and primary dividers</li>
+<li><strong>Hairline Soft</strong> ({colors.hairline-soft}): Quieter dividers</li>
+<li><strong>Hairline Strong</strong> ({colors.hairline-strong}): Stronger 1px border for inputs</li>
+<li><strong>Hairline Dark</strong> ({colors.hairline-dark}): Border on dark surfaces</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**Ink** ({colors.ink}): Primary headlines and body text (deep navy-teal)</li>
-<li>**Charcoal** ({colors.charcoal}): Body emphasis</li>
-<li>**Slate** ({colors.slate}): Secondary text</li>
-<li>**Steel** ({colors.steel}): Tertiary text, captions</li>
-<li>**Stone** ({colors.stone}): Muted labels</li>
-<li>**Muted** ({colors.muted}): Disabled, placeholders</li>
-<li>**On Dark** ({colors.on-dark}): White text on dark surfaces</li>
-<li>**On Dark Muted** ({colors.on-dark-muted}): Reduced-opacity white</li>
+<li><strong>Ink</strong> ({colors.ink}): Primary headlines and body text (deep navy-teal)</li>
+<li><strong>Charcoal</strong> ({colors.charcoal}): Body emphasis</li>
+<li><strong>Slate</strong> ({colors.slate}): Secondary text</li>
+<li><strong>Steel</strong> ({colors.steel}): Tertiary text, captions</li>
+<li><strong>Stone</strong> ({colors.stone}): Muted labels</li>
+<li><strong>Muted</strong> ({colors.muted}): Disabled, placeholders</li>
+<li><strong>On Dark</strong> ({colors.on-dark}): White text on dark surfaces</li>
+<li><strong>On Dark Muted</strong> ({colors.on-dark-muted}): Reduced-opacity white</li>
 </ul>
 <h4 class="md-h4">Semantic</h4>
 <ul>
-<li>**Warning Background** ({colors.semantic-warning-bg}): Pale yellow callout bg</li>
-<li>**Warning Text** ({colors.semantic-warning-text}): Warning state copy color</li>
+<li><strong>Warning Background</strong> ({colors.semantic-warning-bg}): Pale yellow callout bg</li>
+<li><strong>Warning Text</strong> ({colors.semantic-warning-text}): Warning state copy color</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
-<p>**Euclid Circular A** (primary): MongoDB&#x27;s geometric sans-serif. Fallbacks: -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, sans-serif.</p>
-<p>**Source Code Pro** (code): Monospace for code mockups. Fallbacks: &#x27;SF Mono&#x27;, Menlo, Consolas, monospace.</p>
+<p><strong>Euclid Circular A</strong> (primary): MongoDB&#x27;s geometric sans-serif. Fallbacks: -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, sans-serif.</p>
+<p><strong>Source Code Pro</strong> (code): Monospace for code mockups. Fallbacks: &#x27;SF Mono&#x27;, Menlo, Consolas, monospace.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.hero-display}` | 72px | 500 | 1.10 | -1.5px | Hero (&quot;One data platform&quot;) |</p>
-<p>| `{typography.display-lg}` | 56px | 500 | 1.15 | -1px | Major section openers |</p>
-<p>| `{typography.heading-1}` | 48px | 500 | 1.20 | -0.5px | Page-level headlines |</p>
-<p>| `{typography.heading-2}` | 36px | 500 | 1.25 | -0.5px | Subsection headlines |</p>
-<p>| `{typography.heading-3}` | 28px | 500 | 1.30 | 0 | Card titles |</p>
-<p>| `{typography.heading-4}` | 22px | 500 | 1.35 | 0 | Feature tile titles |</p>
-<p>| `{typography.heading-5}` | 18px | 600 | 1.40 | 0 | Smaller card titles, FAQ questions |</p>
-<p>| `{typography.subtitle}` | 18px | 400 | 1.50 | 0 | Hero subtitle, lead body |</p>
-<p>| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | Primary body text |</p>
-<p>| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | Secondary body, table cells |</p>
-<p>| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | Active sidebar, button labels |</p>
-<p>| `{typography.caption-bold}` | 13px | 600 | 1.40 | 0 | Badge labels |</p>
-<p>| `{typography.micro-uppercase}` | 11px | 600 | 1.40 | 1px | Section eyebrows, course category tags |</p>
-<p>| `{typography.button-md}` | 14px | 600 | 1.30 | 0 | Pill button labels |</p>
-<p>| `{typography.code-md}` | 14px | 400 | 1.55 | 0 | Code mockups |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.hero-display}</code></td><td>72px</td><td>500</td><td>1.10</td><td>-1.5px</td><td>Hero (&quot;One data platform&quot;)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56px</td><td>500</td><td>1.15</td><td>-1px</td><td>Major section openers</td></tr><tr><td><code>{typography.heading-1}</code></td><td>48px</td><td>500</td><td>1.20</td><td>-0.5px</td><td>Page-level headlines</td></tr><tr><td><code>{typography.heading-2}</code></td><td>36px</td><td>500</td><td>1.25</td><td>-0.5px</td><td>Subsection headlines</td></tr><tr><td><code>{typography.heading-3}</code></td><td>28px</td><td>500</td><td>1.30</td><td>0</td><td>Card titles</td></tr><tr><td><code>{typography.heading-4}</code></td><td>22px</td><td>500</td><td>1.35</td><td>0</td><td>Feature tile titles</td></tr><tr><td><code>{typography.heading-5}</code></td><td>18px</td><td>600</td><td>1.40</td><td>0</td><td>Smaller card titles, FAQ questions</td></tr><tr><td><code>{typography.subtitle}</code></td><td>18px</td><td>400</td><td>1.50</td><td>0</td><td>Hero subtitle, lead body</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>Primary body text</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>Secondary body, table cells</td></tr><tr><td><code>{typography.body-sm-medium}</code></td><td>14px</td><td>500</td><td>1.50</td><td>0</td><td>Active sidebar, button labels</td></tr><tr><td><code>{typography.caption-bold}</code></td><td>13px</td><td>600</td><td>1.40</td><td>0</td><td>Badge labels</td></tr><tr><td><code>{typography.micro-uppercase}</code></td><td>11px</td><td>600</td><td>1.40</td><td>1px</td><td>Section eyebrows, course category tags</td></tr><tr><td><code>{typography.button-md}</code></td><td>14px</td><td>600</td><td>1.30</td><td>0</td><td>Pill button labels</td></tr><tr><td><code>{typography.code-md}</code></td><td>14px</td><td>400</td><td>1.55</td><td>0</td><td>Code mockups</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
 <ul>
 <li>Tight hero leading (1.10) on 72px display</li>
@@ -368,9 +357,9 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit**: 4px (8px primary increment)</li>
-<li>**Tokens**: `{spacing.xxs}` (4px) through `{spacing.hero}` (120px)</li>
-<li>**Section rhythm**: Marketing pages use `{spacing.section-lg}` (96px); pricing tightens to `{spacing.section}` (64px)</li>
+<li><strong>Base unit</strong>: 4px (8px primary increment)</li>
+<li><strong>Tokens</strong>: <code>{spacing.xxs}</code> (4px) through <code>{spacing.hero}</code> (120px)</li>
+<li><strong>Section rhythm</strong>: Marketing pages use <code>{spacing.section-lg}</code> (96px); pricing tightens to <code>{spacing.section}</code> (64px)</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
@@ -380,15 +369,9 @@ footer a:hover{color:var(--text)}
 <li>AI use cases: 2-column hero with atmospheric illustration</li>
 </ul>
 <h4 class="md-h4">Whitespace Philosophy</h4>
-<p>Marketing surfaces give content generous breathing room — `{spacing.hero}` (120px) hero padding for deep teal bands. Pricing/learn surfaces tighten dramatically.</p>
+<p>Marketing surfaces give content generous breathing room — <code>{spacing.hero}</code> (120px) hero padding for deep teal bands. Pricing/learn surfaces tighten dramatically.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| 0 (flat) | No shadow; `{colors.hairline}` border | Default cards, table rows |</p>
-<p>| 1 (subtle) | `rgba(0, 30, 43, 0.04) 0px 1px 2px 0px` | Hover-elevated tiles |</p>
-<p>| 2 (card) | `rgba(0, 30, 43, 0.08) 0px 4px 12px 0px` | Feature cards |</p>
-<p>| 3 (mockup) | `rgba(0, 30, 43, 0.12) 0px 12px 24px -4px` | Code mockup over hero |</p>
-<p>| 4 (modal) | `rgba(0, 30, 43, 0.16) 0px 16px 48px -8px` | Modals, dropdowns |</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>0 (flat)</td><td>No shadow; <code>{colors.hairline}</code> border</td><td>Default cards, table rows</td></tr><tr><td>1 (subtle)</td><td><code>rgba(0, 30, 43, 0.04) 0px 1px 2px 0px</code></td><td>Hover-elevated tiles</td></tr><tr><td>2 (card)</td><td><code>rgba(0, 30, 43, 0.08) 0px 4px 12px 0px</code></td><td>Feature cards</td></tr><tr><td>3 (mockup)</td><td><code>rgba(0, 30, 43, 0.12) 0px 12px 24px -4px</code></td><td>Code mockup over hero</td></tr><tr><td>4 (modal)</td><td><code>rgba(0, 30, 43, 0.16) 0px 16px 48px -8px</code></td><td>Modals, dropdowns</td></tr></tbody></table>
 <h4 class="md-h4">Decorative Depth</h4>
 <ul>
 <li>Dark teal hero bands carry atmospheric gradient depth</li>
@@ -397,213 +380,205 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.xs}` | 4px | Course category tags |</p>
-<p>| `{rounded.sm}` | 6px | Type badges, code chips |</p>
-<p>| `{rounded.md}` | 8px | Inputs, search-pill, code blocks |</p>
-<p>| `{rounded.lg}` | 12px | Cards, pricing tiers, course tiles |</p>
-<p>| `{rounded.xl}` | 16px | Larger feature panels |</p>
-<p>| `{rounded.xxl}` | 24px | Featured product showcases |</p>
-<p>| `{rounded.full}` | 9999px | All buttons, status badges |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4px</td><td>Course category tags</td></tr><tr><td><code>{rounded.sm}</code></td><td>6px</td><td>Type badges, code chips</td></tr><tr><td><code>{rounded.md}</code></td><td>8px</td><td>Inputs, search-pill, code blocks</td></tr><tr><td><code>{rounded.lg}</code></td><td>12px</td><td>Cards, pricing tiers, course tiles</td></tr><tr><td><code>{rounded.xl}</code></td><td>16px</td><td>Larger feature panels</td></tr><tr><td><code>{rounded.xxl}</code></td><td>24px</td><td>Featured product showcases</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>All buttons, status badges</td></tr></tbody></table>
 <h4 class="md-h4">Photography Geometry</h4>
 <ul>
 <li>Hero illustrations sit on full-bleed dark backgrounds</li>
-<li>Course tile thumbnails use `{rounded.lg}` corners</li>
+<li>Course tile thumbnails use <code>{rounded.lg}</code> corners</li>
 <li>Customer logos wall: wordmarks at consistent 60–80px height</li>
 </ul>
 <h3 class="md-h3">Components</h3>
 <p>&gt; Per the no-hover policy, hover states are NOT documented. Default and pressed/active states only.</p>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-primary`** — Bright MongoDB green pill primary CTA, the dominant action.</p>
+<p><strong><code>button-primary</code></strong> — Bright MongoDB green pill primary CTA, the dominant action.</p>
 <ul>
-<li>Background `{colors.brand-green}`, text `{colors.on-primary}` (deep navy), typography `{typography.button-md}`, padding `10px 22px`, rounded `{rounded.full}`.</li>
-<li>Pressed state `button-primary-pressed` deepens to `{colors.primary-pressed}`.</li>
-<li>Disabled state `button-primary-disabled` uses `{colors.hairline}` background.</li>
+<li>Background <code>{colors.brand-green}</code>, text <code>{colors.on-primary}</code> (deep navy), typography <code>{typography.button-md}</code>, padding <code>10px 22px</code>, rounded <code>{rounded.full}</code>.</li>
+<li>Pressed state <code>button-primary-pressed</code> deepens to <code>{colors.primary-pressed}</code>.</li>
+<li>Disabled state <code>button-primary-disabled</code> uses <code>{colors.hairline}</code> background.</li>
 </ul>
-<p>**`button-secondary`** — Outlined pill for secondary actions.</p>
+<p><strong><code>button-secondary</code></strong> — Outlined pill for secondary actions.</p>
 <ul>
-<li>Background transparent, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, typography `{typography.button-md}`, padding `10px 22px`, rounded `{rounded.full}`.</li>
+<li>Background transparent, text <code>{colors.ink}</code>, border <code>1px solid {colors.hairline-strong}</code>, typography <code>{typography.button-md}</code>, padding <code>10px 22px</code>, rounded <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-on-dark`** — Bright green pill on dark hero bands.</p>
+<p><strong><code>button-on-dark</code></strong> — Bright green pill on dark hero bands.</p>
 <ul>
-<li>Background `{colors.brand-green}`, text `{colors.on-primary}`, typography `{typography.button-md}`, padding `10px 22px`, rounded `{rounded.full}`.</li>
+<li>Background <code>{colors.brand-green}</code>, text <code>{colors.on-primary}</code>, typography <code>{typography.button-md}</code>, padding <code>10px 22px</code>, rounded <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-secondary-on-dark`** — Outlined pill on dark backgrounds.</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — Outlined pill on dark backgrounds.</p>
 <ul>
-<li>Background transparent, text `{colors.on-dark}`, border `1px solid {colors.hairline-dark}`, typography `{typography.button-md}`, padding `10px 22px`, rounded `{rounded.full}`.</li>
+<li>Background transparent, text <code>{colors.on-dark}</code>, border <code>1px solid {colors.hairline-dark}</code>, typography <code>{typography.button-md}</code>, padding <code>10px 22px</code>, rounded <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-ghost`** — Quieter rectangular ghost button.</p>
+<p><strong><code>button-ghost</code></strong> — Quieter rectangular ghost button.</p>
 <ul>
-<li>Background transparent, text `{colors.ink}`, typography `{typography.button-md}`, padding `8px 12px`, rounded `{rounded.md}`.</li>
+<li>Background transparent, text <code>{colors.ink}</code>, typography <code>{typography.button-md}</code>, padding <code>8px 12px</code>, rounded <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-link`** — Inline green text link.</p>
+<p><strong><code>button-link</code></strong> — Inline green text link.</p>
 <ul>
-<li>Background transparent, text `{colors.brand-green-dark}`, typography `{typography.body-sm-medium}`, padding `0`.</li>
+<li>Background transparent, text <code>{colors.brand-green-dark}</code>, typography <code>{typography.body-sm-medium}</code>, padding <code>0</code>.</li>
 </ul>
 <h4 class="md-h4">Cards &amp; Containers</h4>
-<p>**`card-base`** — Standard content card.</p>
+<p><strong><code>card-base</code></strong> — Standard content card.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — Feature card with larger padding.</p>
+<p><strong><code>card-feature</code></strong> — Feature card with larger padding.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-product-deploy`** — Product deployment card (&quot;MongoDB Atlas / Community&quot;).</p>
+<p><strong><code>card-product-deploy</code></strong> — Product deployment card (&quot;MongoDB Atlas / Community&quot;).</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature-dark`** — Dark teal feature card on hero band.</p>
+<p><strong><code>card-feature-dark</code></strong> — Dark teal feature card on hero band.</p>
 <ul>
-<li>Background `{colors.brand-teal-deep}`, text `{colors.on-dark}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`.</li>
+<li>Background <code>{colors.brand-teal-deep}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-course`** — MongoDB University course tile.</p>
+<p><strong><code>card-course</code></strong> — MongoDB University course tile.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.</li>
-<li>Top: colored category tag. Below: title `{typography.heading-5}`, description `{typography.body-sm}`, &quot;Get Started →&quot; link.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
+<li>Top: colored category tag. Below: title <code>{typography.heading-5}</code>, description <code>{typography.body-sm}</code>, &quot;Get Started →&quot; link.</li>
 </ul>
-<p>**`card-cert`** — Certification card.</p>
+<p><strong><code>card-cert</code></strong> — Certification card.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card`** — Standard pricing tier card.</p>
+<p><strong><code>pricing-card</code></strong> — Standard pricing tier card.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card-featured`** — Featured pricing tier (Flex tier, mint background + green border).</p>
+<p><strong><code>pricing-card-featured</code></strong> — Featured pricing tier (Flex tier, mint background + green border).</p>
 <ul>
-<li>Background `{colors.surface-feature}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `2px solid {colors.brand-green}`.</li>
+<li>Background <code>{colors.surface-feature}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>, border <code>2px solid {colors.brand-green}</code>.</li>
 </ul>
 <h4 class="md-h4">Inputs &amp; Forms</h4>
-<p>**`text-input`** — Standard text field.</p>
+<p><strong><code>text-input</code></strong> — Standard text field.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`, height 44px.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, border <code>1px solid {colors.hairline-strong}</code>, rounded <code>{rounded.md}</code>, padding <code>{spacing.sm} {spacing.md}</code>, height 44px.</li>
 </ul>
-<p>**`text-input-focused`** — Activated state.</p>
+<p><strong><code>text-input-focused</code></strong> — Activated state.</p>
 <ul>
-<li>Border switches to `2px solid {colors.brand-green-dark}`.</li>
+<li>Border switches to <code>2px solid {colors.brand-green-dark}</code>.</li>
 </ul>
-<p>**`search-pill`** — Standard 44px search bar.</p>
+<p><strong><code>search-pill</code></strong> — Standard 44px search bar.</p>
 <ul>
-<li>Background `{colors.surface}`, text `{colors.steel}`, typography `{typography.body-md}`, rounded `{rounded.md}`, height 44px, border `1px solid {colors.hairline-strong}`.</li>
+<li>Background <code>{colors.surface}</code>, text <code>{colors.steel}</code>, typography <code>{typography.body-md}</code>, rounded <code>{rounded.md}</code>, height 44px, border <code>1px solid {colors.hairline-strong}</code>.</li>
 </ul>
-<p>**`search-pill-large`** — Large 56px search bar (top of MongoDB University catalog).</p>
+<p><strong><code>search-pill-large</code></strong> — Large 56px search bar (top of MongoDB University catalog).</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.steel}`, typography `{typography.body-md}`, rounded `{rounded.md}`, height 56px, border `1px solid {colors.hairline-strong}`.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.steel}</code>, typography <code>{typography.body-md}</code>, rounded <code>{rounded.md}</code>, height 56px, border <code>1px solid {colors.hairline-strong}</code>.</li>
 </ul>
 <h4 class="md-h4">Tabs</h4>
-<p>**`pill-tab`** + **`pill-tab-active`** — Pill-style tab nav (top of pricing: &quot;MongoDB Atlas / Enterprise Advanced&quot;).</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — Pill-style tab nav (top of pricing: &quot;MongoDB Atlas / Enterprise Advanced&quot;).</p>
 <ul>
-<li>Inactive: text `{colors.steel}`, border `1px solid {colors.hairline}`, padding `{spacing.xs} {spacing.md}`, rounded `{rounded.full}`.</li>
-<li>Active: background `{colors.ink}`, text `{colors.on-dark}`.</li>
+<li>Inactive: text <code>{colors.steel}</code>, border <code>1px solid {colors.hairline}</code>, padding <code>{spacing.xs} {spacing.md}</code>, rounded <code>{rounded.full}</code>.</li>
+<li>Active: background <code>{colors.ink}</code>, text <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — Underline-style tab navigation.</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — Underline-style tab navigation.</p>
 <ul>
-<li>Inactive: text `{colors.steel}`, no border. Active: text `{colors.brand-green-dark}`, 2px bottom border in `{colors.brand-green-dark}`.</li>
+<li>Inactive: text <code>{colors.steel}</code>, no border. Active: text <code>{colors.brand-green-dark}</code>, 2px bottom border in <code>{colors.brand-green-dark}</code>.</li>
 </ul>
 <h4 class="md-h4">Badges &amp; Status</h4>
-<p>**`badge-green`** — Bright green badge for new product highlights.</p>
+<p><strong><code>badge-green</code></strong> — Bright green badge for new product highlights.</p>
 <ul>
-<li>Background `{colors.brand-green}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.</li>
+<li>Background <code>{colors.brand-green}</code>, text <code>{colors.on-primary}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.sm}</code>, padding <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-green-soft`** — Pale-mint pill for success/free indicators.</p>
+<p><strong><code>badge-green-soft</code></strong> — Pale-mint pill for success/free indicators.</p>
 <ul>
-<li>Background `{colors.brand-green-soft}`, text `{colors.brand-green-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.</li>
+<li>Background <code>{colors.brand-green-soft}</code>, text <code>{colors.brand-green-dark}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.full}</code>, padding <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-purple`** — Purple course category tag.</p>
+<p><strong><code>badge-purple</code></strong> — Purple course category tag.</p>
 <ul>
-<li>Background `{colors.accent-purple}`, text `{colors.on-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.</li>
+<li>Background <code>{colors.accent-purple}</code>, text <code>{colors.on-dark}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.sm}</code>, padding <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-orange`** — Orange course category tag.</p>
+<p><strong><code>badge-orange</code></strong> — Orange course category tag.</p>
 <ul>
-<li>Background `{colors.accent-orange}`, text `{colors.on-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.</li>
+<li>Background <code>{colors.accent-orange}</code>, text <code>{colors.on-dark}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.sm}</code>, padding <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-popular`** — &quot;Most Popular&quot; tier indicator (dark teal pill with green text).</p>
+<p><strong><code>badge-popular</code></strong> — &quot;Most Popular&quot; tier indicator (dark teal pill with green text).</p>
 <ul>
-<li>Background `{colors.brand-teal-deep}`, text `{colors.brand-green}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.</li>
+<li>Background <code>{colors.brand-teal-deep}</code>, text <code>{colors.brand-green}</code>, typography <code>{typography.caption-bold}</code>, rounded <code>{rounded.full}</code>, padding <code>4px 10px</code>.</li>
 </ul>
-<p>**`promo-banner`** — Dark teal sticky promo strip ABOVE the top nav.</p>
+<p><strong><code>promo-banner</code></strong> — Dark teal sticky promo strip ABOVE the top nav.</p>
 <ul>
-<li>Background `{colors.brand-teal-deep}`, text `{colors.on-dark}`, typography `{typography.body-sm-medium}`, padding `{spacing.sm} {spacing.md}`.</li>
+<li>Background <code>{colors.brand-teal-deep}</code>, text <code>{colors.on-dark}</code>, typography <code>{typography.body-sm-medium}</code>, padding <code>{spacing.sm} {spacing.md}</code>.</li>
 </ul>
 <h4 class="md-h4">Code</h4>
-<p>**`code-block`** — Code container.</p>
+<p><strong><code>code-block</code></strong> — Code container.</p>
 <ul>
-<li>Background `{colors.canvas-dark}`, text `{colors.on-dark}`, typography `{typography.code-md}`, rounded `{rounded.md}`, padding `{spacing.md}`.</li>
+<li>Background <code>{colors.canvas-dark}</code>, text <code>{colors.on-dark}</code>, typography <code>{typography.code-md}</code>, rounded <code>{rounded.md}</code>, padding <code>{spacing.md}</code>.</li>
 </ul>
-<p>**`code-mockup-card`** — Embedded code mockup on hero band.</p>
+<p><strong><code>code-mockup-card</code></strong> — Embedded code mockup on hero band.</p>
 <ul>
-<li>Background `{colors.canvas-dark}`, text `{colors.on-dark}`, rounded `{rounded.lg}`, padding `{spacing.lg}`. Carries terminal-aesthetic code snippet.</li>
+<li>Background <code>{colors.canvas-dark}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.lg}</code>. Carries terminal-aesthetic code snippet.</li>
 </ul>
 <h4 class="md-h4">Tables</h4>
-<p>**`comparison-table`** — Pricing feature comparison table.</p>
+<p><strong><code>comparison-table</code></strong> — Pricing feature comparison table.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.body-sm}`, rounded `{rounded.md}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, typography <code>{typography.body-sm}</code>, rounded <code>{rounded.md}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`comparison-row`** — Individual feature row.</p>
+<p><strong><code>comparison-row</code></strong> — Individual feature row.</p>
 <ul>
-<li>Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md} {spacing.lg}`, bottom border `1px solid {colors.hairline-soft}`.</li>
+<li>Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, padding <code>{spacing.md} {spacing.lg}</code>, bottom border <code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">Documentation Components</h4>
-<p>**`service-tile`** — Tile in &quot;Customize your deployment&quot; 6-up grid.</p>
+<p><strong><code>service-tile</code></strong> — Tile in &quot;Customize your deployment&quot; 6-up grid.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`why-card`** — &quot;Loved by builders&quot; feature card.</p>
+<p><strong><code>why-card</code></strong> — &quot;Loved by builders&quot; feature card.</p>
 <ul>
-<li>Background `{colors.surface}`, rounded `{rounded.lg}`, padding `{spacing.xl}`.</li>
+<li>Background <code>{colors.surface}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code>.</li>
 </ul>
-<p>**`customer-testimonial-card`** — Customer quote card.</p>
+<p><strong><code>customer-testimonial-card</code></strong> — Customer quote card.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xxl}</code>, border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`logo-wall-item`** — Customer logo wordmark cell.</p>
+<p><strong><code>logo-wall-item</code></strong> — Customer logo wordmark cell.</p>
 <ul>
-<li>Background transparent, text `{colors.steel}`, typography `{typography.body-md-medium}`, padding `{spacing.lg}`.</li>
+<li>Background transparent, text <code>{colors.steel}</code>, typography <code>{typography.body-md-medium}</code>, padding <code>{spacing.lg}</code>.</li>
 </ul>
-<p>**`faq-accordion-item`** — FAQ panel.</p>
+<p><strong><code>faq-accordion-item</code></strong> — FAQ panel.</p>
 <ul>
-<li>Background `{colors.canvas}`, rounded `{rounded.md}`, padding `{spacing.xl}`, bottom border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, rounded <code>{rounded.md}</code>, padding <code>{spacing.xl}</code>, bottom border <code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">Navigation</h4>
-<p>**Top Navigation (Marketing)** — Sticky white bar.</p>
+<p><strong>Top Navigation (Marketing)</strong> — Sticky white bar.</p>
 <ul>
-<li>Background `{colors.canvas}`, height ~64px, bottom border `1px solid {colors.hairline}`.</li>
+<li>Background <code>{colors.canvas}</code>, height ~64px, bottom border <code>1px solid {colors.hairline}</code>.</li>
 <li>Left: MongoDB leaf logo + &quot;Solutions / Resources / Company / Pricing&quot; links.</li>
 <li>Right: &quot;Sign In&quot; link + bright-green pill &quot;Try Free&quot; CTA.</li>
 </ul>
 <h4 class="md-h4">Signature Components</h4>
-<p>**`hero-band-dark`** — Deep teal hero band with embedded code mockup.</p>
+<p><strong><code>hero-band-dark</code></strong> — Deep teal hero band with embedded code mockup.</p>
 <ul>
-<li>Background `{colors.brand-teal-deep}`, text `{colors.on-dark}`, padding `{spacing.hero}`.</li>
-<li>Layout: centered headline `{typography.hero-display}`, subtitle, button row, `code-mockup-card` below.</li>
+<li>Background <code>{colors.brand-teal-deep}</code>, text <code>{colors.on-dark}</code>, padding <code>{spacing.hero}</code>.</li>
+<li>Layout: centered headline <code>{typography.hero-display}</code>, subtitle, button row, <code>code-mockup-card</code> below.</li>
 </ul>
-<p>**`hero-platform-card`** — Lighter-teal platform showcase card on dark hero.</p>
+<p><strong><code>hero-platform-card</code></strong> — Lighter-teal platform showcase card on dark hero.</p>
 <ul>
-<li>Background `{colors.brand-teal-mid}`, text `{colors.on-dark}`, rounded `{rounded.xl}`, padding `{spacing.xxl}`.</li>
+<li>Background <code>{colors.brand-teal-mid}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.xl}</code>, padding <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`cta-banner-dark`** — Dark CTA banner at the bottom of feature pages.</p>
+<p><strong><code>cta-banner-dark</code></strong> — Dark CTA banner at the bottom of feature pages.</p>
 <ul>
-<li>Background `{colors.brand-teal-deep}`, text `{colors.on-dark}`, rounded `{rounded.lg}`, padding `{spacing.section}`.</li>
+<li>Background <code>{colors.brand-teal-deep}</code>, text <code>{colors.on-dark}</code>, rounded <code>{rounded.lg}</code>, padding <code>{spacing.section}</code>.</li>
 </ul>
-<p>**`footer-region`** — Dark teal multi-column footer.</p>
+<p><strong><code>footer-region</code></strong> — Dark teal multi-column footer.</p>
 <ul>
-<li>Background `{colors.brand-teal-deep}`, padding `{spacing.section} {spacing.xxl}`.</li>
+<li>Background <code>{colors.brand-teal-deep}</code>, padding <code>{spacing.section} {spacing.xxl}</code>.</li>
 <li>6-column link grid.</li>
-<li>Section headings in `{typography.body-sm-medium}` `{colors.on-dark}`.</li>
+<li>Section headings in <code>{typography.body-sm-medium}</code> <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`footer-link`** — Individual footer link.</p>
+<p><strong><code>footer-link</code></strong> — Individual footer link.</p>
 <ul>
-<li>Background transparent, text `{colors.on-dark-muted}`, typography `{typography.body-sm}`, padding `{spacing.xxs} 0`.</li>
+<li>Background transparent, text <code>{colors.on-dark-muted}</code>, typography <code>{typography.body-sm}</code>, padding <code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>Use `{colors.brand-green}` (bright MongoDB green) for primary CTAs everywhere</li>
+<li>Use <code>{colors.brand-green}</code> (bright MongoDB green) for primary CTAs everywhere</li>
 <li>Pair dark-teal hero bands with bright green CTA pills</li>
-<li>Apply `{rounded.full}` to every button, every status badge</li>
-<li>Apply `{rounded.lg}` (12px) to cards consistently</li>
+<li>Apply <code>{rounded.full}</code> to every button, every status badge</li>
+<li>Apply <code>{rounded.lg}</code> (12px) to cards consistently</li>
 <li>Use category accent colors (purple, orange, green, teal) ONLY for course tags</li>
 <li>Maintain Euclid Circular A across every UI surface</li>
 <li>Use code mockup cards with terminal-aesthetic content for product showcases</li>
@@ -619,13 +594,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| Mobile (small) | &lt; 480px | Single column. Hero 36px. Pricing 1-up. Course catalog 1-up. |</p>
-<p>| Mobile (large) | 480 – 767px | Course tiles 2-up. Hero 48px. |</p>
-<p>| Tablet | 768 – 1023px | 2-column feature grids. Hero 56px. |</p>
-<p>| Desktop | 1024 – 1279px | 3-tier pricing card row. 3-up course catalog. Hero 64px. |</p>
-<p>| Wide Desktop | ≥ 1280px | Full 72px hero presentation. |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Mobile (small)</td><td>&lt; 480px</td><td>Single column. Hero 36px. Pricing 1-up. Course catalog 1-up.</td></tr><tr><td>Mobile (large)</td><td>480 – 767px</td><td>Course tiles 2-up. Hero 48px.</td></tr><tr><td>Tablet</td><td>768 – 1023px</td><td>2-column feature grids. Hero 56px.</td></tr><tr><td>Desktop</td><td>1024 – 1279px</td><td>3-tier pricing card row. 3-up course catalog. Hero 64px.</td></tr><tr><td>Wide Desktop</td><td>≥ 1280px</td><td>Full 72px hero presentation.</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
 <ul>
 <li>Pill buttons render at 40–44px effective height</li>
@@ -635,13 +604,13 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">Collapsing Strategy</h4>
 <ul>
-<li>**Promo banner** stays full-width; truncates at &lt; 480px</li>
-<li>**Top nav** below 1024px collapses to hamburger</li>
-<li>**Hero band**: code mockup card moves below text on mobile</li>
-<li>**Pricing tiers**: 3-column → 2-column tablet → 1-column mobile</li>
-<li>**Course catalog**: 3-up → 2-up tablet → 1-up mobile</li>
-<li>**Hero typography**: 72px → 56px → 48px → 36px</li>
-<li>**Footer**: 6-column desktop → 3-column tablet → accordion mobile</li>
+<li><strong>Promo banner</strong> stays full-width; truncates at &lt; 480px</li>
+<li><strong>Top nav</strong> below 1024px collapses to hamburger</li>
+<li><strong>Hero band</strong>: code mockup card moves below text on mobile</li>
+<li><strong>Pricing tiers</strong>: 3-column → 2-column tablet → 1-column mobile</li>
+<li><strong>Course catalog</strong>: 3-up → 2-up tablet → 1-up mobile</li>
+<li><strong>Hero typography</strong>: 72px → 56px → 48px → 36px</li>
+<li><strong>Footer</strong>: 6-column desktop → 3-column tablet → accordion mobile</li>
 </ul>
 <h4 class="md-h4">Image Behavior</h4>
 <ul>
@@ -652,11 +621,11 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">Iteration Guide</h3>
 <p>1. Focus on ONE component at a time</p>
 <p>2. Reference component names and tokens directly</p>
-<p>3. Run `npx @google/design.md lint DESIGN.md` after edits</p>
-<p>4. Add new variants as separate `components:` entries</p>
-<p>5. Default to `{typography.body-md}` for body</p>
-<p>6. Keep `{colors.brand-green}` as the primary CTA across all surfaces</p>
-<p>7. Pill-shaped buttons (`{rounded.full}`) always</p>
+<p>3. Run <code>npx @google/design.md lint DESIGN.md</code> after edits</p>
+<p>4. Add new variants as separate <code>components:</code> entries</p>
+<p>5. Default to <code>{typography.body-md}</code> for body</p>
+<p>6. Keep <code>{colors.brand-green}</code> as the primary CTA across all surfaces</p>
+<p>7. Pill-shaped buttons (<code>{rounded.full}</code>) always</p>
 <p>8. Dark-teal hero bands frame primary CTAs</p>
 <h3 class="md-h3">Known Gaps</h3>
 <ul>
@@ -667,8 +636,8 @@ footer a:hover{color:var(--text)}
 </ul></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
 <p>MongoDB는 강력한 이중 모드 시각적 아이덴티티를 전달합니다. 즉, 틀림없이 밝은 MongoDB 녹색({colors.brand-green}) CTA 알약과 순백색 문서 및 가격 표시면이 결합된 짙은 청록색 히어로 밴드입니다. "하나의 데이터 플랫폼. 무한한 AI 잠재력"이라는 문구로 홈페이지가 열립니다. 심해군 영웅의 헤드라인에는 시각적 중앙에 기본 CTA로 앉아 있는 녹색 알약이 있습니다. 페이지 하단에는 임베디드 코드 모형 카드(터미널 미적)가 어두운 영웅 밴드에 위치하며 아래 흰색 기능 카드로 나뉩니다. 가격 페이지에서는 부드러운 민트색 배경과 밝은 녹색 테두리로 강조 표시된 주요 계층을 통해 3계층 비교(무료/플렉스/전용)를 제공합니다. MongoDB University 페이지는 각 타일에 색상 카테고리 태그(주황색, 보라색, 녹색, 청록색)가 있는 코스 카탈로그 그리드를 제공합니다. 이는 MongoDB의 카테고리 인코딩 강조 색상이며 브랜드 녹색 외부에서 포화 색상이 나타나는 유일한 위치입니다.</p>
-<p>시스템은 Euclid Circular A를 디스플레이 면으로 사용합니다. 얼굴은 현대적인 기하학적 모양으로 자신감이 있지만 지나치게 장난스럽지는 않으며 데이터베이스 제품의 개발자 도구 미학과 학습 표면의 교육적 위치와 자연스럽게 조화를 이룹니다. 카드는 ``(12px) 모서리를 사용합니다. 버튼은 `` 알약을 보편적으로 사용합니다. 브랜드 청록색 팔레트({colors.brand-teal-deep})는 히어로 밴드, 바닥글, 코드 모형 및 어두운 CTA 배너를 고정합니다.</p>
-<p>**주요 특성:**</p>
+<p>시스템은 Euclid Circular A를 디스플레이 면으로 사용합니다. 얼굴은 현대적인 기하학적 모양으로 자신감이 있지만 지나치게 장난스럽지는 않으며 데이터베이스 제품의 개발자 도구 미학과 학습 표면의 교육적 위치와 자연스럽게 조화를 이룹니다. 카드는 <code>{rounded.lg}</code>(12px) 모서리를 사용합니다. 버튼은 <code>{rounded.full}</code> 알약을 보편적으로 사용합니다. 브랜드 청록색 팔레트({colors.brand-teal-deep})는 히어로 밴드, 바닥글, 코드 모형 및 어두운 CTA 배너를 고정합니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
 <li>밝은 MongoDB 녹색({colors.brand-green}) CTA 알약이 포함된 진한 남색/청록색 히어로 밴드({colors.brand-teal-deep})</li>
 <li>코스 타일(보라색, 주황색, 녹색, 청록색)에 대한 색상 카테고리 태그가 있는 흰색 가격/문서 표면</li>
@@ -681,71 +650,55 @@ footer a:hover{color:var(--text)}
 <p>> 소스 페이지: mongodb.com/(홈페이지), /products/platform/atlas-database(Atlas 제품), /products/self-managed/community-edition, learn.mongodb.com/(MongoDB University), /solutions/use-cases/artificial-intelligence(AI), /pricing(3계층 비교). 토큰 적용 범위는 6개 페이지 모두에서 동일했습니다.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**MongoDB Green**({colors.brand-green}): 브랜드의 가장 눈에 띄는 신호 — 밝은 알약-CTA 색상</li>
-<li>**녹색 진한**({colors.brand-green-dark}): 인라인 링크 색상, 보조 녹색</li>
-<li>**녹색 중간**({colors.brand-green-mid}): 대기 색조를 위한 중간 스펙트럼 녹색</li>
-<li>**그린 소프트**({colors.brand-green-soft}): 성공 배지 및 특별 가격 등급을 위한 옅은 민트색 배경 색조</li>
-<li>**브랜드 청록색 딥**({colors.brand-teal-deep}): 히어로 밴드를 위한 딥 네이비 청록색, 바닥글</li>
-<li>**브랜드 청록색** ({colors.brand-teal}): 중간 스펙트럼 청록색</li>
-<li>**브랜드 청록색 미드**({colors.brand-teal-mid}): 영웅 플랫폼 카드용 밝은 청록색</li>
+<li><strong>MongoDB Green</strong>({colors.brand-green}): 브랜드의 가장 눈에 띄는 신호 — 밝은 알약-CTA 색상</li>
+<li><strong>녹색 진한</strong>({colors.brand-green-dark}): 인라인 링크 색상, 보조 녹색</li>
+<li><strong>녹색 중간</strong>({colors.brand-green-mid}): 대기 색조를 위한 중간 스펙트럼 녹색</li>
+<li><strong>그린 소프트</strong>({colors.brand-green-soft}): 성공 배지 및 특별 가격 등급을 위한 옅은 민트색 배경 색조</li>
+<li><strong>브랜드 청록색 딥</strong>({colors.brand-teal-deep}): 히어로 밴드를 위한 딥 네이비 청록색, 바닥글</li>
+<li><strong>브랜드 청록색</strong> ({colors.brand-teal}): 중간 스펙트럼 청록색</li>
+<li><strong>브랜드 청록색 미드</strong>({colors.brand-teal-mid}): 영웅 플랫폼 카드용 밝은 청록색</li>
 </ul>
 <h4 class="md-h4">카테고리 악센트(강좌 태그)</h4>
 <ul>
-<li>**액센트 퍼플**({colors.accent-purple}): "데이터베이스 및 보안"에 대한 강좌 태그</li>
-<li>**액센트 오렌지**({colors.accent-orange}): "검색"을 위한 강좌 태그</li>
-<li>**액센트 핑크**({colors.accent-pink}): 강좌 태그 변형</li>
-<li>**액센트 블루**({colors.accent-blue}): 아틀라스/클라우드 주제에 대한 코스 태그 변형</li>
+<li><strong>액센트 퍼플</strong>({colors.accent-purple}): "데이터베이스 및 보안"에 대한 강좌 태그</li>
+<li><strong>액센트 오렌지</strong>({colors.accent-orange}): "검색"을 위한 강좌 태그</li>
+<li><strong>액센트 핑크</strong>({colors.accent-pink}): 강좌 태그 변형</li>
+<li><strong>액센트 블루</strong>({colors.accent-blue}): 아틀라스/클라우드 주제에 대한 코스 태그 변형</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스 흰색**({colors.canvas}): 페이지 배경 및 기본 카드 표면</li>
-<li>**어두운 캔버스**({colors.canvas-dark}): 코드 블록 배경, 어두운 모형 캔버스</li>
-<li>**표면**({colors.surface}): 미묘한 섹션 배경, 검색 알약 받침대</li>
-<li>**부드러운 표면**({colors.surface-soft}): 더 조용한 섹션 분할</li>
-<li>**표면 특징**({colors.surface-feature}): 주요 가격 등급에 대한 옅은 민트색 배경</li>
-<li>**가는 선** ({colors.hairline}): 1px 테두리 및 기본 구분선</li>
-<li>**헤어라인 소프트**({colors.hairline-soft}): 조용한 칸막이</li>
-<li>**가는 선 강력** ({colors.hairline-strong}): 입력에 대한 1px 테두리가 더 강력함</li>
-<li>**어두운 헤어라인**({colors.hairline-dark}): 어두운 표면의 테두리</li>
+<li><strong>캔버스 흰색</strong>({colors.canvas}): 페이지 배경 및 기본 카드 표면</li>
+<li><strong>어두운 캔버스</strong>({colors.canvas-dark}): 코드 블록 배경, 어두운 모형 캔버스</li>
+<li><strong>표면</strong>({colors.surface}): 미묘한 섹션 배경, 검색 알약 받침대</li>
+<li><strong>부드러운 표면</strong>({colors.surface-soft}): 더 조용한 섹션 분할</li>
+<li><strong>표면 특징</strong>({colors.surface-feature}): 주요 가격 등급에 대한 옅은 민트색 배경</li>
+<li><strong>가는 선</strong> ({colors.hairline}): 1px 테두리 및 기본 구분선</li>
+<li><strong>헤어라인 소프트</strong>({colors.hairline-soft}): 조용한 칸막이</li>
+<li><strong>가는 선 강력</strong> ({colors.hairline-strong}): 입력에 대한 1px 테두리가 더 강력함</li>
+<li><strong>어두운 헤어라인</strong>({colors.hairline-dark}): 어두운 표면의 테두리</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크**({colors.ink}): 기본 헤드라인 및 본문 텍스트(짙은 남색)</li>
-<li>**차콜**({colors.charcoal}): 본문 강조</li>
-<li>**슬레이트**({colors.slate}): 보조 텍스트</li>
-<li>**스틸**({colors.steel}): 3차 텍스트, 캡션</li>
-<li>**스톤** ({colors.stone}): 음소거된 라벨</li>
-<li>**음소거됨**({colors.muted}): 비활성화됨, 자리 표시자</li>
-<li>**어두운 곳**({colors.on-dark}): 어두운 표면의 흰색 텍스트</li>
-<li>**어두운 음소거 시**({colors.on-dark-muted}): 불투명도가 낮은 흰색</li>
+<li><strong>잉크</strong>({colors.ink}): 기본 헤드라인 및 본문 텍스트(짙은 남색)</li>
+<li><strong>차콜</strong>({colors.charcoal}): 본문 강조</li>
+<li><strong>슬레이트</strong>({colors.slate}): 보조 텍스트</li>
+<li><strong>스틸</strong>({colors.steel}): 3차 텍스트, 캡션</li>
+<li><strong>스톤</strong> ({colors.stone}): 음소거된 라벨</li>
+<li><strong>음소거됨</strong>({colors.muted}): 비활성화됨, 자리 표시자</li>
+<li><strong>어두운 곳</strong>({colors.on-dark}): 어두운 표면의 흰색 텍스트</li>
+<li><strong>어두운 음소거 시</strong>({colors.on-dark-muted}): 불투명도가 낮은 흰색</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**경고 배경**({colors.semantic-warning-bg}): 연한 노란색 설명선 bg</li>
-<li>**경고 텍스트**({colors.semantic-warning-text}): 경고 상태 복사 색상</li>
+<li><strong>경고 배경</strong>({colors.semantic-warning-bg}): 연한 노란색 설명선 bg</li>
+<li><strong>경고 텍스트</strong>({colors.semantic-warning-text}): 경고 상태 복사 색상</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>**Euclid Circular A**(기본): MongoDB의 기하학적 산세리프체입니다. 대체: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif.</p>
-<p>**소스 코드 프로**(코드): 코드 모형을 위한 고정 폭. 대체: 'SF Mono', Menlo, Consolas, 고정 폭.</p>
+<p><strong>Euclid Circular A</strong>(기본): MongoDB의 기하학적 산세리프체입니다. 대체: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif.</p>
+<p><strong>소스 코드 프로</strong>(코드): 코드 모형을 위한 고정 폭. 대체: 'SF Mono', Menlo, Consolas, 고정 폭.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 72px | 500 | 1.10 | -1.5px | 히어로("하나의 데이터 플랫폼") |</p>
-<p>| _`` | 56px | 500 | 1.15 | -1픽셀 | 주요 섹션 오프너 |</p>
-<p>| _`` | 48px | 500 | 1.20 | -0.5px | 페이지 수준 헤드라인 |</p>
-<p>| _`` | 36px | 500 | 1.25 | -0.5px | 하위 섹션 헤드라인 |</p>
-<p>| _`` | 28px | 500 | 1.30 | 0 | 카드 제목 |</p>
-<p>| _`` | 22px | 500 | 1.35 | 0 | 기능 타일 제목 |</p>
-<p>| _`` | 18px | 600 | 1.40 | 0 | 더 작은 카드 제목, FAQ 질문 |</p>
-<p>| _`` | 18px | 400 | 1.50 | 0 | 영웅 자막, 본문 |</p>
-<p>| _`` | 16px | 400 | 1.55 | 0 | 기본 본문 텍스트 |</p>
-<p>| _`` | 14px | 400 | 1.50 | 0 | 보조 본문, 표 셀 |</p>
-<p>| _`` | 14px | 500 | 1.50 | 0 | 활성 사이드바, 버튼 라벨 |</p>
-<p>| _`` | 13px | 600 | 1.40 | 0 | 배지 라벨 |</p>
-<p>| _`` | 11px | 600 | 1.40 | 1픽셀 | 섹션 눈썹, 강좌 카테고리 태그 |</p>
-<p>| _`` | 14px | 600 | 1.30 | 0 | 알약 버튼 라벨 |</p>
-<p>| _`` | 14px | 400 | 1.55 | 0 | 코드 모형 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.hero-display}</code></td><td>72px</td><td>500</td><td>1.10</td><td>-1.5px</td><td>히어로("하나의 데이터 플랫폼")</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>56px</td><td>500</td><td>1.15</td><td>-1픽셀</td><td>주요 섹션 오프너</td></tr><tr><td>_<code>{typography.heading-1}</code></td><td>48px</td><td>500</td><td>1.20</td><td>-0.5px</td><td>페이지 수준 헤드라인</td></tr><tr><td>_<code>{typography.heading-2}</code></td><td>36px</td><td>500</td><td>1.25</td><td>-0.5px</td><td>하위 섹션 헤드라인</td></tr><tr><td>_<code>{typography.heading-3}</code></td><td>28px</td><td>500</td><td>1.30</td><td>0</td><td>카드 제목</td></tr><tr><td>_<code>{typography.heading-4}</code></td><td>22px</td><td>500</td><td>1.35</td><td>0</td><td>기능 타일 제목</td></tr><tr><td>_<code>{typography.heading-5}</code></td><td>18px</td><td>600</td><td>1.40</td><td>0</td><td>더 작은 카드 제목, FAQ 질문</td></tr><tr><td>_<code>{typography.subtitle}</code></td><td>18px</td><td>400</td><td>1.50</td><td>0</td><td>영웅 자막, 본문</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>기본 본문 텍스트</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>보조 본문, 표 셀</td></tr><tr><td>_<code>{typography.body-sm-medium}</code></td><td>14px</td><td>500</td><td>1.50</td><td>0</td><td>활성 사이드바, 버튼 라벨</td></tr><tr><td>_<code>{typography.caption-bold}</code></td><td>13px</td><td>600</td><td>1.40</td><td>0</td><td>배지 라벨</td></tr><tr><td>_<code>{typography.micro-uppercase}</code></td><td>11px</td><td>600</td><td>1.40</td><td>1픽셀</td><td>섹션 눈썹, 강좌 카테고리 태그</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>14px</td><td>600</td><td>1.30</td><td>0</td><td>알약 버튼 라벨</td></tr><tr><td>_<code>{typography.code-md}</code></td><td>14px</td><td>400</td><td>1.55</td><td>0</td><td>코드 모형</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li>72px 디스플레이에서 빡빡한 영웅 선도(1.10)</li>
@@ -756,10 +709,10 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 4px(8px 기본 증분)</li>
-<li>**토큰**: ``(4px) ~ ``(120px)</li>
-<li>**섹션 리듬**: 마케팅 페이지에서는 ``(96px)을 사용합니다. 가격이 ``(64px)</li>로 인하됩니다.
-</ul>
+<li><strong>기본 단위</strong>: 4px(8px 기본 증분)</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code>(4px) ~ <code>{spacing.hero}</code>(120px)</li>
+<li><strong>섹션 리듬</strong>: 마케팅 페이지에서는 <code>{spacing.section-lg}</code>(96px)을 사용합니다. 가격이 <code>{spacing.section}</code>(64px)로 인하됩니다.
+</li></ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
 <li>_1280px 최대 너비(32px 거터 포함)</li>
@@ -768,15 +721,9 @@ footer a:hover{color:var(--text)}
 <li>AI 사용 사례: 분위기 있는 일러스트레이션이 포함된 2열 히어로</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
-<p>마케팅 표면은 콘텐츠에 넉넉한 호흡 공간을 제공합니다. — ``(120px) 진한 청록색 밴드용 영웅 패딩. 가격/학습 화면이 대폭 강화되었습니다.</p>
+<p>마케팅 표면은 콘텐츠에 넉넉한 호흡 공간을 제공합니다. — <code>{spacing.hero}</code>(120px) 진한 청록색 밴드용 영웅 패딩. 가격/학습 화면이 대폭 강화되었습니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0(플랫) | 그림자가 없습니다. _`` 테두리 | 기본 카드, 테이블 행 |</p>
-<p>| 1(미묘함) | _`rgba(0, 30, 43, 0.04) 0px 1px 2px 0px` | 마우스 오버 타일 |</p>
-<p>| 2 (카드) | _`rgba(0, 30, 43, 0.08) 0px 4px 12px 0px` | 기능 카드 |</p>
-<p>| 3 (모형) | _`rgba(0, 30, 43, 0.12) 0px 12px 24px -4px` | 영웅에 대한 코드 모형 |</p>
-<p>| 4(모달) | _`rgba(0, 30, 43, 0.16) 0px 16px 48px -8px` | 모달, 드롭다운 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자가 없습니다. _<code>{colors.hairline}</code> 테두리</td><td>기본 카드, 테이블 행</td></tr><tr><td>1(미묘함)</td><td>_<code>rgba(0, 30, 43, 0.04) 0px 1px 2px 0px</code></td><td>마우스 오버 타일</td></tr><tr><td>2 (카드)</td><td>_<code>rgba(0, 30, 43, 0.08) 0px 4px 12px 0px</code></td><td>기능 카드</td></tr><tr><td>3 (모형)</td><td>_<code>rgba(0, 30, 43, 0.12) 0px 12px 24px -4px</code></td><td>영웅에 대한 코드 모형</td></tr><tr><td>4(모달)</td><td>_<code>rgba(0, 30, 43, 0.16) 0px 16px 48px -8px</code></td><td>모달, 드롭다운</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
 <li>짙은 청록색 히어로 밴드는 대기 그라데이션 깊이를 전달합니다</li>
@@ -785,214 +732,206 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 강좌 카테고리 태그 |</p>
-<p>| _`` | 6픽셀 | 유형 배지, 코드 칩 |</p>
-<p>| _`` | 8픽셀 | 입력, 검색 알약, 코드 블록 |</p>
-<p>| _`` | 12px | 카드, 가격 책정 계층, 코스 타일 |</p>
-<p>| _`` | 16px | 더 큰 기능 패널 |</p>
-<p>| _`` | 24px | 주요 제품 쇼케이스 |</p>
-<p>| _`` | 9999px | 모든 버튼, 상태 배지 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>강좌 카테고리 태그</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>유형 배지, 코드 칩</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>입력, 검색 알약, 코드 블록</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>카드, 가격 책정 계층, 코스 타일</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>더 큰 기능 패널</td></tr><tr><td>_<code>{rounded.xxl}</code></td><td>24px</td><td>주요 제품 쇼케이스</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>모든 버튼, 상태 배지</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
 <ul>
 <li>완전히 어두운 배경에 앉아 있는 영웅 일러스트</li>
-<li>코스 타일 축소판은 `` 모서리</li>를 사용합니다.
-<li>고객 로고 벽: 일관된 60~80픽셀 높이의 워드마크</li>
+<li>코스 타일 축소판은 <code>{rounded.lg}</code> 모서리를 사용합니다.
+</li><li>고객 로고 벽: 일관된 60~80픽셀 높이의 워드마크</li>
 </ul>
 <h3 class="md-h3">구성요소</h3>
 <p>> 마우스 오버 금지 정책에 따라 마우스 오버 상태는 문서화되지 않습니다. 기본 및 누름/활성 상태만 해당됩니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — Bright MongoDB 녹색 알약 기본 CTA, 지배적인 작업</p>
+<p><strong><code>button-primary</code></strong> — Bright MongoDB 녹색 알약 기본 CTA, 지배적인 작업</p>
 <ul>
-<li>배경 ``, 텍스트 ``(딥 네이비), 타이포그래피 ``, 패딩 `10px 22px`, 둥근 ``.</li>
-<li>누른 상태 `button-primary-pressed`는 ``으로 깊어집니다.</li>
-<li>비활성화 상태 `button-primary-disabled`는 `` 배경을 사용합니다.</li>
+<li>배경 <code>{colors.brand-green}</code>, 텍스트 <code>{colors.on-primary}</code>(딥 네이비), 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 22px</code>, 둥근 <code>{rounded.full}</code>.</li>
+<li>누른 상태 <code>button-primary-pressed</code>는 <code>{colors.primary-pressed}</code>으로 깊어집니다.</li>
+<li>비활성화 상태 <code>button-primary-disabled</code>는 <code>{colors.hairline}</code> 배경을 사용합니다.</li>
 </ul>
-<p>**`button-secondary`** — 보조 작업에 대해 설명된 알약.</p>
+<p><strong><code>button-secondary</code></strong> — 보조 작업에 대해 설명된 알약.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `10px 22px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline-strong}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 22px</code>, 둥근 <code>{rounded.full}</code>.</li>
 </ul>
-<p>_**`button-on-dark`** — 다크 히어로 밴드의 밝은 녹색 알약.</p>
+<p><strong><code>button-on-dark</code></strong> — 다크 히어로 밴드의 밝은 녹색 알약.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 22px`, 반올림 ``.</li>
+<li>배경 <code>{colors.brand-green}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 22px</code>, 반올림 <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-secondary-on-dark`** — 어두운 배경에 윤곽선이 있는 알약.</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — 어두운 배경에 윤곽선이 있는 알약.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `10px 22px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.on-dark}</code>, 테두리 <code>1px solid {colors.hairline-dark}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 22px</code>, 둥근 <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-ghost`** — 더 조용해진 직사각형 고스트 버튼.</p>
+<p><strong><code>button-ghost</code></strong> — 더 조용해진 직사각형 고스트 버튼.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `8px 12px`, 반올림 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>8px 12px</code>, 반올림 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-link`** — 인라인 녹색 텍스트 링크.</p>
+<p><strong><code>button-link</code></strong> — 인라인 녹색 텍스트 링크.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `0`.</li>
+<li>배경 투명, 텍스트 <code>{colors.brand-green-dark}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>0</code>.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-base`** — 표준 콘텐츠 카드.</p>
+<p><strong><code>card-base</code></strong> — 표준 콘텐츠 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — 패딩이 더 큰 기능 카드.</p>
+<p><strong><code>card-feature</code></strong> — 패딩이 더 큰 기능 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-product-deploy`** — 제품 배포 카드("MongoDB Atlas/커뮤니티").</p>
+<p><strong><code>card-product-deploy</code></strong> — 제품 배포 카드("MongoDB Atlas/커뮤니티").</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature-dark`** — 히어로 밴드의 어두운 청록색 기능 카드.</p>
+<p><strong><code>card-feature-dark</code></strong> — 히어로 밴드의 어두운 청록색 기능 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-course`** — MongoDB 대학 코스 타일.</p>
+<p><strong><code>card-course</code></strong> — MongoDB 대학 코스 타일.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
-<li>상단: 색상이 지정된 카테고리 태그입니다. 아래: 제목 ``, 설명 ``, "시작하기 →" 링크.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
+<li>상단: 색상이 지정된 카테고리 태그입니다. 아래: 제목 <code>{typography.heading-5}</code>, 설명 <code>{typography.body-sm}</code>, "시작하기 →" 링크.</li>
 </ul>
-<p>**`card-cert`** — 인증 카드.</p>
+<p><strong><code>card-cert</code></strong> — 인증 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card`** — 표준 가격 등급 카드.</p>
+<p><strong><code>pricing-card</code></strong> — 표준 가격 등급 카드.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card-featured`** — 주요 가격 책정 계층(가변 계층, 민트 배경 + 녹색 테두리).</p>
+<p><strong><code>pricing-card-featured</code></strong> — 주요 가격 책정 계층(가변 계층, 민트 배경 + 녹색 테두리).</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `2px solid `.</li>
+<li>배경 <code>{colors.surface-feature}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>2px solid {colors.brand-green}</code>.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 텍스트 필드.</p>
+<p><strong><code>text-input</code></strong> — 표준 텍스트 필드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 테두리 `1px solid `, 둥근 ``, 패딩 ` `, 높이 44px.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline-strong}</code>, 둥근 <code>{rounded.md}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>, 높이 44px.</li>
 </ul>
-<p>**`text-input-focused`** — 활성화된 상태.</p>
+<p><strong><code>text-input-focused</code></strong> — 활성화된 상태.</p>
 <ul>
-<li>경계가 `2px solid `.</li>(으)로 전환됩니다.
+<li>경계가 <code>2px solid {colors.brand-green-dark}</code>.(으)로 전환됩니다.
+</li></ul>
+<p><strong><code>search-pill</code></strong> — 표준 44px 검색 창.</p>
+<ul>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md}</code>, 반올림 <code>{rounded.md}</code>, 높이 44px, 테두리 <code>1px solid {colors.hairline-strong}</code>.</li>
 </ul>
-<p>**`search-pill`** — 표준 44px 검색 창.</p>
+<p><strong><code>search-pill-large</code></strong> — 대형 56px 검색 창(MongoDB 대학 카탈로그 상단).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 높이 44px, 테두리 `1px solid `.</li>
-</ul>
-<p>**`search-pill-large`** — 대형 56px 검색 창(MongoDB 대학 카탈로그 상단).</p>
-<ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 높이 56px, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md}</code>, 반올림 <code>{rounded.md}</code>, 높이 56px, 테두리 <code>1px solid {colors.hairline-strong}</code>.</li>
 </ul>
 <h4 class="md-h4">탭</h4>
-<p>**`pill-tab`** + **`pill-tab-active`** — 알약 스타일 탭 탐색(가격 최고: "MongoDB Atlas / Enterprise Advanced").</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — 알약 스타일 탭 탐색(가격 최고: "MongoDB Atlas / Enterprise Advanced").</p>
 <ul>
-<li>비활성: 텍스트 ``, 테두리 `1px solid `, 패딩 ` `, 반올림 ``.</li>
-<li>활성: 배경 ``, 텍스트 ``.</li>
+<li>비활성: 텍스트 <code>{colors.steel}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 패딩 <code>{spacing.xs} {spacing.md}</code>, 반올림 <code>{rounded.full}</code>.</li>
+<li>활성: 배경 <code>{colors.ink}</code>, 텍스트 <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — 밑줄 스타일 탭 탐색.</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 밑줄 스타일 탭 탐색.</p>
 <ul>
-<li>비활성: 텍스트 ``, 테두리 없음. 활성: 텍스트 ``, ``.</li>의 2px 하단 테두리
-</ul>
+<li>비활성: 텍스트 <code>{colors.steel}</code>, 테두리 없음. 활성: 텍스트 <code>{colors.brand-green-dark}</code>, <code>{colors.brand-green-dark}</code>.의 2px 하단 테두리
+</li></ul>
 <h4 class="md-h4">배지 및 상태</h4>
-<p>**`badge-green`** — 새로운 제품 하이라이트를 위한 밝은 녹색 배지.</p>
+<p><strong><code>badge-green</code></strong> — 새로운 제품 하이라이트를 위한 밝은 녹색 배지.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.brand-green}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-green-soft`** — 성공/무료 표시를 위한 엷은 민트 알약입니다.</p>
+<p><strong><code>badge-green-soft</code></strong> — 성공/무료 표시를 위한 엷은 민트 알약입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.brand-green-soft}</code>, 텍스트 <code>{colors.brand-green-dark}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-purple`** — 보라색 코스 카테고리 태그.</p>
+<p><strong><code>badge-purple</code></strong> — 보라색 코스 카테고리 태그.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.accent-purple}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-orange`** — 주황색 코스 카테고리 태그.</p>
+<p><strong><code>badge-orange</code></strong> — 주황색 코스 카테고리 태그.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.accent-orange}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-popular`** — "가장 인기 있는" 계층 표시기(녹색 텍스트가 있는 어두운 청록색 알약).</p>
+<p><strong><code>badge-popular</code></strong> — "가장 인기 있는" 계층 표시기(녹색 텍스트가 있는 어두운 청록색 알약).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 텍스트 <code>{colors.brand-green}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 상단 탐색 위의 어두운 청록색 끈적끈적 프로모션 스트립</p>
+<p><strong><code>promo-banner</code></strong> — 상단 탐색 위의 어두운 청록색 끈적끈적 프로모션 스트립</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 ` `.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>.</li>
 </ul>
 <h4 class="md-h4">코드</h4>
-<p>**`code-block`** — 코드 컨테이너.</p>
+<p><strong><code>code-block</code></strong> — 코드 컨테이너.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.canvas-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.code-md}</code>, 반올림 <code>{rounded.md}</code>, 패딩 <code>{spacing.md}</code>.</li>
 </ul>
-<p>**`code-mockup-card`** — 히어로 밴드에 삽입된 코드 모형.</p>
+<p><strong><code>code-mockup-card</code></strong> — 히어로 밴드에 삽입된 코드 모형.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``. 터미널 미학적 코드 조각을 전달합니다.</li>
+<li>배경 <code>{colors.canvas-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>. 터미널 미학적 코드 조각을 전달합니다.</li>
 </ul>
 <h4 class="md-h4">테이블</h4>
-<p>**`comparison-table`** — 가격 기능 비교표.</p>
+<p><strong><code>comparison-table</code></strong> — 가격 기능 비교표.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 반올림 <code>{rounded.md}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`comparison-row`** — 개별 기능 행.</p>
+<p><strong><code>comparison-row</code></strong> — 개별 기능 행.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.md} {spacing.lg}</code>, 하단 테두리 <code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">문서 구성요소</h4>
-<p>**`service-tile`** — "배포 사용자 정의" 6업 그리드의 타일입니다.</p>
+<p><strong><code>service-tile</code></strong> — "배포 사용자 정의" 6업 그리드의 타일입니다.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`why-card`** — "건축가에게 사랑받는" 기능 카드.</p>
+<p><strong><code>why-card</code></strong> — "건축가에게 사랑받는" 기능 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.surface}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>.</li>
 </ul>
-<p>**`customer-testimonial-card`** — 고객 견적 카드.</p>
+<p><strong><code>customer-testimonial-card</code></strong> — 고객 견적 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`logo-wall-item`** — 고객 로고 워드마크 셀.</p>
+<p><strong><code>logo-wall-item</code></strong> — 고객 로고 워드마크 셀.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md-medium}</code>, 패딩 <code>{spacing.lg}</code>.</li>
 </ul>
-<p>**`faq-accordion-item`** — FAQ 패널.</p>
+<p><strong><code>faq-accordion-item</code></strong> — FAQ 패널.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.md}</code>, 패딩 <code>{spacing.xl}</code>, 하단 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**상단 탐색(마케팅)** — 고정된 흰색 막대.</p>
+<p><strong>상단 탐색(마케팅)</strong> — 고정된 흰색 막대.</p>
 <ul>
-<li>배경 ``, 높이 ~64px, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 높이 ~64px, 하단 테두리 <code>1px solid {colors.hairline}</code>.</li>
 <li>왼쪽: MongoDB 리프 로고 + "솔루션/리소스/회사/가격" 링크.</li>
 <li>오른쪽: "로그인" 링크 + 밝은 녹색 알약 "무료 체험" CTA.</li>
 </ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>_**`hero-band-dark`** — 코드 모형이 포함된 Deep teal 히어로 밴드.</p>
+<p><strong><code>hero-band-dark</code></strong> — 코드 모형이 포함된 Deep teal 히어로 밴드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ``.</li>
-<li>레이아웃: 가운데 정렬된 헤드라인 ``, 부제, 버튼 행, 아래 `code-mockup-card`.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 텍스트 <code>{colors.on-dark}</code>, 패딩 <code>{spacing.hero}</code>.</li>
+<li>레이아웃: 가운데 정렬된 헤드라인 <code>{typography.hero-display}</code>, 부제, 버튼 행, 아래 <code>code-mockup-card</code>.</li>
 </ul>
-<p>**`hero-platform-card`** — 다크 히어로의 밝은 청록색 플랫폼 쇼케이스 카드.</p>
+<p><strong><code>hero-platform-card</code></strong> — 다크 히어로의 밝은 청록색 플랫폼 쇼케이스 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.brand-teal-mid}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.xl}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`cta-banner-dark`** — 기능 페이지 하단의 어두운 CTA 배너.</p>
+<p><strong><code>cta-banner-dark</code></strong> — 기능 페이지 하단의 어두운 CTA 배너.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.section}</code>.</li>
 </ul>
-<p>**`footer-region`** — 진한 청록색 다중 열 바닥글.</p>
+<p><strong><code>footer-region</code></strong> — 진한 청록색 다중 열 바닥글.</p>
 <ul>
-<li>배경 ``, 패딩 ` `.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 패딩 <code>{spacing.section} {spacing.xxl}</code>.</li>
 <li>6열 링크 그리드.</li>
-<li>`` ``.</li>의 섹션 제목
+<li><code>{typography.body-sm-medium}</code> <code>{colors.on-dark}</code>.</li>의 섹션 제목
 </ul>
-<p>**`footer-link`** — 개별 바닥글 링크.</p>
+<p><strong><code>footer-link</code></strong> — 개별 바닥글 링크.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ` 0`.</li>
+<li>배경 투명, 텍스트 <code>{colors.on-dark-muted}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 패딩 <code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하라</h4>
 <ul>
-<li>모든 곳에서 기본 CTA에 ``(밝은 MongoDB 녹색)를 사용하세요</li>
+<li>모든 곳에서 기본 CTA에 <code>{colors.brand-green}</code>(밝은 MongoDB 녹색)를 사용하세요</li>
 <li>짙은 청록색 히어로 밴드와 밝은 녹색 CTA 알약을 짝을 이루세요</li>
-<li>모든 버튼, 모든 상태 배지에 `` 적용</li>
-<li>카드에 ``(12px)을 일관되게 적용합니다</li>
-<li>강좌 태그에만 카테고리 강조 색상(보라색, 주황색, 녹색, 청록색)을 사용하세요___HTML TAG_791___
+<li>모든 버튼, 모든 상태 배지에 <code>{rounded.full}</code> 적용</li>
+<li>카드에 <code>{rounded.lg}</code>(12px)을 일관되게 적용합니다</li>
+<li>강좌 태그에만 카테고리 강조 색상(보라색, 주황색, 녹색, 청록색)을 사용하세요</li>
 <li>모든 UI 표면에서 Euclid Circular A를 유지합니다</li>
 <li>제품 쇼케이스를 위한 터미널 미적 콘텐츠가 포함된 코드 모형 카드 사용</li>
 </ul>
@@ -1007,13 +946,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일(소형) | _< 480px | Single column. Hero 36px. Pricing 1-up. Course catalog 1-up. |</p>
-<p>| 모바일(대형) | 480 – 767px | 코스 타일 2업. 영웅 48px. |_</p>
-<p>| 태블릿 | 768 – 1023px | 2열 특성 그리드. 영웅 56px. |</p>
-<p>| 데스크탑 | 1024 – 1279px | 3계층 가격 카드 행. 3업 코스 카탈로그. 영웅 64px. |_</p>
-<p>| 와이드 데스크탑 | ≥ 1280px | 전체 72px 영웅 프리젠테이션. |_</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일(소형)</td><td>_&lt; 480px</td><td>Single column. Hero 36px. Pricing 1-up. Course catalog 1-up.</td></tr><tr><td>모바일(대형)</td><td>480 – 767px</td><td>코스 타일 2업. 영웅 48px.</td></tr><tr><td>태블릿</td><td>768 – 1023px</td><td>2열 특성 그리드. 영웅 56px.</td></tr><tr><td>데스크탑</td><td>1024 – 1279px</td><td>3계층 가격 카드 행. 3업 코스 카탈로그. 영웅 64px.</td></tr><tr><td>와이드 데스크탑</td><td>≥ 1280px</td><td>전체 72px 영웅 프리젠테이션.</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>알약 버튼은 40~44픽셀 유효 높이로 렌더링됩니다</li>
@@ -1023,13 +956,13 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**프로모션 배너**는 전체 너비로 유지됩니다. < 480px</li>에서 잘립니다.
-<li>**1024px 미만의 상단 탐색**은 햄버거로 접힙니다.</li>
-<li>**히어로 밴드**: 코드 모형 카드가 모바일에서 텍스트 아래로 이동합니다</li>
-<li>**가격 책정 계층**: 3열 → 2열 태블릿 → 1열 모바일</li>
-<li>**강좌 카탈로그**: 3업 → 2업 태블릿 → 1업 모바일</li>
-<li>**히어로 타이포그래피**: 72px → 56px → 48px → 36px</li>
-<li>**바닥글**: 6열 데스크톱 → 3열 태블릿 → 아코디언 모바일</li>
+<li><strong>프로모션 배너</strong>는 전체 너비로 유지됩니다. &lt; 480px</li>에서 잘립니다.
+<li><strong>1024px 미만의 상단 탐색</strong>은 햄버거로 접힙니다.</li>
+<li><strong>히어로 밴드</strong>: 코드 모형 카드가 모바일에서 텍스트 아래로 이동합니다</li>
+<li><strong>가격 책정 계층</strong>: 3열 → 2열 태블릿 → 1열 모바일</li>
+<li><strong>강좌 카탈로그</strong>: 3업 → 2업 태블릿 → 1업 모바일</li>
+<li><strong>히어로 타이포그래피</strong>: 72px → 56px → 48px → 36px</li>
+<li><strong>바닥글</strong>: 6열 데스크톱 → 3열 태블릿 → 아코디언 모바일</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
@@ -1040,11 +973,11 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요</p>
 <p>2. 구성 요소 이름 및 토큰을 직접 참조</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md` 실행</p>
-<p>4. 새 변형을 별도의 `components:` 항목</p>으로 추가합니다.
-<p>5. 본문</p>의 기본값은 ``입니다.
-<p>6. _``을 모든 표면에서 기본 CTA로 유지</p>
-<p>7. 알약 모양의 버튼(``) 항상</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code> 실행</p>
+<p>4. 새 변형을 별도의 <code>components:</code> 항목</p>으로 추가합니다.
+<p>5. 본문</p>의 기본값은 <code>{typography.body-md}</code>입니다.
+<p>6. _<code>{colors.brand-green}</code>을 모든 표면에서 기본 CTA로 유지</p>
+<p>7. 알약 모양의 버튼(<code>{rounded.full}</code>) 항상</p>
 <p>8. 어두운 청록색 영웅 밴드 프레임 기본 CTA</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
@@ -1055,8 +988,8 @@ footer a:hover{color:var(--text)}
 </ul></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
 <p>MongoDB は、強力なデュアルモードのビジュアル アイデンティティを持っています。濃い濃いティールのヒーロー バンドと、紛れもない明るい MongoDB グリーン ({colors.brand-green}) の CTA 錠剤が、真っ白なドキュメントと価格設定の表面と組み合わされています。ホームページは「One data platform. AI の無限の可能性」で始まります。深いネイビーのヒーロー、主要なCTAとしてビジュアルセンターに座っている緑色の錠剤についての見出し。ページの下部では、埋め込みコードのモックアップ カード (端末の美しさ) がダーク ヒーロー バンドの上に配置され、下の白いフィーチャー カードに分かれています。価格ページには 3 段階の比較 (無料 / フレックス / 専用) が表示され、注目の段階が柔らかいミントの背景と明るい緑色の境界線で強調表示されています。 MongoDB University ページには、各タイルに色付きのカテゴリ タグ (オレンジ、紫、緑、青緑) が付けられたコース カタログ グリッドが表示されます。これらは、MongoDB のカテゴリをエンコードするアクセント カラーであり、ブランド グリーンの外側で飽和色が表示される唯一の場所です。</p>
-<p>システムは、表示面として Euclid Circular A を使用します。顔は現代的な幾何学模様で、自信にあふれていますが過度に遊び心はなく、データベース製品の開発者ツールの美学と学習面の教育的な位置付けの両方に自然に調和します。カードは__CODEBCK_901___ (12ピクセル) のコーナーを使用します。ボタンは広く__CODEBCK_902___錠剤を使用します。ブランド ティール パレット ({colors.brand-teal-deep}) は、ヒーロー バンド、フッター、コード モックアップ、およびダーク CTA バナーを固定します。</p>
-<p>_**主な特徴:**</p>
+<p>システムは、表示面として Euclid Circular A を使用します。顔は現代的な幾何学模様で、自信にあふれていますが過度に遊び心はなく、データベース製品の開発者ツールの美学と学習面の教育的な位置付けの両方に自然に調和します。カードは<code>{rounded.lg}</code> (12ピクセル) のコーナーを使用します。ボタンは広く<code>{rounded.full}</code>錠剤を使用します。ブランド ティール パレット ({colors.brand-teal-deep}) は、ヒーロー バンド、フッター、コード モックアップ、およびダーク CTA バナーを固定します。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
 <li>深いネイビー/ティールのヒーロー バンド ({colors.brand-teal-deep}) と明るい MongoDB グリーン ({colors.brand-green}) CTA 錠剤</li>
 <li>コース タイル (紫、オレンジ、緑、青緑) の色付きカテゴリ タグが付いた真っ白な価格/ドキュメントの表面</li>
@@ -1069,71 +1002,55 @@ footer a:hover{color:var(--text)}
 <p>> ソース ページ: mongodb.com/ (ホームページ)、/products/platform/atlas-database (Atlas 製品)、/products/self-managed/community-edition、learn.mongodb.com/ (MongoDB University)、/solutions/use-cases/artificial-intelligence (AI)、/pricing (3 層比較)。 トークンの適用範囲は 6 ページすべてで同一でした。</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**MongoDB グリーン** ({colors.brand-green}): ブランドの最も認識可能なシグナル — 明るい錠剤 CTA カラー</li>
-<li>**ダークグリーン** ({colors.brand-green-dark}): インラインリンクの色、二次緑色</li>
-<li>**グリーンミッド** ({colors.brand-green-mid}): 雰囲気のある色合いのミッドスペクトルグリーン</li>
-<li>**グリーン ソフト** ({colors.brand-green-soft}): 成功バッジと注目の価格帯のペールミントの背景色合い</li>
-<li>**ブランド ティール ディープ** ({colors.brand-teal-deep}): ヒーロー バンド用のディープ ネイビー ティール、フッター</li>
-<li>**ブランド ティール** ({colors.brand-teal}): ミッドスペクトル ティール</li>
-<li>**ブランド ティール ミッド** ({colors.brand-teal-mid}): ヒーロー プラットフォーム カード用の明るいティール</li>
+<li><strong>MongoDB グリーン</strong> ({colors.brand-green}): ブランドの最も認識可能なシグナル — 明るい錠剤 CTA カラー</li>
+<li><strong>ダークグリーン</strong> ({colors.brand-green-dark}): インラインリンクの色、二次緑色</li>
+<li><strong>グリーンミッド</strong> ({colors.brand-green-mid}): 雰囲気のある色合いのミッドスペクトルグリーン</li>
+<li><strong>グリーン ソフト</strong> ({colors.brand-green-soft}): 成功バッジと注目の価格帯のペールミントの背景色合い</li>
+<li><strong>ブランド ティール ディープ</strong> ({colors.brand-teal-deep}): ヒーロー バンド用のディープ ネイビー ティール、フッター</li>
+<li><strong>ブランド ティール</strong> ({colors.brand-teal}): ミッドスペクトル ティール</li>
+<li><strong>ブランド ティール ミッド</strong> ({colors.brand-teal-mid}): ヒーロー プラットフォーム カード用の明るいティール</li>
 </ul>
 <h4 class="md-h4">カテゴリ アクセント (コース タグ)</h4>
 <ul>
-<li>**アクセントパープル** ({colors.accent-purple}): 「データベースとセキュリティ」のコースタグ</li>
-<li>**アクセントオレンジ** ({colors.accent-orange}): 「検索」用のコースタグ</li>
-<li>**アクセント ピンク** ({colors.accent-pink}): コースタグのバリエーション</li>
-<li>**アクセント ブルー** ({colors.accent-blue}): アトラス/クラウド トピックのコース タグ バリアント</li>
+<li><strong>アクセントパープル</strong> ({colors.accent-purple}): 「データベースとセキュリティ」のコースタグ</li>
+<li><strong>アクセントオレンジ</strong> ({colors.accent-orange}): 「検索」用のコースタグ</li>
+<li><strong>アクセント ピンク</strong> ({colors.accent-pink}): コースタグのバリエーション</li>
+<li><strong>アクセント ブルー</strong> ({colors.accent-blue}): アトラス/クラウド トピックのコース タグ バリアント</li>
 </ul>
 <h4 class="md-h4">表面</h4>
 <ul>
-<li>**キャンバス ホワイト** ({colors.canvas}): ページの背景と主要なカード表面</li>
-<li>**キャンバス ダーク** ({colors.canvas-dark}): コードブロックの背景、ダーク モックアップ キャンバス</li>
-<li>**表面** ({colors.surface}): 微妙なセクションの背景、検索ピルの残り</li>
-<li>**Surface Soft** ({colors.surface-soft}): より静かなセクション分割</li>
-<li>**表面機能** ({colors.surface-feature}): 注目の価格帯の淡いミントの背景</li>
-<li>**ヘアライン** ({colors.hairline}): 1 ピクセルの境界線と主分割線</li>
-<li>**ヘアライン ソフト** ({colors.hairline-soft}): 静かな仕切り</li>
-<li>**強いヘアライン** ({colors.hairline-strong}): 入力の 1 ピクセルの境界線を強化</li>
-<li>**ヘアライン ダーク** ({colors.hairline-dark}): 暗い表面の境界線</li>
+<li><strong>キャンバス ホワイト</strong> ({colors.canvas}): ページの背景と主要なカード表面</li>
+<li><strong>キャンバス ダーク</strong> ({colors.canvas-dark}): コードブロックの背景、ダーク モックアップ キャンバス</li>
+<li><strong>表面</strong> ({colors.surface}): 微妙なセクションの背景、検索ピルの残り</li>
+<li><strong>Surface Soft</strong> ({colors.surface-soft}): より静かなセクション分割</li>
+<li><strong>表面機能</strong> ({colors.surface-feature}): 注目の価格帯の淡いミントの背景</li>
+<li><strong>ヘアライン</strong> ({colors.hairline}): 1 ピクセルの境界線と主分割線</li>
+<li><strong>ヘアライン ソフト</strong> ({colors.hairline-soft}): 静かな仕切り</li>
+<li><strong>強いヘアライン</strong> ({colors.hairline-strong}): 入力の 1 ピクセルの境界線を強化</li>
+<li><strong>ヘアライン ダーク</strong> ({colors.hairline-dark}): 暗い表面の境界線</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** ({colors.ink}): 主要な見出しと本文 (濃いネイビーティール)</li>
-<li>**木炭** ({colors.charcoal}): ボディ強調</li>
-<li>**スレート** ({colors.slate}): 二次テキスト</li>
-<li>**スチール** ({colors.steel}): 三次テキスト、キャプション</li>
-<li>**ストーン** ({colors.stone}): ミュートされたラベル</li>
-<li>**ミュート** ({colors.muted}): 無効、プレースホルダー</li>
-<li>**オンダーク** ({colors.on-dark}): 暗い表面に白いテキスト</li>
-<li>**ダークミュート時** ({colors.on-dark-muted}): 不透明度を下げた白</li>
+<li><strong>インク</strong> ({colors.ink}): 主要な見出しと本文 (濃いネイビーティール)</li>
+<li><strong>木炭</strong> ({colors.charcoal}): ボディ強調</li>
+<li><strong>スレート</strong> ({colors.slate}): 二次テキスト</li>
+<li><strong>スチール</strong> ({colors.steel}): 三次テキスト、キャプション</li>
+<li><strong>ストーン</strong> ({colors.stone}): ミュートされたラベル</li>
+<li><strong>ミュート</strong> ({colors.muted}): 無効、プレースホルダー</li>
+<li><strong>オンダーク</strong> ({colors.on-dark}): 暗い表面に白いテキスト</li>
+<li><strong>ダークミュート時</strong> ({colors.on-dark-muted}): 不透明度を下げた白</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**警告の背景** ({colors.semantic-warning-bg}): 淡い黄色の吹き出し背景</li>
-<li>**警告テキスト** ({colors.semantic-warning-text}): 警告状態のコピーの色</li>
+<li><strong>警告の背景</strong> ({colors.semantic-warning-bg}): 淡い黄色の吹き出し背景</li>
+<li><strong>警告テキスト</strong> ({colors.semantic-warning-text}): 警告状態のコピーの色</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>**Euclid Circular A** (プライマリ): MongoDB の幾何学的なサンセリフ。フォールバック: -apple-system、BlinkMacSystemFont、「Segoe UI」、Roboto、sans-serif。</p>
-<p>**Source Code Pro** (コード): コード モックアップ用の等幅。 フォールバック: 'SF Mono'、Menlo、Consolas、monospace。</p>
+<p><strong>Euclid Circular A</strong> (プライマリ): MongoDB の幾何学的なサンセリフ。フォールバック: -apple-system、BlinkMacSystemFont、「Segoe UI」、Roboto、sans-serif。</p>
+<p><strong>Source Code Pro</strong> (コード): コード モックアップ用の等幅。 フォールバック: 'SF Mono'、Menlo、Consolas、monospace。</p>
 <h4 class="md-h4">階層_</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 72ピクセル | 500 | 1.10 | -1.5ピクセル |ヒーロー (「1 つのデータ プラットフォーム」) |</p>
-<p>| `` | 56ピクセル | 500 | 1.15 | -1ピクセル |主要セクションのオープナー |</p>
-<p>| `` | 48ピクセル | 500 | 1.20 | -0.5ピクセル |ページレベルの見出し |</p>
-<p>| `` | 36ピクセル | 500 | 1.25 | -0.5ピクセル |サブセクションの見出し |</p>
-<p>| `` | 28ピクセル | 500 | 1.30 | 0 |カードのタイトル |</p>
-<p>| `` | 22ピクセル | 500 | 1.35 | 0 |特集タイルのタイトル |</p>
-<p>| `` | 18ピクセル | 600 | 1.40 | 0 |小さいカード タイトル、よくある質問 |</p>
-<p>| `` | 18ピクセル | 400 | 1.50 | 0 |ヒーローのサブタイトル、本文 |</p>
-<p>| `` | 16ピクセル | 400 | 1.55 | 0 |主要な本文テキスト |</p>
-<p>| `` | 14ピクセル | 400 | 1.50 | 0 |二次本文、表のセル |</p>
-<p>| `` | 14ピクセル | 500 | 1.50 | 0 |アクティブなサイドバー、ボタンのラベル |</p>
-<p>| `` | 13ピクセル | 600 | 1.40 | 0 |バッジのラベル |</p>
-<p>| `` | 11ピクセル | 600 | 1.40 | 1ピクセル |セクション眉毛、コース カテゴリ タグ |</p>
-<p>| `` | 14ピクセル | 600 | 1.30 | 0 |ピル ボタンのラベル |</p>
-<p>| `` | 14ピクセル | 400 | 1.55 | 0 |コードのモックアップ |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.hero-display}</code></td><td>72ピクセル</td><td>500</td><td>1.10</td><td>-1.5ピクセル</td><td>ヒーロー (「1 つのデータ プラットフォーム」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>500</td><td>1.15</td><td>-1ピクセル</td><td>主要セクションのオープナー</td></tr><tr><td><code>{typography.heading-1}</code></td><td>48ピクセル</td><td>500</td><td>1.20</td><td>-0.5ピクセル</td><td>ページレベルの見出し</td></tr><tr><td><code>{typography.heading-2}</code></td><td>36ピクセル</td><td>500</td><td>1.25</td><td>-0.5ピクセル</td><td>サブセクションの見出し</td></tr><tr><td><code>{typography.heading-3}</code></td><td>28ピクセル</td><td>500</td><td>1.30</td><td>0</td><td>カードのタイトル</td></tr><tr><td><code>{typography.heading-4}</code></td><td>22ピクセル</td><td>500</td><td>1.35</td><td>0</td><td>特集タイルのタイトル</td></tr><tr><td><code>{typography.heading-5}</code></td><td>18ピクセル</td><td>600</td><td>1.40</td><td>0</td><td>小さいカード タイトル、よくある質問</td></tr><tr><td><code>{typography.subtitle}</code></td><td>18ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>ヒーローのサブタイトル、本文</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>主要な本文テキスト</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>二次本文、表のセル</td></tr><tr><td><code>{typography.body-sm-medium}</code></td><td>14ピクセル</td><td>500</td><td>1.50</td><td>0</td><td>アクティブなサイドバー、ボタンのラベル</td></tr><tr><td><code>{typography.caption-bold}</code></td><td>13ピクセル</td><td>600</td><td>1.40</td><td>0</td><td>バッジのラベル</td></tr><tr><td><code>{typography.micro-uppercase}</code></td><td>11ピクセル</td><td>600</td><td>1.40</td><td>1ピクセル</td><td>セクション眉毛、コース カテゴリ タグ</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>600</td><td>1.30</td><td>0</td><td>ピル ボタンのラベル</td></tr><tr><td><code>{typography.code-md}</code></td><td>14ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>コードのモックアップ</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
 <li>72 ピクセルのディスプレイでのタイトなヒーロー リード (1.10)</li>
@@ -1144,27 +1061,21 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位**: 4px (主増分 8px)</li>
-<li>**トークン**: `` (4px) ～ `` (120px)</li>
-<li>**セクションのリズム**: マーケティング ページでは `` (96px) を使用します。価格が__CODEBCK_921___ (64px)</li>に引き下げられました
-</ul>
+<li><strong>基本単位</strong>: 4px (主増分 8px)</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> (4px) ～ <code>{spacing.hero}</code> (120px)</li>
+<li><strong>セクションのリズム</strong>: マーケティング ページでは <code>{spacing.section-lg}</code> (96px) を使用します。価格が<code>{spacing.section}</code> (64px)に引き下げられました
+</li></ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
 <li>最大幅 1280 ピクセル、余白 32 ピクセル</li>
 <li>価格: 3 層カード列、以下の高密度機能比較表</li>
 <li>学習カタログ: 3 アップのコース タイル グリッド、4 アップの認定グリッド</li>
-<li>_AI の使用例: 雰囲気のあるイラストを使用した 2 列のヒーロー</li>
+<li>AI の使用例: 雰囲気のあるイラストを使用した 2 列のヒーロー</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>マーケティング サーフェスにより、コンテンツに十分な呼吸スペースが与えられます — `` (120 ピクセル) の濃い青緑のバンド用のヒーロー パディング。 価格設定/ラーニング サーフェスは大幅に厳しくなります。</p>
+<p>マーケティング サーフェスにより、コンテンツに十分な呼吸スペースが与えられます — <code>{spacing.hero}</code> (120 ピクセル) の濃い青緑のバンド用のヒーロー パディング。 価格設定/ラーニング サーフェスは大幅に厳しくなります。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 (フラット) |影はありません。 `` 境界線 |デフォルトのカード、テーブルの行 |</p>
-<p>| 1 (微妙) | `rgba(0, 30, 43, 0.04) 0px 1px 2px 0px` |カーソルを合わせて高くしたタイル |</p>
-<p>| 2 (カード) | `rgba(0, 30, 43, 0.08) 0px 4px 12px 0px` |フィーチャー カード |</p>
-<p>| 3 (モックアップ) | `rgba(0, 30, 43, 0.12) 0px 12px 24px -4px` |ヒーロー上のコード モックアップ |</p>
-<p>| 4 (モーダル) | `rgba(0, 30, 43, 0.16) 0px 16px 48px -8px` |モーダル、ドロップダウン |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影はありません。 <code>{colors.hairline}</code> 境界線</td><td>デフォルトのカード、テーブルの行</td></tr><tr><td>1 (微妙)</td><td><code>rgba(0, 30, 43, 0.04) 0px 1px 2px 0px</code></td><td>カーソルを合わせて高くしたタイル</td></tr><tr><td>2 (カード)</td><td><code>rgba(0, 30, 43, 0.08) 0px 4px 12px 0px</code></td><td>フィーチャー カード</td></tr><tr><td>3 (モックアップ)</td><td><code>rgba(0, 30, 43, 0.12) 0px 12px 24px -4px</code></td><td>ヒーロー上のコード モックアップ</td></tr><tr><td>4 (モーダル)</td><td><code>rgba(0, 30, 43, 0.16) 0px 16px 48px -8px</code></td><td>モーダル、ドロップダウン</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ_</h4>
 <ul>
 <li>ダーク ティールのヒーロー バンドは、大気のグラデーションの深さを表現します</li>
@@ -1173,214 +1084,206 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |コース カテゴリ タグ |</p>
-<p>| `` | 6ピクセル |タイプバッジ、コードチップ |</p>
-<p>| `` | 8ピクセル |入力、検索ピル、コード ブロック |</p>
-<p>| `` | 12ピクセル |カード、価格帯、コース タイル |</p>
-<p>| `` | 16ピクセル |大きな機能パネル |</p>
-<p>| `` | 24ピクセル |注目の製品ショーケース |</p>
-<p>| `` | 9999ピクセル |すべてのボタン、ステータス バッジ |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>コース カテゴリ タグ</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>タイプバッジ、コードチップ</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>入力、検索ピル、コード ブロック</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>カード、価格帯、コース タイル</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>大きな機能パネル</td></tr><tr><td><code>{rounded.xxl}</code></td><td>24ピクセル</td><td>注目の製品ショーケース</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>すべてのボタン、ステータス バッジ</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
 <ul>
 <li>フルブリードの暗い背景にヒーローのイラストが描かれています</li>
-<li>コース タイルのサムネイルは__CODEBCK_935___ コーナー</li> を使用します
-<li>顧客のロゴ ウォール: 一貫した 60 ～ 80 ピクセルの高さのワードマーク</li>
+<li>コース タイルのサムネイルは<code>{rounded.lg}</code> コーナー を使用します
+</li><li>顧客のロゴ ウォール: 一貫した 60 ～ 80 ピクセルの高さのワードマーク</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <p>> ホバー禁止ポリシーに従って、ホバー状態は文書化されません。 デフォルトおよび押下/アクティブ状態のみ。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 明るい MongoDB の緑色の錠剤の主要な CTA、主要なアクション。</p>
+<p><strong><code>button-primary</code></strong> — 明るい MongoDB の緑色の錠剤の主要な CTA、主要なアクション。</p>
 <ul>
-<li>背景 ``、テキスト__CODEBCK_938___ (濃いネイビー)、タイポグラフィ__CODEBCK_939___、パディング__CODEBCK_940___、角丸__CODEBCK_941___.</li>
-<li>押された状態__CODEBCK_942___は__CODEBCK_943___まで深くなります。</li>
-<li>無効状態__CODEBCK_944___は__CODEBCK_945___背景を使用します。</li>
+<li>背景 <code>{colors.brand-green}</code>、テキスト<code>{colors.on-primary}</code> (濃いネイビー)、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 22px</code>、角丸<code>{rounded.full}</code>.</li>
+<li>押された状態<code>button-primary-pressed</code>は<code>{colors.primary-pressed}</code>まで深くなります。</li>
+<li>無効状態<code>button-primary-disabled</code>は<code>{colors.hairline}</code>背景を使用します。</li>
 </ul>
-<p>**`button-secondary`** — 二次アクションの概要を示したピル。</p>
+<p><strong><code>button-secondary</code></strong> — 二次アクションの概要を示したピル。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_947___、境界線__CODEBCK_948___、タイポグラフィ__CODEBCK_949___、パディング__CODEBCK_950___、角丸__CODEBCK_951___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline-strong}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 22px</code>、角丸<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-on-dark`** — ダーク ヒーロー バンドに明るい緑色の錠剤。</p>
+<p><strong><code>button-on-dark</code></strong> — ダーク ヒーロー バンドに明るい緑色の錠剤。</p>
 <ul>
-<li>背景__CODEBCK_953___、テキスト__CODEBCK_954___、タイポグラフィ__CODEBCK_955___、パディング__CODEBCK_956___、丸め__CODEBCK_957___.</li>
+<li>背景<code>{colors.brand-green}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 22px</code>、丸め<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-secondary-on-dark`** — 暗い背景に輪郭を描かれた錠剤。</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — 暗い背景に輪郭を描かれた錠剤。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_959___、境界線__CODEBCK_960___、タイポグラフィ__CODEBCK_961___、パディング__CODEBCK_962___、角丸__CODEBCK_963___.</li>
+<li>背景透明、テキスト<code>{colors.on-dark}</code>、境界線<code>1px solid {colors.hairline-dark}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 22px</code>、角丸<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-ghost`** — 静かな長方形のゴースト ボタン。</p>
+<p><strong><code>button-ghost</code></strong> — 静かな長方形のゴースト ボタン。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_965___、タイポグラフィ__CODEBCK_966___、パディング__CODEBCK_967___、角丸__CODEBCK_968___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>8px 12px</code>、角丸<code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-link`** — インラインの緑色のテキスト リンク。</p>
+<p><strong><code>button-link</code></strong> — インラインの緑色のテキスト リンク。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_970___、タイポグラフィ__CODEBCK_971___、パディング__CODEBCK_972___.</li>
+<li>背景透明、テキスト<code>{colors.brand-green-dark}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、パディング<code>0</code>.</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>_**`card-base`** — 標準コンテンツ カード。</p>
+<p><strong><code>card-base</code></strong> — 標準コンテンツ カード。</p>
 <ul>
-<li>背景__CODEBCK_974___、角丸__CODEBCK_975___、パディング__CODEBCK_976___、境界線__CODEBCK_977___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — パディングが大きいフィーチャー カード。</p>
+<p><strong><code>card-feature</code></strong> — パディングが大きいフィーチャー カード。</p>
 <ul>
-<li>背景__CODEBCK_979___、角丸__CODEBCK_980___、パディング__CODEBCK_981___、境界線__CODEBCK_982___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>_**`card-product-deploy`** — 製品展開カード (「MongoDB Atlas / Community」)。</p>
+<p><strong><code>card-product-deploy</code></strong> — 製品展開カード (「MongoDB Atlas / Community」)。</p>
 <ul>
-<li>背景__CODEBCK_984___、角丸__CODEBCK_985___、パディング__CODEBCK_986___、境界線__CODEBCK_987___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature-dark`** — ヒーロー バンドのダーク ティールのフィーチャー カード。</p>
+<p><strong><code>card-feature-dark</code></strong> — ヒーロー バンドのダーク ティールのフィーチャー カード。</p>
 <ul>
-<li>背景__CODEBCK_989___、テキスト__CODEBCK_990___、丸め__CODEBCK_991___、パディング__CODEBCK_992___.</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-course`** — MongoDB 大学のコース タイル。</p>
+<p><strong><code>card-course</code></strong> — MongoDB 大学のコース タイル。</p>
 <ul>
-<li>背景__CODEBCK_994___、角丸__CODEBCK_995___、パディング__CODEBCK_996___、境界線__CODEBCK_997___.</li>
-<li>上: 色付きのカテゴリ タグ。 以下: タイトル ``、説明 ``、「はじめる →」リンク</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
+<li>上: 色付きのカテゴリ タグ。 以下: タイトル <code>{typography.heading-5}</code>、説明 <code>{typography.body-sm}</code>、「はじめる →」リンク</li>
 </ul>
-<p>**`card-cert`** — 認定カード。</p>
+<p><strong><code>card-cert</code></strong> — 認定カード。</p>
 <ul>
-<li>背景__CODEBCK_1001___、角丸__CODEBCK_1002___、パディング__CODEBCK_1003___、境界線__CODEBCK_1004___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card`** — 標準価格帯カード。</p>
+<p><strong><code>pricing-card</code></strong> — 標準価格帯カード。</p>
 <ul>
-<li>背景__CODEBCK_1006___、角丸__CODEBCK_1007___、パディング__CODEBCK_1008___、境界線__CODEBCK_1009___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>_**`pricing-card-featured`** — 注目の価格帯 (フレックス レベル、ミントの背景 + 緑色の境界線)。</p>
+<p><strong><code>pricing-card-featured</code></strong> — 注目の価格帯 (フレックス レベル、ミントの背景 + 緑色の境界線)。</p>
 <ul>
-<li>背景__CODEBCK_1011___、角丸__CODEBCK_1012___、パディング__CODEBCK_1013___、境界線__CODEBCK_1014___.</li>
+<li>背景<code>{colors.surface-feature}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>2px solid {colors.brand-green}</code>.</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>_**`text-input`** — 標準のテキスト フィールド。</p>
+<p><strong><code>text-input</code></strong> — 標準のテキスト フィールド。</p>
 <ul>
-<li>背景__CODEBCK_1016___、テキスト__CODEBCK_1017___、境界線__CODEBCK_1018___、角丸__CODEBCK_1019___、パディング__CODEBCK_1020___、高さ44ピクセル</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline-strong}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.sm} {spacing.md}</code>、高さ44ピクセル</li>
 </ul>
-<p>**`text-input-focused`** — アクティブ化された状態。</p>
+<p><strong><code>text-input-focused</code></strong> — アクティブ化された状態。</p>
 <ul>
-<li>境界線が__CODEBCK_1022___に切り替わります。</li>
+<li>境界線が<code>2px solid {colors.brand-green-dark}</code>に切り替わります。</li>
 </ul>
-<p>**`search-pill`** — 標準の 44 ピクセルの検索バー。</p>
+<p><strong><code>search-pill</code></strong> — 標準の 44 ピクセルの検索バー。</p>
 <ul>
-<li>背景__CODEBCK_1024___、テキスト__CODEBCK_1025___、タイポグラフィ__CODEBCK_1026___、角丸__CODEBCK_1027___、高さ44ピクセル、境界線__CODEBCK_1028___.</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-md}</code>、角丸<code>{rounded.md}</code>、高さ44ピクセル、境界線<code>1px solid {colors.hairline-strong}</code>.</li>
 </ul>
-<p>**`search-pill-large`** — 大きな 56 ピクセルの検索バー (MongoDB University カタログの上部)。</p>
+<p><strong><code>search-pill-large</code></strong> — 大きな 56 ピクセルの検索バー (MongoDB University カタログの上部)。</p>
 <ul>
-<li>背景__CODEBCK_1030___、テキスト__CODEBCK_1031___、タイポグラフィ__CODEBCK_1032___、角丸__CODEBCK_1033___、高さ56ピクセル、境界線__CODEBCK_1034___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-md}</code>、角丸<code>{rounded.md}</code>、高さ56ピクセル、境界線<code>1px solid {colors.hairline-strong}</code>.</li>
 </ul>
 <h4 class="md-h4">タブ</h4>
-<p>**`pill-tab`** + **`pill-tab-active`** — ピル形式のタブ ナビゲーション (価格設定の上部: 「MongoDB Atlas / Enterprise Advanced」)。</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — ピル形式のタブ ナビゲーション (価格設定の上部: 「MongoDB Atlas / Enterprise Advanced」)。</p>
 <ul>
-<li>非アクティブ: テキスト__CODEBCK_1037___、境界線__CODEBCK_1038___、パディング__CODEBCK_1039___、丸め__CODEBCK_1040___.</li>
-<li>アクティブ: 背景__CODEBCK_1041___、テキスト__CODEBCK_1042___.</li>
+<li>非アクティブ: テキスト<code>{colors.steel}</code>、境界線<code>1px solid {colors.hairline}</code>、パディング<code>{spacing.xs} {spacing.md}</code>、丸め<code>{rounded.full}</code>.</li>
+<li>アクティブ: 背景<code>{colors.ink}</code>、テキスト<code>{colors.on-dark}</code>.</li>
 </ul>
-<p>_**`segmented-tab`** + **`segmented-tab-active`** — 下線スタイルのタブ ナビゲーション。</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 下線スタイルのタブ ナビゲーション。</p>
 <ul>
-<li>非アクティブ: テキスト__CODEBCK_1045___、境界線なし。 アクティブ: テキスト ``、__CODEBCK_1047___ の 2 ピクセルの下枠。</li>
+<li>非アクティブ: テキスト<code>{colors.steel}</code>、境界線なし。 アクティブ: テキスト <code>{colors.brand-green-dark}</code>、<code>{colors.brand-green-dark}</code> の 2 ピクセルの下枠。</li>
 </ul>
 <h4 class="md-h4">バッジとステータス</h4>
-<p>**`badge-green`** — 新製品のハイライト用の明るい緑色のバッジ。</p>
+<p><strong><code>badge-green</code></strong> — 新製品のハイライト用の明るい緑色のバッジ。</p>
 <ul>
-<li>背景__CODEBCK_1049___、テキスト__CODEBCK_1050___、タイポグラフィ__CODEBCK_1051___、角丸__CODEBCK_1052___、パディング__CODEBCK_1053___.</li>
+<li>背景<code>{colors.brand-green}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>_**`badge-green-soft`** — 成功/無料インジケーター用のペールミント錠剤。</p>
+<p><strong><code>badge-green-soft</code></strong> — 成功/無料インジケーター用のペールミント錠剤。</p>
 <ul>
-<li>背景__CODEBCK_1055___、テキスト__CODEBCK_1056___、タイポグラフィ__CODEBCK_1057___、角丸__CODEBCK_1058___、パディング__CODEBCK_1059___.</li>
+<li>背景<code>{colors.brand-green-soft}</code>、テキスト<code>{colors.brand-green-dark}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-purple`** — 紫色のコース カテゴリ タグ。</p>
+<p><strong><code>badge-purple</code></strong> — 紫色のコース カテゴリ タグ。</p>
 <ul>
-<li>背景__CODEBCK_1061___、テキスト__CODEBCK_1062___、タイポグラフィ__CODEBCK_1063___、角丸__CODEBCK_1064___、パディング__CODEBCK_1065___.</li>
+<li>背景<code>{colors.accent-purple}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-orange`** — オレンジ色のコース カテゴリ タグ。</p>
+<p><strong><code>badge-orange</code></strong> — オレンジ色のコース カテゴリ タグ。</p>
 <ul>
-<li>背景__CODEBCK_1067___、テキスト__CODEBCK_1068___、タイポグラフィ__CODEBCK_1069___、角丸__CODEBCK_1070___、パディング__CODEBCK_1071___.</li>
+<li>背景<code>{colors.accent-orange}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-popular`** — 「最も人気のある」層インジケーター (緑色の文字が付いた濃い青緑色の錠剤)。</p>
+<p><strong><code>badge-popular</code></strong> — 「最も人気のある」層インジケーター (緑色の文字が付いた濃い青緑色の錠剤)。</p>
 <ul>
-<li>背景__CODEBCK_1073___、テキスト__CODEBCK_1074___、タイポグラフィ__CODEBCK_1075___、角丸__CODEBCK_1076___、パディング__CODEBCK_1077___.</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、テキスト<code>{colors.brand-green}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 上部ナビゲーションの上の濃い青緑色の粘着プロモーション ストリップ</p>
+<p><strong><code>promo-banner</code></strong> — 上部ナビゲーションの上の濃い青緑色の粘着プロモーション ストリップ</p>
 <ul>
-<li>背景__CODEBCK_1079___、テキスト__CODEBCK_1080___、タイポグラフィ__CODEBCK_1081___、パディング__CODEBCK_1082___.</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、パディング<code>{spacing.sm} {spacing.md}</code>.</li>
 </ul>
 <h4 class="md-h4">コード</h4>
-<p>**`code-block`** — コード コンテナー。</p>
+<p><strong><code>code-block</code></strong> — コード コンテナー。</p>
 <ul>
-<li>背景__CODEBCK_1084___、テキスト__CODEBCK_1085___、タイポグラフィ__CODEBCK_1086___、角丸__CODEBCK_1087___、パディング__CODEBCK_1088___.</li>
+<li>背景<code>{colors.canvas-dark}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.code-md}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.md}</code>.</li>
 </ul>
-<p>**`code-mockup-card`** — ヒーロー バンドの埋め込みコード モックアップ。</p>
+<p><strong><code>code-mockup-card</code></strong> — ヒーロー バンドの埋め込みコード モックアップ。</p>
 <ul>
-<li>背景__CODEBCK_1090___、テキスト__CODEBCK_1091___、丸め__CODEBCK_1092___、パディング__CODEBCK_1093___。 端末の美しさを表現するコード スニペットが含まれています。</li>
+<li>背景<code>{colors.canvas-dark}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code>。 端末の美しさを表現するコード スニペットが含まれています。</li>
 </ul>
 <h4 class="md-h4">テーブル</h4>
-<p>**`comparison-table`** — 価格機能の比較表。</p>
+<p><strong><code>comparison-table</code></strong> — 価格機能の比較表。</p>
 <ul>
-<li>背景__CODEBCK_1095___、テキスト__CODEBCK_1096___、タイポグラフィ__CODEBCK_1097___、角丸__CODEBCK_1098___、境界線__CODEBCK_1099___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm}</code>、角丸<code>{rounded.md}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`comparison-row`** — 個別の機能行。</p>
+<p><strong><code>comparison-row</code></strong> — 個別の機能行。</p>
 <ul>
-<li>背景__CODEBCK_1101___、テキスト__CODEBCK_1102___、パディング__CODEBCK_1103___、下枠__CODEBCK_1104___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.md} {spacing.lg}</code>、下枠<code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">ドキュメントコンポーネント</h4>
-<p>**`service-tile`** — 「展開のカスタマイズ」の 6 段階グリッドのタイル。</p>
+<p><strong><code>service-tile</code></strong> — 「展開のカスタマイズ」の 6 段階グリッドのタイル。</p>
 <ul>
-<li>背景__CODEBCK_1106___、角丸__CODEBCK_1107___、パディング__CODEBCK_1108___、境界線__CODEBCK_1109___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`why-card`** — 「建設業者に愛されている」機能カード。</p>
+<p><strong><code>why-card</code></strong> — 「建設業者に愛されている」機能カード。</p>
 <ul>
-<li>背景__CODEBCK_1111___、角丸__CODEBCK_1112___、パディング__CODEBCK_1113___.</li>
+<li>背景<code>{colors.surface}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>.</li>
 </ul>
-<p>**`customer-testimonial-card`** — 顧客見積カード。</p>
+<p><strong><code>customer-testimonial-card</code></strong> — 顧客見積カード。</p>
 <ul>
-<li>背景__CODEBCK_1115___、角丸__CODEBCK_1116___、パディング__CODEBCK_1117___、境界線__CODEBCK_1118___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`logo-wall-item`** — 顧客ロゴのワードマーク セル。</p>
+<p><strong><code>logo-wall-item</code></strong> — 顧客ロゴのワードマーク セル。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1120___、タイポグラフィ__CODEBCK_1121___、パディング__CODEBCK_1122___.</li>
+<li>背景透明、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-md-medium}</code>、パディング<code>{spacing.lg}</code>.</li>
 </ul>
-<p>**`faq-accordion-item`** — FAQ パネル。</p>
+<p><strong><code>faq-accordion-item</code></strong> — FAQ パネル。</p>
 <ul>
-<li>背景__CODEBCK_1124___、角丸__CODEBCK_1125___、パディング__CODEBCK_1126___、下枠__CODEBCK_1127___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.xl}</code>、下枠<code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**トップ ナビゲーション (マーケティング)** — スティッキーな白いバー。</p>
+<p><strong>トップ ナビゲーション (マーケティング)</strong> — スティッキーな白いバー。</p>
 <ul>
-<li>背景__CODEBCK_1128___、高さ~64ピクセル、下枠__CODEBCK_1129___.</li>
+<li>背景<code>{colors.canvas}</code>、高さ~64ピクセル、下枠<code>1px solid {colors.hairline}</code>.</li>
 <li>左: MongoDB のリーフ ロゴ + 「ソリューション / リソース / 会社 / 価格」リンク。</li>
 <li>右: 「サインイン」リンク + 明るい緑色の錠剤「無料お試し」CTA。</li>
 </ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**`hero-band-dark`** — コード モックアップが埋め込まれた濃い青緑のヒーロー バンド。</p>
+<p><strong><code>hero-band-dark</code></strong> — コード モックアップが埋め込まれた濃い青緑のヒーロー バンド。</p>
 <ul>
-<li>背景__CODEBCK_1131___、テキスト__CODEBCK_1132___、パディング__CODEBCK_1133___.</li>
-<li>レイアウト: 中央に見出し__CODEBCK_1134___、サブタイトル、ボタン行、下に__CODEBCK_1135___。</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、テキスト<code>{colors.on-dark}</code>、パディング<code>{spacing.hero}</code>.</li>
+<li>レイアウト: 中央に見出し<code>{typography.hero-display}</code>、サブタイトル、ボタン行、下に<code>code-mockup-card</code>。</li>
 </ul>
-<p>_**`hero-platform-card`** — ダーク ヒーローの明るい青緑色のプラットフォーム ショーケース カード。</p>
+<p><strong><code>hero-platform-card</code></strong> — ダーク ヒーローの明るい青緑色のプラットフォーム ショーケース カード。</p>
 <ul>
-<li>背景__CODEBCK_1137___、テキスト__CODEBCK_1138___、丸め__CODEBCK_1139___、パディング__CODEBCK_1140___.</li>
+<li>背景<code>{colors.brand-teal-mid}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.xl}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`cta-banner-dark`** — 特集ページの下部にある暗い CTA バナー。</p>
+<p><strong><code>cta-banner-dark</code></strong> — 特集ページの下部にある暗い CTA バナー。</p>
 <ul>
-<li>背景__CODEBCK_1142___、テキスト__CODEBCK_1143___、丸め__CODEBCK_1144___、パディング__CODEBCK_1145___.</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.section}</code>.</li>
 </ul>
-<p>**`footer-region`** — ダークティールの複数列フッター。</p>
+<p><strong><code>footer-region</code></strong> — ダークティールの複数列フッター。</p>
 <ul>
-<li>背景__CODEBCK_1147___、パディング__CODEBCK_1148___.</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、パディング<code>{spacing.section} {spacing.xxl}</code>.</li>
 <li>6 列のリンク グリッド。</li>
-<li>`` のセクション見出し ``.</li>
+<li><code>{typography.body-sm-medium}</code> のセクション見出し <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`footer-link`** — 個別のフッター リンク。</p>
+<p><strong><code>footer-link</code></strong> — 個別のフッター リンク。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1152___、タイポグラフィ__CODEBCK_1153___、パディング__CODEBCK_1154___.</li>
+<li>背景透明、テキスト<code>{colors.on-dark-muted}</code>、タイポグラフィ<code>{typography.body-sm}</code>、パディング<code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>どこでもプライマリ CTA として__CODEBCK_1155___ (明るい MongoDB 緑色) を使用</li>
+<li>どこでもプライマリ CTA として<code>{colors.brand-green}</code> (明るい MongoDB 緑色) を使用</li>
 <li>ダークティールのヒーローバンドと明るい緑色のCTA錠剤を組み合わせてください</li>
-<li>__CODEBCK_1156___ をすべてのボタン、すべてのステータス バッジに適用</li>
-<li>__CODEBCK_1157___ (12 ピクセル) をカードに一貫して適用</li>
-<li>カテゴリのアクセントカラー (紫、オレンジ、緑、青緑) をコースタグにのみ使用してください___HTML TAG_791___
+<li><code>{rounded.full}</code> をすべてのボタン、すべてのステータス バッジに適用</li>
+<li><code>{rounded.lg}</code> (12 ピクセル) をカードに一貫して適用</li>
+<li>カテゴリのアクセントカラー (紫、オレンジ、緑、青緑) をコースタグにのみ使用してください</li>
 <li>すべての UI サーフェスにわたって Euclid Circular A を維持</li>
 <li>製品ショーケースに端末の美的コンテンツを含むコード モックアップ カードを使用する</li>
 </ul>
@@ -1395,29 +1298,23 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル（小） | < 480px | Single column. Hero 36px. Pricing 1-up. Course catalog 1-up. |</p>
-<p>|モバイル（大） | 480 – 767ピクセル |コースタイルは2アップ。 ヒーロー48ピクセル。 |</p>
-<p>|タブレット | 768 – 1023ピクセル | 2 列のフィーチャ グリッド。ヒーロー56ピクセル。 |</p>
-<p>|デスクトップ | 1024 – 1279ピクセル | 3 層の価格カードの行。 3アップコースカタログ。ヒーロー64ピクセル。 |</p>
-<p>|ワイドデスクトップ | ≥ 1280 ピクセル |完全な 72 ピクセルのヒーロー プレゼンテーション。 |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル（小）</td><td>&lt; 480px</td><td>Single column. Hero 36px. Pricing 1-up. Course catalog 1-up.</td></tr><tr><td>モバイル（大）</td><td>480 – 767ピクセル</td><td>コースタイルは2アップ。 ヒーロー48ピクセル。</td></tr><tr><td>タブレット</td><td>768 – 1023ピクセル</td><td>2 列のフィーチャ グリッド。ヒーロー56ピクセル。</td></tr><tr><td>デスクトップ</td><td>1024 – 1279ピクセル</td><td>3 層の価格カードの行。 3アップコースカタログ。ヒーロー64ピクセル。</td></tr><tr><td>ワイドデスクトップ</td><td>≥ 1280 ピクセル</td><td>完全な 72 ピクセルのヒーロー プレゼンテーション。</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>ピル ボタンは 40 ～ 44 ピクセルの有効高さでレンダリングされます</li>
 <li>フォーム入力は高さ 44 ピクセルでレンダリング</li>
-<li>検索ピル (大) は 56px</li> で表示されます
-<li>モバイルではピルタブ ~32 ピクセル → 44 ピクセル</li>
+<li>検索ピル (大) は 56px で表示されます
+</li><li>モバイルではピルタブ ~32 ピクセル → 44 ピクセル</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**プロモーション バナー** は全幅のままです。 < 480px</li> で切り捨てられます
-<li>**1024 ピクセル未満のトップ ナビゲーション** はハンバーガーに折りたたまれます</li>
-<li>**ヒーロー バンド**: コード モックアップ カードがモバイル上のテキストの下に移動</li>
-<li>**価格階層**: 3 列 → 2 列タブレット → 1 列モバイル</li>
-<li>**コース カタログ**: 3-up → 2-up タブレット → 1-up モバイル</li>
-<li>**ヒーローのタイポグラフィ**: 72px → 56px → 48px → 36px</li>
-<li>**フッター**: 6 列デスクトップ → 3 列タブレット → アコーディオン モバイル</li>
+<li><strong>プロモーション バナー</strong> は全幅のままです。 &lt; 480px で切り捨てられます
+</li><li><strong>1024 ピクセル未満のトップ ナビゲーション</strong> はハンバーガーに折りたたまれます</li>
+<li><strong>ヒーロー バンド</strong>: コード モックアップ カードがモバイル上のテキストの下に移動</li>
+<li><strong>価格階層</strong>: 3 列 → 2 列タブレット → 1 列モバイル</li>
+<li><strong>コース カタログ</strong>: 3-up → 2-up タブレット → 1-up モバイル</li>
+<li><strong>ヒーローのタイポグラフィ</strong>: 72px → 56px → 48px → 36px</li>
+<li><strong>フッター</strong>: 6 列デスクトップ → 3 列タブレット → アコーディオン モバイル</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -1428,11 +1325,11 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに集中する</p>
 <p>2.コンポーネント名とトークンを直接参照</p>
-<p>3.編集後に__CODEBCK_1158___を実行</p>
-<p>4.新しいバリアントを個別の `components:` エントリ</p> として追加します
-<p>5.本文</p>のデフォルトは__CODEBCK_1160___です。
-<p>6. `` をすべてのサーフェスにわたるプライマリ CTA として維持</p>
-<p>7。錠剤型ボタン (``) 常に</p>
+<p>3.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行</p>
+<p>4.新しいバリアントを個別の <code>components:</code> エントリ</p> として追加します
+<p>5.本文</p>のデフォルトは<code>{typography.body-md}</code>です。
+<p>6. <code>{colors.brand-green}</code> をすべてのサーフェスにわたるプライマリ CTA として維持</p>
+<p>7。錠剤型ボタン (<code>{rounded.full}</code>) 常に</p>
 <p>8。ダークティールのヒーロー バンドがプライマリ CTA を構成</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
@@ -1449,17 +1346,15 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Design Approach</h3>
     <p>Mongodb's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Mongodb from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Mongodb's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Mongodb from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Mongodb's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Mongodb from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="ibm">Ibm Design System</a></li>
     <li><a href="sentry">Sentry Design System</a></li>
     <li><a href="hashicorp">Hashicorp Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -1482,8 +1377,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to MongoDB", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "MongoDB에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "MongoDBへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -1512,8 +1407,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

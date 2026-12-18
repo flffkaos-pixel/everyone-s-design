@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/ibm" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/ibm" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/ibm" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/ibm" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/ibm" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>IBM デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An enterprise-marketing canvas faithful to Carbon Design System: white surfaces, charcoal type, IBM Blue (#0f62fe) as the single confident accent, and a deliberately flat-square aesthetic where corners stay at 0–4px. Type runs IBM Plex Sans at light weight 300 for display sizes (a brand signature) and 400/600 for body and emphasis. Cards live as thin-bordered tiles with no shadow; sections separat" data-ko="Carbon Design System에 충실한 엔터프라이즈 마케팅 캔버스: 흰색 표면, 차콜 유형, IBM Blue(#0f62fe)를 자신감 있는 액센트로 사용하고 모서리가 0~4px로 유지되는 고의적인 평면 정사각형 미학입니다. Type은 디스플레이 크기(브랜드 시그니처)의 경우 경량 300, 본문 및 강조의 경우 400/600으로 IBM Plex Sans를 실행합니다. 카드는 그림자가 없는 얇은 경계의 타일로 존재합니다. 섹션은 미묘한 회색 줄로 구분됩니다. 크롬은 정사각형이고 타이포그래피는 밝으며 시스템의 유일한 색상은 단 하나의 단호한 파란색입니다. 그 결과 클라우드 시대에 맞게 재구성된 구식 기업의 중력이 읽혀집니다." data-ja="Carbon Design System に忠実なエンタープライズ マーケティング キャンバス: 白い表面、チャコール タイプ、単一の自信に満ちたアクセントとしての IBM ブルー (#0f62fe)、およびコーナーが 0 ～ 4 ピクセルに留まる意図的にフラットな正方形の美学。 Type は、ディスプレイ サイズ (ブランド シグネチャ) については軽量 300、ボディと強調については 400/600 で IBM Plex Sans を実行します。カードは影のない細い枠線のタイルとして表示されます。セクションは微妙な灰色の行で区切られています。クロムは正方形で、タイポグラフィは明るく、システム内の唯一の色は主張のある青です。その結果、クラウド時代に向けて再構成された旧世界の企業の重力が読み取れます。">Carbon Design System に忠実なエンタープライズ マーケティング キャンバス: 白い表面、チャコール タイプ、単一の自信に満ちたアクセントとしての IBM ブルー (#0f62fe)、およびコーナーが 0 ～ 4 ピクセルに留まる意図的にフラットな正方形の美学。 Type は、ディスプレイ サイズ (ブランド シグネチャ) については軽量 300、ボディと強調については 400/600 で IBM Plex Sans を実行します。カードは影のない細い枠線のタイルとして表示されます。セクションは微妙な灰色の行で区切られています。クロムは正方形で、タイポグラフィは明るく、システム内の唯一の色は主張のある青です。その結果、クラウド時代に向けて再構成された旧世界の企業の重力が読み取れます。</p>
+    <p class="desc-text" data-lang-content data-en="An enterprise-marketing canvas faithful to Carbon Design System: white surfaces, charcoal type, IBM Blue (#0f62fe) as the single confident accent, and a deliberately flat-square aesthetic where corners stay at 0–4px. Type runs IBM Plex Sans at light weight 300 for display sizes (a brand signature) and 400/600 for body and emphasis." data-ko="Carbon Design System에 충실한 엔터프라이즈 마케팅 캔버스: 흰색 표면, 차콜 유형, IBM Blue(#0f62fe)를 자신감 있는 액센트로 사용하고 모서리가 0~4px로 유지되는 고의적인 평면 정사각형 미학입니다. Type은 디스플레이 크기(브랜드 시그니처)의 경우 경량 300, 본문 및 강조의 경우 400/600으로 IBM Plex Sans를 실행합니다. 카드는 그림자가 없는 얇은 경계의 타일로 존재합니다. 섹션은 미묘한 회색 줄로 구분됩니다. 크롬은 정사각형이고 타이포그래피는 밝으며 시스템의 유일한 색상은 단 하나의 단호한 파란색입니다. 그 결과 클라우드 시대에 맞게 재구성된 구식 기업의 중력이 읽혀집니다." data-ja="Carbon Design System に忠実なエンタープライズ マーケティング キャンバス: 白い表面、チャコール タイプ、単一の自信に満ちたアクセントとしての IBM ブルー (#0f62fe)、およびコーナーが 0 ～ 4 ピクセルに留まる意図的にフラットな正方形の美学。 Type は、ディスプレイ サイズ (ブランド シグネチャ) については軽量 300、ボディと強調については 400/600 で IBM Plex Sans を実行します。カードは影のない細い枠線のタイルとして表示されます。セクションは微妙な灰色の行で区切られています。クロムは正方形で、タイポグラフィは明るく、システム内の唯一の色は主張のある青です。その結果、クラウド時代に向けて再構成された旧世界の企業の重力が読み取れます。">Carbon Design System に忠実なエンタープライズ マーケティング キャンバス: 白い表面、チャコール タイプ、単一の自信に満ちたアクセントとしての IBM ブルー (#0f62fe)、およびコーナーが 0 ～ 4 ピクセルに留まる意図的にフラットな正方形の美学。 Type は、ディスプレイ サイズ (ブランド シグネチャ) については軽量 300、ボディと強調については 400/600 で IBM Plex Sans を実行します。カードは影のない細い枠線のタイルとして表示されます。セクションは微妙な灰色の行で区切られています。クロムは正方形で、タイポグラフィは明るく、システム内の唯一の色は主張のある青です。その結果、クラウド時代に向けて再構成された旧世界の企業の重力が読み取れます。</p>
   </div>
 </header>
 
@@ -279,93 +284,79 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>IBM のマーケティング システムは、IBM のオープンソース エンタープライズ デザイン システムである **Carbon Design System** を忠実に応用したものです。主な表面は__CODEBCK_642___ ピュアホワイトで、立面部分は__CODEBCK_643___ ライトグレー、文字部分はチャコール__CODEBCK_644___ (#161616)、単一ブランドアクセントとして IBM ブルー__CODEBCK_645___ (#0f62fe) です。</p>
-<p>決定的な選択は **フラット ジオメトリ**です。すべての CTA、すべてのカード、すべての入力、すべてのコンテナで、細い 1 ピクセルの境界線を持つ四角い角 (`` 0px) が使用されます。丸い錠剤も、柔らかい影も、雰囲気のあるグラデーションもありません。このシステムは設計されたものであり、様式化されたものではありません。</p>
-<p>**IBM Plex Sans** は型階層全体を保持します。ディスプレイ サイズ (76 / 60 / 42px) は重量 **300** で動作します。IBM 独自のライト ディスプレイ処理により、競合ブランドの 700 重量のディスプレイよりも 76 ピクセルの方が落ち着いた印象を与えます。ボディタイプはウェイト 400、__CODEBCK_647___ (カーボン精密ディテール)、ラインハイト 1.50 です。声は注意深く、技術的で、信頼できるものであると読み取れます。</p>
+<p>IBM のマーケティング システムは、IBM のオープンソース エンタープライズ デザイン システムである <strong>Carbon Design System</strong> を忠実に応用したものです。主な表面は<code>{colors.canvas}</code> ピュアホワイトで、立面部分は<code>{colors.surface-1}</code> ライトグレー、文字部分はチャコール<code>{colors.ink}</code> (#161616)、単一ブランドアクセントとして IBM ブルー<code>{colors.primary}</code> (#0f62fe) です。</p>
+<p>決定的な選択は <strong>フラット ジオメトリ</strong>です。すべての CTA、すべてのカード、すべての入力、すべてのコンテナで、細い 1 ピクセルの境界線を持つ四角い角 (<code>{rounded.none}</code> 0px) が使用されます。丸い錠剤も、柔らかい影も、雰囲気のあるグラデーションもありません。このシステムは設計されたものであり、様式化されたものではありません。</p>
+<p><strong>IBM Plex Sans</strong> は型階層全体を保持します。ディスプレイ サイズ (76 / 60 / 42px) は重量 <strong>300</strong> で動作します。IBM 独自のライト ディスプレイ処理により、競合ブランドの 700 重量のディスプレイよりも 76 ピクセルの方が落ち着いた印象を与えます。ボディタイプはウェイト 400、<code>letter-spacing: 0.16px</code> (カーボン精密ディテール)、ラインハイト 1.50 です。声は注意深く、技術的で、信頼できるものであると読み取れます。</p>
 <p>システムが色に到達することはめったにありません。IBM ブルーは、リンク、プライマリ CTA、および珍しいフルブリード CTA バナーをマークします。木炭は白以外のすべての表面を保持します。その結果、企業の硬直性のない企業の重力が生まれます。つまり、厳格で、軽量で、意図的に抑制されています。</p>
-<p>_**主な特徴:**</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>**Carbon Design System** — IBM のマーケティングクロムは Carbon です。ボタンは正方形、入力は下段ルール付きの正方形、角は 0px のままです。</li>
-<li>**軽量ディスプレイ タイプ**: 42 ～ 76 ピクセルの見出しのウェイト 300 の Plex Sans は、ブランドのタイポグラフィーの特徴です。</li>
-<li>**1 つのアクセント カラー**: `` IBM Blue には、すべてのリンク、プライマリ CTA、および CTA バナーが含まれます。 2 番目のブランド カラーはありません。</li>
-<li>白のキャンバス + ライトグレー (``) + チャコール (``) が表面の 95% をカバーします。</li>
-<li>フッターが木炭色 (`` #161616) に反転します。改ページの上の唯一の暗い表面です。</li>
+<li><strong>Carbon Design System</strong> — IBM のマーケティングクロムは Carbon です。ボタンは正方形、入力は下段ルール付きの正方形、角は 0px のままです。</li>
+<li><strong>軽量ディスプレイ タイプ</strong>: 42 ～ 76 ピクセルの見出しのウェイト 300 の Plex Sans は、ブランドのタイポグラフィーの特徴です。</li>
+<li><strong>1 つのアクセント カラー</strong>: <code>{colors.primary}</code> IBM Blue には、すべてのリンク、プライマリ CTA、および CTA バナーが含まれます。 2 番目のブランド カラーはありません。</li>
+<li>白のキャンバス + ライトグレー (<code>{colors.surface-1}</code>) + チャコール (<code>{colors.ink}</code>) が表面の 95% をカバーします。</li>
+<li>フッターが木炭色 (<code>{colors.inverse-canvas}</code> #161616) に反転します。改ページの上の唯一の暗い表面です。</li>
 <li>カード階層は、ドロップ シャドウではなく、1 ピクセルのヘアラインと表面の変化によって伝えられます。</li>
-<li>`letter-spacing: 0.16px` ボディのカーボン精密ディテールです。小さなポジティブなトラッキングはブランド ボイスの一部です。</li>
+<li><code>letter-spacing: 0.16px</code> ボディのカーボン精密ディテールです。小さなポジティブなトラッキングはブランド ボイスの一部です。</li>
 <li>ページのリズム: ユーティリティ バー → トップ ナビゲーション → 軽量見出し付きヒーロー → フィーチャー カード グリッド → 顧客ロゴ マーキー → エンタープライズ機能行 → トレーニング セクション → ニュースレター/サインイン CTA → ダーク フッター。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <p>> ソース ページ: ibm.com (home)、/software/ai-productivity、/consulting、/products/cloud-pak-for-aiops、/products/bare-metal-servers、community.ibm.com.</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**IBM ブルー** ({colors.primary}): 単一ブランドのアクセント。 リンク、プライマリ CTA、CTA バナーの背景、フォーカス リング。</li>
-<li>**青 60** ({colors.blue-60}): ホバーされたリンクの状態。</li>
-<li>**青 80** ({colors.blue-80}): 主ボタンが押されました。</li>
-<li>**青いホバー** ({colors.blue-hover}): 主ボタンのホバー状態。</li>
+<li><strong>IBM ブルー</strong> ({colors.primary}): 単一ブランドのアクセント。 リンク、プライマリ CTA、CTA バナーの背景、フォーカス リング。</li>
+<li><strong>青 60</strong> ({colors.blue-60}): ホバーされたリンクの状態。</li>
+<li><strong>青 80</strong> ({colors.blue-80}): 主ボタンが押されました。</li>
+<li><strong>青いホバー</strong> ({colors.blue-hover}): 主ボタンのホバー状態。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** ({colors.canvas}): デフォルトのページの背景。</li>
-<li>**サーフェス 1** ({colors.surface-1}): ライト グレー (#f4f4f4) — 入力フィールド、交互行ストライプ、微妙なセクション バンド。</li>
-<li>**サーフェス 2** ({colors.surface-2}): わずかに濃いグレー (#e0e0e0) — 無効なフィールド、セパレーターの塗りつぶしとしてヘアライン。</li>
-<li>**ヘアライン** ({colors.hairline}): カード、入力、仕切りの 1 ピクセルの境界線。</li>
-<li>**ヘアライン ストロング** ({colors.hairline-strong}): フォーカスされた入力に 1 ピクセルの木炭の下線 (Carbon の特徴的なフォーカス処理)。</li>
-<li>**反転キャンバス** ({colors.inverse-canvas}): 木炭 #161616 — フッター表面。</li>
-<li>**反転サーフェス 1** ({colors.inverse-surface-1}): 反転キャンバスよりも 1 段階軽い — フッター列分割線、ホバーされたフッター項目。</li>
+<li><strong>キャンバス</strong> ({colors.canvas}): デフォルトのページの背景。</li>
+<li><strong>サーフェス 1</strong> ({colors.surface-1}): ライト グレー (#f4f4f4) — 入力フィールド、交互行ストライプ、微妙なセクション バンド。</li>
+<li><strong>サーフェス 2</strong> ({colors.surface-2}): わずかに濃いグレー (#e0e0e0) — 無効なフィールド、セパレーターの塗りつぶしとしてヘアライン。</li>
+<li><strong>ヘアライン</strong> ({colors.hairline}): カード、入力、仕切りの 1 ピクセルの境界線。</li>
+<li><strong>ヘアライン ストロング</strong> ({colors.hairline-strong}): フォーカスされた入力に 1 ピクセルの木炭の下線 (Carbon の特徴的なフォーカス処理)。</li>
+<li><strong>反転キャンバス</strong> ({colors.inverse-canvas}): 木炭 #161616 — フッター表面。</li>
+<li><strong>反転サーフェス 1</strong> ({colors.inverse-surface-1}): 反転キャンバスよりも 1 段階軽い — フッター列分割線、ホバーされたフッター項目。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** ({colors.ink}): すべての見出しと強調された体型 — 木炭 #161616.</li>
-<li>**インクミュート** ({colors.ink-muted}): #525252 のセカンダリ タイプ — メタ、サブ見出し、フッター本文。</li>
-<li>**インク微妙** ({colors.ink-subtle}): #8c8c8c の第 3 タイプ — 無効、ヘルパー テキスト、キャプション。</li>
-<li>**反転インク** ({colors.inverse-ink}): 木炭に白 — フッター見出し。</li>
-<li>**反転インクミュート** ({colors.inverse-ink-muted}): 木炭地にライトグレー — フッター本文。</li>
+<li><strong>インク</strong> ({colors.ink}): すべての見出しと強調された体型 — 木炭 #161616.</li>
+<li><strong>インクミュート</strong> ({colors.ink-muted}): #525252 のセカンダリ タイプ — メタ、サブ見出し、フッター本文。</li>
+<li><strong>インク微妙</strong> ({colors.ink-subtle}): #8c8c8c の第 3 タイプ — 無効、ヘルパー テキスト、キャプション。</li>
+<li><strong>反転インク</strong> ({colors.inverse-ink}): 木炭に白 — フッター見出し。</li>
+<li><strong>反転インクミュート</strong> ({colors.inverse-ink-muted}): 木炭地にライトグレー — フッター本文。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**サクセス グリーン** ({colors.semantic-success}): カーボン グリーン-50 — 成功状態。</li>
-<li>**警告イエロー** ({colors.semantic-warning}): カーボンイエロー-30 — 警告状態。</li>
-<li>**エラー レッド** ({colors.semantic-error}): カーボン レッド-60 — エラー状態。危険ボタンの背景。</li>
-<li>**情報青** ({colors.semantic-info}): プライマリ — 情報バッジと同じです。</li>
+<li><strong>サクセス グリーン</strong> ({colors.semantic-success}): カーボン グリーン-50 — 成功状態。</li>
+<li><strong>警告イエロー</strong> ({colors.semantic-warning}): カーボンイエロー-30 — 警告状態。</li>
+<li><strong>エラー レッド</strong> ({colors.semantic-error}): カーボン レッド-60 — エラー状態。危険ボタンの背景。</li>
+<li><strong>情報青</strong> ({colors.semantic-info}): プライマリ — 情報バッジと同じです。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
 <ul>
-<li>**IBM Plex Sans** — IBM のオープンソースの独自書体 (自由に使用できます)。幾何学的で少し人間味のあるデザインで、エンタープライズ UI 向けに特別に設計されています。フォールバック: `Helvetica Neue, Arial, sans-serif`.</li>
+<li><strong>IBM Plex Sans</strong> — IBM のオープンソースの独自書体 (自由に使用できます)。幾何学的で少し人間味のあるデザインで、エンタープライズ UI 向けに特別に設計されています。フォールバック: <code>Helvetica Neue, Arial, sans-serif</code>.</li>
 </ul>
-<p>同じファミリーにはディスプレイ、本文、キャプションが含まれます。ディスプレイと本文の組み合わせはありません。階層は、ファミリーの変更ではなく、**サイズ + 重量**によって決まります。 Plex Sans は、SIL オープン フォント ライセンスの下で無料/オープンソースでもあり、このリストの中で実装時に置き換えるのが最も簡単なカスタム フェイスとなっています。</p>
+<p>同じファミリーにはディスプレイ、本文、キャプションが含まれます。ディスプレイと本文の組み合わせはありません。階層は、ファミリーの変更ではなく、<strong>サイズ + 重量</strong>によって決まります。 Plex Sans は、SIL オープン フォント ライセンスの下で無料/オープンソースでもあり、このリストの中で実装時に置き換えるのが最も簡単なカスタム フェイスとなっています。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 76ピクセル | 300 | 1.17 | -0.5ピクセル |最大のヒーローの見出し |</p>
-<p>| `` | 60ピクセル | 300 | 1.17 | -0.4ピクセル |セクション冒頭の見出し |</p>
-<p>| `` | 42ピクセル | 300 | 1.20 | 0 |サブセクションの見出し、ヒーロー カードのタイトル |</p>
-<p>| `` | 32ピクセル | 400 | 1.25 | 0 |カード コレクションの見出し、FAQ カテゴリ |</p>
-<p>| `` | 24ピクセル | 400 | 1.33 | 0 |フィーチャー カードのタイトル |</p>
-<p>| `` | 20ピクセル | 400 | 1.40 | 0 |表示見出しの隣に本文を表示 |</p>
-<p>| `` | 18ピクセル | 400 | 1.50 | 0 |ヒーローの小見出し、先頭段落 |</p>
-<p>| `` | 16ピクセル | 400 | 1.50 | 0.16ピクセル |デフォルトの本文 |</p>
-<p>| `` | 14ピクセル | 400 | 1.29 | 0.16ピクセル |カード本文、フッター列 |</p>
-<p>| `` | 14ピクセル | 600 | 1.29 | 0.16ピクセル |選択されたタブのラベル、強調されたボディライン |</p>
-<p>| `` | 12ピクセル | 400 | 1.33 | 0.32ピクセル |キャプション、メタ、ユーティリティ バー |</p>
-<p>| `` | 14ピクセル | 400 | 1.29 | 0.16ピクセル |すべてのボタンのラベル |</p>
-<p>| `` | 14ピクセル | 400 | 1.29 | 0.16ピクセル |セクション眉毛 (カーボンは強い眉毛を回避します。文例 14 ピクセルを使用します) |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>76ピクセル</td><td>300</td><td>1.17</td><td>-0.5ピクセル</td><td>最大のヒーローの見出し</td></tr><tr><td><code>{typography.display-lg}</code></td><td>60ピクセル</td><td>300</td><td>1.17</td><td>-0.4ピクセル</td><td>セクション冒頭の見出し</td></tr><tr><td><code>{typography.display-md}</code></td><td>42ピクセル</td><td>300</td><td>1.20</td><td>0</td><td>サブセクションの見出し、ヒーロー カードのタイトル</td></tr><tr><td><code>{typography.headline}</code></td><td>32ピクセル</td><td>400</td><td>1.25</td><td>0</td><td>カード コレクションの見出し、FAQ カテゴリ</td></tr><tr><td><code>{typography.card-title}</code></td><td>24ピクセル</td><td>400</td><td>1.33</td><td>0</td><td>フィーチャー カードのタイトル</td></tr><tr><td><code>{typography.subhead}</code></td><td>20ピクセル</td><td>400</td><td>1.40</td><td>0</td><td>表示見出しの隣に本文を表示</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>ヒーローの小見出し、先頭段落</td></tr><tr><td><code>{typography.body}</code></td><td>16ピクセル</td><td>400</td><td>1.50</td><td>0.16ピクセル</td><td>デフォルトの本文</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.29</td><td>0.16ピクセル</td><td>カード本文、フッター列</td></tr><tr><td><code>{typography.body-emphasis}</code></td><td>14ピクセル</td><td>600</td><td>1.29</td><td>0.16ピクセル</td><td>選択されたタブのラベル、強調されたボディライン</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>1.33</td><td>0.32ピクセル</td><td>キャプション、メタ、ユーティリティ バー</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>400</td><td>1.29</td><td>0.16ピクセル</td><td>すべてのボタンのラベル</td></tr><tr><td><code>{typography.eyebrow}</code></td><td>14ピクセル</td><td>400</td><td>1.29</td><td>0.16ピクセル</td><td>セクション眉毛 (カーボンは強い眉毛を回避します。文例 14 ピクセルを使用します)</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>_**軽量ディスプレイはブランドの声です。** 76 ピクセルの見出しに対してウェイト 300 の Plex Sans は、静かに権威があるように見えます。700 に切り替えると、他のすべてのエンタープライズ サイトと同じように見えます。</li>
-<li>**Carbon のボディサイズに関する `letter-spacing: 0.16px`** は精密な詳細です。削除しないでください。</li>
-<li>**マーケティング サーフェスにはモノはありません** (Plex Mono は存在しますが、製品サーフェスにのみ存在します)。</li>
-<li>**眉のタイポグラフィは文例 14px を使用しています** — カーボンは、他の企業ブランドによくあるすべて大文字で追跡された眉に抵抗します。</li>
-<li>**行の高さはディスプレイでは引き締められ、本体では緩められます**: ディスプレイ xl で 1.17、本体で 1.50 — サイズに比例します。</li>
+<li><strong>軽量ディスプレイはブランドの声です。</strong> 76 ピクセルの見出しに対してウェイト 300 の Plex Sans は、静かに権威があるように見えます。700 に切り替えると、他のすべてのエンタープライズ サイトと同じように見えます。</li>
+<li><strong>Carbon のボディサイズに関する <code>letter-spacing: 0.16px</code></strong> は精密な詳細です。削除しないでください。</li>
+<li><strong>マーケティング サーフェスにはモノはありません</strong> (Plex Mono は存在しますが、製品サーフェスにのみ存在します)。</li>
+<li><strong>眉のタイポグラフィは文例 14px を使用しています</strong> — カーボンは、他の企業ブランドによくあるすべて大文字で追跡された眉に抵抗します。</li>
+<li><strong>行の高さはディスプレイでは引き締められ、本体では緩められます</strong>: ディスプレイ xl で 1.17、本体で 1.50 — サイズに比例します。</li>
 </ul>
 <h4 class="md-h4">_フォントの代替に関する注意</h4>
-<p>IBM Plex Sans は **無料かつオープンソース** (SIL OFL ライセンス) で、Google Fonts で入手できます。推奨される実装です。 Plex ファミリには、拡張されたタイポグラフィーのニーズが生じた場合に備えて、Plex Mono および Plex Serif も含まれています。</p>
+<p>IBM Plex Sans は <strong>無料かつオープンソース</strong> (SIL OFL ライセンス) で、Google Fonts で入手できます。推奨される実装です。 Plex ファミリには、拡張されたタイポグラフィーのニーズが生じた場合に備えて、Plex Mono および Plex Serif も含まれています。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位**: 4px (Carbon の特徴的な 4 ピクセル グリッド)。</li>
-<li>**トークン (前付)**: `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>カード内部のパディング: `` フィーチャー カードでは 24 ピクセル。 `` 製品カードでは 32 ピクセル。 `` ヒーロー カードと CTA バナーでは 48 ピクセル。</li>
+<li><strong>基本単位</strong>: 4px (Carbon の特徴的な 4 ピクセル グリッド)。</li>
+<li><strong>トークン (前付)</strong>: <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li>カード内部のパディング: <code>{spacing.lg}</code> フィーチャー カードでは 24 ピクセル。 <code>{spacing.xl}</code> 製品カードでは 32 ピクセル。 <code>{spacing.xxl}</code> ヒーロー カードと CTA バナーでは 48 ピクセル。</li>
 <li>ボタン パディング: 縦 12 ピクセル · 横 16 ピクセル — カーボン仕様</li>
 <li>フォーム入力パディング: 縦 11 ピクセル、横 16 ピクセル。</li>
 </ul>
@@ -377,130 +368,118 @@ footer a:hover{color:var(--text)}
 <li>顧客ロゴ マーキーは、フレックス行で固定幅のタイルを使用し、小さなビューポートで水平にスクロールします。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>_Carbon は、ホワイトスペース システムとして 4 ピクセル グリッドへの正確な位置合わせを使用します。セクションは、大きな垂直方向のギャップではなく、薄い灰色の行 (``) によって分離されます。コンテンツは設計上高密度です。IBM の顧客は、ページ内に多くの内容が表示されることを期待しており、多くの内容が表示されることは期待していません。</p>
+<p>Carbon は、ホワイトスペース システムとして 4 ピクセル グリッドへの正確な位置合わせを使用します。セクションは、大きな垂直方向のギャップではなく、薄い灰色の行 (<code>{colors.surface-1}</code>) によって分離されます。コンテンツは設計上高密度です。IBM の顧客は、ページ内に多くの内容が表示されることを期待しており、多くの内容が表示されることは期待していません。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 (フラット) |影も境界線もありません |本文タイプ、ヒーロー テキスト、フッター本文のデフォルト |</p>
-<p>| 1 (生え際) |キャンバス上の 1px `` 境界線 |フィーチャー カード、入力、リスト項目 |</p>
-<p>| 2 (表面リフト) | `` キャンバスの背景 |交互行バナー、ホバーカード |</p>
-<p>| 3（フォーカスリング） | 2 ピクセル `` アウトライン + 1 ピクセル `` 下線 |フォーカスされた入力、フォーカスされたボタン |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影も境界線もありません</td><td>本文タイプ、ヒーロー テキスト、フッター本文のデフォルト</td></tr><tr><td>1 (生え際)</td><td>キャンバス上の 1px <code>{colors.hairline}</code> 境界線</td><td>フィーチャー カード、入力、リスト項目</td></tr><tr><td>2 (表面リフト)</td><td><code>{colors.surface-1}</code> キャンバスの背景</td><td>交互行バナー、ホバーカード</td></tr><tr><td>3（フォーカスリング）</td><td>2 ピクセル <code>{colors.primary}</code> アウトライン + 1 ピクセル <code>{colors.hairline-strong}</code> 下線</td><td>フォーカスされた入力、フォーカスされたボタン</td></tr></tbody></table>
 <p>_カーボンはマーケティング上のドロップ シャドウに耐性があります。深さは表面の変化と 1 ピクセルのヘアラインによって伝えられます。 例外は製品/アプリの表面 (高架パネル用のカーボン ドキュメント シャドウ トークン) ですが、マーケティング サイトではそれらをほとんど使用しません。</p>
 <h4 class="md-h4">装飾の深さ_</h4>
 <ul>
-<li>**柔らかい青のグラデーションの背景**がいくつかのヒーローのイラストの背後に表示されます。これは、見出しと競合することなくキャンバスを暖める、淡い青から白の淡い色合いです。</li>
-<li>**大気深度はありません。** スポットライト カード、パステル セクション ブロック、グラデーション パネルはありません。</li>
+<li><strong>柔らかい青のグラデーションの背景</strong>がいくつかのヒーローのイラストの背後に表示されます。これは、見出しと競合することなくキャンバスを暖める、淡い青から白の淡い色合いです。</li>
+<li><strong>大気深度はありません。</strong> スポットライト カード、パステル セクション ブロック、グラデーション パネルはありません。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 0ピクセル |デフォルト — すべてのボタン、カード、入力、コンテナ |</p>
-<p>| `` | 2ピクセル |小さなバッジ (まれな例外) |</p>
-<p>| `` | 4ピクセル |アバターの四角形の円、ドロップダウン メニュー |</p>
-<p>| `` | 6ピクセル | (めったに使用されません。完全を期すために文書化されています) |</p>
-<p>| `` | 8ピクセル | (めったに使用されません。完全を期すために文書化されています) |</p>
-<p>| `` | 9999ピクセル |製品 UI のステータス ピル、バッジ (マーケティングでは珍しい) |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>デフォルト — すべてのボタン、カード、入力、コンテナ</td></tr><tr><td><code>{rounded.xs}</code></td><td>2ピクセル</td><td>小さなバッジ (まれな例外)</td></tr><tr><td><code>{rounded.sm}</code></td><td>4ピクセル</td><td>アバターの四角形の円、ドロップダウン メニュー</td></tr><tr><td><code>{rounded.md}</code></td><td>6ピクセル</td><td>(めったに使用されません。完全を期すために文書化されています)</td></tr><tr><td><code>{rounded.lg}</code></td><td>8ピクセル</td><td>(めったに使用されません。完全を期すために文書化されています)</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>製品 UI のステータス ピル、バッジ (マーケティングでは珍しい)</td></tr></tbody></table>
 <p>_このブランドは、コーナーを 0px でフラットにすることに取り組んでいます。他のトークンは製品/モバイルの表面に存在しますが、マーケティングに現れることはほとんどありません。</p>
 <h4 class="md-h4">写真とイラストの幾何学</h4>
 <ul>
 <li>IBM は、写真 (人物、ハードウェア、スポーツ カー) と抽象的なイラスト (幾何学的なメッシュ、点線のパターン) を同じ意味で使用します。</li>
 <li>画像フレームは平らで、角が丸くなっていません。</li>
-<li>顧客のロゴ タイルは、__CODEBCK_690___ 細い 1 ピクセルの境界線を持つ 0 ピクセルのタイル上に配置されます。</li>
+<li>顧客のロゴ タイルは、<code>{rounded.none}</code> 細い 1 ピクセルの境界線を持つ 0 ピクセルのタイル上に配置されます。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 青色の実線 CTA。すべてのページにわたるデフォルトのプライマリ。</p>
+<p><strong><code>button-primary</code></strong> — 青色の実線 CTA。すべてのページにわたるデフォルトのプライマリ。</p>
 <ul>
-<li>背景__CODEBCK_692___、テキスト__CODEBCK_693___、入力__CODEBCK_694___、パディング12px 16px、丸め__CODEBCK_695___.</li>
-<li>押された状態は__CODEBCK_696___にあります(背景は__CODEBCK_697___に移動します)。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button}</code>、パディング12px 16px、丸め<code>{rounded.none}</code>.</li>
+<li>押された状態は<code>button-primary-pressed</code>にあります(背景は<code>{colors.blue-80}</code>に移動します)。</li>
 </ul>
-<p>_**`button-secondary`** — チャコールソリッドボタン — Carbon の「二次」処理。</p>
+<p><strong><code>button-secondary</code></strong> — チャコールソリッドボタン — Carbon の「二次」処理。</p>
 <ul>
-<li>背景__CODEBCK_699___、テキスト__CODEBCK_700___、入力__CODEBCK_701___、パディング12px 16px、丸め__CODEBCK_702___.</li>
+<li>背景<code>{colors.ink}</code>、テキスト<code>{colors.inverse-ink}</code>、入力<code>{typography.button}</code>、パディング12px 16px、丸め<code>{rounded.none}</code>.</li>
 </ul>
-<p>**`button-tertiary`** — 青い 1 ピクセルの枠線と青いテキストが付いた白いボタン。三次 CTA に使用されます。</p>
+<p><strong><code>button-tertiary</code></strong> — 青い 1 ピクセルの枠線と青いテキストが付いた白いボタン。三次 CTA に使用されます。</p>
 <ul>
-<li>背景__CODEBCK_704___、テキスト__CODEBCK_705___、入力__CODEBCK_706___、丸め__CODEBCK_707___、パディング12ピクセル16ピクセル。 (実装時の境界線: 1px ``。)</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.primary}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.none}</code>、パディング12ピクセル16ピクセル。 (実装時の境界線: 1px <code>{colors.primary}</code>。)</li>
 </ul>
-<p>**`button-ghost`** — プレーン テキスト + シェブロン、ホバーするまで背景なし。</p>
+<p><strong><code>button-ghost</code></strong> — プレーン テキスト + シェブロン、ホバーするまで背景なし。</p>
 <ul>
-<li>背景__CODEBCK_710___、テキスト__CODEBCK_711___、入力__CODEBCK_712___、丸め__CODEBCK_713___、パディング12ピクセル16ピクセル。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.primary}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.none}</code>、パディング12ピクセル16ピクセル。</li>
 </ul>
-<p>**`button-danger`** — Carbon の破壊的な亜種。</p>
+<p><strong><code>button-danger</code></strong> — Carbon の破壊的な亜種。</p>
 <ul>
-<li>背景__CODEBCK_715___、テキスト__CODEBCK_716___、入力__CODEBCK_717___、丸め__CODEBCK_718___、パディング12ピクセル16ピクセル。</li>
+<li>背景<code>{colors.semantic-error}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.none}</code>、パディング12ピクセル16ピクセル。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`feature-card`** — ホーム ページと製品ページのデフォルトの機能ハイライト タイル。</p>
+<p><strong><code>feature-card</code></strong> — ホーム ページと製品ページのデフォルトの機能ハイライト タイル。</p>
 <ul>
-<li>背景__CODEBCK_720___、テキスト__CODEBCK_721___、入力__CODEBCK_722___、丸め__CODEBCK_723___、パディング24ピクセル。 1px でストローク__CODEBCK_724___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.none}</code>、パディング24ピクセル。 1px でストローク<code>{colors.hairline}</code>.</li>
 </ul>
-<p>**`feature-card-elevated`** — `` 地面と同じ形状 — 最新コンテンツ カルーセルの「おすすめ」カードに使用されます。</p>
+<p><strong><code>feature-card-elevated</code></strong> — <code>{colors.surface-1}</code> 地面と同じ形状 — 最新コンテンツ カルーセルの「おすすめ」カードに使用されます。</p>
 <ul>
-<li>背景__CODEBCK_727___、それ以外は同一構造</li>
+<li>背景<code>{colors.surface-1}</code>、それ以外は同一構造</li>
 </ul>
-<p>**`product-card`** — より大きな製品ショーケース タイル。</p>
+<p><strong><code>product-card</code></strong> — より大きな製品ショーケース タイル。</p>
 <ul>
-<li>背景__CODEBCK_729___、テキスト__CODEBCK_730___、入力__CODEBCK_731___、丸め__CODEBCK_732___、パディング32ピクセル。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.none}</code>、パディング32ピクセル。</li>
 </ul>
-<p>**`hero-card`** — 軽量のタイトル、本文、CTA を備えたヒーロー構成カード。</p>
+<p><strong><code>hero-card</code></strong> — 軽量のタイトル、本文、CTA を備えたヒーロー構成カード。</p>
 <ul>
-<li>背景__CODEBCK_734___、テキスト__CODEBCK_735___、入力__CODEBCK_736___、丸め__CODEBCK_737___、パディング48ピクセル。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.display-md}</code>、丸め<code>{rounded.none}</code>、パディング48ピクセル。</li>
 </ul>
-<p>**`cta-banner`** — ページの下部近くにある全幅の青色の CTA パネル。</p>
+<p><strong><code>cta-banner</code></strong> — ページの下部近くにある全幅の青色の CTA パネル。</p>
 <ul>
-<li>背景__CODEBCK_739___、テキスト__CODEBCK_740___、入力__CODEBCK_741___、丸め__CODEBCK_742___、パディング48ピクセル</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.headline}</code>、丸め<code>{rounded.none}</code>、パディング48ピクセル</li>
 </ul>
-<p>**`resource-tile`** — 小さな記事/ケーススタディ タイル。</p>
+<p><strong><code>resource-tile</code></strong> — 小さな記事/ケーススタディ タイル。</p>
 <ul>
-<li>背景__CODEBCK_744___、テキスト__CODEBCK_745___、入力__CODEBCK_746___、丸め__CODEBCK_747___、パディング16ピクセル。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-sm}</code>、丸め<code>{rounded.none}</code>、パディング16ピクセル。</li>
 </ul>
-<p>**`customer-logo-tile`** — ホーム ページの顧客マーキーの 1 つのタイル (フェラーリ、ファイザーなど)。</p>
+<p><strong><code>customer-logo-tile</code></strong> — ホーム ページの顧客マーキーの 1 つのタイル (フェラーリ、ファイザーなど)。</p>
 <ul>
-<li>背景__CODEBCK_749___、テキスト__CODEBCK_750___、入力__CODEBCK_751___、丸め__CODEBCK_752___、パディング24ピクセル。 1 ピクセルのヘアライン境界線。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink-muted}</code>、入力<code>{typography.caption}</code>、丸め<code>{rounded.none}</code>、パディング24ピクセル。 1 ピクセルのヘアライン境界線。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** + **`text-input-focused`** + **`text-input-error`** — Carbon の入力クロム。</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong> + <strong><code>text-input-error</code></strong> — Carbon の入力クロム。</p>
 <ul>
-<li>背景__CODEBCK_756___、テキスト__CODEBCK_757___、入力__CODEBCK_758___、丸め__CODEBCK_759___、パディング11ピクセル16ピクセル。</li>
-<li>フォーカス状態は、下部の 1 ピクセルのヘアラインを 2 ピクセルの__CODEBCK_760___ 下線に置き換えます (Carbon の特徴的なフォーカス処理)。</li>
-<li>エラー状態により 2 ピクセル__CODEBCK_761___ 下部の下線が追加されます。</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.none}</code>、パディング11ピクセル16ピクセル。</li>
+<li>フォーカス状態は、下部の 1 ピクセルのヘアラインを 2 ピクセルの<code>{colors.primary}</code> 下線に置き換えます (Carbon の特徴的なフォーカス処理)。</li>
+<li>エラー状態により 2 ピクセル<code>{colors.semantic-error}</code> 下部の下線が追加されます。</li>
 </ul>
-<p>**`newsletter-input`** — ホーム ページの「接続を維持」ニュースレターのキャプチャ。</p>
+<p><strong><code>newsletter-input</code></strong> — ホーム ページの「接続を維持」ニュースレターのキャプチャ。</p>
 <ul>
-<li>背景__CODEBCK_763___、テキスト__CODEBCK_764___、入力__CODEBCK_765___、丸め__CODEBCK_766___、パディング11ピクセル16ピクセル。 隣接する送信は__CODEBCK_767___.</li>です
-</ul>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.none}</code>、パディング11ピクセル16ピクセル。 隣接する送信は<code>button-primary</code>.です
+</li></ul>
 <h4 class="md-h4">タブ</h4>
-<p>_**`product-tab`** + **`product-tab-selected`** — 製品ページとホームの「おすすめ」カルーセルの水平タブ ストリップ。</p>
+<p><strong><code>product-tab</code></strong> + <strong><code>product-tab-selected</code></strong> — 製品ページとホームの「おすすめ」カルーセルの水平タブ ストリップ。</p>
 <ul>
-<li>デフォルト: `` 背景、__CODEBCK_771___ テキスト、角丸 ``、パディング 16 ピクセル 20 ピクセル。下部 1 ピクセルのヘアライン。</li>
-<li>選択済み: `` 背景、__CODEBCK_774___ テキスト、__CODEBCK_775___ ウェイト、下部 2 ピクセル `` 下線。同じパディング/丸め。</li>
+<li>デフォルト: <code>{colors.canvas}</code> 背景、<code>{colors.ink-muted}</code> テキスト、角丸 <code>{rounded.none}</code>、パディング 16 ピクセル 20 ピクセル。下部 1 ピクセルのヘアライン。</li>
+<li>選択済み: <code>{colors.canvas}</code> 背景、<code>{colors.ink}</code> テキスト、<code>{typography.body-emphasis}</code> ウェイト、下部 2 ピクセル <code>{colors.primary}</code> 下線。同じパディング/丸め。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`top-nav`** — 左側に IBM ロゴマーク、中央にナビゲーション カテゴリ、右側に検索/サインイン アイコンが表示された白いバーです。</p>
+<p><strong><code>top-nav</code></strong> — 左側に IBM ロゴマーク、中央にナビゲーション カテゴリ、右側に検索/サインイン アイコンが表示された白いバーです。</p>
 <ul>
-<li>背景__CODEBCK_778___、テキスト__CODEBCK_779___、入力__CODEBCK_780___、高さ48ピクセル。 1 ピクセルの下部ヘアライン。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-sm}</code>、高さ48ピクセル。 1 ピクセルの下部ヘアライン。</li>
 </ul>
-<p>**`utility-bar`** — 上部ナビゲーションの上にあるスリムなグレーのリボンに、場所の切り替え、連絡先、検索のショートカットが付いています。</p>
+<p><strong><code>utility-bar</code></strong> — 上部ナビゲーションの上にあるスリムなグレーのリボンに、場所の切り替え、連絡先、検索のショートカットが付いています。</p>
 <ul>
-<li>背景__CODEBCK_782___、テキスト__CODEBCK_783___、タイプ__CODEBCK_784___、高さ32ピクセル</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink-muted}</code>、タイプ<code>{typography.caption}</code>、高さ32ピクセル</li>
 </ul>
 <h4 class="md-h4">フッター</h4>
-<p>**`footer`** — IBM ワードマークが左にあり、キャプション サイズのリンクが 5 ～ 6 列ある木炭フッター (``)。改ページの上の唯一の反転サーフェス。</p>
+<p><strong><code>footer</code></strong> — IBM ワードマークが左にあり、キャプション サイズのリンクが 5 ～ 6 列ある木炭フッター (<code>{colors.inverse-canvas}</code>)。改ページの上の唯一の反転サーフェス。</p>
 <ul>
-<li>背景__CODEBCK_787___、テキスト__CODEBCK_788___、入力__CODEBCK_789___、パディング64ピクセル32ピクセル。</li>
+<li>背景<code>{colors.inverse-canvas}</code>、テキスト<code>{colors.inverse-ink-muted}</code>、入力<code>{typography.body-sm}</code>、パディング64ピクセル32ピクセル。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">_実行</h4>
 <ul>
-<li>すべての CTA、カード、入力、コンテナで `` 0px を使用します。平面的な正方形の美学がブランドです。</li>
+<li>すべての CTA、カード、入力、コンテナで <code>{rounded.none}</code> 0px を使用します。平面的な正方形の美学がブランドです。</li>
 <li>ディスプレイ サイズ (42px+) の Plex Sans ウェイト 300 と本体のウェイト 400 をペアにします。見出しを太字にしたい衝動を抑えてください。</li>
-<li>__CODEBCK_791___ プライマリ CTA、リンク、集中入力の下線、および CTA バナー用に IBM Blue を予約します。カードの背景や眉毛の色として使用しないでください。</li>
-<li>__CODEBCK_792___ をボディ サイズに適用します。これは、Carbon の精密なディテールであり、タイポグラフィーの音声の一部です。</li>
-<li>サーフェス変更 (_`canvas` → `surface-1`) とカード階層に 1 ピクセルのヘアラインを使用します。ドロップ シャドウをスキップします。</li>
+<li><code>{colors.primary}</code> プライマリ CTA、リンク、集中入力の下線、および CTA バナー用に IBM Blue を予約します。カードの背景や眉毛の色として使用しないでください。</li>
+<li><code>letter-spacing: 0.16px</code> をボディ サイズに適用します。これは、Carbon の精密なディテールであり、タイポグラフィーの音声の一部です。</li>
+<li>サーフェス変更 (_<code>canvas</code> → <code>surface-1</code>) とカード階層に 1 ピクセルのヘアラインを使用します。ドロップ シャドウをスキップします。</li>
 <li>眉毛とセクションのラベルは文の大文字と小文字を区別するようにしてください — Carbon はすべて大文字の追跡に抵抗します。</li>
-<li>フッターのみ_``に反転します。ページの残りの部分は明るいままです。</li>
+<li>フッターのみ_<code>{colors.inverse-canvas}</code>に反転します。ページの残りの部分は明るいままです。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
@@ -508,19 +487,13 @@ footer a:hover{color:var(--text)}
 <li>見出しを太字で表示しないでください。重量 300 の Plex Sans がブランドの声です。ウェイト 700 により、一般的に見えます。</li>
 <li>文書化されたソフトブルーのヒーローグラデーションの外側に大気の深さ(グラデーション背景、ドロップシャドウ、大気オーバーレイ)を追加しないでください。</li>
 <li>2番目のブランドカラーを導入しないでください。 IBM ブルーは唯一の色のアクセントです。ステータスのセマンティクスは、文書化された緑/黄/赤を使用します。</li>
-<li>__CODEBCK_796___ およびウェイト 300 の表示処理を維持せずに、IBM Plex Sans を Inter または Helvetica に置き換えないでください。</li>
+<li><code>letter-spacing: 0.16px</code> およびウェイト 300 の表示処理を維持せずに、IBM Plex Sans を Inter または Helvetica に置き換えないでください。</li>
 <li>錠剤の形のボタンは使用しないでください。カーボンは直角のコーナーを使用しています。錠剤は別のブランドとして読み取られます。</li>
 <li>追跡された眉毛をすべて大文字で書かないでください。 Carbon の眉毛は 14px の文例です。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|マックス | 1584ピクセル |カーボンマックスグリッド。溝を拡張 |</p>
-<p>|デスクトップXL | 1312ピクセル |デフォルトのデスクトップ レイアウト |</p>
-<p>|デスクトップ | 1056ピクセル |カード グリッド 4 アップを維持 |</p>
-<p>|タブレット | 672ピクセル |カードグリッド 4-up → 2-up;ナビがハンバーガーになります |</p>
-<p>|モバイル | 320ピクセル |単一列。 display-xl は 76 ピクセル → ~32 ピクセルにスケールします |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>マックス</td><td>1584ピクセル</td><td>カーボンマックスグリッド。溝を拡張</td></tr><tr><td>デスクトップXL</td><td>1312ピクセル</td><td>デフォルトのデスクトップ レイアウト</td></tr><tr><td>デスクトップ</td><td>1056ピクセル</td><td>カード グリッド 4 アップを維持</td></tr><tr><td>タブレット</td><td>672ピクセル</td><td>カードグリッド 4-up → 2-up;ナビがハンバーガーになります</td></tr><tr><td>モバイル</td><td>320ピクセル</td><td>単一列。 display-xl は 76 ピクセル → ~32 ピクセルにスケールします</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット_</h4>
 <ul>
 <li>Carbon 仕様: 最小タップ ターゲット 48 ピクセル。ボタンと入力はタッチ ビューポートで 48 ピクセルを保持します。</li>
@@ -529,11 +502,11 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**トップナビゲーション**: リンクは 672 ピクセル未満のハンバーガー オーバーレイに折りたたまれます。ロゴマークと検索アイコンはバー上に残ります。</li>
-<li>**ユーティリティ バー**: 垂直方向のスペースを確保するために 672 ピクセル未満を非表示にします。</li>
-<li>**カード グリッド**: 4 アップ → 1056 ピクセルで 2 アップ → 672 ピクセル未満で 1 アップ。</li>
-<li>**表示タイプ**: `` ウェイト 300 の処理を維持しながら、モバイルでは 76 ピクセルが 42 ピクセルにスケールされます。</li>
-<li>**フッター**: 6 列のリンク グリッド → タブレットでは 3 列 → モバイルでは 1 列。</li>
+<li><strong>トップナビゲーション</strong>: リンクは 672 ピクセル未満のハンバーガー オーバーレイに折りたたまれます。ロゴマークと検索アイコンはバー上に残ります。</li>
+<li><strong>ユーティリティ バー</strong>: 垂直方向のスペースを確保するために 672 ピクセル未満を非表示にします。</li>
+<li><strong>カード グリッド</strong>: 4 アップ → 1056 ピクセルで 2 アップ → 672 ピクセル未満で 1 アップ。</li>
+<li><strong>表示タイプ</strong>: <code>{typography.display-xl}</code> ウェイト 300 の処理を維持しながら、モバイルでは 76 ピクセルが 42 ピクセルにスケールされます。</li>
+<li><strong>フッター</strong>: 6 列のリンク グリッド → タブレットでは 3 列 → モバイルでは 1 列。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -541,11 +514,11 @@ footer a:hover{color:var(--text)}
 <li>ヒーローのイラストは比例して拡大縮小します。 672 ピクセル未満では、見出しの横に配置されるのではなく、見出しの上に重ねて配置される場合があります。</li>
 </ul>
 <h3 class="md-h3">_反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに注目し、__CODEBCK_798___ トークン名で参照します。</p>
-<p>2.デフォルトのボディは__CODEBCK_799___、ウェイト400、__CODEBCK_800___です。追跡を削除しないでください。</p>
-<p>3.新しいセクションを導入するときは、__CODEBCK_801___ (デフォルト) に配置するか、__CODEBCK_802___ (代替バンド) に配置するかを決定します。両面のリズムがリズムです。</p>
-<p>4.編集後に__CODEBCK_803___を実行します。</p>
-<p>5.新しいバリアントを個別のコンポーネント エントリとして追加します (`button-primary-pressed`、__CODEBCK_805___、__CODEBCK_806___)。</p>
+<p>1.一度に 1 つのコンポーネントに注目し、<code>components:</code> トークン名で参照します。</p>
+<p>2.デフォルトのボディは<code>{typography.body}</code>、ウェイト400、<code>letter-spacing: 0.16px</code>です。追跡を削除しないでください。</p>
+<p>3.新しいセクションを導入するときは、<code>{colors.canvas}</code> (デフォルト) に配置するか、<code>{colors.surface-1}</code> (代替バンド) に配置するかを決定します。両面のリズムがリズムです。</p>
+<p>4.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行します。</p>
+<p>5.新しいバリアントを個別のコンポーネント エントリとして追加します (<code>button-primary-pressed</code>、<code>text-input-error</code>、<code>text-input-focused</code>)。</p>
 <p>6. IBM Blue を希少なものとして扱います: リンク、プライマリ CTA、CTA バナー、フォーカスの下線。それを超えるものはすべてドリフトです。</p>
 <p>7.角を丸くするのはやめましょう。デザイナーが 4px の丸めを推進すると、ブランドは Carbon から離れていくことになります。</p>
 <h3 class="md-h3">既知のギャップ</h3>
@@ -553,7 +526,7 @@ footer a:hover{color:var(--text)}
 <li>IBM の製品サーフェス (cloud-pak、watson、datacap) には、調査したマーケティング ページには存在しない、より豊富な Carbon コンポーネントの使用法 (データ テーブル、グラフ セル、パンくずリスト、コンテキスト メニュー) が含まれています。これらのコンポーネントは、マーケティング抽出ではなく Carbon のドキュメントに存在します。</li>
 <li>フォームフィールドのエラーと検証スタイルについては、Carbon のドキュメントに記載されています。検査されたページではエラー状態が表示されませんでした。</li>
 <li>_ダーク モードは、Carbon では Gray-100 テーマとして文書化されていますが、これらのマーケティング ページでは公開されておらず、フッターが反転するだけです。 完全なダークテーマは、ここでは抽出されていない別の Carbon パレットです。</li>
-<li>_community.ibm.com サブドメインは、Carbon に似ていますが厳密ではない別のクロム (コミュニティ プラットフォーム ホワイトラベル) を使用します。文書化されたシステムは ibm.com に適切に適用されます。</li>
+<li>community.ibm.com サブドメインは、Carbon に似ていますが厳密ではない別のクロム (コミュニティ プラットフォーム ホワイトラベル) を使用します。文書化されたシステムは ibm.com に適切に適用されます。</li>
 </ul></div>
   </div>
 </section>
@@ -563,17 +536,15 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Practical Takeaways for Designers</h3>
     <p>Studying Ibm's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Ibm applies its tokens at <a href="https://ibm.com" target="_blank" rel="noopener noreferrer">ibm.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Ibm's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Ibm applies its tokens at <a href="https://ibm.com" target="_blank" rel="noopener noreferrer">ibm.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Ibm's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Ibm applies its tokens at <a href="https://ibm.com" target="_blank" rel="noopener noreferrer">ibm.com</a>.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/hashicorp">Hashicorp Design System</a></li>
     <li><a href="/ja/companies/mongodb">Mongodb Design System</a></li>
     <li><a href="/ja/companies/sentry">Sentry Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -596,8 +567,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to IBM", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "IBM에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "IBMへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -626,8 +597,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

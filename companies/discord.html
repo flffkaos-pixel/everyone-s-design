@@ -135,6 +135,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .body-section code{background:var(--card);padding:1px 4px;border-radius:4px;font-size:12px}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
@@ -219,7 +224,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Discord Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="Discord&#x27;s marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps ABC Ginto Nord, and keeps geometry soft with 40px media corners. Blurple (#5865f2) owns every action, electric green (#35ed7e) is reserved for the single highest-intent CTA, and vibrant magenta (#ec48bd) fills the gradient feature panels and step cards." data-ko="" data-ja="">Discord&#x27;s marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps ABC Ginto Nord, and keeps geometry soft with 40px media corners. Blurple (#5865f2) owns every action, electric green (#35ed7e) is reserved for the single highest-intent CTA, and vibrant magenta (#ec48bd) fills the gradient feature panels and step cards.</p>
+    <p class="desc-text" data-lang-content data-en="Discord&#x27;s marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps ABC Ginto Nord, and keeps geometry soft with 40px media corners. Blurple (#5865f2) owns every action, electric green (#35ed7e) is reserved for the single highest-intent CTA, and vibrant magenta (#ec48bd) fills the gradient feature panels and step cards." data-ko="" data-ja="">Discord's marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps ABC Ginto Nord, and keeps geometry soft with 40px media corners. Blurple (#5865f2) owns every action, electric green (#35ed7e) is reserved for the single highest-intent CTA, and vibrant magenta (#ec48bd) fills the gradient feature panels and step cards.</p>
   </div>
 </header>
 
@@ -360,6 +365,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

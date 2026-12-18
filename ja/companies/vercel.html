@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/vercel" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/vercel" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/vercel" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/vercel" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/vercel" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -280,360 +285,322 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>_Vercel は開発者プラットフォームのブランドです。このページは展開ダッシュボードのマーケティング画面であり、構文をすでに知っているエンジニア向けに書かれています。この姿勢は、Web 上で最もクリーンな殺風景なシステムの 1 つで実現されています。白に近い `` ボディの背景、黒に近いインク `` のテキスト、すべての仕切り、境界線、および無効な状態に独自の意図的なステップを与える 200 段階のグレー スケールです。ブランドがマーケティング規模でカラーを導入する唯一の場所は、大気の背景に浮かぶマルチストップ メッシュ グラデーション (`` → `` → `` → シアン / マゼンタ / アンバー) であり、見本にまで縮小されることはありません。そのグラデーションが装飾システム全体です。</p>
-<p>Type は 2 番目の決定的な音声です。ブランド独自のカスタム ジオメトリック サンズ (Geist) は、ディスプレイ、ボディ、ボタン、すべての物語を担っており、重量はディスプレイが 600、ボタンが 500、ボディが 400 です。一致する等幅面 (Geist Mono) には、端末モックアップ、コード ブロック、場合によってはファイル名のキャプションなどの技術ラベルが付けられます。見出しは大文字と小文字を区別し、積極的に負の文字間隔をとります (`-2.4px` 48 ピクセルのヒーロー)。このブランドでは決して積極的に文字間隔を空けず、モノクロ ラベルの外側では大文字にすることはありません。</p>
-<p>サーフェスでは 4 段階のラダーを使用します: `` (カード用の純白)、__CODEBCK_903___ 98% (ページ本文)、__CODEBCK_904___ 95% (時折挿入領域)、__CODEBCK_905___ (極性反転バンドとして使用される黒に近い濃いインク)セクションはダークモード処理が必要です)。シャドウは非常に微妙です。すべてのエレベート カードには、__CODEBCK_906___ + `0px 2px 2px ` + 差し込み枠で構築されたスタック シャドウが含まれています。カードが重いドロップシャドウの上に浮かぶことはありません。ヘアラインと柔らかな輝きによって保持されたページ上に配置されます。</p>
-<p>**主な特徴:**</p>
+<p>Vercel は開発者プラットフォームのブランドです。このページは展開ダッシュボードのマーケティング画面であり、構文をすでに知っているエンジニア向けに書かれています。この姿勢は、Web 上で最もクリーンな殺風景なシステムの 1 つで実現されています。白に近い <code>{colors.canvas-soft}</code> ボディの背景、黒に近いインク <code>{colors.ink}</code> のテキスト、すべての仕切り、境界線、および無効な状態に独自の意図的なステップを与える 200 段階のグレー スケールです。ブランドがマーケティング規模でカラーを導入する唯一の場所は、大気の背景に浮かぶマルチストップ メッシュ グラデーション (<code>{colors.gradient-develop-start}</code> → <code>{colors.gradient-preview-end}</code> → <code>{colors.gradient-ship-start}</code> → シアン / マゼンタ / アンバー) であり、見本にまで縮小されることはありません。そのグラデーションが装飾システム全体です。</p>
+<p>Type は 2 番目の決定的な音声です。ブランド独自のカスタム ジオメトリック サンズ (Geist) は、ディスプレイ、ボディ、ボタン、すべての物語を担っており、重量はディスプレイが 600、ボタンが 500、ボディが 400 です。一致する等幅面 (Geist Mono) には、端末モックアップ、コード ブロック、場合によってはファイル名のキャプションなどの技術ラベルが付けられます。見出しは大文字と小文字を区別し、積極的に負の文字間隔をとります (<code>-2.4px</code> 48 ピクセルのヒーロー)。このブランドでは決して積極的に文字間隔を空けず、モノクロ ラベルの外側では大文字にすることはありません。</p>
+<p>サーフェスでは 4 段階のラダーを使用します: <code>{colors.canvas}</code> (カード用の純白)、<code>{colors.canvas-soft}</code> 98% (ページ本文)、<code>{colors.canvas-soft-2}</code> 95% (時折挿入領域)、<code>{colors.primary}</code> (極性反転バンドとして使用される黒に近い濃いインク)セクションはダークモード処理が必要です)。シャドウは非常に微妙です。すべてのエレベート カードには、<code>0px 1px 1px #00000005</code> + <code>0px 2px 2px #0000000a</code> + 差し込み枠で構築されたスタック シャドウが含まれています。カードが重いドロップシャドウの上に浮かぶことはありません。ヘアラインと柔らかな輝きによって保持されたページ上に配置されます。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>単一の黒インクのプライマリ CTA `` にはすべてのコンバージョン ターゲットが含まれ、二次アクションの白地に白の `button-secondary` と組み合わせられます。このブランドは、マーケティング CTA には 100 ピクセルの錠剤の形状を使用し、アプリ内ナビゲーション ボタンには 6 ピクセルの狭い正方形を使用しています。</li>
+<li>単一の黒インクのプライマリ CTA <code>{colors.primary}</code> にはすべてのコンバージョン ターゲットが含まれ、二次アクションの白地に白の <code>button-secondary</code> と組み合わせられます。このブランドは、マーケティング CTA には 100 ピクセルの錠剤の形状を使用し、アプリ内ナビゲーション ボタンには 6 ピクセルの狭い正方形を使用しています。</li>
 <li>_マルチストップ メッシュ グラデーション (シアン、ブルー、マゼンタ、アンバー) が唯一の装飾的なクロムであり、ヒーロー スケールやフィーチャー バンドの大気背景の内側で使用されます。ブランドです。</li>
-<li>すべてのセクションの眉と小さなラベルは等幅面__CODEBCK_910___または__CODEBCK_911___を使用します。他のすべては幾何学的なものではありません。</li>
+<li>すべてのセクションの眉と小さなラベルは等幅面<code>{typography.caption-mono}</code>または<code>{typography.code}</code>を使用します。他のすべては幾何学的なものではありません。</li>
 <li>微妙なスタック シャドウの標高 — 4 ～ 12 % の黒の不透明度で重ねられた 3 つのオフセット — 単一の重いドロップ シャドウはありません。</li>
-<li>完全な 100 ～ 1000 のグレー + ブルー + 赤 + アンバー + グリーン + ティール + パープル + ピンクのカラー スケールがシステム トークン セットとして存在しますが、マーケティング サーフェスでは `100`、__CODEBCK_913___、および `700` レベルのトーンのみが使用されます。残りは製品内サーフェスのデザイン システム トークンに残ります。</li>
-<li>「アクティブ CPU」の価格設定リズム: `pricing-card` は、白カードの兄弟に対して `pricing-card-featured` (プロ ティア) の極性が `` に反転され、価格ページに 3 アップをレイアウトします。</li>
+<li>完全な 100 ～ 1000 のグレー + ブルー + 赤 + アンバー + グリーン + ティール + パープル + ピンクのカラー スケールがシステム トークン セットとして存在しますが、マーケティング サーフェスでは <code>100</code>、<code>1000</code>、および <code>700</code> レベルのトーンのみが使用されます。残りは製品内サーフェスのデザイン システム トークンに残ります。</li>
+<li>「アクティブ CPU」の価格設定リズム: <code>pricing-card</code> は、白カードの兄弟に対して <code>pricing-card-featured</code> (プロ ティア) の極性が <code>{colors.primary}</code> に反転され、価格ページに 3 アップをレイアウトします。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>**インク** (`` — ``): 単一の CTA プライマリ カラー。すべてのサインアップ錠剤、すべてのフッター CTA、ダークバンド極性反転を搭載した、黒に近い純粋なインク。ページ全体の明るい表面上のテキストの色として使用されます。 (__CODEBCK_920___ から解決されました。)</li>
-<li>**シアン** (`` — ``): ブランドのグラデーションと Geist システムのスポットライト トークン内で使用される特徴的なミント シアン。 ヒーローのグラデーション停止の内側に表示されます。</li>
-<li>**ハイライト ピンク** (`` — ``): ブランドのハイライト マゼンタ。プレビューとグラデーションのペアの高彩度のストップとして使用されます。</li>
-<li>**紫** (`` — ``): プレビュー グラデーションの開始点および開発者コンソール内のハイライトとして使用される濃い紫。</li>
-<li>**リンク ブルー** (`` — ``): ブランドの主要なリンク色と従来の__CODEBCK_929___ セマンティック。</li>
+<li><strong>インク</strong> (<code>{colors.primary}</code> — <code>#171717</code>): 単一の CTA プライマリ カラー。すべてのサインアップ錠剤、すべてのフッター CTA、ダークバンド極性反転を搭載した、黒に近い純粋なインク。ページ全体の明るい表面上のテキストの色として使用されます。 (<code>--ds-gray-1000</code> から解決されました。)</li>
+<li><strong>シアン</strong> (<code>{colors.cyan}</code> — <code>#50e3c2</code>): ブランドのグラデーションと Geist システムのスポットライト トークン内で使用される特徴的なミント シアン。 ヒーローのグラデーション停止の内側に表示されます。</li>
+<li><strong>ハイライト ピンク</strong> (<code>{colors.highlight-pink}</code> — <code>#ff0080</code>): ブランドのハイライト マゼンタ。プレビューとグラデーションのペアの高彩度のストップとして使用されます。</li>
+<li><strong>紫</strong> (<code>{colors.violet}</code> — <code>#7928ca</code>): プレビュー グラデーションの開始点および開発者コンソール内のハイライトとして使用される濃い紫。</li>
+<li><strong>リンク ブルー</strong> (<code>{colors.link}</code> — <code>#0070f3</code>): ブランドの主要なリンク色と従来の<code>--geist-success</code> セマンティック。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — ``): 真っ白なカード/ダイアログ/モーダル サーフェス。</li>
-<li>**キャンバス ソフト** (`` — ``): デフォルトのページ背景 — 98% 白。ほぼすべてのセクションがこの調子です。</li>
-<li>**Canvas Soft 2** (`` — ``): 「コード エディターの内部背景」、テンプレート カードのホバー状態、ドロップダウン メニュー用のわずかに深い差し込みサーフェス。</li>
-<li>**ヘアライン** (`` — ``): 1 ピクセルの区切り線 — テーブル行、カード境界線、入力境界線。</li>
-<li>**強いヘアライン** (`` — ``): 500 レベルのグレー。明るいバンドのわずかに強い分割線として、また強調されないテキストの色として使用されます。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): 真っ白なカード/ダイアログ/モーダル サーフェス。</li>
+<li><strong>キャンバス ソフト</strong> (<code>{colors.canvas-soft}</code> — <code>#fafafa</code>): デフォルトのページ背景 — 98% 白。ほぼすべてのセクションがこの調子です。</li>
+<li><strong>Canvas Soft 2</strong> (<code>{colors.canvas-soft-2}</code> — <code>#f5f5f5</code>): 「コード エディターの内部背景」、テンプレート カードのホバー状態、ドロップダウン メニュー用のわずかに深い差し込みサーフェス。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — <code>#ebebeb</code>): 1 ピクセルの区切り線 — テーブル行、カード境界線、入力境界線。</li>
+<li><strong>強いヘアライン</strong> (<code>{colors.hairline-strong}</code> — <code>#a1a1a1</code>): 500 レベルのグレー。明るいバンドのわずかに強い分割線として、また強調されないテキストの色として使用されます。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — ``): ライト サーフェス上のすべての見出しと本文の段落。</li>
-<li>**本文** (`` — ``): 二次テキスト — 小見出し、本文キャプション、ナビゲーションリンクの非アクティブなテキスト、フッター列の本文。</li>
-<li>**ミュート** (`` — ``): 優先度の最も低いテキスト — プレースホルダー テキスト、細字、控えめなラベル。</li>
-<li>**プライマリ上** (`` — ``): `` 表面上のすべてのテキスト。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#171717</code>): ライト サーフェス上のすべての見出しと本文の段落。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — <code>#4d4d4d</code>): 二次テキスト — 小見出し、本文キャプション、ナビゲーションリンクの非アクティブなテキスト、フッター列の本文。</li>
+<li><strong>ミュート</strong> (<code>{colors.mute}</code> — <code>#888888</code>): 優先度の最も低いテキスト — プレースホルダー テキスト、細字、控えめなラベル。</li>
+<li><strong>プライマリ上</strong> (<code>{colors.on-primary}</code> — <code>#ffffff</code>): <code>{colors.primary}</code> 表面上のすべてのテキスト。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**成功/リンク** (`` — ``): ブランドの従来の成功インジケーターは、主要なリンクの色としても機能します。 インライン本文リンクにカーソルを合わせると下線が表示されます。</li>
-<li>**リンクディープ** (`` — ``): インラインリンクの押された/訪問されたトーン。</li>
-<li>**Link Bg Soft** (`` — ``): 「最新情報」錠剤バナーおよび情報バッジ用のソフト パステル ブルーの塗りつぶし。</li>
-<li>**エラー** (`` — ``): 破壊的なアクションとフォーム エラーの検証は赤です。</li>
-<li>**エラー ソフト** (`` — ``): 破壊状態の背景用のソフト パステル 赤。</li>
-<li>**深いエラー** (`` — ``): 押された/深い破壊的な状態。</li>
-<li>**警告** (`` — ``): 注意/保留ステータスインジケーター。</li>
-<li>**ソフト警告** (`` — ``) / **警告ディープ** (`` — ``): 背景 + 押されたバリアント。</li>
+<li><strong>成功/リンク</strong> (<code>{colors.success}</code> — <code>#0070f3</code>): ブランドの従来の成功インジケーターは、主要なリンクの色としても機能します。 インライン本文リンクにカーソルを合わせると下線が表示されます。</li>
+<li><strong>リンクディープ</strong> (<code>{colors.link-deep}</code> — <code>#0761d1</code>): インラインリンクの押された/訪問されたトーン。</li>
+<li><strong>Link Bg Soft</strong> (<code>{colors.link-bg-soft}</code> — <code>#d3e5ff</code>): 「最新情報」錠剤バナーおよび情報バッジ用のソフト パステル ブルーの塗りつぶし。</li>
+<li><strong>エラー</strong> (<code>{colors.error}</code> — <code>#ee0000</code>): 破壊的なアクションとフォーム エラーの検証は赤です。</li>
+<li><strong>エラー ソフト</strong> (<code>{colors.error-soft}</code> — <code>#f7d4d6</code>): 破壊状態の背景用のソフト パステル 赤。</li>
+<li><strong>深いエラー</strong> (<code>{colors.error-deep}</code> — <code>#c50000</code>): 押された/深い破壊的な状態。</li>
+<li><strong>警告</strong> (<code>{colors.warning}</code> — <code>#f5a623</code>): 注意/保留ステータスインジケーター。</li>
+<li><strong>ソフト警告</strong> (<code>{colors.warning-soft}</code> — <code>#ffefcf</code>) / <strong>警告ディープ</strong> (<code>{colors.warning-deep}</code> — <code>#ab570a</code>): 背景 + 押されたバリアント。</li>
 </ul>
 <h4 class="md-h4">ブランド グラデーション</h4>
 <p>ブランドの特徴的な装飾は、3 ペアのグラデーション スタックです:</p>
 <ul>
-<li>**Develop** (`` `` → `` ``) — 「展開」/「開発」のリズムをマークするために使用される青と青緑のペア。</li>
-<li>**プレビュー** (`` `` → `` ``) — 「プレビュー」サーフェスに使用される紫とピンクのペア。</li>
-<li>**船** (`` `` → `` ``) — 「船」の表面に使用されるサンゴと琥珀のペア。</li>
+<li><strong>Develop</strong> (<code>{colors.gradient-develop-start}</code> <code>#007cf0</code> → <code>{colors.gradient-develop-end}</code> <code>#00dfd8</code>) — 「展開」/「開発」のリズムをマークするために使用される青と青緑のペア。</li>
+<li><strong>プレビュー</strong> (<code>{colors.gradient-preview-start}</code> <code>#7928ca</code> → <code>{colors.gradient-preview-end}</code> <code>#ff0080</code>) — 「プレビュー」サーフェスに使用される紫とピンクのペア。</li>
+<li><strong>船</strong> (<code>{colors.gradient-ship-start}</code> <code>#ff4d4d</code> → <code>{colors.gradient-ship-end}</code> <code>#f9cb28</code>) — 「船」の表面に使用されるサンゴと琥珀のペア。</li>
 </ul>
 <p>ヒーローの雰囲気の背景として使用すると、3 つのペアが単一のマルチカラー メッシュ グラデーションに折りたたまれます。グラデーションを 1 つの統一されたオブジェクトとして扱います。単一の色にトリミングしたり、ストップの順序を変更したり、縮小したりしないでください。ヒーロー スケールでのみ使用されます。</p>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
 <p>2 つのカスタム面がシステム全体をサポートします:</p>
-<p>1. **すべてのディスプレイ、本文、ボタン、リンク、ラベルのカスタム幾何学的なサンズ** (__CODEBCK_979___ として抽出)。ウェイト 400 / 500 / 600 はワーキング セットです。 700以上の重量では顔は表示されません。ディスプレイ サイズは積極的に負の値で追跡されます (48 ピクセルのヒーローで`-2.4 px`、32 ピクセルのセクションで`-1.28 px`)。ボディはニュートラルまたはわずかにネガティブなトラッキングを維持します。</p>
-<p>2. **ターミナル モックアップ、コード ブロック、小さなモノキャプション ラベルなど、「技術的」であることを示すためのカスタム等幅面** (__CODEBCK_982___ として抽出)。 12 ～ 13 ピクセルの場合のみウェイト 400。追跡は中立です。</p>
-<p>(`Space Grotesk`) を含まない圧縮表示は、時折の編集の瞬間に 3 番目の顔として読み込まれますが、キャプチャされたサーフェスのどこにも主要な顔としてレンダリングされません。</p>
+<p>1. <strong>すべてのディスプレイ、本文、ボタン、リンク、ラベルのカスタム幾何学的なサンズ</strong> (<code>Geist</code> として抽出)。ウェイト 400 / 500 / 600 はワーキング セットです。 700以上の重量では顔は表示されません。ディスプレイ サイズは積極的に負の値で追跡されます (48 ピクセルのヒーローで<code>-2.4 px</code>、32 ピクセルのセクションで<code>-1.28 px</code>)。ボディはニュートラルまたはわずかにネガティブなトラッキングを維持します。</p>
+<p>2. <strong>ターミナル モックアップ、コード ブロック、小さなモノキャプション ラベルなど、「技術的」であることを示すためのカスタム等幅面</strong> (<code>Geist Mono</code> として抽出)。 12 ～ 13 ピクセルの場合のみウェイト 400。追跡は中立です。</p>
+<p>(<code>Space Grotesk</code>) を含まない圧縮表示は、時折の編集の瞬間に 3 番目の顔として読み込まれますが、キャプチャされたサーフェスのどこにも主要な顔としてレンダリングされません。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 48ピクセル | 600 | 48ピクセル | -2.4ピクセル |ヒーローの見出し (「AI クラウドで構築してデプロイする」)。 |</p>
-<p>| `` | 32ピクセル | 600 | 40ピクセル | -1.28ピクセル |セクションの見出し (「フロントエンドが完成しました。」、「すべてのワークロードに対応するコンピューティング モデル。」)。 |</p>
-<p>| `` | 24ピクセル | 600 | 32ピクセル | -0.96ピクセル |カード クラスタの見出し、価格帯の名前。 |</p>
-<p>| `` | 20ピクセル | 600 | 28ピクセル | -0.6ピクセル |インライン表示のマイクロ見出し。 |</p>
-<p>| `` | 18ピクセル | 400 | 28ピクセル | 0 |セクションの見出しの下に段落を置きます。 |</p>
-<p>| `` | 16ピクセル | 400 | 24ピクセル | 0 |デフォルトの本文段落。 |</p>
-<p>| `` | 16ピクセル | 500 | 24ピクセル | 0 |太字のインライン本文。 |</p>
-<p>| `` | 14ピクセル | 400 | 20ピクセル | -0.28ピクセル |セカンダリ本文、ナビゲーションリンクテキスト、ボタンMDラベル。 |</p>
-<p>| `` | 14ピクセル | 500 | 20ピクセル | -0.28ピクセル |ナビゲーション CTA ラベル、テーブル行の強調。 |</p>
-<p>| `` | 12ピクセル | 400 | 16ピクセル | 0 |フッターの二次行、バッジのラベル。 |</p>
-<p>| `` | 12ピクセル | 400 | 16ピクセル | 0 |眉毛をセクション化し、技術的な内容が必要なキャプションにラベルを付けます。 |</p>
-<p>| `` | 13ピクセル | 400 | 20ピクセル | 0 |インライン コード、端末モックアップ、コマンド スニペット。 |</p>
-<p>| `` | 14ピクセル | 500 | 20ピクセル | 0 |小さい/ナビスケールのボタンラベル。 |</p>
-<p>| `` | 16ピクセル | 500 | 24ピクセル | 0 |マーケティング規模のピル ボタン ラベル。 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>48ピクセル</td><td>600</td><td>48ピクセル</td><td>-2.4ピクセル</td><td>ヒーローの見出し (「AI クラウドで構築してデプロイする」)。</td></tr><tr><td><code>{typography.display-lg}</code></td><td>32ピクセル</td><td>600</td><td>40ピクセル</td><td>-1.28ピクセル</td><td>セクションの見出し (「フロントエンドが完成しました。」、「すべてのワークロードに対応するコンピューティング モデル。」)。</td></tr><tr><td><code>{typography.display-md}</code></td><td>24ピクセル</td><td>600</td><td>32ピクセル</td><td>-0.96ピクセル</td><td>カード クラスタの見出し、価格帯の名前。</td></tr><tr><td><code>{typography.display-sm}</code></td><td>20ピクセル</td><td>600</td><td>28ピクセル</td><td>-0.6ピクセル</td><td>インライン表示のマイクロ見出し。</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>400</td><td>28ピクセル</td><td>0</td><td>セクションの見出しの下に段落を置きます。</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>24ピクセル</td><td>0</td><td>デフォルトの本文段落。</td></tr><tr><td><code>{typography.body-md-strong}</code></td><td>16ピクセル</td><td>500</td><td>24ピクセル</td><td>0</td><td>太字のインライン本文。</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>20ピクセル</td><td>-0.28ピクセル</td><td>セカンダリ本文、ナビゲーションリンクテキスト、ボタンMDラベル。</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>14ピクセル</td><td>500</td><td>20ピクセル</td><td>-0.28ピクセル</td><td>ナビゲーション CTA ラベル、テーブル行の強調。</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>16ピクセル</td><td>0</td><td>フッターの二次行、バッジのラベル。</td></tr><tr><td><code>{typography.caption-mono}</code></td><td>12ピクセル</td><td>400</td><td>16ピクセル</td><td>0</td><td>眉毛をセクション化し、技術的な内容が必要なキャプションにラベルを付けます。</td></tr><tr><td><code>{typography.code}</code></td><td>13ピクセル</td><td>400</td><td>20ピクセル</td><td>0</td><td>インライン コード、端末モックアップ、コマンド スニペット。</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>500</td><td>20ピクセル</td><td>0</td><td>小さい/ナビスケールのボタンラベル。</td></tr><tr><td><code>{typography.button-lg}</code></td><td>16ピクセル</td><td>500</td><td>24ピクセル</td><td>0</td><td>マーケティング規模のピル ボタン ラベル。</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>**ネガティブ トラッキングは音声の一部です。** ディスプレイ サイズでは、__CODEBCK_998___ ～ `-0.6` ピクセルの積極的なトラッキングが使用されます。デフォルトのトラッキングに戻すと、ブランドが失われます。</li>
-<li>**文例の見出し、ピリオドで終了。** 「AI クラウド上で構築してデプロイする」などの見出し。意図的にピリオドで終わります。その句読点はブランドの声の一部です。</li>
-<li>**技術レイヤーのみのモノラル。** 眉毛、コード ブロック、端子のモックアップのセクション。本文の段落がモノラルに設定されることはありません。</li>
-<li>**ウェイト 600 はディスプレイの天井です。** 幾何学模様が 700 / 800 に表示されることはありません。このため、ブランドはより穏やかなシステムとして読み取られます。</li>
+<li><strong>ネガティブ トラッキングは音声の一部です。</strong> ディスプレイ サイズでは、<code>-2.4</code> ～ <code>-0.6</code> ピクセルの積極的なトラッキングが使用されます。デフォルトのトラッキングに戻すと、ブランドが失われます。</li>
+<li><strong>文例の見出し、ピリオドで終了。</strong> 「AI クラウド上で構築してデプロイする」などの見出し。意図的にピリオドで終わります。その句読点はブランドの声の一部です。</li>
+<li><strong>技術レイヤーのみのモノラル。</strong> 眉毛、コード ブロック、端子のモックアップのセクション。本文の段落がモノラルに設定されることはありません。</li>
+<li><strong>ウェイト 600 はディスプレイの天井です。</strong> 幾何学模様が 700 / 800 に表示されることはありません。このため、ブランドはより穏やかなシステムとして読み取られます。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
 <p>2 つの主要な面は独自のものです (ブランド用にカスタムカットされたもの)。オープンソースの代替品:</p>
 <ul>
-<li>**幾何学要素なし** — *Inter* (400 / 500 / 600) が最もスタイル的に一致します。 `font-feature-settings: "ss01", "ss02"` は幾何学的代替を有効にします。 *Satoshi* はまずまずの 2 番目の選択肢です。</li>
-<li>**Monospace** — 12 ～ 13 ピクセルの *JetBrains Mono* (400) は技術的な声と一致します。 *IBM Plex Mono* は次善の選択肢です。</li>
+<li><strong>幾何学要素なし</strong> — <em>Inter</em> (400 / 500 / 600) が最もスタイル的に一致します。 <code>font-feature-settings: &quot;ss01&quot;, &quot;ss02&quot;</code> は幾何学的代替を有効にします。 <em>Satoshi</em> はまずまずの 2 番目の選択肢です。</li>
+<li><strong>Monospace</strong> — 12 ～ 13 ピクセルの <em>JetBrains Mono</em> (400) は技術的な声と一致します。 <em>IBM Plex Mono</em> は次善の選択肢です。</li>
 </ul>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位**: 4 ピクセル。ブランドの `--geist-space` トークンは正確に 4 ピクセルで、キャプチャされたすべての値は 4 の倍数です。</li>
-<li>**トークン**: `` 4 px · `` 8 px · `` 12 px · `` 16 px · `` 24 px · `` 32 ピクセル · `` 40 ピクセル · `` 48 ピクセル · `` 64 ピクセル · `` 96 ピクセル · `` 128 ピクセル · `` 192 px.</li>
-<li>**セクション パディング**: マーケティング バンドは `` から `` の上部/下部を使用します。ヒーロー バンドは `` まで伸び、メッシュ グラデーションに呼吸の余地を与えます。</li>
-<li>**カード内部のパディング**: マーケティング カードは `` から `` に配置されます。テンプレート グリッド カードは、より密なグリッドに配置されるため、__CODEBCK_1019___ でより密に配置されます。</li>
-<li>**インライン ギャップ**: ボタン行、ナビゲーション行、チップ行は、兄弟間で `` から `` を使用します。 ブランドの `--geist-gap` はちょうど 24 ピクセルです。</li>
+<li><strong>基本単位</strong>: 4 ピクセル。ブランドの <code>--geist-space</code> トークンは正確に 4 ピクセルで、キャプチャされたすべての値は 4 の倍数です。</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> 4 px · <code>{spacing.xs}</code> 8 px · <code>{spacing.sm}</code> 12 px · <code>{spacing.md}</code> 16 px · <code>{spacing.lg}</code> 24 px · <code>{spacing.xl}</code> 32 ピクセル · <code>{spacing.2xl}</code> 40 ピクセル · <code>{spacing.3xl}</code> 48 ピクセル · <code>{spacing.4xl}</code> 64 ピクセル · <code>{spacing.5xl}</code> 96 ピクセル · <code>{spacing.6xl}</code> 128 ピクセル · <code>{spacing.section}</code> 192 px.</li>
+<li><strong>セクション パディング</strong>: マーケティング バンドは <code>{spacing.4xl}</code> から <code>{spacing.5xl}</code> の上部/下部を使用します。ヒーロー バンドは <code>{spacing.section}</code> まで伸び、メッシュ グラデーションに呼吸の余地を与えます。</li>
+<li><strong>カード内部のパディング</strong>: マーケティング カードは <code>{spacing.lg}</code> から <code>{spacing.xl}</code> に配置されます。テンプレート グリッド カードは、より密なグリッドに配置されるため、<code>{spacing.md}</code> でより密に配置されます。</li>
+<li><strong>インライン ギャップ</strong>: ボタン行、ナビゲーション行、チップ行は、兄弟間で <code>{spacing.sm}</code> から <code>{spacing.md}</code> を使用します。 ブランドの <code>--geist-gap</code> はちょうど 24 ピクセルです。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**最大幅**: ~1400 ピクセル (`--ds-page-width`);従来の `--geist-page-width` は 1200 ピクセルで、依然として一部のマーケティング画面に表示されます。デスクトップでは `` 24 ピクセル、モバイルでは `` 16 ピクセルの水平方向の余白を持つコンテンツ センター。</li>
-<li>**列パターン**:</li>
+<li><strong>最大幅</strong>: ~1400 ピクセル (<code>--ds-page-width</code>);従来の <code>--geist-page-width</code> は 1200 ピクセルで、依然として一部のマーケティング画面に表示されます。デスクトップでは <code>{spacing.lg}</code> 24 ピクセル、モバイルでは <code>{spacing.md}</code> 16 ピクセルの水平方向の余白を持つコンテンツ センター。</li>
+<li><strong>列パターン</strong>:</li>
 <li>3 つの機能の行: デスクトップで 3 つ、モバイルで 1 つ (「Web アプリ / コンポーザブル コマース / マルチテナント プラットフォーム」などの行)。</li>
-<li>タブ錠剤の行: `tab-ghost` 錠剤の 5 つ上の中央の行。</li>
+<li>タブ錠剤の行: <code>tab-ghost</code> 錠剤の 5 つ上の中央の行。</li>
 <li>テンプレート グリッド クラスター: デスクトップでは 5 アップ、モバイルでは 1 アップにスケーリングします。</li>
 <li>価格階層グリッド: デスクトップでは 3 アップ、中間階層の極性は反転されています。</li>
 <li>ロゴ ストリップ: 幅最大 5 つのロゴ、1 行。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>メッシュ グラデーションは、重要な装飾のほとんどを行います。空白はバンドを区切ります。セクションの間隔は十分にあり、バンド間の `` から `` により、グラデーションが呼吸できるようになります。カード内では、見出し/段落のスタックは狭く (`` 8 ピクセルのギャップ)、CTA クラスターの前ではさらに広いギャップがあります。ページは設計どおりに表示されます。大きな隙間と狭い内部があり、その逆はありません。</p>
+<p>メッシュ グラデーションは、重要な装飾のほとんどを行います。空白はバンドを区切ります。セクションの間隔は十分にあり、バンド間の <code>{spacing.4xl}</code> から <code>{spacing.5xl}</code> により、グラデーションが呼吸できるようになります。カード内では、見出し/段落のスタックは狭く (<code>{spacing.xs}</code> 8 ピクセルのギャップ)、CTA クラスターの前ではさらに広いギャップがあります。ページは設計どおりに表示されます。大きな隙間と狭い内部があり、その逆はありません。</p>
 <h4 class="md-h4">レスポンシブ戦略</h4>
-__HTMLTAG_484__#### ブレークポイント</p>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 600px | Hero stacks; nav collapses to hamburger; 3-up feature grids drop to 1-up; tab pill row enables horizontal scroll. |</p>
-<p>|タブレット | 600–959ピクセル | 3 アップのグリッドは 2 アップに下がります。ナビは水平のままです。 |</p>
-<p>|デスクトップ | 960–1199ピクセル |完全な 3 アップ グリッド。価格は3アップ。 |</p>
-<p>|ワイド | 1200–1399ピクセル |コンテナはコンテンツ幅 1400 ピクセルでキャップされます。 |</p>
-<p>|超広角 | ≥ 1400 ピクセル |コンテンツは 1400 ピクセルの中央に留まります。バンドはカラーで端から端まで伸びますが、コンテンツは最大幅を保持します。 |</p>
-<p>#### タッチターゲット</p>
-<p>__CODEBCK_1031___ 錠剤は、ナビゲーションでは高さ約 32 ピクセル、マーケティング コンテキストでは高さ約 48 ピクセルでレンダリングされます。マーケティング CTA は、すべてのブレークポイントで WCAG AAA を快適に満たします。ナビゲーション ボタンは、モバイル上の `` パディングを通じてタッチ領域を拡大し、44 × 44 ピクセルのフロアに合わせます。</p>
-__HTMLTAG_504__#### 戦略の崩壊</p>
+<h4 class="md-h4">ブレークポイント</h4>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 600px</td><td>Hero stacks; nav collapses to hamburger; 3-up feature grids drop to 1-up; tab pill row enables horizontal scroll.</td></tr><tr><td>タブレット</td><td>600–959ピクセル</td><td>3 アップのグリッドは 2 アップに下がります。ナビは水平のままです。</td></tr><tr><td>デスクトップ</td><td>960–1199ピクセル</td><td>完全な 3 アップ グリッド。価格は3アップ。</td></tr><tr><td>ワイド</td><td>1200–1399ピクセル</td><td>コンテナはコンテンツ幅 1400 ピクセルでキャップされます。</td></tr><tr><td>超広角</td><td>≥ 1400 ピクセル</td><td>コンテンツは 1400 ピクセルの中央に留まります。バンドはカラーで端から端まで伸びますが、コンテンツは最大幅を保持します。</td></tr></tbody></table>
+<h4 class="md-h4">タッチターゲット</h4>
+<p><code>button-primary</code> 錠剤は、ナビゲーションでは高さ約 32 ピクセル、マーケティング コンテキストでは高さ約 48 ピクセルでレンダリングされます。マーケティング CTA は、すべてのブレークポイントで WCAG AAA を快適に満たします。ナビゲーション ボタンは、モバイル上の <code>{spacing.xs}</code> パディングを通じてタッチ領域を拡大し、44 × 44 ピクセルのフロアに合わせます。</p>
+<h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**ナビゲーション**: 完全なリンク行 + デスクトップでの AI への質問 / ログイン / サインアップの錠剤。モバイルではロゴとハンバーガーに折りたたまれ、メニューがフルオーバーレイとして開きます。</li>
-<li>**ヒーロー**: メッシュ グラデーションは中央に留まります。すべてのブレークポイントで見出しと本文を垂直方向にスタックします (ブランドは分割ヒーロー パターンを使用しません)。</li>
-<li>**3 フィーチャー行**: 上記のブレークポイントでの 3-up → 2-up → 1-up;カードはすべてのビューポートにわたって__CODEBCK_1033___ 8 ピクセルの形状を維持します。</li>
-<li>**価格カードのグリッド**: デスクトップでは 3 段、モバイルでは垂直にスタックされ、__CODEBCK_1034___ は常に中央に配置されます。</li>
-<li>**テンプレート グリッド**: 5 アップ → 3 アップ → 2 アップ → 1 アップ。 各 `template-card` は、画像上で 16:9 のアスペクトを維持します。</li>
+<li><strong>ナビゲーション</strong>: 完全なリンク行 + デスクトップでの AI への質問 / ログイン / サインアップの錠剤。モバイルではロゴとハンバーガーに折りたたまれ、メニューがフルオーバーレイとして開きます。</li>
+<li><strong>ヒーロー</strong>: メッシュ グラデーションは中央に留まります。すべてのブレークポイントで見出しと本文を垂直方向にスタックします (ブランドは分割ヒーロー パターンを使用しません)。</li>
+<li><strong>3 フィーチャー行</strong>: 上記のブレークポイントでの 3-up → 2-up → 1-up;カードはすべてのビューポートにわたって<code>{rounded.md}</code> 8 ピクセルの形状を維持します。</li>
+<li><strong>価格カードのグリッド</strong>: デスクトップでは 3 段、モバイルでは垂直にスタックされ、<code>pricing-card-featured</code> は常に中央に配置されます。</li>
+<li><strong>テンプレート グリッド</strong>: 5 アップ → 3 アップ → 2 アップ → 1 アップ。 各 <code>template-card</code> は、画像上で 16:9 のアスペクトを維持します。</li>
 </ul>
 <p>_#### 画像の動作</p>
 <ul>
-<li>**メッシュ グラデーション**: インライン SVG またはキャンバスにペイントされたグラデーションとしてレンダリングされます。ヒーローコンテナに合わせて流動的にスケールします。決してクロップしたりタイル化したりしません。</li>
-<li>**顧客ロゴ**: ロゴ ストリップ内でモノクロ SVG としてレンダリングされます。一貫した 24 ピクセルの高さ。</li>
-<li>**コード エディターのモックアップ**: 内部にモノラル テキストがレンダリングされた暗い `` の四角形。レイアウト レベルで画像として扱われます。</li>
-<li>**テンプレート サムネイル**: `` カード クロム内の 16:9 横長。遅延ロード;プレースホルダー状態での一貫したグレースケール パレット。</li>
+<li><strong>メッシュ グラデーション</strong>: インライン SVG またはキャンバスにペイントされたグラデーションとしてレンダリングされます。ヒーローコンテナに合わせて流動的にスケールします。決してクロップしたりタイル化したりしません。</li>
+<li><strong>顧客ロゴ</strong>: ロゴ ストリップ内でモノクロ SVG としてレンダリングされます。一貫した 24 ピクセルの高さ。</li>
+<li><strong>コード エディターのモックアップ</strong>: 内部にモノラル テキストがレンダリングされた暗い <code>{colors.primary}</code> の四角形。レイアウト レベルで画像として扱われます。</li>
+<li><strong>テンプレート サムネイル</strong>: <code>{rounded.md}</code> カード クロム内の 16:9 横長。遅延ロード;プレースホルダー状態での一貫したグレースケール パレット。</li>
 </ul>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|レベル 0 — フラット |影も境界線もありません。 |フルブリードのヒーローバンドと極性が反転したダークセクション。 |</p>
-<p>|レベル 1 — 差し込みヘアライン | `0 0 0 1px ` 1 ピクセルの境界線を挿入します。 |デフォルトのカード クロム — ブランドの普遍的な「このカードが表示されます」という合図。 |</p>
-<p>|レベル 2 — 微妙なドロップ | `0px 1px 1px , 0px 2px 2px ` プラスインセットヘアライン。 |わずかに高さを高めたカード (テンプレート グリッド、マーケティング カード)。 |</p>
-<p>|レベル 3 — ソフト スタック | `0px 2px 2px , 0px 8px 8px -8px ` プラスインセットヘアライン。 | 「中」標高 — フィーチャ グリッド カード。 |</p>
-<p>|レベル 4 — フロート スタック | `0px 2px 2px , 0px 8px 16px -4px ` プラスインセットヘアライン。 | 「大」立面図 - 価格表、吹き出しパネル。 |</p>
-<p>|レベル 5 — モーダル | `0px 1px 1px , 0px 8px 16px -4px , 0px 24px 32px -8px ` プラスインセットヘアライン。 |モーダル/ダイアログ サーフェスとドロップダウン メニュー。 |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>レベル 0 — フラット</td><td>影も境界線もありません。</td><td>フルブリードのヒーローバンドと極性が反転したダークセクション。</td></tr><tr><td>レベル 1 — 差し込みヘアライン</td><td><code>0 0 0 1px #00000014</code> 1 ピクセルの境界線を挿入します。</td><td>デフォルトのカード クロム — ブランドの普遍的な「このカードが表示されます」という合図。</td></tr><tr><td>レベル 2 — 微妙なドロップ</td><td><code>0px 1px 1px #00000005, 0px 2px 2px #0000000a</code> プラスインセットヘアライン。</td><td>わずかに高さを高めたカード (テンプレート グリッド、マーケティング カード)。</td></tr><tr><td>レベル 3 — ソフト スタック</td><td><code>0px 2px 2px #0000000a, 0px 8px 8px -8px #0000000a</code> プラスインセットヘアライン。</td><td>「中」標高 — フィーチャ グリッド カード。</td></tr><tr><td>レベル 4 — フロート スタック</td><td><code>0px 2px 2px #0000000a, 0px 8px 16px -4px #0000000a</code> プラスインセットヘアライン。</td><td>「大」立面図 - 価格表、吹き出しパネル。</td></tr><tr><td>レベル 5 — モーダル</td><td><code>0px 1px 1px #00000005, 0px 8px 16px -4px #0000000a, 0px 24px 32px -8px #0000000f</code> プラスインセットヘアライン。</td><td>モーダル/ダイアログ サーフェスとドロップダウン メニュー。</td></tr></tbody></table>
 <p>このブランドは、積み重ねられた影 (自然光を偽装するために重ねられた複数の小さなオフセット) を使用しており、8 ピクセルのぼかしの一般的なドロップを 1 つも使用しません。差し込みヘアライン リングが常に追加されるため、カードの端が鮮明なままになります。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
-<li>**大気の深度としてのメッシュ グラデーション**: ヒーローのマルチストップ グラデーションは、ブランドの唯一の「大気」効果であり、3D イラストではなく平坦な 2D 背景として適用されます。</li>
-<li>**セクション深度として極性を反転したダーク バンド**: サーフェスを `` から `` (濃いインク) に切り替えることは、ブランドのバンド間の主な深さの手がかりです。</li>
-<li>**インセット シャドウ + ドロップ シャドウ コンボ**: カードのインセット 1 ピクセル リングとマルチストップ ドロップの組み合わせにより、素材の重さを感じることなく「カードがページ上にある」効果が得られます。</li>
+<li><strong>大気の深度としてのメッシュ グラデーション</strong>: ヒーローのマルチストップ グラデーションは、ブランドの唯一の「大気」効果であり、3D イラストではなく平坦な 2D 背景として適用されます。</li>
+<li><strong>セクション深度として極性を反転したダーク バンド</strong>: サーフェスを <code>{colors.canvas-soft}</code> から <code>{colors.primary}</code> (濃いインク) に切り替えることは、ブランドのバンド間の主な深さの手がかりです。</li>
+<li><strong>インセット シャドウ + ドロップ シャドウ コンボ</strong>: カードのインセット 1 ピクセル リングとマルチストップ ドロップの組み合わせにより、素材の重さを感じることなく「カードがページ上にある」効果が得られます。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 0ピクセル |フルブリードのヒーロー/フッターバンド。 |</p>
-<p>| `` | 4ピクセル |最も厳密なインライン ピル — `nav-cta-signup` 半径 6 ピクセルのボタン (__CODEBCK_1048___ にマッピング)。 |</p>
-<p>| `` | 6ピクセル |ブランドの `--geist-radius` トークン — アプリ内ボタン、フォーム入力、ドロップダウン メニューの基本 UI 半径。 |</p>
-<p>| `` | 8ピクセル |ブランドの `--geist-marketing-radius` トークン — フィーチャー カード、テンプレート カード。 |</p>
-<p>| `` | 12ピクセル |わずかに大きいカードクロム (価格カードのバリエーション)。 |</p>
-<p>| `` | 16ピクセル |最大のカード クロム — カードにヒーロー画像キャップが含まれる場合。 |</p>
-<p>| `` | 64ピクセル | 「AI Apps / Web Apps / Ecommerce / Marketing / Platforms」行内のタブゴーストピル。 |</p>
-<p>| `` | 100ピクセル |マーケティング CTA の丸薬 — `button-primary`、__CODEBCK_1058___、「展開の開始」の丸薬。 |</p>
-<p>| `` | 9999ピクセル |アイコンボタンの円形コンテナ、ナビゲーションリンクのゴースト錠剤。 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>フルブリードのヒーロー/フッターバンド。</td></tr><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>最も厳密なインライン ピル — <code>nav-cta-signup</code> 半径 6 ピクセルのボタン (<code>xs/sm</code> にマッピング)。</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>ブランドの <code>--geist-radius</code> トークン — アプリ内ボタン、フォーム入力、ドロップダウン メニューの基本 UI 半径。</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>ブランドの <code>--geist-marketing-radius</code> トークン — フィーチャー カード、テンプレート カード。</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>わずかに大きいカードクロム (価格カードのバリエーション)。</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>最大のカード クロム — カードにヒーロー画像キャップが含まれる場合。</td></tr><tr><td><code>{rounded.pill-sm}</code></td><td>64ピクセル</td><td>「AI Apps / Web Apps / Ecommerce / Marketing / Platforms」行内のタブゴーストピル。</td></tr><tr><td><code>{rounded.pill}</code></td><td>100ピクセル</td><td>マーケティング CTA の丸薬 — <code>button-primary</code>、<code>button-secondary</code>、「展開の開始」の丸薬。</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>アイコンボタンの円形コンテナ、ナビゲーションリンクのゴースト錠剤。</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
 <ul>
-<li>**メッシュ グラデーション**: フルブリード 2D 大気背景、フレームに切り取られることはありません。ページの壁紙として扱われます。</li>
-<li>**顧客ロゴ**: モノクロ SVG、フレックス行で一貫した 24 ピクセルの高さ。</li>
-<li>**コード エディターのモックアップ**: 16:10 暗い長方形、__CODEBCK_1060___ コーナー。</li>
-<li>**テンプレートのサムネイル**: `` クロム内の 16:9 の横長。</li>
-<li>**ショーケース画像**: `` から `` のクロム内に 2:1 または 16:9 を重ね影付きで表示します。</li>
+<li><strong>メッシュ グラデーション</strong>: フルブリード 2D 大気背景、フレームに切り取られることはありません。ページの壁紙として扱われます。</li>
+<li><strong>顧客ロゴ</strong>: モノクロ SVG、フレックス行で一貫した 24 ピクセルの高さ。</li>
+<li><strong>コード エディターのモックアップ</strong>: 16:10 暗い長方形、<code>{rounded.md}</code> コーナー。</li>
+<li><strong>テンプレートのサムネイル</strong>: <code>{rounded.md}</code> クロム内の 16:9 の横長。</li>
+<li><strong>ショーケース画像</strong>: <code>{rounded.lg}</code> から <code>{rounded.xl}</code> のクロム内に 2:1 または 16:9 を重ね影付きで表示します。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">ボタン</h4>
-<p>_**`button-primary`** — 正規の半径 100 ピクセルの黒い錠剤、マーケティング スケール。</p>
+<p><strong><code>button-primary</code></strong> — 正規の半径 100 ピクセルの黒い錠剤、マーケティング スケール。</p>
 <ul>
-<li>背景__CODEBCK_1065___、テキスト__CODEBCK_1066___、__CODEBCK_1067___に設定されたラベル、パディング__CODEBCK_1068___ 12ピクセル、形状__CODEBCK_1069___ 100ピクセル。 マーケティング フレックス レイアウトと組み合わせると、最大 48 ピクセルの高さでレンダリングされます。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、<code>{typography.button-lg}</code>に設定されたラベル、パディング<code>0px {spacing.sm}</code> 12ピクセル、形状<code>{rounded.pill}</code> 100ピクセル。 マーケティング フレックス レイアウトと組み合わせると、最大 48 ピクセルの高さでレンダリングされます。</li>
 </ul>
-<p>**`button-secondary`** — マーケティング バンド内の黒のプライマリーと組み合わせた白い錠剤。</p>
+<p><strong><code>button-secondary</code></strong> — マーケティング バンド内の黒のプライマリーと組み合わせた白い錠剤。</p>
 <ul>
-<li>背景__CODEBCK_1071___、テキスト__CODEBCK_1072___、__CODEBCK_1073___と同じタイポグラフィ+パディング、形状__CODEBCK_1074___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、<code>button-primary</code>と同じタイポグラフィ+パディング、形状<code>{rounded.pill}</code>.</li>
 </ul>
-<p>**`button-primary-sm`** — ナビゲーションおよび価格カードの CTA 内で使用される小規模な主要なピル。</p>
+<p><strong><code>button-primary-sm</code></strong> — ナビゲーションおよび価格カードの CTA 内で使用される小規模な主要なピル。</p>
 <ul>
-<li>背景__CODEBCK_1076___、テキスト__CODEBCK_1077___、ラベルは__CODEBCK_1078___ (14ピクセル/500)で設定、形状__CODEBCK_1079___.</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、ラベルは<code>{typography.button-md}</code> (14ピクセル/500)で設定、形状<code>{rounded.pill}</code>.</li>
 </ul>
-<p>**`button-secondary-sm`** — `button-primary-sm`.</p> と組み合わせた小型の白い錠剤
+<p><strong><code>button-secondary-sm</code></strong> — <code>button-primary-sm</code>.</p> と組み合わせた小型の白い錠剤
 <ul>
-<li>背景__CODEBCK_1082___、テキスト__CODEBCK_1083___、__CODEBCK_1084___と同じタイポグラフィと形状。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、<code>button-primary-sm</code>と同じタイポグラフィと形状。</li>
 </ul>
-<p>_**`tab-ghost`** — 中央行のタブ ピル (「AI アプリ / ウェブ アプリ / e コマース / マーケティング / プラットフォーム」)。</p>
+<p><strong><code>tab-ghost</code></strong> — 中央行のタブ ピル (「AI アプリ / ウェブ アプリ / e コマース / マーケティング / プラットフォーム」)。</p>
 <ul>
-<li>背景__CODEBCK_1086___、テキスト__CODEBCK_1087___、__CODEBCK_1088___に設定されたラベル、パディング__CODEBCK_1089___、形状__CODEBCK_1090___ 64ピクセル</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、<code>{typography.body-sm}</code>に設定されたラベル、パディング<code>0px {spacing.md}</code>、形状<code>{rounded.pill-sm}</code> 64ピクセル</li>
 </ul>
-<p>**`icon-button-circular`** — 円形のアイコン コンテナ (多くの場合「?」または矢印が内側にあります)。</p>
+<p><strong><code>icon-button-circular</code></strong> — 円形のアイコン コンテナ (多くの場合「?」または矢印が内側にあります)。</p>
 <ul>
-<li>背景__CODEBCK_1092___、暗いアイコン、1ピクセルの実線ヘアライン枠、形状__CODEBCK_1093___.</li>
+<li>背景<code>{colors.canvas}</code>、暗いアイコン、1ピクセルの実線ヘアライン枠、形状<code>{rounded.full}</code>.</li>
 </ul>
-<p>**ナビゲーション CTA:**</p>
-<p>**`nav-cta-signup`** — ナビゲーション行にある小さな黒い「サインアップ」ボタン。</p>
+<p><strong>ナビゲーション CTA:</strong></p>
+<p><strong><code>nav-cta-signup</code></strong> — ナビゲーション行にある小さな黒い「サインアップ」ボタン。</p>
 <ul>
-<li>背景 ``、テキスト ``、ラベル ``、パディング `0px `、高さ 28 ピクセル、形状 `` 6 ピクセル (ブランドの`--geist-radius`).</li>
+<li>背景 <code>{colors.primary}</code>、テキスト <code>{colors.on-primary}</code>、ラベル <code>{typography.body-sm-strong}</code>、パディング <code>0px {spacing.xs}</code>、高さ 28 ピクセル、形状 <code>{rounded.sm}</code> 6 ピクセル (ブランドの<code>--geist-radius</code>).</li>
 </ul>
-<p>**`nav-cta-login`** — ナビゲーションの白い「ログイン」ボタン</p>
+<p><strong><code>nav-cta-login</code></strong> — ナビゲーションの白い「ログイン」ボタン</p>
 <ul>
-<li>背景__CODEBCK_1102___、テキスト__CODEBCK_1103___、__CODEBCK_1104___と同じタイポグラフィ/高さ/形状。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、<code>nav-cta-signup</code>と同じタイポグラフィ/高さ/形状。</li>
 </ul>
-<p>_**`nav-cta-ask-ai`** — 薄い枠線が付いた小さな「AI に聞く」ボタン。</p>
+<p><strong><code>nav-cta-ask-ai</code></strong> — 薄い枠線が付いた小さな「AI に聞く」ボタン。</p>
 <ul>
-<li>背景__CODEBCK_1106___、テキスト__CODEBCK_1107___、1ピクセルの実線__CODEBCK_1108___境界線(__CODEBCK_1109___として抽出)、同じタイポグラフィ/高さ/形状。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルの実線<code>{colors.hairline}</code>境界線(<code>0px solid rgb(235, 235, 235)</code>として抽出)、同じタイポグラフィ/高さ/形状。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`card-marketing`** — 正規のマーケティング機能カード (3 枚構成のセクション カード)。</p>
+<p><strong><code>card-marketing</code></strong> — 正規のマーケティング機能カード (3 枚構成のセクション カード)。</p>
 <ul>
-<li>背景__CODEBCK_1111___、テキスト__CODEBCK_1112___、パディング__CODEBCK_1113___ 24ピクセル、形状__CODEBCK_1114___ 8ピクセル（__CODEBCK_1115___）。レベル 3 のソフトスタック シャドウをサポートします。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.lg}</code> 24ピクセル、形状<code>{rounded.md}</code> 8ピクセル（<code>--geist-marketing-radius</code>）。レベル 3 のソフトスタック シャドウをサポートします。</li>
 </ul>
-<p>_**`card-marketing-large`** — 「コンピューティング モデル」/「AI ゲートウェイ」コールアウトに使用される大きなマーケティング カード。</p>
+<p><strong><code>card-marketing-large</code></strong> — 「コンピューティング モデル」/「AI ゲートウェイ」コールアウトに使用される大きなマーケティング カード。</p>
 <ul>
-<li>背景__CODEBCK_1117___、テキスト__CODEBCK_1118___、パディング__CODEBCK_1119___、形状__CODEBCK_1120___ 12ピクセル。 レベル 4 のフロート スタック シャドウを保持します。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.xl}</code>、形状<code>{rounded.lg}</code> 12ピクセル。 レベル 4 のフロート スタック シャドウを保持します。</li>
 </ul>
-<p>_**`card-soft`** — クラスター グループ内で使用されるソフトな色合いのカード (キャンバス ソフトよりも明るい)。</p>
+<p><strong><code>card-soft</code></strong> — クラスター グループ内で使用されるソフトな色合いのカード (キャンバス ソフトよりも明るい)。</p>
 <ul>
-<li>背景__CODEBCK_1122___、テキスト__CODEBCK_1123___、パディング__CODEBCK_1124___、形状__CODEBCK_1125___.</li>
+<li>背景<code>{colors.canvas-soft}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.lg}</code>、形状<code>{rounded.md}</code>.</li>
 </ul>
-<p>**`template-card`** — 「最初のアプリのデプロイ」グリッドのデプロイ テンプレート カード。</p>
+<p><strong><code>template-card</code></strong> — 「最初のアプリのデプロイ」グリッドのデプロイ テンプレート カード。</p>
 <ul>
-<li>背景__CODEBCK_1127___、テキスト__CODEBCK_1128___、パディング__CODEBCK_1129___ 16ピクセル、形状__CODEBCK_1130___ 8ピクセル。 16:9 のサムネイルが上部に表示されます。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.md}</code> 16ピクセル、形状<code>{rounded.md}</code> 8ピクセル。 16:9 のサムネイルが上部に表示されます。</li>
 </ul>
-<p>_**`code-editor-mockup`** — マーケティング バンド内のダーク コード プレビュー サーフェス。</p>
+<p><strong><code>code-editor-mockup</code></strong> — マーケティング バンド内のダーク コード プレビュー サーフェス。</p>
 <ul>
-<li>背景__CODEBCK_1132___、テキスト__CODEBCK_1133___、本文__CODEBCK_1134___ (13ピクセル/ガイストモノ)、パディング__CODEBCK_1135___ 24ピクセル、形状__CODEBCK_1136___ 8ピクセル</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、本文<code>{typography.code}</code> (13ピクセル/ガイストモノ)、パディング<code>{spacing.lg}</code> 24ピクセル、形状<code>{rounded.md}</code> 8ピクセル</li>
 </ul>
-<p>**`pricing-card`** — デフォルトの価格帯カード。</p>
+<p><strong><code>pricing-card</code></strong> — デフォルトの価格帯カード。</p>
 <ul>
-<li>背景__CODEBCK_1138___、テキスト__CODEBCK_1139___、パディング__CODEBCK_1140___ 32ピクセル、形状__CODEBCK_1141___ 12ピクセル。内部: `` に階層名、__CODEBCK_1143___ に価格、__CODEBCK_1144___ 行に機能リスト、下部に CTA。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.xl}</code> 32ピクセル、形状<code>{rounded.lg}</code> 12ピクセル。内部: <code>{typography.display-md}</code> に階層名、<code>{typography.display-xl}</code> に価格、<code>{typography.body-md}</code> 行に機能リスト、下部に CTA。</li>
 </ul>
-<p>_**`pricing-card-featured`** — 極性を反転した「Pro」層カード。</p>
+<p><strong><code>pricing-card-featured</code></strong> — 極性を反転した「Pro」層カード。</p>
 <ul>
-<li>背景__CODEBCK_1146___、テキスト__CODEBCK_1147___、__CODEBCK_1148___と同じ形状とパディング。 CTA は `button-secondary-sm` (黒いカードに白い錠剤) に反転されます。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、<code>pricing-card</code>と同じ形状とパディング。 CTA は <code>button-secondary-sm</code> (黒いカードに白い錠剤) に反転されます。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`form-input`** — 正規のテキスト入力。</p>
+<p><strong><code>form-input</code></strong> — 正規のテキスト入力。</p>
 <ul>
-<li>背景__CODEBCK_1151___、テキスト__CODEBCK_1152___、1ピクセルのソリッド__CODEBCK_1153___の境界線、本文__CODEBCK_1154___（14ピクセル）、パディング__CODEBCK_1155___、高さ40ピクセル（ブランドの`--geist-form-height`)、形状__CODEBCK_1157___ 6 ピクセル</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルのソリッド<code>{colors.hairline}</code>の境界線、本文<code>{typography.body-sm}</code>（14ピクセル）、パディング<code>0px {spacing.sm}</code>、高さ40ピクセル（ブランドの<code>--geist-form-height</code>)、形状<code>{rounded.sm}</code> 6 ピクセル</li>
 </ul>
-<p>**`form-input-sm`** — タイトなフォーム向けの高さの低いバリアント (高さ 32 ピクセル)。</p>
+<p><strong><code>form-input-sm</code></strong> — タイトなフォーム向けの高さの低いバリアント (高さ 32 ピクセル)。</p>
 <ul>
-<li>_`form-input` と同じですが、高さは 32 ピクセルです (`--geist-form-small-height`)。</li>
+<li>_<code>form-input</code> と同じですが、高さは 32 ピクセルです (<code>--geist-form-small-height</code>)。</li>
 </ul>
-<p>_**`form-input-lg`** — ヒーロー CTA 用の高さの大きいバリアント (高さ 48 ピクセル)。</p>
+<p><strong><code>form-input-lg</code></strong> — ヒーロー CTA 用の高さの大きいバリアント (高さ 48 ピクセル)。</p>
 <ul>
-<li>_`form-input` と同じですが、高さは 48 ピクセルです (_`--geist-form-large-height`)。 `` 16 ピクセルの本文。</li>
+<li>_<code>form-input</code> と同じですが、高さは 48 ピクセルです (_<code>--geist-form-large-height</code>)。 <code>{typography.body-md}</code> 16 ピクセルの本文。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`nav-bar`** — スティッキートップナビゲーション</p>
+<p><strong><code>nav-bar</code></strong> — スティッキートップナビゲーション</p>
 <ul>
-<li>背景__CODEBCK_1166___、テキスト__CODEBCK_1167___、高さ64ピクセル（ブランドの__CODEBCK_1168___）、パディング__CODEBCK_1169___。レイアウト: 左にロゴ、中央にリンク行、右に「Ask AI / ログイン / サインアップ」クラスター。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、高さ64ピクセル（ブランドの<code>--header-height</code>）、パディング<code>{spacing.sm} {spacing.lg}</code>。レイアウト: 左にロゴ、中央にリンク行、右に「Ask AI / ログイン / サインアップ」クラスター。</li>
 </ul>
-<p>**`nav-link`** — `nav-bar`.</p> 内の中央にあるリンク行
+<p><strong><code>nav-link</code></strong> — <code>nav-bar</code>.</p> 内の中央にあるリンク行
 <ul>
-<li>テキスト__CODEBCK_1172___、__CODEBCK_1173___で設定、パディング__CODEBCK_1174___、形状__CODEBCK_1175___ (ゴーストピル - ホバー時またはアクティブ時にのみ表示されますが、半径は文書化されます)。</li>
+<li>テキスト<code>{colors.body}</code>、<code>{typography.body-sm}</code>で設定、パディング<code>{spacing.xs} {spacing.sm}</code>、形状<code>{rounded.full}</code> (ゴーストピル - ホバー時またはアクティブ時にのみ表示されますが、半径は文書化されます)。</li>
 </ul>
-<p>**`footer`** — 下部の 4 列ナビゲーション</p>
+<p><strong><code>footer</code></strong> — 下部の 4 列ナビゲーション</p>
 <ul>
-<li>背景__CODEBCK_1177___、テキスト__CODEBCK_1178___、パディング__CODEBCK_1179___。 `` の眉列ラベル (大文字のモノラル効果)。 ``.</li> の行をリンクします
-</ul>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.body}</code>、パディング<code>{spacing.4xl} {spacing.lg}</code>。 <code>{typography.caption-mono}</code> の眉列ラベル (大文字のモノラル効果)。 <code>{typography.body-sm}</code>. の行をリンクします
+</li></ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>_**`hero-band`** — メッシュ グラデーションの背景を持つ白いヒーロー。</p>
+<p><strong><code>hero-band</code></strong> — メッシュ グラデーションの背景を持つ白いヒーロー。</p>
 <ul>
-<li>背景__CODEBCK_1183___ (一部の表面では__CODEBCK_1184___)、テキスト__CODEBCK_1185___、パディング__CODEBCK_1186___。内部: 見出しの上に小さなモノラルのバッジ、__CODEBCK_1187___ の見出し (文例、ピリオドで終わる)、__CODEBCK_1188___ の本文リード、__CODEBCK_1189___ + `button-secondary` の CTA 行。メッシュ グラデーションは後ろにあり、バンドのほぼ上半分を占めるようにスケールされます。</li>
+<li>背景<code>{colors.canvas}</code> (一部の表面では<code>{colors.canvas-soft}</code>)、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.4xl} {spacing.lg}</code>。内部: 見出しの上に小さなモノラルのバッジ、<code>{typography.display-xl}</code> の見出し (文例、ピリオドで終わる)、<code>{typography.body-lg}</code> の本文リード、<code>button-primary</code> + <code>button-secondary</code> の CTA 行。メッシュ グラデーションは後ろにあり、バンドのほぼ上半分を占めるようにスケールされます。</li>
 </ul>
-<p>**`feature-mesh-band`** — フィーチャ コピーが上部にあるメッシュ グラデーションの大気背景をホストする 2 番目のセクション。</p>
+<p><strong><code>feature-mesh-band</code></strong> — フィーチャ コピーが上部にあるメッシュ グラデーションの大気背景をホストする 2 番目のセクション。</p>
 <ul>
-<li>背景__CODEBCK_1192___、テキスト__CODEBCK_1193___、パディング__CODEBCK_1194___。 `` のセクション見出し; ``.</li> の支持体
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.5xl} {spacing.lg}</code>。 <code>{typography.display-lg}</code> のセクション見出し; <code>{typography.body-md}</code>. の支持体
+</li></ul>
+<p><strong><code>showcase-band-light</code></strong> — ソフト キャンバス セクション (「最初のアプリを数秒でデプロイする」)。</p>
+<ul>
+<li>背景<code>{colors.canvas-soft}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.5xl} {spacing.lg}</code>.</li>
 </ul>
-<p>**`showcase-band-light`** — ソフト キャンバス セクション (「最初のアプリを数秒でデプロイする」)。</p>
+<p><strong><code>showcase-band-dark</code></strong> — 極性反転されたダーク バンド (「すべてのワークロードのコンピューティング モデル」)。</p>
 <ul>
-<li>背景__CODEBCK_1198___、テキスト__CODEBCK_1199___、パディング__CODEBCK_1200___.</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、パディング<code>{spacing.5xl} {spacing.lg}</code>。 <code>{typography.display-lg}</code> のセクション見出し (黒地に白)。多くの場合、バンドとフラッシュする<code>code-editor-mockup</code>が含まれます。</li>
 </ul>
-<p>_**`showcase-band-dark`** — 極性反転されたダーク バンド (「すべてのワークロードのコンピューティング モデル」)。</p>
+<p><strong><code>logo-strip</code></strong> — ページの上部近くにある顧客ロゴの折り返し行。</p>
 <ul>
-<li>背景__CODEBCK_1202___、テキスト__CODEBCK_1203___、パディング__CODEBCK_1204___。 `` のセクション見出し (黒地に白)。多くの場合、バンドとフラッシュする__CODEBCK_1206___が含まれます。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.body}</code>、パディング<code>{spacing.lg} {spacing.xl}</code>。ロゴは、一貫した高さでモノクロ SVG としてレンダリングされます。</li>
 </ul>
-<p>**`logo-strip`** — ページの上部近くにある顧客ロゴの折り返し行。</p>
+<p><strong><code>badge-secondary</code></strong> — 小さなインライン メタデータ ピル (「新規」、「ベータ」、「ライブ」)。</p>
 <ul>
-<li>背景__CODEBCK_1208___、テキスト__CODEBCK_1209___、パディング__CODEBCK_1210___。ロゴは、一貫した高さでモノクロ SVG としてレンダリングされます。</li>
+<li>背景<code>{colors.canvas-soft}</code>、テキスト<code>{colors.body}</code>、本文<code>{typography.caption}</code>、パディング<code>0px {spacing.xs}</code>、形状<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`badge-secondary`** — 小さなインライン メタデータ ピル (「新規」、「ベータ」、「ライブ」)。</p>
+<p><strong><code>banner-marketing</code></strong> — ページの上部にある「X の紹介」というアナウンスメント ピル。</p>
 <ul>
-<li>背景__CODEBCK_1212___、テキスト__CODEBCK_1213___、本文__CODEBCK_1214___、パディング__CODEBCK_1215___、形状__CODEBCK_1216___.</li>
+<li>背景<code>{colors.canvas-soft}</code>、テキスト<code>{colors.body}</code>、本文<code>{typography.body-sm}</code>、パディング<code>{spacing.xs} {spacing.sm}</code>、形状<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`banner-marketing`** — ページの上部にある「X の紹介」というアナウンスメント ピル。</p>
+<p><strong><code>link-inline</code></strong> — 本文のインライン リンク。</p>
 <ul>
-<li>背景__CODEBCK_1218___、テキスト__CODEBCK_1219___、本文__CODEBCK_1220___、パディング__CODEBCK_1221___、形状__CODEBCK_1222___.</li>
-</ul>
-<p>**`link-inline`** — 本文のインライン リンク。</p>
-<ul>
-<li>テキスト__CODEBCK_1224___ (``)、本文は__CODEBCK_1226___、下線付き。</li>
+<li>テキスト<code>{colors.link}</code> (<code>#0070f3</code>)、本文は<code>{typography.body-md}</code>、下線付き。</li>
 </ul>
 <h4 class="md-h4">_例 (説明)</h4>
-<p>> 自動派生キットミラー デモンストレーション サーフェス (`scripts/derive-examples-block.mjs`)。各 `ex-*` エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (`/preview-design`、__CODEBCK_1230___) は同じ 10 個のサーフェスを一貫して再スキンします。 `TO_FILL` マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
-<p>_**`ex-pricing-tier`** — デフォルトの価格帯カード。 ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
+<p>> 自動派生キットミラー デモンストレーション サーフェス (<code>scripts/derive-examples-block.mjs</code>)。各 <code>ex-*</code> エントリはブランドネイティブのプリミティブを参照するため、下流のコンシューマ (<code>/preview-design</code>、<code>/generate-kit</code>) は同じ 10 個のサーフェスを一貫して再スキンします。 <code>TO_FILL</code> マーカーはプリミティブが欠落していることを示しています — LLM 判定パスで解決されます。</p>
+<p><strong><code>ex-pricing-tier</code></strong> — デフォルトの価格帯カード。 ブランドキャンバスのような柔らかい表面を備えたフィーチャーカードクロムを再利用します。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_1234___、__CODEBCK_1235___、__CODEBCK_1236___、__CODEBCK_1237___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>borderColor</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>_**`ex-pricing-tier-featured`** — 注目/ハイライト層 — 極性反転サーフェス (ライト モードでは暗い塗りつぶし + 明るいテキスト、ダーク モードでは明るい塗りつぶし + 暗いテキスト)。</p>
+<p><strong><code>ex-pricing-tier-featured</code></strong> — 注目/ハイライト層 — 極性反転サーフェス (ライト モードでは暗い塗りつぶし + 明るいテキスト、ダーク モードでは明るい塗りつぶし + 暗いテキスト)。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_1240___、__CODEBCK_1241___、__CODEBCK_1242__HTMLTAG_808___
+<li>プロパティ: <code>backgroundColor</code>、<code>textColor</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>**`ex-product-selector`** — 含まれるもの概要カード — SaaS / B2B 業種向けに再利用されています (文字通りの製品ギャラリーではありません)。</p>
+<p><strong><code>ex-product-selector</code></strong> — 含まれるもの概要カード — SaaS / B2B 業種向けに再利用されています (文字通りの製品ギャラリーではありません)。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_1245___、__CODEBCK_1246___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>_**`ex-cart-drawer`** — サブスクリプションの概要 — SaaS / B2B 用に再利用されました (文字通りのカートではなく、アドオンごとの品目)。</p>
+<p><strong><code>ex-cart-drawer</code></strong> — サブスクリプションの概要 — SaaS / B2B 用に再利用されました (文字通りのカートではなく、アドオンごとの品目)。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_1249___、__CODEBCK_1250___、__CODEBCK_1251___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code>、<code>item-divider</code></li>
 </ul>
-<p>**`ex-app-shell-row`** — App Shell サンプル内のサイドバーのナビゲーション行。アクティブな状態では、ブランドのプライマリを指標として使用します。</p>
+<p><strong><code>ex-app-shell-row</code></strong> — App Shell サンプル内のサイドバーのナビゲーション行。アクティブな状態では、ブランドのプライマリを指標として使用します。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_1254___、__CODEBCK_1255___、__CODEBCK_1256__HTMLTAG_826___
+<li>プロパティ: <code>backgroundColor</code>、<code>activeIndicator</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>_**`ex-data-table-cell`** — デフォルトのデータテーブル th + td chrome。ヘッダーにはモノキャップの眉毛タイポグラフィが使用されています。 body は body-sm を使用します。</p>
+<p><strong><code>ex-data-table-cell</code></strong> — デフォルトのデータテーブル th + td chrome。ヘッダーにはモノキャップの眉毛タイポグラフィが使用されています。 body は body-sm を使用します。</p>
 <ul>
-<li>プロパティ: `headerBackground`、__CODEBCK_1259___、__CODEBCK_1260___、__CODEBCK_1261___、__CODEBCK_1262__HTMLTAG_832___
+<li>プロパティ: <code>headerBackground</code>、<code>headerTypography</code>、<code>bodyTypography</code>、<code>cellPadding</code>、<code>rowBorder</code></li>
 </ul>
-<p>_**`ex-auth-form-card`** — サインイン/サインアップ カード。テキスト入力プリミティブを内部に備えた機能カード クロムを再利用します。</p>
+<p><strong><code>ex-auth-form-card</code></strong> — サインイン/サインアップ カード。テキスト入力プリミティブを内部に備えた機能カード クロムを再利用します。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_1265___、__CODEBCK_1266___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>**`ex-modal-card`** — モーダル ダイアログ サーフェス — 影が高くなったフィーチャー カードと同じクロム。</p>
+<p><strong><code>ex-modal-card</code></strong> — モーダル ダイアログ サーフェス — 影が高くなったフィーチャー カードと同じクロム。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_1269___、__CODEBCK_1270___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code></li>
 </ul>
-<p>**`ex-empty-state-card`** — 空の状態のイラスト フレーム。</p>
+<p><strong><code>ex-empty-state-card</code></strong> — 空の状態のイラスト フレーム。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_1273___、__CODEBCK_1274___、__CODEBCK_1275__HTMLTAG_850___
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code>、<code>captionTypography</code></li>
 </ul>
-<p>**`ex-toast`** — トースト通知面 — フィーチャー カードの形状 + 中程度の影。</p>
+<p><strong><code>ex-toast</code></strong> — トースト通知面 — フィーチャー カードの形状 + 中程度の影。</p>
 <ul>
-<li>プロパティ: `backgroundColor`、__CODEBCK_1278___、__CODEBCK_1279___、__CODEBCK_1280___</li>
+<li>プロパティ: <code>backgroundColor</code>、<code>rounded</code>、<code>padding</code>、<code>typography</code></li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>ページ全体のプライマリ CTA 用に__CODEBCK_1281___ (``) を予約します。黒インクが変換対象です。</li>
-<li>すべてのマーケティング スケールの CTA には `` 100 ピクセルを使用し、ナビゲーション スケールのボタンには `` 6 ピクセルを使用します。 2 つの錠剤スケールは意図的に共存しています。</li>
-<li>すべての見出しを__CODEBCK_1285___ ウェイト 600、文単位、ピリオドで終了することがよくあります。積極的なネガティブな追跡も声の一部です。</li>
+<li>ページ全体のプライマリ CTA 用に<code>{colors.primary}</code> (<code>#171717</code>) を予約します。黒インクが変換対象です。</li>
+<li>すべてのマーケティング スケールの CTA には <code>{rounded.pill}</code> 100 ピクセルを使用し、ナビゲーション スケールのボタンには <code>{rounded.sm}</code> 6 ピクセルを使用します。 2 つの錠剤スケールは意図的に共存しています。</li>
+<li>すべての見出しを<code>{typography.display-*}</code> ウェイト 600、文単位、ピリオドで終了することがよくあります。積極的なネガティブな追跡も声の一部です。</li>
 <li>ブランド メッシュ グラデーションは、ヒーロー スケールでのみ雰囲気の装飾として使用します。決してアイコンに縮小したり、単色に減らしたりしないでください。</li>
 <li>_単一の重いドロップではなく、レイヤーを重ねたシャドウ (ヘアラインが差し込まれた複数の小さなオフセット)。 素材よりもブランドの格上げが落ち着いています。</li>
-<li>__CODEBCK_1286___ → `` → `` 極性反転バンドでページ サーフェスを循環します。暗い帯は深度の手がかりです。</li>
-<li>_`` / `` ですべてのコード ブロックと技術的な眉毛を設定します。 Mono はプラットフォームの声です。</li>
+<li><code>{colors.canvas-soft}</code> → <code>{colors.canvas}</code> → <code>{colors.primary}</code> 極性反転バンドでページ サーフェスを循環します。暗い帯は深度の手がかりです。</li>
+<li>_<code>{typography.code}</code> / <code>{typography.caption-mono}</code> ですべてのコード ブロックと技術的な眉毛を設定します。 Mono はプラットフォームの声です。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
@@ -653,10 +620,8 @@ __HTMLTAG_504__#### 戦略の崩壊</p>
   <div class="body-section">
     <div><h3 class="md-h3">Practical Takeaways for Designers</h3>
     <p>Studying Vercel's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Vercel applies its tokens at <a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Vercel's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Vercel applies its tokens at <a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Vercel's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Vercel applies its tokens at <a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a>.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/cursor">Cursor Design System</a></li>
@@ -664,7 +629,7 @@ __HTMLTAG_504__#### 戦略の崩壊</p>
     <li><a href="/ja/companies/mintlify">Mintlify Design System</a></li>
     <li><a href="/ja/companies/linear.app">Linear Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -687,8 +652,8 @@ __HTMLTAG_504__#### 戦略の崩壊</p>
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Vercel", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Vercel에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Vercelへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -717,8 +682,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

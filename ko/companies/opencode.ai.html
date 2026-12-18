@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/opencode.ai" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/opencode.ai" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/opencode.ai" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/opencode.ai" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/opencode.ai" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>OpenCode AI 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A terminal-native marketing system rendered entirely in Berkeley Mono — every word on the page, from the hero headline down to the footer fine print, is monospaced. The page itself reads like a manpage or a static-site README: warm cream canvas (`#fdfcfc`), nearly-black ink (`#201d1d`), 4px-radius rectangles for the few interactive elements, and bracketed `[+]`/`[-]` ASCII markers used as bullets." data-ko="완전히 Berkeley Mono로 렌더링된 터미널 기반 마케팅 시스템 — 주요 제목부터 바닥글 작은 글씨까지 페이지의 모든 단어가 고정 폭입니다. 페이지 자체는 맨페이지나 정적 사이트 README처럼 읽혀집니다. 따뜻한 크림색 캔버스(`#fdfcfc`), 거의 검정에 가까운 잉크(`#201d1d`), 몇 가지 대화형 요소에 대한 4픽셀 반경 직사각형, 글머리 기호로 사용되는 대괄호로 묶인 `[+]`/`[-]` ASCII 마커. 브랜드의 유일한 &quot;시각적 순간&quot;은 검은색 배경, 고정폭 터미널 출력, ASCII 파이프 문자 및 블록 픽셀 ASCII로 렌더링된 워드마크 등 OpenCode TUI 자체를 흉내내는 단일 어두운 영웅 카드입니다. 모든 섹션은 그림자, 그라디언트, 장식 이미지가 없고 시스템 어디에도 고정" data-ja="端末ネイティブのマーケティング システムは完全に Berkeley Mono でレンダリングされ、ヒーローの見出しからフッターの細かい文字に至るまで、ページ上のすべての単語が等幅で表示されます。ページ自体はマンページまたは静的サイトの README のように見えます。温かみのあるクリーム色のキャンバス (`#fdfcfc`)、黒に近いインク (`#201d1d`)、いくつかのインタラクティブ要素用の半径 4 ピクセルの長方形、および箇条書きとして使用される括弧で囲まれた `[+]`/`[-]` ASCII マーカーです。このブランドの唯一の「視覚的瞬間」は、OpenCode TUI 自体を模擬した 1 枚のダーク ヒーロー カードです。黒の背景、等幅のターミナル出力、ASCII パイプ文字、ブロック ピクセル ASCII としてレンダリングされたワードマークです。すべてのセクションはクリー">완전히 Berkeley Mono로 렌더링된 터미널 기반 마케팅 시스템 — 주요 제목부터 바닥글 작은 글씨까지 페이지의 모든 단어가 고정 폭입니다. 페이지 자체는 맨페이지나 정적 사이트 README처럼 읽혀집니다. 따뜻한 크림색 캔버스(`#fdfcfc`), 거의 검정에 가까운 잉크(`#201d1d`), 몇 가지 대화형 요소에 대한 4픽셀 반경 직사각형, 글머리 기호로 사용되는 대괄호로 묶인 `[+]`/`[-]` ASCII 마커. 브랜드의 유일한 "시각적 순간"은 검은색 배경, 고정폭 터미널 출력, ASCII 파이프 문자 및 블록 픽셀 ASCII로 렌더링된 워드마크 등 OpenCode TUI 자체를 흉내내는 단일 어두운 영웅 카드입니다. 모든 섹션은 그림자, 그라디언트, 장식 이미지가 없고 시스템 어디에도 고정</p>
+    <p class="desc-text" data-lang-content data-en="A terminal-native marketing system rendered entirely in Berkeley Mono — every word on the page, from the hero headline down to the footer fine print, is monospaced. The page itself reads like a manpage or a static-site README: warm cream canvas (#fdfcfc), nearly-black ink (#201d1d), 4px-radius rectangles for the few interactive elements, and bracketed [+]/[-] ASCII markers used as bullets." data-ko="완전히 Berkeley Mono로 렌더링된 터미널 기반 마케팅 시스템 — 주요 제목부터 바닥글 작은 글씨까지 페이지의 모든 단어가 고정 폭입니다. 페이지 자체는 맨페이지나 정적 사이트 README처럼 읽혀집니다. 따뜻한 크림색 캔버스(#fdfcfc), 거의 검정에 가까운 잉크(#201d1d), 몇 가지 대화형 요소에 대한 4픽셀 반경 직사각형, 글머리 기호로 사용되는 대괄호로 묶인 [+]/[-] ASCII 마커. 브랜드의 유일한 &quot;시각적 순간&quot;은 검은색 배경, 고정폭 터미널 출력, ASCII 파이프 문자 및 블록 픽셀 ASCII로 렌더링된 워드마크 등 OpenCode TUI 자체를 흉내내는 단일 어두운 영웅 카드입니다." data-ja="端末ネイティブのマーケティング システムは完全に Berkeley Mono でレンダリングされ、ヒーローの見出しからフッターの細かい文字に至るまで、ページ上のすべての単語が等幅で表示されます。ページ自体はマンページまたは静的サイトの README のように見えます。温かみのあるクリーム色のキャンバス (#fdfcfc)、黒に近いインク (#201d1d)、いくつかのインタラクティブ要素用の半径 4 ピクセルの長方形、および箇条書きとして使用される括弧で囲まれた [+]/[-] ASCII マーカーです。このブランドの唯一の「視覚的瞬間」は、OpenCode TUI 自体を模擬した 1 枚のダーク ヒーロー カードです。黒の背景、等幅のターミナル出力、ASCII パイプ文字、ブロック ピクセル ASCII としてレンダリングされたワードマークです。">완전히 Berkeley Mono로 렌더링된 터미널 기반 마케팅 시스템 — 주요 제목부터 바닥글 작은 글씨까지 페이지의 모든 단어가 고정 폭입니다. 페이지 자체는 맨페이지나 정적 사이트 README처럼 읽혀집니다. 따뜻한 크림색 캔버스(#fdfcfc), 거의 검정에 가까운 잉크(#201d1d), 몇 가지 대화형 요소에 대한 4픽셀 반경 직사각형, 글머리 기호로 사용되는 대괄호로 묶인 [+]/[-] ASCII 마커. 브랜드의 유일한 "시각적 순간"은 검은색 배경, 고정폭 터미널 출력, ASCII 파이프 문자 및 블록 픽셀 ASCII로 렌더링된 워드마크 등 OpenCode TUI 자체를 흉내내는 단일 어두운 영웅 카드입니다.</p>
   </div>
 </header>
 
@@ -281,296 +286,272 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
-<p>OpenCode의 마케팅 사이트는 완전히 Berkeley Mono로 렌더링됩니다. 38px 영웅 헤드라인부터 14px 바닥글 작은 글씨까지 페이지의 모든 단어가 동일한 고정폭 문자에 표시됩니다. 시각적 아이덴티티는 단일 인쇄상의 결정에서 비롯됩니다. 페이지는 맨페이지나 정적 사이트 README처럼 읽혀지며, 괄호 안의 `[+]` / `[-]` / `[x]` 아이콘이나 글머리 기호 대신 사용되는 ASCII 마커와 탐색 상단에 블록 픽셀 ASCII 아트로 렌더링된 워드마크로 완성됩니다. 어디에도 산세리프가 없고, 표시면도, 이탤릭체도, 장식 장식도 없습니다. 이 시스템은 현대 해상도로 렌더링된 1990년대 `whatis` 페이지와는 하나의 글꼴과 하나의 무게입니다.</p>
-<p>크롬은 소박합니다. 따뜻한 크림색 캔버스(`` — `` 희미한 홍조 포함), 검정색에 가까운 잉크(`` — ``), 본문, 메타데이터 및 비활성화된 텍스트를 위한 4단계 중성 회색 사다리입니다. 카드는 솟아오른 표면으로 존재하지 않습니다. 섹션은 ``(96px) 공간을 사이에 두고 캔버스에 직접 놓여 있는 가는 경계의 텍스트 블록(`` 1px)일 뿐입니다. 전체 시스템의 단일 "시각적" 순간은 OpenCode TUI 자체를 흉내내는 풀 블리드 다크 히어로 카드(`` — 실제 검정색에 가까운)입니다. 즉, `tab` / `ctrl-p` 키 바인딩 힌트가 있는 터미널 프레임, "빌드" 명령줄 및 픽셀 블록 ASCII 제목으로 렌더링된 OpenCode 워드마크입니다.</p>
-<p>의미 체계 팔레트는 브랜드 마케팅 사이트에서는 일반적이지 않습니다. 전체 Apple 휴먼 인터페이스 지침 악센트 램프를 제공합니다 — `` (Apple Blue ``), `` (``), `` (_``), `` (``) 및 해당 호버/활성 심화 — 마케팅 표면 자체는 다크 히어로 TUI 모형에서 구문 강조 표시로 이러한 색상만 사용하더라도 마찬가지입니다. 더 넓은 팔레트는 제품 내 TUI에 속합니다. 마케팅 페이지는 대부분 흑백으로 유지됩니다.</p>
-<p>**주요 특성:**</p>
+<p>OpenCode의 마케팅 사이트는 완전히 Berkeley Mono로 렌더링됩니다. 38px 영웅 헤드라인부터 14px 바닥글 작은 글씨까지 페이지의 모든 단어가 동일한 고정폭 문자에 표시됩니다. 시각적 아이덴티티는 단일 인쇄상의 결정에서 비롯됩니다. 페이지는 맨페이지나 정적 사이트 README처럼 읽혀지며, 괄호 안의 <code>[+]</code> / <code>[-]</code> / <code>[x]</code> 아이콘이나 글머리 기호 대신 사용되는 ASCII 마커와 탐색 상단에 블록 픽셀 ASCII 아트로 렌더링된 워드마크로 완성됩니다. 어디에도 산세리프가 없고, 표시면도, 이탤릭체도, 장식 장식도 없습니다. 이 시스템은 현대 해상도로 렌더링된 1990년대 <code>whatis</code> 페이지와는 하나의 글꼴과 하나의 무게입니다.</p>
+<p>크롬은 소박합니다. 따뜻한 크림색 캔버스(<code>{colors.canvas}</code> — <code>#fdfcfc</code> 희미한 홍조 포함), 검정색에 가까운 잉크(<code>{colors.ink}</code> — <code>#201d1d</code>), 본문, 메타데이터 및 비활성화된 텍스트를 위한 4단계 중성 회색 사다리입니다. 카드는 솟아오른 표면으로 존재하지 않습니다. 섹션은 <code>{colors.hairline}</code>(96px) 공간을 사이에 두고 캔버스에 직접 놓여 있는 가는 경계의 텍스트 블록(<code>{spacing.section}</code> 1px)일 뿐입니다. 전체 시스템의 단일 "시각적" 순간은 OpenCode TUI 자체를 흉내내는 풀 블리드 다크 히어로 카드(<code>{colors.surface-dark}</code> — 실제 검정색에 가까운)입니다. 즉, <code>tab</code> / <code>ctrl-p</code> 키 바인딩 힌트가 있는 터미널 프레임, "빌드" 명령줄 및 픽셀 블록 ASCII 제목으로 렌더링된 OpenCode 워드마크입니다.</p>
+<p>의미 체계 팔레트는 브랜드 마케팅 사이트에서는 일반적이지 않습니다. 전체 Apple 휴먼 인터페이스 지침 악센트 램프를 제공합니다 — <code>{colors.accent}</code> (Apple Blue <code>#007aff</code>), <code>{colors.danger}</code> (<code>#ff3b30</code>), <code>{colors.warning}</code> (_<code>#ff9f0a</code>), <code>{colors.success}</code> (<code>#30d158</code>) 및 해당 호버/활성 심화 — 마케팅 표면 자체는 다크 히어로 TUI 모형에서 구문 강조 표시로 이러한 색상만 사용하더라도 마찬가지입니다. 더 넓은 팔레트는 제품 내 TUI에 속합니다. 마케팅 페이지는 대부분 흑백으로 유지됩니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
 <li>모든 텍스트 역할에 100% Berkeley Mono 타이포그래피 — 크롬 어디에도 산세리프 대체가 없습니다</li>
-<li>따뜻한 크림 ``(#fdfcfc)을 유일한 본문 배경으로 - 섹션 전체에 걸쳐 표면 교대 없음</li>
-<li>영웅 TUI 모형 전용으로 예약된 단일 어두운 표면(`` — #201d1d)</li>
-모든 대화형 요소의 _<li>4픽셀 반경(``) 섹션 자체는 1px 가는 선으로 둘러싸인 날카로운 직사각형입니다</li>
-<li>기능 목록 및 FAQ 행에서 글머리 기호 문자로 사용되는 ASCII 괄호 마커(`[+]`, `[-]`, `[x]`)</li>
+<li>따뜻한 크림 <code>{colors.canvas}</code>(#fdfcfc)을 유일한 본문 배경으로 - 섹션 전체에 걸쳐 표면 교대 없음</li>
+<li>영웅 TUI 모형 전용으로 예약된 단일 어두운 표면(<code>{colors.surface-dark}</code> — #201d1d)
+모든 대화형 요소의 _</li><li>4픽셀 반경(<code>{rounded.sm}</code>) 섹션 자체는 1px 가는 선으로 둘러싸인 날카로운 직사각형입니다</li>
+<li>기능 목록 및 FAQ 행에서 글머리 기호 문자로 사용되는 ASCII 괄호 마커(<code>[+]</code>, <code>[-]</code>, <code>[x]</code>)</li>
 <li>기본 탐색 메뉴와 영웅 TUI 내부의 블록 픽셀 ASCII 워드마크 — 브랜드 아이덴티티는 자체 ASCII 아트입니다</li>
-<li>96px `` 장식 구분선 없이 모든 섹션 사이에 리듬이 있어야 합니다. 얇은 1픽셀만 `` 규칙으로 콘텐츠 블록을 구분합니다</li>
+<li>96px <code>{spacing.section}</code> 장식 구분선 없이 모든 섹션 사이에 리듬이 있어야 합니다. 얇은 1픽셀만 <code>{colors.hairline}</code> 규칙으로 콘텐츠 블록을 구분합니다</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> **소스 페이지:** `/`(홈), `/zen`, `/enterprise`. 크롬 팔레트는 세 가지 모두 동일합니다.</p>
+<p>> <strong>소스 페이지:</strong> <code>/</code>(홈), <code>/zen</code>, <code>/enterprise</code>. 크롬 팔레트는 세 가지 모두 동일합니다.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**잉크** (`` / `` — ``): 브랜드의 유일한 "색상"입니다. 헤드라인, 본문 텍스트, 기본 CTA 채우기, 탐색 링크 및 모든 단색 아이콘. 따뜻한 크림색 캔버스에 활자 가독성을 유지하기 위해 순수 검정색이 아닌 거의 검정색을 브랜드 색상으로 취급합니다.</li>
-<li>**잉크 깊이**(`` — ``): 기본 CTA의 누름 상태입니다. 캔버스의 따뜻한 색감과 어울리는 희미한 붉은색을 띠고 있습니다.</li>
-<li>**크림** (`` — ``): 브랜드의 시그니처 따뜻한 화이트 색상. 모든 페이지 본문, 모든 카드 표면, 기본 텍스트 색상 및 어두운 ASCII 워드마크 채우기에 사용됩니다.</li>
+<li><strong>잉크</strong> (<code>{colors.primary}</code> / <code>{colors.ink}</code> — <code>#201d1d</code>): 브랜드의 유일한 "색상"입니다. 헤드라인, 본문 텍스트, 기본 CTA 채우기, 탐색 링크 및 모든 단색 아이콘. 따뜻한 크림색 캔버스에 활자 가독성을 유지하기 위해 순수 검정색이 아닌 거의 검정색을 브랜드 색상으로 취급합니다.</li>
+<li><strong>잉크 깊이</strong>(<code>{colors.ink-deep}</code> — <code>#0f0000</code>): 기본 CTA의 누름 상태입니다. 캔버스의 따뜻한 색감과 어울리는 희미한 붉은색을 띠고 있습니다.</li>
+<li><strong>크림</strong> (<code>{colors.canvas}</code> — <code>#fdfcfc</code>): 브랜드의 시그니처 따뜻한 화이트 색상. 모든 페이지 본문, 모든 카드 표면, 기본 텍스트 색상 및 어두운 ASCII 워드마크 채우기에 사용됩니다.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스 크림**(`` — ``): 모든 페이지 본문, 모든 카드.</li>
-<li>**부드러운 표면** (`` — ``): 텍스트 입력 기본 배경, 추천 행 채우기, 교대 행 색조.</li>
-<li>**Surface Card** (`` — ``): 설치 조각 알약, 비활성화된 단추 채우기, 약간 높은 섹션 행.</li>
-<li>**서피스 다크**(`` — ``): 히어로 TUI 모형 배경과 홈 페이지의 어두운 CTA 알약입니다. ``과 동일 — 브랜드는 텍스트와 어두운 표면 모두에 검정색에 가까운 색상을 사용합니다.</li>
-<li>**Surface Dark Elevated** (`` — ``): Hero TUI 모형 내부의 프롬프트 행으로, 어두운 표면 자체보다 한 단계 더 밝습니다.</li>
-<li>**가는 선** (`` — `rgba(15,0,0,0.12)`): 1px 섹션 구분선. 반투명한 따뜻한 틴트가 크림색 캔버스의 언더톤과 잘 어울립니다.</li>
-<li>**헤어라인 강력** (`` — ``): 탭 스트립의 하단 룰 및 더욱 강력한 인라인 구분선.</li>
+<li><strong>캔버스 크림</strong>(<code>{colors.canvas}</code> — <code>#fdfcfc</code>): 모든 페이지 본문, 모든 카드.</li>
+<li><strong>부드러운 표면</strong> (<code>{colors.surface-soft}</code> — <code>#f8f7f7</code>): 텍스트 입력 기본 배경, 추천 행 채우기, 교대 행 색조.</li>
+<li><strong>Surface Card</strong> (<code>{colors.surface-card}</code> — <code>#f1eeee</code>): 설치 조각 알약, 비활성화된 단추 채우기, 약간 높은 섹션 행.</li>
+<li><strong>서피스 다크</strong>(<code>{colors.surface-dark}</code> — <code>#201d1d</code>): 히어로 TUI 모형 배경과 홈 페이지의 어두운 CTA 알약입니다. <code>{colors.ink}</code>과 동일 — 브랜드는 텍스트와 어두운 표면 모두에 검정색에 가까운 색상을 사용합니다.</li>
+<li><strong>Surface Dark Elevated</strong> (<code>{colors.surface-dark-elevated}</code> — <code>#302c2c</code>): Hero TUI 모형 내부의 프롬프트 행으로, 어두운 표면 자체보다 한 단계 더 밝습니다.</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — <code>rgba(15,0,0,0.12)</code>): 1px 섹션 구분선. 반투명한 따뜻한 틴트가 크림색 캔버스의 언더톤과 잘 어울립니다.</li>
+<li><strong>헤어라인 강력</strong> (<code>{colors.hairline-strong}</code> — <code>#646262</code>): 탭 스트립의 하단 룰 및 더욱 강력한 인라인 구분선.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크**(`` — ``): 헤드라인, 본문 텍스트, 기본 탐색 링크, 밝은 표면의 버튼 텍스트.</li>
-<li>**차콜**(`` — ``): 순수 잉크가 너무 무거워서 미묘하게 부드러운 바디.</li>
-<li>**본문**(`` — ``): 기본 단락 텍스트 및 FAQ 답변</li>
-<li>**음소거**(`` — ``): 탭 레이블(기본 상태), 메타데이터, 바닥글 링크 텍스트, 목록 내 보조 주석.</li>
-<li>**스톤** (`` — ``): 최소 강조 유틸리티 텍스트, 이동 경로 구분 기호.</li>
-<li>**Ash** (`` — ``): 어두운 TUI 모형에서 텍스트 및 보조 주석이 비활성화되었으며 TUI 모형 보조 색상도 사용되었습니다.</li>
+<li><strong>잉크</strong>(<code>{colors.ink}</code> — <code>#201d1d</code>): 헤드라인, 본문 텍스트, 기본 탐색 링크, 밝은 표면의 버튼 텍스트.</li>
+<li><strong>차콜</strong>(<code>{colors.charcoal}</code> — <code>#302c2c</code>): 순수 잉크가 너무 무거워서 미묘하게 부드러운 바디.</li>
+<li><strong>본문</strong>(<code>{colors.body}</code> — <code>#424245</code>): 기본 단락 텍스트 및 FAQ 답변</li>
+<li><strong>음소거</strong>(<code>{colors.mute}</code> — <code>#646262</code>): 탭 레이블(기본 상태), 메타데이터, 바닥글 링크 텍스트, 목록 내 보조 주석.</li>
+<li><strong>스톤</strong> (<code>{colors.stone}</code> — <code>#6e6e73</code>): 최소 강조 유틸리티 텍스트, 이동 경로 구분 기호.</li>
+<li><strong>Ash</strong> (<code>{colors.ash}</code> — <code>#9a9898</code>): 어두운 TUI 모형에서 텍스트 및 보조 주석이 비활성화되었으며 TUI 모형 보조 색상도 사용되었습니다.</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <p>전체 Apple 휴먼 인터페이스 지침 의미 램프가 시스템과 함께 제공됩니다. 마케팅 페이지에서 이러한 색상은 주로 Hero TUI 모형 내부에 구문 강조 표시로 나타납니다. 제품 내 TUI에서는 일반적인 의미를 갖습니다.</p>
 <ul>
-<li>**악센트** (`` — ``): 기본 정보 신호, 제품 내 링크 색상, TUI 명령 강조 표시.</li>
-<li>**악센트 호버**(`` — ``): 정보 링크를 눌렀습니다.</li>
-<li>**액센트 활성**(`` — ``): 깊게 눌러진 정보 상태.</li>
-<li>**위험**(`` — ``): 파괴적인 확인, 오류 상태.</li>
-<li>**위험 호버**(`` — ``): 누르면 파괴적입니다.</li>
-<li>**위험 활성**(`` — ``): 깊게 눌러 파괴적입니다.</li>
-<li>**경고** (`` — ``): 주의 문구.</li>
-<li>**호버 경고**(`` — ``): 주의를 누르세요.</li>
-<li>**경고 활성**(`` — ``): 깊은 주의가 필요합니다.</li>
-<li>**성공**(`` — ``): 긍정적인 확인, TUI 내 성공 표시기.</li>
+<li><strong>악센트</strong> (<code>{colors.accent}</code> — <code>#007aff</code>): 기본 정보 신호, 제품 내 링크 색상, TUI 명령 강조 표시.</li>
+<li><strong>악센트 호버</strong>(<code>{colors.accent-hover}</code> — <code>#0056b3</code>): 정보 링크를 눌렀습니다.</li>
+<li><strong>액센트 활성</strong>(<code>{colors.accent-active}</code> — <code>#004085</code>): 깊게 눌러진 정보 상태.</li>
+<li><strong>위험</strong>(<code>{colors.danger}</code> — <code>#ff3b30</code>): 파괴적인 확인, 오류 상태.</li>
+<li><strong>위험 호버</strong>(<code>{colors.danger-hover}</code> — <code>#d70015</code>): 누르면 파괴적입니다.</li>
+<li><strong>위험 활성</strong>(<code>{colors.danger-active}</code> — <code>#a50011</code>): 깊게 눌러 파괴적입니다.</li>
+<li><strong>경고</strong> (<code>{colors.warning}</code> — <code>#ff9f0a</code>): 주의 문구.</li>
+<li><strong>호버 경고</strong>(<code>{colors.warning-hover}</code> — <code>#cc7f08</code>): 주의를 누르세요.</li>
+<li><strong>경고 활성</strong>(<code>{colors.warning-active}</code> — <code>#995f06</code>): 깊은 주의가 필요합니다.</li>
+<li><strong>성공</strong>(<code>{colors.success}</code> — <code>#30d158</code>): 긍정적인 확인, TUI 내 성공 표시기.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>**Berkeley Mono**는 시스템의 모든 텍스트 역할에 사용되는 독점적인 고정 폭 문자입니다. 가중치 400(일반), 500(중간) 및 700(굵게)을 전달하며 긴 고정 폭 스택(IBM Plex Mono → ui-monospace → SFMono-Regular → Menlo → Monaco → Consolas → Liberation Mono → Courier New)을 통해 폴백됩니다.</p>
+<p><strong>Berkeley Mono</strong>는 시스템의 모든 텍스트 역할에 사용되는 독점적인 고정 폭 문자입니다. 가중치 400(일반), 500(중간) 및 700(굵게)을 전달하며 긴 고정 폭 스택(IBM Plex Mono → ui-monospace → SFMono-Regular → Menlo → Monaco → Consolas → Liberation Mono → Courier New)을 통해 폴백됩니다.</p>
 <p>단일 글꼴 결정은 브랜드입니다. 표시 면, 본문 산세, 이탤릭체 대안이 없으며 비례 글꼴로 대체되는 곳도 없습니다. 심지어 법적 저작권 행에서도 14px의 Berkeley Mono를 사용합니다. 이는 마케팅 도구 카테고리의 모든 사이트 중 가장 공격적인 인쇄상의 제한입니다. OpenCode의 정체성은 "마케팅 페이지는 매뉴얼 페이지입니다."</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 38px | 700 | 1.5 | 0 | 히어로 헤드라인("오픈소스 AI 코딩 에이전트") |</p>
-<p>| _`` | 16px | 700 | 1.5 | 0 | 섹션 라벨("OpenCode란 무엇입니까?", "FAQ", "개인정보 보호를 최우선으로 구축됨") |</p>
-<p>| _`` | 16px | 400 | 1.5 | 0 | 본문 문구, 단락 텍스트, 목록 행 텍스트, 설치 스니펫 코드 |</p>
-<p>| _`` | 16px | 500 | 1.5 | 0 | 인라인 강조, 기본 탐색 링크, 탭 레이블 활성화 |</p>
-<p>| _`` | 16px | 500 | 1 | 0 | 숨 쉴 공간 없이 렌더링된 컴팩트 라벨 |</p>
-<p>| _`` | 16px | 400 | 1.5 | 0 | 본문 산문의 인라인 앵커 링크 |</p>
-<p>| _`` | 16px | 500 | 2 | 0 | 시스템 전체의 모든 버튼 라벨 |</p>
-<p>| _`` | 14px | 400 | 2 | 0 | 바닥글 링크 텍스트, 배지 라벨, 저작권 행, 차트 캡션 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xl}</code></td><td>38px</td><td>700</td><td>1.5</td><td>0</td><td>히어로 헤드라인("오픈소스 AI 코딩 에이전트")</td></tr><tr><td>_<code>{typography.heading-md}</code></td><td>16px</td><td>700</td><td>1.5</td><td>0</td><td>섹션 라벨("OpenCode란 무엇입니까?", "FAQ", "개인정보 보호를 최우선으로 구축됨")</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>본문 문구, 단락 텍스트, 목록 행 텍스트, 설치 스니펫 코드</td></tr><tr><td>_<code>{typography.body-strong}</code></td><td>16px</td><td>500</td><td>1.5</td><td>0</td><td>인라인 강조, 기본 탐색 링크, 탭 레이블 활성화</td></tr><tr><td>_<code>{typography.body-tight}</code></td><td>16px</td><td>500</td><td>1</td><td>0</td><td>숨 쉴 공간 없이 렌더링된 컴팩트 라벨</td></tr><tr><td>_<code>{typography.link-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>본문 산문의 인라인 앵커 링크</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>16px</td><td>500</td><td>2</td><td>0</td><td>시스템 전체의 모든 버튼 라벨</td></tr><tr><td>_<code>{typography.caption-md}</code></td><td>14px</td><td>400</td><td>2</td><td>0</td><td>바닥글 링크 텍스트, 배지 라벨, 저작권 행, 차트 캡션</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <p>계층 구조는 거의 전적으로 단일 면의 크기와 무게 대비로 구성됩니다. 디스플레이 헤드라인(38px/700)과heading-md 라벨(16px/700)은 가중치를 공유합니다. 차이점은 단지 크기일 뿐입니다. 본문과 링크는 크기, 무게, 줄 높이를 공유하며 문맥에 의해서만 구별됩니다. 버튼은 의도적으로 높은 선 높이(2.0)를 가지므로 라벨은 반경 4px 직사각형 내부에 차분한 간격으로 배치되어 있습니다.</p>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
 <p>Berkeley Mono는 유료 상용 글꼴입니다. 신체 크기에서 ~3% 이내의 수치를 근사화하는 오픈 소스 대체물:</p>
 <ul>
-<li>**JetBrains Mono** — 획 대비와 x 높이가 가장 근접하게 일치합니다. 무게 400/500/700으로 쌍을 이룹니다.</li>
-<li>**IBM Plex Mono** — 문서화된 글꼴 스택의 공식적인 보조 대체입니다. 약간 더 열린 카운터가 있지만 줄 높이 동작과 일치합니다.</li>
-<li>**Geist Mono** — 비슷한 기하학적 구조를 지닌 현대적인 대안입니다.</li>
+<li><strong>JetBrains Mono</strong> — 획 대비와 x 높이가 가장 근접하게 일치합니다. 무게 400/500/700으로 쌍을 이룹니다.</li>
+<li><strong>IBM Plex Mono</strong> — 문서화된 글꼴 스택의 공식적인 보조 대체입니다. 약간 더 열린 카운터가 있지만 줄 높이 동작과 일치합니다.</li>
+<li><strong>Geist Mono</strong> — 비슷한 기하학적 구조를 지닌 현대적인 대안입니다.</li>
 </ul>
-<p>대체 시 본문에는 `lineHeight: 1.5`, 버튼에는 `lineHeight: 2`을 유지하여 줄 높이 동작이 유지됩니다. 가중치 조정은 거의 필요하지 않습니다.</p>
+<p>대체 시 본문에는 <code>lineHeight: 1.5</code>, 버튼에는 <code>lineHeight: 2</code>을 유지하여 줄 높이 동작이 유지됩니다. 가중치 조정은 거의 필요하지 않습니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위:** 8px(인라인 간격이 좁은 경우 더 미세한 1/2/4px 단계 사용 가능).</li>
-<li>**토큰(머리말):** ``(1px) · ``(4px) · ``(8px) · ``(12px) · ``(16px) · ``(24px) · ``(32px) · ``(96px).</li>
-<li>**범용 섹션 리듬:** 세트의 모든 페이지는 주요 콘텐츠 블록 사이의 수직 간격으로 ``(96px)을 사용합니다. 이는 시스템에서 가장 큰 간격 토큰이며 집, `/zen` 및 `/enterprise` 페이지 전체에서 지배적인 레이아웃 큐입니다.</li>
-<li>**섹션 내부 패딩:** 섹션 내부의 콘텐츠 행은 가로 패딩 없이 ``(16px) 세로로 배치됩니다. 텍스트는 섹션의 왼쪽 가장자리에서 같은 높이로 시작됩니다.</li>
+<li><strong>기본 단위:</strong> 8px(인라인 간격이 좁은 경우 더 미세한 1/2/4px 단계 사용 가능).</li>
+<li><strong>토큰(머리말):</strong> <code>{spacing.xxs}</code>(1px) · <code>{spacing.xs}</code>(4px) · <code>{spacing.sm}</code>(8px) · <code>{spacing.md}</code>(12px) · <code>{spacing.lg}</code>(16px) · <code>{spacing.xl}</code>(24px) · <code>{spacing.xxl}</code>(32px) · <code>{spacing.section}</code>(96px).</li>
+<li><strong>범용 섹션 리듬:</strong> 세트의 모든 페이지는 주요 콘텐츠 블록 사이의 수직 간격으로 <code>{spacing.section}</code>(96px)을 사용합니다. 이는 시스템에서 가장 큰 간격 토큰이며 집, <code>/zen</code> 및 <code>/enterprise</code> 페이지 전체에서 지배적인 레이아웃 큐입니다.</li>
+<li><strong>섹션 내부 패딩:</strong> 섹션 내부의 콘텐츠 행은 가로 패딩 없이 <code>{spacing.lg}</code>(16px) 세로로 배치됩니다. 텍스트는 섹션의 왼쪽 가장자리에서 같은 높이로 시작됩니다.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
-<li>**최대 너비:** 본문 섹션의 콘텐츠 열 ~960px; 다크 히어로 TUI 모형은 외부 ~1100픽셀 콘텐츠 프레임 내에서 풀블리드됩니다.</li>
-<li>**2열 분할:** `/enterprise` 왼쪽 텍스트 블록(너비 ~360px)과 오른쪽 정렬 양식 열(너비 ~480px)을 연결합니다. 홈페이지는 단일 열 읽기입니다.</li>
-<li>**바닥글:** 데스크탑의 5업 수평 링크 행(GitHub/Docs/Changelog/Discord/X), 태블릿에서는 2업, 모바일에서는 1업으로 축소됩니다.</li>
+<li><strong>최대 너비:</strong> 본문 섹션의 콘텐츠 열 ~960px; 다크 히어로 TUI 모형은 외부 ~1100픽셀 콘텐츠 프레임 내에서 풀블리드됩니다.</li>
+<li><strong>2열 분할:</strong> <code>/enterprise</code> 왼쪽 텍스트 블록(너비 ~360px)과 오른쪽 정렬 양식 열(너비 ~480px)을 연결합니다. 홈페이지는 단일 열 읽기입니다.</li>
+<li><strong>바닥글:</strong> 데스크탑의 5업 수평 링크 행(GitHub/Docs/Changelog/Discord/X), 태블릿에서는 2업, 모바일에서는 1업으로 축소됩니다.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
-<p>공백은 구조적이고 관대합니다. 섹션은 사이에 장식 구분선 없이 96px 떨어져 있습니다. `` 1px 규칙이 유일한 분리 신호입니다. 섹션 내부의 콘텐츠는 내부 들여쓰기 없이 열 가장자리에 맞춰 왼쪽에 배치됩니다. 글머리 기호는 들여쓰기 기반 레이아웃 대신 ASCII 대괄호 접두어(`[+]` / `[-]`)를 사용합니다. 그 결과 스타일이 지정된 마케팅 레이아웃이 아닌 인쇄된 코드 목록처럼 느껴지는 페이지가 탄생했습니다.</p>
+<p>공백은 구조적이고 관대합니다. 섹션은 사이에 장식 구분선 없이 96px 떨어져 있습니다. <code>{colors.hairline}</code> 1px 규칙이 유일한 분리 신호입니다. 섹션 내부의 콘텐츠는 내부 들여쓰기 없이 열 가장자리에 맞춰 왼쪽에 배치됩니다. 글머리 기호는 들여쓰기 기반 레이아웃 대신 ASCII 대괄호 접두어(<code>[+]</code> / <code>[-]</code>)를 사용합니다. 그 결과 스타일이 지정된 마케팅 레이아웃이 아닌 인쇄된 코드 목록처럼 느껴지는 페이지가 탄생했습니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0 - 플랫 | 테두리 없음, 그림자 없음 | 본문 섹션, 목록 행, 주요 텍스트 블록, 바닥글에 대한 기본값 |</p>
-<p>| 1 - 가는선 규칙 | 1px 단색 ``(반투명 따뜻한 색조) | 주요 콘텐츠 블록 사이의 섹션 구분선 |</p>
-<p>| 2 - 헤어라인이 강함 | 1px 솔리드 `` | 탭 스트립 하단 규칙, 목록 내 강조 구분선 |</p>
-<p>| 3 — 반전된 어두운 | _`` 채우기 | Hero TUI 모형, 어두운 CTA 알약 - 시스템의 유일한 "높은" 표면은 그림자가 아닌 색상을 사용합니다 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0 - 플랫</td><td>테두리 없음, 그림자 없음</td><td>본문 섹션, 목록 행, 주요 텍스트 블록, 바닥글에 대한 기본값</td></tr><tr><td>1 - 가는선 규칙</td><td>1px 단색 <code>{colors.hairline}</code>(반투명 따뜻한 색조)</td><td>주요 콘텐츠 블록 사이의 섹션 구분선</td></tr><tr><td>2 - 헤어라인이 강함</td><td>1px 솔리드 <code>{colors.hairline-strong}</code></td><td>탭 스트립 하단 규칙, 목록 내 강조 구분선</td></tr><tr><td>3 — 반전된 어두운</td><td>_<code>{colors.surface-dark}</code> 채우기</td><td>Hero TUI 모형, 어두운 CTA 알약 - 시스템의 유일한 "높은" 표면은 그림자가 아닌 색상을 사용합니다</td></tr></tbody></table>
 <p>시스템에 그림자가 없습니다. 아무것도 떠오르지 않고, 아무것도 뜨지 않습니다. 요소가 다른 요소 "위"로 등록되는 유일한 방법은 영웅 모형에 사용되는 어두운 표면입니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <p>깊이는 CSS 효과가 아닌 타이포그래피 밀도와 단일 어두운 TUI 모형에서 비롯됩니다.</p>
 <ul>
-<li>**ASCII 블록 픽셀 워드마크** — 기본 탐색 및 영웅 TUI 모형의 중심으로 사용되는 고정폭 문자 셀의 5행 블록으로 렌더링된 OpenCode 브랜드 이름입니다.</li>
-<li>**Hero TUI 모형** — 가짜 터미널 인터페이스가 포함된 풀 블리드 `` 직사각형: ASCII 워드마크, 빌드 명령줄을 표시하는 `tui-prompt-row`, 하단의 ``에 있는 `tab switch agent` / `ctrl-p commands` 키 바인딩 힌트 가장자리.</li>
-<li>**차트 타일** — 홈 페이지의 "오픈 소스 AI 코딩 에이전트" 통계 블록 내에 세 개의 얇은 선 ASCII 차트가 있으며, 크림색 캔버스에 대한 ``의 추상 점선/희소선 플롯이 있습니다. 캡션은 ``(`Fig 1. 150K GitHub Stars`, `Fig 2. 850 Contributors`, `Fig 3. 6.5M Monthly Devs`) 아래에 있습니다.</li>
+<li><strong>ASCII 블록 픽셀 워드마크</strong> — 기본 탐색 및 영웅 TUI 모형의 중심으로 사용되는 고정폭 문자 셀의 5행 블록으로 렌더링된 OpenCode 브랜드 이름입니다.</li>
+<li><strong>Hero TUI 모형</strong> — 가짜 터미널 인터페이스가 포함된 풀 블리드 <code>{colors.surface-dark}</code> 직사각형: ASCII 워드마크, 빌드 명령줄을 표시하는 <code>tui-prompt-row</code>, 하단의 에 있는 <code>tab switch agent</code> / <code>ctrl-p commands</code> 키 바인딩 힌트 가장자리.</li>
+<li><strong>차트 타일</strong> — 홈 페이지의 "오픈 소스 AI 코딩 에이전트" 통계 블록 내에 세 개의 얇은 선 ASCII 차트가 있으며, 크림색 캔버스에 대한 , <code>{colors.ash}</code><code>{colors.body}</code>의 추상 점선/희소선 플롯이 있습니다. 캡션은 <code>{typography.caption-md}</code>(<code>Fig 1. 150K GitHub Stars</code>, <code>Fig 2. 850 Contributors</code>, <code>Fig 3. 6.5M Monthly Devs</code>) 아래에 있습니다.</li>
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 0픽셀 | 섹션, 히어로 TUI 모형, 기본 탐색, 바닥글, 목록 행 — 버튼이 아닌 모든 컨테이너 |</p>
-<p>| _`` | 4픽셀 | 모든 대화형 요소 — 기본 CTA, 보조 CTA, 텍스트 입력, 설치 스니펫, 배지, 프롬프트 행 |</p>
-<p>| _`` | 9999px | 회원평가의 아바타 서클 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>섹션, 히어로 TUI 모형, 기본 탐색, 바닥글, 목록 행 — 버튼이 아닌 모든 컨테이너</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>4픽셀</td><td>모든 대화형 요소 — 기본 CTA, 보조 CTA, 텍스트 입력, 설치 스니펫, 배지, 프롬프트 행</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>회원평가의 아바타 서클</td></tr></tbody></table>
 <p>반경 어휘는 두 가지 값입니다. 즉, 대화형 요소의 경우 4px이고 그 밖의 모든 요소의 경우 0px입니다. 회원평가 행의 아바타 원은 시스템에서 유일하게 완전한 요소입니다.</p>
 <h4 class="md-h4">사진 기하학</h4>
 <p>사진이 없습니다. 시각적 요소는 다음으로 제한됩니다.</p>
 <ul>
-<li>**탐색 및 Hero TUI 모형의 ASCII 블록 픽셀 워드마크**.</li>
-<li>**stat-block 섹션 내부의 인라인 ASCII 차트** — 특정 데이터 포인트가 없는 추상 희소선 및 점선 플롯.</li>
-<li>**아바타 도트**(~32px) `/zen`의 평가 행 내부 — ``의 평면 색상 원.</li>
-<li>**제품 내 아이콘**(kbd, A+, ⊕, ↻, K, Z)은 비트맵이나 SVG가 아닌 작은 고정 폭 문자 모양으로 렌더링됩니다.</li>
+<li><strong>탐색 및 Hero TUI 모형의 ASCII 블록 픽셀 워드마크</strong>.</li>
+<li><strong>stat-block 섹션 내부의 인라인 ASCII 차트</strong> — 특정 데이터 포인트가 없는 추상 희소선 및 점선 플롯.</li>
+<li><strong>아바타 도트</strong>(~32px) <code>/zen</code>의 평가 행 내부 — <code>{rounded.full}</code>의 평면 색상 원.</li>
+<li><strong>제품 내 아이콘</strong>(kbd, A+, ⊕, ↻, K, Z)은 비트맵이나 SVG가 아닌 작은 고정 폭 문자 모양으로 렌더링됩니다.</li>
 </ul>
 <h3 class="md-h3">구성요소</h3>
-<p>> 시스템 정책에 따라 **호버 상태가 문서화되지 않았습니다**. 각 사양에는 기본 및 활성/누름만 포함됩니다.</p>
+<p>> 시스템 정책에 따라 <strong>호버 상태가 문서화되지 않았습니다</strong>. 각 사양에는 기본 및 활성/누름만 포함됩니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 범용 OpenCode CTA</p>
+<p><strong><code>button-primary</code></strong> — 범용 OpenCode CTA</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `4px 20px`, 높이 ~36px, 반올림 ``(4px).</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button-md}</code>, 패딩 <code>4px 20px</code>, 높이 ~36px, 반올림 <code>{rounded.sm}</code>(4px).</li>
 <li>"다운로드"(상위 탐색), "Zen 시작하기", "보내기"(기업 문의 양식), "구독"(뉴스레터 바닥글), "문서 읽기 →"에 사용됩니다.</li>
-<li>누른 상태는 `button-primary-active`에 있습니다 — 배경은 ``으로 떨어집니다.</li>
+<li>누른 상태는 <code>button-primary-active</code>에 있습니다 — 배경은 <code>{colors.ink-deep}</code>으로 떨어집니다.</li>
 </ul>
-<p>**`button-secondary`** — 설명된 대안</p>
+<p><strong><code>button-secondary</code></strong> — 설명된 대안</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 1px 실선 `` 테두리, 유형 ``, 패딩 `4px 20px`, 둥근 ``.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 1px 실선 <code>{colors.hairline-strong}</code> 테두리, 유형 <code>{typography.button-md}</code>, 패딩 <code>4px 20px</code>, 둥근 <code>{rounded.sm}</code>.</li>
 <li>낮은 강조 CTA — 두 작업이 쌍을 이루는 기본 채우기 옆에 표시됩니다.</li>
 </ul>
-<p>**`button-tab`** + **`button-tab-active`** — 설치 탭 스트립</p>
+<p><strong><code>button-tab</code></strong> + <strong><code>button-tab-active</code></strong> — 설치 탭 스트립</p>
 <ul>
-<li>기본값: 투명 배경, 텍스트 ``, 유형 ``, 패딩 `8px 16px`, 반올림 ``.</li>
-<li>활성: 동일한 표면, 텍스트 ``, 선택을 나타내는 2px `` 하단 밑줄 포함.</li>
-<li>홈 페이지의 설치 방법 탭 스트립에 사용됩니다(`curl` / `npm` / `bun` / `brew` / `yay`).</li>
+<li>기본값: 투명 배경, 텍스트 <code>{colors.mute}</code>, 유형 <code>{typography.button-md}</code>, 패딩 <code>8px 16px</code>, 반올림 <code>{rounded.none}</code>.</li>
+<li>활성: 동일한 표면, 텍스트 <code>{colors.ink}</code>, 선택을 나타내는 2px <code>{colors.ash}</code> 하단 밑줄 포함.</li>
+<li>홈 페이지의 설치 방법 탭 스트립에 사용됩니다(<code>curl</code> / <code>npm</code> / <code>bun</code> / <code>brew</code> / <code>yay</code>).</li>
 </ul>
-<p>**`button-disabled`**</p>
+<p><strong><code>button-disabled</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``.</li>
+<li>배경 <code>{colors.surface-card}</code>, 텍스트 <code>{colors.ash}</code>, 반올림 <code>{rounded.sm}</code>.</li>
 </ul>
 <h4 class="md-h4">배지 및 칩</h4>
-<p>**`badge-news`** — 뉴스/공지 항목의 작고 어두운 칩</p>
+<p><strong><code>badge-news</code></strong> — 뉴스/공지 항목의 작고 어두운 칩</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `2px 8px`, 반올림 ``.</li>
+<li>배경 <code>{colors.surface-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 유형 <code>{typography.caption-md}</code>, 패딩 <code>2px 8px</code>, 반올림 <code>{rounded.sm}</code>.</li>
 <li>홈 페이지의 히어로 헤드라인 위에 "뉴스"/ "베타"/ "지금 라이브" 태그로 본문 문구와 함께 인라인으로 표시됩니다.</li>
 </ul>
-<p>**`badge-section-label`** — 괄호로 묶인 섹션 헤더</p>
+<p><strong><code>badge-section-label</code></strong> — 괄호로 묶인 섹션 헤더</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 유형 ``, 반올림 ``.</li>
-<li>칩 배경 없이 1픽셀 `` 규칙 위에 베어 `**Heading**` 줄로 렌더링됩니다. 그러나 텍스트를 읽는 방식("[+]", "[x]", `What is OpenCode?`)은 레이블 구성 요소로 작동합니다.</li>
+<li>배경 투명, 텍스트 , 유형 <code>{colors.ink}</code>, 반올림 <code>{typography.heading-md}</code>.</li>
+<li>칩 배경 없이 1픽셀 <code>{rounded.none}</code> 규칙 위에 베어 <code>**Heading**</code> 줄로 렌더링됩니다. 그러나 텍스트를 읽는 방식("[+]", "[x]", , <code>{colors.hairline}</code><code>What is OpenCode?</code>)은 레이블 구성 요소로 작동합니다.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** + **`text-input-focused`**</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong></p>
 <ul>
-<li>기본값: 배경 ``, 텍스트 ``, 1px 단색 ``, 유형 ``, 패딩 `8px 12px`, 높이 ~40px, 반올림 ``.</li>
-<li>초점: 배경이 ``로 뒤집히고 테두리가 1px 실선이 됩니다. ``(캔버스의 평면 초점 신호 — 후광 없음, 빛 없음)</li>
-<li>__CODEBCK_924___(성명, 역할, 회사, 회사 이메일, 전화번호)의 모든 연락처 양식 필드와 홈페이지 바닥글의 뉴스레터 이메일 필드에 사용됩니다.</li>
+<li>기본값: 배경 <code>{colors.surface-soft}</code>, 텍스트 <code>{colors.ink}</code>, 1px 단색 <code>{colors.hairline}</code>, 유형 <code>{typography.body-md}</code>, 패딩 <code>8px 12px</code>, 높이 ~40px, 반올림 <code>{rounded.sm}</code>.</li>
+<li>초점: 배경이 <code>{colors.canvas}</code>로 뒤집히고 테두리가 1px 실선이 됩니다. <code>{colors.ink}</code>(캔버스의 평면 초점 신호 — 후광 없음, 빛 없음)</li>
+<li><code>/enterprise</code>(성명, 역할, 회사, 회사 이메일, 전화번호)의 모든 연락처 양식 필드와 홈페이지 바닥글의 뉴스레터 이메일 필드에 사용됩니다.</li>
 </ul>
-<p>**`textarea`**</p>
+<p><strong><code>textarea</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 ``, 1px 단색 ``, 유형 ``, 패딩 `12px`, 반올림 ``.</li>
-<li>"어떤 문제를 해결하려고 하시나요?" `/enterprise`.</li>의 여러 줄 텍스트 영역
-</ul>
-<p>**`install-snippet`** — 홈 페이지의 서명 설치 코드 블록</p>
+<li>배경 <code>{colors.surface-soft}</code>, 텍스트 <code>{colors.ink}</code>, 1px 단색 <code>{colors.hairline}</code>, 유형 <code>{typography.body-md}</code>, 패딩 <code>12px</code>, 반올림 <code>{rounded.sm}</code>.</li>
+<li>"어떤 문제를 해결하려고 하시나요?" <code>/enterprise</code>.의 여러 줄 텍스트 영역
+</li></ul>
+<p><strong><code>install-snippet</code></strong> — 홈 페이지의 서명 설치 코드 블록</p>
 <ul>
-<li>배경 ``(``), ``(이미 고정 폭 — Berkeley Mono)로 렌더링된 텍스트 ``, 패딩 `12px 16px`, 반올림 ``.</li>
-<li>오른쪽 가장자리에 작은 복사 아이콘이 있는 리터럴 `curl -fsSL https://opencode.ai/install | bash` 명령이 포함되어 있습니다. 설치 방법 탭 스트립 아래에 위치합니다.</li>
+<li>배경 <code>{colors.surface-card}</code>(<code>#f1eeee</code>), <code>{colors.ink}</code>(이미 고정 폭 — Berkeley Mono)로 렌더링된 텍스트 <code>{typography.body-md}</code>, 패딩 <code>12px 16px</code>, 반올림 <code>{rounded.sm}</code>.</li>
+<li>오른쪽 가장자리에 작은 복사 아이콘이 있는 리터럴 <code>curl -fsSL https://opencode.ai/install | bash</code> 명령이 포함되어 있습니다. 설치 방법 탭 스트립 아래에 위치합니다.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`hero-tui-mockup`** — 홈 페이지의 서명 TUI 미리보기</p>
+<p><strong><code>hero-tui-mockup</code></strong> — 홈 페이지의 서명 TUI 미리보기</p>
 <ul>
-<li>컨테이너: 풀 블리드 ``(~검은색에 가까움), 패딩 `64px 32px`, 반올림 ``.</li>
-<li>내용(상단 → 하단): `` 중앙에 있는 ASCII 블록 픽셀 "OPENCODE" 워드마크; 모델 선택기 텍스트가 포함된 "빌드" 명령줄을 표시하는 `` ``.</li> 하단의 _`tab switch agent  ctrl-p commands` 키 바인딩 힌트 행
+<li>컨테이너: 풀 블리드 <code>{colors.surface-dark}</code>(~검은색에 가까움), 패딩 <code>64px 32px</code>, 반올림 .</li>
+<li>내용(상단 → 하단): <code>{rounded.none}</code> 중앙에 있는 ASCII 블록 픽셀 "OPENCODE" 워드마크; 모델 선택기 텍스트가 포함된 "빌드" 명령줄을 표시하는 <code>{colors.on-dark}</code> <code>{component.tui-prompt-row}</code>. 하단의 _<code>tab switch agent  ctrl-p commands</code> 키 바인딩 힌트 행
+</li></ul>
+<p><strong>, <code>{colors.ash}</code><code>tui-prompt-row</code></strong> — TUI 모형 내부의 삽입 명령줄</p>
+<ul>
+<li>배경 <code>{colors.surface-dark-elevated}</code>(<code>#302c2c</code>), <code>{colors.on-dark}</code>의 텍스트 <code>{typography.body-md}</code>, 패딩 <code>8px 12px</code>, 반올림 <code>{rounded.sm}</code>.</li>
+<li>선행 수직 파이프와 대괄호 토큰 스타일의 모델 이름을 사용하여 인라인 명령(<code>Build  Claude Opus 4.5  OpenCode Zen</code>)을 렌더링합니다.</li>
 </ul>
-<p>_**`tui-prompt-row`** — TUI 모형 내부의 삽입 명령줄</p>
+<p><strong><code>list-row</code></strong> — ASCII 대괄호 글머리 기호가 있는 기능/이점 행</p>
 <ul>
-<li>배경 ``(``), ``의 텍스트 ``, 패딩 `8px 12px`, 반올림 ``.</li>
-<li>선행 수직 파이프와 대괄호 토큰 스타일의 모델 이름을 사용하여 인라인 명령(`Build  Claude Opus 4.5  OpenCode Zen`)을 렌더링합니다.</li>
+<li>배경 <code>{colors.canvas}</code>, <code>{colors.body}</code>의 텍스트 <code>{typography.body-md}</code>, 패딩 <code>8px 0</code>.</li>
+<li>각 행은 <code>[+]</code> / <code>[-]</code> / <code>[x]</code> ASCII 마커로 시작하고 그 뒤에 굵은 레이블과 일반 설명이 옵니다(예: <code>[+] LSP enabled    Automatically loads the right LSPs for the IDE</code>). 괄호 표시는 별도의 아이콘이 아닌 텍스트 콘텐츠의 일부입니다.</li>
 </ul>
-<p>**`list-row`** — ASCII 대괄호 글머리 기호가 있는 기능/이점 행</p>
+<p><strong><code>faq-row</code></strong> — 대괄호 토글이 포함된 FAQ 항목</p>
 <ul>
-<li>배경 ``, ``의 텍스트 ``, 패딩 `8px 0`.</li>
-<li>각 행은 `[+]` / `[-]` / `[x]` ASCII 마커로 시작하고 그 뒤에 굵은 레이블과 일반 설명이 옵니다(예: `[+] LSP enabled    Automatically loads the right LSPs for the IDE`). 괄호 표시는 별도의 아이콘이 아닌 텍스트 콘텐츠의 일부입니다.</li>
+<li>배경 <code>{colors.canvas}</code>, <code>{colors.ink}</code>의 텍스트 <code>{typography.body-md}</code>, 패딩 <code>12px 0</code>, 1px <code>{colors.hairline}</code> 하단 규칙 포함.</li>
+<li>각 행은 확장/축소 상태를 나타내는 <code>+</code> / <code>−</code> ASCII 마커로 이어집니다. 항상 일반 텍스트 행으로 렌더링됩니다. 갈매기 모양 아이콘도 없고 애니메이션 아코디언 크롬도 없습니다.</li>
 </ul>
-<p>**`faq-row`** — 대괄호 토글이 포함된 FAQ 항목</p>
+<p><strong><code>testimonial-row</code></strong> — <code>/zen</code> 동료 인용 행</p>
 <ul>
-<li>배경 ``, ``의 텍스트 ``, 패딩 `12px 0`, 1px `` 하단 규칙 포함.</li>
-<li>각 행은 확장/축소 상태를 나타내는 `+` / `−` ASCII 마커로 이어집니다. 항상 일반 텍스트 행으로 렌더링됩니다. 갈매기 모양 아이콘도 없고 애니메이션 아코디언 크롬도 없습니다.</li>
+<li>배경 <code>{colors.surface-soft}</code>, 텍스트 <code>{colors.body}</code> in <code>{typography.body-md}</code>, 패딩 <code>16px 20px</code>, 반올림 <code>{rounded.sm}</code>.</li>
+<li>레이아웃: 왼쪽의 32px 아바타 원(<code>{rounded.full}</code>), 첫 번째 줄의 <code>{typography.body-strong}</code> 이름 + 역할 + 회사, 두 번째 줄의 <code>{typography.body-md}</code> <code>{colors.body}</code> 인용.</li>
 </ul>
-<p>**`testimonial-row`** — `/zen` 동료 인용 행</p>
+<p><strong><code>chart-tile</code></strong> — 통계 블록 희소 선 차트</p>
 <ul>
-<li>배경 ``, 텍스트 `` in ``, 패딩 `16px 20px`, 반올림 ``.</li>
-<li>레이아웃: 왼쪽의 32px 아바타 원(``), 첫 번째 줄의 `` 이름 + 역할 + 회사, 두 번째 줄의 `` `` 인용.</li>
-</ul>
-<p>**`chart-tile`** — 통계 블록 희소 선 차트</p>
-<ul>
-<li>배경 ``, ``의 텍스트 ``, 반올림 ``, 패딩 `16px`.</li>
-<li> `` 아래에 `Fig N. ` 캡션이 있는 인라인 SVG/CSS로 그린 ASCII 스타일 희소선 플롯(점선, 추상 — 특정 데이터 포인트 없음)을 포함합니다.</li>
+<li>배경 <code>{colors.canvas}</code>, <code>{colors.body}</code>의 텍스트 <code>{typography.caption-md}</code>, 반올림 <code>{rounded.none}</code>, 패딩 <code>16px</code>.</li>
+<li> <code>Fig N. &lt;stat label&gt;</code> 아래에 <code>{colors.mute}</code> 캡션이 있는 인라인 SVG/CSS로 그린 ASCII 스타일 희소선 플롯(점선, 추상 — 특정 데이터 포인트 없음)을 포함합니다.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**`primary-nav`**</p>
+<p><strong><code>primary-nav</code></strong></p>
 <ul>
-<li>배경 ``, 텍스트 `` in ``, 높이 ~56px, 반올림 ``, 1px `` 하단 규칙 포함.</li>
-<li>레이아웃(데스크톱): 왼쪽의 블록 픽셀 ASCII OpenCode 워드마크(~120×24px), 오른쪽의 탐색 링크 클러스터 중앙("GitHub [150K] · Docs · Zen · Go · Enterprise"), `` 작은 다운로드 문자가 있는 맨 오른쪽의 "다운로드" CTA.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code> in <code>{typography.body-strong}</code>, 높이 ~56px, 반올림 <code>{rounded.none}</code>, 1px <code>{colors.hairline}</code> 하단 규칙 포함.</li>
+<li>레이아웃(데스크톱): 왼쪽의 블록 픽셀 ASCII OpenCode 워드마크(~120×24px), 오른쪽의 탐색 링크 클러스터 중앙("GitHub [150K] · Docs · Zen · Go · Enterprise"), <code>{component.button-primary}</code> 작은 다운로드 문자가 있는 맨 오른쪽의 "다운로드" CTA.</li>
 </ul>
-<p>**상위 탐색(모바일)**</p>
+<p><strong>상위 탐색(모바일)</strong></p>
 <ul>
 <li>ASCII 워드마크는 왼쪽에 유지되고 탐색 링크는 오른쪽의 햄버거 서랍으로 축소됩니다. 다운로드 CTA는 모든 중단점에서 계속 표시됩니다.</li>
 </ul>
 <h4 class="md-h4">바닥글</h4>
-<p>**`footer-section`**</p>
+<p><strong><code>footer-section</code></strong></p>
 <ul>
-<li>배경 ``, ``의 텍스트 ``, 패딩 `32px 0`, 1px `` 최상위 규칙 포함.</li>
-<li>맨 위 행: 5열 수평 링크 그리드(GitHub [150K] · Docs · Changelog · Discord · X), 각각은 1px `` 수직 규칙으로 구분된 중앙 셀로 렌더링됩니다.</li>
-<li>맨 아래 행: `©2026 Anomaly` 저작권(왼쪽), `Brand · Privacy · Terms · English ▼` 유틸리티 클러스터(오른쪽), 모두 `` ``.</li>
+<li>배경 <code>{colors.canvas}</code>, <code>{colors.body}</code>의 텍스트 <code>{typography.caption-md}</code>, 패딩 <code>32px 0</code>, 1px <code>{colors.hairline}</code> 최상위 규칙 포함.</li>
+<li>맨 위 행: 5열 수평 링크 그리드(GitHub [150K] · Docs · Changelog · Discord · X), 각각은 1px <code>{colors.hairline}</code> 수직 규칙으로 구분된 중앙 셀로 렌더링됩니다.</li>
+<li>맨 아래 행: <code>©2026 Anomaly</code> 저작권(왼쪽), <code>Brand · Privacy · Terms · English ▼</code> 유틸리티 클러스터(오른쪽), 모두 <code>{typography.caption-md}</code> <code>{colors.mute}</code>.</li>
 </ul>
 <h4 class="md-h4">인라인</h4>
-<p>**`link-inline`** — 본문-산문 앵커 링크</p>
+<p><strong><code>link-inline</code></strong> — 본문-산문 앵커 링크</p>
 <ul>
-<li>`` 밑줄이 있는 텍스트. 브랜드의 유일한 링크 어포던스 - 본문 단락 내부의 링크도 `` 파란색이 아닌 잉크 색상을 사용합니다. Apple Blue는 제품 내 TUI용으로 예약되어 있습니다.</li>
+<li><code>{colors.ink}</code> 밑줄이 있는 텍스트. 브랜드의 유일한 링크 어포던스 - 본문 단락 내부의 링크도 <code>{colors.accent}</code> 파란색이 아닌 잉크 색상을 사용합니다. Apple Blue는 제품 내 TUI용으로 예약되어 있습니다.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
 <li>Berkeley Mono에서 모든 텍스트 역할을 렌더링합니다. 단일 글꼴 결정이 전체 아이덴티티입니다.</li>
-<li>``(``)을 유일한 본문 배경으로 유지하세요. 회색 섹션 밴드를 도입하지 마세요.</li>
-<li>ASCII 브래킷 마커(`[+]`, `[-]`, `[x]`, `+`, `−`)를 글머리 기호, 토글 및 섹션 문자 모양으로 사용합니다. 이는 브랜드의 유일한 아이콘입니다.</li>
-<li>어두운 부분을 랜딩 페이지당 정확히 한 번 영웅 중심으로 고정 ``하세요. 본문 내용에 어두운 표면을 사용하지 마십시오.</li>
-<li> ``(Apple Blue) 및 TUI 상태에 대한 의미 램프의 나머지 부분을 예약합니다. 마케팅 크롬은 단색으로 유지됩니다.</li>
-<li>모든 대화형 요소에 ``(4px)을 사용하고 모든 컨테이너에 ``(0px)을 사용하세요.</li>
-<li>콘텐츠 섹션을 ``(96px) 리듬으로 스택하고 그 사이에 1px `` 규칙만 적용합니다.</li>
+<li><code>{colors.canvas}</code>(<code>#fdfcfc</code>)을 유일한 본문 배경으로 유지하세요. 회색 섹션 밴드를 도입하지 마세요.</li>
+<li>ASCII 브래킷 마커(<code>[+]</code>, <code>[-]</code>, <code>[x]</code>, <code>+</code>, <code>−</code>)를 글머리 기호, 토글 및 섹션 문자 모양으로 사용합니다. 이는 브랜드의 유일한 아이콘입니다.</li>
+<li>어두운 부분을 랜딩 페이지당 정확히 한 번 영웅 중심으로 고정 <code>{component.hero-tui-mockup}</code>하세요. 본문 내용에 어두운 표면을 사용하지 마십시오.</li>
+<li> <code>{colors.accent}</code>(Apple Blue) 및 TUI 상태에 대한 의미 램프의 나머지 부분을 예약합니다. 마케팅 크롬은 단색으로 유지됩니다.</li>
+<li>모든 대화형 요소에 <code>{rounded.sm}</code>(4px)을 사용하고 모든 컨테이너에 <code>{rounded.none}</code>(0px)을 사용하세요.</li>
+<li>콘텐츠 섹션을 <code>{spacing.section}</code>(96px) 리듬으로 스택하고 그 사이에 1px <code>{colors.hairline}</code> 규칙만 적용합니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
 <li>산세리프체 본문 글꼴, 표시면 또는 기울임꼴 스타일을 도입하지 마세요. Berkeley Mono는 모든 것을 담고 있습니다.</li>
 <li>그림자, 그라데이션 또는 분위기 있는 배경을 추가하지 마세요. 시스템은 플랫 온 크림입니다.</li>
 <li>ASCII 대괄호 마커를 SVG 아이콘으로 바꾸지 마세요. 괄호는 아이콘입니다.</li>
-<li>마케팅 CTA에 의미론적 악센트 램프(``, ``, ``, ``)를 사용하지 마세요. 제품 내 TUI에 속합니다.</li>
+<li>마케팅 CTA에 의미론적 악센트 램프(<code>{colors.accent}</code>, <code>{colors.warning}</code>, <code>{colors.danger}</code>, <code>{colors.success}</code>)를 사용하지 마세요. 제품 내 TUI에 속합니다.</li>
 <li>24px 이상의 내부 패딩으로 카드를 패딩하지 마세요. 목록 행은 수직으로 8px에 위치합니다. 12px의 FAQ 행.</li>
 <li>OpenCode 워드마크를 벡터 로고로 렌더링하지 마세요. 항상 블록 픽셀 ASCII입니다.</li>
 <li>영웅 TUI 모형을 사진이나 일러스트레이션으로 채우지 마세요. 텍스트 전용이며 항상 가짜 터미널 명령줄을 표시합니다.</li>
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 데스크탑 대형 | 1280px+ | 기본값 — 960px 콘텐츠 열, 5업 바닥글 링크 그리드 |</p>
-<p>| 데스크탑 | 1024px | 동일한 레이아웃; 탐색은 가로로 유지됩니다 |</p>
-<p>| 태블릿 | 850px | 바닥글이 2업 그리드로 축소됩니다. `/enterprise` 2열 양식 스택 |</p>
-<p>| 태블릿 좁은 | 768px | 기본 탐색 메뉴가 햄버거 서랍이 됩니다. 다운로드 CTA는 계속 표시됩니다 |</p>
-<p>| 모바일 | 640px | 단일 열의 모든 것; 영웅 디스플레이가 38px → ~28px 감소합니다. 섹션 패딩이 조여짐 |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>데스크탑 대형</td><td>1280px+</td><td>기본값 — 960px 콘텐츠 열, 5업 바닥글 링크 그리드</td></tr><tr><td>데스크탑</td><td>1024px</td><td>동일한 레이아웃; 탐색은 가로로 유지됩니다</td></tr><tr><td>태블릿</td><td>850px</td><td>바닥글이 2업 그리드로 축소됩니다. <code>/enterprise</code> 2열 양식 스택</td></tr><tr><td>태블릿 좁은</td><td>768px</td><td>기본 탐색 메뉴가 햄버거 서랍이 됩니다. 다운로드 CTA는 계속 표시됩니다</td></tr><tr><td>모바일</td><td>640px</td><td>단일 열의 모든 것; 영웅 디스플레이가 38px → ~28px 감소합니다. 섹션 패딩이 조여짐</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
-<p>모든 대화형 요소는 ~36~40픽셀 높이 범위에서 WCAG AA를 충족합니다. ``는 가로 패딩이 20px인 ~36px에 위치합니다. _`` 및 ``은 ~40px에 위치합니다. 설치 방법 스트립의 `` 행은 라벨 길이에 따라 ~32~36px에 위치하지만 인라인 패딩을 통해 전체 44px 탭 가능 셀로 확장됩니다. 바닥글 링크는 ``(14px)을 사용하지만 탭 가능한 편안한 ~44px 행을 위해 ~28px 줄 높이(caption-md는 2.0)와 8px 수직 패딩을 받습니다.</p>
+<p>모든 대화형 요소는 ~36~40픽셀 높이 범위에서 WCAG AA를 충족합니다. <code>{component.button-primary}</code>는 가로 패딩이 20px인 ~36px에 위치합니다. _<code>{component.text-input}</code> 및 <code>{component.textarea}</code>은 ~40px에 위치합니다. 설치 방법 스트립의 <code>{component.button-tab}</code> 행은 라벨 길이에 따라 ~32~36px에 위치하지만 인라인 패딩을 통해 전체 44px 탭 가능 셀로 확장됩니다. 바닥글 링크는 <code>{typography.caption-md}</code>(14px)을 사용하지만 탭 가능한 편안한 ~44px 행을 위해 ~28px 줄 높이(caption-md는 2.0)와 8px 수직 패딩을 받습니다.</p>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**기본 탐색:** 데스크톱 수평 클러스터 → 태블릿 크기의 좁은 햄버거 서랍(768px). 어두운 '다운로드' CTA는 모든 너비에서 계속 표시됩니다.</li>
-<li>**Hero TUI 모형:** 모든 중단점에서 완전한 어두운 표면을 유지합니다. ASCII 워드마크는 비례적으로 확장되고 키 바인딩 힌트 행은 좁은 화면에서 두 줄로 줄바꿈될 수 있습니다.</li>
-<li>**스니펫 + 탭 스트립 설치:** 데스크톱 고정 너비 알약 → 라벨이 오버플로되는 경우 탭 스트립에 가로 스크롤이 있는 모바일 전체 너비 알약.</li>
-<li>**바닥글:** 5개 수평 링크 그리드 → 태블릿에서 2개 → 모바일에서 1개(각 링크는 전체 너비 행이 됨).</li>
-<li>**`/enterprise` 2열 레이아웃:** 데스크톱 50/50 → 태블릿은 텍스트 블록 아래 양식을 사용하여 단일 열로 스택됩니다.</li>
-<li>**섹션 패딩:** ``(96px) 데스크톱 → 64px 태블릿 → 48px 모바일.</li>
-<li>**히어로 헤드라인:** 데스크톱에서 ``(38px), 모바일에서 최대 28px로 크기 조정, 줄 높이는 1.5.</li>에서 유지
-</ul>
+<li><strong>기본 탐색:</strong> 데스크톱 수평 클러스터 → 태블릿 크기의 좁은 햄버거 서랍(768px). 어두운 '다운로드' CTA는 모든 너비에서 계속 표시됩니다.</li>
+<li><strong>Hero TUI 모형:</strong> 모든 중단점에서 완전한 어두운 표면을 유지합니다. ASCII 워드마크는 비례적으로 확장되고 키 바인딩 힌트 행은 좁은 화면에서 두 줄로 줄바꿈될 수 있습니다.</li>
+<li><strong>스니펫 + 탭 스트립 설치:</strong> 데스크톱 고정 너비 알약 → 라벨이 오버플로되는 경우 탭 스트립에 가로 스크롤이 있는 모바일 전체 너비 알약.</li>
+<li><strong>바닥글:</strong> 5개 수평 링크 그리드 → 태블릿에서 2개 → 모바일에서 1개(각 링크는 전체 너비 행이 됨).</li>
+<li><strong><code>/enterprise</code> 2열 레이아웃:</strong> 데스크톱 50/50 → 태블릿은 텍스트 블록 아래 양식을 사용하여 단일 열로 스택됩니다.</li>
+<li><strong>섹션 패딩:</strong> <code>{spacing.section}</code>(96px) 데스크톱 → 64px 태블릿 → 48px 모바일.</li>
+<li><strong>히어로 헤드라인:</strong> 데스크톱에서 <code>{typography.display-xl}</code>(38px), 모바일에서 최대 28px로 크기 조정, 줄 높이는 1.5.에서 유지
+</li></ul>
 <h4 class="md-h4">이미지 동작</h4>
 <p>파비콘 및 OG 공유 이미지 외에 시스템에는 래스터 이미지가 없습니다. 워드마크, 차트, 아이콘 등 모든 시각적 요소는 유형 또는 인라인 SVG로 렌더링되며 종횡비를 고려하지 않고 크기가 조정됩니다.</p>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 항목을 가져와서 모든 속성이 확인되는지 확인하세요.</p>
-<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(``, ``, ``). 다른 말로 표현하지 마세요.</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md` 실행 — `broken-ref`, `contrast-ratio` 및 `orphaned-tokens` 경고는 문제를 자동으로 표시합니다.</p>
-<p>4. 새 변형을 별도의 구성 요소 항목(`-active`, `-disabled`)으로 추가합니다. 산문 안에 묻어두지 마세요.</p>
-<p>5. 기본 본문은 _``입니다. 강조하려면 ``에 도달하세요. ``은 페이지 상단 히어로 헤드라인용으로만 예약하세요.</p>
-<p>6. _``을(를) 부족하게 유지하세요. 페이지당 최대 하나의 풀 블리드 다크 모형을 사용하세요. 어두운 표면은 크롬 처리가 아닌 서사적 장치입니다.</p>
+<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.ink}</code>, <code>{component.hero-tui-mockup}</code>, <code>{rounded.sm}</code>). 다른 말로 표현하지 마세요.</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code> 실행 — <code>broken-ref</code>, <code>contrast-ratio</code> 및 <code>orphaned-tokens</code> 경고는 문제를 자동으로 표시합니다.</p>
+<p>4. 새 변형을 별도의 구성 요소 항목(<code>-active</code>, <code>-disabled</code>)으로 추가합니다. 산문 안에 묻어두지 마세요.</p>
+<p>5. 기본 본문은 _<code>{typography.body-md}</code>입니다. 강조하려면 <code>{typography.body-strong}</code>에 도달하세요. <code>{typography.display-xl}</code>은 페이지 상단 히어로 헤드라인용으로만 예약하세요.</p>
+<p>6. _<code>{colors.surface-dark}</code>을(를) 부족하게 유지하세요. 페이지당 최대 하나의 풀 블리드 다크 모형을 사용하세요. 어두운 표면은 크롬 처리가 아닌 서사적 장치입니다.</p>
 <p>7. 새로운 컴포넌트를 도입할 때, 새로운 토큰을 추가하기 전에 기존 ASCII-bracket + 4px-radius + Berkeley-Mono 어휘로 표현할 수 있는지 물어보세요. 시스템의 장점은 새로운 시스템이 거의 필요하지 않다는 것입니다.</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
-<li>**캡처되지 않은 모바일 스크린샷** — 반응형 동작은 데스크탑 증거 및 중단점 스택에서 OpenCode의 모바일 패턴(햄버거 서랍, 단일 열, 바닥글 아코디언)을 합성합니다.</li>
-<li>**마우스오버 상태는 시스템 정책에 따라 문서화되지 않았습니다**.</li>
-<li>**마케팅 히어로 모형 이외의 제품 내 TUI 스크린샷**은 캡처된 세트에 없습니다. 실제 `opencode` 터미널 인터페이스(전체 키 바인딩, 패널, 상태 표시줄)는 여기에 문서화되어 있지 않습니다.</li>
-<li>**`/go` 페이지** 추출되지 않음 — Go SDK의 마케팅 페이지는 동일한 크롬을 공유하지만 위에 문서화되지 않은 코드 샘플 블록을 소개합니다.</li>
-<li>**양식 유효성 검사 상태 스타일**(성공/오류 인라인 메시지)이 캡처된 표면에 없습니다.</li>
+<li><strong>캡처되지 않은 모바일 스크린샷</strong> — 반응형 동작은 데스크탑 증거 및 중단점 스택에서 OpenCode의 모바일 패턴(햄버거 서랍, 단일 열, 바닥글 아코디언)을 합성합니다.</li>
+<li><strong>마우스오버 상태는 시스템 정책에 따라 문서화되지 않았습니다</strong>.</li>
+<li><strong>마케팅 히어로 모형 이외의 제품 내 TUI 스크린샷</strong>은 캡처된 세트에 없습니다. 실제 <code>opencode</code> 터미널 인터페이스(전체 키 바인딩, 패널, 상태 표시줄)는 여기에 문서화되어 있지 않습니다.</li>
+<li><strong><code>/go</code> 페이지</strong> 추출되지 않음 — Go SDK의 마케팅 페이지는 동일한 크롬을 공유하지만 위에 문서화되지 않은 코드 샘플 블록을 소개합니다.</li>
+<li><strong>양식 유효성 검사 상태 스타일</strong>(성공/오류 인라인 메시지)이 캡처된 표면에 없습니다.</li>
 </ul></div>
     
   </div>
@@ -581,10 +562,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Color Strategy Analysis</h3>
     <p>With <strong>211</strong> documented color tokens, Opencode balances brand consistency with functional hierarchy. The primary palette (#fdfcfc) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Opencode avoids through careful saturation management and deliberate negative space.</p>
-    <h3 class="md-h3">Color Strategy Analysis</h3>
-    <p>With <strong>211</strong> documented color tokens, Opencode balances brand consistency with functional hierarchy. The primary palette (#fdfcfc) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Opencode avoids through careful saturation management and deliberate negative space.</p>
-    <h3 class="md-h3">Color Strategy Analysis</h3>
-    <p>With <strong>211</strong> documented color tokens, Opencode balances brand consistency with functional hierarchy. The primary palette (#fdfcfc) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Opencode avoids through careful saturation management and deliberate negative space.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/ollama">Ollama Design System</a></li>
@@ -592,7 +571,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ko/companies/webflow">Webflow Design System</a></li>
     <li><a href="/ko/companies/mintlify">Mintlify Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -615,8 +594,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to OpenCode AI", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "OpenCode AI에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "OpenCode AIへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -645,8 +624,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

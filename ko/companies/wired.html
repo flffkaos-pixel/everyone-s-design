@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/wired" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/wired" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/wired" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/wired" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/wired" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>WIRED 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Wired&#x27;s design language — a flagship technology-magazine brand whose surface is a strict editorial duet of stark black wordmark on white canvas, anchored by a tall narrow custom display serif for hero headlines, a humanist serif body face for long-form reading, and a clean sans face for metadata; layout reads like a printed magazine ported to the web with very little " data-ko="Wired의 디자인 언어에 대한 영감을 받은 해석 — 표면이 흰색 캔버스에 뚜렷한 검은색 워드마크의 엄격한 편집 이중창으로 되어 있고 영웅 헤드라인을 위한 크고 좁은 맞춤형 디스플레이 세리프체, 긴 형식의 읽기를 위한 인본주의적인 세리프체 페이스, 메타데이터를 위한 깔끔한 산세리프체 페이스로 고정된 표면이 있는 대표적인 기술 잡지 브랜드입니다. 레이아웃은 마케팅 크롬이 거의 없이 웹에 포팅된 인쇄된 잡지처럼 읽힙니다." data-ja="Wired のデザイン言語をインスピレーションを得て解釈したものです。テクノロジー雑誌の主力ブランドです。その表面は、白いキャンバスに真っ黒なワードマークの厳格な編集デュエットであり、ヒーローの見出し用の縦長のカスタム表示セリフ、長文の読み物用の人文主義的なセリフ体、そしてメタデータ用のすっきりとした文字盤によって支えられています。レイアウトは印刷された雑誌を Web に移植したようなもので、マーケティング用のクロムはほとんどありません。">Wired의 디자인 언어에 대한 영감을 받은 해석 — 표면이 흰색 캔버스에 뚜렷한 검은색 워드마크의 엄격한 편집 이중창으로 되어 있고 영웅 헤드라인을 위한 크고 좁은 맞춤형 디스플레이 세리프체, 긴 형식의 읽기를 위한 인본주의적인 세리프체 페이스, 메타데이터를 위한 깔끔한 산세리프체 페이스로 고정된 표면이 있는 대표적인 기술 잡지 브랜드입니다. 레이아웃은 마케팅 크롬이 거의 없이 웹에 포팅된 인쇄된 잡지처럼 읽힙니다.</p>
+    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Wired&#x27;s design language — a flagship technology-magazine brand whose surface is a strict editorial duet of stark black wordmark on white canvas, anchored by a tall narrow custom display serif for hero headlines, a humanist serif body face for long-form reading, and a clean sans face for metadata." data-ko="Wired의 디자인 언어에 대한 영감을 받은 해석 — 표면이 흰색 캔버스에 뚜렷한 검은색 워드마크의 엄격한 편집 이중창으로 되어 있고 영웅 헤드라인을 위한 크고 좁은 맞춤형 디스플레이 세리프체, 긴 형식의 읽기를 위한 인본주의적인 세리프체 페이스, 메타데이터를 위한 깔끔한 산세리프체 페이스로 고정된 표면이 있는 대표적인 기술 잡지 브랜드입니다. 레이아웃은 마케팅 크롬이 거의 없이 웹에 포팅된 인쇄된 잡지처럼 읽힙니다." data-ja="Wired のデザイン言語をインスピレーションを得て解釈したものです。テクノロジー雑誌の主力ブランドです。その表面は、白いキャンバスに真っ黒なワードマークの厳格な編集デュエットであり、ヒーローの見出し用の縦長のカスタム表示セリフ、長文の読み物用の人文主義的なセリフ体、そしてメタデータ用のすっきりとした文字盤によって支えられています。レイアウトは印刷された雑誌を Web に移植したようなもので、マーケティング用のクロムはほとんどありません。">Wired의 디자인 언어에 대한 영감을 받은 해석 — 표면이 흰색 캔버스에 뚜렷한 검은색 워드마크의 엄격한 편집 이중창으로 되어 있고 영웅 헤드라인을 위한 크고 좁은 맞춤형 디스플레이 세리프체, 긴 형식의 읽기를 위한 인본주의적인 세리프체 페이스, 메타데이터를 위한 깔끔한 산세리프체 페이스로 고정된 표면이 있는 대표적인 기술 잡지 브랜드입니다. 레이아웃은 마케팅 크롬이 거의 없이 웹에 포팅된 인쇄된 잡지처럼 읽힙니다.</p>
   </div>
 </header>
 
@@ -278,84 +283,69 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
-<p>Wired는 Condé Nast 산하의 대표적인 기술 잡지 브랜드이며 웹 표면은 SaaS 마케팅 사이트로 위장하기를 거부합니다. 이 페이지는 틀림없이 사설 제품입니다. 흰색 캔버스, 브랜드 고유의 `WiredDisplay`(64px에서 사용되는 크고 좁은 고대비 세리프체)의 엄격한 검정색 워드마크, 화면에 포팅된 인쇄된 잡지 그리드로 읽혀지는 쌓인 스토리 카드입니다. 분위기 있는 그라데이션, 장식용 크롬, 유채색 악센트가 없습니다. 흑백 듀엣을 넘어선 브랜드의 유일한 색상은 긴 형식의 기사 내부 인라인 본문 링크에 사용되는 작은 ``(``)입니다.</p>
-<p>유형은 전체 ID를 전달합니다. 세 가지 계열이 시스템을 구성합니다: 영웅/섹션 헤드라인을 위한 `WiredDisplay`(독점 고대비 세리프체); `BreveText`(인문주의 세리프)는 긴 형식의 본문과 작성자 이름입니다. 메타데이터, 캡션, 눈썹 태그 및 버튼에 대한 _`Apercu`(인본주의적 산세). 조합은 편집자 수준입니다. 설명을 위한 세리프체, 탐색을 위한 산세리프체 및 구조적 라벨입니다.</p>
-<p>버튼은 정사각형입니다. 브랜드는 전체 UI에서 `` 0픽셀 모서리를 사용합니다. 뉴스레터 가입, 로그인 양식, "자세히 보기" CTA는 모두 선명한 직사각형으로 렌더링됩니다. 유일한 원형 모양은 소셜 공유 어포던스에 사용되는 `button-icon-circular`입니다. 부드러운 그림자가 없습니다. 브랜드는 필요할 때 높이를 높이기 위해 가는 선 테두리를 사용합니다.</p>
-<p>**주요 특성:**</p>
+<p>Wired는 Condé Nast 산하의 대표적인 기술 잡지 브랜드이며 웹 표면은 SaaS 마케팅 사이트로 위장하기를 거부합니다. 이 페이지는 틀림없이 사설 제품입니다. 흰색 캔버스, 브랜드 고유의 <code>WiredDisplay</code>(64px에서 사용되는 크고 좁은 고대비 세리프체)의 엄격한 검정색 워드마크, 화면에 포팅된 인쇄된 잡지 그리드로 읽혀지는 쌓인 스토리 카드입니다. 분위기 있는 그라데이션, 장식용 크롬, 유채색 악센트가 없습니다. 흑백 듀엣을 넘어선 브랜드의 유일한 색상은 긴 형식의 기사 내부 인라인 본문 링크에 사용되는 작은 <code>{colors.link}</code>(<code>#057dbc</code>)입니다.</p>
+<p>유형은 전체 ID를 전달합니다. 세 가지 계열이 시스템을 구성합니다: 영웅/섹션 헤드라인을 위한 <code>WiredDisplay</code>(독점 고대비 세리프체); <code>BreveText</code>(인문주의 세리프)는 긴 형식의 본문과 작성자 이름입니다. 메타데이터, 캡션, 눈썹 태그 및 버튼에 대한 _<code>Apercu</code>(인본주의적 산세). 조합은 편집자 수준입니다. 설명을 위한 세리프체, 탐색을 위한 산세리프체 및 구조적 라벨입니다.</p>
+<p>버튼은 정사각형입니다. 브랜드는 전체 UI에서 <code>{rounded.none}</code> 0픽셀 모서리를 사용합니다. 뉴스레터 가입, 로그인 양식, "자세히 보기" CTA는 모두 선명한 직사각형으로 렌더링됩니다. 유일한 원형 모양은 소셜 공유 어포던스에 사용되는 <code>button-icon-circular</code>입니다. 부드러운 그림자가 없습니다. 브랜드는 필요할 때 높이를 높이기 위해 가는 선 테두리를 사용합니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>인라인 링크 파란색 ``을 제외하고 반음계 악센트가 없는 엄격한 흑백 듀엣입니다. 브랜드는 인쇄된 잡지로 읽혀집니다.</li>
-<li>3면 인쇄 체계 — 디스플레이용 `WiredDisplay` 세리프, 본문용 `BreveText` 세리프, 메타데이터 및 버튼용 `Apercu` 산세리프</li>
-<li>사각형 버튼(``) — 브랜드는 대화형 요소의 모서리를 절대로 부드럽게 만들지 않습니다.</li>
-<li>잡지 스타일 스토리 그리드: 상단에 대형 기능 카드, 2개의 보조 카드, `` 1픽셀 구분선으로 구분된 작성자 스토리 행의 수직 스택.</li>
-<li>브랜드의 유일한 시그니처 장식 움직임은 **마스트헤드 밴드**입니다. 이 밴드는 워드마크가 중앙에 있고 다른 장식은 없는 얇은 검정색 스트립입니다.</li>
-<li>검은색에 가까운 ``(``) 바닥글 밴드, 그래픽 없음, 텍스트 열과 워드마크만 반복됨.</li>
+<li>인라인 링크 파란색 <code>{colors.link}</code>을 제외하고 반음계 악센트가 없는 엄격한 흑백 듀엣입니다. 브랜드는 인쇄된 잡지로 읽혀집니다.</li>
+<li>3면 인쇄 체계 — 디스플레이용 <code>WiredDisplay</code> 세리프, 본문용 <code>BreveText</code> 세리프, 메타데이터 및 버튼용 <code>Apercu</code> 산세리프</li>
+<li>사각형 버튼(<code>{rounded.none}</code>) — 브랜드는 대화형 요소의 모서리를 절대로 부드럽게 만들지 않습니다.</li>
+<li>잡지 스타일 스토리 그리드: 상단에 대형 기능 카드, 2개의 보조 카드, <code>{colors.hairline}</code> 1픽셀 구분선으로 구분된 작성자 스토리 행의 수직 스택.</li>
+<li>브랜드의 유일한 시그니처 장식 움직임은 <strong>마스트헤드 밴드</strong>입니다. 이 밴드는 워드마크가 중앙에 있고 다른 장식은 없는 얇은 검정색 스트립입니다.</li>
+<li>검은색에 가까운 <code>{colors.ink}</code>(<code>#000000</code>) 바닥글 밴드, 그래픽 없음, 텍스트 열과 워드마크만 반복됨.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**잉크 블랙** (`` — ``): 브랜드의 유일한 "액센트"입니다. 워드마크, 헤드라인, CTA, 바닥글 채우기에 사용됩니다. 절대 부드러워지지 않는 순수한 검정색입니다.</li>
+<li><strong>잉크 블랙</strong> (<code>{colors.primary}</code> — <code>#000000</code>): 브랜드의 유일한 "액센트"입니다. 워드마크, 헤드라인, CTA, 바닥글 채우기에 사용됩니다. 절대 부드러워지지 않는 순수한 검정색입니다.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스** (`` — ``): 기본 페이지 배경입니다.</li>
-<li>**캔버스 소프트**(`` — ``): 주석 섹션 배경 및 검색 결과 행 호버 상태에 사용되는 드문 색조입니다(기본 페이지 리듬에는 없음).</li>
-<li>**가는 선** (`` — ``): 스토리 행 사이에 1px 구분선이 있습니다. 브랜드의 유일한 "라인"</li>
+<li><strong>캔버스</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): 기본 페이지 배경입니다.</li>
+<li><strong>캔버스 소프트</strong>(<code>{colors.canvas-soft}</code> — <code>#f5f5f5</code>): 주석 섹션 배경 및 검색 결과 행 호버 상태에 사용되는 드문 색조입니다(기본 페이지 리듬에는 없음).</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — <code>#e0e0e0</code>): 스토리 행 사이에 1px 구분선이 있습니다. 브랜드의 유일한 "라인"</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크** (`` — ``): BreveText의 모든 헤드라인, 모든 본문 단락.</li>
-<li>**잉크 소프트**(`` — ``): 강한 캡션/바닥글 링크 강조에 사용되는 검정색에 가까운 변형입니다.</li>
-<li>**본문**(`` — ``): 보조 메타데이터 — 작성자, 타임스탬프, 지원 본문 줄.</li>
+<li><strong>잉크</strong> (<code>{colors.ink}</code> — <code>#000000</code>): BreveText의 모든 헤드라인, 모든 본문 단락.</li>
+<li><strong>잉크 소프트</strong>(<code>{colors.ink-soft}</code> — <code>#1a1a1a</code>): 강한 캡션/바닥글 링크 강조에 사용되는 검정색에 가까운 변형입니다.</li>
+<li><strong>본문</strong>(<code>{colors.body}</code> — <code>#757575</code>): 보조 메타데이터 — 작성자, 타임스탬프, 지원 본문 줄.</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <p>브랜드는 하나의 인라인 링크 색상으로 운영되며 마케팅 화면에 별도의 오류/성공/경고 팔레트가 없습니다. 양식 페이지의 유효성 검사 단서는 잉크 검정 + 본문 회색 계층 구조를 사용합니다.</p>
 <ul>
-<li>**링크** (`` — ``): 인라인 본문 링크 파란색입니다. 긴 형식의 기사 본문 문구 내에서만 사용되며 UI 버튼이나 탐색에는 절대 사용되지 않습니다.</li>
+<li><strong>링크</strong> (<code>{colors.link}</code> — <code>#057dbc</code>): 인라인 본문 링크 파란색입니다. 긴 형식의 기사 본문 문구 내에서만 사용되며 UI 버튼이나 탐색에는 절대 사용되지 않습니다.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
 <p>세 가지 가족이 시스템을 구성합니다.</p>
-<p>1. **WiredDisplay** — 디스플레이 헤드라인(64px 히어로, 26px 하위 디스플레이로 축소)에만 사용되는 길고 좁은 고대비 세리프체입니다. 가장 잘 알려진 브랜드의 타이포그래피 시그니처입니다.</p>
-<p>2. **BreveText** — 긴 형식의 본문, 작성자 이름 및 편집 캡션에 사용되는 독점 인본주의 세리프체입니다. 편안한 읽기 밀도를 위해 16~19픽셀 줄 높이 1.45~1.50에서 사용됩니다.</p>
-<p>3. **Apercu** — 탐색, 버튼 라벨, 카테고리 눈썹, 메타데이터 및 캡션에 사용되는 휴머니스트 산세입니다. 무게 400 / 700.</p>
+<p>1. <strong>WiredDisplay</strong> — 디스플레이 헤드라인(64px 히어로, 26px 하위 디스플레이로 축소)에만 사용되는 길고 좁은 고대비 세리프체입니다. 가장 잘 알려진 브랜드의 타이포그래피 시그니처입니다.</p>
+<p>2. <strong>BreveText</strong> — 긴 형식의 본문, 작성자 이름 및 편집 캡션에 사용되는 독점 인본주의 세리프체입니다. 편안한 읽기 밀도를 위해 16~19픽셀 줄 높이 1.45~1.50에서 사용됩니다.</p>
+<p>3. <strong>Apercu</strong> — 탐색, 버튼 라벨, 카테고리 눈썹, 메타데이터 및 캡션에 사용되는 휴머니스트 산세입니다. 무게 400 / 700.</p>
 <p>Inter는 내장된 유틸리티 화면(댓글 섹션, 계정 페이지)에 대한 네 번째 대체 화면으로 로드되지만 기본 마케팅/기사 화면에는 표시되지 않습니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 64px | 400 | 59.5px | -0.5px | 표지 기사 제목. |_</p>
-<p>| _`` | 48px | 400 | 50.4px | -0.4px | 주요 섹션/특집 헤드라인. |_</p>
-<p>| _`` | 32px | 400 | 35.2px | -0.3px | 스토리 카드 대형 변형. |_</p>
-<p>| _`` | 26px | 400 | 28px | 0 | 긴 형식의 기사 내부에 하위 표시 제목이 있습니다. |_</p>
-<p>| _`` | 20픽셀 | 700 | 24px | -0.28px | Sans(Apercu)는 카테고리 콜아웃에 대한 마이크로 제목을 표시합니다. |_</p>
-<p>| _`` | 19px | 400 | 27.93px | 0.108px | 기사의 선두 단락(BreveText). |_</p>
-<p>| _`` | 16px | 400 | 24px | 0.09px | 기본 기사 본문(BreveText). |</p>
-<p>| _`` | 17px | 400 | 20픽셀 | 0 | 탐색/메타데이터용 Sans 본문(Apercu)입니다. |_</p>
-<p>| _`` | 17px | 700 | 22px | -0.144px | 대담한 몸매. |_</p>
-<p>| _`` | 14px | 400 | 18px | 0.4px | 보조 산체 본체. |</p>
-<p>| _`` | 14px | 700 | 18px | 0.4px | 굵은 캡션/nav-link. |_</p>
-<p>| _`` | 12.73px | 700 | 28px | 0.108px | 기사 작성자(BreveText). |_</p>
-<p>| _`` | 12px | 400 | 16px | 0 | 작은 글씨, 이미지 캡션. |</p>
-<p>| _`` | 16px | 700 | 20픽셀 | 0.3px | 버튼 라벨. |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-hero}</code></td><td>64px</td><td>400</td><td>59.5px</td><td>-0.5px</td><td>표지 기사 제목.</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>48px</td><td>400</td><td>50.4px</td><td>-0.4px</td><td>주요 섹션/특집 헤드라인.</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>32px</td><td>400</td><td>35.2px</td><td>-0.3px</td><td>스토리 카드 대형 변형.</td></tr><tr><td>_<code>{typography.display-sm}</code></td><td>26px</td><td>400</td><td>28px</td><td>0</td><td>긴 형식의 기사 내부에 하위 표시 제목이 있습니다.</td></tr><tr><td>_<code>{typography.display-xs}</code></td><td>20픽셀</td><td>700</td><td>24px</td><td>-0.28px</td><td>Sans(Apercu)는 카테고리 콜아웃에 대한 마이크로 제목을 표시합니다.</td></tr><tr><td>_<code>{typography.body-serif-lg}</code></td><td>19px</td><td>400</td><td>27.93px</td><td>0.108px</td><td>기사의 선두 단락(BreveText).</td></tr><tr><td>_<code>{typography.body-serif-md}</code></td><td>16px</td><td>400</td><td>24px</td><td>0.09px</td><td>기본 기사 본문(BreveText).</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>17px</td><td>400</td><td>20픽셀</td><td>0</td><td>탐색/메타데이터용 Sans 본문(Apercu)입니다.</td></tr><tr><td>_<code>{typography.body-md-strong}</code></td><td>17px</td><td>700</td><td>22px</td><td>-0.144px</td><td>대담한 몸매.</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>18px</td><td>0.4px</td><td>보조 산체 본체.</td></tr><tr><td>_<code>{typography.body-sm-strong}</code></td><td>14px</td><td>700</td><td>18px</td><td>0.4px</td><td>굵은 캡션/nav-link.</td></tr><tr><td>_<code>{typography.byline}</code></td><td>12.73px</td><td>700</td><td>28px</td><td>0.108px</td><td>기사 작성자(BreveText).</td></tr><tr><td>_<code>{typography.caption}</code></td><td>12px</td><td>400</td><td>16px</td><td>0</td><td>작은 글씨, 이미지 캡션.</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>16px</td><td>700</td><td>20픽셀</td><td>0.3px</td><td>버튼 라벨.</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**내러티브는 세리프, 구조는 산세리프입니다.** 세리프 면에는 버튼 라벨이나 탐색 텍스트가 포함되지 않습니다. sans 얼굴에는 기사 본문이 포함되지 않습니다.</li>
-<li>**디스플레이 무게 400** — 독점 WiredDisplay는 무게 700+가 아닌 기본 무게의 얇고 긴 디자인 덕분에 우아하게 읽힙니다.</li>
-<li>**바이라인은 줄 높이 2.2를 완화한 BreveText 가중치 700을 사용합니다.** 수직 호흡은 편집 서명의 일부입니다.</li>
+<li><strong>내러티브는 세리프, 구조는 산세리프입니다.</strong> 세리프 면에는 버튼 라벨이나 탐색 텍스트가 포함되지 않습니다. sans 얼굴에는 기사 본문이 포함되지 않습니다.</li>
+<li><strong>디스플레이 무게 400</strong> — 독점 WiredDisplay는 무게 700+가 아닌 기본 무게의 얇고 긴 디자인 덕분에 우아하게 읽힙니다.</li>
+<li><strong>바이라인은 줄 높이 2.2를 완화한 BreveText 가중치 700을 사용합니다.</strong> 수직 호흡은 편집 서명의 일부입니다.</li>
 </ul>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
 <p>3개의 독점 얼굴에는 정확한 대체 얼굴이 없습니다. 최고의 오픈 소스 근사치:</p>
 <ul>
-<li>**유선 디스플레이** — 대형 디스플레이 크기에서 *플레이페어 디스플레이* 무게 400은 브랜드의 길고 좁은 비율보다 넓지만 고대비 느낌을 포착합니다.</li>
-<li>**BreveText** — *Lora* 또는 *Source Serif Pro*(16~19픽셀)</li>
-<li>**Apercu** — *Inter* 또는 *Manrope* 무게는 400/700입니다.</li>
+<li><strong>유선 디스플레이</strong> — 대형 디스플레이 크기에서 <em>플레이페어 디스플레이</em> 무게 400은 브랜드의 길고 좁은 비율보다 넓지만 고대비 느낌을 포착합니다.</li>
+<li><strong>BreveText</strong> — <em>Lora</em> 또는 <em>Source Serif Pro</em>(16~19픽셀)</li>
+<li><strong>Apercu</strong> — <em>Inter</em> 또는 <em>Manrope</em> 무게는 400/700입니다.</li>
 </ul>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 4픽셀.</li>
-<li>**토큰**: `` 2px · `` 4px · `` 8px · `` 12px · `` 16px · `` 20픽셀 · `` 24픽셀 · `` 32픽셀 · `` 48픽셀.</li>
-<li>**섹션 패딩**: 영웅/스토리 그리드를 사용합니다. `` 데스크탑에서 48px 상단/하단.</li>
-<li>**스토리 행 패딩**: `` 작성자가 표시된 스토리 행 사이에 세로 16픽셀.</li>
+<li><strong>기본 단위</strong>: 4픽셀.</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 20픽셀 · <code>{spacing.2xl}</code> 24픽셀 · <code>{spacing.3xl}</code> 32픽셀 · <code>{spacing.4xl}</code> 48픽셀.</li>
+<li><strong>섹션 패딩</strong>: 영웅/스토리 그리드를 사용합니다. <code>{spacing.4xl}</code> 데스크탑에서 48px 상단/하단.</li>
+<li><strong>스토리 행 패딩</strong>: <code>{spacing.lg}</code> 작성자가 표시된 스토리 행 사이에 세로 16픽셀.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
@@ -364,162 +354,151 @@ footer a:hover{color:var(--text)}
 <li>스토리 행 스택: 가는 선 구분선이 있는 전체 너비 단일 열.</li>
 </ul>
 <h4 class="md-h4">반응형 전략</h4>
-<p>#### 중단점</p>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일 | _< 768px | Cover hero 64→40 px; all grids 1-up; hamburger nav. |</p>
-<p>| 태블릿 | 768~1023px | 2업 보조 스토리 그리드. |</p>
-<p>| 데스크탑 | ≥ 1024px | 전체 매거진 그리드. |</p>
-<p>#### 터치 대상</p>
+<h4 class="md-h4">중단점</h4>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>_&lt; 768px</td><td>Cover hero 64→40 px; all grids 1-up; hamburger nav.</td></tr><tr><td>태블릿</td><td>768~1023px</td><td>2업 보조 스토리 그리드.</td></tr><tr><td>데스크탑</td><td>≥ 1024px</td><td>전체 매거진 그리드.</td></tr></tbody></table>
+<h4 class="md-h4">터치 대상</h4>
 <p>기본 버튼은 높이가 ~44px(세로 패딩 12개 + 선 20개)를 렌더링합니다. 모든 너비의 WCAG AAA.</p>
-<p>#### 축소 전략</p>
+<h4 class="md-h4">축소 전략</h4>
 <ul>
 <li>Nav: 전체 링크 행 + 데스크톱에서 CTA 구독. 모바일에서 햄버거를 즐겨보세요.</li>
 <li>잡지 그리드: 영웅은 전체 너비로 유지됩니다. 2업 보조는 모바일에서 1업으로 떨어집니다.</li>
 <li>스토리 행: 모든 뷰포트에서 단일 열을 유지합니다.</li>
 </ul>
-<p>#### 이미지 동작</p>
+<h4 class="md-h4">이미지 동작</h4>
 <ul>
 <li>표지 이미지: 풀 블리드 16:9 히어로/4:3 보조.</li>
 <li>기사 본문 이미지: 기사 열 내부의 전체 너비입니다.</li>
 <li>작성자 아바타: 작성자 옆에 있는 작은 인라인 원형 자르기.</li>
 </ul>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 레벨 0 — 평면 | 그림자도 없고 국경도 없습니다. | 기본값 - 거의 모든 표면이 이 수준에 있습니다. |</p>
-<p>| 레벨 1 - 헤어라인 | 1픽셀 실선 `` 테두리. | 스토리 행 구분선, 입력 테두리. |_</p>
-<p>| 레벨 2 — 두꺼운 검은색 테두리 | 2px 실선 `` 테두리. | 특정 캠페인 순간에 CTA를 구독하세요. |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>레벨 0 — 평면</td><td>그림자도 없고 국경도 없습니다.</td><td>기본값 - 거의 모든 표면이 이 수준에 있습니다.</td></tr><tr><td>레벨 1 - 헤어라인</td><td>1픽셀 실선 <code>{colors.hairline}</code> 테두리.</td><td>스토리 행 구분선, 입력 테두리.</td></tr><tr><td>레벨 2 — 두꺼운 검은색 테두리</td><td>2px 실선 <code>{colors.ink}</code> 테두리.</td><td>특정 캠페인 순간에 CTA를 구독하세요.</td></tr></tbody></table>
 <p>브랜드에서는 그림자를 사용하지 않습니다. 표면 대비와 가는 선 테두리는 모든 시각적 계층 구조를 전달합니다.</p>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 0픽셀 | 버튼, 입력, 카드 등 모든 대화형 모양. 브랜드의 시그니처인 사각형 기하학. |</p>
-<p>| _`` | 9999px | 원형 아이콘 컨테이너만 해당됩니다(소셜 공유, 계정 아바타). |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>버튼, 입력, 카드 등 모든 대화형 모양. 브랜드의 시그니처인 사각형 기하학.</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>원형 아이콘 컨테이너만 해당됩니다(소셜 공유, 계정 아바타).</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
 <ul>
 <li>표지 기사: 16:9 히어로, 전폭.</li>
 <li>2차 스토리 카드: 4:3 미리보기 이미지.</li>
 <li>기사 본문 이미지: 기본 측면, 전체 열 너비.</li>
-<li>작성자/아바타: 원형 `` 28px 자르기.</li>
+<li>작성자/아바타: 원형 <code>{rounded.full}</code> 28px 자르기.</li>
 </ul>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 정사각형 검정색 CTA.</p>
+<p><strong><code>button-primary</code></strong> — 정사각형 검정색 CTA.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 라벨 ``(Apercu 16px/700/0.3px 추적), 패딩 ` `, 모양 `` 0 px.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 라벨 <code>{typography.button-md}</code>(Apercu 16px/700/0.3px 추적), 패딩 <code>{spacing.md} {spacing.xl}</code>, 모양 <code>{rounded.none}</code> 0 px.</li>
 </ul>
-<p>**`button-outline`** — 흰색 윤곽선 CTA.</p>
+<p><strong><code>button-outline</code></strong> — 흰색 윤곽선 CTA.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 1px 실선 `` 테두리, 동일한 타이포그래피/패딩/모양.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 1px 실선 <code>{colors.ink}</code> 테두리, 동일한 타이포그래피/패딩/모양.</li>
 </ul>
-<p>**`button-icon-circular`** — 원형 공유 아이콘 버튼.</p>
+<p><strong><code>button-icon-circular</code></strong> — 원형 공유 아이콘 버튼.</p>
 <ul>
-<li>배경 ``, 잉크 아이콘, 모양 ``.</li>
+<li>배경 <code>{colors.canvas}</code>, 잉크 아이콘, 모양 <code>{rounded.full}</code>.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>_**`story-card-large`** — `` 헤드라인이 포함된 표지 기사 카드입니다.</p>
+<p><strong><code>story-card-large</code></strong> — <code>{typography.display-md}</code> 헤드라인이 포함된 표지 기사 카드입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ``. 테두리가 없습니다. 카드는 캔버스에 사진과 함께 작업을 수행합니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.lg}</code>. 테두리가 없습니다. 카드는 캔버스에 사진과 함께 작업을 수행합니다.</li>
 </ul>
-<p>**`story-card`** — 보조 스토리 카드.</p>
+<p><strong><code>story-card</code></strong> — 보조 스토리 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ``. 상단 사진, 아래 제목 + 본문 리드 표시 없음.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.md}</code>. 상단 사진, 아래 제목 + 본문 리드 표시 없음.</li>
 </ul>
-<p>**`story-row`** — 작성자가 작성한 스토리 목록 행.</p>
+<p><strong><code>story-row</code></strong> — 작성자가 작성한 스토리 목록 행.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 1px 실선 `` 하단 테두리, 본문 ``, 패딩 `` 0.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 1px 실선 <code>{colors.hairline}</code> 하단 테두리, 본문 <code>{typography.body-md-strong}</code>, 패딩 <code>{spacing.lg}</code> 0.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 텍스트 입력.</p>
+<p><strong><code>text-input</code></strong> — 표준 텍스트 입력.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 1px 실선 `` 테두리, 본문 ``, 패딩 ` `, 모양 ``.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 1px 실선 <code>{colors.ink}</code> 테두리, 본문 <code>{typography.body-md}</code>, 패딩 <code>{spacing.md} {spacing.lg}</code>, 모양 <code>{rounded.none}</code>.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**`nav-bar`** — 상단 탐색, 기본적으로 밝음.</p>
+<p><strong><code>nav-bar</code></strong> — 상단 탐색, 기본적으로 밝음.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `. 레이아웃: 왼쪽 햄버거, 마스트헤드 중앙, 구독 오른쪽.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.md} {spacing.xl}</code>. 레이아웃: 왼쪽 햄버거, 마스트헤드 중앙, 구독 오른쪽.</li>
 </ul>
-<p>**`nav-link`** — 탐색 내부의 링크 항목</p>
+<p><strong><code>nav-link</code></strong> — 탐색 내부의 링크 항목</p>
 <ul>
-<li>텍스트 ``, ``(Apercu 14/700)에 설정됨</li>
+<li>텍스트 <code>{colors.ink}</code>, <code>{typography.body-sm-strong}</code>(Apercu 14/700)에 설정됨</li>
 </ul>
-<p>**`footer`** — 검은색 바닥글 밴드.</p>
+<p><strong><code>footer</code></strong> — 검은색 바닥글 밴드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `. ``(Apercu 14/400)의 본체. ``.</li>의 바닥글 열 눈썹
-</ul>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 패딩 <code>{spacing.4xl} {spacing.xl}</code>. <code>{typography.body-sm}</code>(Apercu 14/400)의 본체. <code>{typography.body-sm-strong}</code>.의 바닥글 열 눈썹
+</li></ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>**`hero-band`** — 커버 스토리를 진행하는 백인 영웅 밴드.</p>
+<p><strong><code>hero-band</code></strong> — 커버 스토리를 진행하는 백인 영웅 밴드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `. ``(WiredDisplay 64px).</li>의 표지 헤드라인
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.4xl} {spacing.xl}</code>. <code>{typography.display-hero}</code>(WiredDisplay 64px).의 표지 헤드라인
+</li></ul>
+<p><strong><code>masthead-band</code></strong> — 워드마크가 있는 얇은 상단 밴드.</p>
+<ul>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.md} {spacing.xl}</code>. 워드마크는 중앙에 위치합니다. 섹션 탐색 옆에 있습니다.</li>
 </ul>
-<p>**`masthead-band`** — 워드마크가 있는 얇은 상단 밴드.</p>
+<p><strong><code>category-eyebrow</code></strong> — 스토리 헤드라인 위의 작은 대문자 카테고리 라벨.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `. 워드마크는 중앙에 위치합니다. 섹션 탐색 옆에 있습니다.</li>
+<li>텍스트 <code>{colors.ink}</code>, <code>{typography.body-sm-strong}</code>에 설정됨(Apercu 14/700 — 일부 캠페인은 CSS를 통해 모두 대문자를 사용하지만)</li>
 </ul>
-<p>**`category-eyebrow`** — 스토리 헤드라인 위의 작은 대문자 카테고리 라벨.</p>
+<p><strong><code>byline-row</code></strong> — 기사 작성자 스트립.</p>
 <ul>
-<li>텍스트 ``, ``에 설정됨(Apercu 14/700 — 일부 캠페인은 CSS를 통해 모두 대문자를 사용하지만)</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.body}</code>, 본문 <code>{typography.byline}</code>(BreveText 12.73 / 700 / 줄 높이 2.2). 작성자 아바타 + 이름 + 날짜가 포함됩니다.</li>
 </ul>
-<p>**`byline-row`** — 기사 작성자 스트립.</p>
+<p><strong><code>hairline-divider</code></strong> — 스토리 행 사이의 1픽셀 선.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 본문 ``(BreveText 12.73 / 700 / 줄 높이 2.2). 작성자 아바타 + 이름 + 날짜가 포함됩니다.</li>
-</ul>
-<p>_**`hairline-divider`** — 스토리 행 사이의 1픽셀 선.</p>
-<ul>
-<li>1픽셀 단색 ``.</li>
+<li>1픽셀 단색 <code>{colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">예(설명)</h4>
-<p>> 자동 파생 키트-미러 데모 표면(`scripts/derive-examples-block.mjs`). 각 `ex-*` 항목은 브랜드 기본 기본 요소를 참조하므로 다운스트림 소비자(`/preview-design`, `/generate-kit`)는 동일한 10개 표면을 일관되게 다시 스킨합니다. `TO_FILL` 마커는 누락된 기본 요소를 나타냅니다. LLM 판단 단계에서 해결됩니다.</p>
-<p>**`ex-pricing-tier`** — 기본 가격 등급 카드. 브랜드 캔버스처럼 부드러운 표면에 기능 카드 크롬을 재사용합니다.</p>
+<p>> 자동 파생 키트-미러 데모 표면(<code>scripts/derive-examples-block.mjs</code>). 각 <code>ex-*</code> 항목은 브랜드 기본 기본 요소를 참조하므로 다운스트림 소비자(<code>/preview-design</code>, <code>/generate-kit</code>)는 동일한 10개 표면을 일관되게 다시 스킨합니다. <code>TO_FILL</code> 마커는 누락된 기본 요소를 나타냅니다. LLM 판단 단계에서 해결됩니다.</p>
+<p><strong><code>ex-pricing-tier</code></strong> — 기본 가격 등급 카드. 브랜드 캔버스처럼 부드러운 표면에 기능 카드 크롬을 재사용합니다.</p>
 <ul>
-<li>속성: `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`</li>
+<li>속성: <code>backgroundColor</code>, <code>textColor</code>, <code>borderColor</code>, <code>rounded</code>, <code>padding</code></li>
 </ul>
-<p>**`ex-pricing-tier-featured`** — 추천/강조 표시된 계층 — 극성이 반전된 표면(밝은 모드에서 어두운 채우기 + 밝은 텍스트, 어두운 모드에서 밝은 채우기 + 어두운 텍스트).</p>
+<p><strong><code>ex-pricing-tier-featured</code></strong> — 추천/강조 표시된 계층 — 극성이 반전된 표면(밝은 모드에서 어두운 채우기 + 밝은 텍스트, 어두운 모드에서 밝은 채우기 + 어두운 텍스트).</p>
 <ul>
-<li>속성: `backgroundColor`, `textColor`, `rounded`, `padding`</li>
+<li>속성: <code>backgroundColor</code>, <code>textColor</code>, <code>rounded</code>, <code>padding</code></li>
 </ul>
-<p>**`ex-product-selector`** — 포함된 내용 요약 카드 — SaaS/B2B 업종에 맞게 용도가 변경되었습니다(문자 그대로의 제품 갤러리 아님).</p>
+<p><strong><code>ex-product-selector</code></strong> — 포함된 내용 요약 카드 — SaaS/B2B 업종에 맞게 용도가 변경되었습니다(문자 그대로의 제품 갤러리 아님).</p>
 <ul>
-<li>속성: `backgroundColor`, `rounded`, `padding`</li>
+<li>속성: <code>backgroundColor</code>, <code>rounded</code>, <code>padding</code></li>
 </ul>
-<p>**`ex-cart-drawer`** — 구독 요약 — SaaS/B2B용으로 다시 사용됨(리터럴 카트가 아닌 추가 기능당 품목).</p>
+<p><strong><code>ex-cart-drawer</code></strong> — 구독 요약 — SaaS/B2B용으로 다시 사용됨(리터럴 카트가 아닌 추가 기능당 품목).</p>
 <ul>
-<li>속성: `backgroundColor`, `rounded`, `padding`, `item-divider`</li>
+<li>속성: <code>backgroundColor</code>, <code>rounded</code>, <code>padding</code>, <code>item-divider</code></li>
 </ul>
-<p>**`ex-app-shell-row`** — 앱 셸 예시 내부의 사이드바 탐색 행. 활성 상태는 기본 브랜드를 지표로 사용합니다.</p>
+<p><strong><code>ex-app-shell-row</code></strong> — 앱 셸 예시 내부의 사이드바 탐색 행. 활성 상태는 기본 브랜드를 지표로 사용합니다.</p>
 <ul>
-<li>속성: `backgroundColor`, `activeIndicator`, `rounded`, `padding`</li>
+<li>속성: <code>backgroundColor</code>, <code>activeIndicator</code>, <code>rounded</code>, <code>padding</code></li>
 </ul>
-<p>_**`ex-data-table-cell`** — 기본 데이터 테이블 th + td chrome. 헤더는 모노 캡 눈썹 타이포그래피를 사용합니다. body는 body-sm을 사용합니다.</p>
+<p><strong><code>ex-data-table-cell</code></strong> — 기본 데이터 테이블 th + td chrome. 헤더는 모노 캡 눈썹 타이포그래피를 사용합니다. body는 body-sm을 사용합니다.</p>
 <ul>
-<li>속성: `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`</li>
+<li>속성: <code>headerBackground</code>, <code>headerTypography</code>, <code>bodyTypography</code>, <code>cellPadding</code>, <code>rowBorder</code></li>
 </ul>
-<p>**`ex-auth-form-card`** — 로그인/가입 카드. 내부에 텍스트 입력 기본 요소가 포함된 기능 카드 크롬을 재사용합니다.</p>
+<p><strong><code>ex-auth-form-card</code></strong> — 로그인/가입 카드. 내부에 텍스트 입력 기본 요소가 포함된 기능 카드 크롬을 재사용합니다.</p>
 <ul>
-<li>속성: `backgroundColor`, `rounded`, `padding`</li>
+<li>속성: <code>backgroundColor</code>, <code>rounded</code>, <code>padding</code></li>
 </ul>
-<p>**`ex-modal-card`** — 모달 대화 상자 표면 — 높은 그림자가 있는 기능 카드와 동일한 크롬입니다.</p>
+<p><strong><code>ex-modal-card</code></strong> — 모달 대화 상자 표면 — 높은 그림자가 있는 기능 카드와 동일한 크롬입니다.</p>
 <ul>
-<li>속성: `backgroundColor`, `rounded`, `padding`</li>
+<li>속성: <code>backgroundColor</code>, <code>rounded</code>, <code>padding</code></li>
 </ul>
-<p>**`ex-empty-state-card`** — 빈 상태 그림 프레임.</p>
+<p><strong><code>ex-empty-state-card</code></strong> — 빈 상태 그림 프레임.</p>
 <ul>
-<li>속성: `backgroundColor`, `rounded`, `padding`, `captionTypography`</li>
+<li>속성: <code>backgroundColor</code>, <code>rounded</code>, <code>padding</code>, <code>captionTypography</code></li>
 </ul>
-<p>**`ex-toast`** — 토스트 알림 표면 — 기능 카드 모양 + 중간 그림자.</p>
+<p><strong><code>ex-toast</code></strong> — 토스트 알림 표면 — 기능 카드 모양 + 중간 그림자.</p>
 <ul>
-<li>속성: `backgroundColor`, `rounded`, `padding`, `typography`</li>
+<li>속성: <code>backgroundColor</code>, <code>rounded</code>, <code>padding</code>, <code>typography</code></li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하세요</h4>
 <ul>
-<li>워드마크, 모든 CTA 및 바닥글 채우기용으로 `` 검정색을 예약하세요. 이 브랜드는 엄격한 흑백 듀엣입니다.</li>
-<li>``(WiredDisplay 64px 가중치 400)에 히어로 헤드라인을 설정합니다. 독점적인 세리프는 브랜드의 활자체 시그니처입니다.</li>
-<li>모든 버튼과 양식 입력에 `` 0픽셀을 사용하세요. 브랜드는 인쇄된 잡지처럼 읽혀집니다. 사각형 모서리는 타협할 수 없습니다.</li>
+<li>워드마크, 모든 CTA 및 바닥글 채우기용으로 <code>{colors.primary}</code> 검정색을 예약하세요. 이 브랜드는 엄격한 흑백 듀엣입니다.</li>
+<li><code>{typography.display-hero}</code>(WiredDisplay 64px 가중치 400)에 히어로 헤드라인을 설정합니다. 독점적인 세리프는 브랜드의 활자체 시그니처입니다.</li>
+<li>모든 버튼과 양식 입력에 <code>{rounded.none}</code> 0픽셀을 사용하세요. 브랜드는 인쇄된 잡지처럼 읽혀집니다. 사각형 모서리는 타협할 수 없습니다.</li>
 <li>WiredDisplay(세리프 디스플레이)를 BreveText(세리프 본문) 및 Apercu(레이블 없음)와 페어링합니다. 세 개의 얼굴, 세 가지 역할.</li>
-<li>브랜드의 유일한 고도 신호인 `` 1픽셀 구분선을 사용하여 스토리 행을 렌더링합니다.</li>
+<li>브랜드의 유일한 고도 신호인 <code>{colors.hairline}</code> 1픽셀 구분선을 사용하여 스토리 행을 렌더링합니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
@@ -538,10 +517,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Design Approach</h3>
     <p>Wired's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Wired from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Wired's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Wired from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Wired's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Wired from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/meta">Meta Design System</a></li>
@@ -549,7 +526,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ko/companies/theverge">Theverge Design System</a></li>
     <li><a href="/ko/companies/shopify">Shopify Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -572,8 +549,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to WIRED", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "WIRED에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "WIREDへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -602,8 +579,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

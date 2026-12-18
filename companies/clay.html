@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Clay Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A vibrant claymation-meets-data interface for Clay.com (GTM data-orchestration platform). Anchors on white canvas with dark-navy primary CTAs, custom rounded display type, and saturated single-color feature cards — hot pink, deep teal, lavender, peach, ochre — that punctuate long-scroll explainer pages. Brand voltage comes from 3D-rendered claymation illustrations (mountains, characters, mascots) " data-ko="Clay.com(GTM 데이터 조정 플랫폼)을 위한 생생한 클레이메이션과 데이터의 만남 인터페이스입니다. 짙은 남색 기본 CTA, 사용자 정의 둥근 디스플레이 유형 및 긴 스크롤 설명 페이지를 강조하는 포화 단색 기능 카드(핫 핑크, 짙은 청록색, 라벤더, 복숭아, 황토)가 있는 흰색 캔버스의 앵커입니다. 브랜드 전압은 완전한 영웅 아티팩트로 사용되는 3D 렌더링 클레이메이션 일러스트레이션(산, 캐릭터, 마스코트)과 제품 UI 조각을 보여주는 밝은 멀티 컬러 카드 표면에서 비롯됩니다." data-ja="Clay.com (GTM データ オーケストレーション プラットフォーム) の活気に満ちたクレイメーションとデータの融合インターフェイス。ダークネイビーのプライマリCTA、カスタムの丸い表示タイプ、飽和した単色のフィーチャカード（ホットピンク、ディープティール、ラベンダー、ピーチ、オークル）を備えた白いキャンバス上のアンカーが、長いスクロールの説明ページを中断します。ブランドのボルテージは、フルブリードのヒーロー アーティファクトとして使用される 3D レンダリングされたクレイメーション イラスト (山、キャラクター、マスコット) と、製品 UI の断片を示す明るいマルチカラーのカード表面から生まれます。">A vibrant claymation-meets-data interface for Clay.com (GTM data-orchestration platform). Anchors on white canvas with dark-navy primary CTAs, custom rounded display type, and saturated single-color feature cards — hot pink, deep teal, lavender, peach, ochre — that punctuate long-scroll explainer pages. Brand voltage comes from 3D-rendered claymation illustrations (mountains, characters, mascots) </p>
+    <p class="desc-text" data-lang-content data-en="A vibrant claymation-meets-data interface for Clay.com (GTM data-orchestration platform). Anchors on white canvas with dark-navy primary CTAs, custom rounded display type, and saturated single-color feature cards — hot pink, deep teal, lavender, peach, ochre — that punctuate long-scroll explainer pages. Brand voltage comes from 3D-rendered claymation illustrations (mountains, characters, mascots)" data-ko="Clay.com(GTM 데이터 조정 플랫폼)을 위한 생생한 클레이메이션과 데이터의 만남 인터페이스입니다. 짙은 남색 기본 CTA, 사용자 정의 둥근 디스플레이 유형 및 긴 스크롤 설명 페이지를 강조하는 포화 단색 기능 카드(핫 핑크, 짙은 청록색, 라벤더, 복숭아, 황토)가 있는 흰색 캔버스의 앵커입니다. 브랜드 전압은 완전한 영웅 아티팩트로 사용되는 3D 렌더링 클레이메이션 일러스트레이션(산, 캐릭터, 마스코트)과 제품 UI 조각을 보여주는 밝은 멀티 컬러 카드 표면에서 비롯됩니다." data-ja="Clay.com (GTM データ オーケストレーション プラットフォーム) の活気に満ちたクレイメーションとデータの融合インターフェイス。ダークネイビーのプライマリCTA、カスタムの丸い表示タイプ、飽和した単色のフィーチャカード（ホットピンク、ディープティール、ラベンダー、ピーチ、オークル）を備えた白いキャンバス上のアンカーが、長いスクロールの説明ページを中断します。ブランドのボルテージは、フルブリードのヒーロー アーティファクトとして使用される 3D レンダリングされたクレイメーション イラスト (山、キャラクター、マスコット) と、製品 UI の断片を示す明るいマルチカラーのカード表面から生まれます。">A vibrant claymation-meets-data interface for Clay.com (GTM data-orchestration platform). Anchors on white canvas with dark-navy primary CTAs, custom rounded display type, and saturated single-color feature cards — hot pink, deep teal, lavender, peach, ochre — that punctuate long-scroll explainer pages. Brand voltage comes from 3D-rendered claymation illustrations (mountains, characters, mascots)</p>
   </div>
 </header>
 
@@ -275,162 +280,134 @@ footer a:hover{color:var(--text)}
   <h2 data-lang="design_philosophy">Design Philosophy</h2>
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
-<p>Clay.com is the most playful B2B SaaS interface in the GTM-data category. The base atmosphere is **cream-tinted white canvas** (`{colors.canvas}` — #fffaf0) holding dark-navy ink type and **3D-rendered claymation illustrations** (mountains, mascot characters, peach/ochre/lavender landscapes) as the dominant brand voltage. Where most data-platform brands play it cool with grids and gradients, Clay leans hard into hand-crafted-looking 3D illustrations and saturated single-color feature cards.</p>
-<p>Type voice runs **Plain Black** (or substituted with Inter weight 500-600) — a custom rounded display face used at very large sizes (72px hero) with negative letter-spacing. Body type uses Inter at standard weights. The display weight stays at 500, never bolder — the rounded character of the typeface gives it warmth without needing weight.</p>
-<p>Component voltage comes from **saturated single-color feature cards** in a 6-color palette: hot pink, deep teal, lavender, peach, ochre, and cream-card. Each card shows product UI fragments at small scale — Claygent agent runs, sequencer flows, CRM enrichment outputs. The colored card IS the primary visual element on every long-scroll page.</p>
-<p>**Key Characteristics:**</p>
+<p>Clay.com is the most playful B2B SaaS interface in the GTM-data category. The base atmosphere is <strong>cream-tinted white canvas</strong> (<code>{colors.canvas}</code> — #fffaf0) holding dark-navy ink type and <strong>3D-rendered claymation illustrations</strong> (mountains, mascot characters, peach/ochre/lavender landscapes) as the dominant brand voltage. Where most data-platform brands play it cool with grids and gradients, Clay leans hard into hand-crafted-looking 3D illustrations and saturated single-color feature cards.</p>
+<p>Type voice runs <strong>Plain Black</strong> (or substituted with Inter weight 500-600) — a custom rounded display face used at very large sizes (72px hero) with negative letter-spacing. Body type uses Inter at standard weights. The display weight stays at 500, never bolder — the rounded character of the typeface gives it warmth without needing weight.</p>
+<p>Component voltage comes from <strong>saturated single-color feature cards</strong> in a 6-color palette: hot pink, deep teal, lavender, peach, ochre, and cream-card. Each card shows product UI fragments at small scale — Claygent agent runs, sequencer flows, CRM enrichment outputs. The colored card IS the primary visual element on every long-scroll page.</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
-<li>Cream-tinted white canvas (`{colors.canvas}` — #fffaf0). The warmth differentiates Clay from cool-gray competitor sites.</li>
-<li>Dark navy/black primary CTAs (`{colors.primary}` — #0a0a0a). Buttons rounded `{rounded.md}` (12px) — friendly modern but not pill.</li>
-<li>6-color saturated feature card palette: `{colors.brand-pink}`, `{colors.brand-teal}`, `{colors.brand-lavender}`, `{colors.brand-peach}`, `{colors.brand-ochre}`, `{colors.surface-card}` (cream).</li>
+<li>Cream-tinted white canvas (<code>{colors.canvas}</code> — #fffaf0). The warmth differentiates Clay from cool-gray competitor sites.</li>
+<li>Dark navy/black primary CTAs (<code>{colors.primary}</code> — #0a0a0a). Buttons rounded <code>{rounded.md}</code> (12px) — friendly modern but not pill.</li>
+<li>6-color saturated feature card palette: <code>{colors.brand-pink}</code>, <code>{colors.brand-teal}</code>, <code>{colors.brand-lavender}</code>, <code>{colors.brand-peach}</code>, <code>{colors.brand-ochre}</code>, <code>{colors.surface-card}</code> (cream).</li>
 <li>3D claymation illustrations (mountains, characters, abstract shapes) as full-bleed hero artifacts — the brand&#x27;s most-recognized visual element.</li>
 <li>Custom rounded Plain Black display typeface at 500 weight with -1 to -2.5px letter-spacing on display sizes.</li>
-<li>Border radius is generous: `{rounded.md}` (12px) for buttons + inputs, `{rounded.lg}` (16px) for content cards, `{rounded.xl}` (24px) for feature cards. The bigger radius matches the rounded display type&#x27;s character.</li>
+<li>Border radius is generous: <code>{rounded.md}</code> (12px) for buttons + inputs, <code>{rounded.lg}</code> (16px) for content cards, <code>{rounded.xl}</code> (24px) for feature cards. The bigger radius matches the rounded display type&#x27;s character.</li>
 <li>Product UI fragments embedded inside colored cards at small scale — agent run logs, sequencer flows, enrichment results.</li>
-<li>Section rhythm `{spacing.section}` (96px) between major bands.</li>
-<li>Footer is cream-tinted (`{colors.surface-soft}`) — Clay does NOT use a dark footer. Even the closing band stays warm-light.</li>
+<li>Section rhythm <code>{spacing.section}</code> (96px) between major bands.</li>
+<li>Footer is cream-tinted (<code>{colors.surface-soft}</code>) — Clay does NOT use a dark footer. Even the closing band stays warm-light.</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <ul>
-<li>**Primary** (`{colors.primary}` — #0a0a0a): All primary CTAs, h1/h2 ink type. Near-black with slight warmth.</li>
-<li>**Brand Pink** (`{colors.brand-pink}` — #ff4d8b): Hot-pink feature card surface. Sequencer / outbound feature pages.</li>
-<li>**Brand Teal** (`{colors.brand-teal}` — #1a3a3a): Deep teal-green feature card. Often the featured pricing tier.</li>
-<li>**Brand Lavender** (`{colors.brand-lavender}` — #b8a4ed): Soft lavender feature card.</li>
-<li>**Brand Peach** (`{colors.brand-peach}` — #ffb084): Warm peach feature card.</li>
-<li>**Brand Ochre** (`{colors.brand-ochre}` — #e8b94a): Mustard / ochre feature card and illustration accents.</li>
-<li>**Brand Mint** (`{colors.brand-mint}` — #a4d4c5): Mint accent on illustrations and small badges.</li>
-<li>**Brand Coral** (`{colors.brand-coral}` — #ff6b5a): Coral accent for highlights.</li>
+<li><strong>Primary</strong> (<code>{colors.primary}</code> — #0a0a0a): All primary CTAs, h1/h2 ink type. Near-black with slight warmth.</li>
+<li><strong>Brand Pink</strong> (<code>{colors.brand-pink}</code> — #ff4d8b): Hot-pink feature card surface. Sequencer / outbound feature pages.</li>
+<li><strong>Brand Teal</strong> (<code>{colors.brand-teal}</code> — #1a3a3a): Deep teal-green feature card. Often the featured pricing tier.</li>
+<li><strong>Brand Lavender</strong> (<code>{colors.brand-lavender}</code> — #b8a4ed): Soft lavender feature card.</li>
+<li><strong>Brand Peach</strong> (<code>{colors.brand-peach}</code> — #ffb084): Warm peach feature card.</li>
+<li><strong>Brand Ochre</strong> (<code>{colors.brand-ochre}</code> — #e8b94a): Mustard / ochre feature card and illustration accents.</li>
+<li><strong>Brand Mint</strong> (<code>{colors.brand-mint}</code> — #a4d4c5): Mint accent on illustrations and small badges.</li>
+<li><strong>Brand Coral</strong> (<code>{colors.brand-coral}</code> — #ff6b5a): Coral accent for highlights.</li>
 </ul>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Canvas** (`{colors.canvas}` — #fffaf0): The default page floor. Cream-tinted white.</li>
-<li>**Surface Soft** (`{colors.surface-soft}` — #faf5e8): Footer and CTA-band background.</li>
-<li>**Surface Card** (`{colors.surface-card}` — #f5f0e0): Cream feature cards, testimonial cards.</li>
-<li>**Surface Strong** (`{colors.surface-strong}` — #ebe6d6): Stronger cream for emphasized bands.</li>
-<li>**Surface Dark** (`{colors.surface-dark}` — #0a1a1a): Dark teal-tinted near-black for occasional dark cards (rare).</li>
-<li>**Surface Dark Elevated** (`{colors.surface-dark-elevated}` — #1a2a2a): Elevated dark cards.</li>
-<li>**Hairline** (`{colors.hairline}` — #e5e5e5): 1px borders on cards and inputs.</li>
+<li><strong>Canvas</strong> (<code>{colors.canvas}</code> — #fffaf0): The default page floor. Cream-tinted white.</li>
+<li><strong>Surface Soft</strong> (<code>{colors.surface-soft}</code> — #faf5e8): Footer and CTA-band background.</li>
+<li><strong>Surface Card</strong> (<code>{colors.surface-card}</code> — #f5f0e0): Cream feature cards, testimonial cards.</li>
+<li><strong>Surface Strong</strong> (<code>{colors.surface-strong}</code> — #ebe6d6): Stronger cream for emphasized bands.</li>
+<li><strong>Surface Dark</strong> (<code>{colors.surface-dark}</code> — #0a1a1a): Dark teal-tinted near-black for occasional dark cards (rare).</li>
+<li><strong>Surface Dark Elevated</strong> (<code>{colors.surface-dark-elevated}</code> — #1a2a2a): Elevated dark cards.</li>
+<li><strong>Hairline</strong> (<code>{colors.hairline}</code> — #e5e5e5): 1px borders on cards and inputs.</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**Ink** (`{colors.ink}` — #0a0a0a): Headlines and primary text.</li>
-<li>**Body Strong** (`{colors.body-strong}` — #1a1a1a): Emphasized body, lead paragraphs.</li>
-<li>**Body** (`{colors.body}` — #3a3a3a): Default running-text.</li>
-<li>**Muted** (`{colors.muted}` — #6a6a6a): Sub-headings, breadcrumbs, footer body.</li>
-<li>**Muted Soft** (`{colors.muted-soft}` — #9a9a9a): Captions, fine-print.</li>
-<li>**On Primary / On Dark** (`{colors.on-primary}` — #ffffff): Text on primary buttons + dark feature cards (teal).</li>
+<li><strong>Ink</strong> (<code>{colors.ink}</code> — #0a0a0a): Headlines and primary text.</li>
+<li><strong>Body Strong</strong> (<code>{colors.body-strong}</code> — #1a1a1a): Emphasized body, lead paragraphs.</li>
+<li><strong>Body</strong> (<code>{colors.body}</code> — #3a3a3a): Default running-text.</li>
+<li><strong>Muted</strong> (<code>{colors.muted}</code> — #6a6a6a): Sub-headings, breadcrumbs, footer body.</li>
+<li><strong>Muted Soft</strong> (<code>{colors.muted-soft}</code> — #9a9a9a): Captions, fine-print.</li>
+<li><strong>On Primary / On Dark</strong> (<code>{colors.on-primary}</code> — #ffffff): Text on primary buttons + dark feature cards (teal).</li>
 </ul>
 <h4 class="md-h4">Semantic</h4>
 <ul>
-<li>**Success** (`{colors.success}` — #22c55e): Success states.</li>
-<li>**Warning** (`{colors.warning}` — #f59e0b): Warning callouts.</li>
-<li>**Error** (`{colors.error}` — #ef4444): Validation errors.</li>
+<li><strong>Success</strong> (<code>{colors.success}</code> — #22c55e): Success states.</li>
+<li><strong>Warning</strong> (<code>{colors.warning}</code> — #f59e0b): Warning callouts.</li>
+<li><strong>Error</strong> (<code>{colors.error}</code> — #ef4444): Validation errors.</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
-<p>The system runs **Plain Black** (a custom rounded display face) for headlines and **Inter** for body, navigation, and UI. Plain Black at weight 500 with negative letter-spacing handles every display headline; Inter handles the rest. The fallback stack walks `Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif` for both.</p>
+<p>The system runs <strong>Plain Black</strong> (a custom rounded display face) for headlines and <strong>Inter</strong> for body, navigation, and UI. Plain Black at weight 500 with negative letter-spacing handles every display headline; Inter handles the rest. The fallback stack walks <code>Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code> for both.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.display-xl}` | 72px | 500 | 1.0 | -2.5px | Homepage h1 (&quot;Go to market with unique data&quot;) — Plain Black |</p>
-<p>| `{typography.display-lg}` | 56px | 500 | 1.05 | -2px | Section heads — Plain Black |</p>
-<p>| `{typography.display-md}` | 40px | 500 | 1.1 | -1px | Sub-section heads, product names |</p>
-<p>| `{typography.display-sm}` | 32px | 500 | 1.15 | -0.5px | CTA-band heads, feature card titles |</p>
-<p>| `{typography.title-lg}` | 24px | 600 | 1.3 | -0.3px | Pricing plan names, larger feature titles |</p>
-<p>| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | Card titles, intro paragraphs |</p>
-<p>| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | Small card titles, list labels |</p>
-<p>| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | Default running-text |</p>
-<p>| `{typography.body-sm}` | 14px | 400 | 1.55 | 0 | Footer body, fine-print |</p>
-<p>| `{typography.caption}` | 13px | 500 | 1.4 | 0 | Badge labels, captions |</p>
-<p>| `{typography.caption-uppercase}` | 12px | 600 | 1.4 | 1.5px | Section labels, &quot;FEATURED&quot; badges |</p>
-<p>| `{typography.button}` | 14px | 600 | 1.0 | 0 | Standard button labels |</p>
-<p>| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | Top-nav menu items |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>72px</td><td>500</td><td>1.0</td><td>-2.5px</td><td>Homepage h1 (&quot;Go to market with unique data&quot;) — Plain Black</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56px</td><td>500</td><td>1.05</td><td>-2px</td><td>Section heads — Plain Black</td></tr><tr><td><code>{typography.display-md}</code></td><td>40px</td><td>500</td><td>1.1</td><td>-1px</td><td>Sub-section heads, product names</td></tr><tr><td><code>{typography.display-sm}</code></td><td>32px</td><td>500</td><td>1.15</td><td>-0.5px</td><td>CTA-band heads, feature card titles</td></tr><tr><td><code>{typography.title-lg}</code></td><td>24px</td><td>600</td><td>1.3</td><td>-0.3px</td><td>Pricing plan names, larger feature titles</td></tr><tr><td><code>{typography.title-md}</code></td><td>18px</td><td>600</td><td>1.4</td><td>0</td><td>Card titles, intro paragraphs</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16px</td><td>600</td><td>1.4</td><td>0</td><td>Small card titles, list labels</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>Default running-text</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.55</td><td>0</td><td>Footer body, fine-print</td></tr><tr><td><code>{typography.caption}</code></td><td>13px</td><td>500</td><td>1.4</td><td>0</td><td>Badge labels, captions</td></tr><tr><td><code>{typography.caption-uppercase}</code></td><td>12px</td><td>600</td><td>1.4</td><td>1.5px</td><td>Section labels, &quot;FEATURED&quot; badges</td></tr><tr><td><code>{typography.button}</code></td><td>14px</td><td>600</td><td>1.0</td><td>0</td><td>Standard button labels</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14px</td><td>500</td><td>1.4</td><td>0</td><td>Top-nav menu items</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
 <p>Plain Black at weight 500 + negative letter-spacing IS the brand voice. Going to weight 700 reads as bombastic; the rounded character of the typeface adds warmth that bolder weight would flatten.</p>
 <p>The body-vs-display split is functional: Plain Black for Plain Black moments (headlines), Inter for everything else (running text, UI, buttons). Mixing them is a system violation.</p>
 <h4 class="md-h4">Note on Font Substitutes</h4>
-<p>If Plain Black is unavailable, **Inter** at weight 500 with -0.05em letter-spacing is a usable approximation. **Söhne Breit** at weight Buch is an alternative if licensed. **Recoleta** at weight 500 carries similar rounded-display warmth.</p>
+<p>If Plain Black is unavailable, <strong>Inter</strong> at weight 500 with -0.05em letter-spacing is a usable approximation. <strong>Söhne Breit</strong> at weight Buch is an alternative if licensed. <strong>Recoleta</strong> at weight 500 carries similar rounded-display warmth.</p>
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit:** 4px.</li>
-<li>**Tokens:** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.</li>
-<li>**Section padding:** `{spacing.section}` (96px) between major editorial bands.</li>
-<li>**Card internal padding:** `{spacing.xl}` (32px) for feature cards and pricing tiers; `{spacing.lg}` (24px) for testimonial and product mockup cards.</li>
+<li><strong>Base unit:</strong> 4px.</li>
+<li><strong>Tokens:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>Section padding:</strong> <code>{spacing.section}</code> (96px) between major editorial bands.</li>
+<li><strong>Card internal padding:</strong> <code>{spacing.xl}</code> (32px) for feature cards and pricing tiers; <code>{spacing.lg}</code> (24px) for testimonial and product mockup cards.</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
-<li>**Max content width:** ~1280px centered.</li>
-<li>**Editorial body:** Single 12-column grid; hero often uses 7/5 split (h1 left, illustration right).</li>
-<li>**Feature card grids:** 3-up at desktop, 2-up at tablet, 1-up at mobile.</li>
-<li>**Pricing grid:** 3-4 up at desktop, 1-up at mobile.</li>
+<li><strong>Max content width:</strong> ~1280px centered.</li>
+<li><strong>Editorial body:</strong> Single 12-column grid; hero often uses 7/5 split (h1 left, illustration right).</li>
+<li><strong>Feature card grids:</strong> 3-up at desktop, 2-up at tablet, 1-up at mobile.</li>
+<li><strong>Pricing grid:</strong> 3-4 up at desktop, 1-up at mobile.</li>
 </ul>
 <h4 class="md-h4">Whitespace Philosophy</h4>
 <p>Clay uses generous whitespace around big rounded display headlines and saturated feature cards. The cream canvas + colored cards + 3D illustrations create a playful warmth that competing data-platform sites lack.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| Flat | No shadow, no border | Body sections, top nav, hero |</p>
-<p>| Soft hairline | 1px `{colors.hairline}` border | Inputs, small content cards |</p>
-<p>| Saturated card | Brand pink/teal/lavender/peach/ochre fill — no shadow | Feature cards |</p>
-<p>| Cream card | `{colors.surface-card}` background — no shadow | Testimonial, secondary cards |</p>
-<p>| Subtle drop shadow | Faint shadow at low alpha | Hover-elevated states (rare) |</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>Flat</td><td>No shadow, no border</td><td>Body sections, top nav, hero</td></tr><tr><td>Soft hairline</td><td>1px <code>{colors.hairline}</code> border</td><td>Inputs, small content cards</td></tr><tr><td>Saturated card</td><td>Brand pink/teal/lavender/peach/ochre fill — no shadow</td><td>Feature cards</td></tr><tr><td>Cream card</td><td><code>{colors.surface-card}</code> background — no shadow</td><td>Testimonial, secondary cards</td></tr><tr><td>Subtle drop shadow</td><td>Faint shadow at low alpha</td><td>Hover-elevated states (rare)</td></tr></tbody></table>
 <p>The system uses no heavy shadows. Depth comes from the saturated color contrast between cream canvas and bright feature cards.</p>
 <h4 class="md-h4">Decorative Depth</h4>
 <ul>
-<li>**3D claymation illustrations** — mountains, characters, mascots rendered in a hand-crafted 3D style. The brand&#x27;s most-recognized depth element. Not a token — these are illustrated assets.</li>
-<li>**Mascot characters** appear as inline figures in feature cards and CTAs.</li>
+<li><strong>3D claymation illustrations</strong> — mountains, characters, mascots rendered in a hand-crafted 3D style. The brand&#x27;s most-recognized depth element. Not a token — these are illustrated assets.</li>
+<li><strong>Mascot characters</strong> appear as inline figures in feature cards and CTAs.</li>
 </ul>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.xs}` | 6px | Small badges, dropdown items |</p>
-<p>| `{rounded.sm}` | 8px | Small buttons, hairline-border accent |</p>
-<p>| `{rounded.md}` | 12px | Standard CTA buttons, text inputs |</p>
-<p>| `{rounded.lg}` | 16px | Content cards, testimonial cards, pricing tiers |</p>
-<p>| `{rounded.xl}` | 24px | Feature cards (the saturated brand-color cards) |</p>
-<p>| `{rounded.pill}` | 9999px | Category tabs, badge pills |</p>
-<p>| `{rounded.full}` | 9999px / 50% | Avatars, icon buttons |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>6px</td><td>Small badges, dropdown items</td></tr><tr><td><code>{rounded.sm}</code></td><td>8px</td><td>Small buttons, hairline-border accent</td></tr><tr><td><code>{rounded.md}</code></td><td>12px</td><td>Standard CTA buttons, text inputs</td></tr><tr><td><code>{rounded.lg}</code></td><td>16px</td><td>Content cards, testimonial cards, pricing tiers</td></tr><tr><td><code>{rounded.xl}</code></td><td>24px</td><td>Feature cards (the saturated brand-color cards)</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999px</td><td>Category tabs, badge pills</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px / 50%</td><td>Avatars, icon buttons</td></tr></tbody></table>
 <h3 class="md-h3">Components</h3>
 <h4 class="md-h4">Top Navigation</h4>
-<p>**`top-nav`** — Cream nav bar pinned to top. 64px tall, `{colors.canvas}` background. Carries the Clay logo + wordmark at left, primary horizontal menu (Product, Solutions, Resources, Pricing, Customers) center, right-side cluster with &quot;Sign in&quot; + &quot;Try free&quot; `{component.button-primary}`. Menu items in `{typography.nav-link}` (Inter 14px / 500).</p>
+<p><strong><code>top-nav</code></strong> — Cream nav bar pinned to top. 64px tall, <code>{colors.canvas}</code> background. Carries the Clay logo + wordmark at left, primary horizontal menu (Product, Solutions, Resources, Pricing, Customers) center, right-side cluster with &quot;Sign in&quot; + &quot;Try free&quot; <code>{component.button-primary}</code>. Menu items in <code>{typography.nav-link}</code> (Inter 14px / 500).</p>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-primary`** — Background `{colors.primary}` (near-black), text `{colors.on-primary}` (white), type `{typography.button}` (Inter 14px / 600), padding 12px × 20px, height 44px, rounded `{rounded.md}` (12px).</p>
-<p>**`button-secondary`** — Cream button with hairline outline. Background `{colors.canvas}`, text `{colors.ink}`, 1px hairline border.</p>
-<p>**`button-on-color`** — White button used over saturated brand-color feature cards. Same shape as primary but inverted (white background, ink text).</p>
-<p>**`button-text-link`** — Inline text button, no background. Used for &quot;Sign in&quot; and inline link CTAs.</p>
-<p>**`text-link`** — Inline body links in `{colors.ink}` with underline.</p>
+<p><strong><code>button-primary</code></strong> — Background <code>{colors.primary}</code> (near-black), text <code>{colors.on-primary}</code> (white), type <code>{typography.button}</code> (Inter 14px / 600), padding 12px × 20px, height 44px, rounded <code>{rounded.md}</code> (12px).</p>
+<p><strong><code>button-secondary</code></strong> — Cream button with hairline outline. Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, 1px hairline border.</p>
+<p><strong><code>button-on-color</code></strong> — White button used over saturated brand-color feature cards. Same shape as primary but inverted (white background, ink text).</p>
+<p><strong><code>button-text-link</code></strong> — Inline text button, no background. Used for &quot;Sign in&quot; and inline link CTAs.</p>
+<p><strong><code>text-link</code></strong> — Inline body links in <code>{colors.ink}</code> with underline.</p>
 <h4 class="md-h4">Cards &amp; Containers</h4>
-<p>**`hero-band`** — Cream-canvas hero with 7-5 grid: h1 + sub-headline + button row on the left, 3D claymation illustration on the right. Vertical padding `{spacing.section}` (96px).</p>
-<p>**`hero-illustration-card`** — Right-side artifact holding 3D claymation illustration (mountains, mascot character, abstract shapes). Background `{colors.surface-soft}`, rounded `{rounded.xl}` (24px). The illustration IS the artifact.</p>
-<p>**`feature-card-pink`** / **`feature-card-teal`** / **`feature-card-lavender`** / **`feature-card-peach`** / **`feature-card-ochre`** — Saturated single-color feature cards. Background varies per variant; rounded `{rounded.xl}` (24px); padding `{spacing.xl}` (32px). Each card carries an h3 in `{typography.title-md}`, a body description, and a product UI fragment or mascot illustration. Text color flips to `{colors.on-dark}` (white) on pink and teal cards, `{colors.ink}` (dark) on lavender/peach/ochre cards (the lighter saturations have enough contrast for dark text).</p>
-<p>**`feature-card-cream`** — Lower-key feature card variant on `{colors.surface-card}`. Used for less-emphasized features that don&#x27;t warrant a saturated color.</p>
-<p>**`product-mockup-card`** — Card showing actual Clay product UI (Claygent agent runs, sequencer flows, CRM enrichment tables). Background `{colors.canvas}` with hairline border, rounded `{rounded.lg}`, padding `{spacing.lg}` (24px).</p>
-<p>**`testimonial-card`** — Customer quote cards. Background `{colors.surface-card}` (cream), rounded `{rounded.lg}`, padding `{spacing.lg}` (24px). Top row has avatar + name + role; below sits the testimonial in `{typography.body-md}`.</p>
-<p>**`pricing-tier-card`** — Standard tier card. Background `{colors.canvas}` with hairline, rounded `{rounded.lg}`, padding `{spacing.xl}` (32px).</p>
-<p>**`pricing-tier-card-featured`** — The featured tier flips to `{colors.brand-teal}` (deep teal-green). The teal surface IS the featured signal.</p>
-<p>**`expert-card`** — Used on /experts page. Background `{colors.canvas}` with hairline, rounded `{rounded.lg}`, padding `{spacing.lg}`. Carries an avatar at top, expert name, specialization, and a &quot;Book session&quot; link.</p>
+<p><strong><code>hero-band</code></strong> — Cream-canvas hero with 7-5 grid: h1 + sub-headline + button row on the left, 3D claymation illustration on the right. Vertical padding <code>{spacing.section}</code> (96px).</p>
+<p><strong><code>hero-illustration-card</code></strong> — Right-side artifact holding 3D claymation illustration (mountains, mascot character, abstract shapes). Background <code>{colors.surface-soft}</code>, rounded <code>{rounded.xl}</code> (24px). The illustration IS the artifact.</p>
+<p><strong><code>feature-card-pink</code></strong> / <strong><code>feature-card-teal</code></strong> / <strong><code>feature-card-lavender</code></strong> / <strong><code>feature-card-peach</code></strong> / <strong><code>feature-card-ochre</code></strong> — Saturated single-color feature cards. Background varies per variant; rounded <code>{rounded.xl}</code> (24px); padding <code>{spacing.xl}</code> (32px). Each card carries an h3 in <code>{typography.title-md}</code>, a body description, and a product UI fragment or mascot illustration. Text color flips to <code>{colors.on-dark}</code> (white) on pink and teal cards, <code>{colors.ink}</code> (dark) on lavender/peach/ochre cards (the lighter saturations have enough contrast for dark text).</p>
+<p><strong><code>feature-card-cream</code></strong> — Lower-key feature card variant on <code>{colors.surface-card}</code>. Used for less-emphasized features that don&#x27;t warrant a saturated color.</p>
+<p><strong><code>product-mockup-card</code></strong> — Card showing actual Clay product UI (Claygent agent runs, sequencer flows, CRM enrichment tables). Background <code>{colors.canvas}</code> with hairline border, rounded <code>{rounded.lg}</code>, padding <code>{spacing.lg}</code> (24px).</p>
+<p><strong><code>testimonial-card</code></strong> — Customer quote cards. Background <code>{colors.surface-card}</code> (cream), rounded <code>{rounded.lg}</code>, padding <code>{spacing.lg}</code> (24px). Top row has avatar + name + role; below sits the testimonial in <code>{typography.body-md}</code>.</p>
+<p><strong><code>pricing-tier-card</code></strong> — Standard tier card. Background <code>{colors.canvas}</code> with hairline, rounded <code>{rounded.lg}</code>, padding <code>{spacing.xl}</code> (32px).</p>
+<p><strong><code>pricing-tier-card-featured</code></strong> — The featured tier flips to <code>{colors.brand-teal}</code> (deep teal-green). The teal surface IS the featured signal.</p>
+<p><strong><code>expert-card</code></strong> — Used on /experts page. Background <code>{colors.canvas}</code> with hairline, rounded <code>{rounded.lg}</code>, padding <code>{spacing.lg}</code>. Carries an avatar at top, expert name, specialization, and a &quot;Book session&quot; link.</p>
 <h4 class="md-h4">Inputs &amp; Forms</h4>
-<p>**`text-input`** — Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-md}`, rounded `{rounded.md}` (12px), padding 12px × 16px, height 44px. 1px hairline border.</p>
-<p>**`text-input-focused`** — Border thickens to ink for emphasis.</p>
+<p><strong><code>text-input</code></strong> — Background <code>{colors.canvas}</code>, text <code>{colors.ink}</code>, type <code>{typography.body-md}</code>, rounded <code>{rounded.md}</code> (12px), padding 12px × 16px, height 44px. 1px hairline border.</p>
+<p><strong><code>text-input-focused</code></strong> — Border thickens to ink for emphasis.</p>
 <h4 class="md-h4">Tabs / Badges</h4>
-<p>**`category-tab`** + **`category-tab-active`** — Pill-shaped tabs in sub-nav. Inactive: transparent + muted text. Active: cream-card background + ink text. Padding 8px × 16px.</p>
-<p>**`badge-pill`** — Small cream-fill pill labels in `{typography.caption}` (13px / 500), rounded `{rounded.pill}`.</p>
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — Pill-shaped tabs in sub-nav. Inactive: transparent + muted text. Active: cream-card background + ink text. Padding 8px × 16px.</p>
+<p><strong><code>badge-pill</code></strong> — Small cream-fill pill labels in <code>{typography.caption}</code> (13px / 500), rounded <code>{rounded.pill}</code>.</p>
 <h4 class="md-h4">CTA / Footer</h4>
-<p>**`cta-band-illustrated`** — Pre-footer &quot;Turn your growth ideas into reality today&quot; band. Background `{colors.surface-soft}`, rounded `{rounded.xl}`, padding 80px. Carries an h2 in `{typography.display-md}`, a sub-line, and a `{component.button-primary}` — usually paired with a 3D illustration of a mascot or scene.</p>
-<p>**`footer`** — Cream-tinted footer (NOT dark navy unlike most SaaS sites). Background `{colors.surface-soft}`, text `{colors.body}`. 4-column link list. Vertical padding 80px. Often features a horizon-style 3D mountain illustration at the very bottom — Clay&#x27;s signature footer mountain.</p>
+<p><strong><code>cta-band-illustrated</code></strong> — Pre-footer &quot;Turn your growth ideas into reality today&quot; band. Background <code>{colors.surface-soft}</code>, rounded <code>{rounded.xl}</code>, padding 80px. Carries an h2 in <code>{typography.display-md}</code>, a sub-line, and a <code>{component.button-primary}</code> — usually paired with a 3D illustration of a mascot or scene.</p>
+<p><strong><code>footer</code></strong> — Cream-tinted footer (NOT dark navy unlike most SaaS sites). Background <code>{colors.surface-soft}</code>, text <code>{colors.body}</code>. 4-column link list. Vertical padding 80px. Often features a horizon-style 3D mountain illustration at the very bottom — Clay&#x27;s signature footer mountain.</p>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>Anchor every page on the cream canvas (`{colors.canvas}` — #fffaf0). The warm tint differentiates Clay from cool-gray data sites.</li>
+<li>Anchor every page on the cream canvas (<code>{colors.canvas}</code> — #fffaf0). The warm tint differentiates Clay from cool-gray data sites.</li>
 <li>Use 3D claymation illustrations as hero artifacts. Hand-crafted 3D characters and mountains ARE the brand.</li>
 <li>Cycle saturated feature cards across the page — pink → teal → lavender → peach → ochre → cream. Repeating the same color twice in a row reads as off-rhythm.</li>
 <li>Use Plain Black at weight 500 with negative letter-spacing on every display headline.</li>
 <li>Show product UI fragments inside saturated feature cards. The brand voltage is product-driven, not abstract.</li>
 <li>Use cream footer (NOT dark). Clay deliberately closes pages with warm cream rather than the standard dark-footer SaaS template.</li>
-<li>Anchor every band with `{spacing.section}` (96px) vertical rhythm.</li>
+<li>Anchor every band with <code>{spacing.section}</code> (96px) vertical rhythm.</li>
 </ul>
 <h4 class="md-h4">Don&#x27;t</h4>
 <ul>
@@ -444,16 +421,11 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| Mobile | &lt; 768px | Hamburger nav; hero h1 72→36px; hero-illustration-card stacks below; feature grids 1-up; pricing 1-up |</p>
-<p>| Tablet | 768–1024px | Top nav tightens; feature cards 2-up; pricing 2-up |</p>
-<p>| Desktop | 1024–1440px | Full top-nav; 3-up feature cards; 3-up pricing tiers |</p>
-<p>| Wide | &gt; 1440px | Same as desktop with more breathing room; max content 1280px |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Mobile</td><td>&lt; 768px</td><td>Hamburger nav; hero h1 72→36px; hero-illustration-card stacks below; feature grids 1-up; pricing 1-up</td></tr><tr><td>Tablet</td><td>768–1024px</td><td>Top nav tightens; feature cards 2-up; pricing 2-up</td></tr><tr><td>Desktop</td><td>1024–1440px</td><td>Full top-nav; 3-up feature cards; 3-up pricing tiers</td></tr><tr><td>Wide</td><td>&gt; 1440px</td><td>Same as desktop with more breathing room; max content 1280px</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
 <ul>
-<li>`{component.button-primary}` at minimum 44 × 44px (matches WCAG AAA).</li>
-<li>`{component.text-input}` height is 44px.</li>
+<li><code>{component.button-primary}</code> at minimum 44 × 44px (matches WCAG AAA).</li>
+<li><code>{component.text-input}</code> height is 44px.</li>
 </ul>
 <h4 class="md-h4">Collapsing Strategy</h4>
 <ul>
@@ -464,10 +436,10 @@ footer a:hover{color:var(--text)}
 <li>Pricing tier cards collapse 4 → 2 → 1.</li>
 </ul>
 <h3 class="md-h3">Iteration Guide</h3>
-<p>1. Focus on ONE component at a time. Reference its YAML key (`{component.feature-card-pink}`, `{component.pricing-tier-card-featured}`).</p>
+<p>1. Focus on ONE component at a time. Reference its YAML key (<code>{component.feature-card-pink}</code>, <code>{component.pricing-tier-card-featured}</code>).</p>
 <p>2. Pick the right brand-color card for the feature: pink for outbound/sequencer, teal for enterprise/featured, lavender for AI-agent products, peach for general SaaS warmth, ochre for community / experts.</p>
-<p>3. Variants of an existing component (`-active`, `-disabled`) live as separate entries.</p>
-<p>4. Use `{token.refs}` everywhere — never inline hex.</p>
+<p>3. Variants of an existing component (<code>-active</code>, <code>-disabled</code>) live as separate entries.</p>
+<p>4. Use <code>{token.refs}</code> everywhere — never inline hex.</p>
 <p>5. Never document hover.</p>
 <p>6. Display headlines stay Plain Black 500 with negative letter-spacing. Body stays Inter 400.</p>
 <p>7. The cream-throughout palette is a system contract — don&#x27;t add a dark footer.</p>
@@ -477,166 +449,138 @@ footer a:hover{color:var(--text)}
 <li>3D claymation illustrations are commissioned assets, not system tokens — they&#x27;re rendered per-page.</li>
 <li>The mascot characters (named characters that recur across the site) are illustrated assets; their exact lineage and naming are not formalized in tokens.</li>
 <li>Animation and transition timings (3D illustration parallax on scroll, feature card entrance animations) are not in scope.</li>
-<li>Form validation states beyond `{component.text-input-focused}` are not extracted.</li>
+<li>Form validation states beyond <code>{component.text-input-focused}</code> are not extracted.</li>
 <li>The actual Clay product surface (in-app data tables, formula editor, agent builder) shares some tokens with the marketing site but adds many product-specific components that are out of scope.</li>
 </ul></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
-<p>Clay.com은 GTM 데이터 카테고리에서 가장 재미있는 B2B SaaS 인터페이스입니다. 베이스 분위기는 **크림색의 흰색 캔버스**(`` — #fffaf0)로 짙은 남색 잉크 유형과 **3D 렌더링 클레이메이션 일러스트레이션**(산, 마스코트 캐릭터, 복숭아/황토/라벤더 풍경)을 지배적인 브랜드 전압으로 유지합니다. 대부분의 데이터 플랫폼 브랜드가 그리드와 그라데이션을 멋지게 활용하는 반면, Clay는 손으로 만든 듯한 3D 일러스트레이션과 풍부한 단색 기능 카드를 활용합니다.</p>
-<p>유형 음성 실행 **일반 검정색**(또는 Inter Weight 500-600으로 대체) - 음수 문자 간격이 있는 매우 큰 크기(72px Hero)에 사용되는 맞춤형 둥근 디스플레이 페이스입니다. 체형은 표준체중으로 인터를 사용합니다. 디스플레이 무게는 500으로 유지되며 더 굵게 표시되지 않습니다. 서체의 둥근 문자는 무게가 없어도 따뜻함을 제공합니다.</p>
-<p>구성 요소 전압은 핫 핑크, 짙은 청록색, 라벤더, 복숭아색, 황토색, 크림 카드 등 6가지 색상 팔레트의 **포화 단일 색상 기능 카드**에서 나옵니다. 각 카드에는 Claygent 에이전트 실행, 시퀀서 흐름, CRM 강화 출력 등 소규모 제품 UI 조각이 표시됩니다. 컬러 카드는 모든 긴 스크롤 페이지의 기본 시각적 요소입니다.</p>
-<p>**주요 특성:**</p>
+<p>Clay.com은 GTM 데이터 카테고리에서 가장 재미있는 B2B SaaS 인터페이스입니다. 베이스 분위기는 <strong>크림색의 흰색 캔버스</strong>(<code>{colors.canvas}</code> — #fffaf0)로 짙은 남색 잉크 유형과 <strong>3D 렌더링 클레이메이션 일러스트레이션</strong>(산, 마스코트 캐릭터, 복숭아/황토/라벤더 풍경)을 지배적인 브랜드 전압으로 유지합니다. 대부분의 데이터 플랫폼 브랜드가 그리드와 그라데이션을 멋지게 활용하는 반면, Clay는 손으로 만든 듯한 3D 일러스트레이션과 풍부한 단색 기능 카드를 활용합니다.</p>
+<p>유형 음성 실행 <strong>일반 검정색</strong>(또는 Inter Weight 500-600으로 대체) - 음수 문자 간격이 있는 매우 큰 크기(72px Hero)에 사용되는 맞춤형 둥근 디스플레이 페이스입니다. 체형은 표준체중으로 인터를 사용합니다. 디스플레이 무게는 500으로 유지되며 더 굵게 표시되지 않습니다. 서체의 둥근 문자는 무게가 없어도 따뜻함을 제공합니다.</p>
+<p>구성 요소 전압은 핫 핑크, 짙은 청록색, 라벤더, 복숭아색, 황토색, 크림 카드 등 6가지 색상 팔레트의 <strong>포화 단일 색상 기능 카드</strong>에서 나옵니다. 각 카드에는 Claygent 에이전트 실행, 시퀀서 흐름, CRM 강화 출력 등 소규모 제품 UI 조각이 표시됩니다. 컬러 카드는 모든 긴 스크롤 페이지의 기본 시각적 요소입니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>크림색 흰색 캔버스(`` — #fffaf0). 따뜻함이 Clay를 쿨 그레이 경쟁 사이트와 차별화합니다.</li>
-<li>짙은 남색/검은색 기본 CTA(`` — #0a0a0a). 둥근 버튼 ``(12px) — 친근하고 현대적이지만 알약 모양은 아닙니다.</li>
-<li>6색 포화 기능 카드 팔레트: ``, ``, ``, ``, ``, ``(크림).</li>
+<li>크림색 흰색 캔버스(<code>{colors.canvas}</code> — #fffaf0). 따뜻함이 Clay를 쿨 그레이 경쟁 사이트와 차별화합니다.</li>
+<li>짙은 남색/검은색 기본 CTA(<code>{colors.primary}</code> — #0a0a0a). 둥근 버튼 <code>{rounded.md}</code>(12px) — 친근하고 현대적이지만 알약 모양은 아닙니다.</li>
+<li>6색 포화 기능 카드 팔레트: <code>{colors.brand-pink}</code>, <code>{colors.brand-teal}</code>, <code>{colors.brand-lavender}</code>, <code>{colors.brand-peach}</code>, <code>{colors.brand-ochre}</code>, <code>{colors.surface-card}</code>(크림).</li>
 <li>완전한 영웅 유물로서의 3D 클레이메이션 일러스트레이션(산, 캐릭터, 추상 모양) — 브랜드에서 가장 잘 알려진 시각적 요소입니다.</li>
 <li>두께 500의 맞춤형 둥근 일반 검정색 디스플레이 서체, 디스플레이 크기 문자 간격 -1~-2.5px.</li>
-<li>경계 반경은 넉넉합니다. 버튼 + 입력의 경우 ``(12px), 콘텐츠 카드의 경우 ``(16px), 기능 카드의 경우 ``(24px)입니다. 반경이 클수록 둥근 표시 유형의 문자와 일치합니다.</li>
+<li>경계 반경은 넉넉합니다. 버튼 + 입력의 경우 <code>{rounded.md}</code>(12px), 콘텐츠 카드의 경우 <code>{rounded.lg}</code>(16px), 기능 카드의 경우 <code>{rounded.xl}</code>(24px)입니다. 반경이 클수록 둥근 표시 유형의 문자와 일치합니다.</li>
 <li>컬러 카드에 소규모로 삽입된 제품 UI 조각 — 에이전트 실행 로그, 시퀀서 흐름, 강화 결과.</li>
-<li>주요 밴드 간 섹션 리듬 ``(96px).</li>
-<li>바닥글이 크림색입니다(``) — Clay는 어두운 바닥글을 사용하지 않습니다. 클로징 밴드도 따뜻한 빛을 유지합니다.</li>
+<li>주요 밴드 간 섹션 리듬 <code>{spacing.section}</code>(96px).</li>
+<li>바닥글이 크림색입니다(<code>{colors.surface-soft}</code>) — Clay는 어두운 바닥글을 사용하지 않습니다. 클로징 밴드도 따뜻한 빛을 유지합니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**기본**(`` — #0a0a0a): 모든 기본 CTA, h1/h2 잉크 유형. 약간의 따뜻함이 있는 검정색에 가깝습니다.</li>
-<li>**브랜드 핑크**(`` — #ff4d8b): 핫핑크 기능 카드 표면. 시퀀서/아웃바운드 기능 페이지.</li>
-<li>**브랜드 청록색**(`` — #1a3a3a): 진한 청록색 기능 카드. 주요 가격 책정 계층인 경우가 많습니다.</li>
-<li>**브랜드 라벤더**(`` — #b8a4ed): 소프트 라벤더 기능 카드.</li>
-<li>**브랜드 복숭아**(`` — #ffb084): 따뜻한 복숭아 기능 카드.</li>
-<li>**브랜드 황토**(`` — #e8b94a): 머스타드/황토 기능 카드 및 일러스트레이션 악센트.</li>
-<li>**브랜드 민트** (`` — #a4d4c5): 일러스트레이션과 작은 배지에 민트 액센트.</li>
-<li>**브랜드 산호초** (`` — #ff6b5a): 하이라이트를 위한 산호색 액센트.</li>
+<li><strong>기본</strong>(<code>{colors.primary}</code> — #0a0a0a): 모든 기본 CTA, h1/h2 잉크 유형. 약간의 따뜻함이 있는 검정색에 가깝습니다.</li>
+<li><strong>브랜드 핑크</strong>(<code>{colors.brand-pink}</code> — #ff4d8b): 핫핑크 기능 카드 표면. 시퀀서/아웃바운드 기능 페이지.</li>
+<li><strong>브랜드 청록색</strong>(<code>{colors.brand-teal}</code> — #1a3a3a): 진한 청록색 기능 카드. 주요 가격 책정 계층인 경우가 많습니다.</li>
+<li><strong>브랜드 라벤더</strong>(<code>{colors.brand-lavender}</code> — #b8a4ed): 소프트 라벤더 기능 카드.</li>
+<li><strong>브랜드 복숭아</strong>(<code>{colors.brand-peach}</code> — #ffb084): 따뜻한 복숭아 기능 카드.</li>
+<li><strong>브랜드 황토</strong>(<code>{colors.brand-ochre}</code> — #e8b94a): 머스타드/황토 기능 카드 및 일러스트레이션 악센트.</li>
+<li><strong>브랜드 민트</strong> (<code>{colors.brand-mint}</code> — #a4d4c5): 일러스트레이션과 작은 배지에 민트 액센트.</li>
+<li><strong>브랜드 산호초</strong> (<code>{colors.brand-coral}</code> — #ff6b5a): 하이라이트를 위한 산호색 액센트.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스** (`` — #fffaf0): 기본 페이지 바닥입니다. 크림색 흰색.</li>
-<li>**부드러운 표면**(`` — #faf5e8): 바닥글 및 CTA 밴드 배경.</li>
-<li>**표면 카드**(`` — #f5f0e0): 크림 기능 카드, 추천 카드.</li>
-<li>**표면 강함**(`` — #ebe6d6): 강조된 밴드를 위한 더 강한 크림.</li>
-<li>**어두운 표면**(`` — #0a1a1a): 가끔 어두운 카드용으로 검정색에 가까운 청록색 색조(드물게).</li>
-<li>**표면이 어두워짐** (`` — #1a2a2a): 높아진 어두운 카드.</li>
-<li>**가는 선** (`` — #e5e5e5): 카드 및 입력의 1px 테두리.</li>
+<li><strong>캔버스</strong> (<code>{colors.canvas}</code> — #fffaf0): 기본 페이지 바닥입니다. 크림색 흰색.</li>
+<li><strong>부드러운 표면</strong>(<code>{colors.surface-soft}</code> — #faf5e8): 바닥글 및 CTA 밴드 배경.</li>
+<li><strong>표면 카드</strong>(<code>{colors.surface-card}</code> — #f5f0e0): 크림 기능 카드, 추천 카드.</li>
+<li><strong>표면 강함</strong>(<code>{colors.surface-strong}</code> — #ebe6d6): 강조된 밴드를 위한 더 강한 크림.</li>
+<li><strong>어두운 표면</strong>(<code>{colors.surface-dark}</code> — #0a1a1a): 가끔 어두운 카드용으로 검정색에 가까운 청록색 색조(드물게).</li>
+<li><strong>표면이 어두워짐</strong> (<code>{colors.surface-dark-elevated}</code> — #1a2a2a): 높아진 어두운 카드.</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — #e5e5e5): 카드 및 입력의 1px 테두리.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크**(`` — #0a0a0a): 헤드라인 및 기본 텍스트.</li>
-<li>**Body Strong** (`` — #1a1a1a): 본문 강조, 단락 리드.</li>
-<li>**본문**(`` — #3a3a3a): 기본 실행 텍스트.</li>
-<li>**음소거됨**(`` — #6a6a6a): 하위 제목, 탐색경로, 바닥글 본문.</li>
-<li>**음소거 소프트**(`` — #9a9a9a): 캡션, 작은 글씨.</li>
-<li>**기본/어두움**(`` — #ffffff): 기본 버튼의 텍스트 + 어두운 기능 카드(청록색).</li>
+<li><strong>잉크</strong>(<code>{colors.ink}</code> — #0a0a0a): 헤드라인 및 기본 텍스트.</li>
+<li><strong>Body Strong</strong> (<code>{colors.body-strong}</code> — #1a1a1a): 본문 강조, 단락 리드.</li>
+<li><strong>본문</strong>(<code>{colors.body}</code> — #3a3a3a): 기본 실행 텍스트.</li>
+<li><strong>음소거됨</strong>(<code>{colors.muted}</code> — #6a6a6a): 하위 제목, 탐색경로, 바닥글 본문.</li>
+<li><strong>음소거 소프트</strong>(<code>{colors.muted-soft}</code> — #9a9a9a): 캡션, 작은 글씨.</li>
+<li><strong>기본/어두움</strong>(<code>{colors.on-primary}</code> — #ffffff): 기본 버튼의 텍스트 + 어두운 기능 카드(청록색).</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**성공**(`` — #22c55e): 성공 상태.</li>
-<li>**경고** (`` — #f59e0b): 경고 문구.</li>
-<li>**오류**(`` — #ef4444): 유효성 검사 오류.</li>
+<li><strong>성공</strong>(<code>{colors.success}</code> — #22c55e): 성공 상태.</li>
+<li><strong>경고</strong> (<code>{colors.warning}</code> — #f59e0b): 경고 문구.</li>
+<li><strong>오류</strong>(<code>{colors.error}</code> — #ef4444): 유효성 검사 오류.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>시스템은 헤드라인에 **Plain Black**(맞춤형 둥근 표시면)을 실행하고 본문, 탐색 및 UI에 **Inter**를 실행합니다. 음수 문자 간격이 있는 무게 500의 일반 검정색이 모든 디스플레이 헤드라인을 처리합니다. Inter가 나머지를 처리합니다. 대체 스택은 두 가지 모두에 대해 `Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`을 수행합니다.</p>
+<p>시스템은 헤드라인에 <strong>Plain Black</strong>(맞춤형 둥근 표시면)을 실행하고 본문, 탐색 및 UI에 <strong>Inter</strong>를 실행합니다. 음수 문자 간격이 있는 무게 500의 일반 검정색이 모든 디스플레이 헤드라인을 처리합니다. Inter가 나머지를 처리합니다. 대체 스택은 두 가지 모두에 대해 <code>Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code>을 수행합니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 72px | 500 | 1.0 | -2.5px | 홈페이지 h1("고유 데이터로 시장 진출") — 일반 검정색 |</p>
-<p>| _`` | 56px | 500 | 1.05 | -2px | 섹션 헤드 — 일반 검정색 |</p>
-<p>| _`` | 40px | 500 | 1.1 | -1픽셀 | 하위 섹션 제목, 제품 이름 |</p>
-<p>| _`` | 32px | 500 | 1.15 | -0.5px | CTA 밴드 헤드, 기능 카드 제목 |</p>
-<p>| _`` | 24px | 600 | 1.3 | -0.3px | 가격 계획 이름, 더 큰 기능 제목 |</p>
-<p>| _`` | 18px | 600 | 1.4 | 0 | 카드 제목, 소개 단락 |</p>
-<p>| _`` | 16px | 600 | 1.4 | 0 | 작은 카드 제목, 목록 라벨 |</p>
-<p>| _`` | 16px | 400 | 1.55 | 0 | 기본 실행 텍스트 |</p>
-<p>| _`` | 14px | 400 | 1.55 | 0 | 바닥글 본문, 작은 글씨 |</p>
-<p>| _`` | 13px | 500 | 1.4 | 0 | 배지 라벨, 캡션 |</p>
-<p>| _`` | 12px | 600 | 1.4 | 1.5픽셀 | 섹션 라벨, '추천' 배지 |</p>
-<p>| _`` | 14px | 600 | 1.0 | 0 | 표준 버튼 라벨 |</p>
-<p>| _`` | 14px | 500 | 1.4 | 0 | 상단 탐색 메뉴 항목 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xl}</code></td><td>72px</td><td>500</td><td>1.0</td><td>-2.5px</td><td>홈페이지 h1("고유 데이터로 시장 진출") — 일반 검정색</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>56px</td><td>500</td><td>1.05</td><td>-2px</td><td>섹션 헤드 — 일반 검정색</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>40px</td><td>500</td><td>1.1</td><td>-1픽셀</td><td>하위 섹션 제목, 제품 이름</td></tr><tr><td>_<code>{typography.display-sm}</code></td><td>32px</td><td>500</td><td>1.15</td><td>-0.5px</td><td>CTA 밴드 헤드, 기능 카드 제목</td></tr><tr><td>_<code>{typography.title-lg}</code></td><td>24px</td><td>600</td><td>1.3</td><td>-0.3px</td><td>가격 계획 이름, 더 큰 기능 제목</td></tr><tr><td>_<code>{typography.title-md}</code></td><td>18px</td><td>600</td><td>1.4</td><td>0</td><td>카드 제목, 소개 단락</td></tr><tr><td>_<code>{typography.title-sm}</code></td><td>16px</td><td>600</td><td>1.4</td><td>0</td><td>작은 카드 제목, 목록 라벨</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>기본 실행 텍스트</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.55</td><td>0</td><td>바닥글 본문, 작은 글씨</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13px</td><td>500</td><td>1.4</td><td>0</td><td>배지 라벨, 캡션</td></tr><tr><td>_<code>{typography.caption-uppercase}</code></td><td>12px</td><td>600</td><td>1.4</td><td>1.5픽셀</td><td>섹션 라벨, '추천' 배지</td></tr><tr><td>_<code>{typography.button}</code></td><td>14px</td><td>600</td><td>1.0</td><td>0</td><td>표준 버튼 라벨</td></tr><tr><td>_<code>{typography.nav-link}</code></td><td>14px</td><td>500</td><td>1.4</td><td>0</td><td>상단 탐색 메뉴 항목</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <p>무게 500 + 음수 문자 간격의 일반 검정색이 브랜드 목소리입니다. 무게를 700으로 늘리는 것은 과격한 것으로 읽힙니다. 서체의 둥근 문자는 더 대담한 무게감으로 인해 따뜻함을 더해줍니다.</p>
 <p>본체 대 디스플레이 분할은 기능적입니다. 일반 검정색 순간(헤드라인)은 일반 검정색, 기타 모든 것(실행 텍스트, UI, 버튼)은 Inter입니다. 이들을 혼합하는 것은 시스템 위반입니다.</p>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>일반 검정색을 사용할 수 없는 경우 문자 간격 -0.05em의 무게 500의 **Inter**가 사용 가능한 근사치입니다. **Söhne Breit** 무게 기준 Buch는 라이센스가 있는 경우 대안이 됩니다. **Recoleta** 무게 500은 비슷한 둥근 디스플레이의 따뜻함을 전달합니다.</p>
+<p>일반 검정색을 사용할 수 없는 경우 문자 간격 -0.05em의 무게 500의 <strong>Inter</strong>가 사용 가능한 근사치입니다. <strong>Söhne Breit</strong> 무게 기준 Buch는 라이센스가 있는 경우 대안이 됩니다. <strong>Recoleta</strong> 무게 500은 비슷한 둥근 디스플레이의 따뜻함을 전달합니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위:** 4px.</li>
-<li>**토큰:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**섹션 패딩:** ``(96px) 주요 편집 밴드 사이.</li>
-<li>**카드 내부 패딩:** 기능 카드 및 가격 계층의 경우 ``(32px); ``(24px) 고객 평가 및 제품 모형 카드용.</li>
+<li><strong>기본 단위:</strong> 4px.</li>
+<li><strong>토큰:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>섹션 패딩:</strong> <code>{spacing.section}</code>(96px) 주요 편집 밴드 사이.</li>
+<li><strong>카드 내부 패딩:</strong> 기능 카드 및 가격 계층의 경우 <code>{spacing.xl}</code>(32px); <code>{spacing.lg}</code>(24px) 고객 평가 및 제품 모형 카드용.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
-<li>**최대 콘텐츠 너비:** 중앙 중심 ~1280px.</li>
-<li>**편집 본문:** 단일 12열 그리드; Hero는 종종 7/5 분할을 사용합니다(h1 왼쪽, 그림 오른쪽).</li>
-<li>**기능 카드 그리드:** 데스크톱에서 3업, 태블릿에서 2업, 모바일에서 1업.</li>
-<li>**가격표:** 데스크톱에서는 3~4위, 모바일에서는 1위입니다.</li>
+<li><strong>최대 콘텐츠 너비:</strong> 중앙 중심 ~1280px.</li>
+<li><strong>편집 본문:</strong> 단일 12열 그리드; Hero는 종종 7/5 분할을 사용합니다(h1 왼쪽, 그림 오른쪽).</li>
+<li><strong>기능 카드 그리드:</strong> 데스크톱에서 3업, 태블릿에서 2업, 모바일에서 1업.</li>
+<li><strong>가격표:</strong> 데스크톱에서는 3~4위, 모바일에서는 1위입니다.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
 <p>Clay는 크고 둥근 디스플레이 헤드라인과 풍부한 기능 카드 주위에 넉넉한 공백을 사용합니다. 크림색 캔버스 + 컬러 카드 + 3D 일러스트레이션은 경쟁 데이터 플랫폼 사이트에는 없는 유쾌한 따뜻함을 만들어냅니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 플랫 | 그림자 없음, 테두리 없음 | 본문 섹션, 상단 탐색, 히어로 |</p>
-<p>| 부드러운 헤어라인 | 1px `` 테두리 | 입력, 작은 콘텐츠 카드 |</p>
-<p>| 포화 카드 | 브랜드 핑크/청록색/라벤더/복숭아/황토색 채우기 — 그림자 없음 | 기능 카드 |</p>
-<p>| 크림 카드 | `` 배경 — 그림자 없음 | 추천서, 보조 카드 |</p>
-<p>| 미묘한 그림자 | 낮은 알파의 희미한 그림자 | 마우스 오버 상태(드물게) |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>플랫</td><td>그림자 없음, 테두리 없음</td><td>본문 섹션, 상단 탐색, 히어로</td></tr><tr><td>부드러운 헤어라인</td><td>1px <code>{colors.hairline}</code> 테두리</td><td>입력, 작은 콘텐츠 카드</td></tr><tr><td>포화 카드</td><td>브랜드 핑크/청록색/라벤더/복숭아/황토색 채우기 — 그림자 없음</td><td>기능 카드</td></tr><tr><td>크림 카드</td><td><code>{colors.surface-card}</code> 배경 — 그림자 없음</td><td>추천서, 보조 카드</td></tr><tr><td>미묘한 그림자</td><td>낮은 알파의 희미한 그림자</td><td>마우스 오버 상태(드물게)</td></tr></tbody></table>
 <p>시스템은 무거운 그림자를 사용하지 않습니다. 깊이감은 크림색 캔버스와 밝은 기능 카드 사이의 포화된 색상 대비에서 비롯됩니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
-<li>**3D 클레이메이션 일러스트레이션** — 손으로 만든 3D 스타일로 렌더링된 산, 캐릭터, 마스코트. 브랜드에서 가장 잘 알려진 깊이 요소입니다. 토큰이 아닙니다. 이는 일러스트 자산입니다.</li>
-<li>**마스코트 캐릭터**는 기능 카드 및 CTA에서 인라인 그림으로 표시됩니다.</li>
+<li><strong>3D 클레이메이션 일러스트레이션</strong> — 손으로 만든 3D 스타일로 렌더링된 산, 캐릭터, 마스코트. 브랜드에서 가장 잘 알려진 깊이 요소입니다. 토큰이 아닙니다. 이는 일러스트 자산입니다.</li>
+<li><strong>마스코트 캐릭터</strong>는 기능 카드 및 CTA에서 인라인 그림으로 표시됩니다.</li>
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 6픽셀 | 작은 배지, 드롭다운 항목 |</p>
-<p>| _`` | 8픽셀 | 작은 버튼, 헤어라인 테두리 액센트 |</p>
-<p>| _`` | 12px | 표준 CTA 버튼, 텍스트 입력 |</p>
-<p>| _`` | 16px | 콘텐츠 카드, 추천 카드, 가격 책정 등급 |</p>
-<p>| _`` | 24px | 기능 카드(포화 상태의 브랜드 색상 카드) |</p>
-<p>| _`` | 9999px | 카테고리 탭, 배지 알약 |</p>
-<p>| _`` | 9999px / 50% | 아바타, 아이콘 버튼 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>6픽셀</td><td>작은 배지, 드롭다운 항목</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>8픽셀</td><td>작은 버튼, 헤어라인 테두리 액센트</td></tr><tr><td>_<code>{rounded.md}</code></td><td>12px</td><td>표준 CTA 버튼, 텍스트 입력</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>16px</td><td>콘텐츠 카드, 추천 카드, 가격 책정 등급</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>24px</td><td>기능 카드(포화 상태의 브랜드 색상 카드)</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>9999px</td><td>카테고리 탭, 배지 알약</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px / 50%</td><td>아바타, 아이콘 버튼</td></tr></tbody></table>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">상단 탐색</h4>
-<p>_**`top-nav`** — 크림색 탐색 모음이 상단에 고정되었습니다. 높이 64px, `` 배경. 왼쪽에는 Clay 로고 + 워드마크가 있고, 기본 수평 메뉴(제품, 솔루션, 리소스, 가격, 고객) 중앙, 오른쪽 클러스터에는 "로그인" + "무료 체험" ``이 있습니다. ``(Inter 14px / 500).</p>의 메뉴 항목
+<p><strong><code>top-nav</code></strong> — 크림색 탐색 모음이 상단에 고정되었습니다. 높이 64px, <code>{colors.canvas}</code> 배경. 왼쪽에는 Clay 로고 + 워드마크가 있고, 기본 수평 메뉴(제품, 솔루션, 리소스, 가격, 고객) 중앙, 오른쪽 클러스터에는 "로그인" + "무료 체험" <code>{component.button-primary}</code>이 있습니다. <code>{typography.nav-link}</code>(Inter 14px / 500).</p>의 메뉴 항목
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 배경 ``(검은색에 가까움), 텍스트 ``(흰색), 유형 ``(간 14px/600), 패딩 12px × 20px, 높이 44px, 반올림 ``(12px).</p>
-<p>**`button-secondary`** — 가는선 윤곽선이 있는 크림색 버튼. 배경 ``, 텍스트 ``, 1px 가는선 테두리.</p>
-<p>**`button-on-color`** — 포화된 브랜드 색상 기능 카드 위에 사용되는 흰색 버튼입니다. 기본과 동일한 모양이지만 반전되었습니다(흰색 배경, 잉크 텍스트).</p>
-<p>_**`button-text-link`** — 인라인 텍스트 버튼, 배경 없음. "로그인" 및 인라인 링크 CTA에 사용됩니다.</p>
-<p>_**`text-link`** — 밑줄이 있는 ``의 인라인 본문 링크.</p>
+<p><strong><code>button-primary</code></strong> — 배경 <code>{colors.primary}</code>(검은색에 가까움), 텍스트 <code>{colors.on-primary}</code>(흰색), 유형 <code>{typography.button}</code>(간 14px/600), 패딩 12px × 20px, 높이 44px, 반올림 <code>{rounded.md}</code>(12px).</p>
+<p><strong><code>button-secondary</code></strong> — 가는선 윤곽선이 있는 크림색 버튼. 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 1px 가는선 테두리.</p>
+<p><strong><code>button-on-color</code></strong> — 포화된 브랜드 색상 기능 카드 위에 사용되는 흰색 버튼입니다. 기본과 동일한 모양이지만 반전되었습니다(흰색 배경, 잉크 텍스트).</p>
+<p><strong><code>button-text-link</code></strong> — 인라인 텍스트 버튼, 배경 없음. "로그인" 및 인라인 링크 CTA에 사용됩니다.</p>
+<p><strong><code>text-link</code></strong> — 밑줄이 있는 <code>{colors.ink}</code>의 인라인 본문 링크.</p>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>_**`hero-band`** — 7-5 그리드가 있는 크림 캔버스 영웅: h1 + 하위 제목 + 왼쪽의 버튼 행, 오른쪽의 3D 클레이메이션 일러스트레이션. 수직 패딩 `` (96px).</p>
-<p>**`hero-illustration-card`** — 3D 클레이메이션 일러스트레이션(산, 마스코트 캐릭터, 추상 모양)이 포함된 오른쪽 유물. 배경 ``, 반올림 ``(24px). 그림은 인공물입니다.</p>
-<p>**`feature-card-pink`** / **`feature-card-teal`** / **`feature-card-lavender`** / **`feature-card-peach`** / **`feature-card-ochre`** — 포화된 단색 기능 카드. 배경은 변형마다 다릅니다. 반올림 ``(24px); 패딩 ``(32px). 각 카드에는 ``의 h3, 본문 설명, 제품 UI 조각 또는 마스코트 그림이 포함되어 있습니다. 분홍색과 청록색 카드에서는 텍스트 색상이 ``(흰색)으로 바뀌고 라벤더/복숭아색/황토색 카드에서는 ``(어두움)으로 바뀝니다(밝은 채도는 어두운 텍스트에 대비가 충분합니다).</p>
-<p>_**`feature-card-cream`** — ``의 하위 키 기능 카드 변형입니다. 채도가 높은 색상을 보장하지 않는 덜 강조된 기능에 사용됩니다.</p>
-<p>**`product-mockup-card`** — 실제 Clay 제품 UI(Claygent 에이전트 실행, 시퀀서 흐름, CRM 강화 테이블)를 보여주는 카드입니다. 가는선 테두리가 있는 배경 ``, 둥근 ``, 패딩 ``(24px).</p>
-<p>**`testimonial-card`** — 고객 견적 카드. 배경 ``(크림), 둥근 ``, 패딩 ``(24px). 맨 윗줄에는 아바타 + 이름 + 역할이 있습니다. 아래는 ``.</p>에 사용후기가 있습니다.
-<p>**`pricing-tier-card`** — 표준 등급 카드. 헤어라인이 있는 배경 ``, 둥근 ``, 패딩 ``(32px).</p>
-<p>**`pricing-tier-card-featured`** — 추천 계층이 ``(짙은 청록색)으로 변경됩니다. 청록색 표면이 주요 신호입니다.</p>
-<p>**`expert-card`** — /experts 페이지에서 사용됩니다. 헤어라인이 있는 배경 ``, 둥근 ``, 패딩 ``. 상단에는 아바타, 전문가 이름, 전문 분야 및 '도서 세션' 링크가 표시됩니다.</p>
+<p><strong><code>hero-band</code></strong> — 7-5 그리드가 있는 크림 캔버스 영웅: h1 + 하위 제목 + 왼쪽의 버튼 행, 오른쪽의 3D 클레이메이션 일러스트레이션. 수직 패딩 <code>{spacing.section}</code> (96px).</p>
+<p><strong><code>hero-illustration-card</code></strong> — 3D 클레이메이션 일러스트레이션(산, 마스코트 캐릭터, 추상 모양)이 포함된 오른쪽 유물. 배경 <code>{colors.surface-soft}</code>, 반올림 <code>{rounded.xl}</code>(24px). 그림은 인공물입니다.</p>
+<p><strong><code>feature-card-pink</code></strong> / <strong><code>feature-card-teal</code></strong> / <strong><code>feature-card-lavender</code></strong> / <strong><code>feature-card-peach</code></strong> / <strong><code>feature-card-ochre</code></strong> — 포화된 단색 기능 카드. 배경은 변형마다 다릅니다. 반올림 <code>{rounded.xl}</code>(24px); 패딩 <code>{spacing.xl}</code>(32px). 각 카드에는 <code>{typography.title-md}</code>의 h3, 본문 설명, 제품 UI 조각 또는 마스코트 그림이 포함되어 있습니다. 분홍색과 청록색 카드에서는 텍스트 색상이 <code>{colors.on-dark}</code>(흰색)으로 바뀌고 라벤더/복숭아색/황토색 카드에서는 <code>{colors.ink}</code>(어두움)으로 바뀝니다(밝은 채도는 어두운 텍스트에 대비가 충분합니다).</p>
+<p><strong><code>feature-card-cream</code></strong> — <code>{colors.surface-card}</code>의 하위 키 기능 카드 변형입니다. 채도가 높은 색상을 보장하지 않는 덜 강조된 기능에 사용됩니다.</p>
+<p><strong><code>product-mockup-card</code></strong> — 실제 Clay 제품 UI(Claygent 에이전트 실행, 시퀀서 흐름, CRM 강화 테이블)를 보여주는 카드입니다. 가는선 테두리가 있는 배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>(24px).</p>
+<p><strong><code>testimonial-card</code></strong> — 고객 견적 카드. 배경 <code>{colors.surface-card}</code>(크림), 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>(24px). 맨 윗줄에는 아바타 + 이름 + 역할이 있습니다. 아래는 <code>{typography.body-md}</code>.</p>에 사용후기가 있습니다.
+<p><strong><code>pricing-tier-card</code></strong> — 표준 등급 카드. 헤어라인이 있는 배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>(32px).</p>
+<p><strong><code>pricing-tier-card-featured</code></strong> — 추천 계층이 <code>{colors.brand-teal}</code>(짙은 청록색)으로 변경됩니다. 청록색 표면이 주요 신호입니다.</p>
+<p><strong><code>expert-card</code></strong> — /experts 페이지에서 사용됩니다. 헤어라인이 있는 배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>. 상단에는 아바타, 전문가 이름, 전문 분야 및 '도서 세션' 링크가 표시됩니다.</p>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 배경 ``, 텍스트 ``, 유형 ``, 반올림 ``(12px), 패딩 12px × 16px, 높이 44px. 가는선 테두리 1px.</p>
-<p>**`text-input-focused`** — 강조를 위해 테두리가 잉크로 두꺼워집니다.</p>
+<p><strong><code>text-input</code></strong> — 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.body-md}</code>, 반올림 <code>{rounded.md}</code>(12px), 패딩 12px × 16px, 높이 44px. 가는선 테두리 1px.</p>
+<p><strong><code>text-input-focused</code></strong> — 강조를 위해 테두리가 잉크로 두꺼워집니다.</p>
 <h4 class="md-h4">탭/배지</h4>
-<p>_**`category-tab`** + **`category-tab-active`** — 하위 탐색 메뉴에 알약 모양 탭이 있습니다. 비활성: 투명 + 음소거된 텍스트. 활성: 크림색 카드 배경 + 잉크 텍스트. 패딩 8px × 16px.</p>
-<p>**`badge-pill`** — ``(13px/500) 형식의 작은 크림 충전 알약 라벨, 반올림 ``.</p>
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — 하위 탐색 메뉴에 알약 모양 탭이 있습니다. 비활성: 투명 + 음소거된 텍스트. 활성: 크림색 카드 배경 + 잉크 텍스트. 패딩 8px × 16px.</p>
+<p><strong><code>badge-pill</code></strong> — <code>{typography.caption}</code>(13px/500) 형식의 작은 크림 충전 알약 라벨, 반올림 <code>{rounded.pill}</code>.</p>
 <h4 class="md-h4">CTA/바닥글</h4>
-<p>**`cta-band-illustrated`** — 앞머리 "오늘 성장 아이디어를 현실로 전환하세요" 밴드. 배경 ``, 반올림 ``, 패딩 80px. ``, 하위 라인 및 ``에 h2를 전달합니다. 일반적으로 마스코트 또는 장면의 3D 일러스트레이션과 쌍을 이룹니다.</p>
-<p>_**`footer`** — 크림색 바닥글(대부분의 SaaS 사이트와 달리 짙은 남색이 아님) 배경 ``, 텍스트 ``. 4열 링크 목록. 수직 패딩 80px. 맨 아래에는 수평선 스타일의 3D 산 그림이 있는 경우가 많습니다. Clay의 대표적인 바닥글 산입니다.</p>
+<p><strong><code>cta-band-illustrated</code></strong> — 앞머리 "오늘 성장 아이디어를 현실로 전환하세요" 밴드. 배경 <code>{colors.surface-soft}</code>, 반올림 <code>{rounded.xl}</code>, 패딩 80px. <code>{typography.display-md}</code>, 하위 라인 및 <code>{component.button-primary}</code>에 h2를 전달합니다. 일반적으로 마스코트 또는 장면의 3D 일러스트레이션과 쌍을 이룹니다.</p>
+<p><strong><code>footer</code></strong> — 크림색 바닥글(대부분의 SaaS 사이트와 달리 짙은 남색이 아님) 배경 <code>{colors.surface-soft}</code>, 텍스트 <code>{colors.body}</code>. 4열 링크 목록. 수직 패딩 80px. 맨 아래에는 수평선 스타일의 3D 산 그림이 있는 경우가 많습니다. Clay의 대표적인 바닥글 산입니다.</p>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하세요</h4>
 <ul>
-<li>크림색 캔버스(`` — #fffaf0)에 모든 페이지를 고정합니다. 따뜻한 색조는 Clay를 차가운 회색 데이터 사이트와 차별화합니다.</li>
+<li>크림색 캔버스(<code>{colors.canvas}</code> — #fffaf0)에 모든 페이지를 고정합니다. 따뜻한 색조는 Clay를 차가운 회색 데이터 사이트와 차별화합니다.</li>
 <li>3D 클레이메이션 일러스트레이션을 영웅 유물로 사용하세요. 손으로 만든 3D 캐릭터와 산이 브랜드입니다.</li>
 <li>페이지 전반에 걸쳐 포화된 기능 카드를 순환합니다(분홍색 → 청록색 → 라벤더색 → 복숭아색 → 황토색 → 크림색). 같은 색상을 연속으로 두 번 반복하는 것은 리듬을 벗어난 것으로 읽힙니다.</li>
 <li>모든 디스플레이 헤드라인에 음수 문자 간격이 있는 무게 500의 일반 검정색을 사용하세요.</li>
 <li>포화 기능 카드 내에 제품 UI 조각을 표시합니다. 브랜드 전압은 추상적인 것이 아니라 제품 중심입니다.</li>
 <li>크림색 바닥글을 사용하세요(어둡지 않음). Clay는 표준적인 어두운 바닥 SaaS 템플릿이 아닌 따뜻한 크림으로 페이지를 의도적으로 닫습니다.</li>
-<li>``(96px) 수직 리듬으로 모든 밴드를 고정하세요.</li>
+<li><code>{spacing.section}</code>(96px) 수직 리듬으로 모든 밴드를 고정하세요.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
@@ -650,30 +594,25 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일 | _< 768px | Hamburger nav; hero h1 72→36px; hero-illustration-card stacks below; feature grids 1-up; pricing 1-up |</p>
-<p>| 태블릿 | 768~1024px | 상단 탐색이 강화됩니다. 기능 카드 2개; 2업 가격 |</p>
-<p>| 데스크탑 | 1024~1440px | 전체 상단 탐색; 3업 기능 카드; 3업 가격 책정 등급 |</p>
-<p>| 와이드 | > 1440px | 더 많은 호흡 공간을 갖춘 데스크탑과 동일합니다. 최대 콘텐츠 1280px |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일</td><td>_&lt; 768px</td><td>Hamburger nav; hero h1 72→36px; hero-illustration-card stacks below; feature grids 1-up; pricing 1-up</td></tr><tr><td>태블릿</td><td>768~1024px</td><td>상단 탐색이 강화됩니다. 기능 카드 2개; 2업 가격</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>전체 상단 탐색; 3업 기능 카드; 3업 가격 책정 등급</td></tr><tr><td>와이드</td><td>> 1440px</td><td>더 많은 호흡 공간을 갖춘 데스크탑과 동일합니다. 최대 콘텐츠 1280px</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
-<li>`` 최소 44 × 44px(WCAG AAA와 일치).</li>
-<li>`` 높이는 44픽셀입니다.</li>
+<li><code>{component.button-primary}</code> 최소 44 × 44px(WCAG AAA와 일치).</li>
+<li><code>{component.text-input}</code> 높이는 44픽셀입니다.</li>
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>상단 탐색 메뉴가 < 768px.</li>에서 햄버거로 접힙니다.
-<li>Hero 7-5 그리드 → 모바일의 단일 열.</li>
+<li>상단 탐색 메뉴가 &lt; 768px.에서 햄버거로 접힙니다.
+</li><li>Hero 7-5 그리드 → 모바일의 단일 열.</li>
 <li>기능 카드 그리드는 크기를 조정하는 대신 열을 줄입니다.</li>
 <li>포화 기능 카드는 모든 중단점에서 색상 채우기를 유지합니다.</li>
 <li>가격 등급 카드는 4 → 2 → 1로 축소됩니다.</li>
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
-<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 키(``, ``)를 참조합니다.</p>
+<p>1. 한 번에 하나의 구성 요소에만 집중하세요. YAML 키(<code>{component.feature-card-pink}</code>, <code>{component.pricing-tier-card-featured}</code>)를 참조합니다.</p>
 <p>2. 기능에 적합한 브랜드 색상 카드를 선택하세요. 아웃바운드/시퀀서의 경우 분홍색, 엔터프라이즈/특집의 경우 청록색, AI 에이전트 제품의 경우 라벤더, 일반 SaaS 따뜻함의 경우 복숭아, 커뮤니티/전문가의 경우 황토색입니다.</p>
-<p>3. 기존 구성 요소의 변형(`-active`, `-disabled`)은 별도의 항목으로 표시됩니다.</p>
-<p>4. 어디에서나 ``을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
+<p>3. 기존 구성 요소의 변형(<code>-active</code>, <code>-disabled</code>)은 별도의 항목으로 표시됩니다.</p>
+<p>4. 어디에서나 <code>{token.refs}</code>을 사용하세요. 16진수 인라인은 사용하지 마세요.</p>
 <p>5. 문서에 마우스를 올리지 마세요.</p>
 <p>6. 디스플레이 헤드라인은 문자 간격이 음수인 일반 검정색 500으로 유지됩니다. 바디 스테이 인터 400.</p>
 <p>7. 크림색 팔레트는 시스템 계약입니다. 어두운 바닥글을 추가하지 마세요.</p>
@@ -683,166 +622,138 @@ footer a:hover{color:var(--text)}
 <li>3D 클레이메이션 일러스트레이션은 시스템 토큰이 아닌 위탁 자산입니다. 페이지별로 렌더링됩니다.</li>
 <li>마스코트 캐릭터(사이트 전반에 걸쳐 반복되는 명명된 캐릭터)는 일러스트 자산입니다. 정확한 계보와 이름은 토큰으로 공식화되지 않습니다.</li>
 <li>애니메이션 및 전환 타이밍(스크롤 시 3D 그림 시차, 기능 카드 시작 애니메이션)은 범위에 포함되지 않습니다.</li>
-<li>__CODEBCK_693___ 이후의 양식 유효성 검사 상태는 추출되지 않습니다.</li>
+<li><code>{component.text-input-focused}</code> 이후의 양식 유효성 검사 상태는 추출되지 않습니다.</li>
 <li>실제 Clay 제품 표면(인앱 데이터 테이블, 수식 편집기, 에이전트 빌더)은 마케팅 사이트와 일부 토큰을 공유하지만 범위를 벗어나는 많은 제품별 구성요소를 추가합니다.</li>
 </ul></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
-<p>Clay.com は、GTM データ カテゴリの中で最も遊び心のある B2B SaaS インターフェイスです。基本的な雰囲気は、**クリーム色がかった白いキャンバス** (`` — #fffaf0) で、ダークネイビーのインクタイプと **3D レンダリングされたクレイメーションのイラスト** (山、マスコット キャラクター、桃/黄土色/ラベンダーの風景) が主要なブランド ボルテージとして保持されています。ほとんどのデータ プラットフォーム ブランドがグリッドやグラデーションでクールに演出するのに対し、Clay は手作り風の 3D イラストや彩度の高い単色のフィーチャー カードに力を入れています。</p>
-<p>_タイプ音声は **プレーン ブラック** (またはインター ウェイト 500 ～ 600 で置き換え) を実行します。負の文字間隔で非常に大きなサイズ (72 ピクセル ヒーロー) で使用されるカスタムの丸い表示面です。体型は標準体重でインターを使用。表示ウェイトは 500 のままで、決して太字になることはありません。書体の丸みを帯びた文字により、ウェイトを必要とせずに暖かみが生まれます。</p>
-<p>コンポーネントの電圧は、ホット ピンク、ディープ ティール、ラベンダー、ピーチ、オークル、クリーム カードの 6 色パレットの **飽和単色フィーチャー カード**から得られます。各カードには、小規模な製品 UI フラグメント (Claygent エージェントの実行、シーケンサー フロー、CRM エンリッチメント出力) が表示されます。カラー カードは、すべてのロングスクロール ページの主要な視覚要素です。</p>
-<p>**主な特徴:**</p>
+<p>Clay.com は、GTM データ カテゴリの中で最も遊び心のある B2B SaaS インターフェイスです。基本的な雰囲気は、<strong>クリーム色がかった白いキャンバス</strong> (<code>{colors.canvas}</code> — #fffaf0) で、ダークネイビーのインクタイプと <strong>3D レンダリングされたクレイメーションのイラスト</strong> (山、マスコット キャラクター、桃/黄土色/ラベンダーの風景) が主要なブランド ボルテージとして保持されています。ほとんどのデータ プラットフォーム ブランドがグリッドやグラデーションでクールに演出するのに対し、Clay は手作り風の 3D イラストや彩度の高い単色のフィーチャー カードに力を入れています。</p>
+<p>_タイプ音声は <strong>プレーン ブラック</strong> (またはインター ウェイト 500 ～ 600 で置き換え) を実行します。負の文字間隔で非常に大きなサイズ (72 ピクセル ヒーロー) で使用されるカスタムの丸い表示面です。体型は標準体重でインターを使用。表示ウェイトは 500 のままで、決して太字になることはありません。書体の丸みを帯びた文字により、ウェイトを必要とせずに暖かみが生まれます。</p>
+<p>コンポーネントの電圧は、ホット ピンク、ディープ ティール、ラベンダー、ピーチ、オークル、クリーム カードの 6 色パレットの <strong>飽和単色フィーチャー カード</strong>から得られます。各カードには、小規模な製品 UI フラグメント (Claygent エージェントの実行、シーケンサー フロー、CRM エンリッチメント出力) が表示されます。カラー カードは、すべてのロングスクロール ページの主要な視覚要素です。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>クリーム色の白いキャンバス (`` — #fffaf0)。 Clay は、温かみのあるグレーの競合サイトと区別されます。</li>
-<li>ダークネイビー/ブラックのプライマリCTA (`` — #0a0a0a)。丸みを帯びたボタン `` (12 ピクセル) - フレンドリーでモダンですが、錠剤ではありません。</li>
-<li>6 色の飽和機能カード パレット: ``、__CODEBCK_545___、__CODEBCK_546___、__CODEBCK_547___、__CODEBCK_548___、__CODEBCK_549___ (クリーム)。</li>
+<li>クリーム色の白いキャンバス (<code>{colors.canvas}</code> — #fffaf0)。 Clay は、温かみのあるグレーの競合サイトと区別されます。</li>
+<li>ダークネイビー/ブラックのプライマリCTA (<code>{colors.primary}</code> — #0a0a0a)。丸みを帯びたボタン <code>{rounded.md}</code> (12 ピクセル) - フレンドリーでモダンですが、錠剤ではありません。</li>
+<li>6 色の飽和機能カード パレット: <code>{colors.brand-pink}</code>、<code>{colors.brand-teal}</code>、<code>{colors.brand-lavender}</code>、<code>{colors.brand-peach}</code>、<code>{colors.brand-ochre}</code>、<code>{colors.surface-card}</code> (クリーム)。</li>
 <li>フルブリードのヒーロー アーティファクトとしての 3D クレイメーション イラスト (山、キャラクター、抽象的な形状) - ブランドで最もよく知られた視覚要素。</li>
 <li>表示サイズで -1 ～ -2.5 ピクセルの文字間隔を持つ、ウェイト 500 のカスタムの丸みを帯びたプレーン ブラック表示書体。</li>
-<li>境界線の半径は十分です。ボタン + 入力の場合は `` (12 ピクセル)、コンテンツ カードの場合は `` (16 ピクセル)、フィーチャー カードの場合は `` (24 ピクセル) です。より大きな半径は、丸みを帯びた表示タイプの特性と一致します。</li>
+<li>境界線の半径は十分です。ボタン + 入力の場合は <code>{rounded.md}</code> (12 ピクセル)、コンテンツ カードの場合は <code>{rounded.lg}</code> (16 ピクセル)、フィーチャー カードの場合は <code>{rounded.xl}</code> (24 ピクセル) です。より大きな半径は、丸みを帯びた表示タイプの特性と一致します。</li>
 <li>カラーカード内に小規模に埋め込まれた製品 UI フラグメント — エージェントの実行ログ、シーケンサー フロー、エンリッチメントの結果。</li>
-<li>メジャーバンド間のセクションリズム__CODEBCK_553___ (96px)。</li>
-<li>フッターはクリーム色です (``) — Clay は暗いフッターを使用しません。最後のバンドも暖かな光を保っています。</li>
+<li>メジャーバンド間のセクションリズム<code>{spacing.section}</code> (96px)。</li>
+<li>フッターはクリーム色です (<code>{colors.surface-soft}</code>) — Clay は暗いフッターを使用しません。最後のバンドも暖かな光を保っています。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**プライマリ** (`` — #0a0a0a): すべてのプライマリ CTA、h1/h2 インク タイプ。わずかに暖かみのあるほぼ黒。</li>
-<li>**ブランド ピンク** (`` — #ff4d8b): ホットピンクのフィーチャーカード表面。シーケンサー / アウトバウンド機能ページ。</li>
-<li>**ブランド ティール** (`` — #1a3a3a): 深いティールグリーンのフィーチャー カード。 多くの場合、注目の価格帯。</li>
-<li>**ブランド ラベンダー** (`` — #b8a4ed): ソフト ラベンダーのフィーチャー カード。</li>
-<li>**ブランド ピーチ** (`` — #ffb084): 温かみのあるピーチのフィーチャー カード。</li>
-<li>**ブランドオークル** (`` — #e8b94a): マスタード/オークルのフィーチャーカードとイラストのアクセント。</li>
-<li>**ブランド ミント** (`` — #a4d4c5): イラストと小さなバッジにミントのアクセント。</li>
-<li>**ブランド コーラル** (`` — #ff6b5a): ハイライトのコーラル アクセント。</li>
+<li><strong>プライマリ</strong> (<code>{colors.primary}</code> — #0a0a0a): すべてのプライマリ CTA、h1/h2 インク タイプ。わずかに暖かみのあるほぼ黒。</li>
+<li><strong>ブランド ピンク</strong> (<code>{colors.brand-pink}</code> — #ff4d8b): ホットピンクのフィーチャーカード表面。シーケンサー / アウトバウンド機能ページ。</li>
+<li><strong>ブランド ティール</strong> (<code>{colors.brand-teal}</code> — #1a3a3a): 深いティールグリーンのフィーチャー カード。 多くの場合、注目の価格帯。</li>
+<li><strong>ブランド ラベンダー</strong> (<code>{colors.brand-lavender}</code> — #b8a4ed): ソフト ラベンダーのフィーチャー カード。</li>
+<li><strong>ブランド ピーチ</strong> (<code>{colors.brand-peach}</code> — #ffb084): 温かみのあるピーチのフィーチャー カード。</li>
+<li><strong>ブランドオークル</strong> (<code>{colors.brand-ochre}</code> — #e8b94a): マスタード/オークルのフィーチャーカードとイラストのアクセント。</li>
+<li><strong>ブランド ミント</strong> (<code>{colors.brand-mint}</code> — #a4d4c5): イラストと小さなバッジにミントのアクセント。</li>
+<li><strong>ブランド コーラル</strong> (<code>{colors.brand-coral}</code> — #ff6b5a): ハイライトのコーラル アクセント。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — #fffaf0): デフォルトのページフロア。クリーム色がかった白。</li>
-<li>**Surface Soft** (`` — #faf5e8): フッターと CTA バンドの背景。</li>
-<li>**表面カード** (`` — #f5f0e0): クリーム色のフィーチャー カード、紹介カード。</li>
-<li>**表面強力** (`` — #ebe6d6): 強調されたバンド用のより強力なクリーム。</li>
-<li>**サーフェス ダーク** (`` — #0a1a1a): 時折ダーク カード用に使用される、黒に近い濃い青緑色 (レア)。</li>
-<li>**サーフェス ダーク エレベート** (`` — #1a2a2a): エレベート ダーク カード。</li>
-<li>**ヘアライン** (`` — #e5e5e5): カードと入力の 1 ピクセルの境界線。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — #fffaf0): デフォルトのページフロア。クリーム色がかった白。</li>
+<li><strong>Surface Soft</strong> (<code>{colors.surface-soft}</code> — #faf5e8): フッターと CTA バンドの背景。</li>
+<li><strong>表面カード</strong> (<code>{colors.surface-card}</code> — #f5f0e0): クリーム色のフィーチャー カード、紹介カード。</li>
+<li><strong>表面強力</strong> (<code>{colors.surface-strong}</code> — #ebe6d6): 強調されたバンド用のより強力なクリーム。</li>
+<li><strong>サーフェス ダーク</strong> (<code>{colors.surface-dark}</code> — #0a1a1a): 時折ダーク カード用に使用される、黒に近い濃い青緑色 (レア)。</li>
+<li><strong>サーフェス ダーク エレベート</strong> (<code>{colors.surface-dark-elevated}</code> — #1a2a2a): エレベート ダーク カード。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — #e5e5e5): カードと入力の 1 ピクセルの境界線。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — #0a0a0a): 見出しと主要テキスト。</li>
-<li>**強固な本文** (`` — #1a1a1a): 本文を強調し、段落をリードします。</li>
-<li>**本文** (`` — #3a3a3a): デフォルトの実行テキスト。</li>
-<li>**ミュート** (`` — #6a6a6a): 小見出し、パンくずリスト、フッター本文。</li>
-<li>**ミュート ソフト** (`` — #9a9a9a): キャプション、細字。</li>
-<li>**プライマリ / ダーク** (`` — #ffffff): プライマリ ボタンのテキスト + ダーク機能カード (ティール)。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — #0a0a0a): 見出しと主要テキスト。</li>
+<li><strong>強固な本文</strong> (<code>{colors.body-strong}</code> — #1a1a1a): 本文を強調し、段落をリードします。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — #3a3a3a): デフォルトの実行テキスト。</li>
+<li><strong>ミュート</strong> (<code>{colors.muted}</code> — #6a6a6a): 小見出し、パンくずリスト、フッター本文。</li>
+<li><strong>ミュート ソフト</strong> (<code>{colors.muted-soft}</code> — #9a9a9a): キャプション、細字。</li>
+<li><strong>プライマリ / ダーク</strong> (<code>{colors.on-primary}</code> — #ffffff): プライマリ ボタンのテキスト + ダーク機能カード (ティール)。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**成功** (`` — #22c55e): 成功状態。</li>
-<li>**警告** (`` — #f59e0b): 警告コールアウト。</li>
-<li>**エラー** (`` — #ef4444): 検証エラー。</li>
+<li><strong>成功</strong> (<code>{colors.success}</code> — #22c55e): 成功状態。</li>
+<li><strong>警告</strong> (<code>{colors.warning}</code> — #f59e0b): 警告コールアウト。</li>
+<li><strong>エラー</strong> (<code>{colors.error}</code> — #ef4444): 検証エラー。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>_システムは、見出しには **プレーン ブラック** (カスタムの丸い表示面)、本文、ナビゲーション、UI には **インター** を実行します。ウェイト 500 のプレーン ブラック (負の文字間隔) は、すべての表示見出しを処理します。残りはインテルが処理する。 フォールバック スタックは両方とも `Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif` を実行します。</p>
+<p>_システムは、見出しには <strong>プレーン ブラック</strong> (カスタムの丸い表示面)、本文、ナビゲーション、UI には <strong>インター</strong> を実行します。ウェイト 500 のプレーン ブラック (負の文字間隔) は、すべての表示見出しを処理します。残りはインテルが処理する。 フォールバック スタックは両方とも <code>Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif</code> を実行します。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 72ピクセル | 500 | 1.0 | -2.5ピクセル |ホームページ h1 (「独自のデータで市場投入」) — プレーン ブラック |</p>
-<p>| `` | 56ピクセル | 500 | 1.05 | -2ピクセル |セクションの見出し — 黒無地 |</p>
-<p>| `` | 40ピクセル | 500 | 1.1 | -1ピクセル |サブセクションの見出し、製品名 |</p>
-<p>| `` | 32ピクセル | 500 | 1.15 | -0.5ピクセル | CTA バンドの責任者、フィーチャー カードのタイトル |</p>
-<p>| `` | 24ピクセル | 600 | 1.3 | -0.3ピクセル |価格プラン名、大きな機能タイトル |</p>
-<p>| `` | 18ピクセル | 600 | 1.4 | 0 |カードのタイトル、紹介文 |</p>
-<p>| `` | 16ピクセル | 600 | 1.4 | 0 |小さなカード タイトル、リスト ラベル |</p>
-<p>| `` | 16ピクセル | 400 | 1.55 | 0 |デフォルトの実行テキスト |</p>
-<p>| `` | 14ピクセル | 400 | 1.55 | 0 |フッター本文、細字 |</p>
-<p>| `` | 13ピクセル | 500 | 1.4 | 0 |バッジのラベル、キャプション |</p>
-<p>| `` | 12ピクセル | 600 | 1.4 | 1.5ピクセル |セクション ラベル、「FEATURED」バッジ |</p>
-<p>| `` | 14ピクセル | 600 | 1.0 | 0 |標準のボタン ラベル |</p>
-<p>| `` | 14ピクセル | 500 | 1.4 | 0 |トップナビゲーション メニュー項目 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>72ピクセル</td><td>500</td><td>1.0</td><td>-2.5ピクセル</td><td>ホームページ h1 (「独自のデータで市場投入」) — プレーン ブラック</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>500</td><td>1.05</td><td>-2ピクセル</td><td>セクションの見出し — 黒無地</td></tr><tr><td><code>{typography.display-md}</code></td><td>40ピクセル</td><td>500</td><td>1.1</td><td>-1ピクセル</td><td>サブセクションの見出し、製品名</td></tr><tr><td><code>{typography.display-sm}</code></td><td>32ピクセル</td><td>500</td><td>1.15</td><td>-0.5ピクセル</td><td>CTA バンドの責任者、フィーチャー カードのタイトル</td></tr><tr><td><code>{typography.title-lg}</code></td><td>24ピクセル</td><td>600</td><td>1.3</td><td>-0.3ピクセル</td><td>価格プラン名、大きな機能タイトル</td></tr><tr><td><code>{typography.title-md}</code></td><td>18ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>カードのタイトル、紹介文</td></tr><tr><td><code>{typography.title-sm}</code></td><td>16ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>小さなカード タイトル、リスト ラベル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>デフォルトの実行テキスト</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>フッター本文、細字</td></tr><tr><td><code>{typography.caption}</code></td><td>13ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>バッジのラベル、キャプション</td></tr><tr><td><code>{typography.caption-uppercase}</code></td><td>12ピクセル</td><td>600</td><td>1.4</td><td>1.5ピクセル</td><td>セクション ラベル、「FEATURED」バッジ</td></tr><tr><td><code>{typography.button}</code></td><td>14ピクセル</td><td>600</td><td>1.0</td><td>0</td><td>標準のボタン ラベル</td></tr><tr><td><code>{typography.nav-link}</code></td><td>14ピクセル</td><td>500</td><td>1.4</td><td>0</td><td>トップナビゲーション メニュー項目</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <p>ウェイト 500 のプレーン ブラック + 負の文字間隔がブランドの声です。体重 700 にすると大げさだと思われます。書体の丸みを帯びた文字は、大胆な太さによって平坦になってしまう暖かさを加えます。</p>
 <p>本体とディスプレイの分割は機能します。プレーン ブラックの瞬間 (見出し) にはプレーン ブラック、その他すべて (実行中のテキスト、UI、ボタン) にはインターが使用されます。これらを混在させるとシステム違反になります。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>無地の黒が使用できない場合は、ウェイト 500、文字間隔 -0.05em の **Inter** が使用可能な近似値となります。 **Söhne Breit** の重量 Buch は、ライセンスがあれば代替品となります。重量 500 の **Recoleta** は、同様の丸みを帯びたディスプレイの暖かさを伝えます。</p>
+<p>無地の黒が使用できない場合は、ウェイト 500、文字間隔 -0.05em の <strong>Inter</strong> が使用可能な近似値となります。 <strong>Söhne Breit</strong> の重量 Buch は、ライセンスがあれば代替品となります。重量 500 の <strong>Recoleta</strong> は、同様の丸みを帯びたディスプレイの暖かさを伝えます。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位:** 4px.</li>
-<li>**トークン:** `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>**セクション パディング:** 主要な編集バンド間の `` (96 ピクセル)。</li>
-<li>**カードの内部パディング:** フィーチャー カードと価格帯の場合は `` (32 ピクセル)。 `` (24px) お客様の声および製品モックアップ カード用。</li>
+<li><strong>基本単位:</strong> 4px.</li>
+<li><strong>トークン:</strong> <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li><strong>セクション パディング:</strong> 主要な編集バンド間の <code>{spacing.section}</code> (96 ピクセル)。</li>
+<li><strong>カードの内部パディング:</strong> フィーチャー カードと価格帯の場合は <code>{spacing.xl}</code> (32 ピクセル)。 <code>{spacing.lg}</code> (24px) お客様の声および製品モックアップ カード用。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**コンテンツの最大幅:** 中央に最大 1280 ピクセル。</li>
-<li>**編集本文:** 単一の 12 列グリッド。ヒーローは 7/5 分割 (h1 左、イラスト右) をよく使用します。</li>
-<li>**フィーチャー カード グリッド:** デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
-<li>**価格グリッド:** デスクトップでは 3 ～ 4 アップ、モバイルでは 1 アップ。</li>
+<li><strong>コンテンツの最大幅:</strong> 中央に最大 1280 ピクセル。</li>
+<li><strong>編集本文:</strong> 単一の 12 列グリッド。ヒーローは 7/5 分割 (h1 左、イラスト右) をよく使用します。</li>
+<li><strong>フィーチャー カード グリッド:</strong> デスクトップでは 3 アップ、タブレットでは 2 アップ、モバイルでは 1 アップ。</li>
+<li><strong>価格グリッド:</strong> デスクトップでは 3 ～ 4 アップ、モバイルでは 1 アップ。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>Clay は、大きな丸い表示見出しと飽和した機能カードの周囲に十分な空白を使用します。 クリーム色のキャンバス + カラー カード + 3D イラストは、競合するデータ プラットフォーム サイトにはない遊び心のある温かみを生み出します。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>|フラット |影も境界線もありません |本文セクション、トップ ナビゲーション、ヒーロー |</p>
-<p>|柔らかいヘアライン | 1px `` 境界線 |入力、小さなコンテンツ カード |</p>
-<p>|飽和状態のカード |ブランド ピンク/ティール/ラベンダー/ピーチ/オークルの塗りつぶし — 影なし |フィーチャー カード |</p>
-<p>|クリームカード | `` 背景 — 影なし |お客様の声、二次カード |</p>
-<p>|微妙なドロップシャドウ |低アルファでのかすかな影 |ホバー上昇状態 (まれ) |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>フラット</td><td>影も境界線もありません</td><td>本文セクション、トップ ナビゲーション、ヒーロー</td></tr><tr><td>柔らかいヘアライン</td><td>1px <code>{colors.hairline}</code> 境界線</td><td>入力、小さなコンテンツ カード</td></tr><tr><td>飽和状態のカード</td><td>ブランド ピンク/ティール/ラベンダー/ピーチ/オークルの塗りつぶし — 影なし</td><td>フィーチャー カード</td></tr><tr><td>クリームカード</td><td><code>{colors.surface-card}</code> 背景 — 影なし</td><td>お客様の声、二次カード</td></tr><tr><td>微妙なドロップシャドウ</td><td>低アルファでのかすかな影</td><td>ホバー上昇状態 (まれ)</td></tr></tbody></table>
 <p>_システムは濃い影を使用しません。深みは、クリーム色のキャンバスと明るいフィーチャ カードの間の飽和した色のコントラストから生まれます。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <ul>
-<li>**3D クレイメーション イラスト** — 手作りの 3D スタイルでレンダリングされた山、キャラクター、マスコット。ブランドで最も認知されている深さの要素。トークンではありません。これらはイラスト付きのアセットです。</li>
-<li>**マスコット キャラクター** は、機能カードおよび CTA のインライン図として表示されます。</li>
+<li><strong>3D クレイメーション イラスト</strong> — 手作りの 3D スタイルでレンダリングされた山、キャラクター、マスコット。ブランドで最も認知されている深さの要素。トークンではありません。これらはイラスト付きのアセットです。</li>
+<li><strong>マスコット キャラクター</strong> は、機能カードおよび CTA のインライン図として表示されます。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 6ピクセル |小さなバッジ、ドロップダウン項目 |</p>
-<p>| `` | 8ピクセル |小さなボタン、ヘアラインボーダーのアクセント |</p>
-<p>| `` | 12ピクセル |標準 CTA ボタン、テキスト入力 |</p>
-<p>| `` | 16ピクセル |コンテンツ カード、紹介カード、価格帯 |</p>
-<p>| `` | 24ピクセル |フィーチャー カード (飽和したブランド カラー カード) |</p>
-<p>| `` | 9999ピクセル |カテゴリ タブ、バッジの錠剤 |</p>
-<p>| `` | 9999ピクセル / 50% |アバター、アイコン ボタン |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>6ピクセル</td><td>小さなバッジ、ドロップダウン項目</td></tr><tr><td><code>{rounded.sm}</code></td><td>8ピクセル</td><td>小さなボタン、ヘアラインボーダーのアクセント</td></tr><tr><td><code>{rounded.md}</code></td><td>12ピクセル</td><td>標準 CTA ボタン、テキスト入力</td></tr><tr><td><code>{rounded.lg}</code></td><td>16ピクセル</td><td>コンテンツ カード、紹介カード、価格帯</td></tr><tr><td><code>{rounded.xl}</code></td><td>24ピクセル</td><td>フィーチャー カード (飽和したブランド カラー カード)</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>カテゴリ タブ、バッジの錠剤</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル / 50%</td><td>アバター、アイコン ボタン</td></tr></tbody></table>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">トップナビゲーション</h4>
-<p>**`top-nav`** — 上部に固定されたクリーム色のナビゲーション バー。高さ 64 ピクセル、__CODEBCK_614___ 背景。左側に Clay のロゴ + ワードマーク、中央にプライマリ水平メニュー (製品、ソリューション、リソース、価格、顧客)、右側のクラスターに「サインイン」+「無料試用」__CODEBCK_615___ が表示されます。 `` (Inter 14px / 500).</p> のメニュー項目
+<p><strong><code>top-nav</code></strong> — 上部に固定されたクリーム色のナビゲーション バー。高さ 64 ピクセル、<code>{colors.canvas}</code> 背景。左側に Clay のロゴ + ワードマーク、中央にプライマリ水平メニュー (製品、ソリューション、リソース、価格、顧客)、右側のクラスターに「サインイン」+「無料試用」<code>{component.button-primary}</code> が表示されます。 <code>{typography.nav-link}</code> (Inter 14px / 500).</p> のメニュー項目
 <h4 class="md-h4">ボタン</h4>
-<p>_**`button-primary`** — 背景 `` (黒に近い)、テキスト `` (白)、タイプ `` (インター 14px / 600)、パディング 12px × 20px、高さ 44px、丸め `` (12 ピクセル).</p>
-<p>**`button-secondary`** — ヘアラインの輪郭を持つクリーム色のボタン。背景__CODEBCK_623___、テキスト__CODEBCK_624___、1ピクセルのヘアライン枠。</p>
-<p>_**`button-on-color`** — 飽和したブランドカラーのフィーチャーカードの上に白いボタンが使用されています。プライマリと同じ形状ですが、反転されています (白い背景、インクのテキスト)。</p>
-<p>**`button-text-link`** — インライン テキスト ボタン、背景なし。 「サインイン」およびインライン リンク CTA に使用されます。</p>
-<p>**`text-link`** — `` のインライン本文リンクに下線を付けます。</p>
+<p><strong><code>button-primary</code></strong> — 背景 <code>{colors.primary}</code> (黒に近い)、テキスト <code>{colors.on-primary}</code> (白)、タイプ <code>{typography.button}</code> (インター 14px / 600)、パディング 12px × 20px、高さ 44px、丸め <code>{rounded.md}</code> (12 ピクセル).</p>
+<p><strong><code>button-secondary</code></strong> — ヘアラインの輪郭を持つクリーム色のボタン。背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセルのヘアライン枠。</p>
+<p><strong><code>button-on-color</code></strong> — 飽和したブランドカラーのフィーチャーカードの上に白いボタンが使用されています。プライマリと同じ形状ですが、反転されています (白い背景、インクのテキスト)。</p>
+<p><strong><code>button-text-link</code></strong> — インライン テキスト ボタン、背景なし。 「サインイン」およびインライン リンク CTA に使用されます。</p>
+<p><strong><code>text-link</code></strong> — <code>{colors.ink}</code> のインライン本文リンクに下線を付けます。</p>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>_**`hero-band`** — 7 ～ 5 グリッドのクリーム キャンバス ヒーロー: 左側に h1 + 小見出し + ボタンの列、右側に 3D クレイメーションのイラスト。 垂直パディング `` (96px).</p>
-<p>**`hero-illustration-card`** — 3D クレイメーション イラスト (山、マスコット キャラクター、抽象的な形状) を保持する右側のアーティファクト。背景__CODEBCK_632___、角丸__CODEBCK_633___ (24ピクセル)。イラストは成果物です。</p>
-<p>**`feature-card-pink`** / **`feature-card-teal`** / **`feature-card-lavender`** / **`feature-card-peach`** / **`feature-card-ochre`** — 飽和した単色のフィーチャー カード。背景はバリエーションごとに異なります。丸みを帯びた__CODEBCK_639___ (24ピクセル);パディング__CODEBCK_640___ (32ピクセル)。各カードには、__CODEBCK_641___ の h3、本文の説明、製品 UI フラグメントまたはマスコットのイラストが含まれています。テキストの色は、ピンクとティールのカードでは `` (白)、ラベンダー/ピーチ/オークルのカードでは `` (ダーク) に切り替わります (明るい彩度は暗いテキストに十分なコントラストを持っています)。</p>
-<p>**`feature-card-cream`** — `` の低キー機能カードのバリアント。彩度の高い色を保証しない、あまり強調されない特徴に使用されます。</p>
-<p>_**`product-mockup-card`** — 実際の Clay 製品 UI (Claygent エージェントの実行、シーケンサー フロー、CRM エンリッチメント テーブル) を示すカード。背景__CODEBCK_647___、ヘアライン枠、丸みのある__CODEBCK_648___、パディング__CODEBCK_649___ (24ピクセル)。</p>
-<p>**`testimonial-card`** — 顧客見積カード。背景__CODEBCK_651___ (クリーム色)、丸い__CODEBCK_652___、パディング__CODEBCK_653___ (24ピクセル)。上の行にはアバター + 名前 + 役割が表示されます。以下は__CODEBCK_654___.</p>の紹介文です。
-<p>_**`pricing-tier-card`** — 標準層カード。背景__CODEBCK_656___、ヘアライン付き、丸みのある__CODEBCK_657___、パディング__CODEBCK_658___ (32ピクセル)。</p>
-<p>**`pricing-tier-card-featured`** — 注目の層が `` (濃い青緑) に切り替わります。青緑色の表面が注目の信号です。</p>
-<p>**`expert-card`** — /experts ページで使用されます。ヘアライン付きの背景__CODEBCK_662___、丸みのある__CODEBCK_663___、パディング__CODEBCK_664___。上部にアバター、専門家名、専門分野、および「セッションの予約」リンクが表示されます。</p>
+<p><strong><code>hero-band</code></strong> — 7 ～ 5 グリッドのクリーム キャンバス ヒーロー: 左側に h1 + 小見出し + ボタンの列、右側に 3D クレイメーションのイラスト。 垂直パディング <code>{spacing.section}</code> (96px).</p>
+<p><strong><code>hero-illustration-card</code></strong> — 3D クレイメーション イラスト (山、マスコット キャラクター、抽象的な形状) を保持する右側のアーティファクト。背景<code>{colors.surface-soft}</code>、角丸<code>{rounded.xl}</code> (24ピクセル)。イラストは成果物です。</p>
+<p><strong><code>feature-card-pink</code></strong> / <strong><code>feature-card-teal</code></strong> / <strong><code>feature-card-lavender</code></strong> / <strong><code>feature-card-peach</code></strong> / <strong><code>feature-card-ochre</code></strong> — 飽和した単色のフィーチャー カード。背景はバリエーションごとに異なります。丸みを帯びた<code>{rounded.xl}</code> (24ピクセル);パディング<code>{spacing.xl}</code> (32ピクセル)。各カードには、<code>{typography.title-md}</code> の h3、本文の説明、製品 UI フラグメントまたはマスコットのイラストが含まれています。テキストの色は、ピンクとティールのカードでは <code>{colors.on-dark}</code> (白)、ラベンダー/ピーチ/オークルのカードでは <code>{colors.ink}</code> (ダーク) に切り替わります (明るい彩度は暗いテキストに十分なコントラストを持っています)。</p>
+<p><strong><code>feature-card-cream</code></strong> — <code>{colors.surface-card}</code> の低キー機能カードのバリアント。彩度の高い色を保証しない、あまり強調されない特徴に使用されます。</p>
+<p><strong><code>product-mockup-card</code></strong> — 実際の Clay 製品 UI (Claygent エージェントの実行、シーケンサー フロー、CRM エンリッチメント テーブル) を示すカード。背景<code>{colors.canvas}</code>、ヘアライン枠、丸みのある<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。</p>
+<p><strong><code>testimonial-card</code></strong> — 顧客見積カード。背景<code>{colors.surface-card}</code> (クリーム色)、丸い<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code> (24ピクセル)。上の行にはアバター + 名前 + 役割が表示されます。以下は<code>{typography.body-md}</code>.</p>の紹介文です。
+<p><strong><code>pricing-tier-card</code></strong> — 標準層カード。背景<code>{colors.canvas}</code>、ヘアライン付き、丸みのある<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code> (32ピクセル)。</p>
+<p><strong><code>pricing-tier-card-featured</code></strong> — 注目の層が <code>{colors.brand-teal}</code> (濃い青緑) に切り替わります。青緑色の表面が注目の信号です。</p>
+<p><strong><code>expert-card</code></strong> — /experts ページで使用されます。ヘアライン付きの背景<code>{colors.canvas}</code>、丸みのある<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code>。上部にアバター、専門家名、専門分野、および「セッションの予約」リンクが表示されます。</p>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>_**`text-input`** — 背景 ``、テキスト ``、タイプ ``、丸め `` (12 ピクセル)、パディング 12 ピクセル × 16 ピクセル、高さ 44 ピクセル。 1 ピクセルのヘアラインの境界線。</p>
-<p>**`text-input-focused`** — 強調するために境界線をインクで太くします。</p>
+<p><strong><code>text-input</code></strong> — 背景 <code>{colors.canvas}</code>、テキスト <code>{colors.ink}</code>、タイプ <code>{typography.body-md}</code>、丸め <code>{rounded.md}</code> (12 ピクセル)、パディング 12 ピクセル × 16 ピクセル、高さ 44 ピクセル。 1 ピクセルのヘアラインの境界線。</p>
+<p><strong><code>text-input-focused</code></strong> — 強調するために境界線をインクで太くします。</p>
 <h4 class="md-h4">タブ/バッジ</h4>
-<p>**`category-tab`** + **`category-tab-active`** — サブナビゲーションの錠剤型のタブ。非アクティブ: 透明 + ミュートされたテキスト。アクティブ: クリーム色のカード背景 + インク テキスト。パディング 8px × 16px.</p>
-<p>_**`badge-pill`** — `` (13px / 500)、角丸__CODEBCK_675___.</p>の小さなクリーム入り錠剤ラベル
+<p><strong><code>category-tab</code></strong> + <strong><code>category-tab-active</code></strong> — サブナビゲーションの錠剤型のタブ。非アクティブ: 透明 + ミュートされたテキスト。アクティブ: クリーム色のカード背景 + インク テキスト。パディング 8px × 16px.</p>
+<p><strong><code>badge-pill</code></strong> — <code>{typography.caption}</code> (13px / 500)、角丸<code>{rounded.pill}</code>.</p>の小さなクリーム入り錠剤ラベル
 <h4 class="md-h4">CTA / フッター</h4>
-<p>_**`cta-band-illustrated`** — プレフッター「成長のアイデアを今すぐ現実に」バンド。背景__CODEBCK_677___、角丸__CODEBCK_678___、パディング80ピクセル。 ``、サブライン、__CODEBCK_680___ に h2 が含まれます。通常は、マスコットまたはシーンの 3D イラストと組み合わせられます。</p>
-<p>**`footer`** — クリーム色のフッター (ほとんどの SaaS サイトとは異なり、濃いネイビーではありません)。背景__CODEBCK_682___、テキスト__CODEBCK_683___。 4列のリンクリスト。垂直パディング80ピクセル。多くの場合、一番下に地平線風の 3D 山のイラスト (Clay の特徴的なフッター山) が表示されます。</p>
+<p><strong><code>cta-band-illustrated</code></strong> — プレフッター「成長のアイデアを今すぐ現実に」バンド。背景<code>{colors.surface-soft}</code>、角丸<code>{rounded.xl}</code>、パディング80ピクセル。 <code>{typography.display-md}</code>、サブライン、<code>{component.button-primary}</code> に h2 が含まれます。通常は、マスコットまたはシーンの 3D イラストと組み合わせられます。</p>
+<p><strong><code>footer</code></strong> — クリーム色のフッター (ほとんどの SaaS サイトとは異なり、濃いネイビーではありません)。背景<code>{colors.surface-soft}</code>、テキスト<code>{colors.body}</code>。 4列のリンクリスト。垂直パディング80ピクセル。多くの場合、一番下に地平線風の 3D 山のイラスト (Clay の特徴的なフッター山) が表示されます。</p>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">_実行</h4>
 <ul>
-<li>クリーム色のキャンバスにすべてのページを固定します (`` — #fffaf0)。 暖色系の色合いにより、Clay は寒色グレーのデータ サイトと区別されます。</li>
+<li>クリーム色のキャンバスにすべてのページを固定します (<code>{colors.canvas}</code> — #fffaf0)。 暖色系の色合いにより、Clay は寒色グレーのデータ サイトと区別されます。</li>
 <li>3D クレイメーション イラストをヒーロー アーティファクトとして使用します。手作りの 3D キャラクターと山がブランドです。</li>
 <li>ピンク→ティール→ラベンダー→ピーチ→オークル→クリームという、飽和した特徴カードをページ全体で循環させます。同じ色を 2 回続けて繰り返すと、リズムが崩れたと見なされます。</li>
 <li>すべての表示見出しに負の文字間隔でウェイト 500 のプレーン ブラックを使用します。</li>
 <li>飽和した機能カード内に製品 UI フラグメントを表示します。ブランドのボルテージは抽象的なものではなく、製品主導型です。</li>
 <li>クリーム色のフッターを使用します (暗い色ではありません)。 Clay は、標準的なダークフッターの SaaS テンプレートではなく、意図的に暖かいクリームでページを閉じます。</li>
-<li>__CODEBCK_685___ (96 ピクセル) の垂直リズムですべてのバンドをアンカーします。</li>
+<li><code>{spacing.section}</code> (96 ピクセル) の垂直リズムですべてのバンドをアンカーします。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
@@ -856,30 +767,25 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント_</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル | < 768px | Hamburger nav; hero h1 72→36px; hero-illustration-card stacks below; feature grids 1-up; pricing 1-up |</p>
-<p>|タブレット | 768–1024ピクセル |上部のナビゲーションが引き締められます。フィーチャーカード 2 アップ。価格設定 2 アップ |</p>
-<p>|デスクトップ | 1024–1440ピクセル |完全なトップナビゲーション。 3アップのフィーチャーカード。 3 段階の価格帯 |</p>
-<p>|ワイド | > 1440ピクセル |デスクトップと同じですが、より広いスペースを備えています。最大コンテンツ 1280px |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル</td><td>&lt; 768px</td><td>Hamburger nav; hero h1 72→36px; hero-illustration-card stacks below; feature grids 1-up; pricing 1-up</td></tr><tr><td>タブレット</td><td>768–1024ピクセル</td><td>上部のナビゲーションが引き締められます。フィーチャーカード 2 アップ。価格設定 2 アップ</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>完全なトップナビゲーション。 3アップのフィーチャーカード。 3 段階の価格帯</td></tr><tr><td>ワイド</td><td>> 1440ピクセル</td><td>デスクトップと同じですが、より広いスペースを備えています。最大コンテンツ 1280px</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
-<li>`` 最小 44 × 44 ピクセル (WCAG AAA と一致)。</li>
-<li>`` 高さは 44 ピクセルです。</li>
+<li><code>{component.button-primary}</code> 最小 44 × 44 ピクセル (WCAG AAA と一致)。</li>
+<li><code>{component.text-input}</code> 高さは 44 ピクセルです。</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>__HTMLTAG_498___ で上部のナビゲーションが折りたたまれてハンバーガーになります
-<li>Hero 7-5 グリッド → モバイルでは単一列。</li>
+<li>&lt; 768px. で上部のナビゲーションが折りたたまれてハンバーガーになります
+</li><li>Hero 7-5 グリッド → モバイルでは単一列。</li>
 <li>フィーチャー カード グリッドは、拡大縮小ではなく列を削減します。</li>
 <li>飽和した機能カードは、すべてのブレークポイントで色の塗りつぶしを保持します。</li>
 <li>価格帯カードは 4 → 2 → 1 に崩壊します。</li>
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
-<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キー (``、__CODEBCK_689___) を参照します。</p>
+<p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML キー (<code>{component.feature-card-pink}</code>、<code>{component.pricing-tier-card-featured}</code>) を参照します。</p>
 <p>2.機能に適切なブランド カラー カードを選択します。ピンクはアウトバウンド/シーケンサー、ティールはエンタープライズ/注目の製品、ラベンダーは AI エージェント製品、ピーチは一般的な SaaS の暖かさ、黄土色はコミュニティ/エキスパートに対応します。</p>
-<p>3.既存のコンポーネントのバリアント (`-active`、__CODEBCK_691___) は、別個のエントリとして存在します。</p>
-<p>4.どこでも `` を使用します。16 進数をインライン化しないでください。</p>
+<p>3.既存のコンポーネントのバリアント (<code>-active</code>、<code>-disabled</code>) は、別個のエントリとして存在します。</p>
+<p>4.どこでも <code>{token.refs}</code> を使用します。16 進数をインライン化しないでください。</p>
 <p>5.決してホバーを文書化しないでください。</p>
 <p>6.見出しの表示は、文字間隔が負の Plain Black 500 のままです。 ボディは Inter 400 のままです。</p>
 <p>7.クリーム全体のパレットはシステム規約です。暗いフッターを追加しないでください。</p>
@@ -889,7 +795,7 @@ footer a:hover{color:var(--text)}
 <li>3D クレイメーション イラストは、システム トークンではなく委託されたアセットであり、ページごとにレンダリングされます。</li>
 <li>_マスコット キャラクター (サイト内で繰り返し登場する名前付きキャラクター) はイラスト付きのアセットです。正確な系統と名前はトークンで形式化されていません。</li>
 <li>アニメーションと遷移のタイミング (スクロール時の 3D イラストの視差、フィーチャー カードの入口アニメーション) は対象外です。</li>
-<li>__CODEBCK_693___ を超えるフォーム検証状態は抽出されません。</li>
+<li><code>{component.text-input-focused}</code> を超えるフォーム検証状態は抽出されません。</li>
 <li>実際の Clay 製品サーフェス (アプリ内データ テーブル、数式エディター、エージェント ビルダー) は、マーケティング サイトと一部のトークンを共有しますが、範囲外の多くの製品固有のコンポーネントが追加されます。</li>
 </ul></div>
   </div>
@@ -900,10 +806,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Clay's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Clay's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Clay's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="sanity">Sanity Design System</a></li>
@@ -911,7 +815,7 @@ footer a:hover{color:var(--text)}
     <li><a href="linear.app">Linear Design System</a></li>
     <li><a href="resend">Resend Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -934,8 +838,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Clay", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Clay에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Clayへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -964,8 +868,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

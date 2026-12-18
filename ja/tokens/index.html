@@ -84,6 +84,11 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
 .cat-nav>div{display:flex;flex-wrap:wrap;gap:7px}
 .cat-chip{display:inline-block;font-size:12px;color:#b9bec9;text-decoration:none;border:1px solid rgba(127,127,127,.3);border-radius:999px;padding:5px 12px}
 .cat-chip:hover{color:#fff;border-color:#5865f2;background:rgba(88,101,242,.12)}
+
+.langs{display:flex;gap:6px;align-items:center;margin-left:14px}
+.langs a{color:var(--soft);text-decoration:none;border:1px solid var(--card-border);padding:5px 10px;border-radius:999px;font-size:12px;white-space:nowrap}
+.langs a:hover{color:var(--text);border-color:var(--soft)}
+.langs a.active{color:#fff;background:var(--accent);border-color:var(--accent)}
 </style>
 <meta name="google-adsense-account" content="ca-pub-1955893232253258">
 </head>
@@ -94,6 +99,8 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
     <a href="/ja/pro/">Pro パック</a>
     <a href="/research/">リサーチ</a>
     <a href="/about">概要</a>
+  
+    <div class="langs"><a href="/ko/tokens/">한국어</a> &middot; <a href="/tokens/">English</a> &middot; <a class="active" href="/ja/tokens/">日本語</a></div>
   </div>
 </div>
 
@@ -101,7 +108,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
   <header class="hero">
     <span class="eyebrow">無料ティア &middot; 登録不要</span>
     <h1>デザイントークン ライブラリ</h1>
-    <p class="lede">このサイトのデザインシステムを、機械が読めるトークンとして書き出しました。 원하는ブランドの CSS カスタムプロパティや JSON を取得して、そのままプロジェクトへ組み込めます。同じデータを Figma、Tailwind、React へ 연결する場合は Pro パックをご覧ください。76 ブランドすべてが対象です。</p>
+    <p class="lede">このサイトのデザインシステムを、機械が読めるトークンとして書き出しました。 目的のブランドの CSS カスタムプロパティや JSON を取得して、そのままプロジェクトへ組み込めます。同じデータを Figma、Tailwind、React に接続する場合は Pro パックをご覧ください。76 ブランドすべてが対象です。</p>
     <div class="stats">
       <div class="stat"><b>76</b><span>ブランドデザインシステム</span></div>
       <div class="stat"><b>1,604</b><span>カラートークン</span></div>
@@ -2688,7 +2695,7 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
 
 <script>
 (function(){
-  var q=document.getElementById('q'), chips=[].slice.call(document.querySelectorすべて('.chip')), cards=[].slice.call(document.querySelectorすべて('.tk')), cat='';
+  var q=document.getElementById('q'), chips=[].slice.call(document.querySelectorAll('.chip')), cards=[].slice.call(document.querySelectorAll('.tk')), cat='';
   function apply(){
     var term=(q.value||'').toLowerCase().trim();
     cards.forEach(function(c){
@@ -2696,8 +2703,8 @@ footer a{color:#c7c7cf;text-decoration:underline;text-underline-offset:2px}
       var okCat=cat==='all'||c.getAttribute('data-cat')===cat;
       c.classList.toggle('hidden',!(okName&&okCat));
     });
-    [].forEach.call(document.querySelectorすべて('.tk-cat'),function(s){
-      var any=[].some.call(s.querySelectorすべて('.tk'),function(c){return !c.classList.contains('hidden')});
+    [].forEach.call(document.querySelectorAll('.tk-cat'),function(s){
+      var any=[].some.call(s.querySelectorAll('.tk'),function(c){return !c.classList.contains('hidden')});
       s.classList.toggle('hidden',!any);
     });
   }

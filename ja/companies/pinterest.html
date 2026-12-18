@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/pinterest" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/pinterest" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/pinterest" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/pinterest" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/pinterest" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Pinterest デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A photography-first discovery system organized around the Pinterest Red CTA, the masonry pin grid, and a soft warm-cream chrome that gets out of the imagery&#x27;s way. The home page is a content-discovery tool wearing the chrome of a magazine publisher: 70px display headlines, friendly Pin Sans typography, fully-rounded pill buttons (16px) on a cream-tinted neutral palette, and a sticky red &quot;Sign up&quot; " data-ko="Pinterest Red CTA, 벽돌 핀 그리드, 이미지를 방해하지 않는 부드러운 따뜻한 크림색 크롬을 중심으로 구성된 사진 우선 검색 시스템입니다. 홈 페이지는 잡지 출판사의 크롬을 입힌 콘텐츠 검색 도구입니다. 70px 디스플레이 헤드라인, 친숙한 Pin Sans 타이포그래피, 크림색 중립 팔레트의 둥근 모양의 알약 버튼(16px), 모든 뷰포트를 고정하는 끈적끈적한 빨간색 &quot;가입&quot; CTA입니다. 핀 이미지는 시스템의 하중을 지탱하는 시각적 요소입니다. 즉, 각 타일은 촘촘한 8px 홈통으로 구분된 완전한 둥근 16px 반경 카드인 기둥 기반 벽돌 그리드의 정사각형, 세로 및 가로 핀 타일입니다. 크롬은 그렇지 않으면 조용합니다. 따뜻한 회색, 순백색, 단일 포화 빨간색 — 장식용 그라데이션도 없고 대" data-ja="Pinterest Red CTA、石積みのピン グリッド、画像の邪魔にならないソフトなウォームクリーム クロムを中心に構成された写真優先の発見システム。ホームページは、雑誌出版社のクロムを身に着けたコンテンツ発見ツールです。70 ピクセルの表示見出し、フレンドリーな Pin Sans タイポグラフィー、クリーム色のニュートラル パレット上の完全に丸いピル ボタン (16 ピクセル)、そしてすべてのビューポートを固定する粘着性のある赤い「サインアップ」CTA です。ピン画像は、システムの負荷に耐える視覚要素です。柱ベースの石積みグリッド内の正方形、縦向き、横向きのピン タイルです。各タイルは、半径 16 ピクセルの完全に丸いカードであり、狭い 8 ピクセルの溝で区切られています。それ以外の場合、クロムは静かです。暖かいグレー、真の白、そして単一の飽和した赤です。装飾的なグラデーションや雰囲">Pinterest Red CTA、石積みのピン グリッド、画像の邪魔にならないソフトなウォームクリーム クロムを中心に構成された写真優先の発見システム。ホームページは、雑誌出版社のクロムを身に着けたコンテンツ発見ツールです。70 ピクセルの表示見出し、フレンドリーな Pin Sans タイポグラフィー、クリーム色のニュートラル パレット上の完全に丸いピル ボタン (16 ピクセル)、そしてすべてのビューポートを固定する粘着性のある赤い「サインアップ」CTA です。ピン画像は、システムの負荷に耐える視覚要素です。柱ベースの石積みグリッド内の正方形、縦向き、横向きのピン タイルです。各タイルは、半径 16 ピクセルの完全に丸いカードであり、狭い 8 ピクセルの溝で区切られています。それ以外の場合、クロムは静かです。暖かいグレー、真の白、そして単一の飽和した赤です。装飾的なグラデーションや雰囲</p>
+    <p class="desc-text" data-lang-content data-en="A photography-first discovery system organized around the Pinterest Red CTA, the masonry pin grid, and a soft warm-cream chrome that gets out of the imagery&#x27;s way." data-ko="Pinterest Red CTA, 벽돌 핀 그리드, 이미지를 방해하지 않는 부드러운 따뜻한 크림색 크롬을 중심으로 구성된 사진 우선 검색 시스템입니다. 홈 페이지는 잡지 출판사의 크롬을 입힌 콘텐츠 검색 도구입니다. 70px 디스플레이 헤드라인, 친숙한 Pin Sans 타이포그래피, 크림색 중립 팔레트의 둥근 모양의 알약 버튼(16px), 모든 뷰포트를 고정하는 끈적끈적한 빨간색 &quot;가입&quot; CTA입니다. 핀 이미지는 시스템의 하중을 지탱하는 시각적 요소입니다. 즉, 각 타일은 촘촘한 8px 홈통으로 구분된 완전한 둥근 16px 반경 카드인 기둥 기반 벽돌 그리드의 정사각형, 세로 및 가로 핀 타일입니다. 크롬은 그렇지 않으면 조용합니다." data-ja="Pinterest Red CTA、石積みのピン グリッド、画像の邪魔にならないソフトなウォームクリーム クロムを中心に構成された写真優先の発見システム。ホームページは、雑誌出版社のクロムを身に着けたコンテンツ発見ツールです。70 ピクセルの表示見出し、フレンドリーな Pin Sans タイポグラフィー、クリーム色のニュートラル パレット上の完全に丸いピル ボタン (16 ピクセル)、そしてすべてのビューポートを固定する粘着性のある赤い「サインアップ」CTA です。ピン画像は、システムの負荷に耐える視覚要素です。柱ベースの石積みグリッド内の正方形、縦向き、横向きのピン タイルです。各タイルは、半径 16 ピクセルの完全に丸いカードであり、狭い 8 ピクセルの溝で区切られています。それ以外の場合、クロムは静かです。暖かいグレー、真の白、そして単一の飽和した赤です。">Pinterest Red CTA、石積みのピン グリッド、画像の邪魔にならないソフトなウォームクリーム クロムを中心に構成された写真優先の発見システム。ホームページは、雑誌出版社のクロムを身に着けたコンテンツ発見ツールです。70 ピクセルの表示見出し、フレンドリーな Pin Sans タイポグラフィー、クリーム色のニュートラル パレット上の完全に丸いピル ボタン (16 ピクセル)、そしてすべてのビューポートを固定する粘着性のある赤い「サインアップ」CTA です。ピン画像は、システムの負荷に耐える視覚要素です。柱ベースの石積みグリッド内の正方形、縦向き、横向きのピン タイルです。各タイルは、半径 16 ピクセルの完全に丸いカードであり、狭い 8 ピクセルの溝で区切られています。それ以外の場合、クロムは静かです。暖かいグレー、真の白、そして単一の飽和した赤です。</p>
   </div>
 </header>
 
@@ -279,292 +284,258 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>Pinterest のマーケティング システムは、写真の邪魔にならないという 1 つの指導原則に基づいて構築されています。クロムは、Pinterest 独自の Pin Sans フェイスのタイポグラフィーを備えた静かなウォームクリーム ニュートラル パレット (``、__CODEBCK_795___、__CODEBCK_796___) で、Pinterest レッド (`` — ``) は、「サインアップ」CTA、アクティブタブ インジケーター、およびスティッキー専用に予約されています。トップナビゲーションアンカー。実際の商品を構成するピン タイル、カテゴリ タイル、コンテンツ サムネイル、プロフィール ショットなど、他のすべての表面は画像の背後にフェードアウトすることができます。</p>
-<p>デザイン システムには、ホーム ページで交互に表示される 2 つの異なるサーフェス モードがあります。**ヒーロー/CTA クロム** (クリーム色のサーフェス、大きな 70 ピクセルの Pin Sans 表示ヘッドライン、交互に配置された写真入りフィーチャー カード) と **コンテンツ メイソンリー** (__CODEBCK_799___ 上の、内部パディングのない半径 16 ピクセルのピン カードの列ベースのグリッド。ピンがカードです)。検索結果ページはほぼ純粋な石積みです。アスペクト比が混合されたピン画像のタイトな列グリッドで、上部に小さなフィルター チップ ストリップがあり、右上隅に粘着性のある赤いサインアップ CTA があります。 `create.pinterest.com` ビジネス サーフェスは、グリッドを反転してより伝統的な編集レイアウトに戻しますが、システムの他のルールはすべて維持されます: Pin Sans、クリーム色のクロム、赤い CTA、16 ピクセル半径の錠剤。</p>
-<p>システムの特徴的なジェスチャは **シェイプ ジオメトリ**です。ボタン、入力、ピン カード、フィーチャー カードなど、ほぼすべてのサーフェスに対して半径 16 ピクセル (``)、ピン カード サイズのカードとモーダル カード用に予約された半径 32 ピクセル (``) です。現在使用されている半径値は、16px、32px、ピル (9999px) の 3 つです。システムは決して平ら (鋭い角) になることも、半径が中程度になることもありません。これら 2 つの値が形状の語彙全体です。</p>
-<p>**主な特徴:**</p>
+<p>Pinterest のマーケティング システムは、写真の邪魔にならないという 1 つの指導原則に基づいて構築されています。クロムは、Pinterest 独自の Pin Sans フェイスのタイポグラフィーを備えた静かなウォームクリーム ニュートラル パレット (<code>{colors.surface-soft}</code>、<code>{colors.surface-card}</code>、<code>{colors.canvas}</code>) で、Pinterest レッド (<code>{colors.primary}</code> — <code>#e60023</code>) は、「サインアップ」CTA、アクティブタブ インジケーター、およびスティッキー専用に予約されています。トップナビゲーションアンカー。実際の商品を構成するピン タイル、カテゴリ タイル、コンテンツ サムネイル、プロフィール ショットなど、他のすべての表面は画像の背後にフェードアウトすることができます。</p>
+<p>デザイン システムには、ホーム ページで交互に表示される 2 つの異なるサーフェス モードがあります。<strong>ヒーロー/CTA クロム</strong> (クリーム色のサーフェス、大きな 70 ピクセルの Pin Sans 表示ヘッドライン、交互に配置された写真入りフィーチャー カード) と <strong>コンテンツ メイソンリー</strong> (<code>{colors.surface-card}</code> 上の、内部パディングのない半径 16 ピクセルのピン カードの列ベースのグリッド。ピンがカードです)。検索結果ページはほぼ純粋な石積みです。アスペクト比が混合されたピン画像のタイトな列グリッドで、上部に小さなフィルター チップ ストリップがあり、右上隅に粘着性のある赤いサインアップ CTA があります。 <code>create.pinterest.com</code> ビジネス サーフェスは、グリッドを反転してより伝統的な編集レイアウトに戻しますが、システムの他のルールはすべて維持されます: Pin Sans、クリーム色のクロム、赤い CTA、16 ピクセル半径の錠剤。</p>
+<p>システムの特徴的なジェスチャは <strong>シェイプ ジオメトリ</strong>です。ボタン、入力、ピン カード、フィーチャー カードなど、ほぼすべてのサーフェスに対して半径 16 ピクセル (<code>{rounded.md}</code>)、ピン カード サイズのカードとモーダル カード用に予約された半径 32 ピクセル (<code>{rounded.lg}</code>) です。現在使用されている半径値は、16px、32px、ピル (9999px) の 3 つです。システムは決して平ら (鋭い角) になることも、半径が中程度になることもありません。これら 2 つの値が形状の語彙全体です。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>単一アクセント CTA: Pinterest Red (``) にはすべての主要なアクションが含まれます。それ以外はすべてモノクロ</li>
-<li>__CODEBCK_804___ (70 ピクセル) から `` (12 ピクセル) までのすべてのテキスト ロールにわたって Sans 独自のタイポグラフィをピン留めします — どこにもセリフも等幅もありません</li>
-<li>2 半径形状システム: ほとんどのコンポーネントの場合は `` (16 ピクセル)、大きなカードとモーダルの場合は `` (32 ピクセル)、円形要素の場合は ``</li>
+<li>単一アクセント CTA: Pinterest Red (<code>{colors.primary}</code>) にはすべての主要なアクションが含まれます。それ以外はすべてモノクロ</li>
+<li><code>{typography.display-xl}</code> (70 ピクセル) から <code>{typography.caption-sm}</code> (12 ピクセル) までのすべてのテキスト ロールにわたって Sans 独自のタイポグラフィをピン留めします — どこにもセリフも等幅もありません</li>
+<li>2 半径形状システム: ほとんどのコンポーネントの場合は <code>{rounded.md}</code> (16 ピクセル)、大きなカードとモーダルの場合は <code>{rounded.lg}</code> (32 ピクセル)、円形要素の場合は <code>{rounded.full}</code></li>
 <li>耐荷重視覚要素としての石積みピン グリッド — 各ピンの自然なアスペクト比が維持される列ベースのレイアウト</li>
-<li>競合することなく画像の後ろにそっと隠れるウォームクリーム色のニュートラル クロム (`` — #f6f6f3)</li>
+<li>競合することなく画像の後ろにそっと隠れるウォームクリーム色のニュートラル クロム (<code>{colors.surface-card}</code> — #f6f6f3)</li>
 <li>各ブレークポイントの右上に常に赤色のサインアップ CTA が固定されたスティッキー トップ ナビゲーション</li>
 <li>ナビゲーション ジャンプではなく、ページ コンテンツ上のソフト スクリムを使用したモーダル オーバーレイ (ログイン/サインアップ)</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> **ソース ページ:** `/` (ホーム)、__CODEBCK_811___ (検索結果)、__CODEBCK_812___ (クリエイター マーケティング)、__CODEBCK_813___ (クリエイターの記事)。クロム パレットは 4 ページすべてで同一です。</p>
+<p>> <strong>ソース ページ:</strong> <code>/</code> (ホーム)、<code>/search/pins/?q=bold lip</code> (検索結果)、<code>create.pinterest.com/</code> (クリエイター マーケティング)、<code>create.pinterest.com/product-features/how-to-create-boards/</code> (クリエイターの記事)。クロム パレットは 4 ページすべてで同一です。</p>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <ul>
-<li>**Pinterest レッド** (`` — ``): ブランド唯一の彩度の高い色です。 サインアップ CTA、固定トップナビゲーション アンカー、タブ ストリップのアクティブ状態、およびブランドのワードマーク。</li>
-<li>**Pinterest 赤が押されました** (`` — ``): 主ボタンが押された状態 — ブランドの赤より 1 ノッチ深いです。</li>
+<li><strong>Pinterest レッド</strong> (<code>{colors.primary}</code> — <code>#e60023</code>): ブランド唯一の彩度の高い色です。 サインアップ CTA、固定トップナビゲーション アンカー、タブ ストリップのアクティブ状態、およびブランドのワードマーク。</li>
+<li><strong>Pinterest 赤が押されました</strong> (<code>{colors.primary-pressed}</code> — <code>#cc001f</code>): 主ボタンが押された状態 — ブランドの赤より 1 ノッチ深いです。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** (`` — ``): 真の白。プライマリ ナビゲーション、モーダル、フィーチャー カード、およびコンテンツ本文のベース サーフェス。</li>
-<li>**ソフト サーフェス** (`` — ``): ホームページ ヒーローのページ ボディ ウォッシュに使用される、ほのかにクリームがかったオフホワイト。</li>
-<li>**表面カード** (`` — ``): ウォームクリーム色のカードとピンタイルの背景。カテゴリ タイル、検索バーのデフォルトの塗りつぶし、ボタンの二次デフォルト、およびピンカードの背景を保持します。</li>
-<li>**セカンダリ BG** (`` — ``): `` (「すでにアカウントを持っています」) の塗りつぶしに使用されるグレー クリーム — `` よりも深いノッチです。</li>
-<li>**2 番目に押されました** (`` — ``): 2 番目のボタンが押された状態。</li>
-<li>**サーフェス ダーク** (`` — ``): `create.pinterest.com` の珍しい暗い CTA ストリップで使用される温かみのある黒に近い色。</li>
-<li>**ヘアライン** (`` — ``): 1 ピクセルの行分割線、フッター列のルール。</li>
-<li>**ヘアライン ソフト** (`` — ``): 軽量のインライン ディバイダー。 2 番目のボタンの背景としても使用されます。</li>
+<li><strong>キャンバス</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): 真の白。プライマリ ナビゲーション、モーダル、フィーチャー カード、およびコンテンツ本文のベース サーフェス。</li>
+<li><strong>ソフト サーフェス</strong> (<code>{colors.surface-soft}</code> — <code>#fbfbf9</code>): ホームページ ヒーローのページ ボディ ウォッシュに使用される、ほのかにクリームがかったオフホワイト。</li>
+<li><strong>表面カード</strong> (<code>{colors.surface-card}</code> — <code>#f6f6f3</code>): ウォームクリーム色のカードとピンタイルの背景。カテゴリ タイル、検索バーのデフォルトの塗りつぶし、ボタンの二次デフォルト、およびピンカードの背景を保持します。</li>
+<li><strong>セカンダリ BG</strong> (<code>{colors.secondary-bg}</code> — <code>#e5e5e0</code>): <code>{component.button-secondary}</code> (「すでにアカウントを持っています」) の塗りつぶしに使用されるグレー クリーム — <code>{colors.surface-card}</code> よりも深いノッチです。</li>
+<li><strong>2 番目に押されました</strong> (<code>{colors.secondary-pressed}</code> — <code>#c8c8c1</code>): 2 番目のボタンが押された状態。</li>
+<li><strong>サーフェス ダーク</strong> (<code>{colors.surface-dark}</code> — <code>#262622</code>): <code>create.pinterest.com</code> の珍しい暗い CTA ストリップで使用される温かみのある黒に近い色。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — <code>#dadad3</code>): 1 ピクセルの行分割線、フッター列のルール。</li>
+<li><strong>ヘアライン ソフト</strong> (<code>{colors.hairline-soft}</code> — <code>#e5e5e0</code>): 軽量のインライン ディバイダー。 2 番目のボタンの背景としても使用されます。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — ``): 主要な見出し、ボタン テキスト、主要なナビゲーション リンク。</li>
-<li>**インク ソフト** (`` — ``): 本文の散文のインライン リンクの色。クロムで使用されている Pinterest Red を超える、このブランドの唯一の「色」です。ほのかに温かみのある黒に近い色です。</li>
-<li>**本文** (`` — ``): ``.</li> のデフォルトの段落テキスト
-<li>**チャコール** (`` — ``): 純粋なインクが重すぎる場合、微妙に柔らかいボディ。</li>
-<li>**ミュート** (`` — ``): メタデータ テキスト、フッター リンク、セカンダリ キャプション。</li>
-<li>**Ash** (`` — ``): 無効なボタン テキスト、入力内のプレースホルダー テキスト。</li>
-<li>**ストーン** (`` — ``): 最小強調のユーティリティ テキスト、無効状態の境界線。</li>
-<li>**オンダーク** (`` — ``): ``.</li> のプライマリ テキスト
-</ul>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#000000</code>): 主要な見出し、ボタン テキスト、主要なナビゲーション リンク。</li>
+<li><strong>インク ソフト</strong> (<code>{colors.ink-soft}</code> — <code>#211922</code>): 本文の散文のインライン リンクの色。クロムで使用されている Pinterest Red を超える、このブランドの唯一の「色」です。ほのかに温かみのある黒に近い色です。</li>
+<li><strong>本文</strong> (<code>{colors.body}</code> — <code>#33332e</code>): <code>{colors.canvas}</code>. のデフォルトの段落テキスト
+</li><li><strong>チャコール</strong> (<code>{colors.charcoal}</code> — <code>#262622</code>): 純粋なインクが重すぎる場合、微妙に柔らかいボディ。</li>
+<li><strong>ミュート</strong> (<code>{colors.mute}</code> — <code>#62625b</code>): メタデータ テキスト、フッター リンク、セカンダリ キャプション。</li>
+<li><strong>Ash</strong> (<code>{colors.ash}</code> — <code>#91918c</code>): 無効なボタン テキスト、入力内のプレースホルダー テキスト。</li>
+<li><strong>ストーン</strong> (<code>{colors.stone}</code> — <code>#c8c8c1</code>): 最小強調のユーティリティ テキスト、無効状態の境界線。</li>
+<li><strong>オンダーク</strong> (<code>{colors.on-dark}</code> — <code>#ffffff</code>): <code>{colors.surface-dark}</code>. のプライマリ テキスト
+</li></ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**エラー** (`` — ``): 検証メッセージ、破壊的な確認コピー。</li>
-<li>**深いエラー** (`` — ``): 通常のエラー トーンにさらにコントラストが必要な、深いエラー背景。 注: これはプライマリで押された値と一致しますが、エラー コンテキストではセマンティックな破壊性を表します。</li>
-<li>**Success Deep** (`` — ``): 製品内の成功メッセージ。</li>
-<li>**サクセスペール** (`` — ``): 淡い成功薬の背景。</li>
-<li>**外側のフォーカス** (`` — ``): システムのフォーカス リングの青色 — フォーカスされた入力とボタンの周囲に 2 ピクセルの外側のアウトラインとして表示されます。</li>
-<li>**フォーカス内部** (`` — ``): フォーカス リング スタック内の白い内部ギャップ。</li>
+<li><strong>エラー</strong> (<code>{colors.error}</code> — <code>#9e0a0a</code>): 検証メッセージ、破壊的な確認コピー。</li>
+<li><strong>深いエラー</strong> (<code>{colors.error-deep}</code> — <code>#cc001f</code>): 通常のエラー トーンにさらにコントラストが必要な、深いエラー背景。 注: これはプライマリで押された値と一致しますが、エラー コンテキストではセマンティックな破壊性を表します。</li>
+<li><strong>Success Deep</strong> (<code>{colors.success-deep}</code> — <code>#103c25</code>): 製品内の成功メッセージ。</li>
+<li><strong>サクセスペール</strong> (<code>{colors.success-pale}</code> — <code>#c7f0da</code>): 淡い成功薬の背景。</li>
+<li><strong>外側のフォーカス</strong> (<code>{colors.focus-outer}</code> — <code>#435ee5</code>): システムのフォーカス リングの青色 — フォーカスされた入力とボタンの周囲に 2 ピクセルの外側のアウトラインとして表示されます。</li>
+<li><strong>フォーカス内部</strong> (<code>{colors.focus-inner}</code> — <code>#ffffff</code>): フォーカス リング スタック内の白い内部ギャップ。</li>
 </ul>
 <h4 class="md-h4">編集上のアクセント (コンテンツ画像およびカテゴリ バッジ内では控えめに使用)</h4>
 <ul>
-<li>**アクセント プレス ブルー** (`` — ``): 青色の情報バッジおよび編集ピン チップのプレス状態。</li>
-<li>**アクセントパープル** (`` — ``): 編集推奨バッジ、製品内の「Pinterest Predicts」コールアウト。</li>
-<li>**アクセント パープル ディープ** (`` — ``): パープルのロックアップと「パフォーマンス+」アイコン用にダークを組み合わせました。</li>
+<li><strong>アクセント プレス ブルー</strong> (<code>{colors.accent-pressed-blue}</code> — <code>#617bff</code>): 青色の情報バッジおよび編集ピン チップのプレス状態。</li>
+<li><strong>アクセントパープル</strong> (<code>{colors.accent-purple}</code> — <code>#7e238b</code>): 編集推奨バッジ、製品内の「Pinterest Predicts」コールアウト。</li>
+<li><strong>アクセント パープル ディープ</strong> (<code>{colors.accent-purple-deep}</code> — <code>#6845ab</code>): パープルのロックアップと「パフォーマンス+」アイコン用にダークを組み合わせました。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>**Pin Sans** は、すべてのページのすべてのテキストの役割で使用される Pinterest 独自の幾何学的なサンセリフです。重みは 400 (標準)、500 (中太)、600 (半太字)、700 (太字) で、長いスタックを通ってフォールバックします — `-apple-system` → `system-ui` → `Segoe UI` → `Roboto` → `Helvetica Neue` → `Arial` と絵文字のフォールバック。 顔の独特の特徴は、ディスプレイ サイズ (__CODEBCK_879___ および `` では -1.2px) での文字間隔が狭いことであり、これにより、70 ピクセルの見出しに、顔のない従来のディスプレイ幾何学模様の風通しの良い広がりではなく、自信に満ちたフレンドリーな密度が与えられます。</p>
+<p><strong>Pin Sans</strong> は、すべてのページのすべてのテキストの役割で使用される Pinterest 独自の幾何学的なサンセリフです。重みは 400 (標準)、500 (中太)、600 (半太字)、700 (太字) で、長いスタックを通ってフォールバックします — <code>-apple-system</code> → <code>system-ui</code> → <code>Segoe UI</code> → <code>Roboto</code> → <code>Helvetica Neue</code> → <code>Arial</code> と絵文字のフォールバック。 顔の独特の特徴は、ディスプレイ サイズ (<code>{typography.display-xl}</code> および <code>{typography.heading-xl}</code> では -1.2px) での文字間隔が狭いことであり、これにより、70 ピクセルの見出しに、顔のない従来のディスプレイ幾何学模様の風通しの良い広がりではなく、自信に満ちたフレンドリーな密度が与えられます。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 70ピクセル | 600 | 1.1 | -1.2ピクセル |マーケティング ヒーローの見出し (「Pinterest で好きな生活をクリエイトする」) |</p>
-<p>| `` | 44ピクセル | 700 | 1.15 | -0.8ピクセル | 「コンテンツが成長できる場所」クリエイターのヒーロー |</p>
-<p>| `` | 28ピクセル | 700 | 1.2 | -1.2ピクセル |セクション見出し (「お気に入りのアイデアを実現する」、「ブランドの Pinterest」) |</p>
-<p>| `` | 22ピクセル | 600 | 1.25 | 0 |サブセクションの見出し、モーダル タイトル (「Pinterest へようこそ」) |</p>
-<p>| `` | 18ピクセル | 600 | 1.3 | 0 |カード タイトル、グリッド内ピン ラベル |</p>
-<p>| `` | 16ピクセル | 400 | 1.4 | 0 |本文コピー、モーダル本文、デフォルトの段落 |</p>
-<p>| `` | 16ピクセル | 600 | 1.4 | 0 |インライン強調、プライマリ ナビゲーション リンク、フォーム ラベル |</p>
-<p>| `` | 14ピクセル | 400 | 1.4 | 0 |フッターのコピー、グリッド内ピンのメタデータ、ヘルパー テキスト |</p>
-<p>| `` | 14ピクセル | 700 | 1.4 | 0 |検索結果数ラベル、テーブルヘッダーテキスト |</p>
-<p>| `` | 12ピクセル | 500 | 1.5 | 0 |キャプション テキスト、リンク メタデータ |</p>
-<p>| `` | 12ピクセル | 400 | 1.4 | 0 |最小のユーティリティ テキスト、著作権 |</p>
-<p>| `` | 16ピクセル | 600 | 1.4 | 0 |本文の散文内のインライン アンカー リンク |</p>
-<p>| `` | 14ピクセル | 700 | 1 | 0 |標準の主/副ボタン ラベル |</p>
-<p>| `` | 12ピクセル | 700 | 1 | 0 |コンパクトなピルチップ、カード内ボタン |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>70ピクセル</td><td>600</td><td>1.1</td><td>-1.2ピクセル</td><td>マーケティング ヒーローの見出し (「Pinterest で好きな生活をクリエイトする」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>44ピクセル</td><td>700</td><td>1.15</td><td>-0.8ピクセル</td><td>「コンテンツが成長できる場所」クリエイターのヒーロー</td></tr><tr><td><code>{typography.heading-xl}</code></td><td>28ピクセル</td><td>700</td><td>1.2</td><td>-1.2ピクセル</td><td>セクション見出し (「お気に入りのアイデアを実現する」、「ブランドの Pinterest」)</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>22ピクセル</td><td>600</td><td>1.25</td><td>0</td><td>サブセクションの見出し、モーダル タイトル (「Pinterest へようこそ」)</td></tr><tr><td><code>{typography.heading-md}</code></td><td>18ピクセル</td><td>600</td><td>1.3</td><td>0</td><td>カード タイトル、グリッド内ピン ラベル</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.4</td><td>0</td><td>本文コピー、モーダル本文、デフォルトの段落</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>インライン強調、プライマリ ナビゲーション リンク、フォーム ラベル</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.4</td><td>0</td><td>フッターのコピー、グリッド内ピンのメタデータ、ヘルパー テキスト</td></tr><tr><td><code>{typography.body-sm-strong}</code></td><td>14ピクセル</td><td>700</td><td>1.4</td><td>0</td><td>検索結果数ラベル、テーブルヘッダーテキスト</td></tr><tr><td><code>{typography.caption-md}</code></td><td>12ピクセル</td><td>500</td><td>1.5</td><td>0</td><td>キャプション テキスト、リンク メタデータ</td></tr><tr><td><code>{typography.caption-sm}</code></td><td>12ピクセル</td><td>400</td><td>1.4</td><td>0</td><td>最小のユーティリティ テキスト、著作権</td></tr><tr><td><code>{typography.link-md}</code></td><td>16ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>本文の散文内のインライン アンカー リンク</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>700</td><td>1</td><td>0</td><td>標準の主/副ボタン ラベル</td></tr><tr><td><code>{typography.button-sm}</code></td><td>12ピクセル</td><td>700</td><td>1</td><td>0</td><td>コンパクトなピルチップ、カード内ボタン</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
-<p>このシステムでは、ディスプレイと本体の間のサイズが異常に急峻に変化しています。__CODEBCK_895___ (70 ピクセル) は、間に中間層がなく、ホーム ヒーローでは `` (16 ピクセル) に直接低下します。最大の層 (-1.2px / -0.8px) でのネガティブ トラッキングにより、デフォルトの幾何学模様を使用した場合よりもタイトで自信に満ちた見出しが作成され、本文の高さは 1.4 行の十分な高さに設定され、複数行の説明が息づいています。</p>
+<p>このシステムでは、ディスプレイと本体の間のサイズが異常に急峻に変化しています。<code>{typography.display-xl}</code> (70 ピクセル) は、間に中間層がなく、ホーム ヒーローでは <code>{typography.body-md}</code> (16 ピクセル) に直接低下します。最大の層 (-1.2px / -0.8px) でのネガティブ トラッキングにより、デフォルトの幾何学模様を使用した場合よりもタイトで自信に満ちた見出しが作成され、本文の高さは 1.4 行の十分な高さに設定され、複数行の説明が息づいています。</p>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>Pin Sans は独自のものです。最も近いオープンソースの代替品は **Inter** (ウェイト 400 / 500 / 600 / 700) です。そのジオメトリ、X 高さ、メトリック バランスは、ボディ サイズで最大 3% 以内で Pin Sans と一致します。 **Manrope** は、表示層の強力な二次代替品であり、文字間隔をわずかに狭くすることで、70 ピクセルの見出しに重みを感じさせることができます。どの置換が選択されているかに関係なく、表示サイズで置換に -1.2px トラッキングを適用します。</p>
+<p>Pin Sans は独自のものです。最も近いオープンソースの代替品は <strong>Inter</strong> (ウェイト 400 / 500 / 600 / 700) です。そのジオメトリ、X 高さ、メトリック バランスは、ボディ サイズで最大 3% 以内で Pin Sans と一致します。 <strong>Manrope</strong> は、表示層の強力な二次代替品であり、文字間隔をわずかに狭くすることで、70 ピクセルの見出しに重みを感じさせることができます。どの置換が選択されているかに関係なく、表示サイズで置換に -1.2px トラッキングを適用します。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位:** 8 ピクセル (ピル ボタンとチップの狭いインライン ギャップには、より細かい 4/6/7 ピクセル ステップが利用可能)。</li>
-<li>_**トークン (前付):** `` (4px) · `` (6px) · `` (8px) · `` (12px) · `` (16px) · `` (24 ピクセル) · `` (32 ピクセル) · `` (64 ピクセル).</li>
-<li>**ユニバーサル セクション リズム:** セット内のすべてのページは、主要なコンテンツ ブロック間の垂直ギャップとして `` (64 ピクセル) を使用します。 ピン グリッドでは、タイル間に `` (8px) の溝を使用します。システム内で最も狭いグリッドの溝であり、画像が列全体に効果的に接触するように設計されています。</li>
-<li>**モーダル パディング:** `` は、すべての面で 32 ピクセルの内部パディング (``) を使用します。</li>
+<li><strong>基本単位:</strong> 8 ピクセル (ピル ボタンとチップの狭いインライン ギャップには、より細かい 4/6/7 ピクセル ステップが利用可能)。</li>
+<li><strong>トークン (前付):</strong> <code>{spacing.xxs}</code> (4px) · <code>{spacing.xs}</code> (6px) · <code>{spacing.sm}</code> (8px) · <code>{spacing.md}</code> (12px) · <code>{spacing.lg}</code> (16px) · <code>{spacing.xl}</code> (24 ピクセル) · <code>{spacing.xxl}</code> (32 ピクセル) · <code>{spacing.section}</code> (64 ピクセル).</li>
+<li><strong>ユニバーサル セクション リズム:</strong> セット内のすべてのページは、主要なコンテンツ ブロック間の垂直ギャップとして <code>{spacing.section}</code> (64 ピクセル) を使用します。 ピン グリッドでは、タイル間に <code>{spacing.sm}</code> (8px) の溝を使用します。システム内で最も狭いグリッドの溝であり、画像が列全体に効果的に接触するように設計されています。</li>
+<li><strong>モーダル パディング:</strong> <code>{component.modal-card}</code> は、すべての面で 32 ピクセルの内部パディング (<code>{spacing.xxl}</code>) を使用します。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
-<li>**最大幅:** デスクトップのコンテンツ領域は最大 1280 ピクセル、余白は 24 ピクセル (ウルトラワイドでは最大 48 ピクセル)。</li>
-<li>**ピン石積みグリッド:** 自動調整列ベースのレイアウト — ウルトラワイドで 5 ～ 6 列、デスクトップで 4 列、タブレットで 3 列、モバイル横向きで 2 列、モバイルで 1 列。各タイルは自然なアスペクト比を維持します (正方形 / 2:3 / 3:4 / 4:5 の縦長 — ピンが垂直方向を向いているため横長にはなりません)。余白は__CODEBCK_909___ (8px)水平および垂直です。</li>
-<li>**ホーム ヒーローの特集行:** テキストと画像がページの左/右に交互に配置される非対称の 2 列分割 (テキスト左 + 画像右、次に画像左 + テキスト右など)。</li>
-<li>**フッター:** デスクトップでは 4 列のリンク グリッド、タブレットでは 2 列、モバイルでは 1 列に折りたたまれます。</li>
+<li><strong>最大幅:</strong> デスクトップのコンテンツ領域は最大 1280 ピクセル、余白は 24 ピクセル (ウルトラワイドでは最大 48 ピクセル)。</li>
+<li><strong>ピン石積みグリッド:</strong> 自動調整列ベースのレイアウト — ウルトラワイドで 5 ～ 6 列、デスクトップで 4 列、タブレットで 3 列、モバイル横向きで 2 列、モバイルで 1 列。各タイルは自然なアスペクト比を維持します (正方形 / 2:3 / 3:4 / 4:5 の縦長 — ピンが垂直方向を向いているため横長にはなりません)。余白は<code>{spacing.sm}</code> (8px)水平および垂直です。</li>
+<li><strong>ホーム ヒーローの特集行:</strong> テキストと画像がページの左/右に交互に配置される非対称の 2 列分割 (テキスト左 + 画像右、次に画像左 + テキスト右など)。</li>
+<li><strong>フッター:</strong> デスクトップでは 4 列のリンク グリッド、タブレットでは 2 列、モバイルでは 1 列に折りたたまれます。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>ホワイトスペースは、マーケティング面では十分にありますが、ディスカバリー面では狭いです。ホームページには、32 ピクセルの内部パディングを使用して写真イラストのフィーチャー カードが含まれるセクションが 64 ピクセル離れて配置されていますが、検索結果ページは、画像を端から端までタイル状に配置する 8 ピクセルのガター石積みグリッドに折りたたまれます。このシステムは、同じ Chrome を共有する 2 つのツールとして認識されます。マガジン (ヒーロー/特集/CTA/フッター) と検索エンジン (トップ ナビゲーション/フィルター行/ピン グリッド/その他の読み込み) です。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 — フラット |境界線も影もありません | PIN カード、フィーチャー カード、フッターのデフォルト — 主要な処理 |</p>
-<p>| 1 — ヘアラインの境界線 | 1px ソリッド `` |入力、フッター列の区切り線、リスト内の行 |</p>
-<p>| 2 — モーダルスクリム + ソフトシャドウ |モーダルは、柔らかい 16 ピクセルのアンビエント シャドウを持つページ コンテンツ上の暗いスクリム上に配置されます。ログイン/サインアップ モーダル、画像プレビュー モーダル |</p>
-<p>| 3 — ピンホバーリフト | (システムポリシーごとに意図的に文書化されていません) |該当なし |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 — フラット</td><td>境界線も影もありません</td><td>PIN カード、フィーチャー カード、フッターのデフォルト — 主要な処理</td></tr><tr><td>1 — ヘアラインの境界線</td><td>1px ソリッド <code>{colors.hairline}</code></td><td>入力、フッター列の区切り線、リスト内の行</td></tr><tr><td>2 — モーダルスクリム + ソフトシャドウ</td><td>モーダルは、柔らかい 16 ピクセルのアンビエント シャドウを持つページ コンテンツ上の暗いスクリム上に配置されます。ログイン/サインアップ モーダル、画像プレビュー モーダル</td><td></td></tr><tr><td>3 — ピンホバーリフト</td><td>(システムポリシーごとに意図的に文書化されていません)</td><td>該当なし</td></tr></tbody></table>
 <p>Pinterest のシステムには、事実上、コンテンツ表面に影の標高がありません。 ピンカードはキャンバス上に平らに置かれます。唯一の「エレベーション」がモーダル レイヤーに表示され、16 ピクセルのアンビエント シャドウと 50% の不透明度のスクリムがモーダルをページ コンテンツの上に持ち上げます。</p>
 <h4 class="md-h4">装飾の深さ</h4>
 <p>奥行きは、CSS 効果ではなく、完全に画像自体によって決まります:</p>
 <ul>
-<li>**ピン写真** は、構成 (食べ物の写真、ファッションのクローズアップ、インテリアのショット) を通じて映画のような深みをもたらします。デザインは、タイルにクロムを追加するのではなく、各タイルの画像を語るようにしています。</li>
-ホーム ページの機能行の <li>**カテゴリ タイル サムネイル** は、Pinterest 独自のピン画像を構成アセットとして使用し、多くの場合、画像の隅に小さな `` (「チェリー レッド」、「プレッピー ルック」、「アースシー スペース インスピレーション」) がオーバーレイされます。</li>
-<li>**モーダル スクリム** — ログイン モーダルが開いたときに、ページ コンテンツ全体を覆う 50% の不透明度の暗いオーバーレイ。モーダル カードの下に 16 ピクセルのアンビエント シャドウが表示され、ビジュアルの上部に持ち上げられます。</li>
+<li><strong>ピン写真</strong> は、構成 (食べ物の写真、ファッションのクローズアップ、インテリアのショット) を通じて映画のような深みをもたらします。デザインは、タイルにクロムを追加するのではなく、各タイルの画像を語るようにしています。
+ホーム ページの機能行の </li><li><strong>カテゴリ タイル サムネイル</strong> は、Pinterest 独自のピン画像を構成アセットとして使用し、多くの場合、画像の隅に小さな <code>{component.pin-overlay-pill}</code> (「チェリー レッド」、「プレッピー ルック」、「アースシー スペース インスピレーション」) がオーバーレイされます。</li>
+<li><strong>モーダル スクリム</strong> — ログイン モーダルが開いたときに、ページ コンテンツ全体を覆う 50% の不透明度の暗いオーバーレイ。モーダル カードの下に 16 ピクセルのアンビエント シャドウが表示され、ビジュアルの上部に持ち上げられます。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 0ピクセル |フッター、プライマリ ナビゲーション、ページ セクション — すべて平らな構造面 |</p>
-<p>| `` | 8ピクセル |まれな中半径のサーフェス (編集ツールチップなど) |</p>
-<p>| `` | 16ピクセル |ボタン、入力、ピン カード、機能カード、カテゴリ タイル - 主要なコンポーネント半径 |</p>
-<p>| `` | 32ピクセル |大きなピン カード、モーダル カード - 「大きな」コンテンツ サーフェイスには控えめに使用 |</p>
-<p>| `` | 9999ピクセル |検索バー、フィルター チップ、ピン オーバーレイ ピル、アイコン円形ボタン、アバター |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.none}</code></td><td>0ピクセル</td><td>フッター、プライマリ ナビゲーション、ページ セクション — すべて平らな構造面</td></tr><tr><td><code>{rounded.sm}</code></td><td>8ピクセル</td><td>まれな中半径のサーフェス (編集ツールチップなど)</td></tr><tr><td><code>{rounded.md}</code></td><td>16ピクセル</td><td>ボタン、入力、ピン カード、機能カード、カテゴリ タイル - 主要なコンポーネント半径</td></tr><tr><td><code>{rounded.lg}</code></td><td>32ピクセル</td><td>大きなピン カード、モーダル カード - 「大きな」コンテンツ サーフェイスには控えめに使用</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>検索バー、フィルター チップ、ピン オーバーレイ ピル、アイコン円形ボタン、アバター</td></tr></tbody></table>
 <p>半径ボキャブラリーは基本的に 3 つの値です。ほとんどのものの場合は 16 ピクセル、大きなカードとモーダルの場合は 32 ピクセル、円形の要素の場合はピルです。角の鋭いボタンや角の鋭いピン カードはありません。</p>
 <h4 class="md-h4">写真の幾何学</h4>
 <ul>
-<li>**ピン画像:** 混合アスペクト比 — 正方形 (1:1)、縦長 (3:4、2:3、4:5)、珍しい風景 — 小さなタイルの `` (16 ピクセル) の隅と、大きなフィーチャ ピンの `` (32 ピクセル) 内で自然な比率で保存されます。</li>
-<li>**カテゴリ タイルのサムネイル:** 正方形 (1:1)、__CODEBCK_919___ の角。</li>
-<li>**アバター サークル:** ピン内アトリビューションおよびプロフィール チップの場合は `` で 32 ～ 48 ピクセル。</li>
-<li>**フィーチャー カードの画像:** 通常、ホームページ カテゴリ カードでは 4:5 の縦長で、写真がカードの最大 60% を占め、その下に見出しと CTA が重ねられます。</li>
+<li><strong>ピン画像:</strong> 混合アスペクト比 — 正方形 (1:1)、縦長 (3:4、2:3、4:5)、珍しい風景 — 小さなタイルの <code>{rounded.md}</code> (16 ピクセル) の隅と、大きなフィーチャ ピンの <code>{rounded.lg}</code> (32 ピクセル) 内で自然な比率で保存されます。</li>
+<li><strong>カテゴリ タイルのサムネイル:</strong> 正方形 (1:1)、<code>{rounded.md}</code> の角。</li>
+<li><strong>アバター サークル:</strong> ピン内アトリビューションおよびプロフィール チップの場合は <code>{rounded.full}</code> で 32 ～ 48 ピクセル。</li>
+<li><strong>フィーチャー カードの画像:</strong> 通常、ホームページ カテゴリ カードでは 4:5 の縦長で、写真がカードの最大 60% を占め、その下に見出しと CTA が重ねられます。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
-<p>> **システム ポリシーごとにホバー状態は文書化されていません**。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</p>
+<p>> <strong>システム ポリシーごとにホバー状態は文書化されていません</strong>。 各仕様はデフォルトとアクティブ/押下のみを対象としています。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — Pinterest のユニバーサル CTA</p>
+<p><strong><code>button-primary</code></strong> — Pinterest のユニバーサル CTA</p>
 <ul>
-<li>背景__CODEBCK_922___ (ピンタレストレッド)、テキスト__CODEBCK_923___、タイプ__CODEBCK_924___、パディング__CODEBCK_925___、高さ~40ピクセル、丸め__CODEBCK_926___ (16ピクセル)。</li>
+<li>背景<code>{colors.primary}</code> (ピンタレストレッド)、テキスト<code>{colors.on-primary}</code>、タイプ<code>{typography.button-md}</code>、パディング<code>6px 14px</code>、高さ~40ピクセル、丸め<code>{rounded.md}</code> (16ピクセル)。</li>
 <li>「サインアップ」、「Pinterest に無料で参加」、「始める」、つまりシステム内のすべてのサーフェスにわたるすべての主要アクションに使用されます。</li>
-<li>押された状態は__CODEBCK_927___にあります — バックグラウンドは__CODEBCK_928___ (``)に下がります。</li>
+<li>押された状態は<code>button-primary-pressed</code>にあります — バックグラウンドは<code>{colors.primary-pressed}</code> (<code>#cc001f</code>)に下がります。</li>
 </ul>
-<p>**`button-secondary`** — グレークリーム色の代替</p>
+<p><strong><code>button-secondary</code></strong> — グレークリーム色の代替</p>
 <ul>
-<li>背景__CODEBCK_931___ (``)、テキスト__CODEBCK_933___、タイプ__CODEBCK_934___、パディング__CODEBCK_935___、高さ ~40px、丸め__CODEBCK_936___.</li>
+<li>背景<code>{colors.secondary-bg}</code> (<code>#e5e5e0</code>)、テキスト<code>{colors.on-secondary}</code>、タイプ<code>{typography.button-md}</code>、パディング<code>6px 14px</code>、高さ ~40px、丸め<code>{rounded.md}</code>.</li>
 <li>「すでにアカウントを持っています」、「続行」、「キャンセル」 - 赤のプライマリとペアになった第 2 層のアクション。</li>
-<li>押された状態は__CODEBCK_937___にあります — バックグラウンドは__CODEBCK_938___に下がります。</li>
+<li>押された状態は<code>button-secondary-pressed</code>にあります — バックグラウンドは<code>{colors.secondary-pressed}</code>に下がります。</li>
 </ul>
-<p>_**`button-tertiary`** — ゴースト リンク</p>
+<p><strong><code>button-tertiary</code></strong> — ゴースト リンク</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_940___、タイプ__CODEBCK_941___、丸め__CODEBCK_942___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.button-md}</code>、丸め<code>{rounded.md}</code>.</li>
 <li>ダイアログ内の強調度の低いアクションに使用されます (小さな山形の付いた「ドキュメントを読む」、「詳細は→」)。</li>
 </ul>
-<p>**`button-icon-circular`** — 円形アイコン ボタン</p>
+<p><strong><code>button-icon-circular</code></strong> — 円形アイコン ボタン</p>
 <ul>
-<li>背景__CODEBCK_944___、アイコン__CODEBCK_945___、角丸__CODEBCK_946___、サイズ40px.</li>
+<li>背景<code>{colors.surface-card}</code>、アイコン<code>{colors.ink}</code>、角丸<code>{rounded.full}</code>、サイズ40px.</li>
 <li>カルーセル パドル、モーダル閉じるボタン、ピン画像内の小さなフローティング アクション ボタン。</li>
 </ul>
-<p>**`button-pill-on-image`** — 写真上の小さなオーバーレイ錠剤</p>
+<p><strong><code>button-pill-on-image</code></strong> — 写真上の小さなオーバーレイ錠剤</p>
 <ul>
-<li>背景__CODEBCK_948___、テキスト__CODEBCK_949___、入力__CODEBCK_950___、丸め__CODEBCK_951___、パディング__CODEBCK_952___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.button-md}</code>、丸め<code>{rounded.full}</code>、パディング<code>8px 14px</code>.</li>
 <li>シグネチャー「チェリー レッド」/「プレッピー ルック」/「素朴な空間のインスピレーション」オーバーレイ ピルは、カテゴリ タイルのピン画像の隅に固定されています。</li>
 </ul>
-<p>**`button-disabled`**</p>
+<p><strong><code>button-disabled</code></strong></p>
 <ul>
-<li>背景__CODEBCK_954___、テキスト__CODEBCK_955___ — フラットなソフトクリーム。</li>
+<li>背景<code>{colors.surface-card}</code>、テキスト<code>{colors.ash}</code> — フラットなソフトクリーム。</li>
 </ul>
 <h4 class="md-h4">フィルターとタブチップ</h4>
-<p>**`filter-chip`** + **`filter-chip-active`**</p>
+<p><strong><code>filter-chip</code></strong> + <strong><code>filter-chip-active</code></strong></p>
 <ul>
-<li>デフォルト: 背景__CODEBCK_958___、テキスト__CODEBCK_959___、入力__CODEBCK_960___、丸め__CODEBCK_961___、パディング__CODEBCK_962___.</li>
-<li>アクティブ: 背景__CODEBCK_963___、テキスト__CODEBCK_964___ — チップは選択時に完全に反転します。</li>
+<li>デフォルト: 背景<code>{colors.surface-card}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.button-md}</code>、丸め<code>{rounded.full}</code>、パディング<code>8px 16px</code>.</li>
+<li>アクティブ: 背景<code>{colors.ink}</code>、テキスト<code>{colors.on-dark}</code> — チップは選択時に完全に反転します。</li>
 <li>検索結果ページのフィルター ストリップ全体で使用されます (「ビューティー メイクアップ」、「口紅」、「エディトリアル メイクアップ」...)。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** + **`text-input-focused`**</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong></p>
 <ul>
-<li>デフォルト: 背景__CODEBCK_967___、テキスト__CODEBCK_968___、1ピクセル単色__CODEBCK_969___、タイプ__CODEBCK_970___、パディング__CODEBCK_971___、高さ~44ピクセル、丸め__CODEBCK_972___.</li>
-<li>フォーカス: 2 ピクセル `` 内側の境界線 + 4 ピクセル `` 外側の輪郭 — 特徴的なダブルリング フォーカス信号。</li>
+<li>デフォルト: 背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、1ピクセル単色<code>{colors.ash}</code>、タイプ<code>{typography.body-md}</code>、パディング<code>11px 15px</code>、高さ~44ピクセル、丸め<code>{rounded.md}</code>.</li>
+<li>フォーカス: 2 ピクセル <code>{colors.ink}</code> 内側の境界線 + 4 ピクセル <code>{colors.focus-outer}</code> 外側の輪郭 — 特徴的なダブルリング フォーカス信号。</li>
 <li>電子メール、パスワード、生年月日、国フィールドのログイン/サインアップ モーダル全体で使用されます。</li>
 </ul>
-<p>**`search-bar`** + **`search-bar-focused`**</p>
+<p><strong><code>search-bar</code></strong> + <strong><code>search-bar-focused</code></strong></p>
 <ul>
-<li>デフォルト: 背景__CODEBCK_977___、テキスト__CODEBCK_978___、タイプ__CODEBCK_979___、パディング__CODEBCK_980___、高さ ~48px、丸め__CODEBCK_981___.</li>
-<li>フォーカス: 同じサイズ、背景は 1 ピクセルの `` 境界線で `` に反転します。</li>
+<li>デフォルト: 背景<code>{colors.surface-card}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.body-md}</code>、パディング<code>11px 15px</code>、高さ ~48px、丸め<code>{rounded.full}</code>.</li>
+<li>フォーカス: 同じサイズ、背景は 1 ピクセルの <code>{colors.canvas}</code> 境界線で <code>{colors.ash}</code> に反転します。</li>
 <li>プライマリ ナビゲーションの中央に固定され、左端に拡大鏡のグリフが表示され、「アイデア、ファッションの検索...」プレースホルダーが表示されます。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`pin-card`** — 標準の石積みピン タイル</p>
+<p><strong><code>pin-card</code></strong> — 標準の石積みピン タイル</p>
 <ul>
-<li>コンテナ: 背景__CODEBCK_985___、角丸__CODEBCK_986___ (16px)、パディング0.</li>
-<li>レイアウト: 内部パディングのない、カードの自然なアスペクト比のフルブリード画像。 オプションの `` が画像の 1 隅に固定され、オプションの 32 ピクセルの円形アバターが `` のプロファイル名とともに左下にオーバーレイされます。</li>
+<li>コンテナ: 背景<code>{colors.surface-card}</code>、角丸<code>{rounded.md}</code> (16px)、パディング0.</li>
+<li>レイアウト: 内部パディングのない、カードの自然なアスペクト比のフルブリード画像。 オプションの <code>{component.pin-overlay-pill}</code> が画像の 1 隅に固定され、オプションの 32 ピクセルの円形アバターが <code>{typography.body-sm-strong}</code> のプロファイル名とともに左下にオーバーレイされます。</li>
 </ul>
-<p>**`pin-card-large`** — ホームページ機能ピン</p>
+<p><strong><code>pin-card-large</code></strong> — ホームページ機能ピン</p>
 <ul>
-<li>_`pin-card` と同じですが、丸みを帯びた `` (32 ピクセル) — ホームページの特集行を固定する大きな編集ピンに使用されます。</li>
+<li>_<code>pin-card</code> と同じですが、丸みを帯びた <code>{rounded.lg}</code> (32 ピクセル) — ホームページの特集行を固定する大きな編集ピンに使用されます。</li>
 </ul>
-<p>**`pin-overlay-pill`** — ピン画像に固定されたチップ</p>
+<p><strong><code>pin-overlay-pill</code></strong> — ピン画像に固定されたチップ</p>
 <ul>
-<li>背景__CODEBCK_993___、テキスト__CODEBCK_994___、入力__CODEBCK_995___、丸め__CODEBCK_996___、パディング__CODEBCK_997___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.button-sm}</code>、丸め<code>{rounded.full}</code>、パディング<code>6px 12px</code>.</li>
 <li>ピンの左下隅または左上隅に、ピンが検索に一致した場合に表示される検索語ラベル (「チェリー レッド」、「プレッピー ルック」、「アースシー スペース インスピレーション」) を表示します。</li>
 </ul>
-<p>**`category-tile`**</p>
+<p><strong><code>category-tile</code></strong></p>
 <ul>
-<li>背景__CODEBCK_999___、角丸__CODEBCK_1000___、パディング16ピクセル。</li>
-<li>ホームページの「お気に入りのアイデアを実現する」セクション内の小さなカテゴリのサムネイルの 3 つまたは 4 つのグリッド。各タイルには、カテゴリ アイコンまたは構成写真と、__CODEBCK_1001___.</li> の短いラベルが含まれています。
+<li>背景<code>{colors.surface-card}</code>、角丸<code>{rounded.md}</code>、パディング16ピクセル。</li>
+<li>ホームページの「お気に入りのアイデアを実現する」セクション内の小さなカテゴリのサムネイルの 3 つまたは 4 つのグリッド。各タイルには、カテゴリ アイコンまたは構成写真と、<code>{typography.body-strong}</code>. の短いラベルが含まれています。
+</li></ul>
+<p><strong><code>feature-card</code></strong> + <strong><code>feature-card-soft</code></strong></p>
+<ul>
+<li>標準: 背景<code>{colors.canvas}</code>、角丸<code>{rounded.md}</code>、パディング32ピクセル。 4:5 の縦長のピン画像 (左または右) を <code>{typography.heading-xl}</code> 見出し + 本文 + <code>{component.button-primary}</code> 赤の CTA と組み合わせます。</li>
+<li>ソフト: 背景<code>{colors.surface-card}</code>、コンテンツを分割するためにクリーム色の表面が必要な交互行バリアント用。</li>
 </ul>
-<p>_**`feature-card`** + **`feature-card-soft`**</p>
+<p><strong><code>modal-card</code></strong> — ログイン/サインアップ オーバーレイ</p>
 <ul>
-<li>標準: 背景__CODEBCK_1004___、角丸__CODEBCK_1005___、パディング32ピクセル。 4:5 の縦長のピン画像 (左または右) を `` 見出し + 本文 + `` 赤の CTA と組み合わせます。</li>
-<li>ソフト: 背景__CODEBCK_1008___、コンテンツを分割するためにクリーム色の表面が必要な交互行バリアント用。</li>
-</ul>
-<p>**`modal-card`** — ログイン/サインアップ オーバーレイ</p>
-<ul>
-<li>背景__CODEBCK_1010___、角丸__CODEBCK_1011___ (32ピクセル)、パディング32ピクセル。</li>
-<li>レイアウト: `` (「Pinterest へようこそ」) のタイトル、__CODEBCK_1013___ のサブタイトル、積み重ねられた `` フィールド (電子メール、パスワード、生年月日、国)、主 `` 「続行」、小さな「すでにメンバーですか? ログイン」リンク以下。</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code> (32ピクセル)、パディング32ピクセル。</li>
+<li>レイアウト: <code>{typography.heading-lg}</code> (「Pinterest へようこそ」) のタイトル、<code>{typography.body-md}</code> のサブタイトル、積み重ねられた <code>{component.text-input}</code> フィールド (電子メール、パスワード、生年月日、国)、主 <code>{component.button-primary}</code> 「続行」、小さな「すでにメンバーですか? ログイン」リンク以下。</li>
 <li>ページ コンテンツ全体を 16 ピクセルのアンビエント シャドウで覆う、不透明度 50% のスクリム上に浮かび上がります。</li>
 </ul>
-<p>**`hero-cta-strip`** — `create.pinterest.com`</p> の暗い CTA ストリップ
+<p><strong><code>hero-cta-strip</code></strong> — <code>create.pinterest.com</code></p> の暗い CTA ストリップ
 <ul>
-<li>背景__CODEBCK_1018___、テキスト__CODEBCK_1019___、入力__CODEBCK_1020___、パディング__CODEBCK_1021___、丸め__CODEBCK_1022___.</li>
-<li>クリエイター マーケティング ページの上部にあり、右側に `` 赤い CTA が 1 つあります。</li>
+<li>背景<code>{colors.surface-dark}</code>、テキスト<code>{colors.on-dark}</code>、入力<code>{typography.heading-xl}</code>、パディング<code>48px 32px</code>、丸め<code>{rounded.none}</code>.</li>
+<li>クリエイター マーケティング ページの上部にあり、右側に <code>{component.button-primary}</code> 赤い CTA が 1 つあります。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`primary-nav`**</p>
+<p><strong><code>primary-nav</code></strong></p>
 <ul>
-<li>背景__CODEBCK_1025___、テキスト__CODEBCK_1026___、高さ~64px、タイプ__CODEBCK_1027___、丸め__CODEBCK_1028___、内部ページに1ピクセル__CODEBCK_1029___の下部ルールあり(ホームヒーローにはルールなし)。</li>
-<li>レイアウト (デスクトップ ホーム): 左側に Pinterest の赤いワードマーク + 「探索」リンク、中央に ``、右側のクラスター (「概要 / ビジネス / 作成 / ログイン」 + 常に赤色の `` 「サインアップ」CTA)。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、高さ~64px、タイプ<code>{typography.body-strong}</code>、丸め<code>{rounded.none}</code>、内部ページに1ピクセル<code>{colors.hairline}</code>の下部ルールあり(ホームヒーローにはルールなし)。</li>
+<li>レイアウト (デスクトップ ホーム): 左側に Pinterest の赤いワードマーク + 「探索」リンク、中央に <code>{component.search-bar}</code>、右側のクラスター (「概要 / ビジネス / 作成 / ログイン」 + 常に赤色の <code>{component.button-primary}</code> 「サインアップ」CTA)。</li>
 <li>_レイアウト (検索結果): 左側に Pinterest の赤い P ロゴ、アクティブなクエリを含む中央の検索バー、右側のクラスター (「ログイン」 + 赤いサインアップ ボタン)。</li>
 </ul>
-<p>**トップナビゲーション (モバイル)**</p>
+<p><strong>トップナビゲーション (モバイル)</strong></p>
 <ul>
 <li>左側にハンバーガー メニュー アイコン、中央に P ロゴ、右側に検索グリフ + サインアップ CTA。 検索バーは拡大鏡アイコンに折りたたまれ、タップすると全幅に広がります。</li>
 </ul>
 <h4 class="md-h4">フッター</h4>
-<p>**`footer-section`**</p>
+<p><strong><code>footer-section</code></strong></p>
 <ul>
-<li>背景__CODEBCK_1033___、__CODEBCK_1035___内のテキスト__CODEBCK_1034___、パディング__CODEBCK_1036___、丸め__CODEBCK_1037___、1ピクセル__CODEBCK_1038___のトップルール。</li>
-<li>レイアウト: 4 列のリンク グリッド (アプリの入手 — iOS / Android · クイック リンク — 探索 / ショップ / ユーザー / コレクション / ショッピング · Pinterest for · 概要 — プライバシー / 利用規約 / ヘルプ センター) `` に列ヘッダーがあり、__CODEBCK_1040___ ``.</li> にリンク リストがあります。
-<li>下の行: Pinterest の赤いワードマーク + `` の「© 2026 Pinterest」 ``.</li>
+<li>背景<code>{colors.canvas}</code>、<code>{colors.mute}</code>内のテキスト<code>{typography.body-sm}</code>、パディング<code>32px 24px</code>、丸め<code>{rounded.none}</code>、1ピクセル<code>{colors.hairline}</code>のトップルール。</li>
+<li>レイアウト: 4 列のリンク グリッド (アプリの入手 — iOS / Android · クイック リンク — 探索 / ショップ / ユーザー / コレクション / ショッピング · Pinterest for · 概要 — プライバシー / 利用規約 / ヘルプ センター) <code>{typography.body-sm-strong}</code> に列ヘッダーがあり、<code>{typography.body-sm}</code> <code>{colors.mute}</code>.</li> にリンク リストがあります。
+<li>下の行: Pinterest の赤いワードマーク + <code>{typography.caption-sm}</code> の「© 2026 Pinterest」 <code>{colors.mute}</code>.</li>
 </ul>
 <h4 class="md-h4">インライン</h4>
-<p>**`link-inline`** — 本文散文アンカー リンク</p>
+<p><strong><code>link-inline</code></strong> — 本文散文アンカー リンク</p>
 <ul>
-<li>`` デフォルトでは下線のないテキスト。 Pinterest のクロム上のブランドレッドを超える唯一の「色」です。黒に近い温かみのある色合いで、色のコントラストを付けずにリンクと本文を区別するためにインラインで使用されています。</li>
+<li><code>{colors.ink-soft}</code> デフォルトでは下線のないテキスト。 Pinterest のクロム上のブランドレッドを超える唯一の「色」です。黒に近い温かみのある色合いで、色のコントラストを付けずにリンクと本文を区別するためにインラインで使用されています。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_1046___ (Pinterest Red) は、プライマリ CTA、アクティブ タブ インジケーター、およびブランド ワードマークのみに予約してください。決して装飾的なものではありません。</li>
-<li>すべてのインタラクティブ要素と標準カードで `` (16 ピクセル) を使用します。大きな PIN カードとモーダル用に `` (32 ピクセル) を予約します。 `` は円形要素 (検索バー、チップ、アバター) 用に予約してください。</li>
-<li>すべてのピン画像を__CODEBCK_1050___内に内部パディングなしでステージングします。写真はカードです。</li>
-<li>コンテンツ セクションを `` (64 ピクセル) のリズムでスタックします。画像が効果的に触れるようにピン グリッドを `` (8px) の溝に締めます。</li>
-<li>__CODEBCK_1053___ を使用して、カテゴリ タイルのピン写真の隅に検索語タグを固定します。これは、システムの特徴的な装飾ジェスチャーです。</li>
-<li>色の濃淡ではなく、フォントの太さ (400 → 600 → 700) とサイズから階層を構築します。セクションのコンテキストに関係なく、本文は__CODEBCK_1054___のままです。</li>
-<li>_`` と `` に -1.2 ピクセルの文字間隔を適用します。ネガティブ トラッキングはブランド ボイスの一部です。</li>
+<li><code>{colors.primary}</code> (Pinterest Red) は、プライマリ CTA、アクティブ タブ インジケーター、およびブランド ワードマークのみに予約してください。決して装飾的なものではありません。</li>
+<li>すべてのインタラクティブ要素と標準カードで <code>{rounded.md}</code> (16 ピクセル) を使用します。大きな PIN カードとモーダル用に <code>{rounded.lg}</code> (32 ピクセル) を予約します。 <code>{rounded.full}</code> は円形要素 (検索バー、チップ、アバター) 用に予約してください。</li>
+<li>すべてのピン画像を<code>{component.pin-card}</code>内に内部パディングなしでステージングします。写真はカードです。</li>
+<li>コンテンツ セクションを <code>{spacing.section}</code> (64 ピクセル) のリズムでスタックします。画像が効果的に触れるようにピン グリッドを <code>{spacing.sm}</code> (8px) の溝に締めます。</li>
+<li><code>{component.pin-overlay-pill}</code> を使用して、カテゴリ タイルのピン写真の隅に検索語タグを固定します。これは、システムの特徴的な装飾ジェスチャーです。</li>
+<li>色の濃淡ではなく、フォントの太さ (400 → 600 → 700) とサイズから階層を構築します。セクションのコンテキストに関係なく、本文は<code>{colors.body}</code>のままです。</li>
+<li>_<code>{typography.display-xl}</code> と <code>{typography.heading-xl}</code> に -1.2 ピクセルの文字間隔を適用します。ネガティブ トラッキングはブランド ボイスの一部です。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
-<li>角の鋭いボタンやカードは使用しないでください。システムには `` インタラクティブな要素がありません。</li>
-<li>カードにドロップ シャドウを導入しないでください。システム内の唯一のシャドウは、__CODEBCK_1058___.</li> の下の 16 ピクセルのアンビエントです。
-<li>__CODEBCK_1059___ を内部的にパディングしないでください。画像はフルブリードです。メタデータは、画像の下ではなく、オーバーレイ ピルとして画像の上に配置されます。</li>
-<li>__CODEBCK_1060___ を別の赤色に置き換えないでください。ブランドの赤は正確です — ``.</li>
-<li>__CODEBCK_1062___ (本文と散文のリンクの色合い) をインライン本文アンカー リンクの外側で使用しないでください。クロム色ではありません。</li>
+<li>角の鋭いボタンやカードは使用しないでください。システムには <code>{rounded.none}</code> インタラクティブな要素がありません。</li>
+<li>カードにドロップ シャドウを導入しないでください。システム内の唯一のシャドウは、<code>{component.modal-card}</code>.</li> の下の 16 ピクセルのアンビエントです。
+<li><code>{component.pin-card}</code> を内部的にパディングしないでください。画像はフルブリードです。メタデータは、画像の下ではなく、オーバーレイ ピルとして画像の上に配置されます。</li>
+<li><code>{colors.primary}</code> を別の赤色に置き換えないでください。ブランドの赤は正確です — <code>#e60023</code>.</li>
+<li><code>{colors.ink-soft}</code> (本文と散文のリンクの色合い) をインライン本文アンカー リンクの外側で使用しないでください。クロム色ではありません。</li>
 <li>16 ピクセルから 32 ピクセルまでの 3 番目の半径値を導入しないでください。 システムは間に何も介さずに md から lg に直接ジャンプします。</li>
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|ウルトラワイド | 1920px以上 |ピングリッドは 5 ～ 6 列に拡張されます。コンテンツの最大幅は ~1280px に保たれます |</p>
-<p>|デスクトップ-大 | 1440ピクセル |デフォルト — 4 列のピン グリッド、完全なプライマリ ナビゲーション |</p>
-<p>|デスクトップ | 1280ピクセル |外側の側溝を狭くした同じレイアウト |</p>
-<p>|デスクトップ-小型 | 1024ピクセル |ピングリッドは 3 列に折りたたまれます。サブナビゲーションは水平のまま |</p>
-<p>|タブレット | 768ピクセル |ピングリッドは 2 列に折りたたまれます。プライマリナビゲーションはハンバーガードロワーになります。検索バーがアイコンのみになります |</p>
-<p>|モバイル | 480ピクセル |単一列ピングリッド。ヒーロー `` 70 ピクセル → ~44 ピクセル |</p>
-<p>|モバイルナロー | 320ピクセル | Hero はさらに 36 ピクセルまでスケールします。セクションのパディングが 32 ピクセルに狭くなります |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ウルトラワイド</td><td>1920px以上</td><td>ピングリッドは 5 ～ 6 列に拡張されます。コンテンツの最大幅は ~1280px に保たれます</td></tr><tr><td>デスクトップ-大</td><td>1440ピクセル</td><td>デフォルト — 4 列のピン グリッド、完全なプライマリ ナビゲーション</td></tr><tr><td>デスクトップ</td><td>1280ピクセル</td><td>外側の側溝を狭くした同じレイアウト</td></tr><tr><td>デスクトップ-小型</td><td>1024ピクセル</td><td>ピングリッドは 3 列に折りたたまれます。サブナビゲーションは水平のまま</td></tr><tr><td>タブレット</td><td>768ピクセル</td><td>ピングリッドは 2 列に折りたたまれます。プライマリナビゲーションはハンバーガードロワーになります。検索バーがアイコンのみになります</td></tr><tr><td>モバイル</td><td>480ピクセル</td><td>単一列ピングリッド。ヒーロー <code>{typography.display-xl}</code> 70 ピクセル → ~44 ピクセル</td></tr><tr><td>モバイルナロー</td><td>320ピクセル</td><td>Hero はさらに 36 ピクセルまでスケールします。セクションのパディングが 32 ピクセルに狭くなります</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット_</h4>
-<p>_すべてのインタラクティブ要素は WCAG AA (≥ 44×44px) を満たしています。 `` と `` は、高さ約 40 ピクセル、水平方向のパディングが 14 ピクセル (実質的に約 40×80 ピクセルでタップ可能) に配置されます。 `` は 48 ピクセルにあります。 `` は 44 ピクセルにあります。 `` は、高さ約 36 ～ 40 ピクセル、パディング 16 ピクセルです。インライン パディングを介してタップ可能な 44 ピクセルまで拡張されます。 `` は正確に 40×40 で、親内のヒット ターゲット パディングが 48×48 に拡張されています。</p>
+<p>_すべてのインタラクティブ要素は WCAG AA (≥ 44×44px) を満たしています。 <code>{component.button-primary}</code> と <code>{component.button-secondary}</code> は、高さ約 40 ピクセル、水平方向のパディングが 14 ピクセル (実質的に約 40×80 ピクセルでタップ可能) に配置されます。 <code>{component.search-bar}</code> は 48 ピクセルにあります。 <code>{component.text-input}</code> は 44 ピクセルにあります。 <code>{component.filter-chip}</code> は、高さ約 36 ～ 40 ピクセル、パディング 16 ピクセルです。インライン パディングを介してタップ可能な 44 ピクセルまで拡張されます。 <code>{component.button-icon-circular}</code> は正確に 40×40 で、親内のヒット ターゲット パディングが 48×48 に拡張されています。</p>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**プライマリ ナビゲーション:** デスクトップ水平クラスター → 768 ピクセルのタブレット ハンバーガー ドロワー。赤いサインアップ CTA は、すべてのブレークポイントで表示されたままになります。</li>
-<li>**検索バー:** デスクトップ中央 (幅約 480 ピクセル) → タブレット圧縮 (約 320 ピクセル) → モバイルは拡大鏡アイコンに折りたたまれ、タップすると全幅のオーバーレイに展開されます。</li>
-<li>**ピン石積みグリッド:** 1920、1024、768、および 480 ピクセルで 5/6 アップ → 4 アップ → 3 アップ → 2 アップ → 1 アップ。モバイルではとじしろが 8 ピクセルから 6 ピクセルに減少します。</li>
-<li>**ホーム機能行:** デスクトップの左右交互の 2 列 → タブレットの垂直スタック (画像の上にテキストが表示) → モバイルの 1 列 (フルブリード画像)。</li>
-<li>**モーダル:** デスクトップ中央の最大 480 ピクセル幅のカード → 丸みを帯びたモバイル全幅シート `` 上部のみと下部にアンカーされた CTA。</li>
-<li>**セクション パディング:** `` (64 ピクセル) デスクトップ → 48 ピクセル タブレット → 32 ピクセル モバイル。</li>
-<li>**ヒーローの見出し:** デスクトップでは `` (70 ピクセル)、ブレークポイント スタックを 56 ピクセル / 44 ピクセル / 36 ピクセル縮小します。</li>
-<li>**フッター:** 4 アップのリンク列 → タブレットでは 2 アップ → モバイルでは完全なアコーディオン (各ヘッダーはタップして展開する行になります)。</li>
+<li><strong>プライマリ ナビゲーション:</strong> デスクトップ水平クラスター → 768 ピクセルのタブレット ハンバーガー ドロワー。赤いサインアップ CTA は、すべてのブレークポイントで表示されたままになります。</li>
+<li><strong>検索バー:</strong> デスクトップ中央 (幅約 480 ピクセル) → タブレット圧縮 (約 320 ピクセル) → モバイルは拡大鏡アイコンに折りたたまれ、タップすると全幅のオーバーレイに展開されます。</li>
+<li><strong>ピン石積みグリッド:</strong> 1920、1024、768、および 480 ピクセルで 5/6 アップ → 4 アップ → 3 アップ → 2 アップ → 1 アップ。モバイルではとじしろが 8 ピクセルから 6 ピクセルに減少します。</li>
+<li><strong>ホーム機能行:</strong> デスクトップの左右交互の 2 列 → タブレットの垂直スタック (画像の上にテキストが表示) → モバイルの 1 列 (フルブリード画像)。</li>
+<li><strong>モーダル:</strong> デスクトップ中央の最大 480 ピクセル幅のカード → 丸みを帯びたモバイル全幅シート <code>{rounded.lg}</code> 上部のみと下部にアンカーされた CTA。</li>
+<li><strong>セクション パディング:</strong> <code>{spacing.section}</code> (64 ピクセル) デスクトップ → 48 ピクセル タブレット → 32 ピクセル モバイル。</li>
+<li><strong>ヒーローの見出し:</strong> デスクトップでは <code>{typography.display-xl}</code> (70 ピクセル)、ブレークポイント スタックを 56 ピクセル / 44 ピクセル / 36 ピクセル縮小します。</li>
+<li><strong>フッター:</strong> 4 アップのリンク列 → タブレットでは 2 アップ → モバイルでは完全なアコーディオン (各ヘッダーはタップして展開する行になります)。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -575,20 +546,20 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに焦点を当てます。 YAML エントリを取得し、すべてのプロパティが解決されることを確認します。</p>
-<p>2. コンポーネント名とトークンを直接参照します (``、__CODEBCK_1074___、__CODEBCK_1075___) - 言い換えはしないでください。</p>
-<p>3.編集後に__CODEBCK_1076___を実行します — `broken-ref`、__CODEBCK_1078___、__CODEBCK_1079___の警告フラグが自動的に発行されます。</p>
-<p>4.新しいバリアントを個別のコンポーネント エントリとして追加します (`-pressed`、__CODEBCK_1081___、__CODEBCK_1082___)。散文の中に埋め込まないでください。</p>
-<p>5.デフォルトの本文は `` です。強調したい場合は、__CODEBCK_1084___ に手を伸ばしてください。 `` はページのトップのヒーロー見出し専用に予約してください。</p>
-<p>6. `` は少なくしてください。Pinterest レッドの CTA は 1 つのフォールドにつき最大 1 つまでにしてください (ナビゲーション、ヒーロー、フィーチャーカードの CTA を合わせて数えます)。</p>
+<p>2. コンポーネント名とトークンを直接参照します (<code>{colors.primary}</code>、<code>{component.button-primary-pressed}</code>、<code>{rounded.md}</code>) - 言い換えはしないでください。</p>
+<p>3.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行します — <code>broken-ref</code>、<code>contrast-ratio</code>、<code>orphaned-tokens</code>の警告フラグが自動的に発行されます。</p>
+<p>4.新しいバリアントを個別のコンポーネント エントリとして追加します (<code>-pressed</code>、<code>-disabled</code>、<code>-focused</code>)。散文の中に埋め込まないでください。</p>
+<p>5.デフォルトの本文は <code>{typography.body-md}</code> です。強調したい場合は、<code>{typography.body-strong}</code> に手を伸ばしてください。 <code>{typography.display-xl}</code> はページのトップのヒーロー見出し専用に予約してください。</p>
+<p>6. <code>{colors.primary}</code> は少なくしてください。Pinterest レッドの CTA は 1 つのフォールドにつき最大 1 つまでにしてください (ナビゲーション、ヒーロー、フィーチャーカードの CTA を合わせて数えます)。</p>
 <p>7。新しいコンポーネントを導入するときは、新しいトークンを追加する前に、既存のピンカード + 16 ピクセル半径 + クリーム面のボキャブラリで表現できるかどうかを検討してください。このシステムの強みは、新しいシステムがほとんど必要ないことです。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
-<li>**モバイルのスクリーンショットはキャプチャされません** — 応答動作は、デスクトップの証拠と文書化されたブレークポイント スタックから Pinterest の既知のモバイル パターン (ハンバーガー ドロワー、単一列グリッド、ヒーロー ダウンスケール) を合成します。</li>
-<li>**ホバー状態はシステム ポリシーによって文書化されていません**。</li>
-<li>**ピンの詳細のクローズアップ (単一ピンのオーバーレイ)** はキャプチャされたセットには含まれていません。製品内のピンの詳細ビュー (コメント、関連ピン、保存ボード ピッカー付き) には、ここに記載されていないコンポーネントが導入されている可能性があります。</li>
-<li>**認証されたクロム** (ログインしたホーム フィード、ボード ページ、プロフィール ページ) はキャプチャされたページには含まれていません。キャプチャされたサーフェスは、ログアウトされたマーケティングおよび検索エクスペリエンスです。</li>
-<li>**Pinterest モバイル アプリの画面** はここに記載されているシステムには含まれていません。これはウェブ専用のクロムです。</li>
-<li>**フォーム検証の状態** (成功/エラーのインライン メッセージ) は文書化されていません。フォーカスされた状態フィールドのみがキャプチャされます。</li>
+<li><strong>モバイルのスクリーンショットはキャプチャされません</strong> — 応答動作は、デスクトップの証拠と文書化されたブレークポイント スタックから Pinterest の既知のモバイル パターン (ハンバーガー ドロワー、単一列グリッド、ヒーロー ダウンスケール) を合成します。</li>
+<li><strong>ホバー状態はシステム ポリシーによって文書化されていません</strong>。</li>
+<li><strong>ピンの詳細のクローズアップ (単一ピンのオーバーレイ)</strong> はキャプチャされたセットには含まれていません。製品内のピンの詳細ビュー (コメント、関連ピン、保存ボード ピッカー付き) には、ここに記載されていないコンポーネントが導入されている可能性があります。</li>
+<li><strong>認証されたクロム</strong> (ログインしたホーム フィード、ボード ページ、プロフィール ページ) はキャプチャされたページには含まれていません。キャプチャされたサーフェスは、ログアウトされたマーケティングおよび検索エクスペリエンスです。</li>
+<li><strong>Pinterest モバイル アプリの画面</strong> はここに記載されているシステムには含まれていません。これはウェブ専用のクロムです。</li>
+<li><strong>フォーム検証の状態</strong> (成功/エラーのインライン メッセージ) は文書化されていません。フォーカスされた状態フィールドのみがキャプチャされます。</li>
 </ul></div>
   </div>
 </section>
@@ -598,10 +569,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Industry Context</h3>
     <p>In the landscape of modern digital products, Pinterest's design system stands out for its distinctive visual identity. Compared to peers, Pinterest invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
-    <h3 class="md-h3">Industry Context</h3>
-    <p>In the landscape of modern digital products, Pinterest's design system stands out for its distinctive visual identity. Compared to peers, Pinterest invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
-    <h3 class="md-h3">Industry Context</h3>
-    <p>In the landscape of modern digital products, Pinterest's design system stands out for its distinctive visual identity. Compared to peers, Pinterest invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/spacex">Spacex Design System</a></li>
@@ -609,7 +578,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/uber">Uber Design System</a></li>
     <li><a href="/ja/companies/apple">Apple Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -632,8 +601,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Pinterest", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Pinterest에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Pinterestへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -662,8 +631,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

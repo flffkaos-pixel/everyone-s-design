@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>SpaceX Design System</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Spasex&#x27;s design language — a mission-oriented aerospace brand built on pure black canvas, full-bleed photographic and video heroes of rockets and Mars landscapes, and uppercase D-DIN display type set in tight vertical leading. UI chrome is intentionally minimal a single ghost outlined pill button per band, all-caps eyebrow microtext, and a fixed top nav over photograp" data-ko="Spasex의 디자인 언어에 대한 영감을 받은 해석 - 순수한 검정색 캔버스, 로켓과 화성 풍경의 풀 블리드 사진 및 비디오 영웅, 꽉 수직으로 설정된 대문자 D-DIN 디스플레이 유형을 바탕으로 구축된 임무 지향 항공우주 브랜드입니다. UI 크롬은 의도적으로 밴드당 하나의 유령 윤곽선 알약 버튼, 모두 대문자로 된 눈썹 마이크로 텍스트 및 사진 위에 고정된 상단 탐색 기능을 최소화합니다. 시스템은 검은색, 흰색, 이미지 자체 등 명백히 엄격합니다." data-ja="Spasex のデザイン言語をインスピレーションを得て解釈したものです。ミッション志向の航空宇宙ブランドは、真っ黒のキャンバス、ロケットや火星の風景のフルブリードの写真とビデオのヒーロー、そして垂直方向にしっかりと配置された大文字の D-DIN ディスプレイ タイプで構築されています。 UI クロムは、バンドごとに 1 つのゴーストの輪郭を描いたピル ボタン、すべて大文字の眉マイクロテキスト、および写真上の固定トップ ナビゲーションを意図的に最小限に抑えています。このシステムは悪びれることなく厳格で、黒、白、そして画像そのものが特徴的です。">An inspired interpretation of Spasex&#x27;s design language — a mission-oriented aerospace brand built on pure black canvas, full-bleed photographic and video heroes of rockets and Mars landscapes, and uppercase D-DIN display type set in tight vertical leading. UI chrome is intentionally minimal a single ghost outlined pill button per band, all-caps eyebrow microtext, and a fixed top nav over photograp</p>
+    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Spasex&#x27;s design language — a mission-oriented aerospace brand built on pure black canvas, full-bleed photographic and video heroes of rockets and Mars landscapes, and uppercase D-DIN display type set in tight vertical leading." data-ko="Spasex의 디자인 언어에 대한 영감을 받은 해석 - 순수한 검정색 캔버스, 로켓과 화성 풍경의 풀 블리드 사진 및 비디오 영웅, 꽉 수직으로 설정된 대문자 D-DIN 디스플레이 유형을 바탕으로 구축된 임무 지향 항공우주 브랜드입니다. UI 크롬은 의도적으로 밴드당 하나의 유령 윤곽선 알약 버튼, 모두 대문자로 된 눈썹 마이크로 텍스트 및 사진 위에 고정된 상단 탐색 기능을 최소화합니다. 시스템은 검은색, 흰색, 이미지 자체 등 명백히 엄격합니다." data-ja="Spasex のデザイン言語をインスピレーションを得て解釈したものです。ミッション志向の航空宇宙ブランドは、真っ黒のキャンバス、ロケットや火星の風景のフルブリードの写真とビデオのヒーロー、そして垂直方向にしっかりと配置された大文字の D-DIN ディスプレイ タイプで構築されています。 UI クロムは、バンドごとに 1 つのゴーストの輪郭を描いたピル ボタン、すべて大文字の眉マイクロテキスト、および写真上の固定トップ ナビゲーションを意図的に最小限に抑えています。このシステムは悪びれることなく厳格で、黒、白、そして画像そのものが特徴的です。">An inspired interpretation of Spasex's design language — a mission-oriented aerospace brand built on pure black canvas, full-bleed photographic and video heroes of rockets and Mars landscapes, and uppercase D-DIN display type set in tight vertical leading.</p>
   </div>
 </header>
 
@@ -277,75 +282,66 @@ footer a:hover{color:var(--text)}
   <h2 data-lang="design_philosophy">Design Philosophy</h2>
   <div class="body-section" data-lang-body>
     <div data-lang-body-en><h3 class="md-h3">Overview</h3>
-<p>Spasex&#x27;s design language is an exercise in negation: pure black canvas, white display type set in tight vertical leading and uppercase, full-bleed photography or autoplaying rocket-launch video as the only chrome. There is no brand color beyond black-and-white; there are no decorative shapes; there are no card grids or pricing tables on the marketing pages. Every band is a single full-viewport photograph or video paired with one all-caps headline at `{typography.display-xxl}` (80px D-DIN-Bold) and one ghost-outlined pill CTA. The composition is closer to a film title card than a SaaS landing page.</p>
-<p>The brand&#x27;s depth is photographic. Mars landscapes, rocket exhaust plumes, the F9 booster on a launchpad at sunset — these are the design system. Type sits over them at high opacity with no scrim, no gradient overlay; the photographs are graded so the type lands cleanly. When type does need a background, it sits on `{colors.canvas-night-soft}` (a barely-lifted near-black) with a 1px hairline in `{colors.hairline-on-dark}`.</p>
-<p>Typography splits between **D-DIN-Bold** for display tiers (uppercase, tight tracking, condensed feel) and **D-DIN** regular for body and button labels. There is no third family — even pricing on the shop site uses the same two cuts. The display sizes are unusually tight in vertical leading (0.95–1.25) and unusually loose in horizontal tracking (1.6px positive at 80px) — the brand feels engineered rather than designed.</p>
-<p>**Key Characteristics:**</p>
+<p>Spasex&#x27;s design language is an exercise in negation: pure black canvas, white display type set in tight vertical leading and uppercase, full-bleed photography or autoplaying rocket-launch video as the only chrome. There is no brand color beyond black-and-white; there are no decorative shapes; there are no card grids or pricing tables on the marketing pages. Every band is a single full-viewport photograph or video paired with one all-caps headline at <code>{typography.display-xxl}</code> (80px D-DIN-Bold) and one ghost-outlined pill CTA. The composition is closer to a film title card than a SaaS landing page.</p>
+<p>The brand&#x27;s depth is photographic. Mars landscapes, rocket exhaust plumes, the F9 booster on a launchpad at sunset — these are the design system. Type sits over them at high opacity with no scrim, no gradient overlay; the photographs are graded so the type lands cleanly. When type does need a background, it sits on <code>{colors.canvas-night-soft}</code> (a barely-lifted near-black) with a 1px hairline in <code>{colors.hairline-on-dark}</code>.</p>
+<p>Typography splits between <strong>D-DIN-Bold</strong> for display tiers (uppercase, tight tracking, condensed feel) and <strong>D-DIN</strong> regular for body and button labels. There is no third family — even pricing on the shop site uses the same two cuts. The display sizes are unusually tight in vertical leading (0.95–1.25) and unusually loose in horizontal tracking (1.6px positive at 80px) — the brand feels engineered rather than designed.</p>
+<p><strong>Key Characteristics:</strong></p>
 <ul>
-<li>Single canvas: pure `{colors.canvas-night}` (`#000000`) for marketing; `{colors.canvas-light}` only on the shop site.</li>
+<li>Single canvas: pure <code>{colors.canvas-night}</code> (<code>#000000</code>) for marketing; <code>{colors.canvas-light}</code> only on the shop site.</li>
 <li>Display tier in uppercase D-DIN-Bold with positive horizontal tracking (1.6px at 80px) — the brand&#x27;s typographic signature.</li>
 <li>Full-bleed photography or autoplaying video as the dominant decorative element; type sits directly on imagery with no scrim.</li>
-<li>Single ghost-outlined pill CTA per band, at `{rounded.pill}` 32px radius — never filled, never accent-colored.</li>
-<li>All-caps eyebrow microtext (`{typography.micro-cap}` and `{typography.button-cap}`) with positive 0.96–1.17px tracking — every chrome element shouts in caps.</li>
+<li>Single ghost-outlined pill CTA per band, at <code>{rounded.pill}</code> 32px radius — never filled, never accent-colored.</li>
+<li>All-caps eyebrow microtext (<code>{typography.micro-cap}</code> and <code>{typography.button-cap}</code>) with positive 0.96–1.17px tracking — every chrome element shouts in caps.</li>
 <li>Fixed top nav overlaid on photography — no opaque background, just white-on-image.</li>
 <li>Tight 0.95 line-height on the 80px display — vertical compression is the engineering aesthetic.</li>
 </ul>
 <h3 class="md-h3">Colors</h3>
-<p>&gt; **Source pages:** home (`/`), `/shop`, `/vehicles/starship`, `/humanspaceflight/overview`, `/mission`.</p>
+<p>&gt; <strong>Source pages:</strong> home (<code>/</code>), <code>/shop</code>, <code>/vehicles/starship</code>, <code>/humanspaceflight/overview</code>, <code>/mission</code>.</p>
 <h4 class="md-h4">Brand &amp; Accent</h4>
 <p>The brand has no accent colors. Black and white do all the chromatic work; photography supplies every other hue.</p>
 <h4 class="md-h4">Surface</h4>
 <ul>
-<li>**Canvas Night** (`{colors.canvas-night}` — `#000000`): Default marketing canvas. Pure black, no tint.</li>
-<li>**Canvas Night Soft** (`{colors.canvas-night-soft}` — `#0a0a0a`): Barely-lifted near-black for content sections that need a subtle separation from the pure-black hero.</li>
-<li>**Canvas Light** (`{colors.canvas-light}` — `#ffffff`): The shop site&#x27;s product surface.</li>
-<li>**Canvas Cool** (`{colors.canvas-cool}` — `#f0f0fa`): A pale cool-blue-white used as the secondary surface on the shop site and as the hover-canvas of certain ghost buttons.</li>
-<li>**Hairline on Dark** (`{colors.hairline-on-dark}` — `#3a3a3f`): 1px borders on dark surface chrome.</li>
-<li>**Hairline on Light** (`{colors.hairline-on-light}` — `#e0e0e8`): Borders on shop-site cards.</li>
+<li><strong>Canvas Night</strong> (<code>{colors.canvas-night}</code> — <code>#000000</code>): Default marketing canvas. Pure black, no tint.</li>
+<li><strong>Canvas Night Soft</strong> (<code>{colors.canvas-night-soft}</code> — <code>#0a0a0a</code>): Barely-lifted near-black for content sections that need a subtle separation from the pure-black hero.</li>
+<li><strong>Canvas Light</strong> (<code>{colors.canvas-light}</code> — <code>#ffffff</code>): The shop site&#x27;s product surface.</li>
+<li><strong>Canvas Cool</strong> (<code>{colors.canvas-cool}</code> — <code>#f0f0fa</code>): A pale cool-blue-white used as the secondary surface on the shop site and as the hover-canvas of certain ghost buttons.</li>
+<li><strong>Hairline on Dark</strong> (<code>{colors.hairline-on-dark}</code> — <code>#3a3a3f</code>): 1px borders on dark surface chrome.</li>
+<li><strong>Hairline on Light</strong> (<code>{colors.hairline-on-light}</code> — <code>#e0e0e8</code>): Borders on shop-site cards.</li>
 </ul>
 <h4 class="md-h4">Text</h4>
 <ul>
-<li>**On Primary** (`{colors.on-primary}` — `#ffffff`): Default text on dark canvas; the dominant text color across the marketing site.</li>
-<li>**On Primary Mute** (`{colors.on-primary-mute}` — `#f0f0fa`): Slightly cooled-white used for secondary text on dark surfaces — barely distinguishable from `{colors.on-primary}` but enough to suggest a hierarchy.</li>
-<li>**Ink** (`{colors.ink}` — `#000000`): Default text on light surfaces (shop site).</li>
-<li>**Ink Mute** (`{colors.ink-mute}` — `#5a5a5f`): Secondary text on light surfaces.</li>
+<li><strong>On Primary</strong> (<code>{colors.on-primary}</code> — <code>#ffffff</code>): Default text on dark canvas; the dominant text color across the marketing site.</li>
+<li><strong>On Primary Mute</strong> (<code>{colors.on-primary-mute}</code> — <code>#f0f0fa</code>): Slightly cooled-white used for secondary text on dark surfaces — barely distinguishable from <code>{colors.on-primary}</code> but enough to suggest a hierarchy.</li>
+<li><strong>Ink</strong> (<code>{colors.ink}</code> — <code>#000000</code>): Default text on light surfaces (shop site).</li>
+<li><strong>Ink Mute</strong> (<code>{colors.ink-mute}</code> — <code>#5a5a5f</code>): Secondary text on light surfaces.</li>
 </ul>
 <h4 class="md-h4">Link</h4>
 <ul>
-<li>**Link on Dark** (`{colors.link-on-dark}` — `#ffffff`): Underlined inline link on dark canvas.</li>
-<li>**Link Blue Fallback** (`{colors.link-blue-fallback}` — `#0000ee`): The browser default that appears in unstyled fallback contexts — documented for completeness, not used as a brand color.</li>
+<li><strong>Link on Dark</strong> (<code>{colors.link-on-dark}</code> — <code>#ffffff</code>): Underlined inline link on dark canvas.</li>
+<li><strong>Link Blue Fallback</strong> (<code>{colors.link-blue-fallback}</code> — <code>#0000ee</code>): The browser default that appears in unstyled fallback contexts — documented for completeness, not used as a brand color.</li>
 </ul>
 <h3 class="md-h3">Typography</h3>
 <h4 class="md-h4">Font Family</h4>
-<p>The display tier is **D-DIN-Bold** — a condensed industrial sans inspired by the German DIN 1451 standard (used on autobahn road signage and engineering blueprints). When unavailable, fall back to **Arial Narrow**, then Arial, then Verdana — the fallback chain prioritizes width compression over ornament.</p>
-<p>The UI tier is **D-DIN** (regular weight) — the same family at standard width — used for body, button labels, and captions.</p>
-<p>D-DIN is freely available from the **DIN Type Foundry** (and a free version under the same name is widely distributed). For maximum brand fidelity, use D-DIN directly; as a substitute, **Inter** at heavy weights (700+) with letter-spacing of 1.6px positive tracking approximates the rhythm. Avoid serif or humanist sans alternatives.</p>
+<p>The display tier is <strong>D-DIN-Bold</strong> — a condensed industrial sans inspired by the German DIN 1451 standard (used on autobahn road signage and engineering blueprints). When unavailable, fall back to <strong>Arial Narrow</strong>, then Arial, then Verdana — the fallback chain prioritizes width compression over ornament.</p>
+<p>The UI tier is <strong>D-DIN</strong> (regular weight) — the same family at standard width — used for body, button labels, and captions.</p>
+<p>D-DIN is freely available from the <strong>DIN Type Foundry</strong> (and a free version under the same name is widely distributed). For maximum brand fidelity, use D-DIN directly; as a substitute, <strong>Inter</strong> at heavy weights (700+) with letter-spacing of 1.6px positive tracking approximates the rhythm. Avoid serif or humanist sans alternatives.</p>
 <h4 class="md-h4">Hierarchy</h4>
-<p>| Token | Size | Weight | Line Height | Letter Spacing | Use |</p>
-<p>|---|---|---|---|---|---|</p>
-<p>| `{typography.display-xxl}` | 80px | 700 | 0.95 | 1.6px | Hero headline (uppercase) |</p>
-<p>| `{typography.display-xl}` | 60px | 700 | 1.2 | 1.2px | Section opener (uppercase) |</p>
-<p>| `{typography.display-lg}` | 48px | 700 | 1.25 | 0.96px | Sub-section heading (uppercase) |</p>
-<p>| `{typography.body-lg}` | 16px | 400 | 1.7 | 0.32px | Marketing body lead |</p>
-<p>| `{typography.body-md}` | 16px | 400 | 1.5 | 0.32px | Default UI body |</p>
-<p>| `{typography.button-cap}` | 13.008px | 700 | 0.94 | 1.17px | All-caps button label |</p>
-<p>| `{typography.micro-cap}` | 12px | 400 | 2.0 | 0.96px | All-caps eyebrow / nav item |</p>
-<p>| `{typography.caption}` | 13.008px | 400 | 1.5 | 0 | Helper / footer text |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Line Height</th><th>Letter Spacing</th><th>Use</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>80px</td><td>700</td><td>0.95</td><td>1.6px</td><td>Hero headline (uppercase)</td></tr><tr><td><code>{typography.display-xl}</code></td><td>60px</td><td>700</td><td>1.2</td><td>1.2px</td><td>Section opener (uppercase)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48px</td><td>700</td><td>1.25</td><td>0.96px</td><td>Sub-section heading (uppercase)</td></tr><tr><td><code>{typography.body-lg}</code></td><td>16px</td><td>400</td><td>1.7</td><td>0.32px</td><td>Marketing body lead</td></tr><tr><td><code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0.32px</td><td>Default UI body</td></tr><tr><td><code>{typography.button-cap}</code></td><td>13.008px</td><td>700</td><td>0.94</td><td>1.17px</td><td>All-caps button label</td></tr><tr><td><code>{typography.micro-cap}</code></td><td>12px</td><td>400</td><td>2.0</td><td>0.96px</td><td>All-caps eyebrow / nav item</td></tr><tr><td><code>{typography.caption}</code></td><td>13.008px</td><td>400</td><td>1.5</td><td>0</td><td>Helper / footer text</td></tr></tbody></table>
 <h4 class="md-h4">Principles</h4>
 <ul>
-<li>**Uppercase across display.** Every display tier renders in uppercase. The brand never uses sentence-case display headlines.</li>
-<li>**Tight vertical leading on display.** 0.95 at 80px and 1.2 at 60px — the type stacks engineer-tight.</li>
-<li>**Wide horizontal tracking.** Positive 0.96–1.6px tracking on display sizes; positive 0.96–1.17px on caps eyebrows. The wide tracking is the brand&#x27;s signature optical air.</li>
-<li>**No mono.** Code blocks are not part of the brand&#x27;s typographic system.</li>
+<li><strong>Uppercase across display.</strong> Every display tier renders in uppercase. The brand never uses sentence-case display headlines.</li>
+<li><strong>Tight vertical leading on display.</strong> 0.95 at 80px and 1.2 at 60px — the type stacks engineer-tight.</li>
+<li><strong>Wide horizontal tracking.</strong> Positive 0.96–1.6px tracking on display sizes; positive 0.96–1.17px on caps eyebrows. The wide tracking is the brand&#x27;s signature optical air.</li>
+<li><strong>No mono.</strong> Code blocks are not part of the brand&#x27;s typographic system.</li>
 </ul>
 <h4 class="md-h4">Note on Font Substitutes</h4>
-<p>**D-DIN** is freely available (the original DIN-style face under that name is widely distributed). When unavailable, use **Inter** at 700 weight with `letter-spacing: 1.6px`, `text-transform: uppercase`, and `line-height: 0.95` for display sizes — this matches the rhythm. Avoid Helvetica or Arial at default weights — the brand needs the condensed industrial cut. Avoid serif fallbacks entirely.</p>
+<p><strong>D-DIN</strong> is freely available (the original DIN-style face under that name is widely distributed). When unavailable, use <strong>Inter</strong> at 700 weight with <code>letter-spacing: 1.6px</code>, <code>text-transform: uppercase</code>, and <code>line-height: 0.95</code> for display sizes — this matches the rhythm. Avoid Helvetica or Arial at default weights — the brand needs the condensed industrial cut. Avoid serif fallbacks entirely.</p>
 <h3 class="md-h3">Layout</h3>
 <h4 class="md-h4">Spacing System</h4>
 <ul>
-<li>**Base unit**: 8px (with denser sub-units 4 / 12 / 16 / 18 / 24).</li>
-<li>**Tokens**: `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 18px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 48px.</li>
-<li>**Section padding**: full-viewport bands on marketing — no internal padding above/below; the photograph IS the section. On the shop site, sections use 48–64px vertical padding.</li>
+<li><strong>Base unit</strong>: 8px (with denser sub-units 4 / 12 / 16 / 18 / 24).</li>
+<li><strong>Tokens</strong>: <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 18px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 48px.</li>
+<li><strong>Section padding</strong>: full-viewport bands on marketing — no internal padding above/below; the photograph IS the section. On the shop site, sections use 48–64px vertical padding.</li>
 </ul>
 <h4 class="md-h4">Grid &amp; Container</h4>
 <ul>
@@ -356,78 +352,69 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">Whitespace Philosophy</h4>
 <p>The marketing pages have minimal traditional whitespace — the photograph occupies all space. &quot;Whitespace&quot; here means the dark sky in a rocket photograph or the empty stretch of Martian terrain. Negative space is photographic, not a UI choice. On the shop site whitespace returns to standard 32px grid gutters.</p>
 <h3 class="md-h3">Elevation &amp; Depth</h3>
-<p>| Level | Treatment | Use |</p>
-<p>|---|---|---|</p>
-<p>| 0 | Flat | Default — and the only level on marketing surfaces |</p>
-<p>| 1 | Photographic — full-bleed image or video | The primary depth medium; photographs do all the lifting |</p>
+<table class="md-table"><thead><tr><th>Level</th><th>Treatment</th><th>Use</th></tr></thead><tbody><tr><td>0</td><td>Flat</td><td>Default — and the only level on marketing surfaces</td></tr><tr><td>1</td><td>Photographic — full-bleed image or video</td><td>The primary depth medium; photographs do all the lifting</td></tr></tbody></table>
 <p>The brand does not use drop shadows, blurs, glows, or gradient overlays. Depth is photographic: a rocket launching at twilight has natural atmospheric depth that no CSS shadow could simulate. When type needs separation from imagery, the image is graded darker rather than scrimmed.</p>
 <h4 class="md-h4">Decorative Depth</h4>
 <p>Photography and autoplaying rocket-launch video are the only decorative depth. There are no illustrations, no icons beyond a few minimal SVG arrow chevrons in nav and CTA hover states.</p>
 <h3 class="md-h3">Shapes</h3>
 <h4 class="md-h4">Border Radius Scale</h4>
-<p>| Token | Value | Use |</p>
-<p>|---|---|---|</p>
-<p>| `{rounded.xs}` | 4px | Form inputs (shop site) |</p>
-<p>| `{rounded.sm}` | 8px | Shop product card chrome, video frames |</p>
-<p>| `{rounded.md}` | 16px | Larger surface chrome |</p>
-<p>| `{rounded.pill}` | 32px | Ghost outlined pill CTAs (the brand&#x27;s signature button shape) |</p>
-<p>| `{rounded.full}` | 9999px | Circular play-button overlays on video frames |</p>
+<table class="md-table"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4px</td><td>Form inputs (shop site)</td></tr><tr><td><code>{rounded.sm}</code></td><td>8px</td><td>Shop product card chrome, video frames</td></tr><tr><td><code>{rounded.md}</code></td><td>16px</td><td>Larger surface chrome</td></tr><tr><td><code>{rounded.pill}</code></td><td>32px</td><td>Ghost outlined pill CTAs (the brand&#x27;s signature button shape)</td></tr><tr><td><code>{rounded.full}</code></td><td>9999px</td><td>Circular play-button overlays on video frames</td></tr></tbody></table>
 <h4 class="md-h4">Photography Geometry</h4>
-<p>Every photograph is full-viewport-bleed, edge-to-edge, never inset in a card on the marketing site. On the shop site, product photography sits inside `{rounded.sm}` 8px containers with no shadow. Aspect ratios on marketing photography vary with the source image — there is no enforced ratio; the photograph leads.</p>
+<p>Every photograph is full-viewport-bleed, edge-to-edge, never inset in a card on the marketing site. On the shop site, product photography sits inside <code>{rounded.sm}</code> 8px containers with no shadow. Aspect ratios on marketing photography vary with the source image — there is no enforced ratio; the photograph leads.</p>
 <h3 class="md-h3">Components</h3>
 <h4 class="md-h4">Buttons</h4>
-<p>**`button-ghost-on-dark`** — the universal CTA on marketing surfaces.</p>
+<p><strong><code>button-ghost-on-dark</code></strong> — the universal CTA on marketing surfaces.</p>
 <ul>
-<li>Background `{colors.canvas-night}` (transparent against the photographed canvas), 1px solid `{colors.on-primary}` border, text `{colors.on-primary}`, type `{typography.button-cap}` (uppercase, 13px / 700 / 1.17px tracking), padding `{spacing.lg} {spacing.xl}` (18px 24px), rounded `{rounded.pill}` 32px.</li>
+<li>Background <code>{colors.canvas-night}</code> (transparent against the photographed canvas), 1px solid <code>{colors.on-primary}</code> border, text <code>{colors.on-primary}</code>, type <code>{typography.button-cap}</code> (uppercase, 13px / 700 / 1.17px tracking), padding <code>{spacing.lg} {spacing.xl}</code> (18px 24px), rounded <code>{rounded.pill}</code> 32px.</li>
 </ul>
-<p>**`button-ghost-on-light`** — the same button on shop / light pages.</p>
+<p><strong><code>button-ghost-on-light</code></strong> — the same button on shop / light pages.</p>
 <ul>
-<li>Background `{colors.canvas-light}` (transparent against light canvas), 1px solid `{colors.ink}` border, text `{colors.ink}`, otherwise identical.</li>
+<li>Background <code>{colors.canvas-light}</code> (transparent against light canvas), 1px solid <code>{colors.ink}</code> border, text <code>{colors.ink}</code>, otherwise identical.</li>
 </ul>
-<p>**`button-filled-cool`** — fill variant on shop product cards.</p>
+<p><strong><code>button-filled-cool</code></strong> — fill variant on shop product cards.</p>
 <ul>
-<li>Background `{colors.canvas-cool}`, text `{colors.ink}`, same pill geometry. Used as &quot;Add to cart&quot; or similar product CTAs.</li>
+<li>Background <code>{colors.canvas-cool}</code>, text <code>{colors.ink}</code>, same pill geometry. Used as &quot;Add to cart&quot; or similar product CTAs.</li>
 </ul>
 <h4 class="md-h4">Cards &amp; Containers</h4>
-<p>**`card-photo-band`** — full-bleed photographic band on marketing pages.</p>
+<p><strong><code>card-photo-band</code></strong> — full-bleed photographic band on marketing pages.</p>
 <ul>
-<li>Background `{colors.canvas-night}`, padding 0, rounded `{rounded.xs}`. The photograph fills the entire band; type and CTA sit overlaid.</li>
+<li>Background <code>{colors.canvas-night}</code>, padding 0, rounded <code>{rounded.xs}</code>. The photograph fills the entire band; type and CTA sit overlaid.</li>
 </ul>
-<p>**`card-shop-product`** — product card on the shop site.</p>
+<p><strong><code>card-shop-product</code></strong> — product card on the shop site.</p>
 <ul>
-<li>Background `{colors.canvas-light}`, padding `{spacing.md}` 16px, rounded `{rounded.sm}` 8px, 1px `{colors.hairline-on-light}` border. Product photo on top, name in `{typography.body-md}`, price in `{typography.body-md}` 700 weight, &quot;Add to cart&quot; button at the bottom.</li>
+<li>Background <code>{colors.canvas-light}</code>, padding <code>{spacing.md}</code> 16px, rounded <code>{rounded.sm}</code> 8px, 1px <code>{colors.hairline-on-light}</code> border. Product photo on top, name in <code>{typography.body-md}</code>, price in <code>{typography.body-md}</code> 700 weight, &quot;Add to cart&quot; button at the bottom.</li>
 </ul>
 <h4 class="md-h4">Inputs &amp; Forms</h4>
-<p>**`text-input`** — form input on the shop site.</p>
+<p><strong><code>text-input</code></strong> — form input on the shop site.</p>
 <ul>
-<li>Background `{colors.canvas-light}`, text `{colors.ink}`, type `{typography.body-md}`, padding `{spacing.sm} {spacing.md}` (12px 16px), rounded `{rounded.xs}` 4px, 1px `{colors.hairline-on-light}` border.</li>
+<li>Background <code>{colors.canvas-light}</code>, text <code>{colors.ink}</code>, type <code>{typography.body-md}</code>, padding <code>{spacing.sm} {spacing.md}</code> (12px 16px), rounded <code>{rounded.xs}</code> 4px, 1px <code>{colors.hairline-on-light}</code> border.</li>
 </ul>
 <h4 class="md-h4">Navigation</h4>
-<p>**`nav-bar-overlay`** — top nav across the marketing site.</p>
+<p><strong><code>nav-bar-overlay</code></strong> — top nav across the marketing site.</p>
 <ul>
-<li>Background `{colors.canvas-night}` (transparent over the hero photo), text `{colors.on-primary}`, type `{typography.button-cap}` (uppercase). Logo wordmark on the left at ~147×19px, nav items horizontal in caps, padding `{spacing.xl} {spacing.xxl}` (24px 32px). The nav is fixed/sticky on scroll, retaining the overlay treatment.</li>
+<li>Background <code>{colors.canvas-night}</code> (transparent over the hero photo), text <code>{colors.on-primary}</code>, type <code>{typography.button-cap}</code> (uppercase). Logo wordmark on the left at ~147×19px, nav items horizontal in caps, padding <code>{spacing.xl} {spacing.xxl}</code> (24px 32px). The nav is fixed/sticky on scroll, retaining the overlay treatment.</li>
 </ul>
 <h4 class="md-h4">Signature Components</h4>
-<p>**Full-Bleed Photo / Video Hero** — every marketing band is a full-viewport photograph or autoplaying rocket-launch video. Type and CTA sit overlaid on the photograph at high opacity with no scrim. The photograph is graded so type lands cleanly without an overlay layer.</p>
-<p>**Uppercase Display Headline** — the 80px D-DIN-Bold uppercase headline with 1.6px positive tracking is the brand&#x27;s most recognizable typographic moment. Always uppercase, always bold-weight, always positively tracked.</p>
-<p>**`link-on-dark`** — inline links on dark canvas.</p>
+<p><strong>Full-Bleed Photo / Video Hero</strong> — every marketing band is a full-viewport photograph or autoplaying rocket-launch video. Type and CTA sit overlaid on the photograph at high opacity with no scrim. The photograph is graded so type lands cleanly without an overlay layer.</p>
+<p><strong>Uppercase Display Headline</strong> — the 80px D-DIN-Bold uppercase headline with 1.6px positive tracking is the brand&#x27;s most recognizable typographic moment. Always uppercase, always bold-weight, always positively tracked.</p>
+<p><strong><code>link-on-dark</code></strong> — inline links on dark canvas.</p>
 <ul>
-<li>Text `{colors.link-on-dark}` (white) with persistent underline.</li>
+<li>Text <code>{colors.link-on-dark}</code> (white) with persistent underline.</li>
 </ul>
-<p>**`link-on-light`** — inline links on light canvas.</p>
+<p><strong><code>link-on-light</code></strong> — inline links on light canvas.</p>
 <ul>
-<li>Text `{colors.ink}` with persistent underline.</li>
+<li>Text <code>{colors.ink}</code> with persistent underline.</li>
 </ul>
-<p>**`footer-dark`** — site-wide footer.</p>
+<p><strong><code>footer-dark</code></strong> — site-wide footer.</p>
 <ul>
-<li>Background `{colors.canvas-night}`, text `{colors.on-primary}`, type `{typography.caption}`, padding `{spacing.xxl} {spacing.xl}` (32px 24px). Holds nav columns in `{typography.micro-cap}` (uppercase), and a small legal/copyright row at the bottom.</li>
+<li>Background <code>{colors.canvas-night}</code>, text <code>{colors.on-primary}</code>, type <code>{typography.caption}</code>, padding <code>{spacing.xxl} {spacing.xl}</code> (32px 24px). Holds nav columns in <code>{typography.micro-cap}</code> (uppercase), and a small legal/copyright row at the bottom.</li>
 </ul>
 <h3 class="md-h3">Do&#x27;s and Don&#x27;ts</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
 <li>Use full-bleed photography or autoplaying video as the dominant decorative element on every marketing band.</li>
 <li>Render display tiers in uppercase D-DIN-Bold with positive 0.96–1.6px letter-spacing — the wide tracking is the signature.</li>
-<li>Use a single `{button-ghost-on-dark}` per band — the brand does NOT show two CTAs side by side on marketing surfaces.</li>
+<li>Use a single <code>{button-ghost-on-dark}</code> per band — the brand does NOT show two CTAs side by side on marketing surfaces.</li>
 <li>Pair every photograph with type that respects the imagery — no scrims, no gradients, no overlays. Grade the photo, not the canvas.</li>
 <li>Keep nav overlay-style (transparent, white-on-image) on marketing pages.</li>
 </ul>
@@ -441,14 +428,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">Responsive Behavior</h3>
 <h4 class="md-h4">Breakpoints</h4>
-<p>| Name | Width | Key Changes |</p>
-<p>|---|---|---|</p>
-<p>| Wide | ≥ 1500px | Full hero photograph; max-content type column at 1200px |</p>
-<p>| Desktop | 1280–1499px | Default desktop layout |</p>
-<p>| Laptop | 961–1279px | Type column tightens; photo crops adjust |</p>
-<p>| Tablet | 768–960px | Display drops 80 → 60px; nav compresses |</p>
-<p>| Mobile | 600–767px | Display drops to 48px; ghost button retains pill shape |</p>
-<p>| Small Mobile | &lt; 600px | Display drops to 40px; nav becomes hamburger |</p>
+<table class="md-table"><thead><tr><th>Name</th><th>Width</th><th>Key Changes</th></tr></thead><tbody><tr><td>Wide</td><td>≥ 1500px</td><td>Full hero photograph; max-content type column at 1200px</td></tr><tr><td>Desktop</td><td>1280–1499px</td><td>Default desktop layout</td></tr><tr><td>Laptop</td><td>961–1279px</td><td>Type column tightens; photo crops adjust</td></tr><tr><td>Tablet</td><td>768–960px</td><td>Display drops 80 → 60px; nav compresses</td></tr><tr><td>Mobile</td><td>600–767px</td><td>Display drops to 48px; ghost button retains pill shape</td></tr><tr><td>Small Mobile</td><td>&lt; 600px</td><td>Display drops to 40px; nav becomes hamburger</td></tr></tbody></table>
 <h4 class="md-h4">Touch Targets</h4>
 <ul>
 <li>Ghost pill buttons hit ≥ 50×50px due to the 18px vertical padding × 13px line-height. WCAG AAA compliant.</li>
@@ -462,85 +442,76 @@ footer a:hover{color:var(--text)}
 <li>Shop product grid stair-steps 4-up → 2-up → 1-up.</li>
 </ul>
 <h4 class="md-h4">Image Behavior</h4>
-<p>Marketing photography uses `srcset` for desktop / tablet / mobile with art-direction crops at major breakpoints. Mobile crops favor the central focal subject; wide crops favor environmental context (full launch pad, full Martian horizon).</p>
+<p>Marketing photography uses <code>srcset</code> for desktop / tablet / mobile with art-direction crops at major breakpoints. Mobile crops favor the central focal subject; wide crops favor environmental context (full launch pad, full Martian horizon).</p>
 <h3 class="md-h3">Iteration Guide</h3>
 <p>1. Focus on ONE component at a time.</p>
-<p>2. Reference component names and tokens directly (`{colors.canvas-night}`, `{button-ghost-on-dark}`, `{rounded.pill}`).</p>
-<p>3. Run `npx @google/design.md lint DESIGN.md` after edits.</p>
+<p>2. Reference component names and tokens directly (<code>{colors.canvas-night}</code>, <code>{button-ghost-on-dark}</code>, <code>{rounded.pill}</code>).</p>
+<p>3. Run <code>npx @google/design.md lint DESIGN.md</code> after edits.</p>
 <p>4. Add new variants as separate entries.</p>
-<p>5. Default body to `{typography.body-md}`; reserve `{typography.body-lg}` for marketing leads.</p>
+<p>5. Default body to <code>{typography.body-md}</code>; reserve <code>{typography.body-lg}</code> for marketing leads.</p>
 <p>6. The black-and-white-only rule is load-bearing — adding a brand accent color breaks the system.</p>
 <p>7. Ghost pill is the only marketing CTA; filled buttons live exclusively on the shop site.</p></div>
     <div data-lang-body-ko style="display:none"><h3 class="md-h3">개요</h3>
-<p>Spasex의 디자인 언어는 부정을 위한 연습입니다. 순수한 검은색 캔버스, 빡빡한 세로 행과 대문자로 설정된 흰색 디스플레이 유형, 풀 블리드 사진 또는 유일한 크롬으로 자동 재생되는 로켓 발사 비디오입니다. 흑백 외에는 브랜드 컬러가 없습니다. 장식적인 모양이 없습니다. 마케팅 페이지에는 카드 그리드나 가격표가 없습니다. 모든 밴드는 ``(80px D-DIN-Bold)의 전체 대문자 헤드라인 1개와 고스트 아웃라인 알약 CTA 1개와 쌍을 이루는 단일 전체 뷰포트 사진 또는 비디오입니다. SaaS 랜딩페이지보다는 영화 제목카드에 가까운 구성입니다.</p>
-<p>브랜드의 깊이는 사진입니다. 화성 풍경, 로켓 배기 기둥, 일몰 시 발사대의 F9 부스터 등이 디자인 시스템입니다. 문자는 스크림이나 그라데이션 오버레이 없이 높은 불투명도로 그 위에 위치합니다. 사진의 등급이 매겨져 있어 문자가 깔끔하게 표시됩니다. 문자에 배경이 필요한 경우 ``에 1px 헤어라인이 있는 ``(간신히 들어올려진 거의 검은색)에 위치합니다.</p>
-<p>타이포그래피는 디스플레이 계층(대문자, 촘촘한 추적, 압축된 느낌)을 위한 **D-DIN-Bold**와 본문 및 버튼 라벨을 위한 일반 **D-DIN**으로 구분됩니다. 세 번째 가족은 없습니다. 심지어 상점 사이트의 가격도 동일한 두 컷을 사용합니다. 디스플레이 크기는 세로 행간(0.95~1.25)에서 비정상적으로 빡빡하고 가로 추적(80px에서 양수 1.6px)에서는 비정상적으로 느슨합니다. 브랜드는 디자인된 것이 아니라 엔지니어링된 느낌을 받습니다.</p>
-<p>**주요 특성:**</p>
+<p>Spasex의 디자인 언어는 부정을 위한 연습입니다. 순수한 검은색 캔버스, 빡빡한 세로 행과 대문자로 설정된 흰색 디스플레이 유형, 풀 블리드 사진 또는 유일한 크롬으로 자동 재생되는 로켓 발사 비디오입니다. 흑백 외에는 브랜드 컬러가 없습니다. 장식적인 모양이 없습니다. 마케팅 페이지에는 카드 그리드나 가격표가 없습니다. 모든 밴드는 <code>{typography.display-xxl}</code>(80px D-DIN-Bold)의 전체 대문자 헤드라인 1개와 고스트 아웃라인 알약 CTA 1개와 쌍을 이루는 단일 전체 뷰포트 사진 또는 비디오입니다. SaaS 랜딩페이지보다는 영화 제목카드에 가까운 구성입니다.</p>
+<p>브랜드의 깊이는 사진입니다. 화성 풍경, 로켓 배기 기둥, 일몰 시 발사대의 F9 부스터 등이 디자인 시스템입니다. 문자는 스크림이나 그라데이션 오버레이 없이 높은 불투명도로 그 위에 위치합니다. 사진의 등급이 매겨져 있어 문자가 깔끔하게 표시됩니다. 문자에 배경이 필요한 경우 <code>{colors.canvas-night-soft}</code>에 1px 헤어라인이 있는 <code>{colors.hairline-on-dark}</code>(간신히 들어올려진 거의 검은색)에 위치합니다.</p>
+<p>타이포그래피는 디스플레이 계층(대문자, 촘촘한 추적, 압축된 느낌)을 위한 <strong>D-DIN-Bold</strong>와 본문 및 버튼 라벨을 위한 일반 <strong>D-DIN</strong>으로 구분됩니다. 세 번째 가족은 없습니다. 심지어 상점 사이트의 가격도 동일한 두 컷을 사용합니다. 디스플레이 크기는 세로 행간(0.95~1.25)에서 비정상적으로 빡빡하고 가로 추적(80px에서 양수 1.6px)에서는 비정상적으로 느슨합니다. 브랜드는 디자인된 것이 아니라 엔지니어링된 느낌을 받습니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>단일 캔버스: 마케팅용 순수 ``(``); _`` 매장 사이트에서만 가능합니다.</li>
+<li>단일 캔버스: 마케팅용 순수 <code>{colors.canvas-night}</code>(<code>#000000</code>); _<code>{colors.canvas-light}</code> 매장 사이트에서만 가능합니다.</li>
 <li>양수 수평 추적이 포함된 대문자 D-DIN-Bold의 디스플레이 계층(80픽셀에서 1.6픽셀) — 브랜드의 인쇄 시그니처.</li>
 <li>주요 장식 요소인 풀 블리드 사진 또는 자동 재생 비디오; 문자가 스크림 없이 이미지 바로 위에 위치합니다.</li>
-<li>밴드당 고스트 윤곽이 있는 단일 알약 CTA, `` 32픽셀 반경 - 채워지지도 않고 액센트 색상도 없습니다.</li>
-<li>양수 0.96~1.17px 추적 기능을 갖춘 모두 대문자 눈썹 마이크로텍스트(`` 및 ``) — 모든 크롬 요소는 대문자로 표시됩니다.</li>
+<li>밴드당 고스트 윤곽이 있는 단일 알약 CTA, <code>{rounded.pill}</code> 32픽셀 반경 - 채워지지도 않고 액센트 색상도 없습니다.</li>
+<li>양수 0.96~1.17px 추적 기능을 갖춘 모두 대문자 눈썹 마이크로텍스트(<code>{typography.micro-cap}</code> 및 <code>{typography.button-cap}</code>) — 모든 크롬 요소는 대문자로 표시됩니다.</li>
 <li>사진에 오버레이된 상단 탐색이 고정되었습니다. 불투명한 배경이 없고 이미지가 흰색으로 표시됩니다.</li>
 <li>80px 디스플레이에 0.95 줄 높이로 꽉 조여 — 수직 압축은 엔지니어링 미학입니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> **소스 페이지:** 홈(`/`), `/shop`, `/vehicles/starship`, `/humanspaceflight/overview`, `/mission`.</p>
+<p>> <strong>소스 페이지:</strong> 홈(<code>/</code>), <code>/shop</code>, <code>/vehicles/starship</code>, <code>/humanspaceflight/overview</code>, <code>/mission</code>.</p>
 <h4 class="md-h4">브랜드 및 강조</h4>
 <p>브랜드에 강조 색상이 없습니다. 흑백은 모든 색채 작업을 수행합니다. 사진은 다른 모든 색상을 제공합니다.</p>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스 나이트**(`` — ``): 기본 마케팅 캔버스. 순수 검정색, 색조 없음.</li>
-<li>**캔버스 나이트 소프트**(`` — ``): 순수한 검정색 영웅과 미묘한 분리가 필요한 콘텐츠 섹션을 위한 간신히 들어 올려진 검정색에 가깝습니다.</li>
-<li>**캔버스 라이트** (`` — ``): 상점 사이트의 제품 표면.</li>
-<li>**쿨 캔버스** (`` — ``): 상점 사이트의 보조 표면과 특정 고스트 버튼의 호버 캔버스로 사용되는 연한 시원한 파란색-흰색입니다.</li>
-<li>**어두운 부분에 가는선** (`` — ``): 어두운 표면 크롬에 1px 테두리.</li>
-<li>**Hairline on Light** (`` — ``): 상점 사이트 카드의 테두리.</li>
+<li><strong>캔버스 나이트</strong>(<code>{colors.canvas-night}</code> — <code>#000000</code>): 기본 마케팅 캔버스. 순수 검정색, 색조 없음.</li>
+<li><strong>캔버스 나이트 소프트</strong>(<code>{colors.canvas-night-soft}</code> — <code>#0a0a0a</code>): 순수한 검정색 영웅과 미묘한 분리가 필요한 콘텐츠 섹션을 위한 간신히 들어 올려진 검정색에 가깝습니다.</li>
+<li><strong>캔버스 라이트</strong> (<code>{colors.canvas-light}</code> — <code>#ffffff</code>): 상점 사이트의 제품 표면.</li>
+<li><strong>쿨 캔버스</strong> (<code>{colors.canvas-cool}</code> — <code>#f0f0fa</code>): 상점 사이트의 보조 표면과 특정 고스트 버튼의 호버 캔버스로 사용되는 연한 시원한 파란색-흰색입니다.</li>
+<li><strong>어두운 부분에 가는선</strong> (<code>{colors.hairline-on-dark}</code> — <code>#3a3a3f</code>): 어두운 표면 크롬에 1px 테두리.</li>
+<li><strong>Hairline on Light</strong> (<code>{colors.hairline-on-light}</code> — <code>#e0e0e8</code>): 상점 사이트 카드의 테두리.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**기본에서** (`` — ``): 어두운 캔버스의 기본 텍스트. 마케팅 사이트 전반에 걸쳐 주요 텍스트 색상입니다.</li>
-<li>**기본 음소거 시**(`` — ``): 어두운 표면의 보조 텍스트에 사용되는 약간 차가운 흰색 — ``과 거의 구별할 수 없지만 계층 구조를 암시하기에 충분합니다.</li>
-<li>**잉크** (`` — ``): 밝은 표면의 기본 텍스트(상점 사이트).</li>
-<li>**잉크 음소거**(`` — ``): 밝은 표면의 보조 텍스트.</li>
+<li><strong>기본에서</strong> (<code>{colors.on-primary}</code> — <code>#ffffff</code>): 어두운 캔버스의 기본 텍스트. 마케팅 사이트 전반에 걸쳐 주요 텍스트 색상입니다.</li>
+<li><strong>기본 음소거 시</strong>(<code>{colors.on-primary-mute}</code> — <code>#f0f0fa</code>): 어두운 표면의 보조 텍스트에 사용되는 약간 차가운 흰색 — <code>{colors.on-primary}</code>과 거의 구별할 수 없지만 계층 구조를 암시하기에 충분합니다.</li>
+<li><strong>잉크</strong> (<code>{colors.ink}</code> — <code>#000000</code>): 밝은 표면의 기본 텍스트(상점 사이트).</li>
+<li><strong>잉크 음소거</strong>(<code>{colors.ink-mute}</code> — <code>#5a5a5f</code>): 밝은 표면의 보조 텍스트.</li>
 </ul>
 <h4 class="md-h4">링크</h4>
 <ul>
-<li>**어두운 부분의 링크**(`` — ``): 어두운 캔버스의 밑줄이 그어진 인라인 링크.</li>
-<li>**링크 블루 대체**(`` — ``): 스타일이 지정되지 않은 대체 컨텍스트에 나타나는 브라우저 기본값 — 완전성을 위해 문서화되었으며 브랜드 색상으로 사용되지 않습니다.</li>
+<li><strong>어두운 부분의 링크</strong>(<code>{colors.link-on-dark}</code> — <code>#ffffff</code>): 어두운 캔버스의 밑줄이 그어진 인라인 링크.</li>
+<li><strong>링크 블루 대체</strong>(<code>{colors.link-blue-fallback}</code> — <code>#0000ee</code>): 스타일이 지정되지 않은 대체 컨텍스트에 나타나는 브라우저 기본값 — 완전성을 위해 문서화되었으며 브랜드 색상으로 사용되지 않습니다.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>디스플레이 계층은 **D-DIN-Bold**입니다. 이는 독일 DIN 1451 표준(아우토반 도로 표지판 및 엔지니어링 청사진에 사용됨)에서 영감을 받은 압축된 산업 산세입니다. 사용할 수 없는 경우 **Arial Narrow**, Arial, Verdana로 대체합니다. 대체 체인은 장식보다 너비 압축을 우선시합니다.</p>
-<p>UI 계층은 본문, 버튼 레이블 및 캡션에 사용되는 표준 너비의 동일한 계열인 **D-DIN**(일반 두께)입니다.</p>
-<p>D-DIN은 **DIN Type Foundry**에서 무료로 사용할 수 있습니다(그리고 같은 이름의 무료 버전이 널리 배포됩니다). 브랜드 충실도를 극대화하려면 D-DIN을 직접 사용하세요. 대신에, 1.6px 포지티브 추적의 글자 간격을 가진 무거운 가중치(700+)의 **Inter**는 리듬에 근접합니다. 세리프체나 인문주의적인 대안을 피하세요.</p>
+<p>디스플레이 계층은 <strong>D-DIN-Bold</strong>입니다. 이는 독일 DIN 1451 표준(아우토반 도로 표지판 및 엔지니어링 청사진에 사용됨)에서 영감을 받은 압축된 산업 산세입니다. 사용할 수 없는 경우 <strong>Arial Narrow</strong>, Arial, Verdana로 대체합니다. 대체 체인은 장식보다 너비 압축을 우선시합니다.</p>
+<p>UI 계층은 본문, 버튼 레이블 및 캡션에 사용되는 표준 너비의 동일한 계열인 <strong>D-DIN</strong>(일반 두께)입니다.</p>
+<p>D-DIN은 <strong>DIN Type Foundry</strong>에서 무료로 사용할 수 있습니다(그리고 같은 이름의 무료 버전이 널리 배포됩니다). 브랜드 충실도를 극대화하려면 D-DIN을 직접 사용하세요. 대신에, 1.6px 포지티브 추적의 글자 간격을 가진 무거운 가중치(700+)의 <strong>Inter</strong>는 리듬에 근접합니다. 세리프체나 인문주의적인 대안을 피하세요.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 80px | 700 | 0.95 | 1.6픽셀 | 영웅 헤드라인(대문자) |</p>
-<p>| _`` | 60px | 700 | 1.2 | 1.2px | 섹션 오프너(대문자) |</p>
-<p>| _`` | 48px | 700 | 1.25 | 0.96px | 하위 섹션 제목(대문자) |</p>
-<p>| _`` | 16px | 400 | 1.7 | 0.32px | 마케팅 담당자 |</p>
-<p>| _`` | 16px | 400 | 1.5 | 0.32px | 기본 UI 본문 |</p>
-<p>| _`` | 13.008px | 700 | 0.94 | 1.17픽셀 | 모두 대문자 버튼 라벨 |</p>
-<p>| _`` | 12px | 400 | 2.0 | 0.96px | 올캡 눈썹 / 네비게이션 아이템 |</p>
-<p>| _`` | 13.008px | 400 | 1.5 | 0 | 도우미/바닥글 텍스트 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xxl}</code></td><td>80px</td><td>700</td><td>0.95</td><td>1.6픽셀</td><td>영웅 헤드라인(대문자)</td></tr><tr><td>_<code>{typography.display-xl}</code></td><td>60px</td><td>700</td><td>1.2</td><td>1.2px</td><td>섹션 오프너(대문자)</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>48px</td><td>700</td><td>1.25</td><td>0.96px</td><td>하위 섹션 제목(대문자)</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>16px</td><td>400</td><td>1.7</td><td>0.32px</td><td>마케팅 담당자</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0.32px</td><td>기본 UI 본문</td></tr><tr><td>_<code>{typography.button-cap}</code></td><td>13.008px</td><td>700</td><td>0.94</td><td>1.17픽셀</td><td>모두 대문자 버튼 라벨</td></tr><tr><td>_<code>{typography.micro-cap}</code></td><td>12px</td><td>400</td><td>2.0</td><td>0.96px</td><td>올캡 눈썹 / 네비게이션 아이템</td></tr><tr><td>_<code>{typography.caption}</code></td><td>13.008px</td><td>400</td><td>1.5</td><td>0</td><td>도우미/바닥글 텍스트</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**디스플레이 전체에서 대문자.** 모든 디스플레이 계층은 대문자로 렌더링됩니다. 브랜드는 문장 케이스 표시 헤드라인을 절대 사용하지 않습니다.</li>
-<li>**디스플레이에서 수직 행간을 엄격하게 적용합니다.** 80px에서 0.95, 60px에서 1.2 - 엔지니어가 타이트하게 입력 스택을 쌓습니다.</li>
-<li>**넓은 수평 추적.** 디스플레이 크기에 대한 양수 0.96~1.6px 추적; 모자 눈썹의 양수 0.96–1.17px. 넓은 트래킹은 브랜드의 시그니처 옵티컬 에어입니다.</li>
-<li>**모노 없음.** 코드 블록은 브랜드의 인쇄 시스템의 일부가 아닙니다.</li>
+<li><strong>디스플레이 전체에서 대문자.</strong> 모든 디스플레이 계층은 대문자로 렌더링됩니다. 브랜드는 문장 케이스 표시 헤드라인을 절대 사용하지 않습니다.</li>
+<li><strong>디스플레이에서 수직 행간을 엄격하게 적용합니다.</strong> 80px에서 0.95, 60px에서 1.2 - 엔지니어가 타이트하게 입력 스택을 쌓습니다.</li>
+<li><strong>넓은 수평 추적.</strong> 디스플레이 크기에 대한 양수 0.96~1.6px 추적; 모자 눈썹의 양수 0.96–1.17px. 넓은 트래킹은 브랜드의 시그니처 옵티컬 에어입니다.</li>
+<li><strong>모노 없음.</strong> 코드 블록은 브랜드의 인쇄 시스템의 일부가 아닙니다.</li>
 </ul>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>**D-DIN**은 무료로 사용할 수 있습니다(해당 이름으로 된 원래 DIN 스타일 문자가 널리 배포됨). 사용할 수 없는 경우 디스플레이 크기에 대해 `letter-spacing: 1.6px`, `text-transform: uppercase` 및 `line-height: 0.95`과 함께 700 가중치의 **Inter**를 사용합니다. 이는 리듬과 일치합니다. 기본 가중치로 Helvetica 또는 Arial을 피하십시오. 브랜드에는 압축된 산업 컷이 필요합니다. 세리프 대체를 완전히 피하세요.</p>
+<p><strong>D-DIN</strong>은 무료로 사용할 수 있습니다(해당 이름으로 된 원래 DIN 스타일 문자가 널리 배포됨). 사용할 수 없는 경우 디스플레이 크기에 대해 <code>letter-spacing: 1.6px</code>, <code>text-transform: uppercase</code> 및 <code>line-height: 0.95</code>과 함께 700 가중치의 <strong>Inter</strong>를 사용합니다. 이는 리듬과 일치합니다. 기본 가중치로 Helvetica 또는 Arial을 피하십시오. 브랜드에는 압축된 산업 컷이 필요합니다. 세리프 대체를 완전히 피하세요.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 8px(더 조밀한 하위 단위 4/12/16/18/24 포함).</li>
-<li>**토큰**: `` 4px · `` 8px · `` 12px · `` 16px · `` 18px · `` 24px · `` 32px · `` 48px.</li>
-<li>**섹션 패딩**: 마케팅의 전체 뷰포트 밴드 - 위/아래 내부 패딩 없음; 사진은 섹션입니다. 상점 사이트에서 섹션은 48~64px 수직 패딩을 사용합니다.</li>
+<li><strong>기본 단위</strong>: 8px(더 조밀한 하위 단위 4/12/16/18/24 포함).</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 18px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 48px.</li>
+<li><strong>섹션 패딩</strong>: 마케팅의 전체 뷰포트 밴드 - 위/아래 내부 패딩 없음; 사진은 섹션입니다. 상점 사이트에서 섹션은 48~64px 수직 패딩을 사용합니다.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
@@ -551,78 +522,69 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>마케팅 페이지에는 최소한의 기존 공백이 있습니다. 즉, 사진이 모든 공간을 차지합니다. 여기서 "공백"은 로켓 사진의 어두운 하늘이나 화성 지형의 텅 빈 공간을 의미합니다. 네거티브 스페이스는 UI 선택이 아니라 사진입니다. 상점 사이트에서 공백은 표준 32px 그리드 여백으로 돌아갑니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0 | 플랫 | 기본값 — 마케팅 표면의 유일한 수준 |</p>
-<p>| 1 | 사진 — 풀 블리드 이미지 또는 비디오 | 기본 깊이 매체; 사진이 모든 것을 들어줍니다 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0</td><td>플랫</td><td>기본값 — 마케팅 표면의 유일한 수준</td></tr><tr><td>1</td><td>사진 — 풀 블리드 이미지 또는 비디오</td><td>기본 깊이 매체; 사진이 모든 것을 들어줍니다</td></tr></tbody></table>
 <p>브랜드는 그림자, 흐림 효과, 광선 또는 그라데이션 오버레이를 사용하지 않습니다. 깊이는 사진과 같습니다. 황혼에 발사되는 로켓은 CSS 그림자가 시뮬레이션할 수 없는 자연스러운 대기 깊이를 갖습니다. 문자를 이미지와 분리해야 하는 경우 이미지는 스크림이 아닌 더 어둡게 등급화됩니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <p>사진과 자동 재생 로켓 발사 비디오는 유일한 장식적인 깊이입니다. 탐색 및 CTA 호버 상태에 몇 개의 최소한의 SVG 화살표 쉐브론 외에는 일러스트레이션이나 아이콘이 없습니다.</p>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 양식 입력(쇼핑 사이트) |</p>
-<p>| _`` | 8픽셀 | 제품 카드 크롬, 동영상 프레임 쇼핑 |</p>
-<p>| _`` | 16px | 더 큰 표면 크롬 |</p>
-<p>| _`` | 32px | 유령 윤곽선 알약 CTA(브랜드 시그니처 버튼 모양) |</p>
-<p>| _`` | 9999px | 비디오 프레임의 원형 재생 버튼 오버레이 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>양식 입력(쇼핑 사이트)</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>8픽셀</td><td>제품 카드 크롬, 동영상 프레임 쇼핑</td></tr><tr><td>_<code>{rounded.md}</code></td><td>16px</td><td>더 큰 표면 크롬</td></tr><tr><td>_<code>{rounded.pill}</code></td><td>32px</td><td>유령 윤곽선 알약 CTA(브랜드 시그니처 버튼 모양)</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>비디오 프레임의 원형 재생 버튼 오버레이</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
-<p>모든 사진은 전체 뷰포트 블리드, 가장자리에서 가장자리까지이며 마케팅 사이트의 카드에 삽입되지 않습니다. 상점 사이트에서 제품 사진은 그림자가 없는 `` 8px 컨테이너 안에 있습니다. 마케팅 사진의 가로 세로 비율은 원본 이미지에 따라 다릅니다. 강제 비율은 없습니다. 사진이 이어집니다.</p>
+<p>모든 사진은 전체 뷰포트 블리드, 가장자리에서 가장자리까지이며 마케팅 사이트의 카드에 삽입되지 않습니다. 상점 사이트에서 제품 사진은 그림자가 없는 <code>{rounded.sm}</code> 8px 컨테이너 안에 있습니다. 마케팅 사진의 가로 세로 비율은 원본 이미지에 따라 다릅니다. 강제 비율은 없습니다. 사진이 이어집니다.</p>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-ghost-on-dark`** — 마케팅 표면의 범용 CTA.</p>
+<p><strong><code>button-ghost-on-dark</code></strong> — 마케팅 표면의 범용 CTA.</p>
 <ul>
-<li>배경 ``(촬영된 캔버스에 대해 투명), 1px 단색 `` 테두리, 텍스트 ``, 유형 ``(대문자, 13px/700/1.17px 추적), 패딩 ` `(18px 24px), 반올림 `` 32px.</li>
+<li>배경 <code>{colors.canvas-night}</code>(촬영된 캔버스에 대해 투명), 1px 단색 <code>{colors.on-primary}</code> 테두리, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button-cap}</code>(대문자, 13px/700/1.17px 추적), 패딩 <code>{spacing.lg} {spacing.xl}</code>(18px 24px), 반올림 <code>{rounded.pill}</code> 32px.</li>
 </ul>
-<p>**`button-ghost-on-light`** — 상점/라이트 페이지의 동일한 버튼.</p>
+<p><strong><code>button-ghost-on-light</code></strong> — 상점/라이트 페이지의 동일한 버튼.</p>
 <ul>
-<li>배경 ``(밝은 캔버스에 대해 투명), 1px 실선 `` 테두리, 텍스트 ``, 그 외 동일.</li>
+<li>배경 <code>{colors.canvas-light}</code>(밝은 캔버스에 대해 투명), 1px 실선 <code>{colors.ink}</code> 테두리, 텍스트 <code>{colors.ink}</code>, 그 외 동일.</li>
 </ul>
-<p>**`button-filled-cool`** — 매장 제품 카드에 변형 채우기</p>
+<p><strong><code>button-filled-cool</code></strong> — 매장 제품 카드에 변형 채우기</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 동일한 알약 형상. "장바구니에 추가" 또는 유사한 제품 CTA로 사용됩니다.</li>
+<li>배경 <code>{colors.canvas-cool}</code>, 텍스트 <code>{colors.ink}</code>, 동일한 알약 형상. "장바구니에 추가" 또는 유사한 제품 CTA로 사용됩니다.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-photo-band`** — 마케팅 페이지의 풀 블리드 사진 밴드</p>
+<p><strong><code>card-photo-band</code></strong> — 마케팅 페이지의 풀 블리드 사진 밴드</p>
 <ul>
-<li>배경 ``, 패딩 0, 반올림 ``. 사진은 밴드 전체를 가득 채운다. 유형과 CTA가 오버레이되어 있습니다.</li>
+<li>배경 <code>{colors.canvas-night}</code>, 패딩 0, 반올림 <code>{rounded.xs}</code>. 사진은 밴드 전체를 가득 채운다. 유형과 CTA가 오버레이되어 있습니다.</li>
 </ul>
-<p>**`card-shop-product`** — 상점 사이트의 제품 카드.</p>
+<p><strong><code>card-shop-product</code></strong> — 상점 사이트의 제품 카드.</p>
 <ul>
-<li>배경 ``, 패딩 `` 16px, 둥근 `` 8px, 1px `` 테두리. 상단의 제품 사진, ``의 이름, `` 700의 가격, 하단의 "장바구니에 추가" 버튼.</li>
+<li>배경 <code>{colors.canvas-light}</code>, 패딩 <code>{spacing.md}</code> 16px, 둥근 <code>{rounded.sm}</code> 8px, 1px <code>{colors.hairline-on-light}</code> 테두리. 상단의 제품 사진, <code>{typography.body-md}</code>의 이름, <code>{typography.body-md}</code> 700의 가격, 하단의 "장바구니에 추가" 버튼.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 상점 사이트에 양식 입력.</p>
+<p><strong><code>text-input</code></strong> — 상점 사이트에 양식 입력.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(12px 16px), 반올림 `` 4px, 1px `` 테두리.</li>
+<li>배경 <code>{colors.canvas-light}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.body-md}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>(12px 16px), 반올림 <code>{rounded.xs}</code> 4px, 1px <code>{colors.hairline-on-light}</code> 테두리.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**`nav-bar-overlay`** — 마케팅 사이트 전체의 상단 탐색.</p>
+<p><strong><code>nav-bar-overlay</code></strong> — 마케팅 사이트 전체의 상단 탐색.</p>
 <ul>
-<li>배경 ``(히어로 사진 위에 투명), 텍스트 ``, ``(대문자)를 입력하세요. 왼쪽의 로고 워드마크는 ~147×19px, 탐색 항목은 대문자로 가로로 표시되고 패딩은 ` `(24px 32px)입니다. 탐색은 오버레이 처리를 유지하면서 스크롤 시 고정/고정됩니다.</li>
+<li>배경 <code>{colors.canvas-night}</code>(히어로 사진 위에 투명), 텍스트 <code>{colors.on-primary}</code>, <code>{typography.button-cap}</code>(대문자)를 입력하세요. 왼쪽의 로고 워드마크는 ~147×19px, 탐색 항목은 대문자로 가로로 표시되고 패딩은 <code>{spacing.xl} {spacing.xxl}</code>(24px 32px)입니다. 탐색은 오버레이 처리를 유지하면서 스크롤 시 고정/고정됩니다.</li>
 </ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>**풀 블리드 사진/비디오 히어로** — 모든 마케팅 밴드는 풀 뷰포트 사진 또는 자동 재생 로켓 발사 비디오입니다. 문자와 CTA는 스크림 없이 불투명도가 높은 사진 위에 오버레이되어 있습니다. 오버레이 레이어 없이 문자가 깔끔하게 표시되도록 사진 등급이 지정되었습니다.</p>
-<p>**대문자 디스플레이 헤드라인** — 1.6px 포지티브 트래킹이 포함된 80px D-DIN-Bold 대문자 헤드라인은 브랜드에서 가장 눈에 띄는 인쇄상의 순간입니다. 항상 대문자, 항상 굵은 글씨, 항상 긍정적인 문자로 표시됩니다.</p>
-<p>**`link-on-dark`** — 어두운 캔버스의 인라인 링크.</p>
+<p><strong>풀 블리드 사진/비디오 히어로</strong> — 모든 마케팅 밴드는 풀 뷰포트 사진 또는 자동 재생 로켓 발사 비디오입니다. 문자와 CTA는 스크림 없이 불투명도가 높은 사진 위에 오버레이되어 있습니다. 오버레이 레이어 없이 문자가 깔끔하게 표시되도록 사진 등급이 지정되었습니다.</p>
+<p><strong>대문자 디스플레이 헤드라인</strong> — 1.6px 포지티브 트래킹이 포함된 80px D-DIN-Bold 대문자 헤드라인은 브랜드에서 가장 눈에 띄는 인쇄상의 순간입니다. 항상 대문자, 항상 굵은 글씨, 항상 긍정적인 문자로 표시됩니다.</p>
+<p><strong><code>link-on-dark</code></strong> — 어두운 캔버스의 인라인 링크.</p>
 <ul>
-<li>텍스트 ``(흰색)에 밑줄이 계속 표시됩니다.</li>
+<li>텍스트 <code>{colors.link-on-dark}</code>(흰색)에 밑줄이 계속 표시됩니다.</li>
 </ul>
-<p>**`link-on-light`** — 가벼운 캔버스의 인라인 링크.</p>
+<p><strong><code>link-on-light</code></strong> — 가벼운 캔버스의 인라인 링크.</p>
 <ul>
-<li>텍스트 ``에 밑줄이 계속 표시됩니다.</li>
+<li>텍스트 <code>{colors.ink}</code>에 밑줄이 계속 표시됩니다.</li>
 </ul>
-<p>**`footer-dark`** — 사이트 전체 바닥글.</p>
+<p><strong><code>footer-dark</code></strong> — 사이트 전체 바닥글.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(32px 24px). ``(대문자)의 탐색 열과 하단에 작은 법적/저작권 행이 있습니다.</li>
+<li>배경 <code>{colors.canvas-night}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.caption}</code>, 패딩 <code>{spacing.xxl} {spacing.xl}</code>(32px 24px). <code>{typography.micro-cap}</code>(대문자)의 탐색 열과 하단에 작은 법적/저작권 행이 있습니다.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하세요</h4>
 <ul>
 <li>모든 마케팅 밴드의 주요 장식 요소로 풀 블리드 사진이나 자동 재생 동영상을 사용하세요.</li>
 <li>양수 0.96~1.6px 문자 간격을 사용하여 대문자 D-DIN-Bold로 디스플레이 계층을 렌더링합니다. 넓은 추적이 시그니처입니다.</li>
-<li>밴드당 단일 ``을 사용합니다. 브랜드는 마케팅 화면에 두 개의 CTA를 나란히 표시하지 않습니다.</li>
+<li>밴드당 단일 <code>{button-ghost-on-dark}</code>을 사용합니다. 브랜드는 마케팅 화면에 두 개의 CTA를 나란히 표시하지 않습니다.</li>
 <li>모든 사진을 스크림, 그라디언트, 오버레이 없이 이미지를 존중하는 유형과 연결하세요. 캔버스가 아닌 사진에 등급을 매기세요.</li>
 <li>마케팅 페이지에서 탐색 오버레이 스타일(투명, 이미지에 흰색)을 유지합니다.</li>
 </ul>
@@ -636,14 +598,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 와이드 | ≥ 1500픽셀 | 전체 영웅 사진; 1200px의 최대 콘텐츠 유형 열 |</p>
-<p>| 데스크탑 | 1280~1499px | 기본 데스크탑 레이아웃 |</p>
-<p>| 노트북 | 961~1279px | 유형 열이 조여집니다. 사진 자르기 조정 |</p>
-<p>| 태블릿 | 768~960px | 디스플레이가 80 → 60px 감소합니다. 탐색 압축 |</p>
-<p>| 모바일 | 600~767px | 디스플레이가 48px로 떨어집니다. 고스트 버튼은 알약 모양을 유지합니다 |</p>
-<p>| 소형 모바일 | _< 600px | Display drops to 40px; nav becomes hamburger |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>와이드</td><td>≥ 1500픽셀</td><td>전체 영웅 사진; 1200px의 최대 콘텐츠 유형 열</td></tr><tr><td>데스크탑</td><td>1280~1499px</td><td>기본 데스크탑 레이아웃</td></tr><tr><td>노트북</td><td>961~1279px</td><td>유형 열이 조여집니다. 사진 자르기 조정</td></tr><tr><td>태블릿</td><td>768~960px</td><td>디스플레이가 80 → 60px 감소합니다. 탐색 압축</td></tr><tr><td>모바일</td><td>600~767px</td><td>디스플레이가 48px로 떨어집니다. 고스트 버튼은 알약 모양을 유지합니다</td></tr><tr><td>소형 모바일</td><td>_&lt; 600px</td><td>Display drops to 40px; nav becomes hamburger</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>고스트 알약 버튼은 18px 수직 패딩 × 13px 선 높이로 인해 ≥ 50×50px에 도달했습니다. WCAG AAA 규격을 준수합니다.</li>
@@ -657,85 +612,76 @@ footer a:hover{color:var(--text)}
 <li>제품 그리드 계단식 4단 → 2단 → 1단 쇼핑</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
-<p>마케팅 사진은 주요 중단점에서 아트 디렉션 크롭이 포함된 데스크탑/태블릿/모바일용 `srcset`을 사용합니다. 이동 작물은 중앙 초점 주제를 선호합니다. 넓은 작물은 환경적 맥락(완전한 발사대, 완전한 화성 지평선)을 선호합니다.</p>
+<p>마케팅 사진은 주요 중단점에서 아트 디렉션 크롭이 포함된 데스크탑/태블릿/모바일용 <code>srcset</code>을 사용합니다. 이동 작물은 중앙 초점 주제를 선호합니다. 넓은 작물은 환경적 맥락(완전한 발사대, 완전한 화성 지평선)을 선호합니다.</p>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요.</p>
-<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(``, ``, ``).</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md`을 실행합니다.</p>
+<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.canvas-night}</code>, <code>{button-ghost-on-dark}</code>, <code>{rounded.pill}</code>).</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
 <p>4. 새 변형을 별도의 항목으로 추가합니다.</p>
-<p>5. 기본 본문은 ``입니다. 마케팅 리드용으로 ``을 예약하세요.</p>
+<p>5. 기본 본문은 <code>{typography.body-md}</code>입니다. 마케팅 리드용으로 <code>{typography.body-lg}</code>을 예약하세요.</p>
 <p>6. 흑백만 사용하는 규칙은 부담이 됩니다. 브랜드 강조 색상을 추가하면 시스템이 손상됩니다.</p>
 <p>7. Ghost pill은 유일한 마케팅 CTA입니다. 채워진 버튼은 상점 사이트에서만 독점적으로 제공됩니다.</p></div>
     <div data-lang-body-ja style="display:none"><h3 class="md-h3">概要</h3>
-<p>Spasex のデザイン言語は否定の実践です。真っ黒のキャンバス、タイトな垂直先頭と大文字で設定された白いディスプレイ タイプ、フルブリード写真または自動再生のロケット発射ビデオを唯一のクロムとして使用します。白黒を超えるブランドカラーはありません。装飾的な形はありません。マーケティング ページにはカード グリッドや価格表はありません。すべてのバンドは、__CODEBCK_451___ (80px D-DIN-Bold) の 1 つのすべて大文字の見出しと 1 つのゴーストアウトラインの錠剤 CTA と組み合わせられた、1 つのフルビューポートの写真またはビデオです。この構成は、SaaS ランディング ページというよりも映画のタイトル カードに近いです。</p>
-<p>ブランドの奥深さは写真からもわかります。火星の風景、ロケットの排気プルーム、日没時の発射台上の F9 ブースター - これらはデザイン システムです。タイプは、スクリムやグラデーション オーバーレイを使用せず、高い不透明度でその上に配置されます。写真はグレーディングされているため、活字はきれいに着地します。文字に背景が必要な場合は、__CODEBCK_452___ (かろうじて持ち上げられたほぼ黒) に配置され、__CODEBCK_453___ に 1 ピクセルのヘアラインが付けられます。</p>
-<p>タイポグラフィは、表示層 (大文字、タイトなトラッキング、凝縮感) の **D-DIN-Bold** と、本体ラベルとボタン ラベルの **D-DIN** 通常に分割されます。第三のファミリーは存在せず、ショップサイトの価格設定でも同じ 2 つのカットが使用されています。ディスプレイ サイズは、垂直方向の先頭が異常にタイト (0.95 ～ 1.25) で、水平方向のトラッキングが異常に緩い (80 ピクセルで 1.6 ピクセル プラス) ため、ブランドはデザインされているというよりも、設計されていると感じます。</p>
-<p>**主な特徴:**</p>
+<p>Spasex のデザイン言語は否定の実践です。真っ黒のキャンバス、タイトな垂直先頭と大文字で設定された白いディスプレイ タイプ、フルブリード写真または自動再生のロケット発射ビデオを唯一のクロムとして使用します。白黒を超えるブランドカラーはありません。装飾的な形はありません。マーケティング ページにはカード グリッドや価格表はありません。すべてのバンドは、<code>{typography.display-xxl}</code> (80px D-DIN-Bold) の 1 つのすべて大文字の見出しと 1 つのゴーストアウトラインの錠剤 CTA と組み合わせられた、1 つのフルビューポートの写真またはビデオです。この構成は、SaaS ランディング ページというよりも映画のタイトル カードに近いです。</p>
+<p>ブランドの奥深さは写真からもわかります。火星の風景、ロケットの排気プルーム、日没時の発射台上の F9 ブースター - これらはデザイン システムです。タイプは、スクリムやグラデーション オーバーレイを使用せず、高い不透明度でその上に配置されます。写真はグレーディングされているため、活字はきれいに着地します。文字に背景が必要な場合は、<code>{colors.canvas-night-soft}</code> (かろうじて持ち上げられたほぼ黒) に配置され、<code>{colors.hairline-on-dark}</code> に 1 ピクセルのヘアラインが付けられます。</p>
+<p>タイポグラフィは、表示層 (大文字、タイトなトラッキング、凝縮感) の <strong>D-DIN-Bold</strong> と、本体ラベルとボタン ラベルの <strong>D-DIN</strong> 通常に分割されます。第三のファミリーは存在せず、ショップサイトの価格設定でも同じ 2 つのカットが使用されています。ディスプレイ サイズは、垂直方向の先頭が異常にタイト (0.95 ～ 1.25) で、水平方向のトラッキングが異常に緩い (80 ピクセルで 1.6 ピクセル プラス) ため、ブランドはデザインされているというよりも、設計されていると感じます。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>単一キャンバス: マーケティング用の純粋な__CODEBCK_454___ (``)。 `` ショップサイトのみ</li>
+<li>単一キャンバス: マーケティング用の純粋な<code>{colors.canvas-night}</code> (<code>#000000</code>)。 <code>{colors.canvas-light}</code> ショップサイトのみ</li>
 <li>ポジティブ水平トラッキング (80 ピクセルで 1.6 ピクセル) を備えた大文字の D-DIN-Bold で層を表示します。これは、ブランドのタイポグラフィーの特徴です。</li>
 <li>_主要な装飾要素としてのフルブリード写真または自動再生ビデオ。タイプはスクリムなしで画像上に直接配置されます。</li>
-<li>バンドごとにゴーストで輪郭を描かれた単一の丸薬 CTA、__CODEBCK_457___ 半径 32 ピクセル — 塗りつぶされず、アクセント色も付けられません。</li>
-<li>すべて大文字の眉毛マイクロテキスト (`` および ``)、ポジティブ 0.96 ～ 1.17 ピクセルのトラッキング - すべてのクロム要素が大文字で叫ばれます。</li>
+<li>バンドごとにゴーストで輪郭を描かれた単一の丸薬 CTA、<code>{rounded.pill}</code> 半径 32 ピクセル — 塗りつぶされず、アクセント色も付けられません。</li>
+<li>すべて大文字の眉毛マイクロテキスト (<code>{typography.micro-cap}</code> および <code>{typography.button-cap}</code>)、ポジティブ 0.96 ～ 1.17 ピクセルのトラッキング - すべてのクロム要素が大文字で叫ばれます。</li>
 <li>写真にオーバーレイされるトップ ナビゲーションを修正しました。不透明な背景はなく、画像に白だけが表示されます。</li>
 <li>80 ピクセルのディスプレイで 0.95 のタイトな行高 — 垂直方向の圧縮がエンジニアリングの美学です。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> **ソース ページ:** ホーム (`/`)、__CODEBCK_461___、__CODEBCK_462___、__CODEBCK_463___、__CODEBCK_464___.</p>
+<p>> <strong>ソース ページ:</strong> ホーム (<code>/</code>)、<code>/shop</code>、<code>/vehicles/starship</code>、<code>/humanspaceflight/overview</code>、<code>/mission</code>.</p>
 <h4 class="md-h4">ブランドとアクセント_</h4>
 <p>このブランドにはアクセントカラーがありません。黒と白はすべての色彩の仕事をします。写真は 1 つおきの色相を提供します。</p>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス ナイト** (`` — ``): デフォルトのマーケティング キャンバス。 純粋な黒、色合いはありません。</li>
-<li>**キャンバス ナイト ソフト** (`` — ``): 純粋な黒のヒーローから微妙に分離する必要があるコンテンツ セクションを、かろうじて黒に近い色にしています。</li>
-<li>**キャンバス ライト** (`` — ``): ショップ サイトの製品表面。</li>
-<li>**キャンバス クール** (`` — ``): ショップ サイトの 2 番目のサーフェスとして、および特定のゴースト ボタンのホバー キャンバスとして使用される、淡いクール ブルー ホワイト。</li>
-<li>**暗い色のヘアライン** (`` — ``): 暗い表面クロムに 1 ピクセルの境界線。</li>
-<li>**ライトのヘアライン** (`` — ``): ショップ サイト カードの境界線。</li>
+<li><strong>キャンバス ナイト</strong> (<code>{colors.canvas-night}</code> — <code>#000000</code>): デフォルトのマーケティング キャンバス。 純粋な黒、色合いはありません。</li>
+<li><strong>キャンバス ナイト ソフト</strong> (<code>{colors.canvas-night-soft}</code> — <code>#0a0a0a</code>): 純粋な黒のヒーローから微妙に分離する必要があるコンテンツ セクションを、かろうじて黒に近い色にしています。</li>
+<li><strong>キャンバス ライト</strong> (<code>{colors.canvas-light}</code> — <code>#ffffff</code>): ショップ サイトの製品表面。</li>
+<li><strong>キャンバス クール</strong> (<code>{colors.canvas-cool}</code> — <code>#f0f0fa</code>): ショップ サイトの 2 番目のサーフェスとして、および特定のゴースト ボタンのホバー キャンバスとして使用される、淡いクール ブルー ホワイト。</li>
+<li><strong>暗い色のヘアライン</strong> (<code>{colors.hairline-on-dark}</code> — <code>#3a3a3f</code>): 暗い表面クロムに 1 ピクセルの境界線。</li>
+<li><strong>ライトのヘアライン</strong> (<code>{colors.hairline-on-light}</code> — <code>#e0e0e8</code>): ショップ サイト カードの境界線。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**プライマリ** (`` — ``): 暗いキャンバス上のデフォルトのテキスト。マーケティング サイト全体で主要なテキストの色。</li>
-<li>**プライマリミュート時** (`` — ``): 暗い表面上の二次テキストに使用されるわずかに冷めた白 — `` とほとんど区別できませんが、階層を示唆するには十分です。</li>
-<li>**インク** (`` — ``): ライト サーフェス上のデフォルトのテキスト (ショップ サイト)。</li>
-<li>**インクミュート** (`` — ``): ライト サーフェス上のセカンダリ テキスト。</li>
+<li><strong>プライマリ</strong> (<code>{colors.on-primary}</code> — <code>#ffffff</code>): 暗いキャンバス上のデフォルトのテキスト。マーケティング サイト全体で主要なテキストの色。</li>
+<li><strong>プライマリミュート時</strong> (<code>{colors.on-primary-mute}</code> — <code>#f0f0fa</code>): 暗い表面上の二次テキストに使用されるわずかに冷めた白 — <code>{colors.on-primary}</code> とほとんど区別できませんが、階層を示唆するには十分です。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#000000</code>): ライト サーフェス上のデフォルトのテキスト (ショップ サイト)。</li>
+<li><strong>インクミュート</strong> (<code>{colors.ink-mute}</code> — <code>#5a5a5f</code>): ライト サーフェス上のセカンダリ テキスト。</li>
 </ul>
 <h4 class="md-h4">リンク</h4>
 <ul>
-<li>**ダーク上のリンク** (`` — ``): ダーク キャンバス上の下線付きインライン リンク。</li>
-<li>**リンク ブルー フォールバック** (`` — ``): スタイルのないフォールバック コンテキストで表示されるブラウザーのデフォルト — 完全を期すために文書化されており、ブランド カラーとしては使用されません。</li>
+<li><strong>ダーク上のリンク</strong> (<code>{colors.link-on-dark}</code> — <code>#ffffff</code>): ダーク キャンバス上の下線付きインライン リンク。</li>
+<li><strong>リンク ブルー フォールバック</strong> (<code>{colors.link-blue-fallback}</code> — <code>#0000ee</code>): スタイルのないフォールバック コンテキストで表示されるブラウザーのデフォルト — 完全を期すために文書化されており、ブランド カラーとしては使用されません。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>表示層は **D-DIN-Bold** です。これは、ドイツの DIN 1451 規格 (アウトバーンの道路標識やエンジニアリング設計図で使用される) からインスピレーションを得た工業用の概念が凝縮されたものです。使用できない場合は、**Arial Narrow**、次に Arial、次に Verdana にフォールバックします。フォールバック チェーンは装飾よりも幅の圧縮を優先します。</p>
-<p>UI 層は **D-DIN** (標準ウェイト) で、標準幅の同じファミリーで、本文、ボタンのラベル、キャプションに使用されます。</p>
-<p>D-DIN は **DIN Type Foundry** から無料で入手できます (また、同じ名前の無料バージョンが広く配布されています)。ブランドの忠実性を最大限に高めるには、D-DIN を直接使用します。代わりに、文字間隔 1.6 ピクセルのポジティブ トラッキングを使用した重いウェイト (700+) の **Inter** がリズムに近づきます。 セリフや人文主義的な代替文は避けてください。</p>
+<p>表示層は <strong>D-DIN-Bold</strong> です。これは、ドイツの DIN 1451 規格 (アウトバーンの道路標識やエンジニアリング設計図で使用される) からインスピレーションを得た工業用の概念が凝縮されたものです。使用できない場合は、<strong>Arial Narrow</strong>、次に Arial、次に Verdana にフォールバックします。フォールバック チェーンは装飾よりも幅の圧縮を優先します。</p>
+<p>UI 層は <strong>D-DIN</strong> (標準ウェイト) で、標準幅の同じファミリーで、本文、ボタンのラベル、キャプションに使用されます。</p>
+<p>D-DIN は <strong>DIN Type Foundry</strong> から無料で入手できます (また、同じ名前の無料バージョンが広く配布されています)。ブランドの忠実性を最大限に高めるには、D-DIN を直接使用します。代わりに、文字間隔 1.6 ピクセルのポジティブ トラッキングを使用した重いウェイト (700+) の <strong>Inter</strong> がリズムに近づきます。 セリフや人文主義的な代替文は避けてください。</p>
 <h4 class="md-h4">階層</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 80ピクセル | 700 | 0.95 | 1.6ピクセル |ヒーローの見出し (大文字) |</p>
-<p>| `` | 60ピクセル | 700 | 1.2 | 1.2ピクセル |セクションオープナー (大文字) |</p>
-<p>| `` | 48ピクセル | 700 | 1.25 | 0.96ピクセル |サブセクションの見出し (大文字) |</p>
-<p>| `` | 16ピクセル | 400 | 1.7 | 0.32ピクセル |マーケティング団体のリーダー |</p>
-<p>| `` | 16ピクセル | 400 | 1.5 | 0.32ピクセル |デフォルトの UI 本文 |</p>
-<p>| `` | 13.008ピクセル | 700 | 0.94 | 1.17ピクセル |すべて大文字のボタン ラベル |</p>
-<p>| `` | 12ピクセル | 400 | 2.0 | 0.96ピクセル |すべて大文字の眉毛 / ナビゲーション アイテム |</p>
-<p>| `` | 13.008ピクセル | 400 | 1.5 | 0 |ヘルパー/フッター テキスト |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>80ピクセル</td><td>700</td><td>0.95</td><td>1.6ピクセル</td><td>ヒーローの見出し (大文字)</td></tr><tr><td><code>{typography.display-xl}</code></td><td>60ピクセル</td><td>700</td><td>1.2</td><td>1.2ピクセル</td><td>セクションオープナー (大文字)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>48ピクセル</td><td>700</td><td>1.25</td><td>0.96ピクセル</td><td>サブセクションの見出し (大文字)</td></tr><tr><td><code>{typography.body-lg}</code></td><td>16ピクセル</td><td>400</td><td>1.7</td><td>0.32ピクセル</td><td>マーケティング団体のリーダー</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.5</td><td>0.32ピクセル</td><td>デフォルトの UI 本文</td></tr><tr><td><code>{typography.button-cap}</code></td><td>13.008ピクセル</td><td>700</td><td>0.94</td><td>1.17ピクセル</td><td>すべて大文字のボタン ラベル</td></tr><tr><td><code>{typography.micro-cap}</code></td><td>12ピクセル</td><td>400</td><td>2.0</td><td>0.96ピクセル</td><td>すべて大文字の眉毛 / ナビゲーション アイテム</td></tr><tr><td><code>{typography.caption}</code></td><td>13.008ピクセル</td><td>400</td><td>1.5</td><td>0</td><td>ヘルパー/フッター テキスト</td></tr></tbody></table>
 <h4 class="md-h4">原則_</h4>
 <ul>
-<li>**表示全体で大文字。** すべての表示層が大文字で表示されます。このブランドでは、文例を大文字で表示する見出しは決して使用しません。</li>
-<li>**表示上の垂直方向の行送りがタイトです。** 80 ピクセルで 0.95、60 ピクセルで 1.2 — タイプはエンジニア的に厳密にスタックされます。</li>
-<li>**幅広い水平トラッキング。** ディスプレイ サイズの正の 0.96 ～ 1.6 ピクセルのトラッキング。キャップの眉毛にプラスの 0.96 ～ 1.17px。ワイド トラッキングはブランドの特徴であるオプティカル エアです。</li>
-<li>**モノラルではありません。** コード ブロックはブランドのタイポグラフィ システムの一部ではありません。</li>
+<li><strong>表示全体で大文字。</strong> すべての表示層が大文字で表示されます。このブランドでは、文例を大文字で表示する見出しは決して使用しません。</li>
+<li><strong>表示上の垂直方向の行送りがタイトです。</strong> 80 ピクセルで 0.95、60 ピクセルで 1.2 — タイプはエンジニア的に厳密にスタックされます。</li>
+<li><strong>幅広い水平トラッキング。</strong> ディスプレイ サイズの正の 0.96 ～ 1.6 ピクセルのトラッキング。キャップの眉毛にプラスの 0.96 ～ 1.17px。ワイド トラッキングはブランドの特徴であるオプティカル エアです。</li>
+<li><strong>モノラルではありません。</strong> コード ブロックはブランドのタイポグラフィ システムの一部ではありません。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>**D-DIN** は自由に利用できます (その名前の元の DIN スタイルのフェイスは広く配布されています)。使用できない場合は、表示サイズとして__CODEBCK_498___、__CODEBCK_499___、_`line-height: 0.95` でウェイト 700 の **Inter** を使用します。これはリズムと一致します。 Helvetica や Arial をデフォルトの重量で使用することは避けてください。このブランドには凝縮された工業用カットが必要です。セリフのフォールバックを完全に避けてください。</p>
+<p><strong>D-DIN</strong> は自由に利用できます (その名前の元の DIN スタイルのフェイスは広く配布されています)。使用できない場合は、表示サイズとして<code>letter-spacing: 1.6px</code>、<code>text-transform: uppercase</code>、_<code>line-height: 0.95</code> でウェイト 700 の <strong>Inter</strong> を使用します。これはリズムと一致します。 Helvetica や Arial をデフォルトの重量で使用することは避けてください。このブランドには凝縮された工業用カットが必要です。セリフのフォールバックを完全に避けてください。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位**: 8 ピクセル (より密なサブ単位 4 / 12 / 16 / 18 / 24)。</li>
-<li>_**トークン**: `` 4px · `` 8px · `` 12px · `` 16px · `` 18px · `` 24px · `` 32px · `` 48px.</li>
-<li>**セクション パディング**: マーケティングのフルビューポート バンド - 上下に内部パディングはありません。写真はその断面です。ショップ サイトでは、セクションに 48 ～ 64 ピクセルの垂直パディングが使用されます。</li>
+<li><strong>基本単位</strong>: 8 ピクセル (より密なサブ単位 4 / 12 / 16 / 18 / 24)。</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 18px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 48px.</li>
+<li><strong>セクション パディング</strong>: マーケティングのフルビューポート バンド - 上下に内部パディングはありません。写真はその断面です。ショップ サイトでは、セクションに 48 ～ 64 ピクセルの垂直パディングが使用されます。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
@@ -746,78 +692,69 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>マーケティング ページには従来の空白スペースが最小限に抑えられており、写真がすべてのスペースを占めています。ここでの「空白」とは、ロケット写真の暗い空、または何もない火星の地形を意味します。ネガティブ スペースは写真的なものであり、UI の選択ではありません。 ショップ サイトでは、空白は標準の 32 ピクセルのグリッド余白に戻ります。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 |フラット |デフォルト — マーケティング面での唯一のレベル |</p>
-<p>| 1 |写真 — フルブリード画像またはビデオ |主要な深さ媒体。写真がすべての効果を発揮します |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0</td><td>フラット</td><td>デフォルト — マーケティング面での唯一のレベル</td></tr><tr><td>1</td><td>写真 — フルブリード画像またはビデオ</td><td>主要な深さ媒体。写真がすべての効果を発揮します</td></tr></tbody></table>
 <p>このブランドでは、ドロップ シャドウ、ぼかし、グロー、グラデーション オーバーレイを使用していません。深さは写真のようなものです。夕暮れ時に打ち上げられるロケットには、CSS シャドウではシミュレートできない自然な大気の深さがあります。文字と画像を分離する必要がある場合、画像はスクリムされるのではなく、より暗くグレーディングされます。</p>
 <h4 class="md-h4">装飾の深さ_</h4>
 <p>写真と自動再生されるロケット発射ビデオが唯一の装飾的な深みです。ナビゲーションおよび CTA ホバー状態では、いくつかの最小限の SVG 矢印シェブロンを超えるイラストやアイコンはありません。</p>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |フォーム入力 (ショップ サイト) |</p>
-<p>| `` | 8ピクセル |ショップ商品カード クロム、ビデオ フレーム |</p>
-<p>| `` | 16ピクセル |より大きな表面クロム |</p>
-<p>| `` | 32ピクセル |ゴーストの輪郭を描いた錠剤 CTA (ブランドの特徴的なボタンの形状) |</p>
-<p>| `` | 9999ピクセル |ビデオ フレーム上の円形の再生ボタン オーバーレイ |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>フォーム入力 (ショップ サイト)</td></tr><tr><td><code>{rounded.sm}</code></td><td>8ピクセル</td><td>ショップ商品カード クロム、ビデオ フレーム</td></tr><tr><td><code>{rounded.md}</code></td><td>16ピクセル</td><td>より大きな表面クロム</td></tr><tr><td><code>{rounded.pill}</code></td><td>32ピクセル</td><td>ゴーストの輪郭を描いた錠剤 CTA (ブランドの特徴的なボタンの形状)</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>ビデオ フレーム上の円形の再生ボタン オーバーレイ</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
-<p>すべての写真はビューポートの端から端まで完全に裁ち落としされ、マーケティング サイトのカードにはめ込まれることはありません。ショップ サイトでは、商品写真は影のない__CODEBCK_514___ 8ピクセルのコンテナ内に配置されます。マーケティング写真のアスペクト比はソース画像によって異なります。強制的な比率はありません。写真が続きます。</p>
+<p>すべての写真はビューポートの端から端まで完全に裁ち落としされ、マーケティング サイトのカードにはめ込まれることはありません。ショップ サイトでは、商品写真は影のない<code>{rounded.sm}</code> 8ピクセルのコンテナ内に配置されます。マーケティング写真のアスペクト比はソース画像によって異なります。強制的な比率はありません。写真が続きます。</p>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">ボタン</h4>
-<p>_**`button-ghost-on-dark`** — マーケティング サーフェイス上のユニバーサル CTA。</p>
+<p><strong><code>button-ghost-on-dark</code></strong> — マーケティング サーフェイス上のユニバーサル CTA。</p>
 <ul>
-<li>背景__CODEBCK_516___ (撮影されたキャンバスに対して透明)、1ピクセルのソリッド__CODEBCK_517___境界線、テキスト__CODEBCK_518___、タイプ__CODEBCK_519___(大文字、13ピクセル / 700 / 1.17ピクセルのトラッキング)、パディング__CODEBCK_520___ (18ピクセル) 24px)、四捨五入__CODEBCK_521___ 32px.</li>
+<li>背景<code>{colors.canvas-night}</code> (撮影されたキャンバスに対して透明)、1ピクセルのソリッド<code>{colors.on-primary}</code>境界線、テキスト<code>{colors.on-primary}</code>、タイプ<code>{typography.button-cap}</code>(大文字、13ピクセル / 700 / 1.17ピクセルのトラッキング)、パディング<code>{spacing.lg} {spacing.xl}</code> (18ピクセル) 24px)、四捨五入<code>{rounded.pill}</code> 32px.</li>
 </ul>
-<p>**`button-ghost-on-light`** — ショップ/ライト ページの同じボタン。</p>
+<p><strong><code>button-ghost-on-light</code></strong> — ショップ/ライト ページの同じボタン。</p>
 <ul>
-<li>背景__CODEBCK_523___(ライトキャンバスに対して透明)、1ピクセルのソリッド__CODEBCK_524___境界線、テキスト__CODEBCK_525___、それ以外は同一。</li>
+<li>背景<code>{colors.canvas-light}</code>(ライトキャンバスに対して透明)、1ピクセルのソリッド<code>{colors.ink}</code>境界線、テキスト<code>{colors.ink}</code>、それ以外は同一。</li>
 </ul>
-<p>**`button-filled-cool`** — ショップ商品カードのバリエーションを入力します。</p>
+<p><strong><code>button-filled-cool</code></strong> — ショップ商品カードのバリエーションを入力します。</p>
 <ul>
-<li>背景__CODEBCK_527___、テキスト__CODEBCK_528___、同じ錠剤のジオメトリ。 「カートに追加」または類似の商品 CTA として使用されます。</li>
+<li>背景<code>{colors.canvas-cool}</code>、テキスト<code>{colors.ink}</code>、同じ錠剤のジオメトリ。 「カートに追加」または類似の商品 CTA として使用されます。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`card-photo-band`** — マーケティング ページのフルブリード写真バンド。</p>
+<p><strong><code>card-photo-band</code></strong> — マーケティング ページのフルブリード写真バンド。</p>
 <ul>
-<li>背景__CODEBCK_530___、パディング0、丸め__CODEBCK_531___。写真はバンド全体を占めています。タイプと CTA が重ねて表示されます。</li>
+<li>背景<code>{colors.canvas-night}</code>、パディング0、丸め<code>{rounded.xs}</code>。写真はバンド全体を占めています。タイプと CTA が重ねて表示されます。</li>
 </ul>
-<p>**`card-shop-product`** — ショップ サイトの製品カード。</p>
+<p><strong><code>card-shop-product</code></strong> — ショップ サイトの製品カード。</p>
 <ul>
-<li>背景__CODEBCK_533___、パディング__CODEBCK_534___ 16ピクセル、角丸__CODEBCK_535___ 8ピクセル、1ピクセル__CODEBCK_536___の境界線。 上部に製品写真、__CODEBCK_537___ に名前、__CODEBCK_538___ に価格 700 重量、下部に「カートに追加」ボタン。</li>
+<li>背景<code>{colors.canvas-light}</code>、パディング<code>{spacing.md}</code> 16ピクセル、角丸<code>{rounded.sm}</code> 8ピクセル、1ピクセル<code>{colors.hairline-on-light}</code>の境界線。 上部に製品写真、<code>{typography.body-md}</code> に名前、<code>{typography.body-md}</code> に価格 700 重量、下部に「カートに追加」ボタン。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>**`text-input`** — ショップ サイトのフォーム入力。</p>
+<p><strong><code>text-input</code></strong> — ショップ サイトのフォーム入力。</p>
 <ul>
-<li>背景__CODEBCK_540___、テキスト__CODEBCK_541___、入力__CODEBCK_542___、パディング__CODEBCK_543___ (12px 16px)、丸め__CODEBCK_544___ 4px、1px ``の境界線。</li>
+<li>背景<code>{colors.canvas-light}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-md}</code>、パディング<code>{spacing.sm} {spacing.md}</code> (12px 16px)、丸め<code>{rounded.xs}</code> 4px、1px <code>{colors.hairline-on-light}</code>の境界線。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`nav-bar-overlay`** — マーケティング サイト全体のトップ ナビゲーション。</p>
+<p><strong><code>nav-bar-overlay</code></strong> — マーケティング サイト全体のトップ ナビゲーション。</p>
 <ul>
-<li>背景__CODEBCK_547___（ヒーロー写真の上に透明）、テキスト__CODEBCK_548___、入力__CODEBCK_549___（大文字）。ロゴのワードマークは左側に約 147 × 19 ピクセル、ナビゲーション項目は大文字で水平に、パディング ` ` (24 ピクセル 32 ピクセル) です。ナビゲーションはスクロール時に固定/固定され、オーバーレイ処理が維持されます。</li>
+<li>背景<code>{colors.canvas-night}</code>（ヒーロー写真の上に透明）、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button-cap}</code>（大文字）。ロゴのワードマークは左側に約 147 × 19 ピクセル、ナビゲーション項目は大文字で水平に、パディング <code>{spacing.xl} {spacing.xxl}</code> (24 ピクセル 32 ピクセル) です。ナビゲーションはスクロール時に固定/固定され、オーバーレイ処理が維持されます。</li>
 </ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**フルブリード写真 / ビデオ ヒーロー** — すべてのマーケティング バンドは、フルビューポートの写真または自動再生されるロケット発射ビデオです。タイプと CTA は、スクリムなしで高い不透明度で写真上にオーバーレイされます。写真はグレーディングされているため、オーバーレイ レイヤーなしでも文字がきれいに着地します。</p>
-<p>**大文字の表示見出し** — 1.6 ピクセルのポジティブ トラッキングを備えた 80 ピクセルの D-DIN-Bold の大文字の見出しは、ブランドの最も認識可能なタイポグラフィの瞬間です。常に大文字、常に太字、常にポジティブに追跡されます。</p>
-<p>**`link-on-dark`** — 暗いキャンバス上のインライン リンク。</p>
+<p><strong>フルブリード写真 / ビデオ ヒーロー</strong> — すべてのマーケティング バンドは、フルビューポートの写真または自動再生されるロケット発射ビデオです。タイプと CTA は、スクリムなしで高い不透明度で写真上にオーバーレイされます。写真はグレーディングされているため、オーバーレイ レイヤーなしでも文字がきれいに着地します。</p>
+<p><strong>大文字の表示見出し</strong> — 1.6 ピクセルのポジティブ トラッキングを備えた 80 ピクセルの D-DIN-Bold の大文字の見出しは、ブランドの最も認識可能なタイポグラフィの瞬間です。常に大文字、常に太字、常にポジティブに追跡されます。</p>
+<p><strong><code>link-on-dark</code></strong> — 暗いキャンバス上のインライン リンク。</p>
 <ul>
-<li>テキスト `` (白)、継続的な下線付き。</li>
+<li>テキスト <code>{colors.link-on-dark}</code> (白)、継続的な下線付き。</li>
 </ul>
-<p>**`link-on-light`** — ライト キャンバス上のインライン リンク。</p>
+<p><strong><code>link-on-light</code></strong> — ライト キャンバス上のインライン リンク。</p>
 <ul>
-<li>テキスト `` に継続的な下線が付きます。</li>
+<li>テキスト <code>{colors.ink}</code> に継続的な下線が付きます。</li>
 </ul>
-<p>**`footer-dark`** — サイト全体のフッター。</p>
+<p><strong><code>footer-dark</code></strong> — サイト全体のフッター。</p>
 <ul>
-<li>背景__CODEBCK_556___、テキスト__CODEBCK_557___、入力__CODEBCK_558___、パディング__CODEBCK_559___ (32ピクセル 24ピクセル)。ナビゲーション列を__CODEBCK_560___ (大文字) で保持し、下部に小さな法的/著作権行を保持します。</li>
+<li>背景<code>{colors.canvas-night}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.caption}</code>、パディング<code>{spacing.xxl} {spacing.xl}</code> (32ピクセル 24ピクセル)。ナビゲーション列を<code>{typography.micro-cap}</code> (大文字) で保持し、下部に小さな法的/著作権行を保持します。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
 <li>すべてのマーケティング バンドの主要な装飾要素として、フルブリード写真または自動再生ビデオを使用します。</li>
 <li>表示層を大文字の D-DIN-Bold で、正の 0.96 ～ 1.6 ピクセルの文字間隔でレンダリングします。広いトラッキングが特徴です。</li>
-<li>バンドごとに単一の `` を使用します。ブランドはマーケティング画面に 2 つの CTA を並べて表示しません。</li>
+<li>バンドごとに単一の <code>{button-ghost-on-dark}</code> を使用します。ブランドはマーケティング画面に 2 つの CTA を並べて表示しません。</li>
 <li>すべての写真を、スクリム、グラデーション、オーバーレイなしで、イメージを尊重したタイプと組み合わせます。 キャンバスではなく写真をグレーディングします。</li>
 <li>マーケティング ページではナビゲーション オーバーレイ スタイル (透明、画像に白) を維持します。</li>
 </ul>
@@ -831,14 +768,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|ワイド | ≥ 1500 ピクセル |完全なヒーロー写真。 1200 ピクセルの最大コンテンツ タイプ列 |</p>
-<p>|デスクトップ | 1280–1499ピクセル |デフォルトのデスクトップ レイアウト |</p>
-<p>|ラップトップ | 961–1279ピクセル |カラムを締めるタイプ。写真のトリミングを調整 |</p>
-<p>|タブレット | 768–960ピクセル |ディスプレイは 80 → 60px に低下します。ナビ圧縮 |</p>
-<p>|モバイル | 600–767ピクセル |ディスプレイは 48 ピクセルに低下します。ゴースト ボタンは錠剤の形状を保持します |</p>
-<p>|小型モバイル | < 600px | Display drops to 40px; nav becomes hamburger |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ワイド</td><td>≥ 1500 ピクセル</td><td>完全なヒーロー写真。 1200 ピクセルの最大コンテンツ タイプ列</td></tr><tr><td>デスクトップ</td><td>1280–1499ピクセル</td><td>デフォルトのデスクトップ レイアウト</td></tr><tr><td>ラップトップ</td><td>961–1279ピクセル</td><td>カラムを締めるタイプ。写真のトリミングを調整</td></tr><tr><td>タブレット</td><td>768–960ピクセル</td><td>ディスプレイは 80 → 60px に低下します。ナビ圧縮</td></tr><tr><td>モバイル</td><td>600–767ピクセル</td><td>ディスプレイは 48 ピクセルに低下します。ゴースト ボタンは錠剤の形状を保持します</td></tr><tr><td>小型モバイル</td><td>&lt; 600px</td><td>Display drops to 40px; nav becomes hamburger</td></tr></tbody></table>
 <h4 class="md-h4">_タッチターゲット_</h4>
 <ul>
 <li>垂直方向のパディングが 18 ピクセル × 行の高さが 13 ピクセルであるため、ゴースト ピル ボタンは 50 × 50 ピクセル以上に達します。 WCAG AAA 準拠。</li>
@@ -852,13 +782,13 @@ footer a:hover{color:var(--text)}
 <li>ショップ商品グリッドの階段ステップ 4-up → 2-up → 1-up.</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
-<p>マーケティング写真では、デスクトップ / タブレット / モバイル向けに `srcset` を使用し、主要なブレークポイントでアート ディレクション クロップを使用します。移動作物は中心となる焦点の主題に有利です。広い作物は環境状況 (発射台全体、火星の地平線全体) に有利です。</p>
+<p>マーケティング写真では、デスクトップ / タブレット / モバイル向けに <code>srcset</code> を使用し、主要なブレークポイントでアート ディレクション クロップを使用します。移動作物は中心となる焦点の主題に有利です。広い作物は環境状況 (発射台全体、火星の地平線全体) に有利です。</p>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに集中します。</p>
-<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_564___、__CODEBCK_565___)。</p>
-<p>3.編集後に__CODEBCK_566___を実行します。</p>
+<p>2.コンポーネント名とトークンを直接参照します (<code>{colors.canvas-night}</code>、<code>{button-ghost-on-dark}</code>、<code>{rounded.pill}</code>)。</p>
+<p>3.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行します。</p>
 <p>4.新しいバリアントを別のエントリとして追加します。</p>
-<p>5.デフォルトの本文は `` です。 `` をマーケティング リード用に予約します。</p>
+<p>5.デフォルトの本文は <code>{typography.body-md}</code> です。 <code>{typography.body-lg}</code> をマーケティング リード用に予約します。</p>
 <p>6.白黒のみのルールは負荷がかかります。ブランドのアクセントカラーを追加するとシステムが壊れます。</p>
 <p>7。ゴーストピルは唯一のマーケティング CTA です。塗りつぶされたボタンはショップ サイトにのみ表示されます。</p></div>
   </div>
@@ -869,10 +799,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Design Approach</h3>
     <p>Spacex's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Spacex from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Spacex's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Spacex from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Spacex's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Spacex from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="vodafone">Vodafone Design System</a></li>
@@ -880,7 +808,7 @@ footer a:hover{color:var(--text)}
     <li><a href="shopify">Shopify Design System</a></li>
     <li><a href="uber">Uber Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -903,8 +831,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to SpaceX", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "SpaceX에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "SpaceXへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -933,8 +861,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("en", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

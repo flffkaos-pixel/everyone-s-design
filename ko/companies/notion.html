@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/notion" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/notion" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/notion" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/notion" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/notion" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Notion 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice — anchored by a deep navy hero band ({colors.brand-navy}) decorated with brand-colored sticky-note dots and mesh wire illustrations, a signature purple pill primary CTA ({colors.primary}), and a rich palette of pastel-tinted feature cards that echo the colorful database properties of the live prod" data-ko="Notion은 브랜드 색상의 점착 메모지 점과 메쉬 와이어 일러스트레이션으로 장식된 딥 네이비 히어로 밴드({colors.brand-navy}), 시그니처 보라색 알약 기본 CTA({colors.primary}), 라이브 제품의 다채로운 데이터베이스 속성을 반영하는 풍부한 파스텔 색조 기능 카드 팔레트를 기반으로 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간으로 나타납니다. 이 시스템은 모든 UI 표면에서 Notion-Sans(인터 기반) 서체를 사용하고 4단계 가격 비교(무료/플러스/비즈니스/엔터프라이즈)를 고정하고 영웅 밴드 내부에 라이브 작업 공간 UI 모형을 직접 제공합니다. 적용 범위는 홈페이지, 기업, 제품 AI, 제품 에이전트, 스타트업 및 가격 책정 표면에 걸쳐 있" data-ja="Notion は、自信に満ちたイラストを多用したブランド ボイスを通じて、オールインワン ワークスペースとしての地位を確立しています。ブランド カラーの付箋ドットとメッシュ ワイヤーのイラストで装飾されたディープ ネイビーのヒーロー バンド ({colors.brand-navy})、特徴的な紫色の錠剤のプライマリ CTA ({colors.primary})、および実際の製品のカラフルなデータベース プロパティを反映するパステル調のフィーチャー カードの豊富なパレットによって支えられています。このシステムは、すべての UI サーフェスにわたって Notion-Sans (Inter ベース) 書体を使用し、4 段階の価格比較 (Free / Plus / Business / Enterprise) を固定し、ライブ ワークスペース UI モックアップをヒーロー バンド内に直接表示します">Notion은 브랜드 색상의 점착 메모지 점과 메쉬 와이어 일러스트레이션으로 장식된 딥 네이비 히어로 밴드({colors.brand-navy}), 시그니처 보라색 알약 기본 CTA({colors.primary}), 라이브 제품의 다채로운 데이터베이스 속성을 반영하는 풍부한 파스텔 색조 기능 카드 팔레트를 기반으로 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간으로 나타납니다. 이 시스템은 모든 UI 표면에서 Notion-Sans(인터 기반) 서체를 사용하고 4단계 가격 비교(무료/플러스/비즈니스/엔터프라이즈)를 고정하고 영웅 밴드 내부에 라이브 작업 공간 UI 모형을 직접 제공합니다. 적용 범위는 홈페이지, 기업, 제품 AI, 제품 에이전트, 스타트업 및 가격 책정 표면에 걸쳐 있</p>
+    <p class="desc-text" data-lang-content data-en="Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice — anchored by a deep navy hero band ({colors.brand-navy}) decorated with brand-colored sticky-note dots and mesh wire illustrations, a signature purple pill primary CTA ({colors.primary})." data-ko="Notion은 브랜드 색상의 점착 메모지 점과 메쉬 와이어 일러스트레이션으로 장식된 딥 네이비 히어로 밴드({colors.brand-navy}), 시그니처 보라색 알약 기본 CTA({colors.primary}), 라이브 제품의 다채로운 데이터베이스 속성을 반영하는 풍부한 파스텔 색조 기능 카드 팔레트를 기반으로 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간으로 나타납니다. 이 시스템은 모든 UI 표면에서 Notion-Sans(인터 기반) 서체를 사용하고 4단계 가격 비교(무료/플러스/비즈니스/엔터프라이즈)를 고정하고 영웅 밴드 내부에 라이브 작업 공간 UI 모형을 직접 제공합니다." data-ja="Notion は、自信に満ちたイラストを多用したブランド ボイスを通じて、オールインワン ワークスペースとしての地位を確立しています。ブランド カラーの付箋ドットとメッシュ ワイヤーのイラストで装飾されたディープ ネイビーのヒーロー バンド ({colors.brand-navy})、特徴的な紫色の錠剤のプライマリ CTA ({colors.primary})、および実際の製品のカラフルなデータベース プロパティを反映するパステル調のフィーチャー カードの豊富なパレットによって支えられています。">Notion은 브랜드 색상의 점착 메모지 점과 메쉬 와이어 일러스트레이션으로 장식된 딥 네이비 히어로 밴드({colors.brand-navy}), 시그니처 보라색 알약 기본 CTA({colors.primary}), 라이브 제품의 다채로운 데이터베이스 속성을 반영하는 풍부한 파스텔 색조 기능 카드 팔레트를 기반으로 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간으로 나타납니다. 이 시스템은 모든 UI 표면에서 Notion-Sans(인터 기반) 서체를 사용하고 4단계 가격 비교(무료/플러스/비즈니스/엔터프라이즈)를 고정하고 영웅 밴드 내부에 라이브 작업 공간 UI 모형을 직접 제공합니다.</p>
   </div>
 </header>
 
@@ -281,13 +286,13 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
-<p>Notion은 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간을 선보입니다. 홈페이지는 **"야근 근무를 만나다"**로 열립니다. 딥 네이비 영웅 밴드({colors.brand-navy})를 중심으로 렌더링되고 브랜드 색상의 점착 메모지 점과 헤드라인 주위에 흩어져 있는 메시 와이어 일러스트레이션으로 장식되어 있습니다. 시그니처 **보라색 알약 기본 CTA** ({colors.primary}) "Get Notion free"는 시각적 중앙에 위치하며 윤곽이 잡힌 "데모 요청" 보조 메시지와 쌍을 이룹니다. 버튼 아래에는 실제 Notion 작업 공간 UI 모형 카드("Ramp HQ" 칸반 보드)가 깊은 확산 그림자로 영웅 밴드에서 나옵니다.</p>
-<p>주인공 아래의 페이지는 기능 섹션의 독특한 순서를 순환합니다. 빨간색/파란색/녹색/보라색/청록색 상태 아이콘이 있는 조밀한 스티커 메모 "연중무휴 24시간 작업 유지" 패널; **굵은 노란색** ({colors.card-tint-yellow-bold}) "주문형 도우미에게 물어보세요" 배너 카드 옆에는 보조 UI 모형을 보여주는 오렌지/로즈/민트 파스텔 기능 타일이 있습니다. 브랜드 색상 모형(하늘색 튜토리얼 카드, 밝은 Notion 달력, 갈색/녹슨 추천 슬레이트)이 포함된 "모든 작업을 함께 가져옵니다" 3열 그리드. 가격 페이지에는 4개 계층(무료/플러스/비즈니스/엔터프라이즈)이 수평으로 표시되며 한 계층(보라색 테두리)이 표시되고 아래에는 밀집된 기능 비교 테이블이 실행됩니다.</p>
-<p>시스템은 모든 UI 표면에서 Notion-Sans 서체(인터 기반)를 사용합니다. 즉, 다채로운 일러스트레이션과 자연스럽게 어울리는 인본주의적 기하학적 문자입니다. 버튼은 알약이 아닌 ``(8px) 직사각형입니다. 알약을 보편적으로 사용하는 경쟁업체와 Notion의 차분한 직사각형 형상을 구별합니다. 카드는 ``(12px)을 일관되게 사용합니다.</p>
-<p>**주요 특성:**</p>
+<p>Notion은 자신감 있고 일러스트레이션이 풍부한 브랜드 목소리를 통해 올인원 작업 공간을 선보입니다. 홈페이지는 <strong>"야근 근무를 만나다"</strong>로 열립니다. 딥 네이비 영웅 밴드({colors.brand-navy})를 중심으로 렌더링되고 브랜드 색상의 점착 메모지 점과 헤드라인 주위에 흩어져 있는 메시 와이어 일러스트레이션으로 장식되어 있습니다. 시그니처 <strong>보라색 알약 기본 CTA</strong> ({colors.primary}) "Get Notion free"는 시각적 중앙에 위치하며 윤곽이 잡힌 "데모 요청" 보조 메시지와 쌍을 이룹니다. 버튼 아래에는 실제 Notion 작업 공간 UI 모형 카드("Ramp HQ" 칸반 보드)가 깊은 확산 그림자로 영웅 밴드에서 나옵니다.</p>
+<p>주인공 아래의 페이지는 기능 섹션의 독특한 순서를 순환합니다. 빨간색/파란색/녹색/보라색/청록색 상태 아이콘이 있는 조밀한 스티커 메모 "연중무휴 24시간 작업 유지" 패널; <strong>굵은 노란색</strong> ({colors.card-tint-yellow-bold}) "주문형 도우미에게 물어보세요" 배너 카드 옆에는 보조 UI 모형을 보여주는 오렌지/로즈/민트 파스텔 기능 타일이 있습니다. 브랜드 색상 모형(하늘색 튜토리얼 카드, 밝은 Notion 달력, 갈색/녹슨 추천 슬레이트)이 포함된 "모든 작업을 함께 가져옵니다" 3열 그리드. 가격 페이지에는 4개 계층(무료/플러스/비즈니스/엔터프라이즈)이 수평으로 표시되며 한 계층(보라색 테두리)이 표시되고 아래에는 밀집된 기능 비교 테이블이 실행됩니다.</p>
+<p>시스템은 모든 UI 표면에서 Notion-Sans 서체(인터 기반)를 사용합니다. 즉, 다채로운 일러스트레이션과 자연스럽게 어울리는 인본주의적 기하학적 문자입니다. 버튼은 알약이 아닌 <code>{rounded.md}</code>(8px) 직사각형입니다. 알약을 보편적으로 사용하는 경쟁업체와 Notion의 차분한 직사각형 형상을 구별합니다. 카드는 <code>{rounded.lg}</code>(12px)을 일관되게 사용합니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
 <li>점착 메모지가 흩어져 있고 메쉬 와이어 장식 일러스트가 있는 딥 네이비 영웅 밴드({colors.brand-navy})</li>
-<li>**시그니처 보라색 알약** ({colors.primary}) 기본 CTA — Notion의 인식 가능한 "Get Notion free" 버튼 색상</li>
+<li><strong>시그니처 보라색 알약</strong> ({colors.primary}) 기본 CTA — Notion의 인식 가능한 "Get Notion free" 버튼 색상</li>
 <li>깊은 그림자가 있는 영웅에 삽입된 실제 Notion 작업 공간 UI 모형 카드</li>
 <li>강조된 콘텐츠 섹션을 위한 굵은 노란색 기능 배너({colors.card-tint-yellow-bold})</li>
 <li>실시간 제품 데이터베이스 속성을 반영하는 파스텔 기능 카드 팔레트(복숭아, 장미, 민트, 라벤더, 하늘, 노란색)</li>
@@ -300,88 +305,73 @@ footer a:hover{color:var(--text)}
 <p>> 소스 페이지: notion.com/(홈페이지), /enterprise, /product/ai, /product/agents, /startups, /pricing. 토큰 적용 범위는 6개 페이지 모두에서 동일했습니다.</p>
 <h4 class="md-h4">브랜드 및 주요</h4>
 <ul>
-<li>**Notion Purple** ({colors.primary}): 시그니처 기본 CTA 색상 — 틀림없는 "Notion 무료 받기" 알약 버튼. 주요 CTA에만 예약되어 있습니다.</li>
-<li>**보라색 누름**({colors.primary-pressed}): 누름 상태 변형</li>
-<li>**보라색 딥**({colors.primary-deep}): 강조를 위한 더 깊은 변형</li>
-<li>**브랜드 네이비** ({colors.brand-navy}): 히어로 밴드 배경 — 딥 네이비</li>
-<li>**브랜드 네이비 딥**({colors.brand-navy-deep}): 프로모션 배너용 딥 네이비</li>
-<li>**브랜드 네이비 미드** ({colors.brand-navy-mid}): 미드 스펙트럼 네이비</li>
-<li>**링크 파란색**({colors.link-blue}): 인라인 텍스트 링크 파란색(기본 CTA 아님)</li>
-<li>**링크 파란색 누름**({colors.link-blue-pressed}): 누른 상태 링크 파란색</li>
+<li><strong>Notion Purple</strong> ({colors.primary}): 시그니처 기본 CTA 색상 — 틀림없는 "Notion 무료 받기" 알약 버튼. 주요 CTA에만 예약되어 있습니다.</li>
+<li><strong>보라색 누름</strong>({colors.primary-pressed}): 누름 상태 변형</li>
+<li><strong>보라색 딥</strong>({colors.primary-deep}): 강조를 위한 더 깊은 변형</li>
+<li><strong>브랜드 네이비</strong> ({colors.brand-navy}): 히어로 밴드 배경 — 딥 네이비</li>
+<li><strong>브랜드 네이비 딥</strong>({colors.brand-navy-deep}): 프로모션 배너용 딥 네이비</li>
+<li><strong>브랜드 네이비 미드</strong> ({colors.brand-navy-mid}): 미드 스펙트럼 네이비</li>
+<li><strong>링크 파란색</strong>({colors.link-blue}): 인라인 텍스트 링크 파란색(기본 CTA 아님)</li>
+<li><strong>링크 파란색 누름</strong>({colors.link-blue-pressed}): 누른 상태 링크 파란색</li>
 </ul>
 <h4 class="md-h4">브랜드 색상 스펙트럼(실제 제품 데이터베이스 속성과 동일)</h4>
 <ul>
-<li>**브랜드 핑크**({colors.brand-pink}): 핑크 액센트</li>
-<li>**브랜드 핑크 딥** ({colors.brand-pink-deep}): 딥 핑크</li>
-<li>**브랜드 오렌지**({colors.brand-orange}): 오렌지 액센트</li>
-<li>**브랜드 오렌지 딥**({colors.brand-orange-deep}): 딥 오렌지-러스트</li>
-<li>**브랜드 퍼플**({colors.brand-purple}): 퍼플 액센트 변형</li>
-<li>**브랜드 퍼플 300** ({colors.brand-purple-300}): 라이트 퍼플</li>
-<li>**브랜드 퍼플 800**({colors.brand-purple-800}): 태그 텍스트용 딥 퍼플</li>
-<li>**브랜드 청록색** ({colors.brand-teal}): 청록색 악센트</li>
-<li>**브랜드 그린**({colors.brand-green}): 밝은 녹색</li>
-<li>**브랜드 노란색**({colors.brand-yellow}): 부드러운 노란색</li>
-<li>**브랜드 브라운**({colors.brand-brown}): "흙색" 색조를 위한 브랜드 브라운</li>
+<li><strong>브랜드 핑크</strong>({colors.brand-pink}): 핑크 액센트</li>
+<li><strong>브랜드 핑크 딥</strong> ({colors.brand-pink-deep}): 딥 핑크</li>
+<li><strong>브랜드 오렌지</strong>({colors.brand-orange}): 오렌지 액센트</li>
+<li><strong>브랜드 오렌지 딥</strong>({colors.brand-orange-deep}): 딥 오렌지-러스트</li>
+<li><strong>브랜드 퍼플</strong>({colors.brand-purple}): 퍼플 액센트 변형</li>
+<li><strong>브랜드 퍼플 300</strong> ({colors.brand-purple-300}): 라이트 퍼플</li>
+<li><strong>브랜드 퍼플 800</strong>({colors.brand-purple-800}): 태그 텍스트용 딥 퍼플</li>
+<li><strong>브랜드 청록색</strong> ({colors.brand-teal}): 청록색 악센트</li>
+<li><strong>브랜드 그린</strong>({colors.brand-green}): 밝은 녹색</li>
+<li><strong>브랜드 노란색</strong>({colors.brand-yellow}): 부드러운 노란색</li>
+<li><strong>브랜드 브라운</strong>({colors.brand-brown}): "흙색" 색조를 위한 브랜드 브라운</li>
 </ul>
 <h4 class="md-h4">카드 색조(파스텔 기능 카드 배경)</h4>
 <ul>
-<li>**틴트 피치** ({colors.card-tint-peach}): 페일 피치</li>
-<li>**틴트 로즈**({colors.card-tint-rose}): 페일 로즈 핑크</li>
-<li>**틴트 민트** ({colors.card-tint-mint}): 페일 민트 그린</li>
-<li>**틴트 라벤더** ({colors.card-tint-lavender}): 페일 라벤더</li>
-<li>**틴트 스카이**({colors.card-tint-sky}): 옅은 하늘색</li>
-<li>**틴트 옐로우**({colors.card-tint-yellow}): 연한 노란색</li>
-<li>**Tint Yellow Bold** ({colors.card-tint-yellow-bold}): 강조된 기능 배너를 위한 굵은 노란색("주문형 도우미에게 문의하세요")</li>
-<li>**틴트 크림** ({colors.card-tint-cream}): 크림 틴트</li>
-<li>**틴트 그레이**({colors.card-tint-gray}): 중립 표면</li>
+<li><strong>틴트 피치</strong> ({colors.card-tint-peach}): 페일 피치</li>
+<li><strong>틴트 로즈</strong>({colors.card-tint-rose}): 페일 로즈 핑크</li>
+<li><strong>틴트 민트</strong> ({colors.card-tint-mint}): 페일 민트 그린</li>
+<li><strong>틴트 라벤더</strong> ({colors.card-tint-lavender}): 페일 라벤더</li>
+<li><strong>틴트 스카이</strong>({colors.card-tint-sky}): 옅은 하늘색</li>
+<li><strong>틴트 옐로우</strong>({colors.card-tint-yellow}): 연한 노란색</li>
+<li><strong>Tint Yellow Bold</strong> ({colors.card-tint-yellow-bold}): 강조된 기능 배너를 위한 굵은 노란색("주문형 도우미에게 문의하세요")</li>
+<li><strong>틴트 크림</strong> ({colors.card-tint-cream}): 크림 틴트</li>
+<li><strong>틴트 그레이</strong>({colors.card-tint-gray}): 중립 표면</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스 흰색**({colors.canvas}): 페이지 배경 및 기본 카드 표면</li>
-<li>**표면**({colors.surface}): 미묘한 섹션 배경, 검색 알약 나머지, 주요 가격 책정 계층</li>
-<li>**부드러운 표면**({colors.surface-soft}): 더 조용한 섹션 분할</li>
-<li>**가는 선** ({colors.hairline}): 1px 테두리 및 기본 구분선</li>
-<li>**헤어라인 소프트**({colors.hairline-soft}): 조용한 칸막이</li>
-<li>**가는 선 강력** ({colors.hairline-strong}): 입력에 대한 1px 테두리가 더 강력함</li>
+<li><strong>캔버스 흰색</strong>({colors.canvas}): 페이지 배경 및 기본 카드 표면</li>
+<li><strong>표면</strong>({colors.surface}): 미묘한 섹션 배경, 검색 알약 나머지, 주요 가격 책정 계층</li>
+<li><strong>부드러운 표면</strong>({colors.surface-soft}): 더 조용한 섹션 분할</li>
+<li><strong>가는 선</strong> ({colors.hairline}): 1px 테두리 및 기본 구분선</li>
+<li><strong>헤어라인 소프트</strong>({colors.hairline-soft}): 조용한 칸막이</li>
+<li><strong>가는 선 강력</strong> ({colors.hairline-strong}): 입력에 대한 1px 테두리가 더 강력함</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크 깊이**({colors.ink-deep}): 강조를 위한 순수 검정색</li>
-<li>**잉크**({colors.ink}): 기본 헤드라인 및 본문 텍스트</li>
-<li>**차콜** ({colors.charcoal}): 바디 강조(노션의 시그니처 따뜻한 차콜)</li>
-<li>**슬레이트**({colors.slate}): 보조 텍스트</li>
-<li>**스틸**({colors.steel}): 3차, 바닥글 링크</li>
-<li>**스톤** ({colors.stone}): 음소거된 라벨</li>
-<li>**음소거됨**({colors.muted}): 비활성화됨, 자리 표시자</li>
-<li>**어두운 곳**({colors.on-dark}): 어두운 표면의 흰색 텍스트</li>
-<li>**어두운 음소거 시**({colors.on-dark-muted}): 불투명도가 감소된 흰색</li>
+<li><strong>잉크 깊이</strong>({colors.ink-deep}): 강조를 위한 순수 검정색</li>
+<li><strong>잉크</strong>({colors.ink}): 기본 헤드라인 및 본문 텍스트</li>
+<li><strong>차콜</strong> ({colors.charcoal}): 바디 강조(노션의 시그니처 따뜻한 차콜)</li>
+<li><strong>슬레이트</strong>({colors.slate}): 보조 텍스트</li>
+<li><strong>스틸</strong>({colors.steel}): 3차, 바닥글 링크</li>
+<li><strong>스톤</strong> ({colors.stone}): 음소거된 라벨</li>
+<li><strong>음소거됨</strong>({colors.muted}): 비활성화됨, 자리 표시자</li>
+<li><strong>어두운 곳</strong>({colors.on-dark}): 어두운 표면의 흰색 텍스트</li>
+<li><strong>어두운 음소거 시</strong>({colors.on-dark-muted}): 불투명도가 감소된 흰색</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**성공** ({colors.semantic-success}): 녹색 확인</li>
-<li>**경고** ({colors.semantic-warning}): 중간 우선순위 경고(주황색)</li>
-<li>**오류**({colors.semantic-error}): 유효성 검사 오류(빨간색)</li>
+<li><strong>성공</strong> ({colors.semantic-success}): 녹색 확인</li>
+<li><strong>경고</strong> ({colors.semantic-warning}): 중간 우선순위 경고(주황색)</li>
+<li><strong>오류</strong>({colors.semantic-error}): 유효성 검사 오류(빨간색)</li>
 </ul>
-<h3 class="md-h3">타이포그래피___HTMLTAG _409___
+<h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>**Notion Sans**(기본): Notion의 사용자 정의 Inter-based 변수 서체입니다. 폴백: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif. 모든 UI 표면에 사용되는 인본주의적 기하학적 문자입니다.</p>
+<p><strong>Notion Sans</strong>(기본): Notion의 사용자 정의 Inter-based 변수 서체입니다. 폴백: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif. 모든 UI 표면에 사용되는 인본주의적 기하학적 문자입니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 80px | 600 | 1.05 | -2px | 영웅("야근을 만나다") |</p>
-<p>| _`` | 56px | 600 | 1.10 | -1픽셀 | 섹션 오프너 |</p>
-<p>| _`` | 48px | 600 | 1.15 | -0.5px | 페이지 수준 헤드라인("무료로 사용해 보기") |</p>
-<p>| _`` | 36px | 600 | 1.20 | -0.5px | 하위 섹션 헤드라인("연중무휴 24시간 작업 진행") |</p>
-<p>| _`` | 28px | 600 | 1.25 | 0 | 카드 제목 |</p>
-<p>| _`` | 22px | 600 | 1.30 | 0 | 기능 타일 제목 |</p>
-<p>| _`` | 18px | 600 | 1.40 | 0 | FAQ 질문 |</p>
-<p>| _`` | 18px | 400 | 1.50 | 0 | 영웅 부제 |</p>
-<p>| _`` | 16px | 400 | 1.55 | 0 | 기본 본문 텍스트 |</p>
-<p>| _`` | 16px | 500 | 1.55 | 0 | 본문 강조 |</p>
-<p>| _`` | 14px | 400 | 1.50 | 0 | 보조 본문 |</p>
-<p>| _`` | 14px | 500 | 1.50 | 0 | 활성 사이드바, 버튼 라벨 |</p>
-<p>| _`` | 13px | 600 | 1.40 | 0 | 배지 라벨 |</p>
-<p>| _`` | 14px | 500 | 1.30 | 0 | 버튼 라벨 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.hero-display}</code></td><td>80px</td><td>600</td><td>1.05</td><td>-2px</td><td>영웅("야근을 만나다")</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>56px</td><td>600</td><td>1.10</td><td>-1픽셀</td><td>섹션 오프너</td></tr><tr><td>_<code>{typography.heading-1}</code></td><td>48px</td><td>600</td><td>1.15</td><td>-0.5px</td><td>페이지 수준 헤드라인("무료로 사용해 보기")</td></tr><tr><td>_<code>{typography.heading-2}</code></td><td>36px</td><td>600</td><td>1.20</td><td>-0.5px</td><td>하위 섹션 헤드라인("연중무휴 24시간 작업 진행")</td></tr><tr><td>_<code>{typography.heading-3}</code></td><td>28px</td><td>600</td><td>1.25</td><td>0</td><td>카드 제목</td></tr><tr><td>_<code>{typography.heading-4}</code></td><td>22px</td><td>600</td><td>1.30</td><td>0</td><td>기능 타일 제목</td></tr><tr><td>_<code>{typography.heading-5}</code></td><td>18px</td><td>600</td><td>1.40</td><td>0</td><td>FAQ 질문</td></tr><tr><td>_<code>{typography.subtitle}</code></td><td>18px</td><td>400</td><td>1.50</td><td>0</td><td>영웅 부제</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>기본 본문 텍스트</td></tr><tr><td>_<code>{typography.body-md-medium}</code></td><td>16px</td><td>500</td><td>1.55</td><td>0</td><td>본문 강조</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>보조 본문</td></tr><tr><td>_<code>{typography.body-sm-medium}</code></td><td>14px</td><td>500</td><td>1.50</td><td>0</td><td>활성 사이드바, 버튼 라벨</td></tr><tr><td>_<code>{typography.caption-bold}</code></td><td>13px</td><td>600</td><td>1.40</td><td>0</td><td>배지 라벨</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>14px</td><td>500</td><td>1.30</td><td>0</td><td>버튼 라벨</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li>80px 디스플레이에서 빡빡한 영웅 선도(1.05)</li>
@@ -392,10 +382,10 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 4px(8px 기본 증분)</li>
-<li>**토큰**: ``(4px) ~ ``(120px)</li>
-<li>**섹션 리듬**: 마케팅 페이지에서는 ``(96px)을 사용합니다. 가격이 ``(64px)</li>으로 인하됩니다.
-</ul>
+<li><strong>기본 단위</strong>: 4px(8px 기본 증분)</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code>(4px) ~ <code>{spacing.hero}</code>(120px)</li>
+<li><strong>섹션 리듬</strong>: 마케팅 페이지에서는 <code>{spacing.section-lg}</code>(96px)을 사용합니다. 가격이 <code>{spacing.section}</code>(64px)으로 인하됩니다.
+</li></ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
 <li>_1280px 최대 너비(32px 거터 포함)</li>
@@ -405,13 +395,7 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>마케팅 표면은 기능 카드 밴드 사이에 넉넉한 호흡 공간을 사용합니다. Hero의 작업공간 모형 카드는 깊은 그림자로 전체 너비를 처리합니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0(플랫) | 그림자가 없습니다. _`` 테두리 | 기본 카드, 테이블 행 |</p>
-<p>| 1(미묘함) | _`rgba(15, 15, 15, 0.04) 0px 1px 2px 0px` | 마우스 오버 타일 |</p>
-<p>| 2 (카드) | _`rgba(15, 15, 15, 0.08) 0px 4px 12px 0px` | 기능 카드 |</p>
-<p>| 3 (모형) | _`rgba(15, 15, 15, 0.20) 0px 24px 48px -8px` | 히어로 작업공간 모형 카드 |</p>
-<p>| 4(모달) | _`rgba(15, 15, 15, 0.16) 0px 16px 48px -8px` | 모달, 드롭다운 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자가 없습니다. _<code>{colors.hairline}</code> 테두리</td><td>기본 카드, 테이블 행</td></tr><tr><td>1(미묘함)</td><td>_<code>rgba(15, 15, 15, 0.04) 0px 1px 2px 0px</code></td><td>마우스 오버 타일</td></tr><tr><td>2 (카드)</td><td>_<code>rgba(15, 15, 15, 0.08) 0px 4px 12px 0px</code></td><td>기능 카드</td></tr><tr><td>3 (모형)</td><td>_<code>rgba(15, 15, 15, 0.20) 0px 24px 48px -8px</code></td><td>히어로 작업공간 모형 카드</td></tr><tr><td>4(모달)</td><td>_<code>rgba(15, 15, 15, 0.16) 0px 16px 48px -8px</code></td><td>모달, 드롭다운</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
 <li>Hero 작업 공간 모형 카드는 깊은 확산 그림자(레벨 3)를 사용합니다. — 해군 밴드에 비해 상당한 높이</li>
@@ -420,209 +404,200 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">테두리 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 태그 칩 |</p>
-<p>| _`` | 6픽셀 | 배지 입력 |</p>
-<p>| _`` | 8픽셀 | 버튼, 입력, 검색 알약 |</p>
-<p>| _`` | 12px | 카드, 가격 책정 계층, 에이전트 타일, 작업 공간 모형 |</p>
-<p>| _`` | 16px | 더 큰 기능 패널 |</p>
-<p>| _`` | 20픽셀 | 주요 제품 쇼케이스 |</p>
-<p>| _`` | 24px | 더 큰 기능 카드 |</p>
-<p>| _`` | 9999px | 상태 배지, 알약 탭(일반 버튼 아님) |</p>
-<p>Notion의 기하학은 냉정한 편집입니다. — ``(8px) 버튼은 모든 곳에 알약 버튼을 사용하는 브랜드와 구별됩니다.</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>태그 칩</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>배지 입력</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>버튼, 입력, 검색 알약</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>카드, 가격 책정 계층, 에이전트 타일, 작업 공간 모형</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>더 큰 기능 패널</td></tr><tr><td>_<code>{rounded.xxl}</code></td><td>20픽셀</td><td>주요 제품 쇼케이스</td></tr><tr><td>_<code>{rounded.xxxl}</code></td><td>24px</td><td>더 큰 기능 카드</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>상태 배지, 알약 탭(일반 버튼 아님)</td></tr></tbody></table>
+<p>Notion의 기하학은 냉정한 편집입니다. — <code>{rounded.md}</code>(8px) 버튼은 모든 곳에 알약 버튼을 사용하는 브랜드와 구별됩니다.</p>
 <h3 class="md-h3">구성요소</h3>
 <p>> 마우스 오버 금지 정책에 따라 마우스 오버 상태는 문서화되지 않습니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 시그니처 보라색 직사각형 기본 CTA, 주요 액션.</p>
+<p><strong><code>button-primary</code></strong> — 시그니처 보라색 직사각형 기본 CTA, 주요 액션.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 18px`, 반올림 ``.</li>
-<li>누른 상태 `button-primary-pressed`는 ``으로 깊어집니다.</li>
-<li>비활성화 상태에서는 `` 배경을 사용합니다.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 18px</code>, 반올림 <code>{rounded.md}</code>.</li>
+<li>누른 상태 <code>button-primary-pressed</code>는 <code>{colors.primary-pressed}</code>으로 깊어집니다.</li>
+<li>비활성화 상태에서는 <code>{colors.hairline}</code> 배경을 사용합니다.</li>
 </ul>
-<p>**`button-dark`** — 밝은 배경의 검은색 직사각형 CTA.</p>
+<p><strong><code>button-dark</code></strong> — 밝은 배경의 검은색 직사각형 CTA.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 18px`, 반올림 ``.</li>
+<li>배경 <code>{colors.ink-deep}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 18px</code>, 반올림 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-secondary`** — 보조 작업을 위한 윤곽선이 있는 직사각형("데모 요청").</p>
+<p><strong><code>button-secondary</code></strong> — 보조 작업을 위한 윤곽선이 있는 직사각형("데모 요청").</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `10px 18px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline-strong}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 18px</code>, 둥근 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-on-dark`** — 다크 히어로 밴드의 흰색 버튼.</p>
+<p><strong><code>button-on-dark</code></strong> — 다크 히어로 밴드의 흰색 버튼.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 18px`, 반올림 ``.</li>
+<li>배경 <code>{colors.on-dark}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 18px</code>, 반올림 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-secondary-on-dark`** — 어두운 부분에 윤곽선이 있는 버튼.</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — 어두운 부분에 윤곽선이 있는 버튼.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `10px 18px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.on-dark}</code>, 테두리 <code>1px solid {colors.on-dark-muted}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 18px</code>, 둥근 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-ghost`** — 더 조용한 고스트 버튼.</p>
+<p><strong><code>button-ghost</code></strong> — 더 조용한 고스트 버튼.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `8px 12px`, 반올림 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>8px 12px</code>, 반올림 <code>{rounded.sm}</code>.</li>
 </ul>
-<p>**`button-link`** — 인라인 파란색 텍스트 링크(기본 보라색 아님).</p>
+<p><strong><code>button-link</code></strong> — 인라인 파란색 텍스트 링크(기본 보라색 아님).</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `0`.___HTMLTAG_58 8___
+<li>배경 투명, 텍스트 <code>{colors.link-blue}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>0</code>.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-base`** — 표준 콘텐츠 카드.</p>
+<p><strong><code>card-base</code></strong> — 표준 콘텐츠 카드.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — 패딩이 더 큰 기능 카드.</p>
+<p><strong><code>card-feature</code></strong> — 패딩이 더 큰 기능 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature-yellow-bold`** — 강조가 높은 콘텐츠를 위한 굵은 노란색 기능 배너("주문형 도우미에게 문의하세요").</p>
+<p><strong><code>card-feature-yellow-bold</code></strong> — 강조가 높은 콘텐츠를 위한 굵은 노란색 기능 배너("주문형 도우미에게 문의하세요").</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.card-tint-yellow-bold}</code>, 텍스트 <code>{colors.charcoal}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-feature-peach`** + **`card-feature-rose`** + **`card-feature-mint`** + **`card-feature-sky`** + **`card-feature-lavender`** + **`card-feature-yellow`** + **`card-feature-cream`** — 파스텔 색상의 기능 카드.</p>
+<p><strong><code>card-feature-peach</code></strong> + <strong><code>card-feature-rose</code></strong> + <strong><code>card-feature-mint</code></strong> + <strong><code>card-feature-sky</code></strong> + <strong><code>card-feature-lavender</code></strong> + <strong><code>card-feature-yellow</code></strong> + <strong><code>card-feature-cream</code></strong> — 파스텔 색상의 기능 카드.</p>
 <ul>
-<li>각 변형은 해당 `card-tint-*` 색상을 배경, 텍스트 ``, 반올림 ``, 패딩 ``으로 사용합니다.</li>
+<li>각 변형은 해당 <code>card-tint-*</code> 색상을 배경, 텍스트 <code>{colors.charcoal}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>으로 사용합니다.</li>
 </ul>
-<p>**`card-agent-tile`** — 상담원 보조 타일.</p>
+<p><strong><code>card-agent-tile</code></strong> — 상담원 보조 타일.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-template`** — 템플릿 썸네일 카드.</p>
+<p><strong><code>card-template</code></strong> — 템플릿 썸네일 카드.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-startup-perk`** — 시작 프로그램 혜택 그리드 항목.</p>
+<p><strong><code>card-startup-perk</code></strong> — 시작 프로그램 혜택 그리드 항목.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card`** — 표준 가격 등급 카드.</p>
+<p><strong><code>pricing-card</code></strong> — 표준 가격 등급 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card-featured`** — 주요 가격 책정 계층(플러스 또는 비즈니스 — 보라색 테두리).</p>
+<p><strong><code>pricing-card-featured</code></strong> — 주요 가격 책정 계층(플러스 또는 비즈니스 — 보라색 테두리).</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `2px solid `.</li>
+<li>배경 <code>{colors.surface}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>2px solid {colors.primary}</code>.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 텍스트 필드.</p>
+<p><strong><code>text-input</code></strong> — 표준 텍스트 필드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 테두리 `1px solid `, 둥근 ``, 패딩 ` `, 높이 44px.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline-strong}</code>, 둥근 <code>{rounded.md}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>, 높이 44px.</li>
 </ul>
-<p>**`text-input-focused`** — 활성화된 상태.</p>
+<p><strong><code>text-input-focused</code></strong> — 활성화된 상태.</p>
 <ul>
-<li>경계는 `2px solid `(보라색)으로 전환됩니다.</li>
+<li>경계는 <code>2px solid {colors.primary}</code>(보라색)으로 전환됩니다.</li>
 </ul>
-<p>**`search-pill`** — 검색창.</p>
+<p><strong><code>search-pill</code></strong> — 검색창.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 높이 44px, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md}</code>, 반올림 <code>{rounded.md}</code>, 높이 44px, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">탭</h4>
-<p>**`pill-tab`** + **`pill-tab-active`** — 최상위 수준 전환을 위한 알약 스타일 탭 탐색</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — 최상위 수준 전환을 위한 알약 스타일 탭 탐색</p>
 <ul>
-<li>비활성: 텍스트 ``, 테두리 `1px solid `, 패딩 ` `, 반올림 ``.</li>
-<li>활성: 배경 ``, 텍스트 ``.</li>
+<li>비활성: 텍스트 <code>{colors.steel}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 패딩 <code>{spacing.xs} {spacing.md}</code>, 반올림 <code>{rounded.full}</code>.</li>
+<li>활성: 배경 <code>{colors.ink-deep}</code>, 텍스트 <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — 밑줄 스타일 탭 탐색.</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 밑줄 스타일 탭 탐색.</p>
 <ul>
-<li>비활성: 텍스트 ``, 테두리 없음. 활성: 텍스트 ``, ``.</li>의 2px 하단 테두리
-</ul>
+<li>비활성: 텍스트 <code>{colors.steel}</code>, 테두리 없음. 활성: 텍스트 <code>{colors.ink}</code>, <code>{colors.ink}</code>.의 2px 하단 테두리
+</li></ul>
 <h4 class="md-h4">배지 및 상태</h4>
-<p>**`badge-purple`** — 보라색 상태 배지(기본 CTA와 일치).</p>
+<p><strong><code>badge-purple</code></strong> — 보라색 상태 배지(기본 CTA와 일치).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-pink`** — 핑크색 액센트 배지.</p>
+<p><strong><code>badge-pink</code></strong> — 핑크색 액센트 배지.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.brand-pink}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-orange`** — 주황색 액센트 배지.</p>
+<p><strong><code>badge-orange</code></strong> — 주황색 액센트 배지.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.brand-orange}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-tag-purple`** — 부드러운 보라색 기능 태그 칩.</p>
+<p><strong><code>badge-tag-purple</code></strong> — 부드러운 보라색 기능 태그 칩.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.card-tint-lavender}</code>, 텍스트 <code>{colors.brand-purple-800}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-tag-orange`** — 부드러운 주황색 기능 태그.</p>
+<p><strong><code>badge-tag-orange</code></strong> — 부드러운 주황색 기능 태그.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.card-tint-peach}</code>, 텍스트 <code>{colors.brand-orange-deep}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-tag-green`** — 소프트 민트 기능 태그.</p>
+<p><strong><code>badge-tag-green</code></strong> — 소프트 민트 기능 태그.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.card-tint-mint}</code>, 텍스트 <code>{colors.brand-green}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-popular`** — "가장 인기 있는" 등급 표시기.</p>
+<p><strong><code>badge-popular</code></strong> — "가장 인기 있는" 등급 표시기.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 상단 탐색 위의 밝은 표면 프로모션 스트립</p>
+<p><strong><code>promo-banner</code></strong> — 상단 탐색 위의 밝은 표면 프로모션 스트립</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 ` `. ("개발자 여러분: 5월 13일에 새로운 개발자 플랫폼을 먼저 살펴보세요.")</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>. ("개발자 여러분: 5월 13일에 새로운 개발자 플랫폼을 먼저 살펴보세요.")</li>
 </ul>
 <h4 class="md-h4">테이블</h4>
-<p>**`comparison-table`** — 가격 기능 비교표.</p>
+<p><strong><code>comparison-table</code></strong> — 가격 기능 비교표.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 반올림 <code>{rounded.md}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`comparison-row`** — 개별 기능 행.</p>
+<p><strong><code>comparison-row</code></strong> — 개별 기능 행.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.md} {spacing.lg}</code>, 하단 테두리 <code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">문서 구성요소</h4>
-<p>**`workspace-mockup-card`** — 히어로 밴드("Ramp HQ" 칸반 보드)에 내장된 Notion 작업 공간 UI 모형.</p>
+<p><strong><code>workspace-mockup-card</code></strong> — 히어로 밴드("Ramp HQ" 칸반 보드)에 내장된 Notion 작업 공간 UI 모형.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 테두리 `1px solid `, 깊은 그림자 `rgba(15, 15, 15, 0.20) 0px 24px 48px -8px`. 실제 Notion 제품 UI 모형을 전달합니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 깊은 그림자 <code>rgba(15, 15, 15, 0.20) 0px 24px 48px -8px</code>. 실제 Notion 제품 UI 모형을 전달합니다.</li>
 </ul>
-<p>**`testimonial-card`** — 고객 추천 카드.</p>
+<p><strong><code>testimonial-card</code></strong> — 고객 추천 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`logo-wall-item`** — 고객 로고 워드마크 셀.</p>
+<p><strong><code>logo-wall-item</code></strong> — 고객 로고 워드마크 셀.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md-medium}</code>, 패딩 <code>{spacing.lg}</code>.</li>
 </ul>
-<p>**`faq-accordion-item`** — FAQ 패널.</p>
+<p><strong><code>faq-accordion-item</code></strong> — FAQ 패널.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.md}</code>, 패딩 <code>{spacing.xl}</code>, 하단 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`stat-row`** — 막대 차트 시각화가 포함된 통계 스트립("생산성 향상. 도구 수가 적습니다.").</p>
+<p><strong><code>stat-row</code></strong> — 막대 차트 시각화가 포함된 통계 스트립("생산성 향상. 도구 수가 적습니다.").</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.ink}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.section-sm}</code>.</li>
 </ul>
-<p>**`cta-banner-light`** — 밝은 표면 CTA 배너.</p>
+<p><strong><code>cta-banner-light</code></strong> — 밝은 표면 CTA 배너.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.ink}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.section}</code>.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**상단 탐색(마케팅)** — 고정된 흰색 막대.</p>
+<p><strong>상단 탐색(마케팅)</strong> — 고정된 흰색 막대.</p>
 <ul>
-<li>배경 ``, 높이 ~64px, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 높이 ~64px, 하단 테두리 <code>1px solid {colors.hairline}</code>.</li>
 <li>왼쪽: Notion "N" 로고 + "제품/AI/솔루션/리소스/기업/가격/데모 요청" 링크.</li>
 <li>오른쪽: "Notion 무료로 받기" 보라색 버튼 + "로그인" 링크.</li>
 </ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>**`hero-band-dark`** — 작업 공간 모형과 장식용 점/와이어가 내장된 딥 네이비 영웅 밴드.</p>
+<p><strong><code>hero-band-dark</code></strong> — 작업 공간 모형과 장식용 점/와이어가 내장된 딥 네이비 영웅 밴드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ``.</li>
-<li>레이아웃: 중앙 정렬 헤드라인 ``, 부제, 버튼 행(`button-primary` 보라색 + `button-secondary-on-dark`), 아래 `workspace-mockup-card`.</li>
+<li>배경 <code>{colors.brand-navy}</code>, 텍스트 <code>{colors.on-dark}</code>, 패딩 <code>{spacing.hero}</code>.</li>
+<li>레이아웃: 중앙 정렬 헤드라인 <code>{typography.hero-display}</code>, 부제, 버튼 행(<code>button-primary</code> 보라색 + <code>button-secondary-on-dark</code>), 아래 <code>workspace-mockup-card</code>.</li>
 <li>대기적인 장식: 히어로 콘텐츠 주위에 흩어져 있는 다채로운 스티커 메모 점과 메쉬 와이어 일러스트레이션(문자 그대로의 패턴 채우기가 아님 - SVG/일러스트를 통해 페이지별로 처리됨).</li>
 </ul>
-<p>**`footer-region`** — 다중 열 간단한 바닥글.</p>
+<p><strong><code>footer-region</code></strong> — 다중 열 간단한 바닥글.</p>
 <ul>
-<li>배경 ``, 패딩 ` `, 위쪽 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 패딩 <code>{spacing.section} {spacing.xxl}</code>, 위쪽 테두리 <code>1px solid {colors.hairline}</code>.</li>
 <li>6열 링크 그리드(제품/다운로드/리소스/개념/회사/법률).</li>
 </ul>
-<p>**`footer-link`** — 개별 바닥글 링크.</p>
+<p><strong><code>footer-link</code></strong> — 개별 바닥글 링크.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ` 0`.</li>
+<li>배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 패딩 <code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>``(보라색)을 모든 표면에서 주요 CTA로 사용하세요. 이는 브랜드를 인식할 수 있는 신호입니다</li>
+<li><code>{colors.primary}</code>(보라색)을 모든 표면에서 주요 CTA로 사용하세요. 이는 브랜드를 인식할 수 있는 신호입니다</li>
 <li>딥 네이비 히어로 밴드({colors.brand-navy})를 보라색 버튼 + 장식 점착 메모장과 페어링하세요</li>
 <li>파스텔 피처카드 틴트(복숭아, 장미, 민트, 라벤더, 하늘, 노랑)를 아낌없이 사용하세요</li>
-<li>강조된 '어시스턴트에게 물어보기' 스타일 배너 카드에는 `` 사용</li>
-<li>버튼에 ``(8px)을 일관되게 적용 — Notion은 알약이 아닌 직사각형을 사용합니다</li>
-<li>모든 카드 계열에 ``(12px) 적용</li>
+<li>강조된 '어시스턴트에게 물어보기' 스타일 배너 카드에는 <code>{colors.card-tint-yellow-bold}</code> 사용</li>
+<li>버튼에 <code>{rounded.md}</code>(8px)을 일관되게 적용 — Notion은 알약이 아닌 직사각형을 사용합니다</li>
+<li>모든 카드 계열에 <code>{rounded.lg}</code>(12px) 적용</li>
 <li>모든 UI 표면에서 Notion-Sans를 유지합니다</li>
 <li>히어로밴드의 작업공간 모형 카드를 사용하여 실제 제품 UI를 보여주세요</li>
 </ul>
@@ -632,17 +607,11 @@ footer a:hover{color:var(--text)}
 <li>알약 모양의 버튼을 사용하지 마세요. Notion의 기하학은 직사각형입니다</li>
 <li>링크 파란색({colors.link-blue})과 기본 보라색({colors.primary})을 혼합하지 마세요. 서로 다른 역할이 있습니다</li>
 <li>평평한 문서 카드에는 두꺼운 그림자를 적용하지 마세요</li>
-<li>Notion-Sans를 일반 Inter</li>으로 교체하지 마세요.
-</ul>
+<li>Notion-Sans를 일반 Inter으로 교체하지 마세요.
+</li></ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일(소형) | _< 480px | Single column. Hero 36px. Pricing 1-up. |</p>
-<p>| 모바일(대형) | 480 – 767px | 기능 카드 2개. 영웅 48px. |</p>
-<p>| 태블릿 | 768 – 1023px | 2열 특성 그리드. 영웅 56px. |</p>
-<p>| 데스크탑 | 1024 – 1279px | 4계층 가격 카드 행. 영웅 72px. |</p>
-<p>| 와이드 데스크탑 | ≥ 1280px | 전체 80px 영웅 프리젠테이션. |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일(소형)</td><td>_&lt; 480px</td><td>Single column. Hero 36px. Pricing 1-up.</td></tr><tr><td>모바일(대형)</td><td>480 – 767px</td><td>기능 카드 2개. 영웅 48px.</td></tr><tr><td>태블릿</td><td>768 – 1023px</td><td>2열 특성 그리드. 영웅 56px.</td></tr><tr><td>데스크탑</td><td>1024 – 1279px</td><td>4계층 가격 카드 행. 영웅 72px.</td></tr><tr><td>와이드 데스크탑</td><td>≥ 1280px</td><td>전체 80px 영웅 프리젠테이션.</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>버튼은 40~44픽셀 유효 높이로 렌더링됩니다</li>
@@ -651,13 +620,13 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**프로모션 배너**는 전체 너비로 유지됩니다. < 480px</li>에서 잘립니다.
-<li>**1024px 미만의 상단 탐색**은 햄버거로 접힙니다.</li>
-<li>**히어로 밴드**: 작업 공간 모형 카드가 모바일의 텍스트/버튼 아래로 이동합니다</li>
-<li>**가격 책정 등급**: 4열 → 2열 태블릿 → 1열 모바일</li>
-<li>**기능 카드**: 3업 데스크톱 → 2업 태블릿 → 1업 모바일</li>
-<li>**히어로 타이포그래피**: 80px → 56px → 48px → 36px</li>
-<li>**바닥글**: 6열 데스크톱 → 3열 태블릿 → 아코디언 모바일</li>
+<li><strong>프로모션 배너</strong>는 전체 너비로 유지됩니다. &lt; 480px에서 잘립니다.
+</li><li><strong>1024px 미만의 상단 탐색</strong>은 햄버거로 접힙니다.</li>
+<li><strong>히어로 밴드</strong>: 작업 공간 모형 카드가 모바일의 텍스트/버튼 아래로 이동합니다</li>
+<li><strong>가격 책정 등급</strong>: 4열 → 2열 태블릿 → 1열 모바일</li>
+<li><strong>기능 카드</strong>: 3업 데스크톱 → 2업 태블릿 → 1업 모바일</li>
+<li><strong>히어로 타이포그래피</strong>: 80px → 56px → 48px → 36px</li>
+<li><strong>바닥글</strong>: 6열 데스크톱 → 3열 태블릿 → 아코디언 모바일</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
@@ -668,11 +637,11 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요</p>
 <p>2. 구성요소 이름 및 토큰을 직접 참조</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md` 실행</p>
-<p>4. 새 변형을 별도의 `components:` 항목</p>으로 추가합니다.
-<p>5. 본문</p>의 기본값은 ``입니다.
-<p>6. _``(보라색)을 기본 CTA로 유지합니다. 인라인 링크의 ``과 구별됩니다</p>
-<p>7. 버튼(직사각형)에는 ``, 카드에는 ``, 알약 탭/배지에만 ``을 사용하세요.</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code> 실행</p>
+<p>4. 새 변형을 별도의 <code>components:</code> 항목</p>으로 추가합니다.
+<p>5. 본문</p>의 기본값은 <code>{typography.body-md}</code>입니다.
+<p>6. _<code>{colors.primary}</code>(보라색)을 기본 CTA로 유지합니다. 인라인 링크의 <code>{colors.link-blue}</code>과 구별됩니다</p>
+<p>7. 버튼(직사각형)에는 <code>{rounded.md}</code>, 카드에는 <code>{rounded.lg}</code>, 알약 탭/배지에만 <code>{rounded.full}</code>을 사용하세요.</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
 <li>히어로 밴드 너머에는 표시되지 않는 특정 다크 모드 토큰 값</li>
@@ -689,10 +658,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Accessibility Considerations</h3>
     <p>Notion's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Notion's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
-    <h3 class="md-h3">Accessibility Considerations</h3>
-    <p>Notion's color system, anchored by #0a0a0a, must balance brand identity with sufficient contrast for readability. The documented palette suggests an awareness of accessibility needs — with dedicated neutral tones for body text and UI elements. When implementing design tokens from this system, designers should verify contrast ratios for all text-on-color combinations, particularly for the brand color used as a button or link background. WCAG 2.1 AA compliance (4.5:1 for normal text, 3:1 for large text) should guide any production implementation.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/framer">Framer Design System</a></li>
@@ -700,7 +667,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ko/companies/cal">Cal Design System</a></li>
     <li><a href="/ko/companies/airbnb">Airbnb Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -723,8 +690,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Notion", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Notion에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Notionへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -753,8 +720,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

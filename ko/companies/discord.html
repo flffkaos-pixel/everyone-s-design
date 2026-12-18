@@ -135,6 +135,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .body-section code{background:var(--card);padding:1px 4px;border-radius:4px;font-size:12px}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
@@ -204,8 +209,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">&larr; Back to all designs</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/discord" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/discord" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/discord" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/discord" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/discord" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -219,7 +224,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Discord 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="Discord&#x27;s marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps ABC Ginto Nord, and keeps geometry soft with 40px media corners. Blurple (#5865f2) owns every action, electric green (#35ed7e) is reserved for the single highest-intent CTA, and vibrant magenta (#ec48bd) fills the gradient feature panels and step cards." data-ko="" data-ja=""></p>
+    <p class="desc-text" data-lang-content data-en="Discord&#x27;s marketing system sits on a deep-indigo canvas (#0a0d3a) washed by an animated Blurple-to-magenta gradient mesh, shouts its headlines in heavy all-caps ABC Ginto Nord, and keeps geometry soft with 40px media corners. Blurple (#5865f2) owns every action, electric green (#35ed7e) is reserved for the single highest-intent CTA, and vibrant magenta (#ec48bd) fills the gradient feature panels and step cards." data-ko="디스코드의 마케팅 디자인은 의도적으로 요란합니다. 페이지는 딥 인디고 캔버스(#0a0d3a) 위에 놓이며, 그 위에는 블러플(Blurple), 바이올렛, 비비드 마젠타로 구성된 애니메이션 메시 그라디언트가 흐릅니다. 대부분의 제품 사이트가 절제된 뉴트럴로 속삭일 때 디스코드는 무거운 대문자 ABC Ginto Nord로 소리치고, 장난스러운 3D 캐릭터 아트를 겹쳐 놓으며, 하나의 일렉트릭 그린 CTA가 서늘한 인디고 위에서 튀어나오게 합니다. 전체 시스템은 오락실 캐비닛처럼 읽힙니다. 에너지 넘치고, 채도 높고, 게임 네이티브 그 자체입니다." data-ja="">디스코드의 마케팅 디자인은 의도적으로 요란합니다. 페이지는 딥 인디고 캔버스(#0a0d3a) 위에 놓이며, 그 위에는 블러플(Blurple), 바이올렛, 비비드 마젠타로 구성된 애니메이션 메시 그라디언트가 흐릅니다. 대부분의 제품 사이트가 절제된 뉴트럴로 속삭일 때 디스코드는 무거운 대문자 ABC Ginto Nord로 소리치고, 장난스러운 3D 캐릭터 아트를 겹쳐 놓으며, 하나의 일렉트릭 그린 CTA가 서늘한 인디고 위에서 튀어나오게 합니다. 전체 시스템은 오락실 캐비닛처럼 읽힙니다. 에너지 넘치고, 채도 높고, 게임 네이티브 그 자체입니다.</p>
   </div>
 </header>
 
@@ -336,6 +341,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

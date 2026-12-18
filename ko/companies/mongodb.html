@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/mongodb" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/mongodb" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/mongodb" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/mongodb" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/mongodb" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>MongoDB 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with bright MongoDB green ({colors.brand-green}) CTAs paired with stark white documentation surfaces. The signature green pill button is unmistakable across product, pricing, learning, and AI use-case surfaces. The system uses Euclid Circular A as its display face, anchors a 3-tier pricing comparison (Free / Flex / Dedi" data-ko="MongoDB는 밝은 MongoDB 녹색({colors.brand-green}) CTA와 순백색 문서 표면이 짝을 이루는 어두운 청록색 히어로 밴드라는 강력한 이중 모드 시각적 정체성을 전달합니다. 시그니처 녹색 알약 버튼은 제품, 가격, 학습 및 AI 사용 사례 전반에 걸쳐 틀림없이 나타납니다. 시스템은 디스플레이 화면으로 Euclid Circular A를 사용하고 3단계 가격 비교(무료/플렉스/전용)를 제공하며 컬러 카테고리 태그가 있는 카드 그리드에 광범위한 코스 카탈로그를 표시합니다. 적용 범위는 홈페이지, Atlas 제품 페이지, Community Edition, MongoDB University, AI 사용 사례 및 가격입니다." data-ja="MongoDB は、強力なデュアルモードのビジュアル アイデンティティを持っています。濃い濃いティールのヒーロー バンドと、明るい MongoDB グリーン ({colors.brand-green}) の CTA が、真っ白なドキュメントの表面と組み合わされています。特徴的な緑色の錠剤ボタンは、製品、価格設定、学習、AI ユースケースのあらゆる面で見間違えようがありません。このシステムは、表示面として Euclid Circular A を使用し、3 段階の価格比較 (無料 / フレックス / 専用) を固定し、色付きのカテゴリ タグが付いたカード グリッドに広範なコース カタログを表示します。対象範囲は、ホームページ、Atlas 製品ページ、Community Edition、MongoDB University、AI の使用例、価格に及びます。">MongoDB는 밝은 MongoDB 녹색({colors.brand-green}) CTA와 순백색 문서 표면이 짝을 이루는 어두운 청록색 히어로 밴드라는 강력한 이중 모드 시각적 정체성을 전달합니다. 시그니처 녹색 알약 버튼은 제품, 가격, 학습 및 AI 사용 사례 전반에 걸쳐 틀림없이 나타납니다. 시스템은 디스플레이 화면으로 Euclid Circular A를 사용하고 3단계 가격 비교(무료/플렉스/전용)를 제공하며 컬러 카테고리 태그가 있는 카드 그리드에 광범위한 코스 카탈로그를 표시합니다. 적용 범위는 홈페이지, Atlas 제품 페이지, Community Edition, MongoDB University, AI 사용 사례 및 가격입니다.</p>
+    <p class="desc-text" data-lang-content data-en="MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with bright MongoDB green ({colors.brand-green}) CTAs paired with stark white documentation surfaces. The signature green pill button is unmistakable across product, pricing, learning, and AI use-case surfaces." data-ko="MongoDB는 밝은 MongoDB 녹색({colors.brand-green}) CTA와 순백색 문서 표면이 짝을 이루는 어두운 청록색 히어로 밴드라는 강력한 이중 모드 시각적 정체성을 전달합니다. 시그니처 녹색 알약 버튼은 제품, 가격, 학습 및 AI 사용 사례 전반에 걸쳐 틀림없이 나타납니다. 시스템은 디스플레이 화면으로 Euclid Circular A를 사용하고 3단계 가격 비교(무료/플렉스/전용)를 제공하며 컬러 카테고리 태그가 있는 카드 그리드에 광범위한 코스 카탈로그를 표시합니다. 적용 범위는 홈페이지, Atlas 제품 페이지, Community Edition, MongoDB University, AI 사용 사례 및 가격입니다." data-ja="MongoDB は、強力なデュアルモードのビジュアル アイデンティティを持っています。濃い濃いティールのヒーロー バンドと、明るい MongoDB グリーン ({colors.brand-green}) の CTA が、真っ白なドキュメントの表面と組み合わされています。特徴的な緑色の錠剤ボタンは、製品、価格設定、学習、AI ユースケースのあらゆる面で見間違えようがありません。このシステムは、表示面として Euclid Circular A を使用し、3 段階の価格比較 (無料 / フレックス / 専用) を固定し、色付きのカテゴリ タグが付いたカード グリッドに広範なコース カタログを表示します。対象範囲は、ホームページ、Atlas 製品ページ、Community Edition、MongoDB University、AI の使用例、価格に及びます。">MongoDB는 밝은 MongoDB 녹색({colors.brand-green}) CTA와 순백색 문서 표면이 짝을 이루는 어두운 청록색 히어로 밴드라는 강력한 이중 모드 시각적 정체성을 전달합니다. 시그니처 녹색 알약 버튼은 제품, 가격, 학습 및 AI 사용 사례 전반에 걸쳐 틀림없이 나타납니다. 시스템은 디스플레이 화면으로 Euclid Circular A를 사용하고 3단계 가격 비교(무료/플렉스/전용)를 제공하며 컬러 카테고리 태그가 있는 카드 그리드에 광범위한 코스 카탈로그를 표시합니다. 적용 범위는 홈페이지, Atlas 제품 페이지, Community Edition, MongoDB University, AI 사용 사례 및 가격입니다.</p>
   </div>
 </header>
 
@@ -280,8 +285,8 @@ footer a:hover{color:var(--text)}
     
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
 <p>MongoDB는 강력한 이중 모드 시각적 아이덴티티를 전달합니다. 즉, 틀림없이 밝은 MongoDB 녹색({colors.brand-green}) CTA 알약과 순백색 문서 및 가격 표시면이 결합된 짙은 청록색 히어로 밴드입니다. "하나의 데이터 플랫폼. 무한한 AI 잠재력"이라는 문구로 홈페이지가 열립니다. 심해군 영웅의 헤드라인에는 시각적 중앙에 기본 CTA로 앉아 있는 녹색 알약이 있습니다. 페이지 하단에는 임베디드 코드 모형 카드(터미널 미적)가 어두운 영웅 밴드에 위치하며 아래 흰색 기능 카드로 나뉩니다. 가격 페이지에서는 부드러운 민트색 배경과 밝은 녹색 테두리로 강조 표시된 주요 계층을 통해 3계층 비교(무료/플렉스/전용)를 제공합니다. MongoDB University 페이지는 각 타일에 색상 카테고리 태그(주황색, 보라색, 녹색, 청록색)가 있는 코스 카탈로그 그리드를 제공합니다. 이는 MongoDB의 카테고리 인코딩 강조 색상이며 브랜드 녹색 외부에서 포화 색상이 나타나는 유일한 위치입니다.</p>
-<p>시스템은 Euclid Circular A를 디스플레이 면으로 사용합니다. 얼굴은 현대적인 기하학적 모양으로 자신감이 있지만 지나치게 장난스럽지는 않으며 데이터베이스 제품의 개발자 도구 미학과 학습 표면의 교육적 위치와 자연스럽게 조화를 이룹니다. 카드는 ``(12px) 모서리를 사용합니다. 버튼은 `` 알약을 보편적으로 사용합니다. 브랜드 청록색 팔레트({colors.brand-teal-deep})는 히어로 밴드, 바닥글, 코드 모형 및 어두운 CTA 배너를 고정합니다.</p>
-<p>**주요 특성:**</p>
+<p>시스템은 Euclid Circular A를 디스플레이 면으로 사용합니다. 얼굴은 현대적인 기하학적 모양으로 자신감이 있지만 지나치게 장난스럽지는 않으며 데이터베이스 제품의 개발자 도구 미학과 학습 표면의 교육적 위치와 자연스럽게 조화를 이룹니다. 카드는 <code>{rounded.lg}</code>(12px) 모서리를 사용합니다. 버튼은 <code>{rounded.full}</code> 알약을 보편적으로 사용합니다. 브랜드 청록색 팔레트({colors.brand-teal-deep})는 히어로 밴드, 바닥글, 코드 모형 및 어두운 CTA 배너를 고정합니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
 <li>밝은 MongoDB 녹색({colors.brand-green}) CTA 알약이 포함된 진한 남색/청록색 히어로 밴드({colors.brand-teal-deep})</li>
 <li>코스 타일(보라색, 주황색, 녹색, 청록색)에 대한 색상 카테고리 태그가 있는 흰색 가격/문서 표면</li>
@@ -294,71 +299,55 @@ footer a:hover{color:var(--text)}
 <p>> 소스 페이지: mongodb.com/(홈페이지), /products/platform/atlas-database(Atlas 제품), /products/self-managed/community-edition, learn.mongodb.com/(MongoDB University), /solutions/use-cases/artificial-intelligence(AI), /pricing(3계층 비교). 토큰 적용 범위는 6개 페이지 모두에서 동일했습니다.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**MongoDB Green**({colors.brand-green}): 브랜드의 가장 눈에 띄는 신호 — 밝은 알약-CTA 색상</li>
-<li>**녹색 진한**({colors.brand-green-dark}): 인라인 링크 색상, 보조 녹색</li>
-<li>**녹색 중간**({colors.brand-green-mid}): 대기 색조를 위한 중간 스펙트럼 녹색</li>
-<li>**그린 소프트**({colors.brand-green-soft}): 성공 배지 및 특별 가격 등급을 위한 옅은 민트색 배경 색조</li>
-<li>**브랜드 청록색 딥**({colors.brand-teal-deep}): 히어로 밴드를 위한 딥 네이비 청록색, 바닥글</li>
-<li>**브랜드 청록색** ({colors.brand-teal}): 중간 스펙트럼 청록색</li>
-<li>**브랜드 청록색 미드**({colors.brand-teal-mid}): 영웅 플랫폼 카드용 밝은 청록색</li>
+<li><strong>MongoDB Green</strong>({colors.brand-green}): 브랜드의 가장 눈에 띄는 신호 — 밝은 알약-CTA 색상</li>
+<li><strong>녹색 진한</strong>({colors.brand-green-dark}): 인라인 링크 색상, 보조 녹색</li>
+<li><strong>녹색 중간</strong>({colors.brand-green-mid}): 대기 색조를 위한 중간 스펙트럼 녹색</li>
+<li><strong>그린 소프트</strong>({colors.brand-green-soft}): 성공 배지 및 특별 가격 등급을 위한 옅은 민트색 배경 색조</li>
+<li><strong>브랜드 청록색 딥</strong>({colors.brand-teal-deep}): 히어로 밴드를 위한 딥 네이비 청록색, 바닥글</li>
+<li><strong>브랜드 청록색</strong> ({colors.brand-teal}): 중간 스펙트럼 청록색</li>
+<li><strong>브랜드 청록색 미드</strong>({colors.brand-teal-mid}): 영웅 플랫폼 카드용 밝은 청록색</li>
 </ul>
 <h4 class="md-h4">카테고리 악센트(강좌 태그)</h4>
 <ul>
-<li>**액센트 퍼플**({colors.accent-purple}): "데이터베이스 및 보안"에 대한 강좌 태그</li>
-<li>**액센트 오렌지**({colors.accent-orange}): "검색"을 위한 강좌 태그</li>
-<li>**액센트 핑크**({colors.accent-pink}): 강좌 태그 변형</li>
-<li>**액센트 블루**({colors.accent-blue}): 아틀라스/클라우드 주제에 대한 코스 태그 변형</li>
+<li><strong>액센트 퍼플</strong>({colors.accent-purple}): "데이터베이스 및 보안"에 대한 강좌 태그</li>
+<li><strong>액센트 오렌지</strong>({colors.accent-orange}): "검색"을 위한 강좌 태그</li>
+<li><strong>액센트 핑크</strong>({colors.accent-pink}): 강좌 태그 변형</li>
+<li><strong>액센트 블루</strong>({colors.accent-blue}): 아틀라스/클라우드 주제에 대한 코스 태그 변형</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스 흰색**({colors.canvas}): 페이지 배경 및 기본 카드 표면</li>
-<li>**어두운 캔버스**({colors.canvas-dark}): 코드 블록 배경, 어두운 모형 캔버스</li>
-<li>**표면**({colors.surface}): 미묘한 섹션 배경, 검색 알약 받침대</li>
-<li>**부드러운 표면**({colors.surface-soft}): 더 조용한 섹션 분할</li>
-<li>**표면 특징**({colors.surface-feature}): 주요 가격 등급에 대한 옅은 민트색 배경</li>
-<li>**가는 선** ({colors.hairline}): 1px 테두리 및 기본 구분선</li>
-<li>**헤어라인 소프트**({colors.hairline-soft}): 조용한 칸막이</li>
-<li>**가는 선 강력** ({colors.hairline-strong}): 입력에 대한 1px 테두리가 더 강력함</li>
-<li>**어두운 헤어라인**({colors.hairline-dark}): 어두운 표면의 테두리</li>
+<li><strong>캔버스 흰색</strong>({colors.canvas}): 페이지 배경 및 기본 카드 표면</li>
+<li><strong>어두운 캔버스</strong>({colors.canvas-dark}): 코드 블록 배경, 어두운 모형 캔버스</li>
+<li><strong>표면</strong>({colors.surface}): 미묘한 섹션 배경, 검색 알약 받침대</li>
+<li><strong>부드러운 표면</strong>({colors.surface-soft}): 더 조용한 섹션 분할</li>
+<li><strong>표면 특징</strong>({colors.surface-feature}): 주요 가격 등급에 대한 옅은 민트색 배경</li>
+<li><strong>가는 선</strong> ({colors.hairline}): 1px 테두리 및 기본 구분선</li>
+<li><strong>헤어라인 소프트</strong>({colors.hairline-soft}): 조용한 칸막이</li>
+<li><strong>가는 선 강력</strong> ({colors.hairline-strong}): 입력에 대한 1px 테두리가 더 강력함</li>
+<li><strong>어두운 헤어라인</strong>({colors.hairline-dark}): 어두운 표면의 테두리</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크**({colors.ink}): 기본 헤드라인 및 본문 텍스트(짙은 남색)</li>
-<li>**차콜**({colors.charcoal}): 본문 강조</li>
-<li>**슬레이트**({colors.slate}): 보조 텍스트</li>
-<li>**스틸**({colors.steel}): 3차 텍스트, 캡션</li>
-<li>**스톤** ({colors.stone}): 음소거된 라벨</li>
-<li>**음소거됨**({colors.muted}): 비활성화됨, 자리 표시자</li>
-<li>**어두운 곳**({colors.on-dark}): 어두운 표면의 흰색 텍스트</li>
-<li>**어두운 음소거 시**({colors.on-dark-muted}): 불투명도가 낮은 흰색</li>
+<li><strong>잉크</strong>({colors.ink}): 기본 헤드라인 및 본문 텍스트(짙은 남색)</li>
+<li><strong>차콜</strong>({colors.charcoal}): 본문 강조</li>
+<li><strong>슬레이트</strong>({colors.slate}): 보조 텍스트</li>
+<li><strong>스틸</strong>({colors.steel}): 3차 텍스트, 캡션</li>
+<li><strong>스톤</strong> ({colors.stone}): 음소거된 라벨</li>
+<li><strong>음소거됨</strong>({colors.muted}): 비활성화됨, 자리 표시자</li>
+<li><strong>어두운 곳</strong>({colors.on-dark}): 어두운 표면의 흰색 텍스트</li>
+<li><strong>어두운 음소거 시</strong>({colors.on-dark-muted}): 불투명도가 낮은 흰색</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**경고 배경**({colors.semantic-warning-bg}): 연한 노란색 설명선 bg</li>
-<li>**경고 텍스트**({colors.semantic-warning-text}): 경고 상태 복사 색상</li>
+<li><strong>경고 배경</strong>({colors.semantic-warning-bg}): 연한 노란색 설명선 bg</li>
+<li><strong>경고 텍스트</strong>({colors.semantic-warning-text}): 경고 상태 복사 색상</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>**Euclid Circular A**(기본): MongoDB의 기하학적 산세리프체입니다. 대체: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif.</p>
-<p>**소스 코드 프로**(코드): 코드 모형을 위한 고정 폭. 대체: 'SF Mono', Menlo, Consolas, 고정 폭.</p>
+<p><strong>Euclid Circular A</strong>(기본): MongoDB의 기하학적 산세리프체입니다. 대체: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif.</p>
+<p><strong>소스 코드 프로</strong>(코드): 코드 모형을 위한 고정 폭. 대체: 'SF Mono', Menlo, Consolas, 고정 폭.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 72px | 500 | 1.10 | -1.5px | 히어로("하나의 데이터 플랫폼") |</p>
-<p>| _`` | 56px | 500 | 1.15 | -1픽셀 | 주요 섹션 오프너 |</p>
-<p>| _`` | 48px | 500 | 1.20 | -0.5px | 페이지 수준 헤드라인 |</p>
-<p>| _`` | 36px | 500 | 1.25 | -0.5px | 하위 섹션 헤드라인 |</p>
-<p>| _`` | 28px | 500 | 1.30 | 0 | 카드 제목 |</p>
-<p>| _`` | 22px | 500 | 1.35 | 0 | 기능 타일 제목 |</p>
-<p>| _`` | 18px | 600 | 1.40 | 0 | 더 작은 카드 제목, FAQ 질문 |</p>
-<p>| _`` | 18px | 400 | 1.50 | 0 | 영웅 자막, 본문 |</p>
-<p>| _`` | 16px | 400 | 1.55 | 0 | 기본 본문 텍스트 |</p>
-<p>| _`` | 14px | 400 | 1.50 | 0 | 보조 본문, 표 셀 |</p>
-<p>| _`` | 14px | 500 | 1.50 | 0 | 활성 사이드바, 버튼 라벨 |</p>
-<p>| _`` | 13px | 600 | 1.40 | 0 | 배지 라벨 |</p>
-<p>| _`` | 11px | 600 | 1.40 | 1픽셀 | 섹션 눈썹, 강좌 카테고리 태그 |</p>
-<p>| _`` | 14px | 600 | 1.30 | 0 | 알약 버튼 라벨 |</p>
-<p>| _`` | 14px | 400 | 1.55 | 0 | 코드 모형 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.hero-display}</code></td><td>72px</td><td>500</td><td>1.10</td><td>-1.5px</td><td>히어로("하나의 데이터 플랫폼")</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>56px</td><td>500</td><td>1.15</td><td>-1픽셀</td><td>주요 섹션 오프너</td></tr><tr><td>_<code>{typography.heading-1}</code></td><td>48px</td><td>500</td><td>1.20</td><td>-0.5px</td><td>페이지 수준 헤드라인</td></tr><tr><td>_<code>{typography.heading-2}</code></td><td>36px</td><td>500</td><td>1.25</td><td>-0.5px</td><td>하위 섹션 헤드라인</td></tr><tr><td>_<code>{typography.heading-3}</code></td><td>28px</td><td>500</td><td>1.30</td><td>0</td><td>카드 제목</td></tr><tr><td>_<code>{typography.heading-4}</code></td><td>22px</td><td>500</td><td>1.35</td><td>0</td><td>기능 타일 제목</td></tr><tr><td>_<code>{typography.heading-5}</code></td><td>18px</td><td>600</td><td>1.40</td><td>0</td><td>더 작은 카드 제목, FAQ 질문</td></tr><tr><td>_<code>{typography.subtitle}</code></td><td>18px</td><td>400</td><td>1.50</td><td>0</td><td>영웅 자막, 본문</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.55</td><td>0</td><td>기본 본문 텍스트</td></tr><tr><td>_<code>{typography.body-sm}</code></td><td>14px</td><td>400</td><td>1.50</td><td>0</td><td>보조 본문, 표 셀</td></tr><tr><td>_<code>{typography.body-sm-medium}</code></td><td>14px</td><td>500</td><td>1.50</td><td>0</td><td>활성 사이드바, 버튼 라벨</td></tr><tr><td>_<code>{typography.caption-bold}</code></td><td>13px</td><td>600</td><td>1.40</td><td>0</td><td>배지 라벨</td></tr><tr><td>_<code>{typography.micro-uppercase}</code></td><td>11px</td><td>600</td><td>1.40</td><td>1픽셀</td><td>섹션 눈썹, 강좌 카테고리 태그</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>14px</td><td>600</td><td>1.30</td><td>0</td><td>알약 버튼 라벨</td></tr><tr><td>_<code>{typography.code-md}</code></td><td>14px</td><td>400</td><td>1.55</td><td>0</td><td>코드 모형</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
 <li>72px 디스플레이에서 빡빡한 영웅 선도(1.10)</li>
@@ -369,10 +358,10 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 4px(8px 기본 증분)</li>
-<li>**토큰**: ``(4px) ~ ``(120px)</li>
-<li>**섹션 리듬**: 마케팅 페이지에서는 ``(96px)을 사용합니다. 가격이 ``(64px)</li>로 인하됩니다.
-</ul>
+<li><strong>기본 단위</strong>: 4px(8px 기본 증분)</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code>(4px) ~ <code>{spacing.hero}</code>(120px)</li>
+<li><strong>섹션 리듬</strong>: 마케팅 페이지에서는 <code>{spacing.section-lg}</code>(96px)을 사용합니다. 가격이 <code>{spacing.section}</code>(64px)로 인하됩니다.
+</li></ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
 <li>_1280px 최대 너비(32px 거터 포함)</li>
@@ -381,15 +370,9 @@ footer a:hover{color:var(--text)}
 <li>AI 사용 사례: 분위기 있는 일러스트레이션이 포함된 2열 히어로</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
-<p>마케팅 표면은 콘텐츠에 넉넉한 호흡 공간을 제공합니다. — ``(120px) 진한 청록색 밴드용 영웅 패딩. 가격/학습 화면이 대폭 강화되었습니다.</p>
+<p>마케팅 표면은 콘텐츠에 넉넉한 호흡 공간을 제공합니다. — <code>{spacing.hero}</code>(120px) 진한 청록색 밴드용 영웅 패딩. 가격/학습 화면이 대폭 강화되었습니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0(플랫) | 그림자가 없습니다. _`` 테두리 | 기본 카드, 테이블 행 |</p>
-<p>| 1(미묘함) | _`rgba(0, 30, 43, 0.04) 0px 1px 2px 0px` | 마우스 오버 타일 |</p>
-<p>| 2 (카드) | _`rgba(0, 30, 43, 0.08) 0px 4px 12px 0px` | 기능 카드 |</p>
-<p>| 3 (모형) | _`rgba(0, 30, 43, 0.12) 0px 12px 24px -4px` | 영웅에 대한 코드 모형 |</p>
-<p>| 4(모달) | _`rgba(0, 30, 43, 0.16) 0px 16px 48px -8px` | 모달, 드롭다운 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0(플랫)</td><td>그림자가 없습니다. _<code>{colors.hairline}</code> 테두리</td><td>기본 카드, 테이블 행</td></tr><tr><td>1(미묘함)</td><td>_<code>rgba(0, 30, 43, 0.04) 0px 1px 2px 0px</code></td><td>마우스 오버 타일</td></tr><tr><td>2 (카드)</td><td>_<code>rgba(0, 30, 43, 0.08) 0px 4px 12px 0px</code></td><td>기능 카드</td></tr><tr><td>3 (모형)</td><td>_<code>rgba(0, 30, 43, 0.12) 0px 12px 24px -4px</code></td><td>영웅에 대한 코드 모형</td></tr><tr><td>4(모달)</td><td>_<code>rgba(0, 30, 43, 0.16) 0px 16px 48px -8px</code></td><td>모달, 드롭다운</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
 <ul>
 <li>짙은 청록색 히어로 밴드는 대기 그라데이션 깊이를 전달합니다</li>
@@ -398,214 +381,206 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 강좌 카테고리 태그 |</p>
-<p>| _`` | 6픽셀 | 유형 배지, 코드 칩 |</p>
-<p>| _`` | 8픽셀 | 입력, 검색 알약, 코드 블록 |</p>
-<p>| _`` | 12px | 카드, 가격 책정 계층, 코스 타일 |</p>
-<p>| _`` | 16px | 더 큰 기능 패널 |</p>
-<p>| _`` | 24px | 주요 제품 쇼케이스 |</p>
-<p>| _`` | 9999px | 모든 버튼, 상태 배지 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>강좌 카테고리 태그</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>유형 배지, 코드 칩</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>입력, 검색 알약, 코드 블록</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>카드, 가격 책정 계층, 코스 타일</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>더 큰 기능 패널</td></tr><tr><td>_<code>{rounded.xxl}</code></td><td>24px</td><td>주요 제품 쇼케이스</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>모든 버튼, 상태 배지</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
 <ul>
 <li>완전히 어두운 배경에 앉아 있는 영웅 일러스트</li>
-<li>코스 타일 축소판은 `` 모서리</li>를 사용합니다.
-<li>고객 로고 벽: 일관된 60~80픽셀 높이의 워드마크</li>
+<li>코스 타일 축소판은 <code>{rounded.lg}</code> 모서리를 사용합니다.
+</li><li>고객 로고 벽: 일관된 60~80픽셀 높이의 워드마크</li>
 </ul>
 <h3 class="md-h3">구성요소</h3>
 <p>> 마우스 오버 금지 정책에 따라 마우스 오버 상태는 문서화되지 않습니다. 기본 및 누름/활성 상태만 해당됩니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — Bright MongoDB 녹색 알약 기본 CTA, 지배적인 작업</p>
+<p><strong><code>button-primary</code></strong> — Bright MongoDB 녹색 알약 기본 CTA, 지배적인 작업</p>
 <ul>
-<li>배경 ``, 텍스트 ``(딥 네이비), 타이포그래피 ``, 패딩 `10px 22px`, 둥근 ``.</li>
-<li>누른 상태 `button-primary-pressed`는 ``으로 깊어집니다.</li>
-<li>비활성화 상태 `button-primary-disabled`는 `` 배경을 사용합니다.</li>
+<li>배경 <code>{colors.brand-green}</code>, 텍스트 <code>{colors.on-primary}</code>(딥 네이비), 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 22px</code>, 둥근 <code>{rounded.full}</code>.</li>
+<li>누른 상태 <code>button-primary-pressed</code>는 <code>{colors.primary-pressed}</code>으로 깊어집니다.</li>
+<li>비활성화 상태 <code>button-primary-disabled</code>는 <code>{colors.hairline}</code> 배경을 사용합니다.</li>
 </ul>
-<p>**`button-secondary`** — 보조 작업에 대해 설명된 알약.</p>
+<p><strong><code>button-secondary</code></strong> — 보조 작업에 대해 설명된 알약.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `10px 22px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline-strong}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 22px</code>, 둥근 <code>{rounded.full}</code>.</li>
 </ul>
-<p>_**`button-on-dark`** — 다크 히어로 밴드의 밝은 녹색 알약.</p>
+<p><strong><code>button-on-dark</code></strong> — 다크 히어로 밴드의 밝은 녹색 알약.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 `10px 22px`, 반올림 ``.</li>
+<li>배경 <code>{colors.brand-green}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 22px</code>, 반올림 <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-secondary-on-dark`** — 어두운 배경에 윤곽선이 있는 알약.</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — 어두운 배경에 윤곽선이 있는 알약.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 테두리 `1px solid `, 타이포그래피 ``, 패딩 `10px 22px`, 둥근 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.on-dark}</code>, 테두리 <code>1px solid {colors.hairline-dark}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>10px 22px</code>, 둥근 <code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-ghost`** — 더 조용해진 직사각형 고스트 버튼.</p>
+<p><strong><code>button-ghost</code></strong> — 더 조용해진 직사각형 고스트 버튼.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `8px 12px`, 반올림 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.button-md}</code>, 패딩 <code>8px 12px</code>, 반올림 <code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-link`** — 인라인 녹색 텍스트 링크.</p>
+<p><strong><code>button-link</code></strong> — 인라인 녹색 텍스트 링크.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 `0`.</li>
+<li>배경 투명, 텍스트 <code>{colors.brand-green-dark}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>0</code>.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-base`** — 표준 콘텐츠 카드.</p>
+<p><strong><code>card-base</code></strong> — 표준 콘텐츠 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — 패딩이 더 큰 기능 카드.</p>
+<p><strong><code>card-feature</code></strong> — 패딩이 더 큰 기능 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-product-deploy`** — 제품 배포 카드("MongoDB Atlas/커뮤니티").</p>
+<p><strong><code>card-product-deploy</code></strong> — 제품 배포 카드("MongoDB Atlas/커뮤니티").</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature-dark`** — 히어로 밴드의 어두운 청록색 기능 카드.</p>
+<p><strong><code>card-feature-dark</code></strong> — 히어로 밴드의 어두운 청록색 기능 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-course`** — MongoDB 대학 코스 타일.</p>
+<p><strong><code>card-course</code></strong> — MongoDB 대학 코스 타일.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
-<li>상단: 색상이 지정된 카테고리 태그입니다. 아래: 제목 ``, 설명 ``, "시작하기 →" 링크.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
+<li>상단: 색상이 지정된 카테고리 태그입니다. 아래: 제목 <code>{typography.heading-5}</code>, 설명 <code>{typography.body-sm}</code>, "시작하기 →" 링크.</li>
 </ul>
-<p>**`card-cert`** — 인증 카드.</p>
+<p><strong><code>card-cert</code></strong> — 인증 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card`** — 표준 가격 등급 카드.</p>
+<p><strong><code>pricing-card</code></strong> — 표준 가격 등급 카드.</p>
 <ul>
-<li>배경 ``, 반올림 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card-featured`** — 주요 가격 책정 계층(가변 계층, 민트 배경 + 녹색 테두리).</p>
+<p><strong><code>pricing-card-featured</code></strong> — 주요 가격 책정 계층(가변 계층, 민트 배경 + 녹색 테두리).</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `2px solid `.</li>
+<li>배경 <code>{colors.surface-feature}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>2px solid {colors.brand-green}</code>.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 텍스트 필드.</p>
+<p><strong><code>text-input</code></strong> — 표준 텍스트 필드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 테두리 `1px solid `, 둥근 ``, 패딩 ` `, 높이 44px.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 테두리 <code>1px solid {colors.hairline-strong}</code>, 둥근 <code>{rounded.md}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>, 높이 44px.</li>
 </ul>
-<p>**`text-input-focused`** — 활성화된 상태.</p>
+<p><strong><code>text-input-focused</code></strong> — 활성화된 상태.</p>
 <ul>
-<li>경계가 `2px solid `.</li>(으)로 전환됩니다.
+<li>경계가 <code>2px solid {colors.brand-green-dark}</code>.(으)로 전환됩니다.
+</li></ul>
+<p><strong><code>search-pill</code></strong> — 표준 44px 검색 창.</p>
+<ul>
+<li>배경 <code>{colors.surface}</code>, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md}</code>, 반올림 <code>{rounded.md}</code>, 높이 44px, 테두리 <code>1px solid {colors.hairline-strong}</code>.</li>
 </ul>
-<p>**`search-pill`** — 표준 44px 검색 창.</p>
+<p><strong><code>search-pill-large</code></strong> — 대형 56px 검색 창(MongoDB 대학 카탈로그 상단).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 높이 44px, 테두리 `1px solid `.</li>
-</ul>
-<p>**`search-pill-large`** — 대형 56px 검색 창(MongoDB 대학 카탈로그 상단).</p>
-<ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 높이 56px, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md}</code>, 반올림 <code>{rounded.md}</code>, 높이 56px, 테두리 <code>1px solid {colors.hairline-strong}</code>.</li>
 </ul>
 <h4 class="md-h4">탭</h4>
-<p>**`pill-tab`** + **`pill-tab-active`** — 알약 스타일 탭 탐색(가격 최고: "MongoDB Atlas / Enterprise Advanced").</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — 알약 스타일 탭 탐색(가격 최고: "MongoDB Atlas / Enterprise Advanced").</p>
 <ul>
-<li>비활성: 텍스트 ``, 테두리 `1px solid `, 패딩 ` `, 반올림 ``.</li>
-<li>활성: 배경 ``, 텍스트 ``.</li>
+<li>비활성: 텍스트 <code>{colors.steel}</code>, 테두리 <code>1px solid {colors.hairline}</code>, 패딩 <code>{spacing.xs} {spacing.md}</code>, 반올림 <code>{rounded.full}</code>.</li>
+<li>활성: 배경 <code>{colors.ink}</code>, 텍스트 <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`segmented-tab`** + **`segmented-tab-active`** — 밑줄 스타일 탭 탐색.</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 밑줄 스타일 탭 탐색.</p>
 <ul>
-<li>비활성: 텍스트 ``, 테두리 없음. 활성: 텍스트 ``, ``.</li>의 2px 하단 테두리
-</ul>
+<li>비활성: 텍스트 <code>{colors.steel}</code>, 테두리 없음. 활성: 텍스트 <code>{colors.brand-green-dark}</code>, <code>{colors.brand-green-dark}</code>.의 2px 하단 테두리
+</li></ul>
 <h4 class="md-h4">배지 및 상태</h4>
-<p>**`badge-green`** — 새로운 제품 하이라이트를 위한 밝은 녹색 배지.</p>
+<p><strong><code>badge-green</code></strong> — 새로운 제품 하이라이트를 위한 밝은 녹색 배지.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.brand-green}</code>, 텍스트 <code>{colors.on-primary}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-green-soft`** — 성공/무료 표시를 위한 엷은 민트 알약입니다.</p>
+<p><strong><code>badge-green-soft</code></strong> — 성공/무료 표시를 위한 엷은 민트 알약입니다.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.brand-green-soft}</code>, 텍스트 <code>{colors.brand-green-dark}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-purple`** — 보라색 코스 카테고리 태그.</p>
+<p><strong><code>badge-purple</code></strong> — 보라색 코스 카테고리 태그.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.accent-purple}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-orange`** — 주황색 코스 카테고리 태그.</p>
+<p><strong><code>badge-orange</code></strong> — 주황색 코스 카테고리 태그.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `2px 8px`.</li>
+<li>배경 <code>{colors.accent-orange}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.sm}</code>, 패딩 <code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-popular`** — "가장 인기 있는" 계층 표시기(녹색 텍스트가 있는 어두운 청록색 알약).</p>
+<p><strong><code>badge-popular</code></strong> — "가장 인기 있는" 계층 표시기(녹색 텍스트가 있는 어두운 청록색 알약).</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 `4px 10px`.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 텍스트 <code>{colors.brand-green}</code>, 타이포그래피 <code>{typography.caption-bold}</code>, 반올림 <code>{rounded.full}</code>, 패딩 <code>4px 10px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 상단 탐색 위의 어두운 청록색 끈적끈적 프로모션 스트립</p>
+<p><strong><code>promo-banner</code></strong> — 상단 탐색 위의 어두운 청록색 끈적끈적 프로모션 스트립</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 패딩 ` `.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.body-sm-medium}</code>, 패딩 <code>{spacing.sm} {spacing.md}</code>.</li>
 </ul>
 <h4 class="md-h4">코드</h4>
-<p>**`code-block`** — 코드 컨테이너.</p>
+<p><strong><code>code-block</code></strong> — 코드 컨테이너.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.canvas-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 타이포그래피 <code>{typography.code-md}</code>, 반올림 <code>{rounded.md}</code>, 패딩 <code>{spacing.md}</code>.</li>
 </ul>
-<p>**`code-mockup-card`** — 히어로 밴드에 삽입된 코드 모형.</p>
+<p><strong><code>code-mockup-card</code></strong> — 히어로 밴드에 삽입된 코드 모형.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``. 터미널 미학적 코드 조각을 전달합니다.</li>
+<li>배경 <code>{colors.canvas-dark}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.lg}</code>. 터미널 미학적 코드 조각을 전달합니다.</li>
 </ul>
 <h4 class="md-h4">테이블</h4>
-<p>**`comparison-table`** — 가격 기능 비교표.</p>
+<p><strong><code>comparison-table</code></strong> — 가격 기능 비교표.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 타이포그래피 ``, 반올림 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 반올림 <code>{rounded.md}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`comparison-row`** — 개별 기능 행.</p>
+<p><strong><code>comparison-row</code></strong> — 개별 기능 행.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.md} {spacing.lg}</code>, 하단 테두리 <code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">문서 구성요소</h4>
-<p>**`service-tile`** — "배포 사용자 정의" 6업 그리드의 타일입니다.</p>
+<p><strong><code>service-tile</code></strong> — "배포 사용자 정의" 6업 그리드의 타일입니다.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`why-card`** — "건축가에게 사랑받는" 기능 카드.</p>
+<p><strong><code>why-card</code></strong> — "건축가에게 사랑받는" 기능 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.surface}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xl}</code>.</li>
 </ul>
-<p>**`customer-testimonial-card`** — 고객 견적 카드.</p>
+<p><strong><code>customer-testimonial-card</code></strong> — 고객 견적 카드.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>{spacing.xxl}</code>, 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`logo-wall-item`** — 고객 로고 워드마크 셀.</p>
+<p><strong><code>logo-wall-item</code></strong> — 고객 로고 워드마크 셀.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ``.</li>
+<li>배경 투명, 텍스트 <code>{colors.steel}</code>, 타이포그래피 <code>{typography.body-md-medium}</code>, 패딩 <code>{spacing.lg}</code>.</li>
 </ul>
-<p>**`faq-accordion-item`** — FAQ 패널.</p>
+<p><strong><code>faq-accordion-item</code></strong> — FAQ 패널.</p>
 <ul>
-<li>배경 ``, 둥근 ``, 패딩 ``, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 둥근 <code>{rounded.md}</code>, 패딩 <code>{spacing.xl}</code>, 하단 테두리 <code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>**상단 탐색(마케팅)** — 고정된 흰색 막대.</p>
+<p><strong>상단 탐색(마케팅)</strong> — 고정된 흰색 막대.</p>
 <ul>
-<li>배경 ``, 높이 ~64px, 하단 테두리 `1px solid `.</li>
+<li>배경 <code>{colors.canvas}</code>, 높이 ~64px, 하단 테두리 <code>1px solid {colors.hairline}</code>.</li>
 <li>왼쪽: MongoDB 리프 로고 + "솔루션/리소스/회사/가격" 링크.</li>
 <li>오른쪽: "로그인" 링크 + 밝은 녹색 알약 "무료 체험" CTA.</li>
 </ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>_**`hero-band-dark`** — 코드 모형이 포함된 Deep teal 히어로 밴드.</p>
+<p><strong><code>hero-band-dark</code></strong> — 코드 모형이 포함된 Deep teal 히어로 밴드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ``.</li>
-<li>레이아웃: 가운데 정렬된 헤드라인 ``, 부제, 버튼 행, 아래 `code-mockup-card`.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 텍스트 <code>{colors.on-dark}</code>, 패딩 <code>{spacing.hero}</code>.</li>
+<li>레이아웃: 가운데 정렬된 헤드라인 <code>{typography.hero-display}</code>, 부제, 버튼 행, 아래 <code>code-mockup-card</code>.</li>
 </ul>
-<p>**`hero-platform-card`** — 다크 히어로의 밝은 청록색 플랫폼 쇼케이스 카드.</p>
+<p><strong><code>hero-platform-card</code></strong> — 다크 히어로의 밝은 청록색 플랫폼 쇼케이스 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.brand-teal-mid}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.xl}</code>, 패딩 <code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`cta-banner-dark`** — 기능 페이지 하단의 어두운 CTA 배너.</p>
+<p><strong><code>cta-banner-dark</code></strong> — 기능 페이지 하단의 어두운 CTA 배너.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 반올림 ``, 패딩 ``.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 텍스트 <code>{colors.on-dark}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>{spacing.section}</code>.</li>
 </ul>
-<p>**`footer-region`** — 진한 청록색 다중 열 바닥글.</p>
+<p><strong><code>footer-region</code></strong> — 진한 청록색 다중 열 바닥글.</p>
 <ul>
-<li>배경 ``, 패딩 ` `.</li>
+<li>배경 <code>{colors.brand-teal-deep}</code>, 패딩 <code>{spacing.section} {spacing.xxl}</code>.</li>
 <li>6열 링크 그리드.</li>
-<li>`` ``.</li>의 섹션 제목
+<li><code>{typography.body-sm-medium}</code> <code>{colors.on-dark}</code>.</li>의 섹션 제목
 </ul>
-<p>**`footer-link`** — 개별 바닥글 링크.</p>
+<p><strong><code>footer-link</code></strong> — 개별 바닥글 링크.</p>
 <ul>
-<li>배경 투명, 텍스트 ``, 타이포그래피 ``, 패딩 ` 0`.</li>
+<li>배경 투명, 텍스트 <code>{colors.on-dark-muted}</code>, 타이포그래피 <code>{typography.body-sm}</code>, 패딩 <code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하라</h4>
 <ul>
-<li>모든 곳에서 기본 CTA에 ``(밝은 MongoDB 녹색)를 사용하세요</li>
+<li>모든 곳에서 기본 CTA에 <code>{colors.brand-green}</code>(밝은 MongoDB 녹색)를 사용하세요</li>
 <li>짙은 청록색 히어로 밴드와 밝은 녹색 CTA 알약을 짝을 이루세요</li>
-<li>모든 버튼, 모든 상태 배지에 `` 적용</li>
-<li>카드에 ``(12px)을 일관되게 적용합니다</li>
-<li>강좌 태그에만 카테고리 강조 색상(보라색, 주황색, 녹색, 청록색)을 사용하세요___HTML TAG_791___
+<li>모든 버튼, 모든 상태 배지에 <code>{rounded.full}</code> 적용</li>
+<li>카드에 <code>{rounded.lg}</code>(12px)을 일관되게 적용합니다</li>
+<li>강좌 태그에만 카테고리 강조 색상(보라색, 주황색, 녹색, 청록색)을 사용하세요</li>
 <li>모든 UI 표면에서 Euclid Circular A를 유지합니다</li>
 <li>제품 쇼케이스를 위한 터미널 미적 콘텐츠가 포함된 코드 모형 카드 사용</li>
 </ul>
@@ -620,13 +595,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 모바일(소형) | _< 480px | Single column. Hero 36px. Pricing 1-up. Course catalog 1-up. |</p>
-<p>| 모바일(대형) | 480 – 767px | 코스 타일 2업. 영웅 48px. |_</p>
-<p>| 태블릿 | 768 – 1023px | 2열 특성 그리드. 영웅 56px. |</p>
-<p>| 데스크탑 | 1024 – 1279px | 3계층 가격 카드 행. 3업 코스 카탈로그. 영웅 64px. |_</p>
-<p>| 와이드 데스크탑 | ≥ 1280px | 전체 72px 영웅 프리젠테이션. |_</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>모바일(소형)</td><td>_&lt; 480px</td><td>Single column. Hero 36px. Pricing 1-up. Course catalog 1-up.</td></tr><tr><td>모바일(대형)</td><td>480 – 767px</td><td>코스 타일 2업. 영웅 48px.</td></tr><tr><td>태블릿</td><td>768 – 1023px</td><td>2열 특성 그리드. 영웅 56px.</td></tr><tr><td>데스크탑</td><td>1024 – 1279px</td><td>3계층 가격 카드 행. 3업 코스 카탈로그. 영웅 64px.</td></tr><tr><td>와이드 데스크탑</td><td>≥ 1280px</td><td>전체 72px 영웅 프리젠테이션.</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>알약 버튼은 40~44픽셀 유효 높이로 렌더링됩니다</li>
@@ -636,13 +605,13 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**프로모션 배너**는 전체 너비로 유지됩니다. < 480px</li>에서 잘립니다.
-<li>**1024px 미만의 상단 탐색**은 햄버거로 접힙니다.</li>
-<li>**히어로 밴드**: 코드 모형 카드가 모바일에서 텍스트 아래로 이동합니다</li>
-<li>**가격 책정 계층**: 3열 → 2열 태블릿 → 1열 모바일</li>
-<li>**강좌 카탈로그**: 3업 → 2업 태블릿 → 1업 모바일</li>
-<li>**히어로 타이포그래피**: 72px → 56px → 48px → 36px</li>
-<li>**바닥글**: 6열 데스크톱 → 3열 태블릿 → 아코디언 모바일</li>
+<li><strong>프로모션 배너</strong>는 전체 너비로 유지됩니다. &lt; 480px</li>에서 잘립니다.
+<li><strong>1024px 미만의 상단 탐색</strong>은 햄버거로 접힙니다.</li>
+<li><strong>히어로 밴드</strong>: 코드 모형 카드가 모바일에서 텍스트 아래로 이동합니다</li>
+<li><strong>가격 책정 계층</strong>: 3열 → 2열 태블릿 → 1열 모바일</li>
+<li><strong>강좌 카탈로그</strong>: 3업 → 2업 태블릿 → 1업 모바일</li>
+<li><strong>히어로 타이포그래피</strong>: 72px → 56px → 48px → 36px</li>
+<li><strong>바닥글</strong>: 6열 데스크톱 → 3열 태블릿 → 아코디언 모바일</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
@@ -653,11 +622,11 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요</p>
 <p>2. 구성 요소 이름 및 토큰을 직접 참조</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md` 실행</p>
-<p>4. 새 변형을 별도의 `components:` 항목</p>으로 추가합니다.
-<p>5. 본문</p>의 기본값은 ``입니다.
-<p>6. _``을 모든 표면에서 기본 CTA로 유지</p>
-<p>7. 알약 모양의 버튼(``) 항상</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code> 실행</p>
+<p>4. 새 변형을 별도의 <code>components:</code> 항목</p>으로 추가합니다.
+<p>5. 본문</p>의 기본값은 <code>{typography.body-md}</code>입니다.
+<p>6. _<code>{colors.brand-green}</code>을 모든 표면에서 기본 CTA로 유지</p>
+<p>7. 알약 모양의 버튼(<code>{rounded.full}</code>) 항상</p>
 <p>8. 어두운 청록색 영웅 밴드 프레임 기본 CTA</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
@@ -675,17 +644,15 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Design Approach</h3>
     <p>Mongodb's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Mongodb from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Mongodb's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Mongodb from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Mongodb's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Mongodb from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/ibm">Ibm Design System</a></li>
     <li><a href="/ko/companies/sentry">Sentry Design System</a></li>
     <li><a href="/ko/companies/hashicorp">Hashicorp Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -708,8 +675,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to MongoDB", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "MongoDB에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "MongoDBへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -738,8 +705,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

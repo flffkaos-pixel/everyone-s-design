@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/mongodb" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/mongodb" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/mongodb" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/mongodb" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/mongodb" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>MongoDB デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with bright MongoDB green ({colors.brand-green}) CTAs paired with stark white documentation surfaces. The signature green pill button is unmistakable across product, pricing, learning, and AI use-case surfaces. The system uses Euclid Circular A as its display face, anchors a 3-tier pricing comparison (Free / Flex / Dedi" data-ko="MongoDB는 밝은 MongoDB 녹색({colors.brand-green}) CTA와 순백색 문서 표면이 짝을 이루는 어두운 청록색 히어로 밴드라는 강력한 이중 모드 시각적 정체성을 전달합니다. 시그니처 녹색 알약 버튼은 제품, 가격, 학습 및 AI 사용 사례 전반에 걸쳐 틀림없이 나타납니다. 시스템은 디스플레이 화면으로 Euclid Circular A를 사용하고 3단계 가격 비교(무료/플렉스/전용)를 제공하며 컬러 카테고리 태그가 있는 카드 그리드에 광범위한 코스 카탈로그를 표시합니다. 적용 범위는 홈페이지, Atlas 제품 페이지, Community Edition, MongoDB University, AI 사용 사례 및 가격입니다." data-ja="MongoDB は、強力なデュアルモードのビジュアル アイデンティティを持っています。濃い濃いティールのヒーロー バンドと、明るい MongoDB グリーン ({colors.brand-green}) の CTA が、真っ白なドキュメントの表面と組み合わされています。特徴的な緑色の錠剤ボタンは、製品、価格設定、学習、AI ユースケースのあらゆる面で見間違えようがありません。このシステムは、表示面として Euclid Circular A を使用し、3 段階の価格比較 (無料 / フレックス / 専用) を固定し、色付きのカテゴリ タグが付いたカード グリッドに広範なコース カタログを表示します。対象範囲は、ホームページ、Atlas 製品ページ、Community Edition、MongoDB University、AI の使用例、価格に及びます。">MongoDB は、強力なデュアルモードのビジュアル アイデンティティを持っています。濃い濃いティールのヒーロー バンドと、明るい MongoDB グリーン ({colors.brand-green}) の CTA が、真っ白なドキュメントの表面と組み合わされています。特徴的な緑色の錠剤ボタンは、製品、価格設定、学習、AI ユースケースのあらゆる面で見間違えようがありません。このシステムは、表示面として Euclid Circular A を使用し、3 段階の価格比較 (無料 / フレックス / 専用) を固定し、色付きのカテゴリ タグが付いたカード グリッドに広範なコース カタログを表示します。対象範囲は、ホームページ、Atlas 製品ページ、Community Edition、MongoDB University、AI の使用例、価格に及びます。</p>
+    <p class="desc-text" data-lang-content data-en="MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with bright MongoDB green ({colors.brand-green}) CTAs paired with stark white documentation surfaces. The signature green pill button is unmistakable across product, pricing, learning, and AI use-case surfaces." data-ko="MongoDB는 밝은 MongoDB 녹색({colors.brand-green}) CTA와 순백색 문서 표면이 짝을 이루는 어두운 청록색 히어로 밴드라는 강력한 이중 모드 시각적 정체성을 전달합니다. 시그니처 녹색 알약 버튼은 제품, 가격, 학습 및 AI 사용 사례 전반에 걸쳐 틀림없이 나타납니다. 시스템은 디스플레이 화면으로 Euclid Circular A를 사용하고 3단계 가격 비교(무료/플렉스/전용)를 제공하며 컬러 카테고리 태그가 있는 카드 그리드에 광범위한 코스 카탈로그를 표시합니다. 적용 범위는 홈페이지, Atlas 제품 페이지, Community Edition, MongoDB University, AI 사용 사례 및 가격입니다." data-ja="MongoDB は、強力なデュアルモードのビジュアル アイデンティティを持っています。濃い濃いティールのヒーロー バンドと、明るい MongoDB グリーン ({colors.brand-green}) の CTA が、真っ白なドキュメントの表面と組み合わされています。特徴的な緑色の錠剤ボタンは、製品、価格設定、学習、AI ユースケースのあらゆる面で見間違えようがありません。このシステムは、表示面として Euclid Circular A を使用し、3 段階の価格比較 (無料 / フレックス / 専用) を固定し、色付きのカテゴリ タグが付いたカード グリッドに広範なコース カタログを表示します。対象範囲は、ホームページ、Atlas 製品ページ、Community Edition、MongoDB University、AI の使用例、価格に及びます。">MongoDB は、強力なデュアルモードのビジュアル アイデンティティを持っています。濃い濃いティールのヒーロー バンドと、明るい MongoDB グリーン ({colors.brand-green}) の CTA が、真っ白なドキュメントの表面と組み合わされています。特徴的な緑色の錠剤ボタンは、製品、価格設定、学習、AI ユースケースのあらゆる面で見間違えようがありません。このシステムは、表示面として Euclid Circular A を使用し、3 段階の価格比較 (無料 / フレックス / 専用) を固定し、色付きのカテゴリ タグが付いたカード グリッドに広範なコース カタログを表示します。対象範囲は、ホームページ、Atlas 製品ページ、Community Edition、MongoDB University、AI の使用例、価格に及びます。</p>
   </div>
 </header>
 
@@ -281,8 +286,8 @@ footer a:hover{color:var(--text)}
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
 <p>MongoDB は、強力なデュアルモードのビジュアル アイデンティティを持っています。濃い濃いティールのヒーロー バンドと、紛れもない明るい MongoDB グリーン ({colors.brand-green}) の CTA 錠剤が、真っ白なドキュメントと価格設定の表面と組み合わされています。ホームページは「One data platform. AI の無限の可能性」で始まります。深いネイビーのヒーロー、主要なCTAとしてビジュアルセンターに座っている緑色の錠剤についての見出し。ページの下部では、埋め込みコードのモックアップ カード (端末の美しさ) がダーク ヒーロー バンドの上に配置され、下の白いフィーチャー カードに分かれています。価格ページには 3 段階の比較 (無料 / フレックス / 専用) が表示され、注目の段階が柔らかいミントの背景と明るい緑色の境界線で強調表示されています。 MongoDB University ページには、各タイルに色付きのカテゴリ タグ (オレンジ、紫、緑、青緑) が付けられたコース カタログ グリッドが表示されます。これらは、MongoDB のカテゴリをエンコードするアクセント カラーであり、ブランド グリーンの外側で飽和色が表示される唯一の場所です。</p>
-<p>システムは、表示面として Euclid Circular A を使用します。顔は現代的な幾何学模様で、自信にあふれていますが過度に遊び心はなく、データベース製品の開発者ツールの美学と学習面の教育的な位置付けの両方に自然に調和します。カードは__CODEBCK_901___ (12ピクセル) のコーナーを使用します。ボタンは広く__CODEBCK_902___錠剤を使用します。ブランド ティール パレット ({colors.brand-teal-deep}) は、ヒーロー バンド、フッター、コード モックアップ、およびダーク CTA バナーを固定します。</p>
-<p>_**主な特徴:**</p>
+<p>システムは、表示面として Euclid Circular A を使用します。顔は現代的な幾何学模様で、自信にあふれていますが過度に遊び心はなく、データベース製品の開発者ツールの美学と学習面の教育的な位置付けの両方に自然に調和します。カードは<code>{rounded.lg}</code> (12ピクセル) のコーナーを使用します。ボタンは広く<code>{rounded.full}</code>錠剤を使用します。ブランド ティール パレット ({colors.brand-teal-deep}) は、ヒーロー バンド、フッター、コード モックアップ、およびダーク CTA バナーを固定します。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
 <li>深いネイビー/ティールのヒーロー バンド ({colors.brand-teal-deep}) と明るい MongoDB グリーン ({colors.brand-green}) CTA 錠剤</li>
 <li>コース タイル (紫、オレンジ、緑、青緑) の色付きカテゴリ タグが付いた真っ白な価格/ドキュメントの表面</li>
@@ -295,71 +300,55 @@ footer a:hover{color:var(--text)}
 <p>> ソース ページ: mongodb.com/ (ホームページ)、/products/platform/atlas-database (Atlas 製品)、/products/self-managed/community-edition、learn.mongodb.com/ (MongoDB University)、/solutions/use-cases/artificial-intelligence (AI)、/pricing (3 層比較)。 トークンの適用範囲は 6 ページすべてで同一でした。</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**MongoDB グリーン** ({colors.brand-green}): ブランドの最も認識可能なシグナル — 明るい錠剤 CTA カラー</li>
-<li>**ダークグリーン** ({colors.brand-green-dark}): インラインリンクの色、二次緑色</li>
-<li>**グリーンミッド** ({colors.brand-green-mid}): 雰囲気のある色合いのミッドスペクトルグリーン</li>
-<li>**グリーン ソフト** ({colors.brand-green-soft}): 成功バッジと注目の価格帯のペールミントの背景色合い</li>
-<li>**ブランド ティール ディープ** ({colors.brand-teal-deep}): ヒーロー バンド用のディープ ネイビー ティール、フッター</li>
-<li>**ブランド ティール** ({colors.brand-teal}): ミッドスペクトル ティール</li>
-<li>**ブランド ティール ミッド** ({colors.brand-teal-mid}): ヒーロー プラットフォーム カード用の明るいティール</li>
+<li><strong>MongoDB グリーン</strong> ({colors.brand-green}): ブランドの最も認識可能なシグナル — 明るい錠剤 CTA カラー</li>
+<li><strong>ダークグリーン</strong> ({colors.brand-green-dark}): インラインリンクの色、二次緑色</li>
+<li><strong>グリーンミッド</strong> ({colors.brand-green-mid}): 雰囲気のある色合いのミッドスペクトルグリーン</li>
+<li><strong>グリーン ソフト</strong> ({colors.brand-green-soft}): 成功バッジと注目の価格帯のペールミントの背景色合い</li>
+<li><strong>ブランド ティール ディープ</strong> ({colors.brand-teal-deep}): ヒーロー バンド用のディープ ネイビー ティール、フッター</li>
+<li><strong>ブランド ティール</strong> ({colors.brand-teal}): ミッドスペクトル ティール</li>
+<li><strong>ブランド ティール ミッド</strong> ({colors.brand-teal-mid}): ヒーロー プラットフォーム カード用の明るいティール</li>
 </ul>
 <h4 class="md-h4">カテゴリ アクセント (コース タグ)</h4>
 <ul>
-<li>**アクセントパープル** ({colors.accent-purple}): 「データベースとセキュリティ」のコースタグ</li>
-<li>**アクセントオレンジ** ({colors.accent-orange}): 「検索」用のコースタグ</li>
-<li>**アクセント ピンク** ({colors.accent-pink}): コースタグのバリエーション</li>
-<li>**アクセント ブルー** ({colors.accent-blue}): アトラス/クラウド トピックのコース タグ バリアント</li>
+<li><strong>アクセントパープル</strong> ({colors.accent-purple}): 「データベースとセキュリティ」のコースタグ</li>
+<li><strong>アクセントオレンジ</strong> ({colors.accent-orange}): 「検索」用のコースタグ</li>
+<li><strong>アクセント ピンク</strong> ({colors.accent-pink}): コースタグのバリエーション</li>
+<li><strong>アクセント ブルー</strong> ({colors.accent-blue}): アトラス/クラウド トピックのコース タグ バリアント</li>
 </ul>
 <h4 class="md-h4">表面</h4>
 <ul>
-<li>**キャンバス ホワイト** ({colors.canvas}): ページの背景と主要なカード表面</li>
-<li>**キャンバス ダーク** ({colors.canvas-dark}): コードブロックの背景、ダーク モックアップ キャンバス</li>
-<li>**表面** ({colors.surface}): 微妙なセクションの背景、検索ピルの残り</li>
-<li>**Surface Soft** ({colors.surface-soft}): より静かなセクション分割</li>
-<li>**表面機能** ({colors.surface-feature}): 注目の価格帯の淡いミントの背景</li>
-<li>**ヘアライン** ({colors.hairline}): 1 ピクセルの境界線と主分割線</li>
-<li>**ヘアライン ソフト** ({colors.hairline-soft}): 静かな仕切り</li>
-<li>**強いヘアライン** ({colors.hairline-strong}): 入力の 1 ピクセルの境界線を強化</li>
-<li>**ヘアライン ダーク** ({colors.hairline-dark}): 暗い表面の境界線</li>
+<li><strong>キャンバス ホワイト</strong> ({colors.canvas}): ページの背景と主要なカード表面</li>
+<li><strong>キャンバス ダーク</strong> ({colors.canvas-dark}): コードブロックの背景、ダーク モックアップ キャンバス</li>
+<li><strong>表面</strong> ({colors.surface}): 微妙なセクションの背景、検索ピルの残り</li>
+<li><strong>Surface Soft</strong> ({colors.surface-soft}): より静かなセクション分割</li>
+<li><strong>表面機能</strong> ({colors.surface-feature}): 注目の価格帯の淡いミントの背景</li>
+<li><strong>ヘアライン</strong> ({colors.hairline}): 1 ピクセルの境界線と主分割線</li>
+<li><strong>ヘアライン ソフト</strong> ({colors.hairline-soft}): 静かな仕切り</li>
+<li><strong>強いヘアライン</strong> ({colors.hairline-strong}): 入力の 1 ピクセルの境界線を強化</li>
+<li><strong>ヘアライン ダーク</strong> ({colors.hairline-dark}): 暗い表面の境界線</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** ({colors.ink}): 主要な見出しと本文 (濃いネイビーティール)</li>
-<li>**木炭** ({colors.charcoal}): ボディ強調</li>
-<li>**スレート** ({colors.slate}): 二次テキスト</li>
-<li>**スチール** ({colors.steel}): 三次テキスト、キャプション</li>
-<li>**ストーン** ({colors.stone}): ミュートされたラベル</li>
-<li>**ミュート** ({colors.muted}): 無効、プレースホルダー</li>
-<li>**オンダーク** ({colors.on-dark}): 暗い表面に白いテキスト</li>
-<li>**ダークミュート時** ({colors.on-dark-muted}): 不透明度を下げた白</li>
+<li><strong>インク</strong> ({colors.ink}): 主要な見出しと本文 (濃いネイビーティール)</li>
+<li><strong>木炭</strong> ({colors.charcoal}): ボディ強調</li>
+<li><strong>スレート</strong> ({colors.slate}): 二次テキスト</li>
+<li><strong>スチール</strong> ({colors.steel}): 三次テキスト、キャプション</li>
+<li><strong>ストーン</strong> ({colors.stone}): ミュートされたラベル</li>
+<li><strong>ミュート</strong> ({colors.muted}): 無効、プレースホルダー</li>
+<li><strong>オンダーク</strong> ({colors.on-dark}): 暗い表面に白いテキスト</li>
+<li><strong>ダークミュート時</strong> ({colors.on-dark-muted}): 不透明度を下げた白</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**警告の背景** ({colors.semantic-warning-bg}): 淡い黄色の吹き出し背景</li>
-<li>**警告テキスト** ({colors.semantic-warning-text}): 警告状態のコピーの色</li>
+<li><strong>警告の背景</strong> ({colors.semantic-warning-bg}): 淡い黄色の吹き出し背景</li>
+<li><strong>警告テキスト</strong> ({colors.semantic-warning-text}): 警告状態のコピーの色</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>**Euclid Circular A** (プライマリ): MongoDB の幾何学的なサンセリフ。フォールバック: -apple-system、BlinkMacSystemFont、「Segoe UI」、Roboto、sans-serif。</p>
-<p>**Source Code Pro** (コード): コード モックアップ用の等幅。 フォールバック: 'SF Mono'、Menlo、Consolas、monospace。</p>
+<p><strong>Euclid Circular A</strong> (プライマリ): MongoDB の幾何学的なサンセリフ。フォールバック: -apple-system、BlinkMacSystemFont、「Segoe UI」、Roboto、sans-serif。</p>
+<p><strong>Source Code Pro</strong> (コード): コード モックアップ用の等幅。 フォールバック: 'SF Mono'、Menlo、Consolas、monospace。</p>
 <h4 class="md-h4">階層_</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 72ピクセル | 500 | 1.10 | -1.5ピクセル |ヒーロー (「1 つのデータ プラットフォーム」) |</p>
-<p>| `` | 56ピクセル | 500 | 1.15 | -1ピクセル |主要セクションのオープナー |</p>
-<p>| `` | 48ピクセル | 500 | 1.20 | -0.5ピクセル |ページレベルの見出し |</p>
-<p>| `` | 36ピクセル | 500 | 1.25 | -0.5ピクセル |サブセクションの見出し |</p>
-<p>| `` | 28ピクセル | 500 | 1.30 | 0 |カードのタイトル |</p>
-<p>| `` | 22ピクセル | 500 | 1.35 | 0 |特集タイルのタイトル |</p>
-<p>| `` | 18ピクセル | 600 | 1.40 | 0 |小さいカード タイトル、よくある質問 |</p>
-<p>| `` | 18ピクセル | 400 | 1.50 | 0 |ヒーローのサブタイトル、本文 |</p>
-<p>| `` | 16ピクセル | 400 | 1.55 | 0 |主要な本文テキスト |</p>
-<p>| `` | 14ピクセル | 400 | 1.50 | 0 |二次本文、表のセル |</p>
-<p>| `` | 14ピクセル | 500 | 1.50 | 0 |アクティブなサイドバー、ボタンのラベル |</p>
-<p>| `` | 13ピクセル | 600 | 1.40 | 0 |バッジのラベル |</p>
-<p>| `` | 11ピクセル | 600 | 1.40 | 1ピクセル |セクション眉毛、コース カテゴリ タグ |</p>
-<p>| `` | 14ピクセル | 600 | 1.30 | 0 |ピル ボタンのラベル |</p>
-<p>| `` | 14ピクセル | 400 | 1.55 | 0 |コードのモックアップ |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.hero-display}</code></td><td>72ピクセル</td><td>500</td><td>1.10</td><td>-1.5ピクセル</td><td>ヒーロー (「1 つのデータ プラットフォーム」)</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>500</td><td>1.15</td><td>-1ピクセル</td><td>主要セクションのオープナー</td></tr><tr><td><code>{typography.heading-1}</code></td><td>48ピクセル</td><td>500</td><td>1.20</td><td>-0.5ピクセル</td><td>ページレベルの見出し</td></tr><tr><td><code>{typography.heading-2}</code></td><td>36ピクセル</td><td>500</td><td>1.25</td><td>-0.5ピクセル</td><td>サブセクションの見出し</td></tr><tr><td><code>{typography.heading-3}</code></td><td>28ピクセル</td><td>500</td><td>1.30</td><td>0</td><td>カードのタイトル</td></tr><tr><td><code>{typography.heading-4}</code></td><td>22ピクセル</td><td>500</td><td>1.35</td><td>0</td><td>特集タイルのタイトル</td></tr><tr><td><code>{typography.heading-5}</code></td><td>18ピクセル</td><td>600</td><td>1.40</td><td>0</td><td>小さいカード タイトル、よくある質問</td></tr><tr><td><code>{typography.subtitle}</code></td><td>18ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>ヒーローのサブタイトル、本文</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>主要な本文テキスト</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>二次本文、表のセル</td></tr><tr><td><code>{typography.body-sm-medium}</code></td><td>14ピクセル</td><td>500</td><td>1.50</td><td>0</td><td>アクティブなサイドバー、ボタンのラベル</td></tr><tr><td><code>{typography.caption-bold}</code></td><td>13ピクセル</td><td>600</td><td>1.40</td><td>0</td><td>バッジのラベル</td></tr><tr><td><code>{typography.micro-uppercase}</code></td><td>11ピクセル</td><td>600</td><td>1.40</td><td>1ピクセル</td><td>セクション眉毛、コース カテゴリ タグ</td></tr><tr><td><code>{typography.button-md}</code></td><td>14ピクセル</td><td>600</td><td>1.30</td><td>0</td><td>ピル ボタンのラベル</td></tr><tr><td><code>{typography.code-md}</code></td><td>14ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>コードのモックアップ</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
 <li>72 ピクセルのディスプレイでのタイトなヒーロー リード (1.10)</li>
@@ -370,27 +359,21 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム</h4>
 <ul>
-<li>**基本単位**: 4px (主増分 8px)</li>
-<li>**トークン**: `` (4px) ～ `` (120px)</li>
-<li>**セクションのリズム**: マーケティング ページでは `` (96px) を使用します。価格が__CODEBCK_921___ (64px)</li>に引き下げられました
-</ul>
+<li><strong>基本単位</strong>: 4px (主増分 8px)</li>
+<li><strong>トークン</strong>: <code>{spacing.xxs}</code> (4px) ～ <code>{spacing.hero}</code> (120px)</li>
+<li><strong>セクションのリズム</strong>: マーケティング ページでは <code>{spacing.section-lg}</code> (96px) を使用します。価格が<code>{spacing.section}</code> (64px)に引き下げられました
+</li></ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
 <li>最大幅 1280 ピクセル、余白 32 ピクセル</li>
 <li>価格: 3 層カード列、以下の高密度機能比較表</li>
 <li>学習カタログ: 3 アップのコース タイル グリッド、4 アップの認定グリッド</li>
-<li>_AI の使用例: 雰囲気のあるイラストを使用した 2 列のヒーロー</li>
+<li>AI の使用例: 雰囲気のあるイラストを使用した 2 列のヒーロー</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>マーケティング サーフェスにより、コンテンツに十分な呼吸スペースが与えられます — `` (120 ピクセル) の濃い青緑のバンド用のヒーロー パディング。 価格設定/ラーニング サーフェスは大幅に厳しくなります。</p>
+<p>マーケティング サーフェスにより、コンテンツに十分な呼吸スペースが与えられます — <code>{spacing.hero}</code> (120 ピクセル) の濃い青緑のバンド用のヒーロー パディング。 価格設定/ラーニング サーフェスは大幅に厳しくなります。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 (フラット) |影はありません。 `` 境界線 |デフォルトのカード、テーブルの行 |</p>
-<p>| 1 (微妙) | `rgba(0, 30, 43, 0.04) 0px 1px 2px 0px` |カーソルを合わせて高くしたタイル |</p>
-<p>| 2 (カード) | `rgba(0, 30, 43, 0.08) 0px 4px 12px 0px` |フィーチャー カード |</p>
-<p>| 3 (モックアップ) | `rgba(0, 30, 43, 0.12) 0px 12px 24px -4px` |ヒーロー上のコード モックアップ |</p>
-<p>| 4 (モーダル) | `rgba(0, 30, 43, 0.16) 0px 16px 48px -8px` |モーダル、ドロップダウン |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影はありません。 <code>{colors.hairline}</code> 境界線</td><td>デフォルトのカード、テーブルの行</td></tr><tr><td>1 (微妙)</td><td><code>rgba(0, 30, 43, 0.04) 0px 1px 2px 0px</code></td><td>カーソルを合わせて高くしたタイル</td></tr><tr><td>2 (カード)</td><td><code>rgba(0, 30, 43, 0.08) 0px 4px 12px 0px</code></td><td>フィーチャー カード</td></tr><tr><td>3 (モックアップ)</td><td><code>rgba(0, 30, 43, 0.12) 0px 12px 24px -4px</code></td><td>ヒーロー上のコード モックアップ</td></tr><tr><td>4 (モーダル)</td><td><code>rgba(0, 30, 43, 0.16) 0px 16px 48px -8px</code></td><td>モーダル、ドロップダウン</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ_</h4>
 <ul>
 <li>ダーク ティールのヒーロー バンドは、大気のグラデーションの深さを表現します</li>
@@ -399,214 +382,206 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |コース カテゴリ タグ |</p>
-<p>| `` | 6ピクセル |タイプバッジ、コードチップ |</p>
-<p>| `` | 8ピクセル |入力、検索ピル、コード ブロック |</p>
-<p>| `` | 12ピクセル |カード、価格帯、コース タイル |</p>
-<p>| `` | 16ピクセル |大きな機能パネル |</p>
-<p>| `` | 24ピクセル |注目の製品ショーケース |</p>
-<p>| `` | 9999ピクセル |すべてのボタン、ステータス バッジ |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>コース カテゴリ タグ</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>タイプバッジ、コードチップ</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>入力、検索ピル、コード ブロック</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>カード、価格帯、コース タイル</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>大きな機能パネル</td></tr><tr><td><code>{rounded.xxl}</code></td><td>24ピクセル</td><td>注目の製品ショーケース</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>すべてのボタン、ステータス バッジ</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
 <ul>
 <li>フルブリードの暗い背景にヒーローのイラストが描かれています</li>
-<li>コース タイルのサムネイルは__CODEBCK_935___ コーナー</li> を使用します
-<li>顧客のロゴ ウォール: 一貫した 60 ～ 80 ピクセルの高さのワードマーク</li>
+<li>コース タイルのサムネイルは<code>{rounded.lg}</code> コーナー を使用します
+</li><li>顧客のロゴ ウォール: 一貫した 60 ～ 80 ピクセルの高さのワードマーク</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <p>> ホバー禁止ポリシーに従って、ホバー状態は文書化されません。 デフォルトおよび押下/アクティブ状態のみ。</p>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — 明るい MongoDB の緑色の錠剤の主要な CTA、主要なアクション。</p>
+<p><strong><code>button-primary</code></strong> — 明るい MongoDB の緑色の錠剤の主要な CTA、主要なアクション。</p>
 <ul>
-<li>背景 ``、テキスト__CODEBCK_938___ (濃いネイビー)、タイポグラフィ__CODEBCK_939___、パディング__CODEBCK_940___、角丸__CODEBCK_941___.</li>
-<li>押された状態__CODEBCK_942___は__CODEBCK_943___まで深くなります。</li>
-<li>無効状態__CODEBCK_944___は__CODEBCK_945___背景を使用します。</li>
+<li>背景 <code>{colors.brand-green}</code>、テキスト<code>{colors.on-primary}</code> (濃いネイビー)、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 22px</code>、角丸<code>{rounded.full}</code>.</li>
+<li>押された状態<code>button-primary-pressed</code>は<code>{colors.primary-pressed}</code>まで深くなります。</li>
+<li>無効状態<code>button-primary-disabled</code>は<code>{colors.hairline}</code>背景を使用します。</li>
 </ul>
-<p>**`button-secondary`** — 二次アクションの概要を示したピル。</p>
+<p><strong><code>button-secondary</code></strong> — 二次アクションの概要を示したピル。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_947___、境界線__CODEBCK_948___、タイポグラフィ__CODEBCK_949___、パディング__CODEBCK_950___、角丸__CODEBCK_951___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline-strong}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 22px</code>、角丸<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-on-dark`** — ダーク ヒーロー バンドに明るい緑色の錠剤。</p>
+<p><strong><code>button-on-dark</code></strong> — ダーク ヒーロー バンドに明るい緑色の錠剤。</p>
 <ul>
-<li>背景__CODEBCK_953___、テキスト__CODEBCK_954___、タイポグラフィ__CODEBCK_955___、パディング__CODEBCK_956___、丸め__CODEBCK_957___.</li>
+<li>背景<code>{colors.brand-green}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 22px</code>、丸め<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-secondary-on-dark`** — 暗い背景に輪郭を描かれた錠剤。</p>
+<p><strong><code>button-secondary-on-dark</code></strong> — 暗い背景に輪郭を描かれた錠剤。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_959___、境界線__CODEBCK_960___、タイポグラフィ__CODEBCK_961___、パディング__CODEBCK_962___、角丸__CODEBCK_963___.</li>
+<li>背景透明、テキスト<code>{colors.on-dark}</code>、境界線<code>1px solid {colors.hairline-dark}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>10px 22px</code>、角丸<code>{rounded.full}</code>.</li>
 </ul>
-<p>**`button-ghost`** — 静かな長方形のゴースト ボタン。</p>
+<p><strong><code>button-ghost</code></strong> — 静かな長方形のゴースト ボタン。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_965___、タイポグラフィ__CODEBCK_966___、パディング__CODEBCK_967___、角丸__CODEBCK_968___.</li>
+<li>背景透明、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.button-md}</code>、パディング<code>8px 12px</code>、角丸<code>{rounded.md}</code>.</li>
 </ul>
-<p>**`button-link`** — インラインの緑色のテキスト リンク。</p>
+<p><strong><code>button-link</code></strong> — インラインの緑色のテキスト リンク。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_970___、タイポグラフィ__CODEBCK_971___、パディング__CODEBCK_972___.</li>
+<li>背景透明、テキスト<code>{colors.brand-green-dark}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、パディング<code>0</code>.</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>_**`card-base`** — 標準コンテンツ カード。</p>
+<p><strong><code>card-base</code></strong> — 標準コンテンツ カード。</p>
 <ul>
-<li>背景__CODEBCK_974___、角丸__CODEBCK_975___、パディング__CODEBCK_976___、境界線__CODEBCK_977___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature`** — パディングが大きいフィーチャー カード。</p>
+<p><strong><code>card-feature</code></strong> — パディングが大きいフィーチャー カード。</p>
 <ul>
-<li>背景__CODEBCK_979___、角丸__CODEBCK_980___、パディング__CODEBCK_981___、境界線__CODEBCK_982___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>_**`card-product-deploy`** — 製品展開カード (「MongoDB Atlas / Community」)。</p>
+<p><strong><code>card-product-deploy</code></strong> — 製品展開カード (「MongoDB Atlas / Community」)。</p>
 <ul>
-<li>背景__CODEBCK_984___、角丸__CODEBCK_985___、パディング__CODEBCK_986___、境界線__CODEBCK_987___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`card-feature-dark`** — ヒーロー バンドのダーク ティールのフィーチャー カード。</p>
+<p><strong><code>card-feature-dark</code></strong> — ヒーロー バンドのダーク ティールのフィーチャー カード。</p>
 <ul>
-<li>背景__CODEBCK_989___、テキスト__CODEBCK_990___、丸め__CODEBCK_991___、パディング__CODEBCK_992___.</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`card-course`** — MongoDB 大学のコース タイル。</p>
+<p><strong><code>card-course</code></strong> — MongoDB 大学のコース タイル。</p>
 <ul>
-<li>背景__CODEBCK_994___、角丸__CODEBCK_995___、パディング__CODEBCK_996___、境界線__CODEBCK_997___.</li>
-<li>上: 色付きのカテゴリ タグ。 以下: タイトル ``、説明 ``、「はじめる →」リンク</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
+<li>上: 色付きのカテゴリ タグ。 以下: タイトル <code>{typography.heading-5}</code>、説明 <code>{typography.body-sm}</code>、「はじめる →」リンク</li>
 </ul>
-<p>**`card-cert`** — 認定カード。</p>
+<p><strong><code>card-cert</code></strong> — 認定カード。</p>
 <ul>
-<li>背景__CODEBCK_1001___、角丸__CODEBCK_1002___、パディング__CODEBCK_1003___、境界線__CODEBCK_1004___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`pricing-card`** — 標準価格帯カード。</p>
+<p><strong><code>pricing-card</code></strong> — 標準価格帯カード。</p>
 <ul>
-<li>背景__CODEBCK_1006___、角丸__CODEBCK_1007___、パディング__CODEBCK_1008___、境界線__CODEBCK_1009___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>_**`pricing-card-featured`** — 注目の価格帯 (フレックス レベル、ミントの背景 + 緑色の境界線)。</p>
+<p><strong><code>pricing-card-featured</code></strong> — 注目の価格帯 (フレックス レベル、ミントの背景 + 緑色の境界線)。</p>
 <ul>
-<li>背景__CODEBCK_1011___、角丸__CODEBCK_1012___、パディング__CODEBCK_1013___、境界線__CODEBCK_1014___.</li>
+<li>背景<code>{colors.surface-feature}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>2px solid {colors.brand-green}</code>.</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>_**`text-input`** — 標準のテキスト フィールド。</p>
+<p><strong><code>text-input</code></strong> — 標準のテキスト フィールド。</p>
 <ul>
-<li>背景__CODEBCK_1016___、テキスト__CODEBCK_1017___、境界線__CODEBCK_1018___、角丸__CODEBCK_1019___、パディング__CODEBCK_1020___、高さ44ピクセル</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、境界線<code>1px solid {colors.hairline-strong}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.sm} {spacing.md}</code>、高さ44ピクセル</li>
 </ul>
-<p>**`text-input-focused`** — アクティブ化された状態。</p>
+<p><strong><code>text-input-focused</code></strong> — アクティブ化された状態。</p>
 <ul>
-<li>境界線が__CODEBCK_1022___に切り替わります。</li>
+<li>境界線が<code>2px solid {colors.brand-green-dark}</code>に切り替わります。</li>
 </ul>
-<p>**`search-pill`** — 標準の 44 ピクセルの検索バー。</p>
+<p><strong><code>search-pill</code></strong> — 標準の 44 ピクセルの検索バー。</p>
 <ul>
-<li>背景__CODEBCK_1024___、テキスト__CODEBCK_1025___、タイポグラフィ__CODEBCK_1026___、角丸__CODEBCK_1027___、高さ44ピクセル、境界線__CODEBCK_1028___.</li>
+<li>背景<code>{colors.surface}</code>、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-md}</code>、角丸<code>{rounded.md}</code>、高さ44ピクセル、境界線<code>1px solid {colors.hairline-strong}</code>.</li>
 </ul>
-<p>**`search-pill-large`** — 大きな 56 ピクセルの検索バー (MongoDB University カタログの上部)。</p>
+<p><strong><code>search-pill-large</code></strong> — 大きな 56 ピクセルの検索バー (MongoDB University カタログの上部)。</p>
 <ul>
-<li>背景__CODEBCK_1030___、テキスト__CODEBCK_1031___、タイポグラフィ__CODEBCK_1032___、角丸__CODEBCK_1033___、高さ56ピクセル、境界線__CODEBCK_1034___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-md}</code>、角丸<code>{rounded.md}</code>、高さ56ピクセル、境界線<code>1px solid {colors.hairline-strong}</code>.</li>
 </ul>
 <h4 class="md-h4">タブ</h4>
-<p>**`pill-tab`** + **`pill-tab-active`** — ピル形式のタブ ナビゲーション (価格設定の上部: 「MongoDB Atlas / Enterprise Advanced」)。</p>
+<p><strong><code>pill-tab</code></strong> + <strong><code>pill-tab-active</code></strong> — ピル形式のタブ ナビゲーション (価格設定の上部: 「MongoDB Atlas / Enterprise Advanced」)。</p>
 <ul>
-<li>非アクティブ: テキスト__CODEBCK_1037___、境界線__CODEBCK_1038___、パディング__CODEBCK_1039___、丸め__CODEBCK_1040___.</li>
-<li>アクティブ: 背景__CODEBCK_1041___、テキスト__CODEBCK_1042___.</li>
+<li>非アクティブ: テキスト<code>{colors.steel}</code>、境界線<code>1px solid {colors.hairline}</code>、パディング<code>{spacing.xs} {spacing.md}</code>、丸め<code>{rounded.full}</code>.</li>
+<li>アクティブ: 背景<code>{colors.ink}</code>、テキスト<code>{colors.on-dark}</code>.</li>
 </ul>
-<p>_**`segmented-tab`** + **`segmented-tab-active`** — 下線スタイルのタブ ナビゲーション。</p>
+<p><strong><code>segmented-tab</code></strong> + <strong><code>segmented-tab-active</code></strong> — 下線スタイルのタブ ナビゲーション。</p>
 <ul>
-<li>非アクティブ: テキスト__CODEBCK_1045___、境界線なし。 アクティブ: テキスト ``、__CODEBCK_1047___ の 2 ピクセルの下枠。</li>
+<li>非アクティブ: テキスト<code>{colors.steel}</code>、境界線なし。 アクティブ: テキスト <code>{colors.brand-green-dark}</code>、<code>{colors.brand-green-dark}</code> の 2 ピクセルの下枠。</li>
 </ul>
 <h4 class="md-h4">バッジとステータス</h4>
-<p>**`badge-green`** — 新製品のハイライト用の明るい緑色のバッジ。</p>
+<p><strong><code>badge-green</code></strong> — 新製品のハイライト用の明るい緑色のバッジ。</p>
 <ul>
-<li>背景__CODEBCK_1049___、テキスト__CODEBCK_1050___、タイポグラフィ__CODEBCK_1051___、角丸__CODEBCK_1052___、パディング__CODEBCK_1053___.</li>
+<li>背景<code>{colors.brand-green}</code>、テキスト<code>{colors.on-primary}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>_**`badge-green-soft`** — 成功/無料インジケーター用のペールミント錠剤。</p>
+<p><strong><code>badge-green-soft</code></strong> — 成功/無料インジケーター用のペールミント錠剤。</p>
 <ul>
-<li>背景__CODEBCK_1055___、テキスト__CODEBCK_1056___、タイポグラフィ__CODEBCK_1057___、角丸__CODEBCK_1058___、パディング__CODEBCK_1059___.</li>
+<li>背景<code>{colors.brand-green-soft}</code>、テキスト<code>{colors.brand-green-dark}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`badge-purple`** — 紫色のコース カテゴリ タグ。</p>
+<p><strong><code>badge-purple</code></strong> — 紫色のコース カテゴリ タグ。</p>
 <ul>
-<li>背景__CODEBCK_1061___、テキスト__CODEBCK_1062___、タイポグラフィ__CODEBCK_1063___、角丸__CODEBCK_1064___、パディング__CODEBCK_1065___.</li>
+<li>背景<code>{colors.accent-purple}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-orange`** — オレンジ色のコース カテゴリ タグ。</p>
+<p><strong><code>badge-orange</code></strong> — オレンジ色のコース カテゴリ タグ。</p>
 <ul>
-<li>背景__CODEBCK_1067___、テキスト__CODEBCK_1068___、タイポグラフィ__CODEBCK_1069___、角丸__CODEBCK_1070___、パディング__CODEBCK_1071___.</li>
+<li>背景<code>{colors.accent-orange}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.sm}</code>、パディング<code>2px 8px</code>.</li>
 </ul>
-<p>**`badge-popular`** — 「最も人気のある」層インジケーター (緑色の文字が付いた濃い青緑色の錠剤)。</p>
+<p><strong><code>badge-popular</code></strong> — 「最も人気のある」層インジケーター (緑色の文字が付いた濃い青緑色の錠剤)。</p>
 <ul>
-<li>背景__CODEBCK_1073___、テキスト__CODEBCK_1074___、タイポグラフィ__CODEBCK_1075___、角丸__CODEBCK_1076___、パディング__CODEBCK_1077___.</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、テキスト<code>{colors.brand-green}</code>、タイポグラフィ<code>{typography.caption-bold}</code>、角丸<code>{rounded.full}</code>、パディング<code>4px 10px</code>.</li>
 </ul>
-<p>**`promo-banner`** — 上部ナビゲーションの上の濃い青緑色の粘着プロモーション ストリップ</p>
+<p><strong><code>promo-banner</code></strong> — 上部ナビゲーションの上の濃い青緑色の粘着プロモーション ストリップ</p>
 <ul>
-<li>背景__CODEBCK_1079___、テキスト__CODEBCK_1080___、タイポグラフィ__CODEBCK_1081___、パディング__CODEBCK_1082___.</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.body-sm-medium}</code>、パディング<code>{spacing.sm} {spacing.md}</code>.</li>
 </ul>
 <h4 class="md-h4">コード</h4>
-<p>**`code-block`** — コード コンテナー。</p>
+<p><strong><code>code-block</code></strong> — コード コンテナー。</p>
 <ul>
-<li>背景__CODEBCK_1084___、テキスト__CODEBCK_1085___、タイポグラフィ__CODEBCK_1086___、角丸__CODEBCK_1087___、パディング__CODEBCK_1088___.</li>
+<li>背景<code>{colors.canvas-dark}</code>、テキスト<code>{colors.on-dark}</code>、タイポグラフィ<code>{typography.code-md}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.md}</code>.</li>
 </ul>
-<p>**`code-mockup-card`** — ヒーロー バンドの埋め込みコード モックアップ。</p>
+<p><strong><code>code-mockup-card</code></strong> — ヒーロー バンドの埋め込みコード モックアップ。</p>
 <ul>
-<li>背景__CODEBCK_1090___、テキスト__CODEBCK_1091___、丸め__CODEBCK_1092___、パディング__CODEBCK_1093___。 端末の美しさを表現するコード スニペットが含まれています。</li>
+<li>背景<code>{colors.canvas-dark}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.lg}</code>。 端末の美しさを表現するコード スニペットが含まれています。</li>
 </ul>
 <h4 class="md-h4">テーブル</h4>
-<p>**`comparison-table`** — 価格機能の比較表。</p>
+<p><strong><code>comparison-table</code></strong> — 価格機能の比較表。</p>
 <ul>
-<li>背景__CODEBCK_1095___、テキスト__CODEBCK_1096___、タイポグラフィ__CODEBCK_1097___、角丸__CODEBCK_1098___、境界線__CODEBCK_1099___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイポグラフィ<code>{typography.body-sm}</code>、角丸<code>{rounded.md}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`comparison-row`** — 個別の機能行。</p>
+<p><strong><code>comparison-row</code></strong> — 個別の機能行。</p>
 <ul>
-<li>背景__CODEBCK_1101___、テキスト__CODEBCK_1102___、パディング__CODEBCK_1103___、下枠__CODEBCK_1104___.</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.md} {spacing.lg}</code>、下枠<code>1px solid {colors.hairline-soft}</code>.</li>
 </ul>
 <h4 class="md-h4">ドキュメントコンポーネント</h4>
-<p>**`service-tile`** — 「展開のカスタマイズ」の 6 段階グリッドのタイル。</p>
+<p><strong><code>service-tile</code></strong> — 「展開のカスタマイズ」の 6 段階グリッドのタイル。</p>
 <ul>
-<li>背景__CODEBCK_1106___、角丸__CODEBCK_1107___、パディング__CODEBCK_1108___、境界線__CODEBCK_1109___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`why-card`** — 「建設業者に愛されている」機能カード。</p>
+<p><strong><code>why-card</code></strong> — 「建設業者に愛されている」機能カード。</p>
 <ul>
-<li>背景__CODEBCK_1111___、角丸__CODEBCK_1112___、パディング__CODEBCK_1113___.</li>
+<li>背景<code>{colors.surface}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xl}</code>.</li>
 </ul>
-<p>**`customer-testimonial-card`** — 顧客見積カード。</p>
+<p><strong><code>customer-testimonial-card</code></strong> — 顧客見積カード。</p>
 <ul>
-<li>背景__CODEBCK_1115___、角丸__CODEBCK_1116___、パディング__CODEBCK_1117___、境界線__CODEBCK_1118___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.lg}</code>、パディング<code>{spacing.xxl}</code>、境界線<code>1px solid {colors.hairline}</code>.</li>
 </ul>
-<p>**`logo-wall-item`** — 顧客ロゴのワードマーク セル。</p>
+<p><strong><code>logo-wall-item</code></strong> — 顧客ロゴのワードマーク セル。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1120___、タイポグラフィ__CODEBCK_1121___、パディング__CODEBCK_1122___.</li>
+<li>背景透明、テキスト<code>{colors.steel}</code>、タイポグラフィ<code>{typography.body-md-medium}</code>、パディング<code>{spacing.lg}</code>.</li>
 </ul>
-<p>**`faq-accordion-item`** — FAQ パネル。</p>
+<p><strong><code>faq-accordion-item</code></strong> — FAQ パネル。</p>
 <ul>
-<li>背景__CODEBCK_1124___、角丸__CODEBCK_1125___、パディング__CODEBCK_1126___、下枠__CODEBCK_1127___.</li>
+<li>背景<code>{colors.canvas}</code>、角丸<code>{rounded.md}</code>、パディング<code>{spacing.xl}</code>、下枠<code>1px solid {colors.hairline}</code>.</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**トップ ナビゲーション (マーケティング)** — スティッキーな白いバー。</p>
+<p><strong>トップ ナビゲーション (マーケティング)</strong> — スティッキーな白いバー。</p>
 <ul>
-<li>背景__CODEBCK_1128___、高さ~64ピクセル、下枠__CODEBCK_1129___.</li>
+<li>背景<code>{colors.canvas}</code>、高さ~64ピクセル、下枠<code>1px solid {colors.hairline}</code>.</li>
 <li>左: MongoDB のリーフ ロゴ + 「ソリューション / リソース / 会社 / 価格」リンク。</li>
 <li>右: 「サインイン」リンク + 明るい緑色の錠剤「無料お試し」CTA。</li>
 </ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**`hero-band-dark`** — コード モックアップが埋め込まれた濃い青緑のヒーロー バンド。</p>
+<p><strong><code>hero-band-dark</code></strong> — コード モックアップが埋め込まれた濃い青緑のヒーロー バンド。</p>
 <ul>
-<li>背景__CODEBCK_1131___、テキスト__CODEBCK_1132___、パディング__CODEBCK_1133___.</li>
-<li>レイアウト: 中央に見出し__CODEBCK_1134___、サブタイトル、ボタン行、下に__CODEBCK_1135___。</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、テキスト<code>{colors.on-dark}</code>、パディング<code>{spacing.hero}</code>.</li>
+<li>レイアウト: 中央に見出し<code>{typography.hero-display}</code>、サブタイトル、ボタン行、下に<code>code-mockup-card</code>。</li>
 </ul>
-<p>_**`hero-platform-card`** — ダーク ヒーローの明るい青緑色のプラットフォーム ショーケース カード。</p>
+<p><strong><code>hero-platform-card</code></strong> — ダーク ヒーローの明るい青緑色のプラットフォーム ショーケース カード。</p>
 <ul>
-<li>背景__CODEBCK_1137___、テキスト__CODEBCK_1138___、丸め__CODEBCK_1139___、パディング__CODEBCK_1140___.</li>
+<li>背景<code>{colors.brand-teal-mid}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.xl}</code>、パディング<code>{spacing.xxl}</code>.</li>
 </ul>
-<p>**`cta-banner-dark`** — 特集ページの下部にある暗い CTA バナー。</p>
+<p><strong><code>cta-banner-dark</code></strong> — 特集ページの下部にある暗い CTA バナー。</p>
 <ul>
-<li>背景__CODEBCK_1142___、テキスト__CODEBCK_1143___、丸め__CODEBCK_1144___、パディング__CODEBCK_1145___.</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、テキスト<code>{colors.on-dark}</code>、丸め<code>{rounded.lg}</code>、パディング<code>{spacing.section}</code>.</li>
 </ul>
-<p>**`footer-region`** — ダークティールの複数列フッター。</p>
+<p><strong><code>footer-region</code></strong> — ダークティールの複数列フッター。</p>
 <ul>
-<li>背景__CODEBCK_1147___、パディング__CODEBCK_1148___.</li>
+<li>背景<code>{colors.brand-teal-deep}</code>、パディング<code>{spacing.section} {spacing.xxl}</code>.</li>
 <li>6 列のリンク グリッド。</li>
-<li>`` のセクション見出し ``.</li>
+<li><code>{typography.body-sm-medium}</code> のセクション見出し <code>{colors.on-dark}</code>.</li>
 </ul>
-<p>**`footer-link`** — 個別のフッター リンク。</p>
+<p><strong><code>footer-link</code></strong> — 個別のフッター リンク。</p>
 <ul>
-<li>背景透明、テキスト__CODEBCK_1152___、タイポグラフィ__CODEBCK_1153___、パディング__CODEBCK_1154___.</li>
+<li>背景透明、テキスト<code>{colors.on-dark-muted}</code>、タイポグラフィ<code>{typography.body-sm}</code>、パディング<code>{spacing.xxs} 0</code>.</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>どこでもプライマリ CTA として__CODEBCK_1155___ (明るい MongoDB 緑色) を使用</li>
+<li>どこでもプライマリ CTA として<code>{colors.brand-green}</code> (明るい MongoDB 緑色) を使用</li>
 <li>ダークティールのヒーローバンドと明るい緑色のCTA錠剤を組み合わせてください</li>
-<li>__CODEBCK_1156___ をすべてのボタン、すべてのステータス バッジに適用</li>
-<li>__CODEBCK_1157___ (12 ピクセル) をカードに一貫して適用</li>
-<li>カテゴリのアクセントカラー (紫、オレンジ、緑、青緑) をコースタグにのみ使用してください___HTML TAG_791___
+<li><code>{rounded.full}</code> をすべてのボタン、すべてのステータス バッジに適用</li>
+<li><code>{rounded.lg}</code> (12 ピクセル) をカードに一貫して適用</li>
+<li>カテゴリのアクセントカラー (紫、オレンジ、緑、青緑) をコースタグにのみ使用してください</li>
 <li>すべての UI サーフェスにわたって Euclid Circular A を維持</li>
 <li>製品ショーケースに端末の美的コンテンツを含むコード モックアップ カードを使用する</li>
 </ul>
@@ -621,29 +596,23 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|モバイル（小） | < 480px | Single column. Hero 36px. Pricing 1-up. Course catalog 1-up. |</p>
-<p>|モバイル（大） | 480 – 767ピクセル |コースタイルは2アップ。 ヒーロー48ピクセル。 |</p>
-<p>|タブレット | 768 – 1023ピクセル | 2 列のフィーチャ グリッド。ヒーロー56ピクセル。 |</p>
-<p>|デスクトップ | 1024 – 1279ピクセル | 3 層の価格カードの行。 3アップコースカタログ。ヒーロー64ピクセル。 |</p>
-<p>|ワイドデスクトップ | ≥ 1280 ピクセル |完全な 72 ピクセルのヒーロー プレゼンテーション。 |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>モバイル（小）</td><td>&lt; 480px</td><td>Single column. Hero 36px. Pricing 1-up. Course catalog 1-up.</td></tr><tr><td>モバイル（大）</td><td>480 – 767ピクセル</td><td>コースタイルは2アップ。 ヒーロー48ピクセル。</td></tr><tr><td>タブレット</td><td>768 – 1023ピクセル</td><td>2 列のフィーチャ グリッド。ヒーロー56ピクセル。</td></tr><tr><td>デスクトップ</td><td>1024 – 1279ピクセル</td><td>3 層の価格カードの行。 3アップコースカタログ。ヒーロー64ピクセル。</td></tr><tr><td>ワイドデスクトップ</td><td>≥ 1280 ピクセル</td><td>完全な 72 ピクセルのヒーロー プレゼンテーション。</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>ピル ボタンは 40 ～ 44 ピクセルの有効高さでレンダリングされます</li>
 <li>フォーム入力は高さ 44 ピクセルでレンダリング</li>
-<li>検索ピル (大) は 56px</li> で表示されます
-<li>モバイルではピルタブ ~32 ピクセル → 44 ピクセル</li>
+<li>検索ピル (大) は 56px で表示されます
+</li><li>モバイルではピルタブ ~32 ピクセル → 44 ピクセル</li>
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**プロモーション バナー** は全幅のままです。 < 480px</li> で切り捨てられます
-<li>**1024 ピクセル未満のトップ ナビゲーション** はハンバーガーに折りたたまれます</li>
-<li>**ヒーロー バンド**: コード モックアップ カードがモバイル上のテキストの下に移動</li>
-<li>**価格階層**: 3 列 → 2 列タブレット → 1 列モバイル</li>
-<li>**コース カタログ**: 3-up → 2-up タブレット → 1-up モバイル</li>
-<li>**ヒーローのタイポグラフィ**: 72px → 56px → 48px → 36px</li>
-<li>**フッター**: 6 列デスクトップ → 3 列タブレット → アコーディオン モバイル</li>
+<li><strong>プロモーション バナー</strong> は全幅のままです。 &lt; 480px で切り捨てられます
+</li><li><strong>1024 ピクセル未満のトップ ナビゲーション</strong> はハンバーガーに折りたたまれます</li>
+<li><strong>ヒーロー バンド</strong>: コード モックアップ カードがモバイル上のテキストの下に移動</li>
+<li><strong>価格階層</strong>: 3 列 → 2 列タブレット → 1 列モバイル</li>
+<li><strong>コース カタログ</strong>: 3-up → 2-up タブレット → 1-up モバイル</li>
+<li><strong>ヒーローのタイポグラフィ</strong>: 72px → 56px → 48px → 36px</li>
+<li><strong>フッター</strong>: 6 列デスクトップ → 3 列タブレット → アコーディオン モバイル</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -654,11 +623,11 @@ footer a:hover{color:var(--text)}
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに集中する</p>
 <p>2.コンポーネント名とトークンを直接参照</p>
-<p>3.編集後に__CODEBCK_1158___を実行</p>
-<p>4.新しいバリアントを個別の `components:` エントリ</p> として追加します
-<p>5.本文</p>のデフォルトは__CODEBCK_1160___です。
-<p>6. `` をすべてのサーフェスにわたるプライマリ CTA として維持</p>
-<p>7。錠剤型ボタン (``) 常に</p>
+<p>3.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行</p>
+<p>4.新しいバリアントを個別の <code>components:</code> エントリ</p> として追加します
+<p>5.本文</p>のデフォルトは<code>{typography.body-md}</code>です。
+<p>6. <code>{colors.brand-green}</code> をすべてのサーフェスにわたるプライマリ CTA として維持</p>
+<p>7。錠剤型ボタン (<code>{rounded.full}</code>) 常に</p>
 <p>8。ダークティールのヒーロー バンドがプライマリ CTA を構成</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
@@ -675,17 +644,15 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Design Approach</h3>
     <p>Mongodb's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Mongodb from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Mongodb's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Mongodb from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
-    <h3 class="md-h3">Design Approach</h3>
-    <p>Mongodb's design system reflects a deliberate visual strategy that prioritizes expressive richness in every interface. The brand language centers on a <strong>#0a0a0a</strong> anchor, creating an immediate visual signature that differentiates Mongodb from competitors in the same space. What makes this system particularly effective is how consistently the brand identity carries across surfaces — from marketing pages to product UI — without feeling repetitive or rigid.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/ibm">Ibm Design System</a></li>
     <li><a href="/ja/companies/sentry">Sentry Design System</a></li>
     <li><a href="/ja/companies/hashicorp">Hashicorp Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -708,8 +675,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to MongoDB", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "MongoDB에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "MongoDBへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -738,8 +705,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

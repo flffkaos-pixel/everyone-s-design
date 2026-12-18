@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/nike" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/nike" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/nike" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/nike" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/nike" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Nike 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="A photography-first commerce system built on extreme typographic contrast — towering uppercase Futura display lockups burned into editorial campaign imagery, sitting above a dense, neutral, near-monochrome retail chrome of pill-shaped black CTAs, gray search and tag pills, and tight 8px-grid product cards. The brand&#x27;s voice is athletic, kinetic, and absolute: pure black, pure white, a single soft " data-ko="극단적인 인쇄상의 대비를 바탕으로 구축된 사진 우선 상거래 시스템입니다. 우뚝 솟은 대문자 Futura 디스플레이 잠금이 편집 캠페인 이미지로 바뀌고, 알약 모양의 검은색 CTA, 회색 검색 및 태그 알약, 빽빽한 ​​8px 그리드 제품 카드로 구성된 촘촘하고 중립적이며 거의 단색에 가까운 소매 크롬 위에 자리잡고 있습니다. 브랜드의 목소리는 운동적이고 역동적이며 절대적입니다. 순수한 검정색, 순수한 흰색, 단일의 부드러운 표면 회색 및 의도적으로 작은 의미 강조 세트(세일 빨간색, 성공 녹색, 제한적인 카테고리 색조) — 모든 색채의 순간은 편집 사진이나 가격 신호를 위해 예약되어 있으며 결코 장식적인 크롬이 아닙니다." data-ja="極端なタイポグラフィーのコントラストに基づいて構築された写真ファーストのコマース システム。そびえ立つ大文字の Futura ディスプレイ ロックアップが編集キャンペーン画像に焼き付けられ、丸薬の形をした黒い CTA、灰色の検索およびタグの丸薬、タイトな 8 ピクセル グリッドの製品カードで構成される高密度でニュートラルなほぼモノクロの小売用クロムの上に置かれています。ブランドの声は、運動的、運動的、そして絶対的なものです。純粋な黒、純粋な白、単一の柔らかい表面のグレー、および意図的に小さな一連の意味論的なアクセント (セールの赤、成功の緑、抑制されたカテゴリーの色合い) です。すべての色彩の瞬間は、編集用の写真や価格設定のシグナルのために確保されており、決して装飾的なクロムではありません。">극단적인 인쇄상의 대비를 바탕으로 구축된 사진 우선 상거래 시스템입니다. 우뚝 솟은 대문자 Futura 디스플레이 잠금이 편집 캠페인 이미지로 바뀌고, 알약 모양의 검은색 CTA, 회색 검색 및 태그 알약, 빽빽한 ​​8px 그리드 제품 카드로 구성된 촘촘하고 중립적이며 거의 단색에 가까운 소매 크롬 위에 자리잡고 있습니다. 브랜드의 목소리는 운동적이고 역동적이며 절대적입니다. 순수한 검정색, 순수한 흰색, 단일의 부드러운 표면 회색 및 의도적으로 작은 의미 강조 세트(세일 빨간색, 성공 녹색, 제한적인 카테고리 색조) — 모든 색채의 순간은 편집 사진이나 가격 신호를 위해 예약되어 있으며 결코 장식적인 크롬이 아닙니다.</p>
+    <p class="desc-text" data-lang-content data-en="A photography-first commerce system built on extreme typographic contrast — towering uppercase Futura display lockups burned into editorial campaign imagery, sitting above a dense, neutral, near-monochrome retail chrome of pill-shaped black CTAs, gray search and tag pills, and tight 8px-grid product cards." data-ko="극단적인 인쇄상의 대비를 바탕으로 구축된 사진 우선 상거래 시스템입니다. 우뚝 솟은 대문자 Futura 디스플레이 잠금이 편집 캠페인 이미지로 바뀌고, 알약 모양의 검은색 CTA, 회색 검색 및 태그 알약, 빽빽한 ​​8px 그리드 제품 카드로 구성된 촘촘하고 중립적이며 거의 단색에 가까운 소매 크롬 위에 자리잡고 있습니다. 브랜드의 목소리는 운동적이고 역동적이며 절대적입니다. 순수한 검정색, 순수한 흰색, 단일의 부드러운 표면 회색 및 의도적으로 작은 의미 강조 세트(세일 빨간색, 성공 녹색, 제한적인 카테고리 색조) — 모든 색채의 순간은 편집 사진이나 가격 신호를 위해 예약되어 있으며 결코 장식적인 크롬이 아닙니다." data-ja="極端なタイポグラフィーのコントラストに基づいて構築された写真ファーストのコマース システム。そびえ立つ大文字の Futura ディスプレイ ロックアップが編集キャンペーン画像に焼き付けられ、丸薬の形をした黒い CTA、灰色の検索およびタグの丸薬、タイトな 8 ピクセル グリッドの製品カードで構成される高密度でニュートラルなほぼモノクロの小売用クロムの上に置かれています。ブランドの声は、運動的、運動的、そして絶対的なものです。純粋な黒、純粋な白、単一の柔らかい表面のグレー、および意図的に小さな一連の意味論的なアクセント (セールの赤、成功の緑、抑制されたカテゴリーの色合い) です。すべての色彩の瞬間は、編集用の写真や価格設定のシグナルのために確保されており、決して装飾的なクロムではありません。">극단적인 인쇄상의 대비를 바탕으로 구축된 사진 우선 상거래 시스템입니다. 우뚝 솟은 대문자 Futura 디스플레이 잠금이 편집 캠페인 이미지로 바뀌고, 알약 모양의 검은색 CTA, 회색 검색 및 태그 알약, 빽빽한 ​​8px 그리드 제품 카드로 구성된 촘촘하고 중립적이며 거의 단색에 가까운 소매 크롬 위에 자리잡고 있습니다. 브랜드의 목소리는 운동적이고 역동적이며 절대적입니다. 순수한 검정색, 순수한 흰색, 단일의 부드러운 표면 회색 및 의도적으로 작은 의미 강조 세트(세일 빨간색, 성공 녹색, 제한적인 카테고리 색조) — 모든 색채의 순간은 편집 사진이나 가격 신호를 위해 예약되어 있으며 결코 장식적인 크롬이 아닙니다.</p>
   </div>
 </header>
 
@@ -282,300 +287,267 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
-<p>Nike의 상거래 시스템은 거의 극도로 단순한 단일 아이디어를 기반으로 구축되었습니다. 사진은 말하지만 크롬은 그렇지 않습니다. 모든 페이지는 운동적인 사설처럼 읽혀집니다. 높이 솟은 대문자 Futura 디스플레이 잠금(``)은 풀 블리드 캠페인 이미지로 태워지고 다른 모든 것(탐색, 필터, 버튼, 카드, 바닥글)은 `` 및 ``의 중립 타이포그래피와 알약 모양으로 축소됩니다. 장식적인 그라데이션, 부드러운 그림자 향수, "톤"에 사용되는 강조 색상이 없습니다. 시스템은 제품 사진과 실제로 신호를 보내야 하는 소수의 순간을 위해 모든 색채 에너지를 절약합니다(판매 가격 ``, 성공 ``, 견본 도트).</p>
-<p>그 결과 일반적인 SaaS 랜딩 페이지처럼 애니메이션이 아닌 인쇄된 카탈로그처럼 쌓인 물리적인 느낌의 레이아웃(캠페인 히어로, 제품 그리드, 스포츠 타일, 바닥글)이 탄생했습니다. 밀도는 높지만 결코 붐비지 않습니다. 시스템이 ``의 정사각형 또는 정사각형에 가까운 1:1 제품 이미지, 실행 가능한 모든 표면을 고정하는 알약 모양의 검은색 CTA(``), PLP, PDP 및 편집 페이지에서 카드와 필터를 수학적으로 정렬되도록 유지하는 엄격한 8px 기반 간격 척도라는 세 가지 끊임없는 장치에 의존하기 때문입니다.</p>
-<p> `/men`, 트레일 러닝 목록, Zegama PDP, `/membership` 및 Jordan Golf 전체에서 동일한 크롬이 동일한 비율로 표시됩니다. 사진과 문구만 변경됩니다. 이것이 시스템의 시그니처입니다. 이미지의 편집 표현을 최대한 활용하고 다른 모든 부분에서는 기계적 제한을 최대한 활용합니다.</p>
-<p>**주요 특성:**</p>
+<p>Nike의 상거래 시스템은 거의 극도로 단순한 단일 아이디어를 기반으로 구축되었습니다. 사진은 말하지만 크롬은 그렇지 않습니다. 모든 페이지는 운동적인 사설처럼 읽혀집니다. 높이 솟은 대문자 Futura 디스플레이 잠금(<code>{typography.display-campaign}</code>)은 풀 블리드 캠페인 이미지로 태워지고 다른 모든 것(탐색, 필터, 버튼, 카드, 바닥글)은 <code>{colors.canvas}</code> 및 <code>{colors.soft-cloud}</code>의 중립 타이포그래피와 알약 모양으로 축소됩니다. 장식적인 그라데이션, 부드러운 그림자 향수, "톤"에 사용되는 강조 색상이 없습니다. 시스템은 제품 사진과 실제로 신호를 보내야 하는 소수의 순간을 위해 모든 색채 에너지를 절약합니다(판매 가격 <code>{colors.sale}</code>, 성공 <code>{colors.success}</code>, 견본 도트).</p>
+<p>그 결과 일반적인 SaaS 랜딩 페이지처럼 애니메이션이 아닌 인쇄된 카탈로그처럼 쌓인 물리적인 느낌의 레이아웃(캠페인 히어로, 제품 그리드, 스포츠 타일, 바닥글)이 탄생했습니다. 밀도는 높지만 결코 붐비지 않습니다. 시스템이 <code>{colors.soft-cloud}</code>의 정사각형 또는 정사각형에 가까운 1:1 제품 이미지, 실행 가능한 모든 표면을 고정하는 알약 모양의 검은색 CTA(<code>{rounded.full}</code>), PLP, PDP 및 편집 페이지에서 카드와 필터를 수학적으로 정렬되도록 유지하는 엄격한 8px 기반 간격 척도라는 세 가지 끊임없는 장치에 의존하기 때문입니다.</p>
+<p> <code>/men</code>, 트레일 러닝 목록, Zegama PDP, <code>/membership</code> 및 Jordan Golf 전체에서 동일한 크롬이 동일한 비율로 표시됩니다. 사진과 문구만 변경됩니다. 이것이 시스템의 시그니처입니다. 이미지의 편집 표현을 최대한 활용하고 다른 모든 부분에서는 기계적 제한을 최대한 활용합니다.</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>``(Nike Futura ND, 96px, 줄 높이 0.9, 대문자)을 사용한 편집 캠페인 영웅이 풀 블리드 사진에 직접 구워졌습니다</li>
-<li>순수한 검정/흰색/단일 회색 UI 팔레트: ``, `` 및 ``는 크롬 표면적의 ~95%를 차지합니다</li>
-<li>모든 CTA, 검색 필드, 필터 칩 및 배지는 ``(30px) 또는 ``(24px)을 사용합니다. 시스템에는 모서리가 뾰족한 버튼이 없습니다</li>
-<li>제품 카드에는 반경과 그림자가 0이 있으며 `` 견본 배경에 직접 배치됩니다. 사진은 카드입니다</li>
-<li>투톤 CTA 계층 구조: ``(밝은 색의 검정색) 대 ``(밝은 색의 ``) — 동일한 표면에서 동시에 둘 다 사용하지 않음</li>
-<li>8px 간격 시스템은 ``(48px)에서 섹션 리듬을 사용하여 PLP, PDP 및 편집 페이지 전체에서 일관된 수직 호흡을 생성합니다</li>
-<li>판매 신호는 소매 크롬에 중립적이지 않은 색상이 표시되는 유일한 위치입니다. `` 가격 + 취소선 원래 가격, 배지 배경 없음</li>
+<li><code>{typography.display-campaign}</code>(Nike Futura ND, 96px, 줄 높이 0.9, 대문자)을 사용한 편집 캠페인 영웅이 풀 블리드 사진에 직접 구워졌습니다</li>
+<li>순수한 검정/흰색/단일 회색 UI 팔레트: <code>{colors.ink}</code>, <code>{colors.canvas}</code> 및 <code>{colors.soft-cloud}</code>는 크롬 표면적의 ~95%를 차지합니다</li>
+<li>모든 CTA, 검색 필드, 필터 칩 및 배지는 <code>{rounded.full}</code>(30px) 또는 <code>{rounded.md}</code>(24px)을 사용합니다. 시스템에는 모서리가 뾰족한 버튼이 없습니다</li>
+<li>제품 카드에는 반경과 그림자가 0이 있으며 <code>{colors.soft-cloud}</code> 견본 배경에 직접 배치됩니다. 사진은 카드입니다</li>
+<li>투톤 CTA 계층 구조: <code>{component.button-primary}</code>(밝은 색의 검정색) 대 <code>{component.button-secondary}</code>(밝은 색의 <code>{colors.soft-cloud}</code>) — 동일한 표면에서 동시에 둘 다 사용하지 않음</li>
+<li>8px 간격 시스템은 <code>{spacing.section}</code>(48px)에서 섹션 리듬을 사용하여 PLP, PDP 및 편집 페이지 전체에서 일관된 수직 호흡을 생성합니다</li>
+<li>판매 신호는 소매 크롬에 중립적이지 않은 색상이 표시되는 유일한 위치입니다. <code>{colors.sale}</code> 가격 + 취소선 원래 가격, 배지 배경 없음</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> **소스 페이지:** `/men`(기본), `/w/mens-acg-trail-running-shoes-…`, `/t/acg-zegama-…`, `/membership`, `/w/jordan-golf-…`. 크롬 팔레트는 5개 모두 동일하며 사진만 다릅니다.</p>
+<p>> <strong>소스 페이지:</strong> <code>/men</code>(기본), <code>/w/mens-acg-trail-running-shoes-…</code>, <code>/t/acg-zegama-…</code>, <code>/membership</code>, <code>/w/jordan-golf-…</code>. 크롬 팔레트는 5개 모두 동일하며 사진만 다릅니다.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**나이키 블랙**(`` — ``): 브랜드의 유일한 "색상"입니다. 기본 CTA, 견본 점, 활성 필터 칩, 캠페인 오버레이, 헤드라인 색상 및 본문 텍스트입니다. 나이키가 무엇인가를 주장하고 싶을 때, 그것은 검게 변합니다.</li>
-<li>**순백색** (``, `` — ``): 검정색과 동등한 파트너입니다. 모든 페이지 배경, 이미지 CTA 및 `` 표면의 반전 텍스트를 전달합니다.</li>
+<li><strong>나이키 블랙</strong>(<code>{colors.ink}</code> — <code>#111111</code>): 브랜드의 유일한 "색상"입니다. 기본 CTA, 견본 점, 활성 필터 칩, 캠페인 오버레이, 헤드라인 색상 및 본문 텍스트입니다. 나이키가 무엇인가를 주장하고 싶을 때, 그것은 검게 변합니다.</li>
+<li><strong>순백색</strong> (<code>{colors.on-primary}</code>, <code>{colors.canvas}</code> — <code>#ffffff</code>): 검정색과 동등한 파트너입니다. 모든 페이지 배경, 이미지 CTA 및 <code>{colors.ink}</code> 표면의 반전 텍스트를 전달합니다.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**소프트 클라우드**(`` — ``): 전체 시스템에서 가장 많이 사용되는 흰색이 아닌 표면입니다. 제품 카드 이미지 배경, 검색 알약, 보조 CTA, 유틸리티 바, 스포츠 카테고리 견본 타일. 모든 상품 사진의 무대의 '색상'입니다.</li>
-<li>**가는 선** (`` — ``): 필터 행, 바닥글 열 및 PDP 공개 행 사이에 1px 구분선이 있습니다.</li>
-<li>**헤어라인 소프트**(`` — ``): 고정 막대 및 탭 스트립 아래에 1px 그림자를 삽입합니다. 시스템에서 사용하는 유일한 "그림자"입니다.</li>
+<li><strong>소프트 클라우드</strong>(<code>{colors.soft-cloud}</code> — <code>#f5f5f5</code>): 전체 시스템에서 가장 많이 사용되는 흰색이 아닌 표면입니다. 제품 카드 이미지 배경, 검색 알약, 보조 CTA, 유틸리티 바, 스포츠 카테고리 견본 타일. 모든 상품 사진의 무대의 '색상'입니다.</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — <code>#cacacb</code>): 필터 행, 바닥글 열 및 PDP 공개 행 사이에 1px 구분선이 있습니다.</li>
+<li><strong>헤어라인 소프트</strong>(<code>{colors.hairline-soft}</code> — <code>#e5e5e5</code>): 고정 막대 및 탭 스트립 아래에 1px 그림자를 삽입합니다. 시스템에서 사용하는 유일한 "그림자"입니다.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크** (`` — ``): 밝은 표면의 기본 텍스트 — 헤드라인, 제품 이름, 가격, 탐색</li>
-<li>**차콜**(`` — ``): 잉크가 너무 무거운 약간 더 부드러운 바디.</li>
-<li>**Ash** (`` — ``): 어두운 표면의 보조 테두리가 비활성화되었으며 강조가 매우 낮은 유틸리티 텍스트입니다.</li>
-<li>**음소거**(`` — ``): 제품 카테고리 자막("남성용 트레일 러닝화"), 바닥글 링크 텍스트, 보조 메타데이터.</li>
-<li>**스톤** (`` — ``): 어두운 표면의 반전 보조 텍스트 및 가장 낮은 강조 유틸리티 텍스트.</li>
+<li><strong>잉크</strong> (<code>{colors.ink}</code> — <code>#111111</code>): 밝은 표면의 기본 텍스트 — 헤드라인, 제품 이름, 가격, 탐색</li>
+<li><strong>차콜</strong>(<code>{colors.charcoal}</code> — <code>#39393b</code>): 잉크가 너무 무거운 약간 더 부드러운 바디.</li>
+<li><strong>Ash</strong> (<code>{colors.ash}</code> — <code>#4b4b4d</code>): 어두운 표면의 보조 테두리가 비활성화되었으며 강조가 매우 낮은 유틸리티 텍스트입니다.</li>
+<li><strong>음소거</strong>(<code>{colors.mute}</code> — <code>#707072</code>): 제품 카테고리 자막("남성용 트레일 러닝화"), 바닥글 링크 텍스트, 보조 메타데이터.</li>
+<li><strong>스톤</strong> (<code>{colors.stone}</code> — <code>#9e9ea0</code>): 어두운 표면의 반전 보조 텍스트 및 가장 낮은 강조 유틸리티 텍스트.</li>
 </ul>
 <h4 class="md-h4">의미</h4>
 <ul>
-<li>**세일** (`` — ``): 할인된 가격 색상 및 "% 할인" 문구 — 전체 소매 크롬에서 유일한 빨간색입니다.</li>
-<li>**세일 깊이**(`` — ``): 세일 가격 마우스 오버/눌림 및 다크 모드 세일 앵커.</li>
-<li>**성공** (`` — ``): 확인 메시지, 재고 표시, 자격 확인 표시.</li>
-<li>**밝은 성공**(`` — ``): 어두운 표면에서의 역 성공.</li>
-<li>**정보** (`` — ``): 회원 경험 콜아웃의 정보 링크/배지 악센트.</li>
-<li>**정보 깊이**(`` — ``): 정보 강조를 위한 누름 상태.</li>
+<li><strong>세일</strong> (<code>{colors.sale}</code> — <code>#d30005</code>): 할인된 가격 색상 및 "% 할인" 문구 — 전체 소매 크롬에서 유일한 빨간색입니다.</li>
+<li><strong>세일 깊이</strong>(<code>{colors.sale-deep}</code> — <code>#780700</code>): 세일 가격 마우스 오버/눌림 및 다크 모드 세일 앵커.</li>
+<li><strong>성공</strong> (<code>{colors.success}</code> — <code>#007d48</code>): 확인 메시지, 재고 표시, 자격 확인 표시.</li>
+<li><strong>밝은 성공</strong>(<code>{colors.success-bright}</code> — <code>#1eaa52</code>): 어두운 표면에서의 역 성공.</li>
+<li><strong>정보</strong> (<code>{colors.info}</code> — <code>#1151ff</code>): 회원 경험 콜아웃의 정보 링크/배지 악센트.</li>
+<li><strong>정보 깊이</strong>(<code>{colors.info-deep}</code> — <code>#0034e3</code>): 정보 강조를 위한 누름 상태.</li>
 </ul>
 <h4 class="md-h4">카테고리 액센트(스포츠/컬렉션 칩)</h4>
 <p>이것들은 드물게 나타납니다. 거의 독점적으로 편집 타일의 작은 칩 배경, 견본 점 또는 카테고리 그림으로 나타납니다. 텍스트나 기본 CTA 색상으로 사용되지 않습니다.</p>
 <ul>
-<li>**액센트 핑크** (`` — ``): SKIMS / 여성 컬렉션 순간.</li>
-<li>**액센트 핑크 소프트**(`` — ``): 회원 경험 타일의 부드러운 색조.</li>
-<li>**액센트 퍼플 소프트**(`` — ``): 편집용 견본 도트, 소프트 카테고리 칩.</li>
-<li>**액센트 퍼플 페일**(`` — ``): 가장 밝은 부드러운 타일 채우기.</li>
-<li>**악센트 청록색** (`` — ``): 락업의 트레일/야외/ACG 편집 악센트.</li>
-<li>**액센트 핑크 딥**(`` — ``): 헤리티지/조던 타일의 세척제로 사용되는 가장 깊은 편집 오버레이 색조입니다.</li>
+<li><strong>액센트 핑크</strong> (<code>{colors.accent-pink}</code> — <code>#ed1aa0</code>): SKIMS / 여성 컬렉션 순간.</li>
+<li><strong>액센트 핑크 소프트</strong>(<code>{colors.accent-pink-soft}</code> — <code>#ffb0dd</code>): 회원 경험 타일의 부드러운 색조.</li>
+<li><strong>액센트 퍼플 소프트</strong>(<code>{colors.accent-purple-soft}</code> — <code>#beaffd</code>): 편집용 견본 도트, 소프트 카테고리 칩.</li>
+<li><strong>액센트 퍼플 페일</strong>(<code>{colors.accent-purple-pale}</code> — <code>#d6d1ff</code>): 가장 밝은 부드러운 타일 채우기.</li>
+<li><strong>악센트 청록색</strong> (<code>{colors.accent-teal}</code> — <code>#0a7281</code>): 락업의 트레일/야외/ACG 편집 악센트.</li>
+<li><strong>액센트 핑크 딥</strong>(<code>{colors.accent-pink-deep}</code> — <code>#4c012d</code>): 헤리티지/조던 타일의 세척제로 사용되는 가장 깊은 편집 오버레이 색조입니다.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
 <ul>
-<li>**Nike Futura ND**(디스플레이 캠페인에만 해당) — 캠페인 영웅 사진에 포함된 우뚝 솟은 대문자 헤드라인을 위한 독점 기하학 산세입니다. 이제 Helvetica로 대체됩니다. Text Medium → Helvetica → Arial.</li>
-<li>**Helvetica는 이제 중간 표시**(제목 16–32px) — 디스플레이 크기에 맞게 조정된 최신 Helvetica 컷입니다. 모든 섹션 제목, PDP 제품 이름 및 대화 제목을 포함합니다.</li>
-<li>**Helvetica Now Text Medium** (UI 12–16px) — 버튼, 캡션, 견본 라벨, 배지 텍스트. 시스템의 UI 주력 요소입니다.</li>
-<li>**Helvetica Now Text**(본문 및 링크) — 긴 형식의 본문과 밑줄이 그어진 인라인 링크.</li>
-<li>**Neue Frutiger Arabic** — `` 및 캡션 크기의 아랍어 로케일에 대한 RTL 페어링.</li>
-<li>**Helvetica Neue 9px** — 법적 세부 사항 유틸리티 행만 해당(``).</li>
+<li><strong>Nike Futura ND</strong>(디스플레이 캠페인에만 해당) — 캠페인 영웅 사진에 포함된 우뚝 솟은 대문자 헤드라인을 위한 독점 기하학 산세입니다. 이제 Helvetica로 대체됩니다. Text Medium → Helvetica → Arial.</li>
+<li><strong>Helvetica는 이제 중간 표시</strong>(제목 16–32px) — 디스플레이 크기에 맞게 조정된 최신 Helvetica 컷입니다. 모든 섹션 제목, PDP 제품 이름 및 대화 제목을 포함합니다.</li>
+<li><strong>Helvetica Now Text Medium</strong> (UI 12–16px) — 버튼, 캡션, 견본 라벨, 배지 텍스트. 시스템의 UI 주력 요소입니다.</li>
+<li><strong>Helvetica Now Text</strong>(본문 및 링크) — 긴 형식의 본문과 밑줄이 그어진 인라인 링크.</li>
+<li><strong>Neue Frutiger Arabic</strong> — <code>{typography.heading-lg}</code> 및 캡션 크기의 아랍어 로케일에 대한 RTL 페어링.</li>
+<li><strong>Helvetica Neue 9px</strong> — 법적 세부 사항 유틸리티 행만 해당(<code>{typography.utility-xs}</code>).</li>
 </ul>
-<p>독점 Nike 글꼴이 없는 시스템에서 대체하는 경우: 캠페인 헤드라인 계층에 대해 **Inter**(본체 크롬의 경우 디스플레이 700, 버튼의 경우 디스플레이 500)를 **Bebas Neue** 또는 **Anton**과 96px/0.9 줄 높이로 페어링합니다. Futura ND의 광학적 무게에 가깝게 대체 문자 간격을 약간(-0.5%) 조입니다.</p>
+<p>독점 Nike 글꼴이 없는 시스템에서 대체하는 경우: 캠페인 헤드라인 계층에 대해 <strong>Inter</strong>(본체 크롬의 경우 디스플레이 700, 버튼의 경우 디스플레이 500)를 <strong>Bebas Neue</strong> 또는 <strong>Anton</strong>과 96px/0.9 줄 높이로 페어링합니다. Futura ND의 광학적 무게에 가깝게 대체 문자 간격을 약간(-0.5%) 조입니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 96px | 500 | 0.9 | 0 | 편집 캠페인 헤드라인에 영웅 사진(대문자) |</p>
-<p>| _`` | 32px | 500 | 1.2 | 0 | 섹션 헤더 — "FEATURED FOOTWEAR", "LATEST IN CLOTHING", PDP 제품 제목 블록 |</p>
-<p>| _`` | 24px | 500 | 1.2 | 0 | 하위 섹션/회원 혜택 카드 제목, 대형 CTA 라벨, PDP 가격 |</p>
-<p>| _`` | 16px | 500 | 1.75 | 0 | 카드 제목, FAQ 행 라벨, 필터 그룹 헤더 |</p>
-<p>| _`` | 16px | 400 | 1.5 | 0 | 본문 문구, 검색 알약 자리표시자, 제품 설명 |</p>
-<p>| _`` | 16px | 500 | 1.5 | 0 | 제품 카드 이름, 필터 행 라벨, 기본 탐색 링크 |</p>
-<p>| _`` | 24px | 500 | 1.2 | 0 | 히어로 블록 내부의 압축 편지 캠페인 CTA |</p>
-<p>| _`` | 16px | 500 | 1.5 | 0 | 시스템 전체의 표준 알약 CTA |</p>
-<p>| _`` | 14px | 500 | 1.5 | 0 | 컴팩트 알약 CTA, 배지 라벨, 지역 선택기 버튼 |</p>
-<p>| _`` | 16px | 500 | 1.75 | 0 | 밑줄 친 인라인 링크, "제품 세부정보 보기" |</p>
-<p>| _`` | 14px | 500 | 1.5 | 0 | 상품 자막('남성용 트레일 러닝화'), 필터 개수, 바닥글 링크 |</p>
-<p>| _`` | 12px | 500 | 1.5 | 0 | 필터 칩 라벨, 배지 텍스트, 색상 수 |</p>
-<p>| _`` | 9px | 500 | 1.75 | 0 | 맨 아래 법적 저작권/세세한 인쇄 행 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-campaign}</code></td><td>96px</td><td>500</td><td>0.9</td><td>0</td><td>편집 캠페인 헤드라인에 영웅 사진(대문자)</td></tr><tr><td>_<code>{typography.heading-xl}</code></td><td>32px</td><td>500</td><td>1.2</td><td>0</td><td>섹션 헤더 — "FEATURED FOOTWEAR", "LATEST IN CLOTHING", PDP 제품 제목 블록</td></tr><tr><td>_<code>{typography.heading-lg}</code></td><td>24px</td><td>500</td><td>1.2</td><td>0</td><td>하위 섹션/회원 혜택 카드 제목, 대형 CTA 라벨, PDP 가격</td></tr><tr><td>_<code>{typography.heading-md}</code></td><td>16px</td><td>500</td><td>1.75</td><td>0</td><td>카드 제목, FAQ 행 라벨, 필터 그룹 헤더</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>400</td><td>1.5</td><td>0</td><td>본문 문구, 검색 알약 자리표시자, 제품 설명</td></tr><tr><td>_<code>{typography.body-strong}</code></td><td>16px</td><td>500</td><td>1.5</td><td>0</td><td>제품 카드 이름, 필터 행 라벨, 기본 탐색 링크</td></tr><tr><td>_<code>{typography.button-lg}</code></td><td>24px</td><td>500</td><td>1.2</td><td>0</td><td>히어로 블록 내부의 압축 편지 캠페인 CTA</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>16px</td><td>500</td><td>1.5</td><td>0</td><td>시스템 전체의 표준 알약 CTA</td></tr><tr><td>_<code>{typography.button-sm}</code></td><td>14px</td><td>500</td><td>1.5</td><td>0</td><td>컴팩트 알약 CTA, 배지 라벨, 지역 선택기 버튼</td></tr><tr><td>_<code>{typography.link-md}</code></td><td>16px</td><td>500</td><td>1.75</td><td>0</td><td>밑줄 친 인라인 링크, "제품 세부정보 보기"</td></tr><tr><td>_<code>{typography.caption-md}</code></td><td>14px</td><td>500</td><td>1.5</td><td>0</td><td>상품 자막('남성용 트레일 러닝화'), 필터 개수, 바닥글 링크</td></tr><tr><td>_<code>{typography.caption-sm}</code></td><td>12px</td><td>500</td><td>1.5</td><td>0</td><td>필터 칩 라벨, 배지 텍스트, 색상 수</td></tr><tr><td>_<code>{typography.utility-xs}</code></td><td>9px</td><td>500</td><td>1.75</td><td>0</td><td>맨 아래 법적 저작권/세세한 인쇄 행</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
-<p>시스템은 극단적인 인쇄상의 대비로 실행됩니다. 즉, 편집 캠페인 순간을 위해 예약된 단일 96px 대문자 디스플레이 계층과 다른 모든 것을 포함하는 조용한 12~16px Helvetica Now 텍스트/중간 계층입니다. 중간 지점은 거의 없습니다. ``(32px)에서 ``(16px)로 직접 점프하는 것은 의도적인 것이며 모든 페이지에 걸쳐 "위 광고판, 아래 카탈로그" 효과를 생성합니다. 문자 간격은 0으로 유지됩니다(Futura ND와 Helvetica Now는 둘 다 규모에 맞게 광학적으로 잘려져 있습니다).</p>
+<p>시스템은 극단적인 인쇄상의 대비로 실행됩니다. 즉, 편집 캠페인 순간을 위해 예약된 단일 96px 대문자 디스플레이 계층과 다른 모든 것을 포함하는 조용한 12~16px Helvetica Now 텍스트/중간 계층입니다. 중간 지점은 거의 없습니다. <code>{typography.heading-xl}</code>(32px)에서 <code>{typography.body-strong}</code>(16px)로 직접 점프하는 것은 의도적인 것이며 모든 페이지에 걸쳐 "위 광고판, 아래 카탈로그" 효과를 생성합니다. 문자 간격은 0으로 유지됩니다(Futura ND와 Helvetica Now는 둘 다 규모에 맞게 광학적으로 잘려져 있습니다).</p>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>Nike의 디스플레이 계층에 가장 가까운 오픈 소스 경로는 96px / 0.9 / 대문자 / 500의 **Bebas Neue**(무료, 기하학적 압축)입니다. UI 텍스트의 경우 **Inter**가 가장 안전한 대체물입니다. 일치 가중치는 400/500이고 시스템은 버튼과 캡션 크기에서 거의 동일하게 읽습니다.</p>
+<p>Nike의 디스플레이 계층에 가장 가까운 오픈 소스 경로는 96px / 0.9 / 대문자 / 500의 <strong>Bebas Neue</strong>(무료, 기하학적 압축)입니다. UI 텍스트의 경우 <strong>Inter</strong>가 가장 안전한 대체물입니다. 일치 가중치는 400/500이고 시스템은 버튼과 캡션 크기에서 거의 동일하게 읽습니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위:** 8px</li>
-<li>**토큰(머리말):** ``(2px) · ``(4px) · ``(8px) · ``(12px) · ``(18px) · ``(24px) · ``(30px) · ``(48px+)</li>
-<li>**범용적인 리듬:** 세트의 모든 페이지는 주요 콘텐츠 블록(캠페인 영웅 → 인기 행 → 추천 행 → 스포츠별 쇼핑 → 최신 의류 → 바닥글) 사이의 수직 간격으로 ``(48px)을 사용합니다. PLP 카드 그리드는 ``(8px) 거터를 사용합니다. PDP 공개 행은 ``(24px) 수직 패딩</li>에 쌓여 있습니다.
-<li>**카드 내부 패딩:** 제품 카드는 0px 내부 패딩을 사용합니다. 이미지는 풀블리드입니다. 메타데이터 행은 이름, 부제, 가격 사이에 ``(8px) 간격으로 바로 아래에 위치합니다.</li>
+<li><strong>기본 단위:</strong> 8px</li>
+<li><strong>토큰(머리말):</strong> <code>{spacing.xxs}</code>(2px) · <code>{spacing.xs}</code>(4px) · <code>{spacing.sm}</code>(8px) · <code>{spacing.md}</code>(12px) · <code>{spacing.lg}</code>(18px) · <code>{spacing.xl}</code>(24px) · <code>{spacing.xxl}</code>(30px) · <code>{spacing.section}</code>(48px+)</li>
+<li><strong>범용적인 리듬:</strong> 세트의 모든 페이지는 주요 콘텐츠 블록(캠페인 영웅 → 인기 행 → 추천 행 → 스포츠별 쇼핑 → 최신 의류 → 바닥글) 사이의 수직 간격으로 <code>{spacing.section}</code>(48px)을 사용합니다. PLP 카드 그리드는 <code>{spacing.sm}</code>(8px) 거터를 사용합니다. PDP 공개 행은 <code>{spacing.xl}</code>(24px) 수직 패딩에 쌓여 있습니다.
+</li><li><strong>카드 내부 패딩:</strong> 제품 카드는 0px 내부 패딩을 사용합니다. 이미지는 풀블리드입니다. 메타데이터 행은 이름, 부제, 가격 사이에 <code>{spacing.sm}</code>(8px) 간격으로 바로 아래에 위치합니다.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
-<li>**최대 너비:** 1920px에서 ~80px까지 커지는 가장자리 거터가 있는 콘텐츠 영역 ~1440px(시스템을 사용하면 매우 넓은 뷰포트가 늘어나지 않고 숨쉬도록 허용합니다).</li>
-<li>**열 패턴:** PLP 목록은 데스크톱에서 3등분을 사용하고 1023px에서는 2등분, 599px에서는 1등분으로 축소됩니다. 남성용 홈 `/men`에는 2업 캠페인 영웅 행, 3~4업 "현재 트렌드" 행, 가로 스크롤 "스포츠별 쇼핑" 레일, 4업 "최신 의류" 썸네일 그리드가 혼합되어 있습니다.</li>
-<li>**필터 사이드바:** 데스크톱 PLP의 고정 너비 왼쪽 레일 ~220픽셀, 좁은 너비의 `Hide Filters` 토글 버튼으로 축소됩니다.</li>
+<li><strong>최대 너비:</strong> 1920px에서 ~80px까지 커지는 가장자리 거터가 있는 콘텐츠 영역 ~1440px(시스템을 사용하면 매우 넓은 뷰포트가 늘어나지 않고 숨쉬도록 허용합니다).</li>
+<li><strong>열 패턴:</strong> PLP 목록은 데스크톱에서 3등분을 사용하고 1023px에서는 2등분, 599px에서는 1등분으로 축소됩니다. 남성용 홈 <code>/men</code>에는 2업 캠페인 영웅 행, 3~4업 "현재 트렌드" 행, 가로 스크롤 "스포츠별 쇼핑" 레일, 4업 "최신 의류" 썸네일 그리드가 혼합되어 있습니다.</li>
+<li><strong>필터 사이드바:</strong> 데스크톱 PLP의 고정 너비 왼쪽 레일 ~220픽셀, 좁은 너비의 <code>Hide Filters</code> 토글 버튼으로 축소됩니다.</li>
 </ul>
 <h4 class="md-h4">공백 철학</h4>
-<p>공백은 숨을 쉬기 위한 도구가 아닌 분리를 위한 도구입니다. 섹션은 `` 리듬으로 수직으로 서로 직접 맞대고 있으며, 제품 사진은 그리드 내부에서 가장자리에서 가장자리까지 타일로 배열되어 있습니다. 제품 이미지 자체를 감싸는 패딩이 없습니다. "공기"는 레이아웃 여백이 아닌 사진의 `` 배경에서 나옵니다. 헤드라인 위에 장식용 공백이 없습니다. 섹션 구분선 바로 아래에 위치합니다.</p>
+<p>공백은 숨을 쉬기 위한 도구가 아닌 분리를 위한 도구입니다. 섹션은 <code>{spacing.section}</code> 리듬으로 수직으로 서로 직접 맞대고 있으며, 제품 사진은 그리드 내부에서 가장자리에서 가장자리까지 타일로 배열되어 있습니다. 제품 이미지 자체를 감싸는 패딩이 없습니다. "공기"는 레이아웃 여백이 아닌 사진의 <code>{colors.soft-cloud}</code> 배경에서 나옵니다. 헤드라인 위에 장식용 공백이 없습니다. 섹션 구분선 바로 아래에 위치합니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0 - 플랫 | 그림자 없음, 테두리 없음 | 카드, 버튼, 섹션에 대한 기본값 - 주요 처리 |</p>
-<p>| 1 - 헤어라인 구분선 | 1px 솔리드 `` | 필터 행 구분 기호, 바닥글 열 테두리, PDP 공개 행 구분 기호 |</p>
-<p>| 2 — 최종 결론 삽입 | _`box-shadow: inset 0 -1px 0 ` | 고정 유틸리티/하위 탐색 모음 하단 가장자리, 탭 스트립 밑줄 |</p>
-<p>시스템의 소매용 크롬에는 그림자 높이가 전혀 없습니다. 카드가 페이지 위로 올라가지 않습니다. 유일한 깊이 단서는 접착 스트립의 1픽셀 삽입 헤어라인과 풀 블리드 사진과 `` 제품 배경 간의 대비입니다.</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0 - 플랫</td><td>그림자 없음, 테두리 없음</td><td>카드, 버튼, 섹션에 대한 기본값 - 주요 처리</td></tr><tr><td>1 - 헤어라인 구분선</td><td>1px 솔리드 <code>{colors.hairline}</code></td><td>필터 행 구분 기호, 바닥글 열 테두리, PDP 공개 행 구분 기호</td></tr><tr><td>2 — 최종 결론 삽입</td><td>_<code>box-shadow: inset 0 -1px 0 {colors.hairline-soft}</code></td><td>고정 유틸리티/하위 탐색 모음 하단 가장자리, 탭 스트립 밑줄</td></tr></tbody></table>
+<p>시스템의 소매용 크롬에는 그림자 높이가 전혀 없습니다. 카드가 페이지 위로 올라가지 않습니다. 유일한 깊이 단서는 접착 스트립의 1픽셀 삽입 헤어라인과 풀 블리드 사진과 <code>{colors.soft-cloud}</code> 제품 배경 간의 대비입니다.</p>
 <h4 class="md-h4">장식적 깊이</h4>
 <p>Nike 시스템의 깊이는 CSS 효과가 아닌 전적으로 사진에서 비롯됩니다.</p>
 <ul>
-<li>**편집 캠페인 타일**은 흰색으로 오버레이된 Futura 디스플레이 헤드라인 또는 이미지에 직접 ``을 사용하여 영화적 관점(트레일을 달리는 주자, 안뜰에 있는 모델)을 통해 깊이를 만듭니다.</li>
-<li>**제품 카드 사진**은 배경 깊이를 제거하기 위해 평면 ``에서 촬영되므로 제품 자체가 페이지에 형태로 있는 유일한 것입니다.</li>
-<li>**홈 페이지의 스포츠 카테고리 타일**은 왼쪽 하단에 작은 `` 알약이 고정되어 대기 이미지에 대비하여 선명한 흰색 알약의 순간을 제공하는 풀 블리드 영화 사진입니다.</li>
+<li><strong>편집 캠페인 타일</strong>은 흰색으로 오버레이된 Futura 디스플레이 헤드라인 또는 이미지에 직접 <code>{colors.ink}</code>을 사용하여 영화적 관점(트레일을 달리는 주자, 안뜰에 있는 모델)을 통해 깊이를 만듭니다.</li>
+<li><strong>제품 카드 사진</strong>은 배경 깊이를 제거하기 위해 평면 <code>{colors.soft-cloud}</code>에서 촬영되므로 제품 자체가 페이지에 형태로 있는 유일한 것입니다.</li>
+<li><strong>홈 페이지의 스포츠 카테고리 타일</strong>은 왼쪽 하단에 작은 <code>{component.button-outline-on-image}</code> 알약이 고정되어 대기 이미지에 대비하여 선명한 흰색 알약의 순간을 제공하는 풀 블리드 영화 사진입니다.</li>
 </ul>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 0픽셀 | 카드, 캠페인 타일, 제품 이미지, 탐색, 바닥글 — 시스템의 모든 컨테이너 |</p>
-<p>| _`` | 18px | 회원 혜택 락업의 아바타/아이콘 컨테이너 |</p>
-<p>| _`` | 24px | 알약 검색, 검색 제출, 필터 입력 |</p>
-<p>| _`` | 30px | 모든 CTA 알약 — 기본, 보조, 이미지 내, 필터 칩, 지역 선택기, "알림" |</p>
-<p>| _`` | 9999px | 색상 견본 점 및 원형 아이콘 버튼(뒤로, 공유, 즐겨찾기, 회전식 패들) |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.none}</code></td><td>0픽셀</td><td>카드, 캠페인 타일, 제품 이미지, 탐색, 바닥글 — 시스템의 모든 컨테이너</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>18px</td><td>회원 혜택 락업의 아바타/아이콘 컨테이너</td></tr><tr><td>_<code>{rounded.md}</code></td><td>24px</td><td>알약 검색, 검색 제출, 필터 입력</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>30px</td><td>모든 CTA 알약 — 기본, 보조, 이미지 내, 필터 칩, 지역 선택기, "알림"</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>색상 견본 점 및 원형 아이콘 버튼(뒤로, 공유, 즐겨찾기, 회전식 패들)</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
 <ul>
-<li>**제품 카드:** 일관된 1:1 정사각형 또는 정사각형에 가까운(높은 제품 자르기의 경우 최대 4:5 세로), 패딩 없이 카드 내에서 풀 블리드, `` 배경에 위치.</li>
-<li>**편집 캠페인 영웅:** 최대 16:9 이상의 영화 자르기, 콘텐츠 최대 너비에 걸쳐 풀 블리드, Futura 디스플레이 헤드라인이 왼쪽 하단 또는 왼쪽 상단 1/3에 번짐.</li>
-<li>**스포츠 카테고리 레일:** 왼쪽 하단에 고정된 작은 CTA 알약이 있는 4:5 세로 풀블리드 썸네일.</li>
-<li>**PDP 기본 이미지:** 왼쪽에 수직 썸네일 레일이 있는 정사각형 기본 이미지(작은 크기로 쌓인 최대 5~7개의 썸네일), 페이지를 떠나지 않고도 신속한 색상/각도 검색이 가능합니다.</li>
-<li>**아바타/카테고리 아이콘 카드:** 아래 `` 라벨이 있는 ``에서 ~80-96px의 가운데 그림 아이콘.</li>
+<li><strong>제품 카드:</strong> 일관된 1:1 정사각형 또는 정사각형에 가까운(높은 제품 자르기의 경우 최대 4:5 세로), 패딩 없이 카드 내에서 풀 블리드, <code>{colors.soft-cloud}</code> 배경에 위치.</li>
+<li><strong>편집 캠페인 영웅:</strong> 최대 16:9 이상의 영화 자르기, 콘텐츠 최대 너비에 걸쳐 풀 블리드, Futura 디스플레이 헤드라인이 왼쪽 하단 또는 왼쪽 상단 1/3에 번짐.</li>
+<li><strong>스포츠 카테고리 레일:</strong> 왼쪽 하단에 고정된 작은 CTA 알약이 있는 4:5 세로 풀블리드 썸네일.</li>
+<li><strong>PDP 기본 이미지:</strong> 왼쪽에 수직 썸네일 레일이 있는 정사각형 기본 이미지(작은 크기로 쌓인 최대 5~7개의 썸네일), 페이지를 떠나지 않고도 신속한 색상/각도 검색이 가능합니다.</li>
+<li><strong>아바타/카테고리 아이콘 카드:</strong> 아래 <code>{colors.canvas}</code> 라벨이 있는 <code>{typography.caption-md}</code>에서 ~80-96px의 가운데 그림 아이콘.</li>
 </ul>
 <h3 class="md-h3">구성요소</h3>
-<p>> 시스템 정책에 따라 **호버 상태가 문서화되지 않았습니다**. 각 사양은 기본 및 활성/누름에만 적용됩니다. 변형은 머리말에 별도의 `components:` 항목으로 표시됩니다.</p>
+<p>> 시스템 정책에 따라 <strong>호버 상태가 문서화되지 않았습니다</strong>. 각 사양은 기본 및 활성/누름에만 적용됩니다. 변형은 머리말에 별도의 <code>components:</code> 항목으로 표시됩니다.</p>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary`** — 범용 Nike CTA</p>
+<p><strong><code>button-primary</code></strong> — 범용 Nike CTA</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `16px 32px`, 높이 ``(48px), 반올림 ``(30px) 알약).</li>
+<li>배경 <code>{colors.ink}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button-md}</code>, 패딩 <code>16px 32px</code>, 높이 <code>{spacing.section}</code>(48px), 반올림 <code>{rounded.lg}</code>(30px) 알약).</li>
 <li>시스템의 모든 기본 작업에 사용됩니다: "가입", "알림", "구매", "터키" 지리 확인, 스포츠 타일의 "쇼핑" 오버레이, "계속".</li>
-<li>눌린 상태는 `button-primary-active`에 있습니다. bg는 ``을 유지하는 반면 표면은 `opacity: 0.5`를 사용하여 `scale(0.5)`로 축소됩니다(5개 페이지 모두에서 추출되는 Nike의 시그니처 "탭 축소" 피드백).</li>
+<li>눌린 상태는 <code>button-primary-active</code>에 있습니다. bg는 <code>{colors.ink}</code>을 유지하는 반면 표면은 <code>scale(0.5)</code>를 사용하여 <code>opacity: 0.5</code>로 축소됩니다(5개 페이지 모두에서 추출되는 Nike의 시그니처 "탭 축소" 피드백).</li>
 </ul>
-<p>**`button-secondary`** — 밝은 표면의 부드러운 대안</p>
+<p><strong><code>button-secondary</code></strong> — 밝은 표면의 부드러운 대안</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `16px 32px`, 반올림 ``.</li>
+<li>배경 <code>{colors.soft-cloud}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.button-md}</code>, 패딩 <code>16px 32px</code>, 반올림 <code>{rounded.lg}</code>.</li>
 <li>기본 CTA가 이미 존재하는 경우 낮은 강조 대체 수단으로 사용됩니다(예: 검정색 "Türkiye" 확인 옆에 "United States" 지역 거부). 라이트 카드의 경우 '취소' 또는 '자세히 알아보기'.</li>
 </ul>
-<p>**`button-outline-on-image`** — 사진의 오버레이 CTA</p>
+<p><strong><code>button-outline-on-image</code></strong> — 사진의 오버레이 CTA</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `12px 24px`, 반올림 ``.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.button-md}</code>, 패딩 <code>12px 24px</code>, 반올림 <code>{rounded.lg}</code>.</li>
 <li>모든 풀 블리드 스포츠 카테고리 및 편집 캠페인 타일의 왼쪽 하단에 고정되는 선명한 흰색 알약입니다.</li>
 </ul>
-<p>_**`button-icon-circular`** — 크롬 아이콘 컨트롤</p>
+<p><strong><code>button-icon-circular</code></strong> — 크롬 아이콘 컨트롤</p>
 <ul>
-<li>배경 `` 또는 투명, 아이콘 ``, 둥근 ``, 크기 40px.</li>
+<li>배경 <code>{colors.soft-cloud}</code> 또는 투명, 아이콘 <code>{colors.ink}</code>, 둥근 <code>{rounded.full}</code>, 크기 40px.</li>
 <li>뒤로 화살표, 회전식 패들(왼쪽/오른쪽), 위시리스트 하트, 공유 및 "필터 숨기기" 토글에 사용됩니다.</li>
 </ul>
-<p>**`filter-chip`** + **`filter-chip-active`**</p>
+<p><strong><code>filter-chip</code></strong> + <strong><code>filter-chip-active</code></strong></p>
 <ul>
-<li>기본값: 배경 ``, 텍스트 ``, 1px 가는선 ``, 유형 ``, 반올림 ``, 패딩 `8px 16px`.</li>
-<li>활성: 배경 ``, 텍스트 `` — 선택하면 칩이 완전히 반전됩니다. 중간 상태가 없습니다.</li>
+<li>기본값: 배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 1px 가는선 <code>{colors.hairline}</code>, 유형 <code>{typography.button-md}</code>, 반올림 <code>{rounded.lg}</code>, 패딩 <code>8px 16px</code>.</li>
+<li>활성: 배경 <code>{colors.ink}</code>, 텍스트 <code>{colors.on-primary}</code> — 선택하면 칩이 완전히 반전됩니다. 중간 상태가 없습니다.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`search-pill`** + **`search-pill-focused`**</p>
+<p><strong><code>search-pill</code></strong> + <strong><code>search-pill-focused</code></strong></p>
 <ul>
-<li>기본값: 배경 ``, 텍스트 ``, 유형 ``, 반올림 ``(24px), 패딩 `8px 16px`, 높이 `40px`. 작은 돋보기 아이콘으로 기본 탐색 오른쪽에 고정되어 있습니다.</li>
-<li>초점: 배경 ``, 2px 실선 테두리 ``, 12px 외부 후광 ``(시스템의 유일한 "초점 링" 효과). 알약 모양은 ``을 유지하므로 후광은 딱딱한 윤곽이 아닌 부드러운 장갑처럼 읽혀집니다.</li>
+<li>기본값: 배경 <code>{colors.soft-cloud}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.body-md}</code>, 반올림 <code>{rounded.md}</code>(24px), 패딩 <code>8px 16px</code>, 높이 <code>40px</code>. 작은 돋보기 아이콘으로 기본 탐색 오른쪽에 고정되어 있습니다.</li>
+<li>초점: 배경 <code>{colors.canvas}</code>, 2px 실선 테두리 <code>{colors.ink}</code>, 12px 외부 후광 <code>{colors.soft-cloud}</code>(시스템의 유일한 "초점 링" 효과). 알약 모양은 <code>{rounded.md}</code>을 유지하므로 후광은 딱딱한 윤곽이 아닌 부드러운 장갑처럼 읽혀집니다.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`product-card`**</p>
+<p><strong><code>product-card</code></strong></p>
 <ul>
-<li>컨테이너: 배경 ``, 반올림 ``, 패딩 0, 그림자 없음.</li>
-<li>이미지 영역: `` — `` 정사각형의 풀 블리드 제품 사진.</li>
-<li>아래 이미지(사이에 `` 순서): 견본 도트 행(12px 원형의 3~6개 도트), 해당되는 경우 프로모션 배지(`` "Just In", "Coming Soon", "Recycled Materials"), 제품 이름 `` ``, 카테고리 부제 `` ``, 가격 행.</li>
-<li>가격 행: 정상 가격 `` ``. 할인 중인 경우: 할인된 가격 ``, 원래 취소선 ``, ``에 '% 할인' 표시가 옵니다.</li>
+<li>컨테이너: 배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.none}</code>, 패딩 0, 그림자 없음.</li>
+<li>이미지 영역: <code>{component.product-card-image}</code> — <code>{colors.soft-cloud}</code> 정사각형의 풀 블리드 제품 사진.</li>
+<li>아래 이미지(사이에 <code>{spacing.sm}</code> 순서): 견본 도트 행(12px 원형의 3~6개 도트), 해당되는 경우 프로모션 배지(<code>{component.badge-promo}</code> "Just In", "Coming Soon", "Recycled Materials"), 제품 이름 <code>{typography.body-strong}</code> <code>{colors.ink}</code>, 카테고리 부제 <code>{typography.caption-md}</code> <code>{colors.mute}</code>, 가격 행.</li>
+<li>가격 행: 정상 가격 <code>{typography.body-strong}</code> <code>{colors.ink}</code>. 할인 중인 경우: 할인된 가격 <code>{colors.sale}</code>, 원래 취소선 <code>{colors.mute}</code>, <code>{colors.sale}</code>에 '% 할인' 표시가 옵니다.</li>
 </ul>
-<p>**`campaign-tile`** — 브랜드의 시그니처 편집 유닛</p>
+<p><strong><code>campaign-tile</code></strong> — 브랜드의 시그니처 편집 유닛</p>
 <ul>
-<li>`` 헤드라인이 번인된 풀 블리드 사진(대문자, 96px, 줄 높이 0.9).</li>
-<li>제목 색상은 `` 또는 `` 중 기본 이미지에 대해 읽는 색상입니다(매개변수화되지 않음). 자산별로 선택됩니다.</li>
-<li>타일의 왼쪽 하단에 고정된 단일 `` 알약은 클릭 유도 문구를 전달합니다.</li>
+<li><code>{typography.display-campaign}</code> 헤드라인이 번인된 풀 블리드 사진(대문자, 96px, 줄 높이 0.9).</li>
+<li>제목 색상은 <code>{colors.canvas}</code> 또는 <code>{colors.ink}</code> 중 기본 이미지에 대해 읽는 색상입니다(매개변수화되지 않음). 자산별로 선택됩니다.</li>
+<li>타일의 왼쪽 하단에 고정된 단일 <code>{component.button-outline-on-image}</code> 알약은 클릭 유도 문구를 전달합니다.</li>
 </ul>
-<p>**`category-icon-card`**</p>
+<p><strong><code>category-icon-card</code></strong></p>
 <ul>
-<li>컨테이너: 배경 ``, 반올림 ``.</li>
-<li>가운데 카테고리 그림(~80px) + 바로 아래 라벨 `` ``. `/men`.</li>의 "최신 의류" 4~8업 아이콘 스트립에 사용됨
+<li>컨테이너: 배경 <code>{colors.canvas}</code>, 반올림 <code>{rounded.none}</code>.</li>
+<li>가운데 카테고리 그림(~80px) + 바로 아래 라벨 <code>{typography.caption-md}</code> <code>{colors.ink}</code>. <code>/men</code>.의 "최신 의류" 4~8업 아이콘 스트립에 사용됨
+</li></ul>
+<p><strong><code>member-benefit-card</code></strong></p>
+<ul>
+<li>어두운 이미지 배경의 풀 블리드 사진 카드; 왼쪽 하단에 <code>{typography.heading-lg}</code> 헤드라인 <code>{colors.on-primary}</code> 및 <code>{component.button-outline-on-image}</code> "탐색" 알약이 있는 복사 슬롯.</li>
+<li><code>/membership</code> "회원 혜택" 3업 그리드에 사용됩니다.</li>
 </ul>
-<p>**`member-benefit-card`**</p>
+<p><strong><code>swatch-dot</code></strong> + <strong><code>swatch-dot-active</code></strong></p>
 <ul>
-<li>어두운 이미지 배경의 풀 블리드 사진 카드; 왼쪽 하단에 `` 헤드라인 `` 및 `` "탐색" 알약이 있는 복사 슬롯.</li>
-<li>`/membership` "회원 혜택" 3업 그리드에 사용됩니다.</li>
+<li>12px 원, 둥근 <code>{rounded.full}</code>, 기본 상태에서는 테두리가 없습니다. 모든 제품 카드 및 PDP 색상 선택기의 색상 옵션을 렌더링합니다.</li>
+<li>기본값: 색상의 실제 제품 색상(제품 이미지에서 런타임 시 추출됨)으로 채워지며 흰색/밝은 색상의 경우 <code>{colors.hairline}</code>의 1px 미묘한 외부 링으로 <code>{colors.canvas}</code>에서 계속 표시됩니다.</li>
+<li>활성: 2px <code>{colors.ink}</code> 외부 링과 2px 흰색 내부 간격으로 동일한 채우기를 만들어 Nike의 시그니처 동심원 링 "선택된" 상태를 만듭니다. 기본과 활성 사이에는 크기가 변경되지 않습니다.</li>
 </ul>
-<p>**`swatch-dot`** + **`swatch-dot-active`**</p>
+<p><strong><code>badge-promo</code></strong></p>
 <ul>
-<li>12px 원, 둥근 ``, 기본 상태에서는 테두리가 없습니다. 모든 제품 카드 및 PDP 색상 선택기의 색상 옵션을 렌더링합니다.</li>
-<li>기본값: 색상의 실제 제품 색상(제품 이미지에서 런타임 시 추출됨)으로 채워지며 흰색/밝은 색상의 경우 ``의 1px 미묘한 외부 링으로 ``에서 계속 표시됩니다.</li>
-<li>활성: 2px `` 외부 링과 2px 흰색 내부 간격으로 동일한 채우기를 만들어 Nike의 시그니처 동심원 링 "선택된" 상태를 만듭니다. 기본과 활성 사이에는 크기가 변경되지 않습니다.</li>
-</ul>
-<p>**`badge-promo`**</p>
-<ul>
-<li>배경 `` 1픽셀 헤어라인 ``, 텍스트 ``, 유형 ``, 둥근 ``, 패딩 `4px 12px`.</li>
+<li>배경 <code>{colors.canvas}</code> 1픽셀 헤어라인 <code>{colors.hairline}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.caption-sm}</code>, 둥근 <code>{rounded.lg}</code>, 패딩 <code>4px 12px</code>.</li>
 <li>'Just In', 'Coming Soon', 'Recycled Materials', 'Member Exclusive'와 같은 문구와 함께 제품 이미지 상단(카드 왼쪽 상단)에 표시됩니다.</li>
 </ul>
-<p>**`badge-sale-text`**</p>
+<p><strong><code>badge-sale-text</code></strong></p>
 <ul>
-<li>배경이 없는 ``의 인라인 가격 행 텍스트 - 컨테이너가 없는 시스템의 유일한 "배지"입니다.</li>
+<li>배경이 없는 <code>{colors.sale}</code>의 인라인 가격 행 텍스트 - 컨테이너가 없는 시스템의 유일한 "배지"입니다.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>_**`utility-bar`** — 상단 유틸리티 스트립</p>
+<p><strong><code>utility-bar</code></strong> — 상단 유틸리티 스트립</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 높이 ~36px, 반올림 ``.</li>
+<li>배경 <code>{colors.soft-cloud}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.caption-sm}</code>, 높이 ~36px, 반올림 <code>{rounded.none}</code>.</li>
 <li>오른쪽 정렬 클러스터: "상점 찾기 · 도움말 · 가입 · 로그인". 항상 존재합니다. 절대 접히지 않습니다.</li>
 </ul>
-<p>_**`primary-nav`** — 기본 탐색</p>
+<p><strong><code>primary-nav</code></strong> — 기본 탐색</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 탐색 링크의 경우 `` 입력, 높이 56~64px, 반올림 ``.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 탐색 링크의 경우 <code>{typography.body-strong}</code> 입력, 높이 56~64px, 반올림 <code>{rounded.none}</code>.</li>
 <li>레이아웃: 왼쪽의 Nike swoosh 로고(32×32), 중앙 탐색 행("신규 및 추천 · 남성 · 여성 · 어린이 · Jordan · Nike SKIMS · 스포츠"), 오른쪽 클러스터(검색 알약, 위시리스트 하트 아이콘, 가방 아이콘).</li>
-<li>활성 섹션에는 ``에 2px 하단 밑줄이 표시됩니다. 배경 채우기가 없습니다.</li>
+<li>활성 섹션에는 <code>{colors.ink}</code>에 2px 하단 밑줄이 표시됩니다. 배경 채우기가 없습니다.</li>
 </ul>
-<p>**하위 탐색 스트립**(PLP) — 탐색경로 + 정렬 + 필터 숨기기 컨트롤이 있는 기본 탐색 아래에 표시됩니다.</p>
+<p><strong>하위 탐색 스트립</strong>(PLP) — 탐색경로 + 정렬 + 필터 숨기기 컨트롤이 있는 기본 탐색 아래에 표시됩니다.</p>
 <ul>
-<li>1픽셀 삽입 헤어라인-부드러운 하단 가장자리가 있는 동일한 `` 배경.</li>
-<li>왼쪽: `` ``의 이동 경로는 " / "로 구분됩니다.</li>
-<li>오른쪽: "필터 숨기기" 토글 + "정렬 기준: …" 드롭다운 — 둘 다 갈매기 모양 아이콘이 있는 ``에 있습니다.</li>
+<li>1픽셀 삽입 헤어라인-부드러운 하단 가장자리가 있는 동일한 <code>{colors.canvas}</code> 배경.</li>
+<li>왼쪽: <code>{typography.caption-md}</code> <code>{colors.mute}</code>의 이동 경로는 " / "로 구분됩니다.</li>
+<li>오른쪽: "필터 숨기기" 토글 + "정렬 기준: …" 드롭다운 — 둘 다 갈매기 모양 아이콘이 있는 <code>{typography.button-md}</code>에 있습니다.</li>
 </ul>
-<p>**상단 탐색(모바일)**</p>
+<p><strong>상단 탐색(모바일)</strong></p>
 <ul>
 <li>햄버거 메뉴 아이콘(왼쪽), 나이키 스우시(가운데), 검색 + 가방 아이콘(오른쪽).</li>
-<li>검색 알약은 폭이 좁은 아이콘 전용 버튼으로 축소됩니다. 탭하면 ``.</li>으로 전체 너비 오버레이 검색 알약이 확장됩니다.
-<li>기본 탐색은 왼쪽에서 미끄러지는 전체 높이 서랍으로 축소되며 `` 수직 패딩으로 탐색 행을 위에서 아래로 나열합니다.</li>
+<li>검색 알약은 폭이 좁은 아이콘 전용 버튼으로 축소됩니다. 탭하면 <code>{rounded.md}</code>.으로 전체 너비 오버레이 검색 알약이 확장됩니다.
+</li><li>기본 탐색은 왼쪽에서 미끄러지는 전체 높이 서랍으로 축소되며 <code>{spacing.xl}</code> 수직 패딩으로 탐색 행을 위에서 아래로 나열합니다.</li>
 </ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>**`pdp-disclosure-row`** — PDP 정보 아코디언 행</p>
+<p><strong><code>pdp-disclosure-row</code></strong> — PDP 정보 아코디언 행</p>
 <ul>
-<li>"제품 세부 정보 보기", "배송 및 반품", "리뷰(n)"에 대한 누적 행(각각 아래에 `` 세로 패딩 및 1픽셀 `` 구분선 포함)</li>
-<li>레이블 `` `` 왼쪽 정렬; 갈매기형 `` 오른쪽 정렬.</li>
+<li>"제품 세부 정보 보기", "배송 및 반품", "리뷰(n)"에 대한 누적 행(각각 아래에 <code>{spacing.xl}</code> 세로 패딩 및 1픽셀 <code>{colors.hairline}</code> 구분선 포함)</li>
+<li>레이블 <code>{typography.body-strong}</code> <code>{colors.ink}</code> 왼쪽 정렬; 갈매기형 <code>{colors.ink}</code> 오른쪽 정렬.</li>
 </ul>
-<p>**`faq-row`** — `/membership` FAQ 아코디언</p>
+<p><strong><code>faq-row</code></strong> — <code>/membership</code> FAQ 아코디언</p>
 <ul>
-<li>`pdp-disclosure-row`과 동일한 패턴이지만 `` 라벨 가중치가 있습니다. 각 아래에 1px `` 구분선이 있습니다.</li>
+<li><code>pdp-disclosure-row</code>과 동일한 패턴이지만 <code>{typography.heading-md}</code> 라벨 가중치가 있습니다. 각 아래에 1px <code>{colors.hairline}</code> 구분선이 있습니다.</li>
 </ul>
-<p>**`filter-sidebar`** — PLP 왼쪽 레일</p>
+<p><strong><code>filter-sidebar</code></strong> — PLP 왼쪽 레일</p>
 <ul>
-<li>컨테이너 ``, 반올림 ``.</li>
-<li>섹션 헤더 `` ``(그룹 간 ``(18px) 수직 간격 포함).</li>
-<li>활성 필터에는 1px 잉크 밑줄이 표시됩니다. 괄호 안의 개수는 ``.</li>을 사용합니다.
-</ul>
-<p>**`footer`**</p>
+<li>컨테이너 <code>{colors.canvas}</code>, 반올림 <code>{rounded.none}</code>.</li>
+<li>섹션 헤더 <code>{typography.body-strong}</code> <code>{colors.ink}</code>(그룹 간 <code>{spacing.lg}</code>(18px) 수직 간격 포함).</li>
+<li>활성 필터에는 1px 잉크 밑줄이 표시됩니다. 괄호 안의 개수는 <code>{colors.mute}</code>.을 사용합니다.
+</li></ul>
+<p><strong><code>footer</code></strong></p>
 <ul>
-<li>배경 `` 단일 1픽셀 `` 상단 구분선이 있습니다.</li>
-<li>4개 열: 리소스/도움말/회사/프로모션 및 할인, 각각 열 머리글 `` `` 및 링크 목록 `` ``.</li> 포함
-<li>열 아래: 가로줄, 그 다음 `` ``(저작권, 로케일 전환기, 약관, 개인 정보 보호, 공급망법)이 있는 작은 글씨 행.</li>
+<li>배경 <code>{colors.canvas}</code> 단일 1픽셀 <code>{colors.hairline}</code> 상단 구분선이 있습니다.</li>
+<li>4개 열: 리소스/도움말/회사/프로모션 및 할인, 각각 열 머리글 <code>{typography.body-strong}</code> <code>{colors.ink}</code> 및 링크 목록 <code>{typography.caption-md}</code> <code>{colors.mute}</code>.</li> 포함
+<li>열 아래: 가로줄, 그 다음 <code>{typography.utility-xs}</code> <code>{colors.mute}</code>(저작권, 로케일 전환기, 약관, 개인 정보 보호, 공급망법)이 있는 작은 글씨 행.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">Do</h4>
 <ul>
-<li>편집 캠페인 히어로 락업 전용으로 ``을 예약하세요. 섹션 헤더나 제품 제목에 96px Futura를 절대 사용하지 마세요.</li>
-<li>뷰포트당 단일 기본 작업으로 ``(`` 알약)을 사용하세요. 부드러운 대안을 위해 최대 ``(`` 알약)과 페어링하세요.</li>
-<li>``에 모든 제품 사진을 준비하세요. 회색은 시스템의 '스튜디오'</li>입니다.
-<li>모든 CTA를 ``(30px)에 알약 모양으로 유지하세요. 사각형이나 `` 버튼을 도입하지 마세요.</li>
-<li>가격 행에만 ``을 사용하세요. 배경, 배지 또는 크롬에는 절대 사용하지 마세요.</li>
-<li>콘텐츠 섹션을 사이에 장식 구분선 없이 ``(48px) 리듬으로 쌓으세요. 사진의 가장자리는 구분선입니다.</li>
-<li>왼쪽 하단에 ``(흰색 알약)이 있는 이미지 CTA 앵커 - 시스템의 보편적인 "이 이미지 쇼핑" 위치.</li>
+<li>편집 캠페인 히어로 락업 전용으로 <code>{typography.display-campaign}</code>을 예약하세요. 섹션 헤더나 제품 제목에 96px Futura를 절대 사용하지 마세요.</li>
+<li>뷰포트당 단일 기본 작업으로 <code>{component.button-primary}</code>(<code>{colors.ink}</code> 알약)을 사용하세요. 부드러운 대안을 위해 최대 <code>{component.button-secondary}</code>(<code>{colors.soft-cloud}</code> 알약)과 페어링하세요.</li>
+<li><code>{colors.soft-cloud}</code>에 모든 제품 사진을 준비하세요. 회색은 시스템의 '스튜디오'</li>입니다.
+<li>모든 CTA를 <code>{rounded.lg}</code>(30px)에 알약 모양으로 유지하세요. 사각형이나 <code>{rounded.sm}</code> 버튼을 도입하지 마세요.</li>
+<li>가격 행에만 <code>{colors.sale}</code>을 사용하세요. 배경, 배지 또는 크롬에는 절대 사용하지 마세요.</li>
+<li>콘텐츠 섹션을 사이에 장식 구분선 없이 <code>{spacing.section}</code>(48px) 리듬으로 쌓으세요. 사진의 가장자리는 구분선입니다.</li>
+<li>왼쪽 하단에 <code>{component.button-outline-on-image}</code>(흰색 알약)이 있는 이미지 CTA 앵커 - 시스템의 보편적인 "이 이미지 쇼핑" 위치.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
 <li>그림자나 카드 높이를 도입하지 마세요. 카드는 페이지에 평평하게 놓여 있습니다. 유일한 깊이 단서는 고정 막대에 삽입된 1px 가는선입니다.</li>
-<li>기본 크롬에는 카테고리 강조 색상(``, ``, ``)을 사용하지 마십시오. 색상 견본 점, 소프트 타일 채우기 및 편집 순간에만 속합니다.</li>
-<li>CTA의 경우 ``을 ``처럼 검은색에 가까운 회색으로 바꾸지 마세요. Nike의 기본 약은 사실입니다 ``.</li>
-<li>제품 카드 내부를 채우지 마세요. 이미지가 풀블리드입니다. 메타데이터는 행 사이에 ``(8px) 바로 아래에 있습니다.</li>
+<li>기본 크롬에는 카테고리 강조 색상(<code>{colors.accent-pink}</code>, <code>{colors.accent-purple-soft}</code>, <code>{colors.accent-teal}</code>)을 사용하지 마십시오. 색상 견본 점, 소프트 타일 채우기 및 편집 순간에만 속합니다.</li>
+<li>CTA의 경우 <code>{colors.ink}</code>을 <code>{colors.charcoal}</code>처럼 검은색에 가까운 회색으로 바꾸지 마세요. Nike의 기본 약은 사실입니다 <code>#111111</code>.</li>
+<li>제품 카드 내부를 채우지 마세요. 이미지가 풀블리드입니다. 메타데이터는 행 사이에 <code>{spacing.sm}</code>(8px) 바로 아래에 있습니다.</li>
 <li>두 개의 캠페인 타일 락업을 같은 행에 동일한 규모로 배치하지 마십시오. Nike는 단일 풀 블리드 편집 타일을 2업 또는 4업 제품/카테고리 그리드로 교체합니다.</li>
-<li>`` 인라인 링크와 활성 기본 탐색 표시기 이외의 항목에는 밑줄을 긋지 마세요. 버튼, 제목, 가격에는 밑줄이 표시되지 않습니다.</li>
+<li><code>{typography.link-md}</code> 인라인 링크와 활성 기본 탐색 표시기 이외의 항목에는 밑줄을 긋지 마세요. 버튼, 제목, 가격에는 밑줄이 표시되지 않습니다.</li>
 <li>세 번째 버튼 모양을 도입하지 마세요. 알약 또는 원형 아이콘 — 이것이 전체 버튼 모양 어휘입니다.</li>
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 울트라와이드 | 1920px+ | 콘텐츠 최대 너비는 ~1440px입니다. 외부 홈통은 각 측면에서 최대 80px까지 커집니다 |</p>
-<p>| 데스크탑 대형 | 1440px | 기본 데스크탑 레이아웃 — 3개 제품 그리드, 4개 의류 스트립, 전체 기본 탐색 |</p>
-<p>| 데스크탑 | 1200px | 외부 홈통이 약간 더 좁고 대형과 동일함 |</p>
-<p>| 데스크톱 소형 ​​| 1024px | 필터 사이드바가 압축을 시작합니다. 스포츠 레일에는 최대 3개의 타일이 표시됩니다 |</p>
-<p>| 태블릿 | 1023~961px | 3업 PLP는 2업으로 축소됩니다. "필터 숨기기"가 기본 토글이 됩니다 |</p>
-<p>| 태블릿 좁은 | 960~640px | 기본 탐색 센터 클러스터가 햄버거 서랍으로 축소됩니다. 검색 알약은 아이콘 전용이 됩니다 |</p>
-<p>| 모바일 환경 | 639~600픽셀 | 2-up PLP는 1-up으로 축소됩니다. 이미지 및 메타데이터 스택으로 제품 카드가 전체 너비로 표시됩니다 |</p>
-<p>| 모바일 | 599~320px | 단일 열의 모든 것; 캠페인 타일은 더 짧은 Futura 크기(~64px)를 사용하여 전체 화면 너비로 렌더링 |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>울트라와이드</td><td>1920px+</td><td>콘텐츠 최대 너비는 ~1440px입니다. 외부 홈통은 각 측면에서 최대 80px까지 커집니다</td></tr><tr><td>데스크탑 대형</td><td>1440px</td><td>기본 데스크탑 레이아웃 — 3개 제품 그리드, 4개 의류 스트립, 전체 기본 탐색</td></tr><tr><td>데스크탑</td><td>1200px</td><td>외부 홈통이 약간 더 좁고 대형과 동일함</td></tr><tr><td>데스크톱 소형 ​​</td><td>1024px</td><td>필터 사이드바가 압축을 시작합니다. 스포츠 레일에는 최대 3개의 타일이 표시됩니다</td></tr><tr><td>태블릿</td><td>1023~961px</td><td>3업 PLP는 2업으로 축소됩니다. "필터 숨기기"가 기본 토글이 됩니다</td></tr><tr><td>태블릿 좁은</td><td>960~640px</td><td>기본 탐색 센터 클러스터가 햄버거 서랍으로 축소됩니다. 검색 알약은 아이콘 전용이 됩니다</td></tr><tr><td>모바일 환경</td><td>639~600픽셀</td><td>2-up PLP는 1-up으로 축소됩니다. 이미지 및 메타데이터 스택으로 제품 카드가 전체 너비로 표시됩니다</td></tr><tr><td>모바일</td><td>599~320px</td><td>단일 열의 모든 것; 캠페인 타일은 더 짧은 Futura 크기(~64px)를 사용하여 전체 화면 너비로 렌더링</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
-<p>모든 대화형 요소는 WCAG AAA(최소 44×44px)를 충족합니다. 알약(``, ``)은 높이가 48px이고 가로 패딩이 32px입니다. 아이콘 원형 버튼(``)은 40px에 위치합니다. Nike의 PDP 캐러셀 패들과 위시리스트 하트는 AAA 바로 아래에 있지만 AA보다 높은 40×40에 위치하며, 히트 타겟 패딩이 탭 가능한 영역을 48px+로 확장합니다. 필터 칩 알약은 높이가 40픽셀이고 패딩이 16픽셀입니다.</p>
+<p>모든 대화형 요소는 WCAG AAA(최소 44×44px)를 충족합니다. 알약(<code>{component.button-primary}</code>, <code>{component.button-secondary}</code>)은 높이가 48px이고 가로 패딩이 32px입니다. 아이콘 원형 버튼(<code>{component.button-icon-circular}</code>)은 40px에 위치합니다. Nike의 PDP 캐러셀 패들과 위시리스트 하트는 AAA 바로 아래에 있지만 AA보다 높은 40×40에 위치하며, 히트 타겟 패딩이 탭 가능한 영역을 48px+로 확장합니다. 필터 칩 알약은 높이가 40픽셀이고 패딩이 16픽셀입니다.</p>
 <h4 class="md-h4">축소 전략</h4>
 <ul>
-<li>**기본 탐색:** 데스크탑 중앙 클러스터 → 스우시 왼쪽에 있는 햄버거에 의해 트리거되는 모바일 서랍.</li>
-<li>**PLP 그리드:** 1023, 599 이하에서 3업 → 2업 → 1업; 모바일에서는 거터가 ``에서 ``로 떨어집니다.</li>
-<li>**필터 사이드바:** 220px 고정 → "필터 숨기기" 토글 → 모바일에서 캔버스 외부 전체 화면 필터 서랍.</li>
-<li>**스포츠 레일:** 데스크탑 가로 스크롤(최대 5개 표시) → 모바일 가로 스크롤(~1.5개 표시(다음 카드 엿보기 패턴)).</li>
-<li>**섹션 간격:** `` 48픽셀 데스크톱 → 32픽셀 태블릿 → 24픽셀 모바일을 사용하여 작은 화면에서 편집 리듬을 탄탄하게 유지합니다.</li>
-<li>**편집 캠페인 헤드라인:** 데스크톱 96px → 태블릿 64px → 모바일 48px, 줄 높이는 모든 크기에서 0.9로 유지됩니다.</li>
+<li><strong>기본 탐색:</strong> 데스크탑 중앙 클러스터 → 스우시 왼쪽에 있는 햄버거에 의해 트리거되는 모바일 서랍.</li>
+<li><strong>PLP 그리드:</strong> 1023, 599 이하에서 3업 → 2업 → 1업; 모바일에서는 거터가 <code>{spacing.sm}</code>에서 <code>{spacing.xs}</code>로 떨어집니다.</li>
+<li><strong>필터 사이드바:</strong> 220px 고정 → "필터 숨기기" 토글 → 모바일에서 캔버스 외부 전체 화면 필터 서랍.</li>
+<li><strong>스포츠 레일:</strong> 데스크탑 가로 스크롤(최대 5개 표시) → 모바일 가로 스크롤(~1.5개 표시(다음 카드 엿보기 패턴)).</li>
+<li><strong>섹션 간격:</strong> <code>{spacing.section}</code> 48픽셀 데스크톱 → 32픽셀 태블릿 → 24픽셀 모바일을 사용하여 작은 화면에서 편집 리듬을 탄탄하게 유지합니다.</li>
+<li><strong>편집 캠페인 헤드라인:</strong> 데스크톱 96px → 태블릿 64px → 모바일 48px, 줄 높이는 모든 크기에서 0.9로 유지됩니다.</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
 <ul>
@@ -585,19 +557,19 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성 요소에만 집중하세요. 머리말에서 YAML 항목을 가져와서 모든 속성이 해결되는지 확인하세요.</p>
-<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(``, ``, ``). 산문에서 색상 이름이나 반경을 바꾸어 표현하지 마십시오.</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md` 실행 — `broken-ref`, `contrast-ratio` 및 `orphaned-tokens` 경고 플래그는 자동으로 문제를 표시합니다.</p>
-<p>4. 새 변형을 별도의 구성요소 항목(`-active`, `-disabled`, `-focused`)으로 추가합니다. 산문 안에 묻어두지 마세요. Nike의 누름 상태(`scale(0.5) opacity 0.5`)는 의도적인 것이며 호버 스탠드인이 아닌 자체 항목이어야 합니다.</p>
-<p>5. 기본 본문은 ``입니다. 제품 이름 및 기본 탐색 링크를 보려면 ``에 도달하세요. 영웅 캠페인 잠금을 위해 ``을(를) 엄격하게 예약하세요.</p>
-<p>6. 뷰포트당 _``을 부족하게 유지합니다. 동일한 접힌 부분에 두 개 이상의 검은색 알약이나 블록이 나타나면 하나를 `` 또는 ``.</p>으로 중화합니다.
-<p>7. 새로운 구성 요소를 도입할 때 새로운 토큰을 추가하기 전에 기존 알약 + 플랫 카드 + 사진 온`` 어휘로 표현할 수 있는지 물어보세요. 시스템의 장점은 새로운 시스템이 거의 필요하지 않다는 것입니다.</p>
+<p>2. 구성요소 이름 및 토큰을 직접 참조하십시오(<code>{colors.ink}</code>, <code>{component.button-primary-active}</code>, <code>{rounded.lg}</code>). 산문에서 색상 이름이나 반경을 바꾸어 표현하지 마십시오.</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code> 실행 — <code>broken-ref</code>, <code>contrast-ratio</code> 및 <code>orphaned-tokens</code> 경고 플래그는 자동으로 문제를 표시합니다.</p>
+<p>4. 새 변형을 별도의 구성요소 항목(<code>-active</code>, <code>-disabled</code>, <code>-focused</code>)으로 추가합니다. 산문 안에 묻어두지 마세요. Nike의 누름 상태(<code>scale(0.5) opacity 0.5</code>)는 의도적인 것이며 호버 스탠드인이 아닌 자체 항목이어야 합니다.</p>
+<p>5. 기본 본문은 <code>{typography.body-md}</code>입니다. 제품 이름 및 기본 탐색 링크를 보려면 <code>{typography.body-strong}</code>에 도달하세요. 영웅 캠페인 잠금을 위해 <code>{typography.display-campaign}</code>을(를) 엄격하게 예약하세요.</p>
+<p>6. 뷰포트당 _<code>{colors.ink}</code>을 부족하게 유지합니다. 동일한 접힌 부분에 두 개 이상의 검은색 알약이나 블록이 나타나면 하나를 <code>{component.button-secondary}</code> 또는 <code>{component.button-outline-on-image}</code>.</p>으로 중화합니다.
+<p>7. 새로운 구성 요소를 도입할 때 새로운 토큰을 추가하기 전에 기존 알약 + 플랫 카드 + 사진 온<code>{colors.soft-cloud}</code> 어휘로 표현할 수 있는지 물어보세요. 시스템의 장점은 새로운 시스템이 거의 필요하지 않다는 것입니다.</p>
 <h3 class="md-h3">알려진 격차</h3>
 <ul>
-<li>**캡처되지 않은 모바일 스크린샷** — 위에 설명된 반응형 동작은 데스크톱 증거와 토큰에서 추출된 중단점 목록에서 Nike의 알려진 모바일 패턴(햄버거 서랍, 1-up 그리드, 헤드라인 축소)을 합성합니다.</li>
-<li>**호버 상태는 시스템 정책에 의해 문서화되지 않았습니다** — Nike의 CSS는 `--pds-color-element-hover` 및 `--pds-color-text-hover` 토큰을 사용하지만 여기에는 포함되지 않습니다.</li>
-<li>**지역 선택기 및 국가 확인 알약 쌍을 넘어서는 대화상자/모달 스타일** 캡처된 표면에서 확인할 수 없습니다. 가방, 위시리스트, 로그인 오버레이는 문서화되어 있지 않습니다.</li>
-<li>**결제, 가입 및 주소 양식에 대한 양식 필드 스타일**은 캡처된 화면에 표시되지 않습니다. 검색 알약만 문서화되어 있습니다.</li>
-<li>**가방 및 위시리스트** 아이콘 상태 변형(채워진 개수 배지)은 캡처된 페이지에 표시되지 않습니다.</li>
+<li><strong>캡처되지 않은 모바일 스크린샷</strong> — 위에 설명된 반응형 동작은 데스크톱 증거와 토큰에서 추출된 중단점 목록에서 Nike의 알려진 모바일 패턴(햄버거 서랍, 1-up 그리드, 헤드라인 축소)을 합성합니다.</li>
+<li><strong>호버 상태는 시스템 정책에 의해 문서화되지 않았습니다</strong> — Nike의 CSS는 <code>--pds-color-element-hover</code> 및 <code>--pds-color-text-hover</code> 토큰을 사용하지만 여기에는 포함되지 않습니다.</li>
+<li><strong>지역 선택기 및 국가 확인 알약 쌍을 넘어서는 대화상자/모달 스타일</strong> 캡처된 표면에서 확인할 수 없습니다. 가방, 위시리스트, 로그인 오버레이는 문서화되어 있지 않습니다.</li>
+<li><strong>결제, 가입 및 주소 양식에 대한 양식 필드 스타일</strong>은 캡처된 화면에 표시되지 않습니다. 검색 알약만 문서화되어 있습니다.</li>
+<li><strong>가방 및 위시리스트</strong> 아이콘 상태 변형(채워진 개수 배지)은 캡처된 페이지에 표시되지 않습니다.</li>
 </ul></div>
     
   </div>
@@ -608,17 +580,15 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Industry Context</h3>
     <p>In the landscape of modern digital products, Nike's design system stands out for its distinctive visual identity. Compared to peers, Nike invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
-    <h3 class="md-h3">Industry Context</h3>
-    <p>In the landscape of modern digital products, Nike's design system stands out for its distinctive visual identity. Compared to peers, Nike invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
-    <h3 class="md-h3">Industry Context</h3>
-    <p>In the landscape of modern digital products, Nike's design system stands out for its distinctive visual identity. Compared to peers, Nike invests more in establishing a recognizable brand presence through thoughtful design token systems. This approach signals maturity in how the organization thinks about design scalability — treating its visual language as an asset that requires documentation, guidelines, and governance.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/playstation">Playstation Design System</a></li>
     <li><a href="/ko/companies/wired">Wired Design System</a></li>
     <li><a href="/ko/companies/meta">Meta Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -641,8 +611,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Nike", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Nike에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Nikeへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -671,8 +641,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

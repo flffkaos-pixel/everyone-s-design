@@ -151,6 +151,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -212,8 +217,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">&larr; Back to all designs</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/theverge" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/theverge" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/theverge" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/theverge" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/theverge" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -231,7 +236,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>The Verge 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="The Verge&#x27;s 2024 redesign — near-black canvas (#131313), 107px Manuka display headlines, acid-mint (#3cffd0) and ultraviolet (#5200ff) hazard accents, StoryStream timeline feed with pill-cornered color-block tiles." data-ko="" data-ja=""></p>
+    <p class="desc-text" data-lang-content data-en="The Verge&#x27;s 2024 redesign — near-black canvas (#131313), 107px Manuka display headlines, acid-mint (#3cffd0) and ultraviolet (#5200ff) hazard accents, StoryStream timeline feed with pill-cornered color-block tiles." data-ko="The Verge의 2024년 재설계는 누군가 Condé Nast 매거진을 칩튠 사운드보드에 연결한 것 같은 느낌입니다. 캔버스는 거의 검정색(#131313)이고 헤드라인은 최대 107px의 마누카로 구성되었으며 전체 페이지는 애시드 민트 #3cffd0 및 자외선 #5200ff." data-ja="">The Verge의 2024년 재설계는 누군가 Condé Nast 매거진을 칩튠 사운드보드에 연결한 것 같은 느낌입니다. 캔버스는 거의 검정색(#131313)이고 헤드라인은 최대 107px의 마누카로 구성되었으며 전체 페이지는 애시드 민트 #3cffd0 및 자외선 #5200ff.</p>
   </div>
 </header>
 
@@ -295,7 +300,7 @@ footer a:hover{color:var(--text)}
 <li>모노 대문자 타임스탬프가 포함된 타임라인 "StoryStream" 피드</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
-<p>#131313을 모든 보기의 캔버스로 사용하세요. 영웅 헤드라인에는 60px 이상에서만 Manuka를 사용하세요. 모든 것을 반올림합니다: 카드의 경우 20px, 기능 카드의 경우 24px. 대문자 라벨에는 PolySans Mono를 사용하세요.</p></div>
+<h1 class="md-h1">131313을 모든 보기의 캔버스로 사용하세요. 영웅 헤드라인에는 60px 이상에서만 Manuka를 사용하세요. 모든 것을 반올림합니다: 카드의 경우 20px, 기능 카드의 경우 24px. 대문자 라벨에는 PolySans Mono를 사용하세요.</h1></div>
     
   </div>
 </section>
@@ -305,10 +310,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Practical Takeaways for Designers</h3>
     <p>Studying Theverge's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Theverge applies its tokens at <a href="https://theverge.com" target="_blank" rel="noopener noreferrer">theverge.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Theverge's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Theverge applies its tokens at <a href="https://theverge.com" target="_blank" rel="noopener noreferrer">theverge.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Theverge's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Theverge applies its tokens at <a href="https://theverge.com" target="_blank" rel="noopener noreferrer">theverge.com</a>.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/wired">Wired Design System</a></li>
@@ -316,7 +319,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ko/companies/nike">Nike Design System</a></li>
     <li><a href="/ko/companies/spotify">Spotify Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -341,8 +344,8 @@ const L10N = {
   ko: {"back":"&larr; 모든 디자인으로 돌아가기","color_palette":"컬러 팔레트","design_insights":"디자인 인사이트","typography":"타이포그래피","components":"컴포넌트","border_radius":"모서리 반경","design_philosophy":"디자인 철학","homepage_example":"홈페이지 예시","footer":"awesome-design-md 기반 &mdash; {count}개 디자인 시스템","features":"기능","sign_up":"무료 가입","explore":"탐색","learn_more":"자세히 알아보기","get_started":"시작하기","stats_users":"활성 사용자","stats_uptime":"가동률","products":"제품","articles":"기사","read_more":"더 읽기","spotlight":"스포트라이트"},
   ja: {"back":"&larr; すべてのデザインに戻る","color_palette":"カラーパレット","design_insights":"デザインインサイト","typography":"タイポグラフィ","components":"コンポーネント","border_radius":"ボーダー半径","design_philosophy":"デザイン哲学","homepage_example":"ホームページ例","footer":"awesome-design-md ベース &mdash; {count}のデザインシステム","features":"機能","sign_up":"無料登録","explore":"探索","learn_more":"詳細を見る","get_started":"始める","stats_users":"アクティブユーザー","stats_uptime":"稼働時間","products":"製品","articles":"記事","read_more":"続きを読む","spotlight":"スポットライト"}
 };
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -365,8 +368,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

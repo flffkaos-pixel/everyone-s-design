@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -208,8 +213,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-left"><a href="/ko/" data-lang="back">← 모든 디자인으로 돌아가기</a></div>
   <div class="lang-right">
     <div class="lang-selector">
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/superhuman" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/superhuman" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ko/companies/superhuman" hreflang="ko">한국어</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/superhuman" hreflang="en">English</a>
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/superhuman" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Superhuman 디자인 시스템</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Superhumon&#x27;s design language — a fast-email productivity brand split between an editorial dark hero (deep indigo navy with violet-sky atmospheric backdrop and a portrait subject) and a quiet white content body with off-warm-grey ink. The system uses a single proprietary variable display sans, heavy weight 460–540 with tight tracking, and a deep-teal closing CTA band t" data-ko="Superhuman의 디자인 언어에 대한 영감을 받은 해석 — 편집용 어두운 영웅(보랏빛 하늘 분위기의 배경과 인물 피사체가 있는 짙은 남색 남색)과 따뜻한 회색 잉크가 있는 조용한 흰색 콘텐츠 본체로 분할된 빠른 이메일 생산성 브랜드입니다. 이 시스템은 독점적인 단일 가변 디스플레이 산세, 타이트한 트래킹 기능을 갖춘 무거운 무게의 460-540, 따뜻하고 어두운 막간으로 남색/흰색 리듬을 깨는 청록색 클로징 CTA 밴드를 사용합니다. 버튼은 촘촘하고 둥근 직사각형이며 가격은 냉정하고 밀도가 높으며 브랜드는 SaaS 앱이라기보다는 고급 뉴스레터에 더 가깝습니다." data-ja="スーパーヒューモンのデザイン言語をインスピレーションを得て解釈したものです。このブランドは、編集用のダーク ヒーロー (紫色の空の雰囲気を背景にした深いインディゴ ネイビーとポートレートの被写体) と、オフウォーム グレーのインクを使用した静かな白のコンテンツ本体に分かれています。このシステムは、単一の独自の可変ディスプレイを使用しており、タイトなトラッキングを備えた重量級 460 ～ 540 と、温かみのある暗い間奏でインディゴ/白のリズムを打ち破る深い青緑のクローズ CTA バンドを使用しています。ボタンは丸みを帯びたタイトな長方形で、価格設定は地味で緻密で、このブランドは SaaS アプリというよりもハイエンドのニュースレターに似ています。">Superhuman의 디자인 언어에 대한 영감을 받은 해석 — 편집용 어두운 영웅(보랏빛 하늘 분위기의 배경과 인물 피사체가 있는 짙은 남색 남색)과 따뜻한 회색 잉크가 있는 조용한 흰색 콘텐츠 본체로 분할된 빠른 이메일 생산성 브랜드입니다. 이 시스템은 독점적인 단일 가변 디스플레이 산세, 타이트한 트래킹 기능을 갖춘 무거운 무게의 460-540, 따뜻하고 어두운 막간으로 남색/흰색 리듬을 깨는 청록색 클로징 CTA 밴드를 사용합니다. 버튼은 촘촘하고 둥근 직사각형이며 가격은 냉정하고 밀도가 높으며 브랜드는 SaaS 앱이라기보다는 고급 뉴스레터에 더 가깝습니다.</p>
+    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Superhumon&#x27;s design language — a fast-email productivity brand split between an editorial dark hero (deep indigo navy with violet-sky atmospheric backdrop and a portrait subject) and a quiet white content body with off-warm-grey ink." data-ko="Superhuman의 디자인 언어에 대한 영감을 받은 해석 — 편집용 어두운 영웅(보랏빛 하늘 분위기의 배경과 인물 피사체가 있는 짙은 남색 남색)과 따뜻한 회색 잉크가 있는 조용한 흰색 콘텐츠 본체로 분할된 빠른 이메일 생산성 브랜드입니다. 이 시스템은 독점적인 단일 가변 디스플레이 산세, 타이트한 트래킹 기능을 갖춘 무거운 무게의 460-540, 따뜻하고 어두운 막간으로 남색/흰색 리듬을 깨는 청록색 클로징 CTA 밴드를 사용합니다. 버튼은 촘촘하고 둥근 직사각형이며 가격은 냉정하고 밀도가 높으며 브랜드는 SaaS 앱이라기보다는 고급 뉴스레터에 더 가깝습니다." data-ja="スーパーヒューモンのデザイン言語をインスピレーションを得て解釈したものです。このブランドは、編集用のダーク ヒーロー (紫色の空の雰囲気を背景にした深いインディゴ ネイビーとポートレートの被写体) と、オフウォーム グレーのインクを使用した静かな白のコンテンツ本体に分かれています。このシステムは、単一の独自の可変ディスプレイを使用しており、タイトなトラッキングを備えた重量級 460 ～ 540 と、温かみのある暗い間奏でインディゴ/白のリズムを打ち破る深い青緑のクローズ CTA バンドを使用しています。ボタンは丸みを帯びたタイトな長方形で、価格設定は地味で緻密で、このブランドは SaaS アプリというよりもハイエンドのニュースレターに似ています。">Superhuman의 디자인 언어에 대한 영감을 받은 해석 — 편집용 어두운 영웅(보랏빛 하늘 분위기의 배경과 인물 피사체가 있는 짙은 남색 남색)과 따뜻한 회색 잉크가 있는 조용한 흰색 콘텐츠 본체로 분할된 빠른 이메일 생산성 브랜드입니다. 이 시스템은 독점적인 단일 가변 디스플레이 산세, 타이트한 트래킹 기능을 갖춘 무거운 무게의 460-540, 따뜻하고 어두운 막간으로 남색/흰색 리듬을 깨는 청록색 클로징 CTA 밴드를 사용합니다. 버튼은 촘촘하고 둥근 직사각형이며 가격은 냉정하고 밀도가 높으며 브랜드는 SaaS 앱이라기보다는 고급 뉴스레터에 더 가깝습니다.</p>
   </div>
 </header>
 
@@ -279,80 +284,67 @@ footer a:hover{color:var(--text)}
   <div class="body-section" data-lang-body>
     
     <div data-lang-body-ko><h3 class="md-h3">개요</h3>
-<p>Superhumon의 마케팅 페이지는 편집의 어두운 영역에서 열립니다. 짙은 남색 ``(``) 캔버스에 부드러운 보라색과 하늘의 분위기를 배경으로 반쯤 흐릿한 인물 피사체(흔히 프레임에서 벗어난 모습을 보고 황혼에 사진을 찍는 사람)가 덧씌워져 있습니다. 헤드라인은 네거티브 추적을 사용하여 ``(64px/가중치 540의 Super Sans VF)로 렌더링되며 남색 위에 흰색으로 설정됩니다. 하나의 둥근 직사각형 CTA 버튼이 각 밴드를 고정합니다. 절대로 두 개가 아니고 세 개가 아닙니다.</p>
-<p>모든 페이지의 본문이 흰색으로 전환됩니다. ``(``)이 영웅 아래를 차지하며 체형은 ``(`` — 약간 따뜻한 짙은 회색, 절대 순수한 검정색이 아님)이며 특징 행은 흰색과 ``(거의 색조가 없는 황백색)을 번갈아 가며 나타납니다. 가격 책정 계층은 이 흰색 표면에 있습니다. 추천 계층은 인디고 네이비로 전환되어 브랜드의 이진 극성을 완성합니다.</p>
-<p>모든 페이지는 **짙은 청록색 CTA 밴드**(`` — ``)로 닫힙니다. 청록색은 단일 유채색 막간입니다. 풍부하고 거의 검은색에 가까운 녹색-파랑으로, 남색/흰색 전용 페이지를 분리합니다. 청록색 띠에는 항상 단일 흰색 알약 버튼과 쌍을 이루는 ``의 닫는 CTA가 포함됩니다.</p>
-<p>Typography는 독점적인 가변 디스플레이 산세인 **Super Sans VF**를 특이한 중간 가중치(460, 540, 600)로 실행합니다. 가변 축을 통해 브랜드는 일반적인 400/500/700 SaaS 저울보다 더 따뜻하고 인간적인 것으로 읽히는 정확한 하위 기본 가중치를 선택할 수 있습니다. 디스플레이 크기는 크기에 따라 -1.32px ~ -0.315px의 음수 문자 간격을 사용합니다. 줄 높이가 비정상적으로 빡빡합니다(48px 디스플레이에서 0.96).</p>
-<p>**주요 특성:**</p>
+<p>Superhumon의 마케팅 페이지는 편집의 어두운 영역에서 열립니다. 짙은 남색 <code>{colors.primary}</code>(<code>#1b1938</code>) 캔버스에 부드러운 보라색과 하늘의 분위기를 배경으로 반쯤 흐릿한 인물 피사체(흔히 프레임에서 벗어난 모습을 보고 황혼에 사진을 찍는 사람)가 덧씌워져 있습니다. 헤드라인은 네거티브 추적을 사용하여 <code>{typography.display-xxl}</code>(64px/가중치 540의 Super Sans VF)로 렌더링되며 남색 위에 흰색으로 설정됩니다. 하나의 둥근 직사각형 CTA 버튼이 각 밴드를 고정합니다. 절대로 두 개가 아니고 세 개가 아닙니다.</p>
+<p>모든 페이지의 본문이 흰색으로 전환됩니다. <code>{colors.canvas}</code>(<code>#ffffff</code>)이 영웅 아래를 차지하며 체형은 <code>{colors.ink}</code>(<code>#292827</code> — 약간 따뜻한 짙은 회색, 절대 순수한 검정색이 아님)이며 특징 행은 흰색과 <code>{colors.canvas-soft}</code>(거의 색조가 없는 황백색)을 번갈아 가며 나타납니다. 가격 책정 계층은 이 흰색 표면에 있습니다. 추천 계층은 인디고 네이비로 전환되어 브랜드의 이진 극성을 완성합니다.</p>
+<p>모든 페이지는 <strong>짙은 청록색 CTA 밴드</strong>(<code>{colors.surface-teal-deep}</code> — <code>#0e3030</code>)로 닫힙니다. 청록색은 단일 유채색 막간입니다. 풍부하고 거의 검은색에 가까운 녹색-파랑으로, 남색/흰색 전용 페이지를 분리합니다. 청록색 띠에는 항상 단일 흰색 알약 버튼과 쌍을 이루는 <code>{typography.display-lg}</code>의 닫는 CTA가 포함됩니다.</p>
+<p>Typography는 독점적인 가변 디스플레이 산세인 <strong>Super Sans VF</strong>를 특이한 중간 가중치(460, 540, 600)로 실행합니다. 가변 축을 통해 브랜드는 일반적인 400/500/700 SaaS 저울보다 더 따뜻하고 인간적인 것으로 읽히는 정확한 하위 기본 가중치를 선택할 수 있습니다. 디스플레이 크기는 크기에 따라 -1.32px ~ -0.315px의 음수 문자 간격을 사용합니다. 줄 높이가 비정상적으로 빡빡합니다(48px 디스플레이에서 0.96).</p>
+<p><strong>주요 특성:</strong></p>
 <ul>
-<li>3-캔버스 시스템: 히어로를 위한 인디고 네이비(``), 바디를 위한 흰색(``), 클로징 CTA를 위한 딥 청록색(``).</li>
+<li>3-캔버스 시스템: 히어로를 위한 인디고 네이비(<code>{colors.primary}</code>), 바디를 위한 흰색(<code>{colors.canvas}</code>), 클로징 CTA를 위한 딥 청록색(<code>{colors.surface-teal-deep}</code>).</li>
 <li>보랏빛 하늘을 배경으로 한 주인공의 반 출혈 인물 피사체 - 브랜드는 프레임을 벗어난 사람을 반복적인 시각적 요소로 사용합니다.</li>
 <li>밴드당 단일 CTA; 마케팅 페이지는 결코 활동을 붐비지 않습니다.</li>
 <li>기본 이하 가중치(460, 540, 600)의 Super Sans VF — 브랜드의 따뜻함을 상징하는 타이포그래피입니다.</li>
 <li>디스플레이 크기에 대한 엄격한 줄 높이(0.96) - 편집 밀도로 수직 압축.</li>
-<li>따뜻한 회색 바디 잉크(``) - 절대 순수한 검정색이 아닙니다. 브랜드의 조용한 따뜻함.</li>
-<li>연한 보라색의 알약 모양의 영웅 CTA(``); 둥근 직사각형 CTA는 다른 모든 곳에서 사용됩니다.</li>
+<li>따뜻한 회색 바디 잉크(<code>#292827</code>) - 절대 순수한 검정색이 아닙니다. 브랜드의 조용한 따뜻함.</li>
+<li>연한 보라색의 알약 모양의 영웅 CTA(<code>{colors.surface-violet-soft}</code>); 둥근 직사각형 CTA는 다른 모든 곳에서 사용됩니다.</li>
 </ul>
 <h3 class="md-h3">색상</h3>
-<p>> **소스 페이지:** 홈(`/`), `/products/go-ai-assistant`, `/contact-sales`, `/plans`.</p>
+<p>> <strong>소스 페이지:</strong> 홈(<code>/</code>), <code>/products/go-ai-assistant</code>, <code>/contact-sales</code>, <code>/plans</code>.</p>
 <h4 class="md-h4">브랜드 및 액센트</h4>
 <ul>
-<li>**기본 인디고 네이비** (`` — ``): 브랜드의 기본 표면 및 CTA 색상입니다. 히어로 캔버스, 채워진 둥근 직사각형 버튼, 추천 가격 등급.</li>
-<li>**인디고 딥**(`` — ``): 프레스 상태 리프트/히어로 그래디언트 스톱에 사용되는 더 깊은 네이비.</li>
-<li>**소프트 표면 바이올렛**(`` — ``): 인디고 캔버스 위의 히어로 알약 버튼 채우기 - 옅은 보라색. 분위기 있는 배경에도 나타납니다.</li>
-<li>**깊은 청록색 표면**(`` — ``): 시그니처 클로징-CTA 밴드 색상입니다. 진한 녹색-파랑, 거의 검은색.</li>
-<li>**표면 청록색 미드**(`` — ``): 밴드 내부에 중첩된 크롬을 위해 약간 들어 올려진 청록색.</li>
+<li><strong>기본 인디고 네이비</strong> (<code>{colors.primary}</code> — <code>#1b1938</code>): 브랜드의 기본 표면 및 CTA 색상입니다. 히어로 캔버스, 채워진 둥근 직사각형 버튼, 추천 가격 등급.</li>
+<li><strong>인디고 딥</strong>(<code>{colors.primary-deep}</code> — <code>#0e0c1f</code>): 프레스 상태 리프트/히어로 그래디언트 스톱에 사용되는 더 깊은 네이비.</li>
+<li><strong>소프트 표면 바이올렛</strong>(<code>{colors.surface-violet-soft}</code> — <code>#c9b4fa</code>): 인디고 캔버스 위의 히어로 알약 버튼 채우기 - 옅은 보라색. 분위기 있는 배경에도 나타납니다.</li>
+<li><strong>깊은 청록색 표면</strong>(<code>{colors.surface-teal-deep}</code> — <code>#0e3030</code>): 시그니처 클로징-CTA 밴드 색상입니다. 진한 녹색-파랑, 거의 검은색.</li>
+<li><strong>표면 청록색 미드</strong>(<code>{colors.surface-teal-mid}</code> — <code>#155555</code>): 밴드 내부에 중첩된 크롬을 위해 약간 들어 올려진 청록색.</li>
 </ul>
 <h4 class="md-h4">표면</h4>
 <ul>
-<li>**캔버스** (`` — ``): 기본 본문 배경.</li>
-<li>**캔버스 소프트**(`` — ``): 교대 기능 행 밴드에 적합한 거의 따뜻한 황백색입니다.</li>
-<li>**가는 선** (`` — ``): 1px 테두리, 약간 따뜻한 회색.</li>
-<li>**어두운 헤어라인**(`` — ``): 어두운 표면에 1px 테두리.</li>
+<li><strong>캔버스</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): 기본 본문 배경.</li>
+<li><strong>캔버스 소프트</strong>(<code>{colors.canvas-soft}</code> — <code>#fafaf8</code>): 교대 기능 행 밴드에 적합한 거의 따뜻한 황백색입니다.</li>
+<li><strong>가는 선</strong> (<code>{colors.hairline}</code> — <code>#e8e4dd</code>): 1px 테두리, 약간 따뜻한 회색.</li>
+<li><strong>어두운 헤어라인</strong>(<code>{colors.hairline-dark}</code> — <code>#3f3a52</code>): 어두운 표면에 1px 테두리.</li>
 </ul>
 <h4 class="md-h4">텍스트</h4>
 <ul>
-<li>**잉크** (`` — ``): 기본 본문 텍스트입니다. 따뜻한 짙은 회색, 결코 순수한 검정색이 아닙니다.</li>
-<li>**잉크 음소거**(`` — ``): 보조 텍스트, 캡션.</li>
-<li>**잉크 희미함**(`` — ``): 3차/비활성화된 텍스트.</li>
-<li>**기본**(`` — ``): 진한 남색/청록색 표면의 텍스트.</li>
-<li>**어두운 음소거 시**(`` — 반투명 흰색): 어두운 곳의 보조 텍스트.</li>
-<li>**어둡고 희미한 부분**(`` — 반투명 흰색): 어두운 부분의 3차 텍스트.</li>
+<li><strong>잉크</strong> (<code>{colors.ink}</code> — <code>#292827</code>): 기본 본문 텍스트입니다. 따뜻한 짙은 회색, 결코 순수한 검정색이 아닙니다.</li>
+<li><strong>잉크 음소거</strong>(<code>{colors.ink-mute}</code> — <code>#73706d</code>): 보조 텍스트, 캡션.</li>
+<li><strong>잉크 희미함</strong>(<code>{colors.ink-faint}</code> — <code>#9a9794</code>): 3차/비활성화된 텍스트.</li>
+<li><strong>기본</strong>(<code>{colors.on-primary}</code> — <code>#ffffff</code>): 진한 남색/청록색 표면의 텍스트.</li>
+<li><strong>어두운 음소거 시</strong>(<code>{colors.on-dark-mute}</code> — 반투명 흰색): 어두운 곳의 보조 텍스트.</li>
+<li><strong>어둡고 희미한 부분</strong>(<code>{colors.on-dark-faint}</code> — 반투명 흰색): 어두운 부분의 3차 텍스트.</li>
 </ul>
 <h3 class="md-h3">타이포그래피</h3>
 <h4 class="md-h4">글꼴군</h4>
-<p>디스플레이 및 UI 계층은 독점 변수 sans인 **Super Sans VF**입니다(브랜드에서는 하위 기본값 460/540/600 가중치를 사용함). 대체 체인은 시스템 글꼴 스택입니다.</p>
-<p>대체를 위해서는 가중치 460/540/600의 **Inter Variable**(오픈 소스)을 사용하세요. Inter의 변수 축은 Super Sans VF의 동작과 거의 일치합니다. 400/500/600의 고정 가중치 Inter를 피하세요. 브랜드는 특별히 중간 가중치를 선택합니다.</p>
+<p>디스플레이 및 UI 계층은 독점 변수 sans인 <strong>Super Sans VF</strong>입니다(브랜드에서는 하위 기본값 460/540/600 가중치를 사용함). 대체 체인은 시스템 글꼴 스택입니다.</p>
+<p>대체를 위해서는 가중치 460/540/600의 <strong>Inter Variable</strong>(오픈 소스)을 사용하세요. Inter의 변수 축은 Super Sans VF의 동작과 거의 일치합니다. 400/500/600의 고정 가중치 Inter를 피하세요. 브랜드는 특별히 중간 가중치를 선택합니다.</p>
 <h4 class="md-h4">계층</h4>
-<p>| 토큰 | 사이즈 | 무게 | 라인 높이 | 문자 간격 | |</p> 사용
-<p>|---|---|---|---|---|---|</p>
-<p>| _`` | 64px | 540 | 0.96 | 0 | 영웅 헤드라인 |</p>
-<p>| _`` | 48px | 460 | 0.96 | -1.32px | 밝은 표면의 섹션 오프너 |</p>
-<p>| _`` | 28px | 540 | 1.14 | -0.63px | 하위 섹션/특집 제목 |</p>
-<p>| _`` | 22px | 460 | 1.1 | -0.315px | 카드 제목 |</p>
-<p>| _`` | 20픽셀 | 460 | 1.2 | -0.4px | 콤팩트 카드 제목 |</p>
-<p>| _`` | 18px | 540 | 1.5 | -0.135px | 마케팅 담당자 |</p>
-<p>| _`` | 16px | 460 | 1.5 | 0 | 기본 UI 본문 |</p>
-<p>| _`` | 18.72px | 700 | 1.5 | 0 | 강조된 본문 |</p>
-<p>| _`` | 16px | 700 | 1.0 | 0 | 둥근 직사각형 버튼 라벨 |</p>
-<p>| _`` | 14px | 600 | 1.0 | 0 | 컴팩트 버튼 라벨 |</p>
-<p>| _`` | 14px | 460 | 1.4 | 0 | 도우미, 각주 |</p>
-<p>| _`` | 12px | 540 | 1.4 | 0 | 알약 라벨, 작은 글씨 |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>사이즈</th><th>무게</th><th>라인 높이</th><th>문자 간격</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{typography.display-xxl}</code></td><td>64px</td><td>540</td><td>0.96</td><td>0</td><td>영웅 헤드라인</td></tr><tr><td>_<code>{typography.display-xl}</code></td><td>48px</td><td>460</td><td>0.96</td><td>-1.32px</td><td>밝은 표면의 섹션 오프너</td></tr><tr><td>_<code>{typography.display-lg}</code></td><td>28px</td><td>540</td><td>1.14</td><td>-0.63px</td><td>하위 섹션/특집 제목</td></tr><tr><td>_<code>{typography.display-md}</code></td><td>22px</td><td>460</td><td>1.1</td><td>-0.315px</td><td>카드 제목</td></tr><tr><td>_<code>{typography.heading-lg}</code></td><td>20픽셀</td><td>460</td><td>1.2</td><td>-0.4px</td><td>콤팩트 카드 제목</td></tr><tr><td>_<code>{typography.body-lg}</code></td><td>18px</td><td>540</td><td>1.5</td><td>-0.135px</td><td>마케팅 담당자</td></tr><tr><td>_<code>{typography.body-md}</code></td><td>16px</td><td>460</td><td>1.5</td><td>0</td><td>기본 UI 본문</td></tr><tr><td>_<code>{typography.body-strong}</code></td><td>18.72px</td><td>700</td><td>1.5</td><td>0</td><td>강조된 본문</td></tr><tr><td>_<code>{typography.button-md}</code></td><td>16px</td><td>700</td><td>1.0</td><td>0</td><td>둥근 직사각형 버튼 라벨</td></tr><tr><td>_<code>{typography.button-cap}</code></td><td>14px</td><td>600</td><td>1.0</td><td>0</td><td>컴팩트 버튼 라벨</td></tr><tr><td>_<code>{typography.caption}</code></td><td>14px</td><td>460</td><td>1.4</td><td>0</td><td>도우미, 각주</td></tr><tr><td>_<code>{typography.micro}</code></td><td>12px</td><td>540</td><td>1.4</td><td>0</td><td>알약 라벨, 작은 글씨</td></tr></tbody></table>
 <h4 class="md-h4">원칙</h4>
 <ul>
-<li>**하위 기본 가중치.** 브랜드는 400/500/700 대신 460/540/600을 선택합니다. 이는 기본 SaaS 시스템과 구별되는 서체의 조용한 따뜻함입니다.</li>
-<li>**디스플레이 행간이 빡빡합니다.** 48~64px 디스플레이에서 0.96 - 유형 스택이 비정상적으로 컴팩트합니다.</li>
-<li>**디스플레이 크기에 대한 음수 추적.** 비례적으로 48px 배율에서 -1.32px — 가변 문자 형식을 편집 밀도에 맞게 조입니다.</li>
+<li><strong>하위 기본 가중치.</strong> 브랜드는 400/500/700 대신 460/540/600을 선택합니다. 이는 기본 SaaS 시스템과 구별되는 서체의 조용한 따뜻함입니다.</li>
+<li><strong>디스플레이 행간이 빡빡합니다.</strong> 48~64px 디스플레이에서 0.96 - 유형 스택이 비정상적으로 컴팩트합니다.</li>
+<li><strong>디스플레이 크기에 대한 음수 추적.</strong> 비례적으로 48px 배율에서 -1.32px — 가변 문자 형식을 편집 밀도에 맞게 조입니다.</li>
 </ul>
 <h4 class="md-h4">글꼴 대체에 대한 참고사항</h4>
-<p>**Inter Variable**(Google Fonts를 통한 오픈 소스)이 권장되는 대체품입니다. 디스플레이에는 `font-variation-settings: "wght" 540`, 본문에는 460을 설정합니다. Inter의 가변 축이 일치합니다. 고정 가중치 Inter를 피하세요. 그 사이의 무게는 브랜드의 시그니처입니다.</p>
+<p><strong>Inter Variable</strong>(Google Fonts를 통한 오픈 소스)이 권장되는 대체품입니다. 디스플레이에는 <code>font-variation-settings: &quot;wght&quot; 540</code>, 본문에는 460을 설정합니다. Inter의 가변 축이 일치합니다. 고정 가중치 Inter를 피하세요. 그 사이의 무게는 브랜드의 시그니처입니다.</p>
 <h3 class="md-h3">레이아웃</h3>
 <h4 class="md-h4">간격 시스템</h4>
 <ul>
-<li>**기본 단위**: 8px(세밀한 작업을 위한 2/4/12 하위 토큰 포함).</li>
-<li>**토큰**: `` 2px · `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 64px.</li>
-<li>**섹션 패딩**: 대부분의 섹션에서 64~96픽셀; 닫는 청록색 밴드는 편집 가중치로 96~128px를 사용합니다.</li>
-<li>**카드 내부 패딩**: 가격 카드의 경우 32px; 교대 기능 행의 24px.</li>
+<li><strong>기본 단위</strong>: 8px(세밀한 작업을 위한 2/4/12 하위 토큰 포함).</li>
+<li><strong>토큰</strong>: <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 24px · <code>{spacing.xxl}</code> 32px · <code>{spacing.huge}</code> 64px.</li>
+<li><strong>섹션 패딩</strong>: 대부분의 섹션에서 64~96픽셀; 닫는 청록색 밴드는 편집 가중치로 96~128px를 사용합니다.</li>
+<li><strong>카드 내부 패딩</strong>: 가격 카드의 경우 32px; 교대 기능 행의 24px.</li>
 </ul>
 <h4 class="md-h4">그리드 및 컨테이너</h4>
 <ul>
@@ -363,95 +355,83 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">공백 철학</h4>
 <p>이 브랜드는 어두운 영웅과 흰색 본문이라는 두 극성 모두에 넉넉한 편집 공백을 사용합니다. 섹션 간격은 96px에 가까워지는 경향이 있습니다. 청록색 마감 밴드는 최대 128px의 수직 공기를 흡수합니다. 공백 자체는 브랜드의 "고려된 느린 템포" 느낌의 일부입니다.</p>
 <h3 class="md-h3">고도 및 깊이</h3>
-<p>| 레벨 | 치료 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| 0 | 플랫 | 기본 표면 |</p>
-<p>| 1 | _`box-shadow: 0 1px 3px rgba(0,0,0,0.08)` | 미묘한 카드 리프트 |</p>
-<p>| 2 | _`box-shadow: 0 8px 24px rgba(0,0,0,0.12)` | 부동 패널, 모달 |</p>
-<p>| 3 | 분위기 있는 배경(남색 위에 보라색 하늘) | 영웅의 깊이 중간 |</p>
+<table class="md-table"><thead><tr><th>레벨</th><th>치료</th><th>사용</th></tr></thead><tbody><tr><td>0</td><td>플랫</td><td>기본 표면</td></tr><tr><td>1</td><td>_<code>box-shadow: 0 1px 3px rgba(0,0,0,0.08)</code></td><td>미묘한 카드 리프트</td></tr><tr><td>2</td><td>_<code>box-shadow: 0 8px 24px rgba(0,0,0,0.12)</code></td><td>부동 패널, 모달</td></tr><tr><td>3</td><td>분위기 있는 배경(남색 위에 보라색 하늘)</td><td>영웅의 깊이 중간</td></tr></tbody></table>
 <h4 class="md-h4">장식적 깊이</h4>
-<p>영웅의 깊이는 **보라색 하늘 분위기 있는 배경**입니다. 즉, 인물 피사체 뒤에 있는 부드러운 남색에서 보라색에서 하늘색까지의 방사형 워시입니다. CSS 방사형 그래디언트 또는 큰 배경 이미지로 구현됩니다. 영웅 아래에는 깊이가 최소화됩니다. 흰색 캔버스는 평평합니다.</p>
+<p>영웅의 깊이는 <strong>보라색 하늘 분위기 있는 배경</strong>입니다. 즉, 인물 피사체 뒤에 있는 부드러운 남색에서 보라색에서 하늘색까지의 방사형 워시입니다. CSS 방사형 그래디언트 또는 큰 배경 이미지로 구현됩니다. 영웅 아래에는 깊이가 최소화됩니다. 흰색 캔버스는 평평합니다.</p>
 <h3 class="md-h3">도형</h3>
 <h4 class="md-h4">경계 반경 배율</h4>
-<p>| 토큰 | 가치 | |</p> 사용
-<p>|---|---|---|</p>
-<p>| _`` | 4픽셀 | 헤어라인 태그 |</p>
-<p>| _`` | 6픽셀 | 양식 입력 |</p>
-<p>| _`` | 8픽셀 | 버튼(브랜드의 시그니처 버튼 모양 — 둥근 직사각형, 알약 없음) |</p>
-<p>| _`` | 12px | 가격 카드, 기능 카드 |</p>
-<p>| _`` | 16px | 모달 대화상자, 대형 기능 카드 |</p>
-<p>| _`` | 9999px | 기능 행의 알약 탭, 히어로 CTA |</p>
+<table class="md-table"><thead><tr><th>토큰</th><th>가치</th><th>사용</th></tr></thead><tbody><tr><td>_<code>{rounded.xs}</code></td><td>4픽셀</td><td>헤어라인 태그</td></tr><tr><td>_<code>{rounded.sm}</code></td><td>6픽셀</td><td>양식 입력</td></tr><tr><td>_<code>{rounded.md}</code></td><td>8픽셀</td><td>버튼(브랜드의 시그니처 버튼 모양 — 둥근 직사각형, 알약 없음)</td></tr><tr><td>_<code>{rounded.lg}</code></td><td>12px</td><td>가격 카드, 기능 카드</td></tr><tr><td>_<code>{rounded.xl}</code></td><td>16px</td><td>모달 대화상자, 대형 기능 카드</td></tr><tr><td>_<code>{rounded.full}</code></td><td>9999px</td><td>기능 행의 알약 탭, 히어로 CTA</td></tr></tbody></table>
 <h4 class="md-h4">사진 기하학</h4>
-<p>영웅은 **반혈 인물 피사체**를 사용합니다. 즉, 황혼 무렵에 사진을 찍고 프레임을 벗어난 사람이 영웅의 오른쪽 절반을 차지하고 있습니다. 초상화는 수직으로 가장자리에서 가장자리까지 확장되고 수평으로 캔버스 중간에서 멈춥니다. 유형은 왼쪽에 있습니다. 다른 사진은 드뭅니다. 제품 UI 모형은 대부분의 다른 설명 요구 사항을 처리합니다.</p>
+<p>영웅은 <strong>반혈 인물 피사체</strong>를 사용합니다. 즉, 황혼 무렵에 사진을 찍고 프레임을 벗어난 사람이 영웅의 오른쪽 절반을 차지하고 있습니다. 초상화는 수직으로 가장자리에서 가장자리까지 확장되고 수평으로 캔버스 중간에서 멈춥니다. 유형은 왼쪽에 있습니다. 다른 사진은 드뭅니다. 제품 UI 모형은 대부분의 다른 설명 요구 사항을 처리합니다.</p>
 <h3 class="md-h3">구성요소</h3>
 <h4 class="md-h4">버튼</h4>
-<p>**`button-primary-dark`** — 흰색 표면의 주요 둥근 직사각형 CTA.</p>
+<p><strong><code>button-primary-dark</code></strong> — 흰색 표면의 주요 둥근 직사각형 CTA.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(12px 20px), 반올림 `` 8px.</li>
-<li>누른 상태 `button-primary-dark-pressed`는 ``로 전환됩니다.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 유형 <code>{typography.button-md}</code>, 패딩 <code>{spacing.md} {spacing.xl}</code>(12px 20px), 반올림 <code>{rounded.md}</code> 8px.</li>
+<li>누른 상태 <code>button-primary-dark-pressed</code>는 <code>{colors.primary-deep}</code>로 전환됩니다.</li>
 </ul>
-<p>**`button-on-dark-pill`** — 옅은 보라색 알약 모양의 히어로 CTA.</p>
+<p><strong><code>button-on-dark-pill</code></strong> — 옅은 보라색 알약 모양의 히어로 CTA.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 동일한 타이포그래피, 패딩 12px 20px, 둥근 ``. 알약 모양은 영웅에게만 나타납니다. 본문 CTA는 둥근 직사각형을 사용합니다.</li>
+<li>배경 <code>{colors.surface-violet-soft}</code>, 텍스트 <code>{colors.primary}</code>, 동일한 타이포그래피, 패딩 12px 20px, 둥근 <code>{rounded.full}</code>. 알약 모양은 영웅에게만 나타납니다. 본문 CTA는 둥근 직사각형을 사용합니다.</li>
 </ul>
-<p>**`button-secondary-outline`** — 흰색의 윤곽선 대체.</p>
+<p><strong><code>button-secondary-outline</code></strong> — 흰색의 윤곽선 대체.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 1px 실선 `` 테두리, `button-primary-dark`과 동일한 모양.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 1px 실선 <code>{colors.hairline-dark}</code> 테두리, <code>button-primary-dark</code>과 동일한 모양.</li>
 </ul>
-<p>**`button-on-teal`** — 닫는 청록색 밴드 내부의 CTA.</p>
+<p><strong><code>button-on-teal</code></strong> — 닫는 청록색 밴드 내부의 CTA.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 둥근 직사각형, 동일한 타이포그래피.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.surface-teal-deep}</code>, 둥근 직사각형, 동일한 타이포그래피.</li>
 </ul>
 <h4 class="md-h4">카드 및 용기</h4>
-<p>**`card-feature-light`** — 흰색 기능 카드.</p>
+<p><strong><code>card-feature-light</code></strong> — 흰색 기능 카드.</p>
 <ul>
-<li>배경 ``, 패딩 ``, 둥근 ``, 1px `` 테두리.</li>
+<li>배경 <code>{colors.canvas}</code>, 패딩 <code>{spacing.xxl}</code>, 둥근 <code>{rounded.lg}</code>, 1px <code>{colors.hairline}</code> 테두리.</li>
 </ul>
-<p>**`card-pricing`** — 표준 가격 등급 카드.</p>
+<p><strong><code>card-pricing</code></strong> — 표준 가격 등급 카드.</p>
 <ul>
-<li>배경 ``, 패딩 ``, 둥근 ``, 1px `` 테두리.</li>
+<li>배경 <code>{colors.canvas}</code>, 패딩 <code>{spacing.xxl}</code>, 둥근 <code>{rounded.lg}</code>, 1px <code>{colors.hairline}</code> 테두리.</li>
 </ul>
-<p>**`card-pricing-featured`** — 반전된 인디고 기능 계층.</p>
+<p><strong><code>card-pricing-featured</code></strong> — 반전된 인디고 기능 계층.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 그 외에는 `card-pricing`.</li>과 동일
-</ul>
-<p>**`card-teal-band`** — 모든 페이지의 닫는 CTA 밴드.</p>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 그 외에는 <code>card-pricing</code>.과 동일
+</li></ul>
+<p><strong><code>card-teal-band</code></strong> — 모든 페이지의 닫는 CTA 밴드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 `` 64px, 반올림 `` 12px(풀 블리드에서는 실제로 반경이 없는 경우가 많습니다). `` 및 `button-on-teal`.</li>에 단일 마감 헤드라인을 포함합니다.
-</ul>
-<p>**`card-feature-row`** — 본문의 교대 기능 행 카드.</p>
+<li>배경 <code>{colors.surface-teal-deep}</code>, 텍스트 <code>{colors.on-primary}</code>, 패딩 <code>{spacing.huge}</code> 64px, 반올림 <code>{rounded.lg}</code> 12px(풀 블리드에서는 실제로 반경이 없는 경우가 많습니다). <code>{typography.display-lg}</code> 및 <code>button-on-teal</code>.에 단일 마감 헤드라인을 포함합니다.
+</li></ul>
+<p><strong><code>card-feature-row</code></strong> — 본문의 교대 기능 행 카드.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 `` 24px, 반올림 `` 8px. 영웅 아래의 기능을 설명하기 위해 쌍/삼중으로 사용됩니다.</li>
+<li>배경 <code>{colors.canvas-soft}</code>, 텍스트 <code>{colors.ink}</code>, 패딩 <code>{spacing.xl}</code> 24px, 반올림 <code>{rounded.md}</code> 8px. 영웅 아래의 기능을 설명하기 위해 쌍/삼중으로 사용됩니다.</li>
 </ul>
 <h4 class="md-h4">입력 및 양식</h4>
-<p>**`text-input`** — 표준 양식 입력.</p>
+<p><strong><code>text-input</code></strong> — 표준 양식 입력.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 `+ `(10px 12px), 반올림 `` 6px, 1px `` 테두리.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.body-md}</code>, 패딩 <code>{spacing.sm}+ {spacing.md}</code>(10px 12px), 반올림 <code>{rounded.sm}</code> 6px, 1px <code>{colors.hairline}</code> 테두리.</li>
 </ul>
 <h4 class="md-h4">탐색</h4>
-<p>_**`nav-bar-dark`** — 인디고 히어로의 상단 탐색.</p>
+<p><strong><code>nav-bar-dark</code></strong> — 인디고 히어로의 상단 탐색.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 패딩 ` `. 왼쪽에 로고, 탐색 센터, 오른쪽에 "시작하기" `button-on-dark-pill`.</li>
+<li>배경 <code>{colors.primary}</code>, 텍스트 <code>{colors.on-primary}</code>, 패딩 <code>{spacing.lg} {spacing.xl}</code>. 왼쪽에 로고, 탐색 센터, 오른쪽에 "시작하기" <code>button-on-dark-pill</code>.</li>
 </ul>
-<p>**`nav-bar-light`** — 본문/가격 페이지의 상단 탐색</p>
+<p><strong><code>nav-bar-light</code></strong> — 본문/가격 페이지의 상단 탐색</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 그렇지 않으면 오른쪽의 `button-primary-dark`과 동일한 구조입니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 그렇지 않으면 오른쪽의 <code>button-primary-dark</code>과 동일한 구조입니다.</li>
 </ul>
 <h4 class="md-h4">알약, 태그 및 칩</h4>
-<p>**`pill-tab-light`** — 기능 행 탭 선택기.</p>
+<p><strong><code>pill-tab-light</code></strong> — 기능 행 탭 선택기.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `, 반올림 ``. 영웅 아래의 기능 카테고리 선택기(메일/채널/코드/AI/캘린더 등)에서 사용됩니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink}</code>, 유형 <code>{typography.button-cap}</code>, 패딩 <code>{spacing.sm} {spacing.lg}</code>, 반올림 <code>{rounded.full}</code>. 영웅 아래의 기능 카테고리 선택기(메일/채널/코드/AI/캘린더 등)에서 사용됩니다.</li>
 </ul>
 <h4 class="md-h4">서명 구성요소</h4>
-<p>**반 출혈 인물 영웅** — 황혼에 촬영된 인물로, 보라색 하늘 분위기를 배경으로 남색 영웅의 오른쪽 절반을 차지하고 있습니다. Type과 CTA는 왼쪽에 위치합니다. 초상화는 브랜드의 반복되는 시각적 시그니처입니다.</p>
-<p>**닫는 청록색 띠** — 모든 페이지는 `` 닫는 헤드라인과 단일 `button-on-teal`을 포함하는 `card-teal-band`로 닫힙니다. 청록색은 페이지의 해결 코드입니다.</p>
-<p>**`link-on-light`** — 본문의 인라인 링크.</p>
+<p><strong>반 출혈 인물 영웅</strong> — 황혼에 촬영된 인물로, 보라색 하늘 분위기를 배경으로 남색 영웅의 오른쪽 절반을 차지하고 있습니다. Type과 CTA는 왼쪽에 위치합니다. 초상화는 브랜드의 반복되는 시각적 시그니처입니다.</p>
+<p><strong>닫는 청록색 띠</strong> — 모든 페이지는 , <code>card-teal-band</code><code>{typography.display-lg}</code> 닫는 헤드라인과 단일 <code>button-on-teal</code>을 포함하는 <code>card-teal-band</code>로 닫힙니다. 청록색은 페이지의 해결 코드입니다.</p>
+<p><strong><code>link-on-light</code></strong> — 본문의 인라인 링크.</p>
 <ul>
-<li>텍스트 ``는 지속적인 밑줄이 있는 ``에서 렌더링됩니다.</li>
+<li>텍스트 <code>{colors.ink}</code>는 지속적인 밑줄이 있는 <code>{typography.body-md}</code>에서 렌더링됩니다.</li>
 </ul>
-<p>**`footer-light`** — 사이트 전체 바닥글.</p>
+<p><strong><code>footer-light</code></strong> — 사이트 전체 바닥글.</p>
 <ul>
-<li>배경 ``, 텍스트 ``, 유형 ``, 패딩 ` `(64px 24px). 링크 그룹, 소셜 아이콘, 작은 법적/저작권 행으로 구성된 4개의 열이 있습니다.</li>
+<li>배경 <code>{colors.canvas}</code>, 텍스트 <code>{colors.ink-mute}</code>, 유형 <code>{typography.caption}</code>, 패딩 <code>{spacing.huge} {spacing.xl}</code>(64px 24px). 링크 그룹, 소셜 아이콘, 작은 법적/저작권 행으로 구성된 4개의 열이 있습니다.</li>
 </ul>
 <h3 class="md-h3">해야 할 일과 하지 말아야 할 일</h3>
 <h4 class="md-h4">하세요</h4>
@@ -460,25 +440,20 @@ footer a:hover{color:var(--text)}
 <li>기본 이하 가중치(460/540)로 디스플레이 계층을 렌더링합니다. 따뜻함은 인쇄상의 특징입니다.</li>
 <li>주인공을 제외한 모든 곳에서 반경 8픽셀의 둥근 직사각형 CTA를 사용하세요(알약 모양이 규칙인 경우).</li>
 <li>짙은 청록색 CTA 밴드로 모든 마케팅 페이지를 닫으세요.</li>
-<li>본문 텍스트에는 따뜻한 짙은 회색 ``을 사용하세요. 순수한 검정색은 사용하지 마세요.</li>
+<li>본문 텍스트에는 따뜻한 짙은 회색 <code>{colors.ink}</code>을 사용하세요. 순수한 검정색은 사용하지 마세요.</li>
 <li>디스플레이 크기에 0.96 줄 높이를 엄격하게 적용합니다. 편집 압축은 브랜드입니다.</li>
 </ul>
 <h4 class="md-h4">하지 마세요</h4>
 <ul>
 <li>페이지 본문에 알약 모양의 버튼을 사용하지 마세요. 알약은 영웅 전용입니다.</li>
-<li>강조된 인라인 본문에 `body-strong`(700)을 사용하지 않는 한 디스플레이 무게를 540 이상으로 올리지 마세요.</li>
-<li>본문 텍스트를 순수한 검정색으로 렌더링하지 마십시오. 따뜻한 회색 ``은 브랜드의 일부입니다.</li>
+<li>강조된 인라인 본문에 <code>body-strong</code>(700)을 사용하지 않는 한 디스플레이 무게를 540 이상으로 올리지 마세요.</li>
+<li>본문 텍스트를 순수한 검정색으로 렌더링하지 마십시오. 따뜻한 회색 <code>#292827</code>은 브랜드의 일부입니다.</li>
 <li>닫는 청록색 띠를 생략하지 마십시오. 모든 마케팅 페이지가 이 띠와 함께 닫힙니다.</li>
 <li>남색, 부드러운 보라색, 청록색, 따뜻한 회색 이외의 강조 색상을 추가하지 마세요.</li>
 </ul>
 <h3 class="md-h3">반응적 행동</h3>
 <h4 class="md-h4">중단점</h4>
-<p>| 이름 | 폭 | 주요 변경 사항 |</p>
-<p>|---|---|---|</p>
-<p>| 와이드 | ≥ 1440px | 실물 크기의 반블리드 초상화; 청록색 밴드 높이 128px |</p>
-<p>| 데스크탑 | 1024~1440px | 기본 콘텐츠 최대 너비; 3업 가격 |</p>
-<p>| 태블릿 | 768~1023px | 2인용 가격; 세로 자르기 |</p>
-<p>| 모바일 | _< 768px | Pricing 1-up; hamburger nav; display drops 64 → 36px |</p>
+<table class="md-table"><thead><tr><th>이름</th><th>폭</th><th>주요 변경 사항</th></tr></thead><tbody><tr><td>와이드</td><td>≥ 1440px</td><td>실물 크기의 반블리드 초상화; 청록색 밴드 높이 128px</td></tr><tr><td>데스크탑</td><td>1024~1440px</td><td>기본 콘텐츠 최대 너비; 3업 가격</td></tr><tr><td>태블릿</td><td>768~1023px</td><td>2인용 가격; 세로 자르기</td></tr><tr><td>모바일</td><td>_&lt; 768px</td><td>Pricing 1-up; hamburger nav; display drops 64 → 36px</td></tr></tbody></table>
 <h4 class="md-h4">터치 대상</h4>
 <ul>
 <li>12px 세로 패딩 × 16px 줄 높이를 통해 모바일에서 버튼 적중률이 ≥ 44×44px입니다. WCAG AAA.</li>
@@ -493,12 +468,12 @@ footer a:hover{color:var(--text)}
 <li>닫는 청록색 밴드는 모바일에서 수직 패딩을 128에서 64px로 줄입니다.</li>
 </ul>
 <h4 class="md-h4">이미지 동작</h4>
-<p>영웅 초상화는 데스크탑/모바일 자르기와 함께 `srcset`을 사용합니다. 데스크탑은 완전한 하프 블리드 구성을 선호합니다. 모바일은 머리와 어깨까지 자릅니다.</p>
+<p>영웅 초상화는 데스크탑/모바일 자르기와 함께 <code>srcset</code>을 사용합니다. 데스크탑은 완전한 하프 블리드 구성을 선호합니다. 모바일은 머리와 어깨까지 자릅니다.</p>
 <h3 class="md-h3">반복 가이드</h3>
 <p>1. 한 번에 하나의 구성요소에만 집중하세요.</p>
 <p>2. 구성 요소 이름과 토큰을 직접 참조하세요.</p>
-<p>3. 편집 후 _`npx @google/design.md lint DESIGN.md`을 실행합니다.</p>
-<p>4. 기본 본문은 ``입니다. 마케팅 리드용으로 ``을 예약하세요.</p>
+<p>3. 편집 후 _<code>npx @google/design.md lint DESIGN.md</code>을 실행합니다.</p>
+<p>4. 기본 본문은 <code>{typography.body-md}</code>입니다. 마케팅 리드용으로 <code>{typography.body-lg}</code>을 예약하세요.</p>
 <p>5. 3개의 캔버스 리듬(남색/흰색/청록색)을 유지하세요. 네 번째 캔버스 색상을 추가하면 시스템이 중단됩니다.</p>
 <p>6. 닫는 청록색 띠는 협상할 수 없습니다. 모든 마케팅 페이지가 거기에서 해결됩니다.</p></div>
     
@@ -510,10 +485,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Practical Takeaways for Designers</h3>
     <p>Studying Superhuman's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Superhuman applies its tokens at <a href="https://superhuman.com" target="_blank" rel="noopener noreferrer">superhuman.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Superhuman's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Superhuman applies its tokens at <a href="https://superhuman.com" target="_blank" rel="noopener noreferrer">superhuman.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Superhuman's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Superhuman applies its tokens at <a href="https://superhuman.com" target="_blank" rel="noopener noreferrer">superhuman.com</a>.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ko/companies/figma">Figma Design System</a></li>
@@ -521,7 +494,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ko/companies/cal">Cal Design System</a></li>
     <li><a href="/ko/companies/notion">Notion Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -544,8 +517,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Superhuman", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Superhuman에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Superhumanへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -574,8 +547,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ko", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

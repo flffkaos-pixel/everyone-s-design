@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/intercom" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/intercom" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/intercom" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/intercom" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/intercom" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Intercom デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An editorial customer-service marketing canvas built around a soft cream-white ground, charcoal type set in Saans (Intercom&#x27;s proprietary geometric sans), and a single confident Fin Orange (#ff5600) reserved for the Fin AI brand. Cards live as floating white tiles with thin hairline borders and minimal radii (8–16px). Display headlines run Saans at weight 500 with measured negative tracking. The s" data-ko="부드러운 크림색 흰색 바탕, Saans(Intercom의 독점적인 기하학적 산세)로 설정된 목탄 활자 및 Fin AI 브랜드를 위해 예약된 하나의 자신감 넘치는 Fin Orange(#ff5600)를 중심으로 구축된 사설 고객 서비스 마케팅 캔버스입니다. 카드는 가는 가는 테두리와 최소 반경(8~16px)이 있는 떠다니는 흰색 타일로 표시됩니다. 디스플레이 헤드라인은 측정된 네거티브 추적을 사용하여 가중치 500에서 Saans를 실행합니다. 시스템은 신중하고 제품 중심의 출판물로 읽혀집니다. 제품 스크린샷이 지배적이고 장식은 드물며 색채 에너지가 들어오는 유일한 곳은 Fin Orange CTA입니다." data-ja="編集用のカスタマー サービス マーケティング キャンバスは、ソフトなクリームホワイトの地色、サーンズ (Intercom 独自の幾何学的なサンズ) で設定されたチャコール タイプ、および Fin AI ブランドのために予約された 1 つの自信に満ちたフィン オレンジ (#ff5600) を中心に構築されています。カードは、細いヘアラインの境界線と最小限の半径 (8 ～ 16 ピクセル) を持つ浮遊する白いタイルとして表示されます。表示見出しは、測定されたネガティブ トラッキングを使用してウェイト 500 で Saans を実行します。このシステムは、注意深く製品主導の出版物のように読めます。製品のスクリーンショットが大半を占め、装飾はまれで、色のエネルギーが入る唯一の場所はフィン オレンジ CTA です。">編集用のカスタマー サービス マーケティング キャンバスは、ソフトなクリームホワイトの地色、サーンズ (Intercom 独自の幾何学的なサンズ) で設定されたチャコール タイプ、および Fin AI ブランドのために予約された 1 つの自信に満ちたフィン オレンジ (#ff5600) を中心に構築されています。カードは、細いヘアラインの境界線と最小限の半径 (8 ～ 16 ピクセル) を持つ浮遊する白いタイルとして表示されます。表示見出しは、測定されたネガティブ トラッキングを使用してウェイト 500 で Saans を実行します。このシステムは、注意深く製品主導の出版物のように読めます。製品のスクリーンショットが大半を占め、装飾はまれで、色のエネルギーが入る唯一の場所はフィン オレンジ CTA です。</p>
+    <p class="desc-text" data-lang-content data-en="An editorial customer-service marketing canvas built around a soft cream-white ground, charcoal type set in Saans (Intercom&#x27;s proprietary geometric sans), and a single confident Fin Orange (#ff5600) reserved for the Fin AI brand. Cards live as floating white tiles with thin hairline borders and minimal radii (8–16px). Display headlines run Saans at weight 500 with measured negative tracking." data-ko="부드러운 크림색 흰색 바탕, Saans(Intercom의 독점적인 기하학적 산세)로 설정된 목탄 활자 및 Fin AI 브랜드를 위해 예약된 하나의 자신감 넘치는 Fin Orange(#ff5600)를 중심으로 구축된 사설 고객 서비스 마케팅 캔버스입니다. 카드는 가는 가는 테두리와 최소 반경(8~16px)이 있는 떠다니는 흰색 타일로 표시됩니다. 디스플레이 헤드라인은 측정된 네거티브 추적을 사용하여 가중치 500에서 Saans를 실행합니다. 시스템은 신중하고 제품 중심의 출판물로 읽혀집니다. 제품 스크린샷이 지배적이고 장식은 드물며 색채 에너지가 들어오는 유일한 곳은 Fin Orange CTA입니다." data-ja="編集用のカスタマー サービス マーケティング キャンバスは、ソフトなクリームホワイトの地色、サーンズ (Intercom 独自の幾何学的なサンズ) で設定されたチャコール タイプ、および Fin AI ブランドのために予約された 1 つの自信に満ちたフィン オレンジ (#ff5600) を中心に構築されています。カードは、細いヘアラインの境界線と最小限の半径 (8 ～ 16 ピクセル) を持つ浮遊する白いタイルとして表示されます。表示見出しは、測定されたネガティブ トラッキングを使用してウェイト 500 で Saans を実行します。このシステムは、注意深く製品主導の出版物のように読めます。製品のスクリーンショットが大半を占め、装飾はまれで、色のエネルギーが入る唯一の場所はフィン オレンジ CTA です。">編集用のカスタマー サービス マーケティング キャンバスは、ソフトなクリームホワイトの地色、サーンズ (Intercom 独自の幾何学的なサンズ) で設定されたチャコール タイプ、および Fin AI ブランドのために予約された 1 つの自信に満ちたフィン オレンジ (#ff5600) を中心に構築されています。カードは、細いヘアラインの境界線と最小限の半径 (8 ～ 16 ピクセル) を持つ浮遊する白いタイルとして表示されます。表示見出しは、測定されたネガティブ トラッキングを使用してウェイト 500 で Saans を実行します。このシステムは、注意深く製品主導の出版物のように読めます。製品のスクリーンショットが大半を占め、装飾はまれで、色のエネルギーが入る唯一の場所はフィン オレンジ CTA です。</p>
   </div>
 </header>
 
@@ -282,98 +287,84 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>Intercom のマーケティング キャンバスは、柔らかいクリームホワイトの地色 (`` ≈ #f5f1ec) であり、純粋な白ではありません。暖かさはブランドのシグナルです。これは編集的で、穏やかで、製品に焦点を当てたものであり、明るい SaaS ではありません。クリーム色のキャンバスの上に、白いフローティング カード (``)、細いヘアラインの仕切り (``)、チャコール タイプ (`` #111111) を置きます。</p>
-<p>表示タイプは **Saans** (Intercom 独自の幾何学的な sans) で、ウェイト 500、測定された負の文字間隔 (72 ピクセルのディスプレイで -2.0 ピクセル) に設定されます。ボディタイプは、重量 400 の同じファミリーです。単一の独自のモノラルは **SaansMono** で、マーケティング画面に埋め込まれたコード スニペットと製品 UI スクリーンショットに控えめに使用されます。</p>
-<p>単一の色彩アクセントは **フィン オレンジ** (`` #ff5600) — Intercom の AI 製品のブランド カラーです。それは、Fin 製品の CTA、価格設定の Fin バッジ、およびいくつかのインライン強調部分に現れています。これはシステムプライマリではありません。システムのプライマリはチャコール `` です。 Intercom は、モックアップに表示される製品内分析画面内で使用される小さな **レポート パレット** (``、__CODEBCK_668___、__CODEBCK_669___、__CODEBCK_670___) も保守しています。</p>
-<p>ページのリズムは**製品モックアップ**に重点を置いています。各セクションのペイロードは、__CODEBCK_671___ 16ピクセルの角を持つ白いカードで囲まれた、Intercomの製品UIの高忠実度のスクリーンショットです。マーケティング クロムは、製品が主役になるように、意図的に静かになっています。</p>
-<p>**主な特徴:**</p>
+<p>Intercom のマーケティング キャンバスは、柔らかいクリームホワイトの地色 (<code>{colors.canvas}</code> ≈ #f5f1ec) であり、純粋な白ではありません。暖かさはブランドのシグナルです。これは編集的で、穏やかで、製品に焦点を当てたものであり、明るい SaaS ではありません。クリーム色のキャンバスの上に、白いフローティング カード (<code>{colors.surface-1}</code>)、細いヘアラインの仕切り (<code>{colors.hairline}</code>)、チャコール タイプ (<code>{colors.ink}</code> #111111) を置きます。</p>
+<p>表示タイプは <strong>Saans</strong> (Intercom 独自の幾何学的な sans) で、ウェイト 500、測定された負の文字間隔 (72 ピクセルのディスプレイで -2.0 ピクセル) に設定されます。ボディタイプは、重量 400 の同じファミリーです。単一の独自のモノラルは <strong>SaansMono</strong> で、マーケティング画面に埋め込まれたコード スニペットと製品 UI スクリーンショットに控えめに使用されます。</p>
+<p>単一の色彩アクセントは <strong>フィン オレンジ</strong> (<code>{colors.fin-orange}</code> #ff5600) — Intercom の AI 製品のブランド カラーです。それは、Fin 製品の CTA、価格設定の Fin バッジ、およびいくつかのインライン強調部分に現れています。これはシステムプライマリではありません。システムのプライマリはチャコール <code>{colors.ink}</code> です。 Intercom は、モックアップに表示される製品内分析画面内で使用される小さな <strong>レポート パレット</strong> (<code>{colors.report-blue}</code>、<code>{colors.report-green}</code>、<code>{colors.report-pink}</code>、<code>{colors.report-lime}</code>) も保守しています。</p>
+<p>ページのリズムは<strong>製品モックアップ</strong>に重点を置いています。各セクションのペイロードは、<code>{rounded.xl}</code> 16ピクセルの角を持つ白いカードで囲まれた、Intercomの製品UIの高忠実度のスクリーンショットです。マーケティング クロムは、製品が主役になるように、意図的に静かになっています。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>**クリーム キャンバス** (`` #f5f1ec) は、白でもグレーでもなく、意図的に温かみのある、ブランドの特徴的な表面です。</li>
+<li><strong>クリーム キャンバス</strong> (<code>{colors.canvas}</code> #f5f1ec) は、白でもグレーでもなく、意図的に温かみのある、ブランドの特徴的な表面です。</li>
 <li>製品のスクリーンショット主導のページ リズム: すべてのセクションに製品モックアップ カードが中心に配置され、マーケティング クロムは最小限に抑えられます。</li>
-<li>**Saans** 独自のサンセリフが階層全体を伝えます。コードのみのコンテキスト用の SaansMono。</li>
-<li>**木炭** `` (#111111) はシステムのプライマリです。ボタン、見出し、本文タイプはすべて木炭の上にあります。</li>
-<li>**Fin Orange** (`` #ff5600) は AI 製品の色であり、Fin CTA および Fin バッジに使用されており、装飾的には使用されていません。</li>
-<li>ディスプレイ トラッキングは大幅にマイナスになります (72 ピクセルで -2.0 ピクセル)。本文は 0.</li> のままです
-<li>カードの角は__CODEBCK_675___ 12pxおよび__CODEBCK_676___ 16pxと控えめであり、丸くすることはありません。決して正方形にはなりません。</li>
+<li><strong>Saans</strong> 独自のサンセリフが階層全体を伝えます。コードのみのコンテキスト用の SaansMono。</li>
+<li><strong>木炭</strong> <code>{colors.ink}</code> (#111111) はシステムのプライマリです。ボタン、見出し、本文タイプはすべて木炭の上にあります。</li>
+<li><strong>Fin Orange</strong> (<code>{colors.fin-orange}</code> #ff5600) は AI 製品の色であり、Fin CTA および Fin バッジに使用されており、装飾的には使用されていません。</li>
+<li>ディスプレイ トラッキングは大幅にマイナスになります (72 ピクセルで -2.0 ピクセル)。本文は 0. のままです
+</li><li>カードの角は<code>{rounded.lg}</code> 12pxおよび<code>{rounded.xl}</code> 16pxと控えめであり、丸くすることはありません。決して正方形にはなりません。</li>
 </ul>
 <h3 class="md-h3">色</h3>
 <p>> ソース ページ: intercom.com (home)、/pricing、/helpdesk、/customers、/helpdesk/inbox。</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**Charcoal** ({colors.ink}): システムのプライマリ サーフェス。見出し、本文のタイプ、主要な CTA 錠剤の背景 — すべて木炭。</li>
-<li>**白** ({colors.on-primary}): 木炭 CTA 上のテキスト。フローティング カードのキャンバス。</li>
-<li>**フィン オレンジ** ({colors.fin-orange}): AI 製品のアクセント。 Fin CTA、Fin バッジ、およびインライン強調モーメントの小さなセットで使用されます。</li>
-<li>**レポート オレンジ** ({colors.report-orange}): 製品内のモックアップのレポート/分析パレット内で使用されるわずかに異なるオレンジ。</li>
-<li>**ブランド ブルー** ({colors.brand-blue}): 飽和したブランド ブルー (#0007cb) — マーケティング イラストの小さなセットで使用されます。</li>
+<li><strong>Charcoal</strong> ({colors.ink}): システムのプライマリ サーフェス。見出し、本文のタイプ、主要な CTA 錠剤の背景 — すべて木炭。</li>
+<li><strong>白</strong> ({colors.on-primary}): 木炭 CTA 上のテキスト。フローティング カードのキャンバス。</li>
+<li><strong>フィン オレンジ</strong> ({colors.fin-orange}): AI 製品のアクセント。 Fin CTA、Fin バッジ、およびインライン強調モーメントの小さなセットで使用されます。</li>
+<li><strong>レポート オレンジ</strong> ({colors.report-orange}): 製品内のモックアップのレポート/分析パレット内で使用されるわずかに異なるオレンジ。</li>
+<li><strong>ブランド ブルー</strong> ({colors.brand-blue}): 飽和したブランド ブルー (#0007cb) — マーケティング イラストの小さなセットで使用されます。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス** ({colors.canvas}): デフォルトのページの背景 — 柔らかいクリームホワイト #f5f1ec.</li>
-<li>**Surface 1** ({colors.surface-1}): 純白 — フローティング カード (価格、機能、製品モックアップ) に使用されます。</li>
-<li>**Surface 2** ({colors.surface-2}): わずかに濃いクリーム — スタートアップ割引バナー、代替行ストライプ。</li>
-<li>**ヘアライン** ({colors.hairline}): カード上の 1 ピクセルの境界線 — ソフトなウォーム グレー (#d3cec6)。</li>
-<li>**ヘアライン ソフト** ({colors.hairline-soft}): FAQ 行とフッター列の間のさらにソフトな境界線。</li>
-<li>**反転キャンバス** ({colors.inverse-canvas}): 純粋な黒 — 紹介/引用吹き出しストリップのみ。</li>
-<li>**反転曲面 1** ({colors.inverse-surface-1}): 1 段階軽くなります — 暗いコンテキストでホバーされたフッター項目。</li>
+<li><strong>キャンバス</strong> ({colors.canvas}): デフォルトのページの背景 — 柔らかいクリームホワイト #f5f1ec.</li>
+<li><strong>Surface 1</strong> ({colors.surface-1}): 純白 — フローティング カード (価格、機能、製品モックアップ) に使用されます。</li>
+<li><strong>Surface 2</strong> ({colors.surface-2}): わずかに濃いクリーム — スタートアップ割引バナー、代替行ストライプ。</li>
+<li><strong>ヘアライン</strong> ({colors.hairline}): カード上の 1 ピクセルの境界線 — ソフトなウォーム グレー (#d3cec6)。</li>
+<li><strong>ヘアライン ソフト</strong> ({colors.hairline-soft}): FAQ 行とフッター列の間のさらにソフトな境界線。</li>
+<li><strong>反転キャンバス</strong> ({colors.inverse-canvas}): 純粋な黒 — 紹介/引用吹き出しストリップのみ。</li>
+<li><strong>反転曲面 1</strong> ({colors.inverse-surface-1}): 1 段階軽くなります — 暗いコンテキストでホバーされたフッター項目。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** ({colors.ink}): すべての見出し、本文タイプ、ボタンのラベル - 木炭 #111111.</li>
-<li>**インクミュート** ({colors.ink-muted}): #626260 のセカンダリ タイプ — メタ情報、選択解除された価格タブ。</li>
-<li>**インク微妙** ({colors.ink-subtle}): #7b7b78 の 3 番目のタイプ — フッター列、ヘルパー テキスト。</li>
-<li>**インク三次** ({colors.ink-tertiary}): #9c9fa5 の四次タイプ — 無効、脚注。</li>
-<li>**反転インク** ({colors.inverse-ink}): 黒地に白 — 引用ストリップ タイプ。</li>
-<li>**反転インクミュート** ({colors.inverse-ink-muted}): 黒地にライトグレー — 引用ストリップメタ。</li>
+<li><strong>インク</strong> ({colors.ink}): すべての見出し、本文タイプ、ボタンのラベル - 木炭 #111111.</li>
+<li><strong>インクミュート</strong> ({colors.ink-muted}): #626260 のセカンダリ タイプ — メタ情報、選択解除された価格タブ。</li>
+<li><strong>インク微妙</strong> ({colors.ink-subtle}): #7b7b78 の 3 番目のタイプ — フッター列、ヘルパー テキスト。</li>
+<li><strong>インク三次</strong> ({colors.ink-tertiary}): #9c9fa5 の四次タイプ — 無効、脚注。</li>
+<li><strong>反転インク</strong> ({colors.inverse-ink}): 黒地に白 — 引用ストリップ タイプ。</li>
+<li><strong>反転インクミュート</strong> ({colors.inverse-ink-muted}): 黒地にライトグレー — 引用ストリップメタ。</li>
 </ul>
 <h4 class="md-h4">セマンティックおよびレポート パレット (製品内のモックアップ)</h4>
 <ul>
-<li>**エラー赤** ({colors.semantic-error}): フォーム検証、破壊的な状態。</li>
-<li>**成功グリーン** ({colors.semantic-success}): 肯定的な状態 (__CODEBCK_677___ とも)。</li>
-<li>**レポート青** ({colors.report-blue}): 分析グラフ青。</li>
-<li>**レポート ピンク** ({colors.report-pink}): 分析グラフ ピンク。</li>
-<li>**レポート ライム** ({colors.report-lime}): 分析グラフ ライム。</li>
-<li>**シアンをレポート** ({colors.report-cyan}): 電話の国セレクターのアクセント。</li>
+<li><strong>エラー赤</strong> ({colors.semantic-error}): フォーム検証、破壊的な状態。</li>
+<li><strong>成功グリーン</strong> ({colors.semantic-success}): 肯定的な状態 (<code>{colors.report-green}</code> とも)。</li>
+<li><strong>レポート青</strong> ({colors.report-blue}): 分析グラフ青。</li>
+<li><strong>レポート ピンク</strong> ({colors.report-pink}): 分析グラフ ピンク。</li>
+<li><strong>レポート ライム</strong> ({colors.report-lime}): 分析グラフ ライム。</li>
+<li><strong>シアンをレポート</strong> ({colors.report-cyan}): 電話の国セレクターのアクセント。</li>
 </ul>
 <p>レポート パレットは製品 UI モックアップ内に表示されます。これらは Intercom の製品内チャートの色であり、マーケティング画面の色ではありません。</p>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
 <ul>
-<li>**Saans** — Intercom 独自の幾何学的なサン、フォールバック `Saans Fallback, ui-sans-serif, system-ui`。ディスプレイ、ボディ、アイブロウ、ボタンを搭載しています。</li>
-<li>**SaansMono** — プロプライエタリなモノラル、フォールバック `SaansMono Fallback, ui-monospace`。製品モックアップに表示されるコード スニペット内で使用されます。</li>
+<li><strong>Saans</strong> — Intercom 独自の幾何学的なサン、フォールバック <code>Saans Fallback, ui-sans-serif, system-ui</code>。ディスプレイ、ボディ、アイブロウ、ボタンを搭載しています。</li>
+<li><strong>SaansMono</strong> — プロプライエタリなモノラル、フォールバック <code>SaansMono Fallback, ui-monospace</code>。製品モックアップに表示されるコード スニペット内で使用されます。</li>
 </ul>
 <p>_同じファミリーが階層全体を保持します。 階層は、家族の変更ではなく、サイズ + 重量 + 追跡によって決まります。</p>
 <h4 class="md-h4">階層_</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 72ピクセル | 500 | 1.05 | -2.0ピクセル |最大のヒーローの見出し |</p>
-<p>| `` | 56ピクセル | 500 | 1.10 | -1.4ピクセル |セクション冒頭の見出し |</p>
-<p>| `` | 40ピクセル | 500 | 1.15 | -0.8ピクセル |サブセクションの見出し |</p>
-<p>| `` | 28ピクセル | 500 | 1.20 | -0.5ピクセル |価格帯のタイトル、CTA バナー |</p>
-<p>| `` | 22ピクセル | 500 | 1.25 | -0.3ピクセル |カード タイトル、機能カード |</p>
-<p>| `` | 20ピクセル | 400 | 1.40 | -0.2ピクセル |リード本文、導入段落 |</p>
-<p>| `` | 18ピクセル | 400 | 1.50 | -0.1ピクセル |ヒーローの小見出し、先頭段落 |</p>
-<p>| `` | 16ピクセル | 400 | 1.50 | 0 |デフォルトの本文 |</p>
-<p>| `` | 14ピクセル | 400 | 1.50 | 0 |カード本文、フッター |</p>
-<p>| `` | 12ピクセル | 400 | 1.40 | 0 |キャプション、メタ |</p>
-<p>| `` | 15ピクセル | 500 | 1.20 | 0 |錠剤 / 四角ボタン ラベル |</p>
-<p>| `` | 14ピクセル | 500 | 1.30 | 0 |セクション眉毛（文例） |</p>
-<p>| `` | 13ピクセル | 400 | 1.50 | 0 |モックアップ内のコード用の SaansMono |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xl}</code></td><td>72ピクセル</td><td>500</td><td>1.05</td><td>-2.0ピクセル</td><td>最大のヒーローの見出し</td></tr><tr><td><code>{typography.display-lg}</code></td><td>56ピクセル</td><td>500</td><td>1.10</td><td>-1.4ピクセル</td><td>セクション冒頭の見出し</td></tr><tr><td><code>{typography.display-md}</code></td><td>40ピクセル</td><td>500</td><td>1.15</td><td>-0.8ピクセル</td><td>サブセクションの見出し</td></tr><tr><td><code>{typography.headline}</code></td><td>28ピクセル</td><td>500</td><td>1.20</td><td>-0.5ピクセル</td><td>価格帯のタイトル、CTA バナー</td></tr><tr><td><code>{typography.card-title}</code></td><td>22ピクセル</td><td>500</td><td>1.25</td><td>-0.3ピクセル</td><td>カード タイトル、機能カード</td></tr><tr><td><code>{typography.subhead}</code></td><td>20ピクセル</td><td>400</td><td>1.40</td><td>-0.2ピクセル</td><td>リード本文、導入段落</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>400</td><td>1.50</td><td>-0.1ピクセル</td><td>ヒーローの小見出し、先頭段落</td></tr><tr><td><code>{typography.body}</code></td><td>16ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>デフォルトの本文</td></tr><tr><td><code>{typography.body-sm}</code></td><td>14ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>カード本文、フッター</td></tr><tr><td><code>{typography.caption}</code></td><td>12ピクセル</td><td>400</td><td>1.40</td><td>0</td><td>キャプション、メタ</td></tr><tr><td><code>{typography.button}</code></td><td>15ピクセル</td><td>500</td><td>1.20</td><td>0</td><td>錠剤 / 四角ボタン ラベル</td></tr><tr><td><code>{typography.eyebrow}</code></td><td>14ピクセル</td><td>500</td><td>1.30</td><td>0</td><td>セクション眉毛（文例）</td></tr><tr><td><code>{typography.mono}</code></td><td>13ピクセル</td><td>400</td><td>1.50</td><td>0</td><td>モックアップ内のコード用の SaansMono</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>**ウェイト 500 は表示されます。** 500 のサーンズ氏は太字なしで自信を持って読み取れます。</li>
-<li>**負の文字間隔はサイズに応じて変化します。** 72 ピクセルで -2.0 ピクセル (サイズの ≈ 3%)、本文では 0 まで下がります。</li>
-<li>**行の高さはディスプレイでは引き締められ、本体では緩められます。** ディスプレイ xl では 1.05、本体では 1.50。</li>
-<li>**Chrome にはモノラルはありません。** SaansMono は製品 UI にあります。マーケティング Chrome は Saans に残ります。</li>
-<li>**眉毛は 14 ピクセル / 500 ウェイトで文例**を使用します。すべて大文字の追跡はありません。</li>
+<li><strong>ウェイト 500 は表示されます。</strong> 500 のサーンズ氏は太字なしで自信を持って読み取れます。</li>
+<li><strong>負の文字間隔はサイズに応じて変化します。</strong> 72 ピクセルで -2.0 ピクセル (サイズの ≈ 3%)、本文では 0 まで下がります。</li>
+<li><strong>行の高さはディスプレイでは引き締められ、本体では緩められます。</strong> ディスプレイ xl では 1.05、本体では 1.50。</li>
+<li><strong>Chrome にはモノラルはありません。</strong> SaansMono は製品 UI にあります。マーケティング Chrome は Saans に残ります。</li>
+<li><strong>眉毛は 14 ピクセル / 500 ウェイトで文例</strong>を使用します。すべて大文字の追跡はありません。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>Saan なしで実装する場合、適切な代替手段には **Söhne** (有料)、**Inter** (無料、ウェイト 500)、または **Geist Sans** (無料) が含まれます。 体重500のインテルがフリーの代替選手に最も近い。 SaansMono は、重み 400 の **JetBrains Mono** で近似できます。</p>
+<p>Saan なしで実装する場合、適切な代替手段には <strong>Söhne</strong> (有料)、<strong>Inter</strong> (無料、ウェイト 500)、または <strong>Geist Sans</strong> (無料) が含まれます。 体重500のインテルがフリーの代替選手に最も近い。 SaansMono は、重み 400 の <strong>JetBrains Mono</strong> で近似できます。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**ベースユニット**: 8px.</li>
-<li>**トークン (前付)**: `` 4px · `` 8px · `` 12px · `` 16px · `` 24px · `` 32px · `` 48px · `` 96px.</li>
-<li>カード内部のパディング: `` 価格/機能カードでは 24 ピクセル。 `` 紹介/割引カードでは 32 ピクセル。 `` CTA バナーでは 48 ピクセル。</li>
+<li><strong>ベースユニット</strong>: 8px.</li>
+<li><strong>トークン (前付)</strong>: <code>{spacing.xxs}</code> 4px · <code>{spacing.xs}</code> 8px · <code>{spacing.sm}</code> 12px · <code>{spacing.md}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 96px.</li>
+<li>カード内部のパディング: <code>{spacing.lg}</code> 価格/機能カードでは 24 ピクセル。 <code>{spacing.xl}</code> 紹介/割引カードでは 32 ピクセル。 <code>{spacing.xxl}</code> CTA バナーでは 48 ピクセル。</li>
 <li>ピル ボタンのパディング: 縦 10 ピクセル、横 18 ピクセル。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
@@ -384,125 +375,111 @@ footer a:hover{color:var(--text)}
 <li>製品モックアップ カードはコンテンツの幅全体に広がっており、各セクションの主役です。</li>
 </ul>
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
-<p>_クリーム色のキャンバスは、他のブランドの空白部分の役割を果たします。セクションは、十分な垂直方向の呼吸スペース (`` 96 ピクセル) とリフトオントゥホワイト カードによって区切られています。</p>
+<p>_クリーム色のキャンバスは、他のブランドの空白部分の役割を果たします。セクションは、十分な垂直方向の呼吸スペース (<code>{spacing.section}</code> 96 ピクセル) とリフトオントゥホワイト カードによって区切られています。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 (フラット) |影も境界線もありません |本文タイプ、ヒーロー テキスト、フッターのデフォルト |</p>
-<p>| 1 (クリームをリフトアップ) | `` 白い背景に `` クリーム色 |価格カード、機能カード、製品モックアップ |</p>
-<p>| 2 (生え際リフト) | `` + 1px `` 境界線 |追加の定義を備えたフローティング タイル |</p>
-<p>| 3 (深いアクセント) | `` トゥルーブラック |引用/紹介の吹き出しストリップ |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0 (フラット)</td><td>影も境界線もありません</td><td>本文タイプ、ヒーロー テキスト、フッターのデフォルト</td></tr><tr><td>1 (クリームをリフトアップ)</td><td><code>{colors.surface-1}</code> 白い背景に <code>{colors.canvas}</code> クリーム色</td><td>価格カード、機能カード、製品モックアップ</td></tr><tr><td>2 (生え際リフト)</td><td><code>{colors.surface-1}</code> + 1px <code>{colors.hairline}</code> 境界線</td><td>追加の定義を備えたフローティング タイル</td></tr><tr><td>3 (深いアクセント)</td><td><code>{colors.inverse-canvas}</code> トゥルーブラック</td><td>引用/紹介の吹き出しストリップ</td></tr></tbody></table>
 <p>_インターコムはドロップ シャドウに耐性があります。 クリーム色に白の表面の変化によって奥行きが表現されます。</p>
 <h4 class="md-h4">装飾の深さ_</h4>
 <ul>
-<li>**製品 UI モックアップ** は、すべてのセクションの右側の列または中央バンドを占めています。これらはイラストではなくスクリーンショットです。</li>
-<li>**雰囲気のグラデーション、スポットライト カード、パステル セクション ブロックはありません。** クリーム + 白のシステムは意図的に抑制されています。</li>
+<li><strong>製品 UI モックアップ</strong> は、すべてのセクションの右側の列または中央バンドを占めています。これらはイラストではなくスクリーンショットです。</li>
+<li><strong>雰囲気のグラデーション、スポットライト カード、パステル セクション ブロックはありません。</strong> クリーム + 白のシステムは意図的に抑制されています。</li>
 </ul>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 4ピクセル |小さなチップ、バッジ |</p>
-<p>| `` | 6ピクセル |インライン タグ |</p>
-<p>| `` | 8ピクセル |すべてのボタン、フォーム入力 |</p>
-<p>| `` | 12ピクセル |価格カード、機能カード、FAQ 行 |</p>
-<p>| `` | 16ピクセル |製品モックアップ カード |</p>
-<p>| `` | 24ピクセル |特大 CTA バナー |</p>
-<p>| `` | 9999ピクセル |タブ切り替え |</p>
-<p>| `` | 9999ピクセル |アバター サークル |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>4ピクセル</td><td>小さなチップ、バッジ</td></tr><tr><td><code>{rounded.sm}</code></td><td>6ピクセル</td><td>インライン タグ</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>すべてのボタン、フォーム入力</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>価格カード、機能カード、FAQ 行</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>製品モックアップ カード</td></tr><tr><td><code>{rounded.xxl}</code></td><td>24ピクセル</td><td>特大 CTA バナー</td></tr><tr><td><code>{rounded.pill}</code></td><td>9999ピクセル</td><td>タブ切り替え</td></tr><tr><td><code>{rounded.full}</code></td><td>9999ピクセル</td><td>アバター サークル</td></tr></tbody></table>
 <h4 class="md-h4">写真とイラストの幾何学</h4>
 <ul>
-<li>製品 UI のスクリーンショットがマーケティング面の大半を占めています。 `` 16 ピクセルのタイル内に配置されます。</li>
-<li>お客様のロゴ タイルは、__CODEBCK_719___ クリーム色の境界線なしで小さいサイズ (ロゴの高さ約 24 ～ 32 ピクセル) でレンダリングされます。</li>
-<li>紹介カードのアバター サークルは、40 ～ 48 ピクセルのサイズで `` を使用します。</li>
+<li>製品 UI のスクリーンショットがマーケティング面の大半を占めています。 <code>{rounded.xl}</code> 16 ピクセルのタイル内に配置されます。</li>
+<li>お客様のロゴ タイルは、<code>{colors.canvas}</code> クリーム色の境界線なしで小さいサイズ (ロゴの高さ約 24 ～ 32 ピクセル) でレンダリングされます。</li>
+<li>紹介カードのアバター サークルは、40 ～ 48 ピクセルのサイズで <code>{rounded.full}</code> を使用します。</li>
 </ul>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary`** — チャコール CTA。すべてのページにわたるデフォルトのプライマリ CTA。</p>
+<p><strong><code>button-primary</code></strong> — チャコール CTA。すべてのページにわたるデフォルトのプライマリ CTA。</p>
 <ul>
-<li>背景__CODEBCK_722___、テキスト__CODEBCK_723___、入力__CODEBCK_724___、パディング10ピクセル18ピクセル、丸め__CODEBCK_725___.</li>
-<li>押された状態は__CODEBCK_726___にあります。</li>
+<li>背景<code>{colors.ink}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button}</code>、パディング10ピクセル18ピクセル、丸め<code>{rounded.md}</code>.</li>
+<li>押された状態は<code>button-primary-pressed</code>にあります。</li>
 </ul>
-<p>_**`button-secondary`** — クリーム色の白いボタン。二次 CTA に使用されます。</p>
+<p><strong><code>button-secondary</code></strong> — クリーム色の白いボタン。二次 CTA に使用されます。</p>
 <ul>
-<li>背景__CODEBCK_728___、テキスト__CODEBCK_729___、入力__CODEBCK_730___、パディング10ピクセル18ピクセル、丸め__CODEBCK_731___。 1 ピクセル `` 境界線.</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.button}</code>、パディング10ピクセル18ピクセル、丸め<code>{rounded.md}</code>。 1 ピクセル <code>{colors.hairline}</code> 境界線.</li>
 </ul>
-<p>**`button-tertiary`** — プレーン テキスト ボタン。</p>
+<p><strong><code>button-tertiary</code></strong> — プレーン テキスト ボタン。</p>
 <ul>
-<li>背景__CODEBCK_734___、テキスト__CODEBCK_735___、入力__CODEBCK_736___、丸め__CODEBCK_737___、パディング10ピクセル18ピクセル。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.md}</code>、パディング10ピクセル18ピクセル。</li>
 </ul>
-<p>**`button-fin`** — Fin Orange CTA — Fin AI 製品 CTA 用に予約されています。</p>
+<p><strong><code>button-fin</code></strong> — Fin Orange CTA — Fin AI 製品 CTA 用に予約されています。</p>
 <ul>
-<li>背景__CODEBCK_739___、テキスト__CODEBCK_740___、入力__CODEBCK_741___、丸め__CODEBCK_742___、パディング10ピクセル18ピクセル。</li>
+<li>背景<code>{colors.fin-orange}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button}</code>、丸め<code>{rounded.md}</code>、パディング10ピクセル18ピクセル。</li>
 </ul>
 <h4 class="md-h4">価格タブ</h4>
-<p>_**`pricing-tab-default`** + **`pricing-tab-selected`** — `/pricing`.</p> のピルトグル
+<p><strong><code>pricing-tab-default</code></strong> + <strong><code>pricing-tab-selected</code></strong> — <code>/pricing</code>.</p> のピルトグル
 <ul>
-<li>デフォルト: `` 背景、__CODEBCK_747___ テキスト、角丸__CODEBCK_748___.</li>
-<li>選択済み: `` 白の背景、__CODEBCK_750___ テキスト - 選択 = 白に持ち上げます。</li>
+<li>デフォルト: <code>{colors.canvas}</code> 背景、<code>{colors.ink-muted}</code> テキスト、角丸<code>{rounded.pill}</code>.</li>
+<li>選択済み: <code>{colors.surface-1}</code> 白の背景、<code>{colors.ink}</code> テキスト - 選択 = 白に持ち上げます。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>**`pricing-card`** — `/pricing`.</p> の各層
+<p><strong><code>pricing-card</code></strong> — <code>/pricing</code>.</p> の各層
 <ul>
-<li>背景__CODEBCK_753___、テキスト__CODEBCK_754___、入力__CODEBCK_755___、丸め__CODEBCK_756___、パディング24ピクセル</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.lg}</code>、パディング24ピクセル</li>
 </ul>
-<p>_**`pricing-card-featured`** — 注目/推奨レベル — チャコールに反転します。</p>
+<p><strong><code>pricing-card-featured</code></strong> — 注目/推奨レベル — チャコールに反転します。</p>
 <ul>
-<li>背景__CODEBCK_758___、テキスト__CODEBCK_759___、それ以外は同一の構造。</li>
+<li>背景<code>{colors.ink}</code>、テキスト<code>{colors.on-primary}</code>、それ以外は同一の構造。</li>
 </ul>
-<p>**`feature-card`** — 一般的な機能のハイライト。</p>
+<p><strong><code>feature-card</code></strong> — 一般的な機能のハイライト。</p>
 <ul>
-<li>背景__CODEBCK_761___、テキスト__CODEBCK_762___、入力__CODEBCK_763___、丸め__CODEBCK_764___、パディング24ピクセル</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.lg}</code>、パディング24ピクセル</li>
 </ul>
-<p>**`product-mockup-card`** — 主要なカード タイプ — 高忠実度の製品 UI スクリーンショットをフレーム化します。</p>
+<p><strong><code>product-mockup-card</code></strong> — 主要なカード タイプ — 高忠実度の製品 UI スクリーンショットをフレーム化します。</p>
 <ul>
-<li>背景__CODEBCK_766___、テキスト__CODEBCK_767___、入力__CODEBCK_768___、丸め__CODEBCK_769___、パディング24ピクセル</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.xl}</code>、パディング24ピクセル</li>
 </ul>
-<p>**`testimonial-card`** — アバター + 名前 + 会社を含む顧客の見積もり。</p>
+<p><strong><code>testimonial-card</code></strong> — アバター + 名前 + 会社を含む顧客の見積もり。</p>
 <ul>
-<li>背景__CODEBCK_771___、テキスト__CODEBCK_772___、入力__CODEBCK_773___、丸め__CODEBCK_774___、パディング32ピクセル。</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-lg}</code>、丸め<code>{rounded.lg}</code>、パディング32ピクセル。</li>
 </ul>
-<p>**`startup-discount-card`** — 「スタートアップが 90% オフ」の色付きカード。</p>
+<p><strong><code>startup-discount-card</code></strong> — 「スタートアップが 90% オフ」の色付きカード。</p>
 <ul>
-<li>背景__CODEBCK_776___、テキスト__CODEBCK_777___、入力__CODEBCK_778___、丸め__CODEBCK_779___、パディング32ピクセル。</li>
+<li>背景<code>{colors.surface-2}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.lg}</code>、パディング32ピクセル。</li>
 </ul>
-<p>_**`customer-logo-tile`** — 顧客マーキーの小さなタイル。</p>
+<p><strong><code>customer-logo-tile</code></strong> — 顧客マーキーの小さなタイル。</p>
 <ul>
-<li>背景__CODEBCK_781___、テキスト__CODEBCK_782___、入力__CODEBCK_783___、丸め__CODEBCK_784___、パディング16ピクセル。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink-muted}</code>、入力<code>{typography.caption}</code>、丸め<code>{rounded.xs}</code>、パディング16ピクセル。</li>
 </ul>
-<p>**`cta-banner`** — ページ下部付近の CTA パネルを閉じます。</p>
+<p><strong><code>cta-banner</code></strong> — ページ下部付近の CTA パネルを閉じます。</p>
 <ul>
-<li>背景__CODEBCK_786___、テキスト__CODEBCK_787___、入力__CODEBCK_788___、丸め__CODEBCK_789___、パディング48ピクセル。</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.headline}</code>、丸め<code>{rounded.lg}</code>、パディング48ピクセル。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>_**`text-input`** + **`text-input-focused`** — 連絡先および検索オーバーレイのフォーム フィールド。</p>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong> — 連絡先および検索オーバーレイのフォーム フィールド。</p>
 <ul>
-<li>背景__CODEBCK_792___、テキスト__CODEBCK_793___、入力__CODEBCK_794___、丸め__CODEBCK_795___、パディング10ピクセル14ピクセル。</li>
+<li>背景<code>{colors.surface-1}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.md}</code>、パディング10ピクセル14ピクセル。</li>
 </ul>
 <h4 class="md-h4">よくある質問</h4>
-<p>**`faq-row`** — 価格に関する FAQ の拡張可能なアコーディオン行。</p>
+<p><strong><code>faq-row</code></strong> — 価格に関する FAQ の拡張可能なアコーディオン行。</p>
 <ul>
-<li>背景__CODEBCK_797___、テキスト__CODEBCK_798___、入力__CODEBCK_799___、丸め__CODEBCK_800___、パディング24ピクセル。 1px `` 一番下のルール。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body}</code>、丸め<code>{rounded.md}</code>、パディング24ピクセル。 1px <code>{colors.hairline-soft}</code> 一番下のルール。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`top-nav`** — 左にインターコムのワードマーク、中央にナビゲーション リンク、右にログインとサインアップのペアが付いたスティッキー クリーム バー。</p>
+<p><strong><code>top-nav</code></strong> — 左にインターコムのワードマーク、中央にナビゲーション リンク、右にログインとサインアップのペアが付いたスティッキー クリーム バー。</p>
 <ul>
-<li>背景__CODEBCK_803___、テキスト__CODEBCK_804___、タイプ__CODEBCK_805___、高さ56ピクセル</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、タイプ<code>{typography.body-sm}</code>、高さ56ピクセル</li>
 </ul>
 <h4 class="md-h4">フッター</h4>
-<p>_**`footer`** — `` クリーム色の高密度リンク グリッドとインターコム ワードマークが残っています。</p>
+<p><strong><code>footer</code></strong> — <code>{colors.canvas}</code> クリーム色の高密度リンク グリッドとインターコム ワードマークが残っています。</p>
 <ul>
-<li>背景__CODEBCK_808___、テキスト__CODEBCK_809___、入力__CODEBCK_810___、パディング64ピクセル32ピクセル。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink-muted}</code>、入力<code>{typography.caption}</code>、パディング64ピクセル32ピクセル。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">実行</h4>
 <ul>
-<li>__CODEBCK_811___ クリーム色をシステムのアンカー サーフェスとして予約します。絶対に純白に置き換えないでください。</li>
-<li>クリーム色のカードを白 (``) に持ち上げて階層を作ります。</li>
-<li>**`button-fin`** Fin Orange は、Fin AI 製品の CTA および Fin バッジでのみ使用してください。</li>
+<li><code>{colors.canvas}</code> クリーム色をシステムのアンカー サーフェスとして予約します。絶対に純白に置き換えないでください。</li>
+<li>クリーム色のカードを白 (<code>{colors.surface-1}</code>) に持ち上げて階層を作ります。</li>
+<li><strong><code>button-fin</code></strong> Fin Orange は、Fin AI 製品の CTA および Fin バッジでのみ使用してください。</li>
 <li>ペアサーンはウェイト 500、ボディ 400 で表示されます。</li>
 <li>製品 UI のスクリーンショットを各セクションの主役として使用します。</li>
-<li>カードには `` 12 ピクセル、製品モックアップ タイルには `` 16 ピクセルを使用します。</li>
+<li>カードには <code>{rounded.lg}</code> 12 ピクセル、製品モックアップ タイルには <code>{rounded.xl}</code> 16 ピクセルを使用します。</li>
 <li>表示サイズに比例してネガティブ トラッキングを適用します。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
@@ -518,13 +495,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|デスクトップXL | 1440ピクセル |デフォルトのデスクトップ レイアウト |</p>
-<p>|デスクトップ | 1280ピクセル |カード グリッド 3 アップを維持 |</p>
-<p>|タブレット | 1024ピクセル |カード グリッド 3 アップ → 2 アップ |</p>
-<p>|モバイルLG | 768ピクセル |価格比較はアコーディオンになります。ナビハンバーガー |</p>
-<p>|モバイル | 480ピクセル |単一列。 display-xl は 72 ピクセル → ~32 ピクセル |</p> をスケールします
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>デスクトップXL</td><td>1440ピクセル</td><td>デフォルトのデスクトップ レイアウト</td></tr><tr><td>デスクトップ</td><td>1280ピクセル</td><td>カード グリッド 3 アップを維持</td></tr><tr><td>タブレット</td><td>1024ピクセル</td><td>カード グリッド 3 アップ → 2 アップ</td></tr><tr><td>モバイルLG</td><td>768ピクセル</td><td>価格比較はアコーディオンになります。ナビハンバーガー</td></tr><tr><td>モバイル</td><td>480ピクセル</td><td>単一列。 display-xl は 72 ピクセル → ~32 ピクセル</td></tr></tbody></table> をスケールします
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>CTA はビューポート全体で 40 ピクセル以上のタップ高さを保持します。</li>
@@ -533,10 +504,10 @@ footer a:hover{color:var(--text)}
 </ul>
 <h4 class="md-h4">戦略の崩壊</h4>
 <ul>
-<li>**トップナビゲーション**: リンクは 768 ピクセル以下でハンバーガーに折りたたまれます。プライマリ CTA は表示されたままになります。</li>
-<li>**カード グリッド**: 3 アップ → 1024 ピクセルで 2 アップ → 768 ピクセル未満で 1 アップ。</li>
-<li>**価格比較**: 768 ピクセル未満では階層ごとのアコーディオンに折りたたまれます。</li>
-<li>**表示タイプ**: `` 72 ピクセルは、モバイルでは `` 40 ピクセルに合わせて拡大縮小されます。</li>
+<li><strong>トップナビゲーション</strong>: リンクは 768 ピクセル以下でハンバーガーに折りたたまれます。プライマリ CTA は表示されたままになります。</li>
+<li><strong>カード グリッド</strong>: 3 アップ → 1024 ピクセルで 2 アップ → 768 ピクセル未満で 1 アップ。</li>
+<li><strong>価格比較</strong>: 768 ピクセル未満では階層ごとのアコーディオンに折りたたまれます。</li>
+<li><strong>表示タイプ</strong>: <code>{typography.display-xl}</code> 72 ピクセルは、モバイルでは <code>{typography.display-md}</code> 40 ピクセルに合わせて拡大縮小されます。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
 <ul>
@@ -544,20 +515,20 @@ footer a:hover{color:var(--text)}
 <li>マーキー内の顧客のロゴは、768 ピクセル未満で最大 6 から 3 まで折りたたまれる場合があります。</li>
 </ul>
 <h3 class="md-h3">_反復ガイド</h3>
-<p>1. 一度に 1 つのコンポーネントに注目し、__CODEBCK_818___ トークン名で参照します。</p>
-<p>2.セクションを導入するときは、最初に__CODEBCK_819___ クリーム (デフォルト) の上に置くか、__CODEBCK_820___ の白いカードの上に置くかを決定します。</p>
-<p>3.デフォルトのボディは__CODEBCK_821___、ウェイト400です。</p>
-<p>4.編集後に__CODEBCK_822___を実行します。</p>
+<p>1. 一度に 1 つのコンポーネントに注目し、<code>components:</code> トークン名で参照します。</p>
+<p>2.セクションを導入するときは、最初に<code>{colors.canvas}</code> クリーム (デフォルト) の上に置くか、<code>{colors.surface-1}</code> の白いカードの上に置くかを決定します。</p>
+<p>3.デフォルトのボディは<code>{typography.body}</code>、ウェイト400です。</p>
+<p>4.編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行します。</p>
 <p>5.新しいバリアントを個別のコンポーネント エントリとして追加します。</p>
 <p>6. Fin Orange を製品のアクセントとして扱います: Fin CTA と Fin バッジのみ。</p>
 <p>7。製品のスクリーンショットを使用して各セクションをリードします。</p>
 <h3 class="md-h3">既知のギャップ</h3>
 <ul>
-<li>**レポート パレット**は、マーケティング モックアップ内にレンダリングされた製品分析ダッシュボードに存在します。これらは完全を期すために文書化されていますが、ブランドの表面の色ではありません。</li>
+<li><strong>レポート パレット</strong>は、マーケティング モックアップ内にレンダリングされた製品分析ダッシュボードに存在します。これらは完全を期すために文書化されていますが、ブランドの表面の色ではありません。</li>
 <li>フォーム フィールド エラーと検証スタイルが検査されたページに表示されません。</li>
 <li>マーケティング サイトにはダーク テーマが同梱されていないため、ダーク モードについては文書化されていません。</li>
 <li>ヘルプデスク/受信トレイの製品画面には、正式なマーケティング クロムではない製品内の UI 状態が表示されます。</li>
-<li>_Saans と SaansMono は独自のものです。オープンソースの代替品 (Inter、Söhne、Geist) を使用できます。</li>
+<li>Saans と SaansMono は独自のものです。オープンソースの代替品 (Inter、Söhne、Geist) を使用できます。</li>
 </ul></div>
   </div>
 </section>
@@ -567,10 +538,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Practical Takeaways for Designers</h3>
     <p>Studying Intercom's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Intercom applies its tokens at <a href="https://intercom.com" target="_blank" rel="noopener noreferrer">intercom.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Intercom's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Intercom applies its tokens at <a href="https://intercom.com" target="_blank" rel="noopener noreferrer">intercom.com</a>.</p>
-    <h3 class="md-h3">Practical Takeaways for Designers</h3>
-    <p>Studying Intercom's system reveals several repeatable patterns: the use of a single dominant brand color rather than a multi-color palette (reducing decision fatigue), consistent border radius values across interactive elements (creating cohesive visual rhythm), and the deliberate spacing between components (improving scanability). These are not accidental — they are the result of a disciplined design system that prioritizes user experience over visual novelty. Designers building their own systems would benefit from studying how Intercom applies its tokens at <a href="https://intercom.com" target="_blank" rel="noopener noreferrer">intercom.com</a>.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/cal">Cal Design System</a></li>
@@ -578,7 +547,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/figma">Figma Design System</a></li>
     <li><a href="/ja/companies/zapier">Zapier Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -601,8 +570,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Intercom", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Intercom에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Intercomへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -631,8 +600,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");

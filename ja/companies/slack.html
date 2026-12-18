@@ -147,6 +147,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .body-section li{margin:2px 0;font-size:13px;color:var(--soft)}
 .body-section li a{display:inline-block;padding:5px 0;line-height:1.4}
 .body-section strong{color:var(--text)}
+.body-section code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(127,127,127,.16);border:1px solid var(--card-border);border-radius:5px;padding:1px 5px;color:var(--text);white-space:nowrap}
+.body-section .md-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12px;display:block;overflow-x:auto}
+.body-section .md-table th{text-align:left;font-weight:600;color:var(--text);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);white-space:nowrap;vertical-align:bottom}
+.body-section .md-table td{color:var(--soft);padding:6px 10px 6px 0;border-bottom:1px solid var(--card-border);vertical-align:top}
+.body-section .md-table tbody tr:last-child td{border-bottom:none}
 .empty-state{color:var(--muted);font-size:13px;padding:6px 0}
 .preview-wrap{background:var(--body-section-bg);border-radius:14px;overflow:hidden;border:1px solid var(--card-border)}
 footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--footer-border);margin-top:20px}
@@ -209,8 +214,8 @@ footer a:hover{color:var(--text)}
   <div class="lang-right">
     <div class="lang-selector">
       <a class="lang-btn" href="https://everyonesdesign.pages.dev/ko/companies/slack" hreflang="ko">한국어</a>
-      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/companies/slack" hreflang="en">English</a>
-      <a class="lang-btn" href="https://everyonesdesign.pages.dev/ja/companies/slack" hreflang="ja">日本語</a>
+      <a class="lang-btn" href="https://everyonesdesign.pages.dev/companies/slack" hreflang="en">English</a>
+      <a class="lang-btn active" href="https://everyonesdesign.pages.dev/ja/companies/slack" hreflang="ja">日本語</a>
     </div>
     <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
   </div>
@@ -223,7 +228,7 @@ footer a:hover{color:var(--text)}
 <header class="hero">
   <h1>Slack デザインシステム</h1>
   <div class="desc-wrap">
-    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Slacc&#x27;s design language — a workplace messaging brand built on a deep aubergine primary, with cream-lavender hero gradients, blue inline links, and pill CTAs. The system pairs a proprietary humanist sans for display with a separate utility sans for body, and stages product UI mockups inside soft pastel-mesh hero composites that act as both decoration and feature expla" data-ko="크림-라벤더 히어로 그라데이션, 블루 인라인 링크, 알약 CTA를 갖춘 깊은 가지색 기본을 바탕으로 구축된 직장 메시징 브랜드인 Slac의 디자인 언어에 대한 영감을 받은 해석입니다. 이 시스템은 디스플레이용 인본주의적 산세와 신체용 별도의 유틸리티 산세를 결합하고, 장식과 기능 설명 역할을 하는 부드러운 파스텔 메시 영웅 합성물 내부에 제품 UI 모형을 준비합니다." data-ja="Slacc のデザイン言語をインスピレーションを得て解釈したものです。クリームとラベンダーのヒーロー グラデーション、青のインライン リンク、ピル CTA を備えた、深い茄子色をベースに構築された職場メッセージング ブランドです。このシステムは、ディスプレイを持たない独自のヒューマニストとボディを持たない別個のユーティリティを組み合わせ、装飾と機能の説明の両方として機能するソフト パステル メッシュのヒーロー コンポジット内に製品 UI モックアップを配置します。">Slacc のデザイン言語をインスピレーションを得て解釈したものです。クリームとラベンダーのヒーロー グラデーション、青のインライン リンク、ピル CTA を備えた、深い茄子色をベースに構築された職場メッセージング ブランドです。このシステムは、ディスプレイを持たない独自のヒューマニストとボディを持たない別個のユーティリティを組み合わせ、装飾と機能の説明の両方として機能するソフト パステル メッシュのヒーロー コンポジット内に製品 UI モックアップを配置します。</p>
+    <p class="desc-text" data-lang-content data-en="An inspired interpretation of Slacc&#x27;s design language — a workplace messaging brand built on a deep aubergine primary, with cream-lavender hero gradients, blue inline links, and pill CTAs." data-ko="크림-라벤더 히어로 그라데이션, 블루 인라인 링크, 알약 CTA를 갖춘 깊은 가지색 기본을 바탕으로 구축된 직장 메시징 브랜드인 Slac의 디자인 언어에 대한 영감을 받은 해석입니다. 이 시스템은 디스플레이용 인본주의적 산세와 신체용 별도의 유틸리티 산세를 결합하고, 장식과 기능 설명 역할을 하는 부드러운 파스텔 메시 영웅 합성물 내부에 제품 UI 모형을 준비합니다." data-ja="Slacc のデザイン言語をインスピレーションを得て解釈したものです。クリームとラベンダーのヒーロー グラデーション、青のインライン リンク、ピル CTA を備えた、深い茄子色をベースに構築された職場メッセージング ブランドです。このシステムは、ディスプレイを持たない独自のヒューマニストとボディを持たない別個のユーティリティを組み合わせ、装飾と機能の説明の両方として機能するソフト パステル メッシュのヒーロー コンポジット内に製品 UI モックアップを配置します。">Slacc のデザイン言語をインスピレーションを得て解釈したものです。クリームとラベンダーのヒーロー グラデーション、青のインライン リンク、ピル CTA を備えた、深い茄子色をベースに構築された職場メッセージング ブランドです。このシステムは、ディスプレイを持たない独自のヒューマニストとボディを持たない別個のユーティリティを組み合わせ、装飾と機能の説明の両方として機能するソフト パステル メッシュのヒーロー コンポジット内に製品 UI モックアップを配置します。</p>
   </div>
 </header>
 
@@ -282,88 +287,72 @@ footer a:hover{color:var(--text)}
     
     
     <div data-lang-body-ja><h3 class="md-h3">概要</h3>
-<p>Slacc のデザイン言語は、ブランドの最も永続的な視覚資産である深いナスのプライマリ (``) を中心としており、主要なボタンの色、フッター バンド、注目の価格帯、およびブランドのワードマークとして適用されます。その茄子を中心に、システムは異常に繊細なエコシステムを演出します。クリーム ラベンダーのヒーロー キャンバスにソフトなパステル メッシュのグラデーション (ピーチ オレンジ、ラベンダー、ダスティ グリーン) が浮かび上がり、浮遊する製品 UI モックアップの背後で脈動し、実際のインターフェイス クロムは 3:2 のアスペクトで詳細にレンダリングされます。</p>
+<p>Slacc のデザイン言語は、ブランドの最も永続的な視覚資産である深いナスのプライマリ (<code>{colors.primary}</code>) を中心としており、主要なボタンの色、フッター バンド、注目の価格帯、およびブランドのワードマークとして適用されます。その茄子を中心に、システムは異常に繊細なエコシステムを演出します。クリーム ラベンダーのヒーロー キャンバスにソフトなパステル メッシュのグラデーション (ピーチ オレンジ、ラベンダー、ダスティ グリーン) が浮かび上がり、浮遊する製品 UI モックアップの背後で脈動し、実際のインターフェイス クロムは 3:2 のアスペクトで詳細にレンダリングされます。</p>
 <p>タイポグラフィーは、2 つの独自の人文主義者サンファミリーに分かれています。表示層は、サイズ 32 ～ 64 ピクセルで 700 ウェイトで実行され、ヒーローの見出しで光学密度を高めるために負の文字間隔が設定されています。 UI 層は、わずかにリラックスしたリーディング (1.55) で 400 ～ 700 の 2 番目のファミリーを使用します。ブランドのボディ コピーは、ナスの瞬間と競合することなく静かに読まれます。</p>
-<p>ボタンは半径 90 ピクセルの錠剤の形をしており、異常な量の水平方向のパディング (28 ～ 30 ピクセル) があり、明らかに快適で、ほとんど過剰にパッドが入っているような感触を与えます。ほとんどの状況では、主要なナスの錠剤が唯一の塗りつぶされたボタンです。二次アクションでは、柔らかいラベンダーの錠剤 (``) を使用します。これは、一次表面の穏やかなエコーとして読み取られます。インライン リンクは飽和した青 (``) に移行します。これは、ブランドのナスとクリームの世界からの唯一の有彩色脱却です。</p>
-<p>_**主な特徴:**</p>
+<p>ボタンは半径 90 ピクセルの錠剤の形をしており、異常な量の水平方向のパディング (28 ～ 30 ピクセル) があり、明らかに快適で、ほとんど過剰にパッドが入っているような感触を与えます。ほとんどの状況では、主要なナスの錠剤が唯一の塗りつぶされたボタンです。二次アクションでは、柔らかいラベンダーの錠剤 (<code>{colors.canvas-lavender}</code>) を使用します。これは、一次表面の穏やかなエコーとして読み取られます。インライン リンクは飽和した青 (<code>{colors.link-blue}</code>) に移行します。これは、ブランドのナスとクリームの世界からの唯一の有彩色脱却です。</p>
+<p><strong>主な特徴:</strong></p>
 <ul>
-<li>単一のナスのプライマリ (``)、CTA、注目の価格帯、フッター バンド、ワードマーク全体で再利用 — ブランドの色彩一神教。</li>
-<li>クリーム ラベンダーのヒーロー キャンバス (`` / ``)、拡散パステル メッシュの大気グラデーションと上に合成されたフローティング UI モックアップ。</li>
-<li>__CODEBCK_560___ (半径 90 ピクセル) のピル ボタン。水平方向に 28 ～ 30 ピクセルのたっぷりとしたパディングが施されています。SaaS のデフォルト標準により意図的に過剰にパディングされています。</li>
+<li>単一のナスのプライマリ (<code>{colors.primary}</code>)、CTA、注目の価格帯、フッター バンド、ワードマーク全体で再利用 — ブランドの色彩一神教。</li>
+<li>クリーム ラベンダーのヒーロー キャンバス (<code>{colors.canvas-cream}</code> / <code>{colors.canvas-lavender}</code>)、拡散パステル メッシュの大気グラデーションと上に合成されたフローティング UI モックアップ。</li>
+<li><code>{rounded.pill}</code> (半径 90 ピクセル) のピル ボタン。水平方向に 28 ～ 30 ピクセルのたっぷりとしたパディングが施されています。SaaS のデフォルト標準により意図的に過剰にパディングされています。</li>
 <li>編集密度の見出しの場合、表示サイズで負の文字間隔を狭くします (64 ピクセルのヒーローでは -0.768 ピクセル)。</li>
-<li>青色のインライン リンク (_``) — ボディ タイプの唯一の非茄子色アクセント。</li>
+<li>青色のインライン リンク (_<code>{colors.link-blue}</code>) — ボディ タイプの唯一の非茄子色アクセント。</li>
 <li>パステル メッシュのグラデーションの雰囲気: すべてのヒーロー バンドの背後には、微妙なピーチ、ラベンダー、ダスティ グリーンのウォッシュが施されています。製品 UI は、グラデーションの内側ではなく上部に配置されます。</li>
 <li>白地に巨大なナス型表示タイプ (90% / 43 / 87%) でレンダリングされた統計カード — スケールのみによる定量的強調。</li>
 </ul>
 <h3 class="md-h3">色</h3>
-<p>> **ソース ページ:** ホーム (`/`)、__CODEBCK_563___、__CODEBCK_564___、__CODEBCK_565___.</p>
+<p>> <strong>ソース ページ:</strong> ホーム (<code>/</code>)、<code>/features/channels</code>、<code>/pricing</code>、<code>/contact-sales</code>.</p>
 <h4 class="md-h4">ブランドとアクセント</h4>
 <ul>
-<li>**Aubergine** (`` — ``): ブランドの主要な表面と CTA カラー。ルビーの香りを伴う深くて温かみのある紫 — 塗りつぶされたボタン、注目の価格帯、フッター バンド、およびブランドのワードマークに使用されます。</li>
-<li>**Aubergine Deep** (`` — ``): 別のサーフェスから抽出された `` のほぼ同一の兄弟。機能的に同等のものとして扱います。</li>
-<li>**Aubergine Press** (`` — ``): プライマリのプレス状態のリフト、わずかに軽くて暖かい。</li>
-<li>**ナスの色合い** (`` — ``): ナスとナスの表面の境界線のアクセント。</li>
-<li>**リンク ブルー** (`` — ``): インライン リンクの色 — 飽和した、わずかに暖かい青。 ボディタイプにおいてナスに代わる唯一の有彩色。</li>
-<li>**リンク ホバー** (`` — ``): リンク ホバー状態で使用される、より飽和した青。</li>
+<li><strong>Aubergine</strong> (<code>{colors.primary}</code> — <code>#4a154b</code>): ブランドの主要な表面と CTA カラー。ルビーの香りを伴う深くて温かみのある紫 — 塗りつぶされたボタン、注目の価格帯、フッター バンド、およびブランドのワードマークに使用されます。</li>
+<li><strong>Aubergine Deep</strong> (<code>{colors.primary-deep}</code> — <code>#481a54</code>): 別のサーフェスから抽出された <code>{colors.primary}</code> のほぼ同一の兄弟。機能的に同等のものとして扱います。</li>
+<li><strong>Aubergine Press</strong> (<code>{colors.primary-press}</code> — <code>#611f69</code>): プライマリのプレス状態のリフト、わずかに軽くて暖かい。</li>
+<li><strong>ナスの色合い</strong> (<code>{colors.primary-tint}</code> — <code>#592466</code>): ナスとナスの表面の境界線のアクセント。</li>
+<li><strong>リンク ブルー</strong> (<code>{colors.link-blue}</code> — <code>#1264a3</code>): インライン リンクの色 — 飽和した、わずかに暖かい青。 ボディタイプにおいてナスに代わる唯一の有彩色。</li>
+<li><strong>リンク ホバー</strong> (<code>{colors.link-hover}</code> — <code>#3860be</code>): リンク ホバー状態で使用される、より飽和した青。</li>
 </ul>
 <h4 class="md-h4">サーフェス</h4>
 <ul>
-<li>**キャンバス ホワイト** (`` — ``): デフォルトのコンテンツ サーフェス。</li>
-<li>**キャンバス クリーム** (`` — ``): ヒーロー グラデーションとフィーチャー バンドに使用される温かみのあるオフホワイト。編集上の温かみを加えます。</li>
-<li>**キャンバス ラベンダー** (`` — ``): 二次ボタンの表面およびソフト セクション バンドとして使用される淡いラベンダーの色合い。</li>
-<li>**サーフェス Aubergine** (`` — ``): プライマリ Aubergine がサーフェスとして再利用され、価格帯、フッター、ダーク機能バンドが表示されます。</li>
-<li>**ヘアライン** (`` — ``): カードとテーブルの仕切りの 1 ピクセルの境界線。</li>
+<li><strong>キャンバス ホワイト</strong> (<code>{colors.canvas}</code> — <code>#ffffff</code>): デフォルトのコンテンツ サーフェス。</li>
+<li><strong>キャンバス クリーム</strong> (<code>{colors.canvas-cream}</code> — <code>#f4ede4</code>): ヒーロー グラデーションとフィーチャー バンドに使用される温かみのあるオフホワイト。編集上の温かみを加えます。</li>
+<li><strong>キャンバス ラベンダー</strong> (<code>{colors.canvas-lavender}</code> — <code>#f9f0ff</code>): 二次ボタンの表面およびソフト セクション バンドとして使用される淡いラベンダーの色合い。</li>
+<li><strong>サーフェス Aubergine</strong> (<code>{colors.surface-aubergine}</code> — <code>#4a154b</code>): プライマリ Aubergine がサーフェスとして再利用され、価格帯、フッター、ダーク機能バンドが表示されます。</li>
+<li><strong>ヘアライン</strong> (<code>{colors.hairline}</code> — <code>#e6e6e6</code>): カードとテーブルの仕切りの 1 ピクセルの境界線。</li>
 </ul>
 <h4 class="md-h4">テキスト</h4>
 <ul>
-<li>**インク** (`` — ``): ライト サーフェス上の主要な本文テキスト。純粋な黒には少し届かない。</li>
-<li>**インクミュート** (`` — ``): セカンダリ テキスト、キャプション、ヘルパー コピー。</li>
-<li>**プライマリ** (`` — ``): ナスの表面と塗りつぶされた CTA 上のテキスト。</li>
-<li>**Aubergine Mute 上** (`` — ``): Aubergine 表面のセカンダリ テキスト — ミュートライトとして読み取れる彩度の低い藤色。</li>
+<li><strong>インク</strong> (<code>{colors.ink}</code> — <code>#1d1d1d</code>): ライト サーフェス上の主要な本文テキスト。純粋な黒には少し届かない。</li>
+<li><strong>インクミュート</strong> (<code>{colors.ink-mute}</code> — <code>#696969</code>): セカンダリ テキスト、キャプション、ヘルパー コピー。</li>
+<li><strong>プライマリ</strong> (<code>{colors.on-primary}</code> — <code>#ffffff</code>): ナスの表面と塗りつぶされた CTA 上のテキスト。</li>
+<li><strong>Aubergine Mute 上</strong> (<code>{colors.on-aubergine-mute}</code> — <code>#d9bdde</code>): Aubergine 表面のセカンダリ テキスト — ミュートライトとして読み取れる彩度の低い藤色。</li>
 </ul>
 <h4 class="md-h4">セマンティック</h4>
 <ul>
-<li>**エラー** (`` — ``): フォーム エラーと破壊的なアクションの色。</li>
-<li>**成功** (`` — ``): インライン成功インジケーター。</li>
+<li><strong>エラー</strong> (<code>{colors.semantic-error}</code> — <code>#cc4117</code>): フォーム エラーと破壊的なアクションの色。</li>
+<li><strong>成功</strong> (<code>{colors.semantic-success}</code> — <code>#007a5a</code>): インライン成功インジケーター。</li>
 </ul>
 <h3 class="md-h3">タイポグラフィ</h3>
 <h4 class="md-h4">フォント ファミリー</h4>
-<p>表示層は **Salesforce Avant Garde** です。これは、広い開口部とわずかに幾何学的な特徴を備えた独自のヒューマニストです。使用できない場合は、システム フォント スタック (`system-ui, -apple-system, BlinkMacSystemFont`) にフォールバックします。</p>
-<p>_UI 層は **Salesforce Sans** です。これは、本文、キャプション、ボタンのラベルに使用される個別の独自のフェイスです。同じフォールバック チェーン。</p>
-<p>どちらの顔も独自のものであり、自由に利用することはできません。 ディスプレイとボディの両方のウェイトを一致させて **Inter** (Google Fonts 経由のオープンソース) に置き換えます。Inter は、両方の層にわたって最も近いオープン アナログです。</p>
+<p>表示層は <strong>Salesforce Avant Garde</strong> です。これは、広い開口部とわずかに幾何学的な特徴を備えた独自のヒューマニストです。使用できない場合は、システム フォント スタック (<code>system-ui, -apple-system, BlinkMacSystemFont</code>) にフォールバックします。</p>
+<p>UI 層は <strong>Salesforce Sans</strong> です。これは、本文、キャプション、ボタンのラベルに使用される個別の独自のフェイスです。同じフォールバック チェーン。</p>
+<p>どちらの顔も独自のものであり、自由に利用することはできません。 ディスプレイとボディの両方のウェイトを一致させて <strong>Inter</strong> (Google Fonts 経由のオープンソース) に置き換えます。Inter は、両方の層にわたって最も近いオープン アナログです。</p>
 <h4 class="md-h4">階層_</h4>
-<p>|トークン |サイズ |重量 |行の高さ |文字間隔 | |</p> を使用します
-<p>|---|---|---|---|---|---|</p>
-<p>| `` | 64ピクセル | 700 | 1.12 | -0.768ピクセル |マーケティング ヒーローの見出し |</p>
-<p>| `` | 58ピクセル | 600 | 1.25 | -0.464ピクセル |セクション オープナー |</p>
-<p>| `` | 50ピクセル | 700 | 1.12 | -0.6ピクセル |統計コールアウト |</p>
-<p>| `` | 32ピクセル | 700 | 1.25 | -0.256ピクセル |カード / 機能のタイトル |</p>
-<p>| `` | 24ピクセル | 700 | 1.33 | -0.096ピクセル |価格帯の名前 |</p>
-<p>| `` | 22ピクセル | 600 | 1.4 | 0 |サブセクションの見出し |</p>
-<p>| `` | 18ピクセル | 600 | 1.56 | -0.0216ピクセル |コンパクトなカードのタイトル |</p>
-<p>| `` | 18ピクセル | 400 | 1.55 | -0.0216ピクセル |マーケティング団体のリーダー |</p>
-<p>| `` | 16ピクセル | 400 | 1.55 | 0 |デフォルトの UI 本文 |</p>
-<p>| `` | 16ピクセル | 700 | 1.5 | 0.16ピクセル |強調された本文 |</p>
-<p>| `` | 18ピクセル | 700 | 1.0 | 0 |ヒーローのピル ボタン ラベル |</p>
-<p>| `` | 16ピクセル | 700 | 1.38 | 0.2ピクセル |標準のピル ボタン ラベル |</p>
-<p>| `` | 14.4ピクセル | 700 | 1.0 | 0.144ピクセル |コンパクトな錠剤ラベル |</p>
-<p>| `` | 14ピクセル | 400 | 1.43 | 0.1ピクセル |ヘルパー、脚注 |</p>
-<p>| `` | 12ピクセル | 700 | 1.0 | 0.96ピクセル |すべて大文字の眉 |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>サイズ</th><th>重量</th><th>行の高さ</th><th>文字間隔</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{typography.display-xxl}</code></td><td>64ピクセル</td><td>700</td><td>1.12</td><td>-0.768ピクセル</td><td>マーケティング ヒーローの見出し</td></tr><tr><td><code>{typography.display-xl}</code></td><td>58ピクセル</td><td>600</td><td>1.25</td><td>-0.464ピクセル</td><td>セクション オープナー</td></tr><tr><td><code>{typography.display-lg}</code></td><td>50ピクセル</td><td>700</td><td>1.12</td><td>-0.6ピクセル</td><td>統計コールアウト</td></tr><tr><td><code>{typography.display-md}</code></td><td>32ピクセル</td><td>700</td><td>1.25</td><td>-0.256ピクセル</td><td>カード / 機能のタイトル</td></tr><tr><td><code>{typography.heading-lg}</code></td><td>24ピクセル</td><td>700</td><td>1.33</td><td>-0.096ピクセル</td><td>価格帯の名前</td></tr><tr><td><code>{typography.heading-md}</code></td><td>22ピクセル</td><td>600</td><td>1.4</td><td>0</td><td>サブセクションの見出し</td></tr><tr><td><code>{typography.heading-sm}</code></td><td>18ピクセル</td><td>600</td><td>1.56</td><td>-0.0216ピクセル</td><td>コンパクトなカードのタイトル</td></tr><tr><td><code>{typography.body-lg}</code></td><td>18ピクセル</td><td>400</td><td>1.55</td><td>-0.0216ピクセル</td><td>マーケティング団体のリーダー</td></tr><tr><td><code>{typography.body-md}</code></td><td>16ピクセル</td><td>400</td><td>1.55</td><td>0</td><td>デフォルトの UI 本文</td></tr><tr><td><code>{typography.body-strong}</code></td><td>16ピクセル</td><td>700</td><td>1.5</td><td>0.16ピクセル</td><td>強調された本文</td></tr><tr><td><code>{typography.button-lg}</code></td><td>18ピクセル</td><td>700</td><td>1.0</td><td>0</td><td>ヒーローのピル ボタン ラベル</td></tr><tr><td><code>{typography.button-md}</code></td><td>16ピクセル</td><td>700</td><td>1.38</td><td>0.2ピクセル</td><td>標準のピル ボタン ラベル</td></tr><tr><td><code>{typography.button-cap}</code></td><td>14.4ピクセル</td><td>700</td><td>1.0</td><td>0.144ピクセル</td><td>コンパクトな錠剤ラベル</td></tr><tr><td><code>{typography.caption}</code></td><td>14ピクセル</td><td>400</td><td>1.43</td><td>0.1ピクセル</td><td>ヘルパー、脚注</td></tr><tr><td><code>{typography.micro-cap}</code></td><td>12ピクセル</td><td>700</td><td>1.0</td><td>0.96ピクセル</td><td>すべて大文字の眉</td></tr></tbody></table>
 <h4 class="md-h4">原則</h4>
 <ul>
-<li>**表示上の厳密な追跡。** 32 ～ 64 ピクセルのサイズにわたる負の文字間隔。独自のフェイスはデフォルトで幅が広く、ネガティブ トラッキングにより編集上の密度が高まります。</li>
-<li>**本文は先頭の 1.55 です。** 軽やかな/1.7 以上の領域に入ることなく、マーケティングの読みやすさを考慮してわずかに緩和されています。</li>
-<li>**眉毛用のキャップ。** すべての眉毛は、サイズに応じて正の 0.96 ～ 0.144 ピクセルのトラッキングで大文字をレンダリングします。</li>
+<li><strong>表示上の厳密な追跡。</strong> 32 ～ 64 ピクセルのサイズにわたる負の文字間隔。独自のフェイスはデフォルトで幅が広く、ネガティブ トラッキングにより編集上の密度が高まります。</li>
+<li><strong>本文は先頭の 1.55 です。</strong> 軽やかな/1.7 以上の領域に入ることなく、マーケティングの読みやすさを考慮してわずかに緩和されています。</li>
+<li><strong>眉毛用のキャップ。</strong> すべての眉毛は、サイズに応じて正の 0.96 ～ 0.144 ピクセルのトラッキングで大文字をレンダリングします。</li>
 </ul>
 <h4 class="md-h4">フォントの代替に関する注意</h4>
-<p>ディスプレイ層と UI 層の両方に **Inter** (オープンソース Google Fonts) を使用します。__CODEBCK_617___ 文字間隔でウェイト 700 の Inter は、ブランドの表示動作に非常に似ています。ブランドの忠実性を最大限に高めるため、**Lato** は、体のサイズによく合う、よりソフトでヒューマニストな代替品です。 ボディにシステム UI フォントを使用しないでください。デフォルトのウェイトでは、ブランドの微妙な暖かさが消えてしまいます。</p>
+<p>ディスプレイ層と UI 層の両方に <strong>Inter</strong> (オープンソース Google Fonts) を使用します。<code>-0.768px</code> 文字間隔でウェイト 700 の Inter は、ブランドの表示動作に非常に似ています。ブランドの忠実性を最大限に高めるため、<strong>Lato</strong> は、体のサイズによく合う、よりソフトでヒューマニストな代替品です。 ボディにシステム UI フォントを使用しないでください。デフォルトのウェイトでは、ブランドの微妙な暖かさが消えてしまいます。</p>
 <h3 class="md-h3">レイアウト</h3>
 <h4 class="md-h4">間隔システム_</h4>
 <ul>
-<li>**基本単位**: 8 ピクセル (細かい垂直リズムのための 4 / 12 / 16 / 20 / 24 / 28 個のサブトークン付き)。</li>
-<li>**トークン**: `` 4px · `` 8px · `` 12px · `` 16px · `` 20px · `` 24px · `` 28px.</li>
-<li>**セクション パディング**: マーケティング サーフェイス上では 64 ～ 96 ピクセル。トランザクション ページでは 48 ピクセルに狭まります。</li>
-<li>**カードの内部パディング**: 価格カードでは 32 ピクセル。ナスのバンド カードでは 48 ピクセル。</li>
+<li><strong>基本単位</strong>: 8 ピクセル (細かい垂直リズムのための 4 / 12 / 16 / 20 / 24 / 28 個のサブトークン付き)。</li>
+<li><strong>トークン</strong>: <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.lg}</code> 16px · <code>{spacing.xl}</code> 20px · <code>{spacing.xxl}</code> 24px · <code>{spacing.huge}</code> 28px.</li>
+<li><strong>セクション パディング</strong>: マーケティング サーフェイス上では 64 ～ 96 ピクセル。トランザクション ページでは 48 ピクセルに狭まります。</li>
+<li><strong>カードの内部パディング</strong>: 価格カードでは 32 ピクセル。ナスのバンド カードでは 48 ピクセル。</li>
 </ul>
 <h4 class="md-h4">グリッドとコンテナ</h4>
 <ul>
@@ -374,112 +363,98 @@ footer a:hover{color:var(--text)}
 <h4 class="md-h4">ホワイトスペースの哲学</h4>
 <p>_パステル メッシュのグラデーションは、マーケティング ページのネガティブ スペースのほとんどを埋めています。セクションは文字通り空ではなく、広大に感じられます。トランザクション ページでは、グラデーションが低下し、空白は従来の 48 ピクセル セクションの余裕のあるスペースに戻ります。</p>
 <h3 class="md-h3">標高と深さ</h3>
-<p>|レベル |治療 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| 0 |フラット |デフォルトのサーフェス |</p>
-<p>| 1 | `box-shadow: rgba(0,0,0,0.1) 0 5px 20px 0` |ヒーローのフローティング ボタン |</p>
-<p>| 2 | `box-shadow: rgba(0,0,0,0.1) 0 0 32px 0` |製品 UI モックアップ コンポジット |</p>
-<p>| 3 | `box-shadow: rgba(0,0,0,0.2) 0 1px 10px 0` |トースト / 通知クロム |</p>
-<p>| 4 | `box-shadow: rgb(97,31,105) 0 0 0 1px inset` | Aubergine はめ込み枠 (ボタン フォーカス、特別なクロム) |</p>
+<table class="md-table"><thead><tr><th>レベル</th><th>治療</th><th>を使用します</th></tr></thead><tbody><tr><td>0</td><td>フラット</td><td>デフォルトのサーフェス</td></tr><tr><td>1</td><td><code>box-shadow: rgba(0,0,0,0.1) 0 5px 20px 0</code></td><td>ヒーローのフローティング ボタン</td></tr><tr><td>2</td><td><code>box-shadow: rgba(0,0,0,0.1) 0 0 32px 0</code></td><td>製品 UI モックアップ コンポジット</td></tr><tr><td>3</td><td><code>box-shadow: rgba(0,0,0,0.2) 0 1px 10px 0</code></td><td>トースト / 通知クロム</td></tr><tr><td>4</td><td><code>box-shadow: rgb(97,31,105) 0 0 0 1px inset</code></td><td>Aubergine はめ込み枠 (ボタン フォーカス、特別なクロム)</td></tr></tbody></table>
 <h4 class="md-h4">装飾の深さ</h4>
-<p>_ブランドの深度言語は **パステル メッシュ グラデーション**です。ピーチ、ラベンダー、ダスティ グリーンのストップが大きな半径でぼかされて、製品 UI スクリーンショットの背後に柔らかな雰囲気の背景を作成します。グラデーションは、ブランドの「影のない奥行き」の特徴です。目は、製品のモックアップが文字通りの揚力なしに、明るい背景の上に浮かんでいるように認識します。</p>
+<p>_ブランドの深度言語は <strong>パステル メッシュ グラデーション</strong>です。ピーチ、ラベンダー、ダスティ グリーンのストップが大きな半径でぼかされて、製品 UI スクリーンショットの背後に柔らかな雰囲気の背景を作成します。グラデーションは、ブランドの「影のない奥行き」の特徴です。目は、製品のモックアップが文字通りの揚力なしに、明るい背景の上に浮かんでいるように認識します。</p>
 <h3 class="md-h3">図形</h3>
 <h4 class="md-h4">境界線の半径スケール</h4>
-<p>|トークン |値 | |</p> を使用します
-<p>|---|---|---|</p>
-<p>| `` | 2ピクセル |ヘアライン タグ、ステータス ピル (レア) |</p>
-<p>| `` | 4ピクセル |フォーム入力 |</p>
-<p>| `` | 8ピクセル |コンパクト カード クロム、ビデオ フレーム |</p>
-<p>| `` | 12ピクセル |中型カード、二次面 |</p>
-<p>| `` | 16ピクセル |価格カード、機能カード |</p>
-<p>| `` | 48ピクセル |統計バッジの背景 |</p>
-<p>| `` | 90ピクセル |すべてのボタン |</p>
+<table class="md-table"><thead><tr><th>トークン</th><th>値</th><th>を使用します</th></tr></thead><tbody><tr><td><code>{rounded.xs}</code></td><td>2ピクセル</td><td>ヘアライン タグ、ステータス ピル (レア)</td></tr><tr><td><code>{rounded.sm}</code></td><td>4ピクセル</td><td>フォーム入力</td></tr><tr><td><code>{rounded.md}</code></td><td>8ピクセル</td><td>コンパクト カード クロム、ビデオ フレーム</td></tr><tr><td><code>{rounded.lg}</code></td><td>12ピクセル</td><td>中型カード、二次面</td></tr><tr><td><code>{rounded.xl}</code></td><td>16ピクセル</td><td>価格カード、機能カード</td></tr><tr><td><code>{rounded.xxl}</code></td><td>48ピクセル</td><td>統計バッジの背景</td></tr><tr><td><code>{rounded.pill}</code></td><td>90ピクセル</td><td>すべてのボタン</td></tr></tbody></table>
 <h4 class="md-h4">写真の幾何学</h4>
-<p>このブランドでは、写真よりも **製品 UI のスクリーンショット**を多く使用しています。 UI モックアップは、およそ 4:3 のアスペクトでパステル メッシュ グラデーションの上に配置され、影はありませんが、目が期待する「リフト」を提供するグラデーションが付いています。 実際の写真は、顧客のロゴ ストリップと時折のケーススタディ カードに表示され、__CODEBCK_636___ コンテナ内のフルブリードとして扱われます。</p>
+<p>このブランドでは、写真よりも <strong>製品 UI のスクリーンショット</strong>を多く使用しています。 UI モックアップは、およそ 4:3 のアスペクトでパステル メッシュ グラデーションの上に配置され、影はありませんが、目が期待する「リフト」を提供するグラデーションが付いています。 実際の写真は、顧客のロゴ ストリップと時折のケーススタディ カードに表示され、<code>{rounded.xl}</code> コンテナ内のフルブリードとして扱われます。</p>
 <h3 class="md-h3">コンポーネント</h3>
 <h4 class="md-h4">ボタン</h4>
-<p>**`button-primary-pill`** — システム全体で支配的な CTA。</p>
+<p><strong><code>button-primary-pill</code></strong> — システム全体で支配的な CTA。</p>
 <ul>
-<li>背景__CODEBCK_638___、テキスト__CODEBCK_639___、入力__CODEBCK_640___、パディング__CODEBCK_641___、丸め__CODEBCK_642___ 90ピクセル。</li>
-<li>押された状態__CODEBCK_643___は、背景を__CODEBCK_644___に移動します。</li>
+<li>背景<code>{colors.primary}</code>、テキスト<code>{colors.on-primary}</code>、入力<code>{typography.button-md}</code>、パディング<code>14px 28px</code>、丸め<code>{rounded.pill}</code> 90ピクセル。</li>
+<li>押された状態<code>button-primary-pill-pressed</code>は、背景を<code>{colors.primary-press}</code>に移動します。</li>
 </ul>
-<p>**`button-secondary-pill`** — ソフトなラベンダーの代替品。</p>
+<p><strong><code>button-secondary-pill</code></strong> — ソフトなラベンダーの代替品。</p>
 <ul>
-<li>背景__CODEBCK_646___、テキスト__CODEBCK_647___、パディング__CODEBCK_648___、同じ錠剤のジオメトリ。主要なナスの錠剤の横にある 2 番目のアクションとして使用されます。</li>
+<li>背景<code>{colors.canvas-lavender}</code>、テキスト<code>{colors.ink}</code>、パディング<code>10px 30px</code>、同じ錠剤のジオメトリ。主要なナスの錠剤の横にある 2 番目のアクションとして使用されます。</li>
 </ul>
-<p>**`button-outline-aubergine`** — 白い表面のアウトライン バリアント。</p>
+<p><strong><code>button-outline-aubergine</code></strong> — 白い表面のアウトライン バリアント。</p>
 <ul>
-<li>背景__CODEBCK_650___、テキスト__CODEBCK_651___、2ピクセルの実線__CODEBCK_652___境界線、同じ錠剤の形状。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.primary}</code>、2ピクセルの実線<code>{colors.primary}</code>境界線、同じ錠剤の形状。</li>
 </ul>
-<p>**`button-outline-on-aubergine`** — ナスのキャンバス上のアウトライン。</p>
+<p><strong><code>button-outline-on-aubergine</code></strong> — ナスのキャンバス上のアウトライン。</p>
 <ul>
-<li>背景__CODEBCK_654___（表面透明）、テキスト__CODEBCK_655___、2ピクセルの実線__CODEBCK_656___境界線、同じ錠剤の形状。</li>
+<li>背景<code>{colors.surface-aubergine}</code>（表面透明）、テキスト<code>{colors.on-primary}</code>、2ピクセルの実線<code>{colors.on-primary}</code>境界線、同じ錠剤の形状。</li>
 </ul>
 <h4 class="md-h4">カードとコンテナ</h4>
-<p>_**`card-pricing`** — 標準価格帯カード。</p>
+<p><strong><code>card-pricing</code></strong> — 標準価格帯カード。</p>
 <ul>
-<li>背景__CODEBCK_658___、パディング__CODEBCK_659___ (32ピクセル)、角丸__CODEBCK_660___ 16ピクセル、1ピクセル__CODEBCK_661___の境界線。タイトルは__CODEBCK_662___、価格は__CODEBCK_663___、本文は__CODEBCK_664___、CTAは__CODEBCK_665___として下部に固定されています。</li>
+<li>背景<code>{colors.canvas}</code>、パディング<code>{spacing.xxl}+</code> (32ピクセル)、角丸<code>{rounded.xl}</code> 16ピクセル、1ピクセル<code>{colors.hairline}</code>の境界線。タイトルは<code>{typography.heading-lg}</code>、価格は<code>{typography.display-md}</code>、本文は<code>{typography.body-md}</code>、CTAは<code>button-primary-pill</code>として下部に固定されています。</li>
 </ul>
-<p>**`card-pricing-featured`** — 逆ナスの注目層。</p>
+<p><strong><code>card-pricing-featured</code></strong> — 逆ナスの注目層。</p>
 <ul>
-<li>背景__CODEBCK_667___、テキスト__CODEBCK_668___、それ以外は__CODEBCK_669___と同一です。ナスのフィリングは、ブランドを代表する目玉商品です。</li>
+<li>背景<code>{colors.surface-aubergine}</code>、テキスト<code>{colors.on-primary}</code>、それ以外は<code>card-pricing</code>と同一です。ナスのフィリングは、ブランドを代表する目玉商品です。</li>
 </ul>
-<p>_**`card-feature-cream`** — クリーム トラックの機能説明カード。</p>
+<p><strong><code>card-feature-cream</code></strong> — クリーム トラックの機能説明カード。</p>
 <ul>
-<li>背景__CODEBCK_671___、テキスト__CODEBCK_672___、角丸__CODEBCK_673___、パディング32px.</li>
+<li>背景<code>{colors.canvas-cream}</code>、テキスト<code>{colors.ink}</code>、角丸<code>{rounded.xl}</code>、パディング32px.</li>
 </ul>
-<p>**`card-aubergine-band`** — ナスの塗りつぶしを含む大きな水平バンド カード。多くの場合、マーケティング ページの最後の CTA が含まれます。</p>
+<p><strong><code>card-aubergine-band</code></strong> — ナスの塗りつぶしを含む大きな水平バンド カード。多くの場合、マーケティング ページの最後の CTA が含まれます。</p>
 <ul>
-<li>背景__CODEBCK_675___、テキスト__CODEBCK_676___、パディング48ピクセル、丸め__CODEBCK_677___ 16ピクセル。</li>
+<li>背景<code>{colors.surface-aubergine}</code>、テキスト<code>{colors.on-primary}</code>、パディング48ピクセル、丸め<code>{rounded.xl}</code> 16ピクセル。</li>
 </ul>
-<p>_**`card-stat`** — 統計コールアウト カード。</p>
+<p><strong><code>card-stat</code></strong> — 統計コールアウト カード。</p>
 <ul>
-<li>背景__CODEBCK_679___、テキスト__CODEBCK_680___は__CODEBCK_681___(50ピクセルのナス数字)でレンダリングされます。単一のパーセント/数値とその下に小さなキャプションが表示されます。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.primary}</code>は<code>{typography.display-lg}</code>(50ピクセルのナス数字)でレンダリングされます。単一のパーセント/数値とその下に小さなキャプションが表示されます。</li>
 </ul>
 <h4 class="md-h4">入力とフォーム</h4>
-<p>_**`text-input`** — 標準フォーム フィールド。</p>
+<p><strong><code>text-input</code></strong> — 標準フォーム フィールド。</p>
 <ul>
-<li>背景__CODEBCK_683___、テキスト__CODEBCK_684___、入力__CODEBCK_685___、パディング__CODEBCK_686___、丸め__CODEBCK_687___ 4ピクセル、1ピクセル__CODEBCK_688___境界線。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.body-md}</code>、パディング<code>10px 12px</code>、丸め<code>{rounded.sm}</code> 4ピクセル、1ピクセル<code>{colors.hairline}</code>境界線。</li>
 </ul>
 <h4 class="md-h4">ナビゲーション</h4>
-<p>**`nav-bar-light`** — すべてのマーケティング ページのトップ ナビゲーション。</p>
+<p><strong><code>nav-bar-light</code></strong> — すべてのマーケティング ページのトップ ナビゲーション。</p>
 <ul>
-<li>背景__CODEBCK_690___、テキスト__CODEBCK_691___、パディング__CODEBCK_692___。 左側にロゴのワードマーク、ナビゲーション項目が中央、右側に 2 つのピル ボタン (「サインイン」の場合は`button-secondary-pill`、「無料で試す」の場合は`button-primary-pill`)。</li>
+<li>背景<code>{colors.canvas}</code>、テキスト<code>{colors.ink}</code>、パディング<code>{spacing.lg} {spacing.xxl}</code>。 左側にロゴのワードマーク、ナビゲーション項目が中央、右側に 2 つのピル ボタン (「サインイン」の場合は<code>button-secondary-pill</code>、「無料で試す」の場合は<code>button-primary-pill</code>)。</li>
 </ul>
 <h4 class="md-h4">錠剤、タグ、チップ</h4>
-<p>**`pill-cap-shade`** — 価格帯のタイトルの上に眉毛として使用される、すべて大文字の小さな錠剤。</p>
+<p><strong><code>pill-cap-shade</code></strong> — 価格帯のタイトルの上に眉毛として使用される、すべて大文字の小さな錠剤。</p>
 <ul>
-<li>背景__CODEBCK_696___、テキスト__CODEBCK_697___、入力__CODEBCK_698___、パディング__CODEBCK_699___、丸め__CODEBCK_700___.</li>
+<li>背景<code>{colors.canvas-cream}</code>、テキスト<code>{colors.ink}</code>、入力<code>{typography.micro-cap}</code>、パディング<code>4px 12px</code>、丸め<code>{rounded.pill}</code>.</li>
 </ul>
 <h4 class="md-h4">署名コンポーネント</h4>
-<p>**パステル メッシュ グラデーション背景** — ピーチ (`` っぽい) + ラベンダー (``) + ダスティ グリーンのストップがヒーロー バンドの後ろで一緒にぼかされています。単一の画像ではなく、CSS 放射状グラデーション スタックとして実装されます。文字どおりの影を付けずに、ブランドの深みと明るさを提供します。</p>
-<p>**フローティング製品 UI モックアップ** — `` (12 ピクセル) コンテナーでフレーム化された製品のスクリーンショット。境界線や影のないパステル メッシュ グラデーションの上に配置されます。グラデーションがリフティングを行います。</p>
-<p>**Aubergine Footer Band** — すべてのマーケティング ページは、白い文字で終了 CTA を含むフルブリード `card-aubergine-band` で閉じられます。バンドの高さは十分であり (デスクトップでは約 480 ～ 600 ピクセル)、ページの署名として読み取られます。</p>
-<p>**`link-on-light`** — ライト サーフェス上のボディ コピーのインライン リンク。</p>
+<p><strong>パステル メッシュ グラデーション背景</strong> — ピーチ (<code>#fff0e6</code> っぽい) + ラベンダー (<code>#e9d8ff</code>) + ダスティ グリーンのストップがヒーロー バンドの後ろで一緒にぼかされています。単一の画像ではなく、CSS 放射状グラデーション スタックとして実装されます。文字どおりの影を付けずに、ブランドの深みと明るさを提供します。</p>
+<p><strong>フローティング製品 UI モックアップ</strong> — <code>{rounded.lg}</code> (12 ピクセル) コンテナーでフレーム化された製品のスクリーンショット。境界線や影のないパステル メッシュ グラデーションの上に配置されます。グラデーションがリフティングを行います。</p>
+<p><strong>Aubergine Footer Band</strong> — すべてのマーケティング ページは、白い文字で終了 CTA を含むフルブリード <code>card-aubergine-band</code> で閉じられます。バンドの高さは十分であり (デスクトップでは約 480 ～ 600 ピクセル)、ページの署名として読み取られます。</p>
+<p><strong><code>link-on-light</code></strong> — ライト サーフェス上のボディ コピーのインライン リンク。</p>
 <ul>
-<li>テキスト__CODEBCK_706___は__CODEBCK_707___でレンダリングされます。デフォルトでは下線はありません。リンクホバー動作によりホバーすると下線が表示されます。</li>
+<li>テキスト<code>{colors.link-blue}</code>は<code>{typography.body-md}</code>でレンダリングされます。デフォルトでは下線はありません。リンクホバー動作によりホバーすると下線が表示されます。</li>
 </ul>
-<p>**`link-on-aubergine`** — ナスの表面内のリンク。</p>
+<p><strong><code>link-on-aubergine</code></strong> — ナスの表面内のリンク。</p>
 <ul>
-<li>テキスト `` に継続的な下線が付きます。</li>
+<li>テキスト <code>{colors.on-primary}</code> に継続的な下線が付きます。</li>
 </ul>
-<p>**`footer-aubergine`** — サイト全体のフッター。</p>
+<p><strong><code>footer-aubergine</code></strong> — サイト全体のフッター。</p>
 <ul>
-<li>背景__CODEBCK_711___、テキスト__CODEBCK_712___は__CODEBCK_713___でレンダリングされ、パディング__CODEBCK_714___ (32ピクセル 24ピクセル)。 `` リンク グループ、ソーシャル アイコン、および下部に小さな法的/著作権行の 4 ～ 5 列が含まれます。</li>
+<li>背景<code>{colors.surface-aubergine}</code>、テキスト<code>{colors.on-primary}</code>は<code>{typography.caption}</code>でレンダリングされ、パディング<code>{spacing.huge}+ {spacing.xxl}</code> (32ピクセル 24ピクセル)。 <code>{colors.on-aubergine-mute}</code> リンク グループ、ソーシャル アイコン、および下部に小さな法的/著作権行の 4 ～ 5 列が含まれます。</li>
 </ul>
 <h3 class="md-h3">推奨事項と禁止事項</h3>
 <h4 class="md-h4">_行動</h4>
 <ul>
-<li>__CODEBCK_716___ のナスを、記入された CTA、注目の価格帯、および最後のナスのバンド用に予約してください。これは、ブランドの色彩一神教です。</li>
-<li>システム全体のすべてのボタンに__CODEBCK_717___ (90ピクセル)を使用します。角丸長方形のボタンは決して使用しないでください。</li>
-<li>表示層を負の文字間隔でペアにします (64 ピクセルで`-0.768px`)。独自のフェイスにはトラッキング プルが必要です。</li>
+<li><code>{colors.primary}</code> のナスを、記入された CTA、注目の価格帯、および最後のナスのバンド用に予約してください。これは、ブランドの色彩一神教です。</li>
+<li>システム全体のすべてのボタンに<code>{rounded.pill}</code> (90ピクセル)を使用します。角丸長方形のボタンは決して使用しないでください。</li>
+<li>表示層を負の文字間隔でペアにします (64 ピクセルで<code>-0.768px</code>)。独自のフェイスにはトラッキング プルが必要です。</li>
 <li>パステル メッシュのグラデーション背景 + フローティング製品 UI モックアップでヒーロー バンドを構成します。グラデーションは深さです。</li>
-<li>インライン リンクには `` を使用します。これは、aubergine からの唯一の色変化であり、ブランド ボイスの一部です。</li>
+<li>インライン リンクには <code>{colors.link-blue}</code> を使用します。これは、aubergine からの唯一の色変化であり、ブランド ボイスの一部です。</li>
 </ul>
 <h4 class="md-h4">しないでください</h4>
 <ul>
 <li>システムに 3 番目のアクセント カラーを追加しないでください。ナスと青のリンクの組み合わせは網羅的です。</li>
-<li>__CODEBCK_720___ より下のボタンのパディングを縮小しないでください — 過剰にパッドされたピルはブランドの雰囲気の一部です。</li>
+<li><code>14px 28px</code> より下のボタンのパディングを縮小しないでください — 過剰にパッドされたピルはブランドの雰囲気の一部です。</li>
 <li>デフォルトのトラッキング (0) で表示層をレンダリングしないでください。負の文字間隔を設定しないと、見出しが編集されずに緩く読み取られます。</li>
 <li>製品 UI のスクリーンショットをカード内に配置しないでください。カードはパステル メッシュ グラデーションの上に配置され、クロムの内側には決して配置されません。</li>
 <li>本文テキストに茄子を使用しないでください。これは表面と CTA の色であり、本文サイズのタイプの色ではありません。</li>
@@ -487,12 +462,7 @@ footer a:hover{color:var(--text)}
 </ul>
 <h3 class="md-h3">応答動作</h3>
 <h4 class="md-h4">ブレークポイント</h4>
-<p>|名前 |幅 |主な変更点 |</p>
-<p>|---|---|---|</p>
-<p>|ワイド | ≥ 1440 ピクセル |フルブリードのパステルメッシュのヒーロー。価格設定 4 アップ |</p>
-<p>|デスクトップ | 1024–1440ピクセル |デフォルトのコンテンツの最大幅。価格設定 4 アップ |</p>
-<p>|タブレット | 768–1023ピクセル |価格は2倍。製品 UI モックアップを焦点パネルにトリミング |</p>
-<p>|モバイル | < 768px | Pricing 1-up; hamburger nav; display-xxl drops 64 → 40px |</p>
+<table class="md-table"><thead><tr><th>名前</th><th>幅</th><th>主な変更点</th></tr></thead><tbody><tr><td>ワイド</td><td>≥ 1440 ピクセル</td><td>フルブリードのパステルメッシュのヒーロー。価格設定 4 アップ</td></tr><tr><td>デスクトップ</td><td>1024–1440ピクセル</td><td>デフォルトのコンテンツの最大幅。価格設定 4 アップ</td></tr><tr><td>タブレット</td><td>768–1023ピクセル</td><td>価格は2倍。製品 UI モックアップを焦点パネルにトリミング</td></tr><tr><td>モバイル</td><td>&lt; 768px</td><td>Pricing 1-up; hamburger nav; display-xxl drops 64 → 40px</td></tr></tbody></table>
 <h4 class="md-h4">タッチターゲット</h4>
 <ul>
 <li>オーバーパッドされたジオメトリのため、ピル ボタンは 48×48 ピクセル以上に達します。 WCAG AAA 準拠。</li>
@@ -507,13 +477,13 @@ footer a:hover{color:var(--text)}
 <li>_トップナビゲーションは 768 ピクセル以下でハンバーガーに折りたたまれます。メニューはキャンバスの色を継承します。</li>
 </ul>
 <h4 class="md-h4">画像の動作</h4>
-<p>製品 UI モックアップでは、デスクトップ / タブレット / モバイル クロップに `srcset` を使用します。モバイル クロップは、合成全体を縮小するのではなく、最も実用的な内側のパネルを中心にしています。</p>
+<p>製品 UI モックアップでは、デスクトップ / タブレット / モバイル クロップに <code>srcset</code> を使用します。モバイル クロップは、合成全体を縮小するのではなく、最も実用的な内側のパネルを中心にしています。</p>
 <h3 class="md-h3">反復ガイド</h3>
 <p>1.一度に 1 つのコンポーネントに集中します。</p>
-<p>2.コンポーネント名とトークンを直接参照します (``、__CODEBCK_723___、__CODEBCK_724___)。</p>
-<p>3. 編集後に__CODEBCK_725___を実行します。</p>
+<p>2.コンポーネント名とトークンを直接参照します (<code>{colors.primary}</code>、<code>{button-primary-pill}-pressed</code>、<code>{rounded.pill}</code>)。</p>
+<p>3. 編集後に<code>npx @google/design.md lint DESIGN.md</code>を実行します。</p>
 <p>4.新しいバリアントを別のエントリとして追加します。</p>
-<p>5.デフォルトの本文は `` です。 `` をマーケティング リード用に予約してください。</p>
+<p>5.デフォルトの本文は <code>{typography.body-md}</code> です。 <code>{typography.body-lg}</code> をマーケティング リード用に予約してください。</p>
 <p>6.ナスの数を少なくしてください — ビューポートごとに 1 つの塗りつぶされたナスのボタン。</p>
 <p>7.すべてのヒーロー バンドをパステル メッシュのグラデーションの背景と組み合わせます。裸のキャンバスのヒーローは、ブランド外のものとして読み取られます。</p></div>
   </div>
@@ -524,10 +494,8 @@ footer a:hover{color:var(--text)}
   <div class="body-section">
     <div><h3 class="md-h3">Color Strategy Analysis</h3>
     <p>With <strong>160</strong> documented color tokens, Slack balances brand consistency with functional hierarchy. The primary palette (#0a0a0a) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Slack avoids through careful saturation management and deliberate negative space.</p>
-    <h3 class="md-h3">Color Strategy Analysis</h3>
-    <p>With <strong>160</strong> documented color tokens, Slack balances brand consistency with functional hierarchy. The primary palette (#0a0a0a) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Slack avoids through careful saturation management and deliberate negative space.</p>
-    <h3 class="md-h3">Color Strategy Analysis</h3>
-    <p>With <strong>160</strong> documented color tokens, Slack balances brand consistency with functional hierarchy. The primary palette (#0a0a0a) serves as the dominant visual cue, appearing on CTAs, navigation highlights, and key brand accents. The supporting neutrals and accents are calibrated to keep the brand color from overwhelming the interface — a common pitfall that Slack avoids through careful saturation management and deliberate negative space.</p>
+    
+    
     <h3 class="md-h3">Related Design Systems</h3>
     <p>Explore similar design languages from the same category:</p>
     <ul><li><a href="/ja/companies/cal">Cal Design System</a></li>
@@ -535,7 +503,7 @@ footer a:hover{color:var(--text)}
     <li><a href="/ja/companies/airtable">Airtable Design System</a></li>
     <li><a href="/ja/companies/airbnb">Airbnb Design System</a></li></ul>
   </div>
-</section>
+  </div></section>
 <aside class="ad-slot" aria-label="advertisement" style="margin:30px 0;min-height:90px">
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955893232253258" data-ad-slot="4964382487" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -558,8 +526,8 @@ footer a:hover{color:var(--text)}
 
 const L10N = {"back": {"en": "← Back to all designs", "ko": "← 모든 디자인으로 돌아가기", "ja": "← すべてのデザインに戻る"}, "color_palette": {"en": "Color Palette", "ko": "컬러 팔레트", "ja": "カラーパレット"}, "typography": {"en": "Typography", "ko": "타이포그래피", "ja": "タイポグラフィ"}, "components": {"en": "Components", "ko": "컴포넌트", "ja": "コンポーネント"}, "border_radius": {"en": "Border Radius", "ko": "모두리 반경", "ja": "ボーダー半径"}, "design_philosophy": {"en": "Design Philosophy", "ko": "디자인 철학", "ja": "デザイン哲学"}, "preview": {"en": "Live Preview", "ko": "라이브 프리뷰", "ja": "ライブプレビュー"}, "homepage_example": {"en": "Homepage Example", "ko": "홈페이지 예시", "ja": "ホームページ事例"}, "no_data": {"en": "No data available", "ko": "데이터 없음", "ja": "データなし"}, "footer": {"en": "Built from awesome-design-md — {count} design systems", "ko": "awesome-design-md 기반 — {count}개 디자인 시스템", "ja": "awesome-design-md ベース — {count}のデザインシステム"}, "features": {"en": "Features", "ko": "기능", "ja": "機能"}, "sign_up": {"en": "Sign Up Free", "ko": "무료 가입", "ja": "無料登録"}, "get_started": {"en": "Get Started", "ko": "시작하기", "ja": "始める"}, "learn_more": {"en": "Learn More", "ko": "더 알아보기", "ja": "詳しくみる"}};
 const D10N = {"en": {"hero_title": "Welcome to Slack", "hero_desc": "A modern, elegant design system built for the digital age.", "f1_title": "Pixel Perfect", "f1_desc": "Every element is carefully crafted for consistency across all platforms.", "f2_title": "Design Tokens", "f2_desc": "A comprehensive token system that makes scaling effortless.", "f3_title": "Built for Teams", "f3_desc": "Collaborate seamlessly using a shared design language.", "shop_now": "Shop Now", "view_all": "View All", "learn_more_short": "Learn more →", "stats_revenue": "Revenue", "stats_users": "Active Users", "stats_uptime": "Uptime", "products": "Products", "articles": "Articles", "read_more": "Read more", "explore": "Explore", "spotlight": "Spotlight"}, "ko": {"hero_title": "Slack에 왔습니다", "hero_desc": "디지털 시대를 위한 모단하고 결잡한 디자인 시스템입니다.", "f1_title": "픽셀 퍼펙트", "f1_desc": "모든 요소가 기기와 플랫폼에서 일관되도록 정교하게 제작되었습니다.", "f2_title": "디자인 토큰", "f2_desc": "스케일링과 유지보수를 쉽게 해주는 토큰 시스템입니다.", "f3_title": "팀을 위한 빌드", "f3_desc": "공유된 디자인 언어로 원활하게 협업합니다.", "shop_now": "지금 구매하기", "view_all": "모두 보기", "learn_more_short": "더 알아보기 →", "stats_revenue": "매출", "stats_users": "활성 사용자", "stats_uptime": "가동율", "products": "제품", "articles": "기사", "read_more": "더 읽기", "explore": "탐색하기", "spotlight": "주목"}, "ja": {"hero_title": "Slackへようこそ", "hero_desc": "デジタル時代のためのモダンで素敵なデザインシステムです。", "f1_title": "ピクセルパーフェクト", "f1_desc": "すべての要素が、すべてのプラットフォームで一貫するよう精密に作られています。", "f2_title": "デザイントークン", "f2_desc": "スケーリングとメンテナンスを簡単にする総合的なトークンシステムです。", "f3_title": "チーム向けの構築", "f3_desc": "共有されたデザイン言語を使用して、デザイナーと開発者がスムーズに協力できます。", "shop_now": "今すぐ購入", "view_all": "すべて見る", "learn_more_short": "詳しくみる →", "stats_revenue": "収益", "stats_users": "アクティブユーザー", "stats_uptime": "運用率", "products": "製品", "articles": "記事", "read_more": "続きを読む", "explore": "探索", "spotlight": "スポットライト"}};
-function setLang(lang){
-  try { localStorage.setItem("lang", lang); } catch(e) {}
+function setLang(lang, persist){
+  if (persist !== false) { try { localStorage.setItem("lang", lang); } catch(e) {} }
 
   document.querySelectorAll("[data-lang-btn]").forEach(b => b.classList.toggle("active", b.dataset.langBtn === lang));
   document.documentElement.lang = lang;
@@ -588,8 +556,7 @@ function setLang(lang){
 document.querySelectorAll("[data-lang-btn]").forEach(btn => {
   btn.addEventListener("click", () => setLang(btn.dataset.langBtn));
 });
-const __savedLang = localStorage.getItem("lang") || (location.search.match(/[?&]lang=([a-z]+)/) || [])[1] || "en";
-setLang(__savedLang);
+setLang("ja", false);
 const savedTheme = localStorage.getItem("theme") || "dark";
 if (savedTheme === "light") document.body.classList.add("light");
 const themeBtn = document.getElementById("themeToggle");
